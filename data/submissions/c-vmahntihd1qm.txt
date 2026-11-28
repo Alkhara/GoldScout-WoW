@@ -1,4 +1,4 @@
-GoldScout-export 6^vmahntihd1qm^39
+GoldScout-export 6^vmahntihd1qm^40
 6^5^0^1^2^1429^0.5092^0.3724^5^Kobold Vermin^247839:3:3^
 30^3^0^5^6^1429^0.4119^0.7470^3^Forest Spider^1476:2:2,2590:2:2,5465:2:3^
 36^7^0^11^12^1436^0.5568^0.3513^7^Harvest Golem^732:3:3,814:3:3,1274:4:4,255007:2:2^
@@ -145,11 +145,16 @@ GoldScout-export 6^vmahntihd1qm^39
 5332^7^0^41^42^1444^0.2632^0.5446^7^Hatecrest Wave Rider^6149:1:1,7973:3:3,9247:2:2,17058:2:2,213547:1:1,262889:2:2^
 5335^11^0^41^42^1444^0.2845^0.5247^11^Hatecrest Screamer^3928:1:1,3961:1:1,7973:2:2,9247:5:5,17058:4:4,213544:2:2^
 5337^3^0^42^43^1444^0.2668^0.5407^3^Hatecrest Siren^7973:2:2,9247:1:1,17058:1:1^
-5616^2^0^40^41^1446^0.6098^0.2284^2^Wastewander Thief^8483:2:2^
-5618^1^0^42^42^1446^0.6121^0.2359^1^Wastewander Bandit^8483:1:1^
+5615^10^0^43^44^1446^0.6507^0.3720^10^Wastewander Rogue^4306:1:1,4338:3:4,6149:1:1,8483:2:2^
+5616^16^0^40^41^1446^0.6216^0.2767^16^Wastewander Thief^1645:1:1,3927:1:1,3938:1:1,4306:2:2,4338:5:7,8398:1:1,8483:6:6,248710:1:1^
+5617^13^0^42^43^1446^0.6457^0.3736^13^Wastewander Shadow Mage^4306:2:3,4338:3:5,4422:1:1,8397:2:2,8483:7:7,213543:1:1,213547:1:1^
+5618^10^0^41^42^1446^0.6145^0.2582^10^Wastewander Bandit^1645:1:1,4306:1:1,8483:5:5,213547:1:1^
+5623^6^0^44^45^1446^0.6320^0.3677^6^Wastewander Assassin^4306:1:2,4338:3:4,8400:1:1,8483:2:2^
 5647^1^0^43^43^1446^0.3887^0.2049^1^Sandfury Firecaller^10315:1:1^
 6549^1^0^40^40^1445^0.4597^0.5647^1^Demon of the Orb^^
 6846^0^1^10^10^0^0.0000^0.0000^0^Defias Dockmaster^^7675:1:1
+7847^1^0^46^46^1446^0.6457^0.3604^1^Caliph Scorpidsting^8723:1:1^
+8996^12^0^42^43^1446^0.6451^0.3715^12^Voidwalker Minion^^
 10928^1^0^42^43^1434^0.3262^0.7656^1^Succubus Minion^^
 11559^3^0^39^40^1443^0.5837^0.8903^1^Outcast Necromancer^4306:1:1,260347:1:1^
 11561^12^0^37^40^2652^0.3232^0.2582^12^Undead Ravager^1708:1:1,4306:3:4,4607:1:1^
@@ -401,8 +406,10 @@ GoldScout-export 6^vmahntihd1qm^39
 @i^3869^Plans: Shadow Crescent Axe
 @i^3910^Snuff
 @i^3918^Singing Crystal Shard
+@i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3937^Crochet Boots
+@i^3938^Crochet Bracers
 @i^3961^Thick Leather Belt
 @i^3963^Thick Leather Bracers
 @i^3986^Protective Pavise
@@ -424,6 +431,7 @@ GoldScout-export 6^vmahntihd1qm^39
 @i^4361^Copper Tube
 @i^4402^Small Flame Sac
 @i^4421^Scroll of Protection III
+@i^4422^Scroll of Stamina III
 @i^4424^Scroll of Spirit III
 @i^4461^Raptor Hide
 @i^4496^Small Brown Pouch
@@ -518,10 +526,14 @@ GoldScout-export 6^vmahntihd1qm^39
 @i^8153^Wildvine
 @i^8181^Hunting Rifle
 @i^8385^Pattern: Turtle Scale Gloves
+@i^8397^Pattern: Tough Scorpid Bracers
+@i^8398^Pattern: Tough Scorpid Gloves
+@i^8400^Pattern: Tough Scorpid Shoulders
 @i^8483^Wastewander Water Pouch
 @i^8548^Divino-matic Rod
 @i^8623^OOX-17 TN Distress Beacon
 @i^8707^Gahz'rilla's Electrified Scale
+@i^8723^Caliph Scorpidsting's Head
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
@@ -610,6 +622,7 @@ GoldScout-export 6^vmahntihd1qm^39
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248703^Waylaid Crate: Apprentice Ingots
 @i^248708^Waylaid Crate: Expert Fabrics
+@i^248710^Waylaid Crate: Expert Parts
 @i^251406^Plans: Prefect's Gloves
 @i^254548^Longshore Murloc Gill
 @i^255007^Golem Isospring
@@ -861,8 +874,10 @@ GoldScout-export 6^vmahntihd1qm^39
 @q^3869^2:9:0
 @q^3910^1:12:0
 @q^3918^1:12:0
+@q^3927^1:0:0
 @q^3928^1:0:0
 @q^3937^0:4:0
+@q^3938^0:4:0
 @q^3961^0:4:0
 @q^3963^0:4:0
 @q^3986^0:4:0
@@ -884,6 +899,7 @@ GoldScout-export 6^vmahntihd1qm^39
 @q^4361^1:7:1
 @q^4402^1:7:1
 @q^4421^1:0:0
+@q^4422^1:0:0
 @q^4424^1:0:0
 @q^4461^1:7:1
 @q^4496^1:1:0
@@ -978,10 +994,14 @@ GoldScout-export 6^vmahntihd1qm^39
 @q^8153^1:7:1
 @q^8181^1:2:0
 @q^8385^1:9:0
+@q^8397^2:9:0
+@q^8398^2:9:0
+@q^8400^2:9:0
 @q^8483^1:12:0
 @q^8548^1:0:0
 @q^8623^2:12:0
 @q^8707^1:12:0
+@q^8723^1:12:0
 @q^8746^0:4:0
 @q^8747^0:4:0
 @q^8748^0:4:0
@@ -1070,6 +1090,7 @@ GoldScout-export 6^vmahntihd1qm^39
 @q^248695^1:0:1
 @q^248703^2:0:1
 @q^248708^2:0:1
+@q^248710^2:0:1
 @q^251406^3:9:0
 @q^254548^1:12:0
 @q^255007^1:7:1
@@ -1655,10 +1676,15 @@ GoldScout-export 6^vmahntihd1qm^39
 @a^5332^205:6,225:1
 @a^5335^205:11
 @a^5337^205:3
-@a^5616^92:2
-@a^5618^92:1
+@a^5615^152:3,153:7
+@a^5616^92:7,112:1,132:8
+@a^5617^151:1,152:4,153:8
+@a^5618^92:7,132:3
+@a^5623^151:2,153:4
 @a^5647^87:1
 @a^6549^229:1
+@a^7847^152:1
+@a^8996^151:1,152:4,153:7
 @a^10928^306:1
 @a^11559^351:1
 @a^11561^84:1,86:5,87:1,105:2,106:1,107:1,126:1
