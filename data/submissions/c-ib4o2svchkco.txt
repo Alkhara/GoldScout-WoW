@@ -1,4 +1,4 @@
-GoldScout-export 9^ib4o2svchkco^16
+GoldScout-export 9^ib4o2svchkco^17
 92^7^0^39^40^1418^0.1390^0.3516^7^Rock Elemental^4552:1:1,4553:2:2,4784:4:4,7848:5:5,7912:1:1,8150:3:3^
 1488^1^0^44^44^1434^0.3959^0.5953^1^Zanzil Zombie^4016:1:1,4338:1:2^
 1489^2^0^43^44^1434^0.3898^0.5917^2^Zanzil Hunter^4419:1:1,6530:1:1^
@@ -47,6 +47,10 @@ GoldScout-export 9^ib4o2svchkco^16
 4006^1^0^19^19^1442^0.6883^0.3919^1^Deepmoss Webspinner^3931:1:1,15311:1:1^
 4070^3^0^20^21^1442^0.6401^0.3978^3^Venture Co. Builder^2589:1:2^
 4202^1^0^27^27^1442^0.6273^0.4030^1^Gerenzo Wrenchwhistle^5736:1:1^
+4343^1^0^38^38^1445^0.3537^0.3413^1^Drywallow Snapper^770:1:1^
+4344^1^0^39^39^1445^0.4607^0.5994^1^Mottled Drywallow Crocolisk^770:1:1,3667:1:1^
+4355^1^0^37^37^1445^0.4496^0.5945^1^Bloodfen Scytheclaw^4461:1:1^
+4391^1^0^39^39^1445^0.4550^0.5978^1^Swamp Ooze^^
 4505^6^0^43^44^1434^0.3138^0.8867^6^Bloodsail Deckhand^2740:1:1,3910:1:1,4306:1:2,9260:1:1^
 4506^6^0^43^44^1434^0.3010^0.8867^6^Bloodsail Swabby^2751:1:1,3910:1:1,3941:1:1,4338:3:5^
 4654^1^0^37^38^1443^0.3042^0.6264^1^Maraudine Scout^4306:1:3^
@@ -299,6 +303,7 @@ GoldScout-export 9^ib4o2svchkco^16
 269254^1^0^45^45^1427^0.5065^0.7041^1^Famished Blackworg^12208:1:1^
 276020^1^0^13^13^1420^0.8200^0.4337^1^Riptear^2589:1:2,286326:1:1^
 @i^537^Dull Frenzy Scale
+@i^770^Pointy Crocolisk Tooth
 @i^814^Flask of Oil
 @i^858^Lesser Healing Potion
 @i^866^Monk's Staff of Strength
@@ -358,6 +363,7 @@ GoldScout-export 9^ib4o2svchkco^16
 @i^3377^Canvas Bracers
 @i^3385^Lesser Mana Potion
 @i^3403^Ivory Boar Tusk
+@i^3667^Tender Crocolisk Meat
 @i^3669^Gelatinous Goo
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
@@ -414,6 +420,7 @@ GoldScout-export 9^ib4o2svchkco^16
 @i^4410^Schematic: Shadow Goggles
 @i^4419^Scroll of Intellect III
 @i^4424^Scroll of Spirit III
+@i^4461^Raptor Hide
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
 @i^4554^Shiny Polished Stone
@@ -685,6 +692,7 @@ GoldScout-export 9^ib4o2svchkco^16
 @i^287008^Ogre Magi's Mantle
 @i^287014^Krol'dok Warplate Pauldrons
 @q^537^0:15:0
+@q^770^0:15:0
 @q^814^1:7:1
 @q^858^1:0:0
 @q^866^2:2:0
@@ -744,6 +752,7 @@ GoldScout-export 9^ib4o2svchkco^16
 @q^3377^0:4:0
 @q^3385^1:0:0
 @q^3403^0:15:0
+@q^3667^1:7:1
 @q^3669^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
@@ -800,6 +809,7 @@ GoldScout-export 9^ib4o2svchkco^16
 @q^4410^2:9:0
 @q^4419^1:0:0
 @q^4424^1:0:0
+@q^4461^1:7:1
 @q^4552^0:15:0
 @q^4553^0:15:0
 @q^4554^0:15:0
@@ -1083,6 +1093,7 @@ GoldScout-export 9^ib4o2svchkco^16
 @m^1442^Stonetalon Mountains
 @m^1443^Desolace
 @m^1444^Feralas
+@m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -2412,6 +2423,10 @@ GoldScout-export 9^ib4o2svchkco^16
 @a^4006^153:1
 @a^4070^152:1,172:2
 @a^4202^172:1
+@a^4343^127:1
+@a^4344^229:1
+@a^4355^228:1
+@a^4391^229:1
 @a^4505^345:3,346:3
 @a^4506^345:4,346:2
 @a^4654^246:1
@@ -2521,6 +2536,9 @@ GoldScout-export 9^ib4o2svchkco^16
 @t^2735^21:920
 @t^2831^1:191
 @t^2907^1:88
+@t^4344^1:55
+@t^4355^1:772
+@t^4391^1:394
 @t^5420^1:55
 @t^5422^5:486
 @t^5423^27:1950
