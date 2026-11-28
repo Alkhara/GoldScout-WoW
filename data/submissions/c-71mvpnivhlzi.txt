@@ -1,4 +1,4 @@
-GoldScout-export 9^71mvpnivhlzi^23
+GoldScout-export 9^71mvpnivhlzi^24
 115^1^0^18^18^1436^0.6248^0.6183^1^Segador de la cosecha^1274:1:1^
 565^1^0^20^20^1431^0.1371^0.6949^1^Lobo feroz rabioso^^
 573^1^0^20^20^1436^0.6248^0.6183^1^Revientaenemigos 4000^732:1:1,933:1:1,1274:1:1^
@@ -68,6 +68,9 @@ GoldScout-export 9^71mvpnivhlzi^23
 2572^7^8^35^36^1417^0.8043^0.3688^7^Kóbold Mostacho Seco^4306:4:7,4435:1:1,4539:1:1^3771:1:1,5429:1:1,16883:1:1
 2573^4^5^37^38^1417^0.8429^0.3125^4^Perito Mostacho Seco^1710:1:1,3810:1:1,4306:4:9,4435:2:2^
 2574^10^14^36^37^1417^0.8494^0.3197^10^Cavador Mostacho Seco^4306:1:2,4435:5:5,4479:1:1,4539:1:1^1710:2:2,3771:1:1,5429:1:1,16883:1:1
+2580^1^0^37^37^1417^0.2470^0.6907^1^Águila ratonera Mesa^5116:1:1^
+2595^8^2^38^39^1417^0.2264^0.8595^8^Asaltante Espinadaga^7072:8:8,8747:1:1,17057:2:2,17058:3:3^10457:1:1
+2596^2^2^39^40^1417^0.2102^0.8740^2^Hechicera Espinadaga^7072:1:1,17057:1:1,248694:1:1^1710:1:1,16883:2:2
 2618^1^0^34^34^1417^0.6028^0.5828^1^Peón Sentencia^4306:1:1^
 2619^1^2^34^35^1417^0.5875^0.5965^1^Bruto Sentencia^^3771:1:1
 2636^1^0^39^39^1417^0.3324^0.8114^1^Marinero de cubierta Aguasnegras^^
@@ -202,10 +205,13 @@ GoldScout-export 9^71mvpnivhlzi^23
 @i^6362^Bacalao Piedrescama crudo
 @i^6986^Loto carmesí
 @i^7070^Elemental de agua
+@i^7072^Escama Naga
 @i^8146^Garra maligna
+@i^8747^Yelmo de cuero endurecido
 @i^9851^Calzones de implorador de magia
 @i^9873^Escudo de renegado del águila
 @i^10285^Seda de las Sombras
+@i^10457^Caparazón de caracol marino vacío
 @i^11386^Ojo de basilisco fangoso
 @i^11406^Cadáver de oso en descomposición
 @i^11407^Pelambre de oso rasgado
@@ -218,6 +224,8 @@ GoldScout-export 9^71mvpnivhlzi^23
 @i^15243^Puñal hindú mortal de agilidad
 @i^16883^Caja de trastos desgastada
 @i^17056^Pluma ligera
+@i^17057^Escamas de pez lustrosas
+@i^17058^Aceite de pescado
 @i^17124^Emblema de la Hermandad
 @i^19938^Pierna de escórpido pesado
 @i^213421^Nota chamuscada
@@ -332,10 +340,13 @@ GoldScout-export 9^71mvpnivhlzi^23
 @q^6362^1:7:1
 @q^6986^0:15:0
 @q^7070^1:7:1
+@q^7072^1:7:1
 @q^8146^1:7:1
+@q^8747^0:4:0
 @q^9851^2:4:0
 @q^9873^2:4:0
 @q^10285^1:7:1
+@q^10457^0:15:0
 @q^11386^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
@@ -348,6 +359,8 @@ GoldScout-export 9^71mvpnivhlzi^23
 @q^15243^2:2:0
 @q^16883^1:15:0
 @q^17056^1:15:1
+@q^17057^1:15:0
+@q^17058^1:15:0
 @q^17124^1:12:0
 @q^19938^0:15:0
 @q^213421^1:15:0
@@ -1223,6 +1236,9 @@ GoldScout-export 9^71mvpnivhlzi^23
 @a^2572^135:2,155:1,156:4
 @a^2573^117:1,136:3
 @a^2574^136:6,137:4
+@a^2580^264:1
+@a^2595^324:2,344:6
+@a^2596^324:1,344:1
 @a^2618^232:1
 @a^2619^231:1
 @a^2636^326:1
