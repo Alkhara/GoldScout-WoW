@@ -1,4 +1,4 @@
-GoldScout-export 9^i69ila28ldyq^35
+GoldScout-export 9^i69ila28ldyq^36
 232^1^0^23^23^1424^0.3356^0.3487^1^Farmer Ray^4538:1:1^
 1913^1^0^17^17^1421^0.6347^0.6406^1^Dalaran Warder^^
 2244^16^0^21^22^1424^0.7872^0.4326^16^Syndicate Shadow Mage^1205:2:2,1801:1:1,2592:2:3,2765:1:1,5620:5:5^
@@ -212,6 +212,11 @@ GoldScout-export 9^i69ila28ldyq^35
 260803^1^0^0^0^0^0.0000^0.0000^0^^1074:1:1^
 260804^1^0^0^0^0^0.0000^0.0000^0^^9797:1:1^
 260809^5^0^26^26^1437^0.4960^0.5695^4^Highland Tortoise^1827:1:1,3712:3:3,4555:3:3,8365:2:2^
+264079^4^0^27^28^1412^0.3409^0.1077^4^Gloomrise Hatchling^3167:4:4^
+264081^6^0^28^28^1412^0.3275^0.1063^6^Gloomrise Spinner^878:3:3,1081:1:1,1475:1:1,3931:2:2,273181:3:3^
+264082^1^0^30^30^1412^0.3302^0.0829^1^Broodmother Valraxx^273658:1:1^
+264083^2^0^28^29^1412^0.3303^0.1159^2^Gloomrise Soldier^1081:1:1,3174:2:2^
+264096^1^0^28^29^1412^0.3360^0.1153^1^Gnawed Corpse^273001:1:1^
 267307^1^0^20^20^1413^0.5760^0.2743^1^Chol'aruk^276070:1:1^
 267308^4^0^18^19^1413^0.5813^0.2569^4^Razormane Flesheater^2589:1:1^
 267314^4^0^18^19^1413^0.5806^0.2538^4^Razormane Berserker^1743:1:1^
@@ -231,10 +236,12 @@ GoldScout-export 9^i69ila28ldyq^35
 @i^818^Tigerseye
 @i^856^Blue Leather Bag
 @i^858^Lesser Healing Potion
+@i^878^Fist-sized Spinneret
 @i^929^Healing Potion
 @i^932^Fel Steed Saddlebags
 @i^954^Scroll of Strength
 @i^1074^Hard Spider Leg Tip
+@i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
 @i^1205^Melon Juice
@@ -258,6 +265,7 @@ GoldScout-export 9^i69ila28ldyq^35
 @i^1430^Patchwork Gloves
 @i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
+@i^1475^Small Venom Sac
 @i^1485^Pitchfork
 @i^1497^Calico Cloak
 @i^1499^Calico Pants
@@ -313,6 +321,8 @@ GoldScout-export 9^i69ila28ldyq^35
 @i^2940^Bloody Bear Paw
 @i^2989^Burnished Tunic
 @i^3013^Scroll of Protection
+@i^3167^Thick Spider Hair
+@i^3174^Spider Ichor
 @i^3176^Small Claw
 @i^3180^Flecked Raptor Scale
 @i^3190^Beatstick
@@ -347,6 +357,7 @@ GoldScout-export 9^i69ila28ldyq^35
 @i^3740^Decapitating Sword of Spirit
 @i^3770^Mutton Chop
 @i^3857^Coal
+@i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
 @i^4414^Schematic: Portable Bronze Mortar
 @i^4537^Tel'Abim Banana
@@ -532,7 +543,10 @@ GoldScout-export 9^i69ila28ldyq^35
 @i^269715^Savannah Lion Hide
 @i^270866^Titan Relic
 @i^271100^Thicket Raptor Meat
+@i^273001^Gloomrise Toxin Sample
 @i^273029^Golemsight Long Gun
+@i^273181^Crystalline Silk
+@i^273658^Bloody Parchment
 @i^273815^Airy Windseeker's Shirt
 @i^276070^Chol'aruk's Head
 @i^277661^Dull Storm Orb
@@ -548,10 +562,12 @@ GoldScout-export 9^i69ila28ldyq^35
 @q^818^2:7:1
 @q^856^1:1:0
 @q^858^1:0:0
+@q^878^0:7:0
 @q^929^1:0:0
 @q^932^2:1:0
 @q^954^1:0:0
 @q^1074^0:15:0
+@q^1081^1:7:1
 @q^1179^1:0:0
 @q^1181^1:0:0
 @q^1205^1:0:0
@@ -575,6 +591,7 @@ GoldScout-export 9^i69ila28ldyq^35
 @q^1430^0:4:0
 @q^1431^0:4:0
 @q^1433^0:4:0
+@q^1475^1:7:1
 @q^1485^0:2:0
 @q^1497^0:4:0
 @q^1499^0:4:0
@@ -630,6 +647,8 @@ GoldScout-export 9^i69ila28ldyq^35
 @q^2940^0:15:0
 @q^2989^2:4:0
 @q^3013^1:0:0
+@q^3167^0:15:0
+@q^3174^1:7:1
 @q^3176^0:15:0
 @q^3180^0:15:0
 @q^3190^1:2:0
@@ -664,6 +683,7 @@ GoldScout-export 9^i69ila28ldyq^35
 @q^3740^2:2:0
 @q^3770^1:0:0
 @q^3857^1:7:1
+@q^3931^0:15:0
 @q^4306^1:7:1
 @q^4414^2:9:0
 @q^4537^1:0:0
@@ -849,7 +869,10 @@ GoldScout-export 9^i69ila28ldyq^35
 @q^269715^1:12:0
 @q^270866^1:12:0
 @q^271100^1:12:0
+@q^273001^1:12:0
 @q^273029^3:2:0
+@q^273181^1:12:0
+@q^273658^1:15:0
 @q^273815^1:4:0
 @q^276070^1:12:0
 @q^277661^1:12:0
@@ -857,6 +880,7 @@ GoldScout-export 9^i69ila28ldyq^35
 @q^284400^3:4:0
 @q^284844^1:12:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1421^Silverpine Forest
@@ -1767,6 +1791,11 @@ GoldScout-export 9^i69ila28ldyq^35
 @a^256966^248:1
 @a^256996^248:1
 @a^260809^229:3,230:1
+@a^264079^26:2,46:2
+@a^264081^26:2,46:4
+@a^264082^26:1
+@a^264083^46:2
+@a^264096^46:1
 @a^267307^111:1
 @a^267308^111:4
 @a^267314^111:4
@@ -1854,6 +1883,11 @@ GoldScout-export 9^i69ila28ldyq^35
 @t^12856^5:355
 @t^12922^2:7
 @t^14280^1:92
+@t^264079^4:114
+@t^264081^5:566
+@t^264082^1:95
+@t^264083^2:295
+@t^264096^1:1
 @t^268622^2:14
 @t^268623^1:84
 @f^1456^0^3^92^6289:2:2,6308:1:1^227:3

@@ -1,6 +1,8 @@
-GoldScout-export 9^mnch1dr5aban^8
-3255^1^0^15^15^1413^0.5376^0.3633^1^Hurleur solécaille^5123:1:1^
-3274^1^0^14^14^1413^0.4886^0.4176^1^Coursier kolkar^^
+GoldScout-export 9^mnch1dr5aban^9
+772^2^0^37^38^1434^0.3869^0.3784^2^Tigresse de Strangleronce^1688:1:1,12202:1:1^
+3255^1^0^13^15^1413^0.5376^0.3633^1^Hurleur solécaille^5123:1:1^
+3272^1^0^13^13^1413^0.4716^0.4057^1^Querelleur kolkar^2455:1:1,211787:1:1^
+3274^1^0^14^15^1413^0.4886^0.4176^1^Coursier kolkar^^
 3275^1^0^16^16^1413^0.4886^0.4174^1^Maraudeur kolkar^15309:1:1^
 3461^1^0^15^16^1413^0.5504^0.4232^1^Gueule d'acier des oasis^4555:1:1,5523:1:1^
 3560^8^0^34^35^1443^0.3118^0.2050^8^Gardien Guérisseur^^
@@ -52,10 +54,13 @@ GoldScout-export 9^mnch1dr5aban^8
 12347^5^0^30^32^1443^0.3230^0.3192^5^Clampant des récifs enragé^2674:1:1,2675:3:3,3010:1:1,15874:2:2,17057:2:2^
 12369^1^0^38^38^1443^0.2820^0.0673^1^Seigneur Kragaru^3814:1:1^
 255561^1^0^39^40^1443^0.3588^0.8555^1^Gardien gelkis^1708:1:1^
+@i^858^Potion de soins inférieure
 @i^1464^Serre de busard
+@i^1688^Longue queue soyeuse
 @i^1708^Nectar sucré
 @i^1710^Potion de soins supérieure
 @i^2290^Parchemin d'Intelligence II
+@i^2455^Potion de mana mineure
 @i^2565^Bâtonnet de feu ardent
 @i^2592^Etoffe de laine
 @i^2608^Ambre gris de battrodon
@@ -94,6 +99,7 @@ GoldScout-export 9^mnch1dr5aban^8
 @i^7912^Pierre solide
 @i^12019^Talisman céruléen de protection contre les arcanes
 @i^12037^Viande mystère
+@i^12202^Viande de tigre
 @i^13542^Boîte démoniaque
 @i^14204^Robe crin-de-chardon d'esprit
 @i^14212^Epaulières vitales de l'aigle
@@ -106,14 +112,18 @@ GoldScout-export 9^mnch1dr5aban^8
 @i^15881^Clé d'or de Rackmore
 @i^17057^Ecailles de poisson brillantes
 @i^17058^Huile de poisson
+@i^211787^Parchemin : LOWER PING WHOMEVER
 @i^248687^Caisse détournée : minerai de compagnon
 @i^248688^Caisse détournée : textiles de compagnon
 @i^248693^Caisse détournée : textiles d'expert
 @i^254432^Totem centaure sculpté
+@q^858^1:0:0
 @q^1464^0:15:0
+@q^1688^0:15:0
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^2290^1:0:0
+@q^2455^1:0:0
 @q^2565^3:4:0
 @q^2592^1:7:1
 @q^2608^0:15:0
@@ -152,6 +162,7 @@ GoldScout-export 9^mnch1dr5aban^8
 @q^7912^1:7:1
 @q^12019^2:4:0
 @q^12037^1:7:1
+@q^12202^1:7:1
 @q^13542^1:12:0
 @q^14204^2:4:0
 @q^14212^2:4:0
@@ -164,12 +175,14 @@ GoldScout-export 9^mnch1dr5aban^8
 @q^15881^1:12:0
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^211787^1:0:0
 @q^248687^1:0:1
 @q^248688^1:0:1
 @q^248693^1:0:1
 @q^254432^2:15:0
 @m^1413^Les Tarides
 @m^1414^Kalimdor
+@m^1434^Vallée de Strangleronce
 @m^1442^Les Serres-Rocheuses
 @m^1443^Désolace
 @m^1454^Orgrimmar
@@ -847,7 +860,9 @@ GoldScout-export 9^mnch1dr5aban^8
 @c^285280^
 @c^285281^
 @c^286152^
+@a^772^127:1,167:1
 @a^3255^150:1
+@a^3272^169:1
 @a^3274^169:1
 @a^3275^169:1
 @a^3461^171:1
@@ -900,6 +915,7 @@ GoldScout-export 9^mnch1dr5aban^8
 @a^12347^106:2,126:2,146:1
 @a^12369^25:1
 @a^255561^347:1
+@t^772^1:72
 @t^3274^1:1
 @t^3275^1:2
 @t^3461^1:217
@@ -928,7 +944,7 @@ GoldScout-export 9^mnch1dr5aban^8
 @t^11563^2:99
 @t^11937^2:232
 @t^12347^5:551
-@f^1413^0^26^51^6289:12:12,6522:14:14^149:6,169:7,171:13
+@f^1413^0^162^51^858:1:1,6289:63:63,6291:16:16,6308:29:29,6522:53:53^149:6,169:14,171:142
 @f^1454^0^10^1^6289:6:6,6291:1:1,6308:3:3^133:1,134:9
 @f^1456^0^40^11^6289:27:27,6291:10:10,6308:3:3^228:1,247:39
 @l^0^frFR

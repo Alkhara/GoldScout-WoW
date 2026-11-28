@@ -1,4 +1,4 @@
-GoldScout-export 9^ebchvsaq7zf0^34
+GoldScout-export 9^ebchvsaq7zf0^35
 589^1^0^14^14^1436^0.4392^0.6823^1^Defias Pillager^1179:1:1^
 590^1^0^14^14^1436^0.4390^0.6823^1^Defias Looter^^
 669^15^0^41^42^1434^0.4548^0.4252^15^Skullsplitter Hunter^1520:3:3,2748:1:1,3916:6:6,4306:2:3,4338:3:5,4422:1:1,7533:1:1,8153:2:2,213543:1:1^
@@ -75,6 +75,8 @@ GoldScout-export 9^ebchvsaq7zf0^34
 2927^5^0^42^43^1425^0.3105^0.5238^5^Vicious Owlbeast^4424:1:1,5117:1:1,5636:1:1,11417:1:1,12207:3:3^
 2928^21^0^44^45^1425^0.4463^0.5758^21^Primitive Owlbeast^5636:2:2,11417:1:1,12207:8:8,221359:1:1^
 2929^15^0^46^47^1425^0.5911^0.5137^15^Savage Owlbeast^1645:1:1,4599:1:1,8146:1:1,12207:3:3,213545:1:1^
+2955^9^0^1^2^1412^0.4725^0.7829^9^Plainstrider^1372:1:1,1376:1:1,2654:1:1,4739:7:7,4740:7:7,4757:5:5,7096:4:4,7097:1:1^
+2961^11^0^3^3^1412^0.4709^0.8780^11^Mountain Cougar^1376:1:1,2652:1:1,4742:10:10,4865:7:7,7073:4:4,7074:5:5^
 3560^8^0^42^57^2482^0.3140^0.7058^6^Healing Ward^^
 4196^7^0^49^50^1446^0.4775^0.5710^7^Silithid Swarm^^
 4328^2^0^43^44^1445^0.5212^0.7896^2^Firemane Scalebane^^
@@ -707,6 +709,8 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @i^866^Monk's Staff of the Falcon
 @i^1074^Hard Spider Leg Tip
 @i^1179^Ice Cold Milk
+@i^1372^Ragged Cloak
+@i^1376^Frayed Cloak
 @i^1520^Troll Sweat
 @i^1613^Spiritchaser Staff of the Gorilla
 @i^1625^Exquisite Flamberge of the Knight
@@ -718,6 +722,8 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @i^2447^Peacebloom
 @i^2450^Briarthorn
 @i^2592^Wool Cloth
+@i^2652^Flimsy Chain Cloak
+@i^2654^Flimsy Chain Pants
 @i^2735^Green Hills of Stranglethorn - Page 11
 @i^2742^Green Hills of Stranglethorn - Page 18
 @i^2745^Green Hills of Stranglethorn - Page 21
@@ -828,9 +834,14 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @i^4607^Delicious Cave Mold
 @i^4608^Raw Black Truffle
 @i^4625^Firebloom
+@i^4739^Plainstrider Meat
+@i^4740^Plainstrider Feather
+@i^4742^Mountain Cougar Pelt
+@i^4757^Cracked Egg Shells
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
 @i^5120^Long Tail Hair
@@ -853,11 +864,15 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
 @i^7067^Elemental Earth
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7075^Core of Earth
 @i^7076^Essence of Earth
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
 @i^7080^Essence of Water
+@i^7096^Plucked Feather
+@i^7097^Leg Meat
 @i^7528^Cabalist Leggings of the Monkey
 @i^7533^Cabalist Cloak of the Bandit
 @i^7544^Champion's Cape of the Bandit
@@ -1418,6 +1433,8 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @q^866^2:2:0
 @q^1074^0:15:0
 @q^1179^1:0:0
+@q^1372^0:4:0
+@q^1376^0:4:0
 @q^1520^0:15:0
 @q^1613^2:2:0
 @q^1625^2:2:0
@@ -1429,6 +1446,8 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @q^2447^1:7:1
 @q^2450^1:7:1
 @q^2592^1:7:1
+@q^2652^0:4:0
+@q^2654^0:4:0
 @q^2735^1:12:0
 @q^2742^1:12:0
 @q^2745^1:12:0
@@ -1539,9 +1558,14 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @q^4607^1:0:0
 @q^4608^1:0:0
 @q^4625^1:7:1
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4742^1:12:0
+@q^4757^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
 @q^5120^0:15:0
@@ -1564,11 +1588,15 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @q^6530^1:0:0
 @q^6826^0:15:0
 @q^7067^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7075^1:7:1
 @q^7076^2:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
 @q^7080^2:7:1
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7528^2:4:0
 @q^7533^2:4:0
 @q^7544^2:4:0
@@ -2124,6 +2152,7 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @q^287007^3:4:0
 @q^287012^3:4:0
 @q^287013^3:4:0
+@m^1412^Mulgore
 @m^1414^Kalimdor
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
@@ -2934,6 +2963,8 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @a^2927^204:2,206:1,207:2
 @a^2928^168:1,227:3,228:6,229:7,230:2,247:1,249:1
 @a^2929^190:1,191:2,192:4,210:2,211:2,212:1,230:1,232:2
+@a^2955^309:8,329:1
+@a^2961^349:11
 @a^3560^266:1,267:1,284:2,286:1,287:1
 @a^4196^167:3,271:4
 @a^4328^309:1,331:1
@@ -3213,6 +3244,8 @@ GoldScout-export 9^ebchvsaq7zf0^34
 @a^276138^289:2,290:1
 @a^280424^127:1
 @a^280427^107:1
+@t^2955^8:145
+@t^2961^11:426
 @t^11735^17:976
 @t^11736^1:172
 @t^11738^16:757
