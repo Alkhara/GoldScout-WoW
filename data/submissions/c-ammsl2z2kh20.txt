@@ -1,4 +1,4 @@
-GoldScout-export 9^ammsl2z2kh20^18
+GoldScout-export 9^ammsl2z2kh20^19
 1151^1^0^35^36^1434^0.2965^0.2563^1^Saltwater Crocolisk^^
 1492^1^0^47^47^1434^0.3565^0.7152^1^Gorlash^11974:1:1^
 1559^1^0^51^51^1434^0.4065^0.8289^1^King Mukla^4103:1:1^
@@ -88,6 +88,23 @@ GoldScout-export 9^ammsl2z2kh20^18
 252063^4^0^56^57^2482^0.3507^0.7024^4^Deadwood Den Guardian^3990:1:1,10310:1:1,14047:3:7,263439:2:2^
 252096^1^0^56^57^2482^0.3569^0.6887^1^Deadwood Fel-Tender^8952:1:1,14047:1:2,263439:1:1^
 252116^7^0^56^57^2482^0.3648^0.6828^7^Deadwood Totemic^14047:4:10,263439:1:1^
+253201^1^0^0^0^1414^0.0000^0.0000^0^^280009:1:1,280010:1:1^
+261786^1^0^0^0^1414^0.0000^0.0000^0^^20015:1:1^
+261809^1^0^0^0^1414^0.0000^0.0000^0^^272028:1:1,273128:1:3,280025:1:1^
+261811^1^0^0^0^1414^0.0000^0.0000^0^^280012:1:1^
+261812^1^0^0^0^1414^0.0000^0.0000^0^^280018:1:1^
+261813^1^0^0^0^1414^0.0000^0.0000^0^^280015:1:1^
+261974^1^0^0^0^1414^0.0000^0.0000^0^^280028:1:1^
+262081^1^0^0^0^1414^0.0000^0.0000^0^^280032:1:1^
+262117^1^0^0^0^1414^0.0000^0.0000^0^^5133:1:1,13822:1:1^
+262127^1^0^0^0^1414^0.0000^0.0000^0^^280022:1:1^
+262297^1^0^0^0^1414^0.0000^0.0000^0^^280027:1:1^
+262684^4^0^0^0^1414^0.0000^0.0000^0^^276235:4:8^
+262689^1^0^0^0^1414^0.0000^0.0000^0^^4587:1:2^
+262696^2^0^0^0^1414^0.0000^0.0000^0^^20015:1:1,20016:1:1^
+272317^1^0^0^0^1414^0.0000^0.0000^0^^^
+272318^2^0^0^0^1414^0.0000^0.0000^0^^4787:1:1,7078:1:1^
+272561^1^0^0^0^1414^0.0000^0.0000^0^^280027:1:1^
 @i^1074^Hard Spider Leg Tip
 @i^1607^Soulkeeper
 @i^1645^Moonberry Juice
@@ -132,6 +149,7 @@ GoldScout-export 9^ammsl2z2kh20^18
 @i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
 @i^7068^Elemental Fire
+@i^7078^Essence of Fire
 @i^7079^Globe of Water
 @i^7470^Regal Wizard Hat of the Eagle
 @i^7909^Aquamarine
@@ -177,6 +195,7 @@ GoldScout-export 9^ammsl2z2kh20^18
 @i^13819^Balanced War Axe
 @i^13820^Clout Mace
 @i^13821^Bulky Maul
+@i^13822^Spiked Dagger
 @i^13881^Bloated Redgill
 @i^13889^Raw Whitescale Salmon
 @i^13890^Raw Plated Armorfish
@@ -224,7 +243,20 @@ GoldScout-export 9^ammsl2z2kh20^18
 @i^250180^Recipe: Swiftstrike Steak
 @i^254130^Pattern: Ghostweave Boots
 @i^263439^Deadwood Tribal Beads
+@i^272028^Freya's Sigil
+@i^273128^Maker's Spark
 @i^274964^Mote of Unstable Magic
+@i^276235^Seeping Slime Essence
+@i^280009^Titanosaur Scale Pendant
+@i^280010^Gargantuan Wristguards
+@i^280012^Talon of Tor'Rel
+@i^280015^Venomvessel Ring
+@i^280018^Hammer of Thundering Hooves
+@i^280022^Scaleguard Scimitar
+@i^280025^Leggings of Curation
+@i^280027^Crownroar Chestplate
+@i^280028^Heartflame Gauntlets
+@i^280032^Bolt's Charged Eyeball
 @i^282712^Libram of Binding
 @q^1074^0:15:0
 @q^1607^3:2:0
@@ -270,6 +302,7 @@ GoldScout-export 9^ammsl2z2kh20^18
 @q^6361^1:7:1
 @q^6362^1:7:1
 @q^7068^1:7:1
+@q^7078^2:7:1
 @q^7079^1:7:1
 @q^7470^2:4:0
 @q^7909^2:7:1
@@ -315,6 +348,7 @@ GoldScout-export 9^ammsl2z2kh20^18
 @q^13819^0:2:0
 @q^13820^0:2:0
 @q^13821^0:2:0
+@q^13822^0:2:0
 @q^13881^2:15:0
 @q^13889^1:7:1
 @q^13890^1:12:1
@@ -362,9 +396,23 @@ GoldScout-export 9^ammsl2z2kh20^18
 @q^250180^1:9:0
 @q^254130^2:9:0
 @q^263439^1:12:0
+@q^272028^3:12:0
+@q^273128^2:15:1
 @q^274964^1:15:0
+@q^276235^1:12:0
+@q^280009^3:4:0
+@q^280010^3:4:0
+@q^280012^3:2:0
+@q^280015^3:4:0
+@q^280018^3:2:0
+@q^280022^3:2:0
+@q^280025^3:4:0
+@q^280027^3:4:0
+@q^280028^3:4:0
+@q^280032^3:4:0
 @q^282712^2:9:0
 @m^1413^The Barrens
+@m^1414^Kalimdor
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1424^Hillsbrad Foothills
