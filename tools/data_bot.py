@@ -276,6 +276,30 @@ def small_differences(result):
     return all(abs(after - before) <= AUTO_ACCEPT_SHIFT for before, after in map(rate_shift, result.outliers))
 
 
+# An upload with more such rates than that, all on a few of its mobs, goes in without those mobs' lines. On
+# 2026-11-29, 11 uploads of 33 to 801 mobs each waited for review over one to three mobs: a drop that comes only
+# while you're on a quest, filed by the game as a trade good or miscellaneous item, so a player on the quest saw
+# 100% and one who wasn't 0%; or a few lucky drops among the thousands of rates a big export holds. Holding the
+# whole upload threw away hundreds of good mobs. Leaving out those few lines keeps them out of everyone's rates
+# and takes the rest in. Odd rates on more mobs, or on a big share of a small export, still wait for review.
+LEAVE_OUT_MOBS = 3
+LEAVE_OUT_SHARE = 0.05
+
+
+def mobs_to_leave_out(result):
+    """The NPC IDs of the mobs compare() flagged, when leaving them out lets the rest of the upload in: at most
+    LEAVE_OUT_MOBS of them and at most LEAVE_OUT_SHARE of its mobs. Otherwise None, and the upload waits."""
+    npcs = sorted({outlier.npc for outlier in result.outliers})
+    if npcs and len(npcs) <= LEAVE_OUT_MOBS and len(npcs) <= LEAVE_OUT_SHARE * len(result.mobs):
+        return npcs
+    return None
+
+
+def describe_rate(outlier):
+    return "NPC %d, item %d: %d in %d against %.1f%% from everyone else" % (
+        outlier.npc, outlier.item, outlier.drops, outlier.attempts, 100 * outlier.theirs / outlier.other_attempts)
+
+
 def describe_shift(outlier):
     before, after = rate_shift(outlier)
     return "NPC %d, item %d: %d in %d against %.2f%% from everyone else; the rate goes to %.2f%%" % (
@@ -330,7 +354,7 @@ def collect_uploads(uploads_path):
     quests = {item for parsed in files.values() for item, meta in parsed.item_meta.items()
               if meta[1] == submission.QUEST_ITEM_CLASS}
     stored_seq = {path.stem[2:]: parsed.seq for path, parsed in files.items() if path.name.startswith("c-")}
-    stored, held, auto, rejected, dates = [], [], [], 0, {}
+    stored, held, auto, trimmed, rejected, dates = [], [], [], [], 0, {}
     for upload in listing.get("uploads") or []:
         install = str(upload.get("install_id", ""))
         seq = upload.get("seq")
@@ -362,10 +386,14 @@ def collect_uploads(uploads_path):
         own = [parsed.mobs for path, parsed in files.items() if path.stem.endswith("-" + install)]
         submission.compare(result, None, quests, totals=totals, minus=submission.tally(own))
         lucky = bool(result.warnings) and install not in approved
+        left_out = None
         if lucky and not small_differences(result):
-            held.append((install, len(result.mobs), result.warnings))
-            print("hold upload %s (rate warnings)" % install)
-            continue
+            left_out = mobs_to_leave_out(result)
+            if left_out is None:
+                held.append((install, len(result.mobs), result.warnings))
+                print("hold upload %s (rate warnings)" % install)
+                continue
+            result.mobs = [mob for mob in result.mobs if mob.npc not in left_out]   # their @a and @t go too
         if isinstance(upload.get("created_at"), int):
             dates[install] = upload["created_at"]
         if path.exists():
@@ -374,9 +402,13 @@ def collect_uploads(uploads_path):
                 continue
         path.write_text(result.text(), encoding="utf-8", newline="\n")
         stored.append((install, result.seq, len(result.mobs), len(result.warnings)))
-        if lucky:
+        if left_out:
+            trimmed.append((install, len(result.mobs), result.outliers))
+        elif lucky:
             auto.append((install, len(result.mobs), result.outliers))
-        print("store upload %s snapshot %d%s%s" % (install, result.seq, " (small rate differences)" if lucky else "",
+        print("store upload %s snapshot %d%s%s" % (
+            install, result.seq, " (left out NPC %s: rates far from everyone else's)" % ", ".join(map(str, left_out))
+            if left_out else " (small rate differences)" if lucky else "",
                                                  " (left out NPC %s: overfull corpses)"
                                                  % ", ".join(map(str, result.overfull)) if result.overfull else ""))
     record_install_dates(dates)
@@ -394,6 +426,16 @@ def collect_uploads(uploads_path):
                  % (AUTO_ACCEPT_RATES, 100 * AUTO_ACCEPT_SHIFT), ""]
         for install, mobs, outliers in auto:
             body.append("- `%s` (%d mobs): %s." % (install, mobs, "; ".join(map(describe_shift, outliers))))
+    if trimmed:   # also before the held list, for the same reason
+        body += ["", "Accepted without the mobs whose rates differ sharply from other players' (at most %d mobs, "
+                 "and at most %d%% of the upload). To take a whole upload in, add its install ID to "
+                 "`data/approved-installs.txt`; to take one back out, add it to `data/held-installs.txt` and "
+                 "delete its `data/submissions/c-<install ID>.txt`:" % (LEAVE_OUT_MOBS, 100 * LEAVE_OUT_SHARE), ""]
+        for install, mobs, outliers in trimmed:
+            body.append("- `%s` (%d mobs kept): left out NPC %s. %s." % (
+                install, mobs, ", ".join(str(npc) for npc in sorted({o.npc for o in outliers})),
+                "; ".join(map(describe_rate, outliers[:5])) + ("; and %d more" % (len(outliers) - 5)
+                                                              if len(outliers) > 5 else "")))
     if held:
         body += ["", "Held back for review, and left out until accepted. To accept one, add its install ID to "
                  "`data/approved-installs.txt` and run the workflow again:", ""]
@@ -406,6 +448,7 @@ def collect_uploads(uploads_path):
     set_output("uploads", len(stored))
     set_output("held", len(held))
     set_output("accepted_unreviewed", len(auto))
+    set_output("accepted_without_odd_mobs", len(trimmed))
     set_output("rejected", rejected)
 
 

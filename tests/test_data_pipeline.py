@@ -494,6 +494,60 @@ class BotTests(unittest.TestCase):
                                       "created_at": "2026-11-20T00:00:00Z", "updated_at": "2026-11-20T00:00:00Z"})
         self.assertEqual(pull["held"], 1)
 
+    def big_upload(self, mobs, drops=30):
+        # Everyone else: one 2675 in 3,000 Clattering Crawler kills. The upload: 40 Clattering Crawler kills with
+        # that many 2675s, and mobs - 1 other mobs nobody else has recorded.
+        (data_bot.SUBMISSIONS / "9-zzzzzzzzzzzz.txt").write_text(
+            "GoldScout-export 2^zzzzzzzzzzzz^3\n3812^3000^0^19^20^1440^0.1179^0.2989^500^Clattering Crawler^"
+            "2675:1:1^\n", encoding="utf-8")
+        lines = ["GoldScout-export 2^bigexport000^4",
+                 "3812^40^0^19^20^1440^0.1179^0.2989^40^Clattering Crawler^2675:%d:%d^" % (drops, drops)]
+        lines += ["%d^40^0^19^20^1440^0.1179^0.2989^40^Clattering Crawler^2674:3:3^" % (4000 + n)
+                  for n in range(mobs - 1)]
+        Path("uploads.json").write_text(json.dumps({"uploads": [
+            {"install_id": "bigexport000", "seq": 4, "terms": "2026-11-07", "body": "\n".join(lines) + "\n"}]}),
+            encoding="utf-8")
+        Path("pr_body.md").write_text("", encoding="utf-8")
+        data_bot.collect_uploads("uploads.json")
+        return Path("pr_body.md").read_text(encoding="utf-8")
+
+    def test_a_big_upload_goes_in_without_the_mob_that_stands_out(self):
+        # 30 in 40 would move the rate too far to take in, but it's one mob of 20: the other 19 go in.
+        body = self.big_upload(20)
+        stored = submission.parse((data_bot.SUBMISSIONS / "c-bigexport000.txt").read_text(encoding="utf-8"))
+        self.assertEqual(len(stored.mobs), 19)
+        self.assertNotIn(3812, [mob.npc for mob in stored.mobs])
+        self.assertIn("Accepted without the mobs whose rates differ sharply", body)
+        self.assertIn("- `bigexport000` (19 mobs kept): left out NPC 3812. NPC 3812, item 2675: 30 in 40 against "
+                      "0.0% from everyone else.", body)
+        self.assertNotIn("Held back for review", body)
+        self.assertNotIn("Accepted without review", body)
+        import admin_stats
+        pull = admin_stats.data_pull({"number": 1, "html_url": "", "body": body,
+                                      "created_at": "2026-11-20T00:00:00Z", "updated_at": "2026-11-20T00:00:00Z"})
+        self.assertEqual(pull["held"], 0)
+
+    def test_a_small_upload_with_a_mob_that_stands_out_still_waits(self):
+        body = self.big_upload(10)   # one mob of 10 is too big a share to leave out
+        self.assertFalse((data_bot.SUBMISSIONS / "c-bigexport000.txt").exists())
+        self.assertIn("Held back for review", body)
+        with mock.patch.object(data_bot, "approved_installs", return_value={"bigexport000"}):
+            self.big_upload(20)     # approved: everything goes in, the odd mob too
+        stored = submission.parse((data_bot.SUBMISSIONS / "c-bigexport000.txt").read_text(encoding="utf-8"))
+        self.assertEqual(len(stored.mobs), 20)
+
+    def test_odd_rates_on_many_mobs_wait_for_review(self):
+        result = submission.Result()
+        result.mobs = [None] * 1000
+        result.outliers = [submission.Outlier(npc, "i", 1, 30, 40, 1, 3000) for npc in (1, 2, 3, 3)]
+        self.assertEqual(data_bot.mobs_to_leave_out(result), [1, 2, 3])   # two odd rates on one mob: one mob
+        result.outliers.append(submission.Outlier(4, "pi", 1, 30, 40, 1, 3000))
+        self.assertIsNone(data_bot.mobs_to_leave_out(result))              # four mobs
+        result.outliers, result.mobs = result.outliers[:1], [None] * 19
+        self.assertIsNone(data_bot.mobs_to_leave_out(result))              # one of 19 is over 5%
+        result.outliers = []
+        self.assertIsNone(data_bot.mobs_to_leave_out(result))
+
     def test_many_small_differences_wait_for_review(self):
         result = submission.Result()
         result.outliers = [submission.Outlier(3812, "i", item, 2, 40, 0, 3000) for item in (1, 2, 3)]
