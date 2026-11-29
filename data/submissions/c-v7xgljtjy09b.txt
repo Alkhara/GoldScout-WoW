@@ -1,4 +1,4 @@
-GoldScout-export 9^v7xgljtjy09b^66
+GoldScout-export 9^v7xgljtjy09b^67
 3^8^0^24^25^1431^0.2400^0.3515^8^Flesh Eater^884:1:1,887:1:1,2592:1:1,4306:2:2^
 30^2^0^5^6^1429^0.3449^0.5644^2^Forest Spider^1476:1:1,2590:1:1^
 46^16^0^9^10^1429^0.7745^0.7713^16^Murloc Forager^774:3:3,779:5:5,2138:1:1,4665:1:1^
@@ -180,7 +180,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 1689^5^0^9^10^1426^0.8038^0.3985^5^Scarred Crag Boar^769:3:3,771:1:1,2886:2:2^
 1693^2^0^14^14^1432^0.5329^0.5527^2^Loch Crocolisk^3181:1:1,3401:1:1^
 1718^6^0^3^4^1426^0.3497^0.6853^6^Rockjaw Raider^117:1:1,2589:2:2^
-1860^2^0^0^0^1440^0.2529^0.6052^2^Thankath^^
+1860^2^0^0^0^1440^0.2529^0.6052^2^Juk'thyk^^
 1871^12^0^31^31^1431^0.2855^0.3143^12^Eliza's Guard^^
 1922^2^0^8^8^1429^0.7016^0.6775^2^Gray Forest Wolf^2672:1:1,3299:1:1^
 1961^1^0^11^11^1426^0.7939^0.3643^1^Mangeclaw^3169:1:1,3183:1:1,11406:1:1^
@@ -221,8 +221,8 @@ GoldScout-export 9^v7xgljtjy09b^66
 2324^10^0^13^14^1439^0.3971^0.5447^10^Blackwood Windtalker^1179:2:2,1509:1:1,2589:3:4,4537:1:1,248685:1:1^
 2349^1^0^25^25^1424^0.4472^0.6022^1^Giant Moss Creeper^2251:1:1^
 2356^2^0^25^26^1424^0.4005^0.5735^2^Elder Gray Bear^3702:1:1,3730:2:2,11407:1:1^
-2376^10^0^30^31^1424^0.4357^0.6804^10^Torn Fin Oracle^3385:1:1,5524:5:5,5785:1:1,6308:1:1,17057:2:2,17058:3:3^
-2377^11^0^31^32^1424^0.4349^0.6812^11^Torn Fin Tidehunter^1205:1:1,3799:1:1,5524:4:4,5785:1:1,6308:1:3,17057:3:3,17058:7:7^
+2376^21^0^30^31^1424^0.4344^0.6749^21^Torn Fin Oracle^3041:1:1,3385:1:1,3716:5:5,5524:8:8,5785:1:1,6308:1:1,17057:5:5,17058:10:10^
+2377^31^0^31^32^1424^0.4314^0.6782^31^Torn Fin Tidehunter^929:2:2,1205:2:2,1711:1:1,3716:5:5,3780:1:1,3799:1:1,5524:11:11,5785:3:3,6308:3:7,11152:1:1,17057:7:7,17058:11:11,213545:1:1^
 2462^26^0^25^25^1431^0.2312^0.3458^26^Flesh Eating Worm^^
 2575^1^0^32^32^1417^0.4901^0.8816^1^Dark Iron Supplier^^
 2946^1^0^44^44^1424^0.5033^0.6009^1^Puppet of Helcular^^
@@ -397,6 +397,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 @i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
 @i^1707^Stormwind Brie
+@i^1711^Scroll of Stamina II
 @i^1712^Scroll of Spirit II
 @i^1730^Worn Mail Belt
 @i^1731^Worn Mail Boots
@@ -506,6 +507,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 @i^3010^Fine Sand
 @i^3012^Scroll of Agility
 @i^3014^Battleworn Axe
+@i^3041^Mage-Eye Blunderbuss
 @i^3057^Forest Leather Boots
 @i^3110^Tunnel Rat Ear
 @i^3167^Thick Spider Hair
@@ -562,12 +564,14 @@ GoldScout-export 9^v7xgljtjy09b^66
 @i^3674^Decomposed Boot
 @i^3685^Raptor Egg
 @i^3702^Bear Gall Bladder
+@i^3716^Murloc Head
 @i^3722^Familiar Hide
 @i^3723^Familiar Fang
 @i^3724^Familiar Claw
 @i^3725^Familiar Horn
 @i^3730^Big Bear Meat
 @i^3770^Mutton Chop
+@i^3780^Long-barreled Musket
 @i^3781^Broad Claymore
 @i^3792^Interlaced Belt
 @i^3799^Interlaced Vest
@@ -689,6 +693,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 @i^10601^Schematic: Bright-Eye Goggles
 @i^11038^Formula: Enchant 2H Weapon - Lesser Spirit
 @i^11098^Formula: Enchant Cloak - Lesser Shadow Resistance
+@i^11152^Formula: Enchant Gloves - Fishing
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^12202^Tiger Meat
@@ -720,6 +725,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^211854^Scroll: OMIT KESA
 @i^211855^Scroll: STHENIC LUNATE
+@i^213545^Scroll: PEATCHY ATTAX
 @i^247826^Croaky's Head
 @i^248682^Waylaid Crate: Apprentice Herbs
 @i^248683^Waylaid Crate: Apprentice Ore
@@ -832,6 +838,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 @q^1696^0:15:0
 @q^1697^0:15:0
 @q^1707^1:0:0
+@q^1711^1:0:0
 @q^1712^1:0:0
 @q^1730^0:4:0
 @q^1731^0:4:0
@@ -941,6 +948,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 @q^3010^0:15:0
 @q^3012^1:0:0
 @q^3014^1:12:0
+@q^3041^2:2:0
 @q^3057^2:4:0
 @q^3110^1:12:0
 @q^3167^0:15:0
@@ -997,12 +1005,14 @@ GoldScout-export 9^v7xgljtjy09b^66
 @q^3674^0:15:0
 @q^3685^1:7:1
 @q^3702^0:15:0
+@q^3716^1:12:0
 @q^3722^0:15:0
 @q^3723^0:15:0
 @q^3724^0:15:0
 @q^3725^0:15:0
 @q^3730^1:7:1
 @q^3770^1:0:0
+@q^3780^0:2:0
 @q^3781^0:2:0
 @q^3792^0:4:0
 @q^3799^0:4:0
@@ -1124,6 +1134,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 @q^10601^2:9:0
 @q^11038^2:9:0
 @q^11098^2:9:0
+@q^11152^2:9:0
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^12202^1:7:1
@@ -1155,6 +1166,7 @@ GoldScout-export 9^v7xgljtjy09b^66
 @q^211787^1:0:0
 @q^211854^1:0:0
 @q^211855^1:0:0
+@q^213545^1:0:0
 @q^247826^1:12:0
 @q^248682^1:0:1
 @q^248683^1:0:1
@@ -3008,8 +3020,8 @@ GoldScout-export 9^v7xgljtjy09b^66
 @a^2324^207:6,208:1,227:1,228:2
 @a^2349^248:1
 @a^2356^207:1,248:1
-@a^2376^249:1,268:8,288:1
-@a^2377^268:10,269:1
+@a^2376^249:3,268:14,269:2,287:1,288:1
+@a^2377^249:2,267:1,268:24,269:2,287:1,288:1
 @a^2462^124:14,125:4,144:8
 @a^2575^349:1
 @a^2946^250:1
@@ -3112,8 +3124,8 @@ GoldScout-export 9^v7xgljtjy09b^66
 @t^923^10:389
 @t^930^4:333
 @t^1871^3:18
-@t^2376^9:368
-@t^2377^10:436
+@t^2376^14:613
+@t^2377^21:809
 @t^272260^1:527
 @t^272273^1:60
 @t^272284^1:312

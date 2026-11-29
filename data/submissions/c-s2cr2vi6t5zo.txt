@@ -1,11 +1,14 @@
-GoldScout-export 9^s2cr2vi6t5zo^5
+GoldScout-export 9^s2cr2vi6t5zo^6
 5839^1^1^43^43^1427^0.6279^0.5840^1^Geologe der Dunkeleisenzwerge^^
+5840^0^1^46^46^0^0.0000^0.0000^0^Dampfschmied der Dunkeleisenzwerge^^3927:1:1
 5853^1^0^45^47^1427^0.6357^0.5817^1^Ausgehärteter Kriegsgolem^4554:1:1,4638:1:1^
-5854^1^0^49^49^1427^0.4134^0.4152^1^Schwerer Kriegsgolem^4552:1:1,8150:1:1^
-5861^3^4^48^49^1427^0.2666^0.2647^3^Feuerwache des Schattenhammers^^3927:1:1,3928:1:1
-5862^3^2^50^50^1427^0.2854^0.2607^3^Geomantin des Schattenhammers^4338:2:8^
+5854^4^0^47^49^1427^0.3680^0.4385^4^Schwerer Kriegsgolem^4552:1:1,8150:1:1,10511:3:3^
+5858^1^0^49^49^1427^0.3355^0.4078^1^Versengende Lavaspinne^4585:1:1,12205:1:1^
+5860^1^1^48^48^1427^0.2531^0.2753^1^Twilight-Dunkelschamane^^
+5861^3^5^48^49^1427^0.2666^0.2647^3^Twilight-Feuerwache^^3927:1:1,3928:1:1
+5862^6^5^49^50^1427^0.2800^0.2625^6^Geomantin des Schattenhammers^4338:3:12,10129:1:1^
 8337^3^0^44^45^1427^0.6541^0.4682^3^Stahlschieber der Dunkeleisenzwerge^^
-8419^2^1^49^51^1427^0.2823^0.2575^2^Twilight-Götzendiener^4025:1:1,4338:1:2^
+8419^3^2^49^51^1427^0.2892^0.2627^3^Twilight-Götzendiener^3996:1:1,4025:1:1,4338:1:2^3927:1:1
 8637^1^0^44^44^1427^0.6357^0.5817^1^Wachmann der Dunkeleisenzwerge^4306:1:2^
 11685^1^0^40^40^1414^0.3840^0.5800^1^Priester der Maraudine^4338:1:1^
 11686^1^0^40^41^1414^0.3835^0.5816^1^Geisterhafter Räuber^4306:1:1^
@@ -57,6 +60,7 @@ GoldScout-export 9^s2cr2vi6t5zo^5
 @i^3820^Würgetang
 @i^3927^Feiner alter Cheddar
 @i^3928^Überragender Heiltrank
+@i^3996^Laminierte Schuppenhandschuhe
 @i^4002^Doppelverbundkettenarmschienen
 @i^4023^Feiner Spitzdolch
 @i^4025^Ausbalancierter Langbogen
@@ -66,6 +70,7 @@ GoldScout-export 9^s2cr2vi6t5zo^5
 @i^4338^Magiestoff
 @i^4552^Glattes Steinbruchstück
 @i^4554^Glänzender polierter Stein
+@i^4585^Tropfender Spinnenunterkiefer
 @i^4599^Räucherschinkensteak
 @i^4603^Roher Tüpfelgelbschwanz
 @i^4606^Schwammerl
@@ -84,8 +89,11 @@ GoldScout-export 9^s2cr2vi6t5zo^5
 @i^7912^Robuster Stein
 @i^7973^Großmaulmuschel
 @i^8150^Tiefsteinsalz
+@i^10129^Klagegeiststulpen des Gorillas
+@i^10511^Golemöl
 @i^11386^Matschiges Basiliskenauge
 @i^12043^Wüstenhalsschmuck des Tigers
+@i^12205^Weißes Spinnenfleisch
 @i^13422^Steinschuppenaal
 @i^14446^Giftschleiergürtel
 @i^14655^Skorpashibrustplatte
@@ -127,6 +135,7 @@ GoldScout-export 9^s2cr2vi6t5zo^5
 @q^3820^1:7:1
 @q^3927^1:0:0
 @q^3928^1:0:0
+@q^3996^0:4:0
 @q^4002^0:4:0
 @q^4023^0:2:0
 @q^4025^0:2:0
@@ -136,6 +145,7 @@ GoldScout-export 9^s2cr2vi6t5zo^5
 @q^4338^1:7:1
 @q^4552^0:15:0
 @q^4554^0:15:0
+@q^4585^0:15:0
 @q^4599^1:0:0
 @q^4603^1:7:1
 @q^4606^1:0:0
@@ -154,8 +164,11 @@ GoldScout-export 9^s2cr2vi6t5zo^5
 @q^7912^1:7:1
 @q^7973^1:7:0
 @q^8150^1:7:1
+@q^10129^2:4:0
+@q^10511^1:12:0
 @q^11386^0:15:0
 @q^12043^2:4:0
+@q^12205^1:7:1
 @q^13422^1:7:1
 @q^14446^2:4:0
 @q^14655^2:4:0
@@ -812,11 +825,13 @@ GoldScout-export 9^s2cr2vi6t5zo^5
 @c^279978^
 @a^5839^232:1
 @a^5853^232:1
-@a^5854^168:1
+@a^5854^167:1,168:1,186:1,187:1
+@a^5858^166:1
+@a^5860^105:1
 @a^5861^104:1,105:2
-@a^5862^105:2,106:1
+@a^5862^105:5,106:1
 @a^8337^173:2,212:1
-@a^8419^105:2
+@a^8419^105:2,106:1
 @a^8637^232:1
 @a^11685^227:1
 @a^11686^227:1
@@ -828,6 +843,7 @@ GoldScout-export 9^s2cr2vi6t5zo^5
 @a^12240^227:1
 @a^12241^227:1
 @a^13718^227:2
+@t^5854^3:238
 @t^8637^1:1
 @t^11687^1:318
 @f^1434^0^41^225^3820:2:3,4603:2:2,6358:3:3,6359:2:2,6362:4:4,13422:1:3,19807:26:26,21150:1:1^106:2,126:10,145:3,165:7,184:2,204:2,224:5,264:5,265:5

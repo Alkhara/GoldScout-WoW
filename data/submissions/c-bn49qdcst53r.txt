@@ -1,4 +1,4 @@
-GoldScout-export 9^bn49qdcst53r^75
+GoldScout-export 9^bn49qdcst53r^76
 92^39^0^39^40^1418^0.1980^0.4363^39^Rock Elemental^4552:4:4,4553:16:16,4627:3:3,4784:22:22,7067:2:2,7848:4:4,7912:8:12,8150:10:10,248693:1:1^
 587^29^28^33^34^1434^0.3024^0.1898^29^Bloodscalp Warrior^1519:6:6,2592:1:1,2725:1:1,2749:1:1,3771:2:2,3901:3:3,3915:7:7,4306:6:9,5427:1:1,248692:1:1^1710:2:2,5427:5:5,16883:4:4
 588^3^3^34^35^1434^0.2328^0.1215^3^Bloodscalp Scout^1708:1:1,2725:1:1,4306:1:1^
@@ -132,6 +132,14 @@ GoldScout-export 9^bn49qdcst53r^75
 3466^9^0^20^21^1413^0.4799^0.6502^9^Zhevra Courser^5120:3:3,211853:1:1^
 3473^1^0^24^24^1413^0.4925^0.6154^1^Owatanka^5102:1:1,5133:1:1^
 3560^9^0^33^37^1417^0.6602^0.7262^6^Healing Ward^^
+3712^6^1^19^20^1440^0.0909^0.2656^6^Wrathtail Razortail^1770:1:1,5523:3:3,6308:1:1^
+3713^1^0^18^19^1440^0.1357^0.2634^1^Wrathtail Wave Rider^16653:1:1^
+3715^1^0^19^20^1440^0.0953^0.2470^1^Wrathtail Sea Witch^929:1:1^
+3717^2^0^18^19^1440^0.1322^0.2626^2^Wrathtail Sorceress^5523:1:1,6308:1:3^
+3721^1^0^19^19^1440^0.0801^0.2235^1^Mystlash Hydra^5523:1:1^
+3722^1^0^21^21^1440^0.0820^0.1969^1^Mystlash Flayer^5523:1:1^
+3814^1^0^20^21^1440^0.1070^0.2578^1^Spined Crawler^2675:1:1^
+3944^1^0^20^20^1440^0.0777^0.2584^1^Wrathtail Priestess^16648:1:1^
 3975^0^1^0^0^0^0.0000^0.0000^0^^^16883:1:1
 3976^0^1^0^0^0^0.0000^0.0000^0^^^
 4127^1^0^15^16^1413^0.5861^0.3991^1^Hecklefang Hyena^^
@@ -382,6 +390,7 @@ GoldScout-export 9^bn49qdcst53r^75
 @i^1711^Scroll of Stamina II
 @i^1734^Worn Mail Gloves
 @i^1751^Linked Chain Pants
+@i^1770^Canvas Vest
 @i^1778^Brocade Vest
 @i^1810^Tough Leather Armor
 @i^1811^Blunt Claymore
@@ -399,6 +408,7 @@ GoldScout-export 9^bn49qdcst53r^75
 @i^2295^Large Boar Tusk
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2675^Crawler Claw
 @i^2677^Boar Ribs
 @i^2725^Green Hills of Stranglethorn - Page 1
 @i^2728^Green Hills of Stranglethorn - Page 4
@@ -557,6 +567,7 @@ GoldScout-export 9^bn49qdcst53r^75
 @i^5467^Kodo Meat
 @i^5469^Strider Meat
 @i^5470^Thunder Lizard Tail
+@i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5569^Seaweed
 @i^5635^Sharp Claw
@@ -684,6 +695,8 @@ GoldScout-export 9^bn49qdcst53r^75
 @i^15798^Chipped Ogre Teeth
 @i^15878^Rackmore's Silver Key
 @i^15881^Rackmore's Golden Key
+@i^16648^Shredder Operating Manual - Page 4
+@i^16653^Shredder Operating Manual - Page 9
 @i^16882^Battered Junkbox
 @i^16883^Worn Junkbox
 @i^16884^Sturdy Junkbox
@@ -814,6 +827,7 @@ GoldScout-export 9^bn49qdcst53r^75
 @q^1711^1:0:0
 @q^1734^0:4:0
 @q^1751^0:4:0
+@q^1770^0:4:0
 @q^1778^0:4:0
 @q^1810^0:4:0
 @q^1811^0:2:0
@@ -831,6 +845,7 @@ GoldScout-export 9^bn49qdcst53r^75
 @q^2295^0:15:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2675^1:7:1
 @q^2677^1:7:1
 @q^2725^1:12:0
 @q^2728^1:12:0
@@ -989,6 +1004,7 @@ GoldScout-export 9^bn49qdcst53r^75
 @q^5467^1:7:1
 @q^5469^1:7:1
 @q^5470^1:7:1
+@q^5523^1:7:0
 @q^5524^1:7:0
 @q^5569^0:15:0
 @q^5635^1:7:1
@@ -1116,6 +1132,8 @@ GoldScout-export 9^bn49qdcst53r^75
 @q^15798^0:15:0
 @q^15878^1:12:0
 @q^15881^1:12:0
+@q^16648^1:12:0
+@q^16653^1:12:0
 @q^16882^1:15:0
 @q^16883^1:15:0
 @q^16884^1:15:0
@@ -1229,6 +1247,7 @@ GoldScout-export 9^bn49qdcst53r^75
 @m^1434^Stranglethorn Vale
 @m^1437^Wetlands
 @m^1439^Darkshore
+@m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1443^Desolace
 @m^1444^Feralas
@@ -1573,6 +1592,14 @@ GoldScout-export 9^bn49qdcst53r^75
 @a^3466^249:6,269:2,289:1
 @a^3473^249:1
 @a^3560^292:4,293:1,294:1
+@a^3712^81:1,101:3,102:2
+@a^3713^102:1
+@a^3715^81:1
+@a^3717^102:2
+@a^3721^81:1
+@a^3722^61:1
+@a^3814^102:1
+@a^3944^101:1
 @a^4127^151:1
 @a^4128^289:5,309:4
 @a^4129^230:1
@@ -1738,6 +1765,14 @@ GoldScout-export 9^bn49qdcst53r^75
 @t^1557^8:457
 @t^1561^1:411
 @t^1562^1:61
+@t^3712^5:219
+@t^3713^1:13
+@t^3715^1:41
+@t^3717^2:602
+@t^3721^1:446
+@t^3722^1:107
+@t^3814^1:33
+@t^3944^1:81
 @t^4150^3:164
 @t^4694^1:186
 @t^4725^1:693
