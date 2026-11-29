@@ -1,4 +1,4 @@
-GoldScout-export 9^wht4yishqffk^55
+GoldScout-export 9^wht4yishqffk^56
 667^3^0^39^40^1434^0.4374^0.4018^3^Skullsplitter Warrior^4306:1:3^
 669^8^0^41^42^1434^0.4562^0.4187^8^Skullsplitter Hunter^1520:2:2,2732:1:1,3916:3:3,3964:1:1,4306:1:1,4338:4:7,8151:1:1^
 670^1^0^42^42^1434^0.4633^0.4157^1^Skullsplitter Witch Doctor^1520:1:1,4306:1:1^
@@ -172,6 +172,9 @@ GoldScout-export 9^wht4yishqffk^55
 6553^10^0^51^53^1449^0.4874^0.7930^10^Gorishi Reaver^6300:3:3,6302:3:3,11018:4:4,11837:1:1,281018:1:1^
 6555^1^0^53^53^1449^0.4866^0.8474^1^Gorishi Tunneler^6302:1:1^
 6559^2^0^52^54^1449^0.4186^0.4948^2^Glutinous Ooze^11018:1:1^
+7032^4^0^55^57^1428^0.5960^0.3333^4^Greater Obsidian Elemental^4784:4:4,7067:2:2,7075:1:1,7912:1:1,11266:2:2^
+7037^1^0^54^54^1428^0.6598^0.3899^1^Thaurissan Firewalker^^
+7039^22^0^53^55^1428^0.6173^0.3657^22^War Reaver^4552:5:5,4554:4:4,7912:5:8,8150:3:3,10173:1:1,11266:8:8^
 7093^4^0^53^53^1448^0.3692^0.5267^4^Vile Ooze^11515:2:2,20770:1:1^
 7099^1^0^50^51^1448^0.4513^0.7023^1^Ironbeak Hunter^11417:1:1,11418:1:1^
 7100^9^0^52^53^1448^0.5507^0.1777^9^Warpwood Moss Flayer^8845:1:1,10286:3:3,11503:9:9^
@@ -248,6 +251,7 @@ GoldScout-export 9^wht4yishqffk^55
 9164^21^0^54^55^1449^0.3606^0.4958^21^Elder Diemetradon^5128:5:5,5133:9:9,11018:3:3,11114:7:7,11830:8:8^
 9166^6^0^50^52^1449^0.5479^0.6411^6^Pterrordax^5128:3:3,5133:1:1,11831:2:2,280459:1:1^
 9167^13^0^52^54^1449^0.3434^0.4537^13^Frenzied Pterrordax^5128:2:2,5133:5:5,8146:1:1,11018:4:4,11831:6:6,248711:1:1^
+9461^1^0^54^54^1428^0.9363^0.3273^1^Frenzied Black Drake^10575:1:1^
 9462^1^0^55^55^1448^0.6348^0.0810^1^Chieftain Bloodmaw^^
 9464^1^0^51^51^1448^0.4775^0.9417^1^Overlord Ror^15879:1:1,281017:1:1^
 9517^1^0^57^57^1448^0.3889^0.4681^1^Shadow Lord Fel'dan^13207:1:1^
@@ -525,8 +529,10 @@ GoldScout-export 9^wht4yishqffk^55
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
+@i^7067^Elemental Earth
 @i^7068^Elemental Fire
 @i^7070^Elemental Water
+@i^7075^Core of Earth
 @i^7077^Heart of Fire
 @i^7079^Globe of Water
 @i^7431^Twilight Pants of Spirit
@@ -586,12 +592,14 @@ GoldScout-export 9^wht4yishqffk^55
 @i^9878^Sorcerer Hat of Holy Wrath
 @i^9883^Sorcerer Pants of the Physician
 @i^10090^Gothic Plate Helmet of the Beast
+@i^10173^Mystical Bracers of the Channeler
 @i^10206^Overlord's Girdle of the Knight
 @i^10285^Shadow Silk
 @i^10286^Heart of the Wild
 @i^10318^Pattern: Admiral's Hat
 @i^10454^Essence of Eranikus
 @i^10460^Hakkari Blood
+@i^10575^Black Dragonflight Molt
 @i^10800^Darkwater Bracers of Power
 @i^10805^Eater of the Dead
 @i^10806^Vestments of the Atal'ai Prophet
@@ -604,6 +612,7 @@ GoldScout-export 9^wht4yishqffk^55
 @i^11116^A Mangled Journal
 @i^11172^Silvery Claws
 @i^11173^Irontree Heart
+@i^11266^Fractured Elemental Shard
 @i^11318^Atal'ai Haze
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
@@ -928,8 +937,10 @@ GoldScout-export 9^wht4yishqffk^55
 @q^6444^0:15:0
 @q^6530^1:0:0
 @q^6826^0:15:0
+@q^7067^1:7:1
 @q^7068^1:7:1
 @q^7070^1:7:1
+@q^7075^1:7:1
 @q^7077^1:7:1
 @q^7079^1:7:1
 @q^7431^2:4:0
@@ -989,12 +1000,14 @@ GoldScout-export 9^wht4yishqffk^55
 @q^9878^2:4:0
 @q^9883^2:4:0
 @q^10090^2:4:0
+@q^10173^2:4:0
 @q^10206^2:4:0
 @q^10285^1:7:1
 @q^10286^1:7:1
 @q^10318^1:9:0
 @q^10454^2:12:0
 @q^10460^1:13:0
+@q^10575^1:15:0
 @q^10800^3:4:0
 @q^10805^3:2:0
 @q^10806^3:4:0
@@ -1007,6 +1020,7 @@ GoldScout-export 9^wht4yishqffk^55
 @q^11116^2:15:0
 @q^11172^1:12:0
 @q^11173^1:12:0
+@q^11266^1:12:0
 @q^11318^1:12:0
 @q^11386^0:15:0
 @q^11387^0:15:0
@@ -1187,6 +1201,7 @@ GoldScout-export 9^wht4yishqffk^55
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1425^The Hinterlands
+@m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1444^Feralas
@@ -2061,6 +2076,9 @@ GoldScout-export 9^wht4yishqffk^55
 @a^6553^308:1,309:3,310:1,329:3,330:2
 @a^6555^329:1
 @a^6559^188:2
+@a^7032^132:3,150:1
+@a^7037^153:1
+@a^7039^131:1,132:8,133:1,150:2,151:4,153:2,154:1,171:1,173:2
 @a^7093^207:4
 @a^7099^289:1
 @a^7100^70:4,71:4,91:1
@@ -2118,6 +2136,7 @@ GoldScout-export 9^wht4yishqffk^55
 @a^9164^146:3,148:1,166:2,167:1,168:2,186:1,187:1,188:2,205:2,226:1,228:1,247:1,267:3
 @a^9166^51:2,350:2,371:2
 @a^9167^146:1,147:2,148:1,165:1,166:4,168:1,205:1,247:2
+@a^9461^138:1
 @a^9462^32:1
 @a^9464^369:1
 @a^9517^187:1
@@ -2225,6 +2244,9 @@ GoldScout-export 9^wht4yishqffk^55
 @t^6553^9:648
 @t^6555^1:17
 @t^6559^1:2
+@t^7032^3:174
+@t^7037^1:1
+@t^7039^22:886
 @t^7099^1:31
 @t^7100^9:410
 @t^7101^6:246
@@ -2264,6 +2286,7 @@ GoldScout-export 9^wht4yishqffk^55
 @t^9164^21:1931
 @t^9166^3:187
 @t^9167^13:890
+@t^9461^1:160
 @t^9462^1:45
 @t^9684^1:96
 @t^9862^2:61
