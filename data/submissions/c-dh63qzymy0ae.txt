@@ -1,4 +1,4 @@
-GoldScout-export 9^dh63qzymy0ae^12
+GoldScout-export 9^dh63qzymy0ae^13
 674^14^0^40^41^1434^0.4168^0.4321^14^Venture Co. Strip Miner^1630:2:2,2738:1:1,3917:6:6,4306:3:6,4338:1:1,9876:1:1^
 676^1^0^42^42^1434^0.4190^0.4459^1^Venture Co. Surveyor^^
 677^3^0^40^41^1434^0.4151^0.4362^3^Venture Co. Tinkerer^1630:2:2,1708:1:1,3917:1:1^
@@ -65,6 +65,16 @@ GoldScout-export 9^dh63qzymy0ae^12
 10928^3^0^42^43^1434^0.3004^0.8111^3^Succubus Minion^^
 12922^4^0^42^43^1434^0.2420^0.6130^4^Imp Minion^^
 14123^224^0^42^43^1446^0.6771^0.3280^224^Steeljaw Snapper^3712:94:94,4555:129:129,4556:110:110,4603:23:23,7973:80:80,7990:1:1,12012:1:1,248693:1:1,248710:1:1,262889:1:1^
+256795^1^0^42^43^2548^0.2838^0.4266^1^Twilight Fanatic^3936:1:1^
+256797^6^0^42^43^2548^0.2695^0.4405^6^Twilight Corrupter^4306:1:1,4338:1:1,248691:1:1^
+256799^3^0^43^44^2548^0.2642^0.4393^3^Twilight Champion^4338:1:2,6438:1:1^
+256800^4^0^45^45^2548^0.2762^0.4292^4^Twilight Enforcer^4338:3:4,5429:2:2,10201:1:1^
+256881^1^0^46^46^2548^0.2601^0.4437^1^Overlord Kilgar^265837:1:1^
+257900^2^0^0^0^1415^0.0000^0.0000^0^^^
+258042^3^0^0^0^1415^0.0000^0.0000^0^^4602:1:1,7475:1:1,267234:1:1^
+258102^2^0^0^0^1415^0.0000^0.0000^0^^267234:1:1^
+258687^2^0^0^0^1415^0.0000^0.0000^0^^^
+258966^1^0^0^0^1415^0.0000^0.0000^0^^274997:1:1^
 271334^1^0^26^26^1437^0.5689^0.2889^1^Maddened Rotclaw^280331:1:1^
 @i^729^Stringy Vulture Meat
 @i^887^Pound of Flesh
@@ -107,6 +117,7 @@ GoldScout-export 9^dh63qzymy0ae^12
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3932^Smotts' Chest
+@i^3936^Crochet Belt
 @i^3962^Thick Leather Boots
 @i^3964^Thick Cloak
 @i^4016^Zanzil's Mixture
@@ -124,11 +135,13 @@ GoldScout-export 9^dh63qzymy0ae^12
 @i^4580^Sabertooth Fang
 @i^4586^Smooth Raptor Skin
 @i^4599^Cured Ham Steak
+@i^4602^Moon Harvest Pumpkin
 @i^4603^Raw Spotted Yellowtail
 @i^4606^Spongy Morel
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
+@i^5429^A Pretty Rock
 @i^5635^Sharp Claw
 @i^5637^Large Fang
 @i^5794^Salty Scorpid Venom
@@ -139,7 +152,9 @@ GoldScout-export 9^dh63qzymy0ae^12
 @i^6359^Firefin Snapper
 @i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
+@i^6438^Dull Elemental Bracer
 @i^6530^Nightcrawlers
+@i^7475^Regal Cuffs of Intellect
 @i^7973^Big-mouth Clam
 @i^7990^Plans: Heavy Mithril Helm
 @i^8152^Flask of Big Mojo
@@ -149,6 +164,7 @@ GoldScout-export 9^dh63qzymy0ae^12
 @i^9260^Volatile Rum
 @i^9876^Sorcerer Slippers of the Channeler
 @i^9879^Sorcerer Bracelets of Intellect
+@i^10201^Overlord's Greaves of Nature Protection
 @i^11385^Basilisk Scale
 @i^11386^Squishy Basilisk Eye
 @i^11416^Delicate Ribcage
@@ -183,6 +199,9 @@ GoldScout-export 9^dh63qzymy0ae^12
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248710^Waylaid Crate: Expert Parts
 @i^262889^Sealed Expert's Writ
+@i^265837^Kilgar's Head
+@i^267234^Twilight Bangle
+@i^274997^Chain of Binding
 @i^277986^Drum of Crude Oil
 @i^280331^Malignant Rotclaw Flesh
 @q^729^1:7:1
@@ -226,6 +245,7 @@ GoldScout-export 9^dh63qzymy0ae^12
 @q^3927^1:0:0
 @q^3928^1:0:0
 @q^3932^1:12:0
+@q^3936^0:4:0
 @q^3962^0:4:0
 @q^3964^0:4:0
 @q^4016^1:12:0
@@ -243,11 +263,13 @@ GoldScout-export 9^dh63qzymy0ae^12
 @q^4580^0:15:0
 @q^4586^0:15:0
 @q^4599^1:0:0
+@q^4602^1:0:0
 @q^4603^1:7:1
 @q^4606^1:0:0
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
+@q^5429^0:15:0
 @q^5635^1:7:1
 @q^5637^1:7:1
 @q^5794^1:12:0
@@ -258,7 +280,9 @@ GoldScout-export 9^dh63qzymy0ae^12
 @q^6359^1:7:1
 @q^6361^1:7:1
 @q^6362^1:7:1
+@q^6438^0:15:0
 @q^6530^1:0:0
+@q^7475^2:4:0
 @q^7973^1:7:0
 @q^7990^2:9:0
 @q^8152^1:7:1
@@ -268,6 +292,7 @@ GoldScout-export 9^dh63qzymy0ae^12
 @q^9260^1:0:0
 @q^9876^2:4:0
 @q^9879^2:4:0
+@q^10201^2:4:0
 @q^11385^0:15:0
 @q^11386^0:15:0
 @q^11416^0:15:0
@@ -302,13 +327,18 @@ GoldScout-export 9^dh63qzymy0ae^12
 @q^248694^1:0:1
 @q^248710^2:0:1
 @q^262889^3:0:0
+@q^265837^1:12:0
+@q^267234^1:12:0
+@q^274997^3:4:0
 @q^277986^1:12:0
 @q^280331^1:12:0
+@m^1415^Eastern Kingdoms
 @m^1431^Duskwood
 @m^1434^Stranglethorn Vale
 @m^1437^Wetlands
 @m^1441^Thousand Needles
 @m^1446^Tanaris
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -1138,6 +1168,11 @@ GoldScout-export 9^dh63qzymy0ae^12
 @a^10928^325:1,326:2
 @a^12922^204:2,224:1,325:1
 @a^14123^93:7,113:91,133:33,153:88,173:4,174:1
+@a^256795^165:1
+@a^256797^165:4,185:2
+@a^256799^165:3
+@a^256800^165:4
+@a^256881^165:1
 @a^271334^111:1
 @t^1563^8:419
 @t^1564^6:194
