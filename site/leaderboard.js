@@ -88,7 +88,16 @@
     (data.top || []).forEach(function (row) {
       var tr = document.createElement("tr");
       tr.appendChild(cell("#" + row.rank, "num"));
-      tr.appendChild(cell(row.name || TEXT.anonymous, row.name ? "" : "anon"));
+      var who = cell(row.name ? "" : TEXT.anonymous, row.name ? "" : "anon");
+      if (row.name && /^[0-9a-f]{12}$/.test(row.page || "")) {
+        var a = document.createElement("a");   // their loot page (site/player.js)
+        a.href = (LANG === "de" || LANG === "es" || LANG === "fr" ? "/" + LANG : "") + "/player?p=" + row.page;
+        a.textContent = row.name;
+        who.appendChild(a);
+      } else if (row.name) {
+        who.textContent = row.name;
+      }
+      tr.appendChild(who);
       tr.appendChild(cell(number(row.kills), "num"));
       tr.appendChild(cell(number(row.mobs), "num"));
       body.appendChild(tr);

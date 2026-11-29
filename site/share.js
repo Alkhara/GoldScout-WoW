@@ -39,6 +39,7 @@
     rankNone: "Deine Kills zählen, sobald sie in den Gemeinschaftsdaten sind, meist innerhalb eines Tages nach dem " +
       "Teilen.",
     shown: " Öffentlich gezeigt als {name}",
+    page: "Deine Beuteseite ansehen",
     until: ", bis {name} freigegeben ist",
     anonymous: " In der öffentlichen Bestenliste bist du anonym.",
     saved: "Gespeichert.",
@@ -69,6 +70,7 @@
     rankNone: "Tus muertes cuentan cuando están en los datos de la comunidad, normalmente en el día siguiente a " +
       "compartir.",
     shown: " Se te muestra públicamente como {name}",
+    page: "Ver tu página de botín",
     until: ", hasta que se apruebe {name}",
     anonymous: " En la clasificación pública eres anónimo.",
     saved: "Guardado.",
@@ -100,6 +102,7 @@
     rankNone: "Vos victimes comptent une fois dans les données de la communauté, en général dans la journée qui suit " +
       "le partage.",
     shown: " Vous êtes affiché publiquement sous le nom {name}",
+    page: "Voir votre page de butin",
     until: ", jusqu'à l'approbation de {name}",
     anonymous: " Vous êtes anonyme dans le classement public.",
     saved: "Enregistré.",
@@ -127,6 +130,7 @@
     rank: "Your rank: #{rank} of {of}, with {kills} kills counted.",
     rankNone: "Your kills count once they're in the community data, usually within a day of sharing.",
     shown: " Shown publicly as {name}",
+    page: "See your loot page",
     until: " until {name} is approved",
     anonymous: " You're anonymous on the public board.",
     saved: "Saved.",
@@ -244,6 +248,11 @@
     var save = document.getElementById("board-save");
     var note = document.getElementById("board-status");
     var current = null;
+    // A link to the player's loot page (site/player.js), under their rank once they're shown publicly.
+    var pageLink = document.createElement("a");
+    pageLink.hidden = true;
+    pageLink.textContent = TEXT.page;
+    rank.parentNode.insertBefore(pageLink, rank.nextSibling);
 
     function number(n) {
       return Number(n || 0).toLocaleString({ de: "de-DE", es: "es-ES", fr: "fr-FR" }[document.documentElement.lang] || "en-US");
@@ -263,6 +272,11 @@
         text += TEXT.anonymous;
       }
       rank.textContent = text;
+      var lang = document.documentElement.lang;
+      pageLink.hidden = !(info.public && /^[0-9a-f]{12}$/.test(info.page || ""));
+      if (!pageLink.hidden) {
+        pageLink.href = (["de", "es", "fr"].indexOf(lang) >= 0 ? "/" + lang : "") + "/player?p=" + info.page;
+      }
       shown.checked = Boolean(info.public);
       name.value = info.name || "";
       name.disabled = !shown.checked;

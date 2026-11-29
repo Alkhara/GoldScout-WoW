@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **Loot pages:** if you're on the leaderboard by name, the website now has a page for you, linked from your name: every mob you've shared with its kills and what it dropped, and what you've fished up, with a filter. Where and when you played stays off it. In GoldScout Companion the option is now **Show me on the public leaderboard, zone pages and a loot page**, and **Leaderboard...** links to your page.
+
 ## v0.12.60
 
 - **No more high-level dungeon farms at your level:** inside dungeons the game hides a mob's level, so most dungeon mobs have none in GoldScout's data. With **Show dungeon drops** on, the Farm tab listed them at your own level, so a level 31 character saw Stratholme bosses. A mob of unknown level is now listed only with **All levels** on, without a level.

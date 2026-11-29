@@ -1,6 +1,6 @@
 # GoldScout Privacy Policy
 
-*Last updated: November 19, 2026*
+*Last updated: November 29, 2026*
 
 This policy covers the GoldScout addon and the drop data players share with it.
 GoldScout is maintained by GitHub user Alkhara ("we" below).
@@ -134,10 +134,23 @@ A name you choose is public, so don't use your character or account name if you
 want to stay anonymous. Only your copy of the companion, or the browser you
 shared from, can change your entry: it proves which install it speaks for with
 the install's upload token. Turning
-**Show me on the public leaderboard and zone pages** off deletes both names
-right away, from the leaderboard and the zone pages. The companion keeps your
+**Show me on the public leaderboard, zone pages and a loot page** off deletes both names
+right away, from the leaderboard, the zone pages and your loot page. The companion keeps your
 latest rank in its settings file and, if auction prices are on, in the
 GoldScout_Prices addon, so GoldScout can show it.
+
+**Your loot page (with your name on the leaderboard).** While you're shown by
+name, the website also has a page for you, linked from your name: under that
+name, your rank and the loot from your export that's in the community data:
+each mob with its level range, zone, kill and pickpocket counts and what it
+dropped, and what you fished up in each zone. This is the same data that's
+already public in the repository under your install ID; the page shows it under
+your leaderboard name instead. It leaves out where in a zone you looted and how
+long your kills took, and never shows your install ID. The page's address is
+worked out from your install ID, so it stays the same if you turn the setting
+off and on again. Turning the setting off takes
+the page down; copies the website's server keeps for faster loading go within
+10 minutes.
 
 ## Sharing drop data
 

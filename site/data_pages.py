@@ -57,7 +57,7 @@ MISSING = set()                  # texts looked up on a translated page with no 
 # Pages that exist in every language (and the home page, "/"). The home page, companion, share, FAQ and
 # leaderboard pages are written by site/build.py; the rest by build() here.
 LOCAL_PAGES = ("/item/", "/mob/", "/zone/", "/farms", "/fishing", "/data-wanted", "/drop-rates", "/search",
-               "/companion", "/share", "/leaderboard", "/faq", "/support")
+               "/companion", "/share", "/leaderboard", "/player", "/faq", "/support")
 
 
 def T(text):

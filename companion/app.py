@@ -41,6 +41,7 @@ FORM_URL = "https://github.com/Alkhara/GoldScout-WoW/issues/new?template=data-su
 TERMS_URL = "https://github.com/Alkhara/GoldScout-WoW/blob/main/docs/CONTRIBUTOR_TERMS.md"
 PRIVACY_URL = "https://github.com/Alkhara/GoldScout-WoW/blob/main/docs/PRIVACY.md"
 LEADERBOARD_URL = "https://wowgoldscout.com/leaderboard"
+PLAYER_URL = "https://wowgoldscout.com/player?p=%s"   # a named player's loot page (site/player.js)
 MAX_URL = 7500           # longer links get cut off; then the export goes via the clipboard
 POLL_MS = 15000          # how often to look for newer saved data
 RETRY_SECONDS = 300      # wait after a failed upload before trying again
@@ -959,8 +960,8 @@ class App:
 
         def toggled():
             entry.state(["!disabled"] if public.get() else ["disabled"])
-        ttk.Checkbutton(frame, text="Show me on the public leaderboard and zone pages", variable=public,
-                        command=toggled).grid(sticky="w")
+        ttk.Checkbutton(frame, text="Show me on the public leaderboard, zone pages and a loot page",
+                        variable=public, command=toggled).grid(sticky="w")
         row.grid(sticky="w", pady=(8, 0), padx=(22, 0))
         ttk.Label(row, text="Name (optional):").pack(side="left")
         entry.pack(side="left", padx=(6, 0))
@@ -970,9 +971,13 @@ class App:
             ("Leave it empty to be shown as %s, a name GoldScout made up. " % alias if alias else
              "Leave it empty to be shown under a name GoldScout makes up, like Patient Boar. ") +
             "A name of your own shows once it's approved. Your character or account name would tell "
-            "others who you are. Turn this off any time to be anonymous again.")).grid(
+            "others who you are. Your loot page lists the mobs you've shared and what they dropped, but "
+            "not where or when you played. Turn this off any time to be anonymous again.")).grid(
                 sticky="w", pady=(4, 0), padx=(22, 0))
         link(frame, "See the leaderboard", LEADERBOARD_URL).grid(sticky="w", pady=(10, 0))
+        page = info.get("page") if info.get("public") else None
+        if isinstance(page, str) and len(page) == 12 and all(c in "0123456789abcdef" for c in page):
+            link(frame, "Open my loot page", PLAYER_URL % page).grid(sticky="w", pady=(4, 0))
         buttons = ttk.Frame(frame)
         buttons.grid(sticky="e", pady=(14, 0))
         save = ttk.Button(buttons, text="Save")

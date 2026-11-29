@@ -107,6 +107,7 @@ import { handleAdmin, storeStats } from "./admin.js";
 import { receiveErrors } from "./errors.js";
 import { checkAlerts, recordDispatchFailure } from "./alerts.js";
 import { handleLeaderboard } from "./leaderboard.js";
+import { handlePlayers } from "./players.js";
 
 export default {
   async fetch(request, env) {
@@ -134,6 +135,12 @@ export default {
           if (url.pathname === "/v1/leaderboard/me") {
             answer.headers.set("Access-Control-Allow-Origin", "*");   // the share page reads it
           }
+          return answer;
+        }
+      }
+      if (url.pathname.startsWith("/v1/players/")) {
+        const answer = await handlePlayers(request, env, url, { publicJson, sha256 });
+        if (answer) {
           return answer;
         }
       }

@@ -35,6 +35,9 @@ SERVER = os.environ.get("GOLDSCOUT_TEST_SERVER", "")
 ADMIN = os.environ.get("GOLDSCOUT_TEST_ADMIN", "local-admin-token")
 GITHUB_PORT = os.environ.get("GOLDSCOUT_TEST_GITHUB", "")
 ACCESS_PORT = os.environ.get("GOLDSCOUT_TEST_ACCESS", "")
+# Loot pages read accepted exports from a stand-in for main's data/submissions on this port: start the server with
+# --var SUBMISSIONS_URL:http://127.0.0.1:<port>/ and set GOLDSCOUT_TEST_SUBMISSIONS=<port>.
+SUBMISSIONS_PORT = os.environ.get("GOLDSCOUT_TEST_SUBMISSIONS", "")
 LINE = "3812^11^0^19^20^1440^0.1179^0.2989^11^Clattering Crawler^2674:4:4,3010:7:7^"
 
 
@@ -592,6 +595,57 @@ class ServerTests(unittest.TestCase):
             urllib.request.urlopen(request, timeout=10)
         self.assertEqual(caught.exception.code, 403)
         self.assertEqual(caught.exception.headers["Access-Control-Allow-Origin"], "*")
+
+    @unittest.skipUnless(SUBMISSIONS_PORT, "set GOLDSCOUT_TEST_SUBMISSIONS to test loot pages")
+    def test_a_named_player_has_a_loot_page(self):
+        named, waiting = new_install(), new_install()
+        files = {"/c-%s.txt" % named: export(named, 4) + "@i^2674^Crawler Meat\n@a^3812^41:11\n@t^3812^9:613\n"}
+
+        class Submissions(http.server.BaseHTTPRequestHandler):
+            def do_GET(self):
+                text = files.get(self.path)
+                self.send_response(200 if text else 404)
+                self.end_headers()
+                self.wfile.write((text or "").encode())
+
+            def log_message(self, *args):
+                pass
+        stand_in = http.server.ThreadingHTTPServer(("127.0.0.1", int(SUBMISSIONS_PORT)), Submissions)
+        threading.Thread(target=stand_in.serve_forever, daemon=True).start()
+        self.addCleanup(stand_in.server_close)
+        self.addCleanup(stand_in.shutdown)
+        tokens = {install: register(install)[1]["token"] for install in (named, waiting)}
+        self.put_scores({named: [11, 1], waiting: [5, 1]})
+        self.assertIsNone(self.me(named, tokens[named])[1]["page"])          # anonymous: no page
+        page = self.me(named, tokens[named], {"public": True, "name": None})[1]["page"]
+        self.assertRegex(page, r"^[0-9a-f]{12}$")
+        self.assertEqual(self.me(named, tokens[named])[1]["page"], page)
+        rows, board = self.board()
+        self.assertIn(page, [row["page"] for row in board["top"]])
+        self.assertTrue(all(row["page"] is None for row in board["top"] if row["name"] is None))
+
+        status, loot = raw("/v1/players/" + page)
+        self.assertEqual(status, 200)
+        self.assertEqual(loot["player"]["kills"], 11)
+        self.assertRegex(loot["player"]["name"], r"^[A-Z][a-z]+ [A-Z][a-z]+$")
+        self.assertEqual(loot["mobs"], [[3812, "Clattering Crawler", 11, 0, 19, 20, 1440,
+                                         [[2674, 4, 4], [3010, 7, 7]], []]])
+        self.assertEqual(loot["items"], {"2674": "Crawler Meat"})
+        text = json.dumps(loot)
+        self.assertNotIn(named, text)
+        self.assertNotIn("41:11", text)
+        self.assertNotIn("613", text)
+
+        # Shown, but nothing accepted yet: no page until the data merge takes it in.
+        other = self.me(waiting, tokens[waiting], {"public": True, "name": None})[1]["page"]
+        self.assertEqual(raw("/v1/players/" + other), (404, {"error": "This player's data isn't in the community "
+                                                                      "data yet.", "reason": "not-yet"}))
+        self.assertEqual(raw("/v1/players/" + "0" * 12)[1]["reason"], "unknown")
+        self.assertEqual(raw("/v1/players/NOT-A-PAGE")[0], 404)
+        # Leaving the leaderboard takes the page down; coming back brings the same link.
+        self.me(named, tokens[named], {"public": False})
+        self.assertEqual(raw("/v1/players/" + page)[0], 404)
+        self.assertEqual(self.me(named, tokens[named], {"public": True, "name": None})[1]["page"], page)
 
     def test_leaderboard_ranks_everyone_and_names_only_who_asked(self):
         first, second, unclaimed = new_install(), new_install(), new_install()

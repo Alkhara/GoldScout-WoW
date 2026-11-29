@@ -835,6 +835,14 @@ td.anon { color: var(--muted); font-style: italic; }
 .site-search .detail, ul.search-list .detail { color: var(--muted); font-size: 13px; text-align: right; }
 .site-search .results li.none { padding: 8px 10px; color: var(--muted); font-size: 14px; }
 ul.search-list { list-style: none; padding: 0; margin: 12px 0; max-width: 680px; }
+/* Player loot pages (site/player.js): a filter box, and each mob's row opening to its drops. */
+.player-filter { margin: 14px 0 0; max-width: 520px; }
+button.player-open { background: none; border: none; color: var(--muted); cursor: pointer; font: inherit; padding: 0 8px 0 0; }
+button.player-open:hover { color: var(--gold); }
+tr.player-mob { cursor: pointer; } tr.player-mob:hover > td { background: var(--bg2); }
+tr.player-detail > td { background: var(--bg2); padding: 8px 12px 14px 32px; }
+table.player-drops { font-size: 14px; max-width: 640px; }
+table.player-drops th, table.player-drops td { padding: 6px 10px; }
 @media (max-width: 820px) {
   .hero, .two, .grid { grid-template-columns: 1fr; }
   .hero { padding-top: 16px; } .hero h1 { font-size: 34px; }
@@ -1549,15 +1557,16 @@ everyone is anonymous unless they choose otherwise. Each zone's page also lists 
 kills of the mobs there.</p>
 <h3>How do I put my name on it?</h3>
 <p>In GoldScout Companion, press <b>Leaderboard...</b> under Your data and tick <b>Show me on the public
-leaderboard and zone pages</b>. If you share on the <a href="/share">share page</a>, the same choice appears there
-after you share. You're shown under a name GoldScout makes up, or under a name of your own once it's approved.
-Only your copy of the companion, or the browser you shared from, can change your entry. With the companion, your
+leaderboard, zone pages and a loot page</b>. If you share on the <a href="/share">share page</a>, the same choice
+appears there after you share. You're shown under a name GoldScout makes up, or under a name of your own once it's
+approved. Your name then links to your loot page: the mobs you've shared and what they dropped, without where or
+when you played. Only your copy of the companion, or the browser you shared from, can change your entry. With the companion, your
 rank also shows on GoldScout's minimap button.</p>
 <h3>What counts?</h3>
 <p>Kills that are in the community data: your export has to pass the data checks, and as in the data itself, at most
 1,000 kills of any one mob count from one player. Scores update every hour.</p>
 <h3>Can I leave?</h3>
-<p>Untick <b>Show me on the public leaderboard and zone pages</b> any time and you're anonymous again. To remove your data
+<p>Untick <b>Show me on the public leaderboard, zone pages and a loot page</b> any time and you're anonymous again. To remove your data
 altogether, see the <a href="%(privacy)s">privacy policy</a>.</p>
 </div>
 <script src="/leaderboard.js" defer></script>
@@ -1587,15 +1596,16 @@ meisten geteilt haben, sortiert nach ihren Kills, die in den Gemeinschaftsdaten 
 Jede Gebietsseite zeigt außerdem ihre Gebietschampions: die drei mit den meisten Kills dort.</p>
 <h3>Wie komme ich mit Namen drauf?</h3>
 <p>Drücke in GoldScout Companion unter <span lang="en">Your data</span> auf <b>Leaderboard...</b> und setze den Haken
-bei <b>Show me on the public leaderboard and zone pages</b>. Wenn du auf der <a href="/de/share">Teilen-Seite</a>
-teilst, erscheint dieselbe Wahl dort nach dem Teilen. Du erscheinst unter einem Namen, den GoldScout erfindet, oder
-unter einem eigenen, sobald er freigegeben ist. Nur deine Companion-App oder der Browser, mit dem du geteilt hast,
+bei <b>Show me on the public leaderboard, zone pages and a loot page</b>. Wenn du auf der
+<a href="/de/share">Teilen-Seite</a> teilst, erscheint dieselbe Wahl dort nach dem Teilen. Du erscheinst unter einem
+Namen, den GoldScout erfindet, oder unter einem eigenen, sobald er freigegeben ist. Dein Name verlinkt dann auf deine
+Beuteseite: die geteilten Mobs und was sie fallen ließen, ohne wo und wann du gespielt hast. Nur deine Companion-App oder der Browser, mit dem du geteilt hast,
 kann deinen Eintrag ändern. Mit der Companion-App zeigt auch der Minimap-Knopf von GoldScout deinen Rang.</p>
 <h3>Was zählt?</h3>
 <p>Kills, die in den Gemeinschaftsdaten sind: Dein Export muss die Datenprüfungen bestehen, und wie in den Daten selbst
 zählen höchstens 1.000 Kills eines Gegners von einem Spieler. Die Wertung wird stündlich aktualisiert.</p>
 <h3>Kann ich wieder raus?</h3>
-<p>Nimm den Haken bei <b>Show me on the public leaderboard and zone pages</b> jederzeit wieder heraus, dann bist du
+<p>Nimm den Haken bei <b>Show me on the public leaderboard, zone pages and a loot page</b> jederzeit wieder heraus, dann bist du
 wieder anonym. Um deine Daten ganz entfernen zu lassen, siehe die <a href="%(privacy)s" lang="en">Privacy Policy</a>
 (auf Englisch).</p>
 </div>
@@ -1626,16 +1636,17 @@ más han compartido, ordenados por sus muertes que cuentan en los datos de la co
 contrario. La página de cada zona muestra también sus campeones: los tres con más muertes allí.</p>
 <h3>¿Cómo pongo mi nombre?</h3>
 <p>En GoldScout Companion, pulsa <b>Leaderboard...</b> en <span lang="en">Your data</span> y marca <b>Show me on the
-public leaderboard and zone pages</b>. Si compartes en la <a href="/es/share">página para compartir</a>, la misma
-opción aparece allí después de compartir. Apareces con un nombre que inventa GoldScout, o con uno propio en cuanto se
-apruebe. Solo tu copia de Companion, o el navegador desde el que compartiste, puede cambiar tu entrada. Con
+public leaderboard, zone pages and a loot page</b>. Si compartes en la <a href="/es/share">página para
+compartir</a>, la misma opción aparece allí después de compartir. Apareces con un nombre que inventa GoldScout, o con
+uno propio en cuanto se apruebe. Tu nombre enlaza entonces a tu página de botín: las criaturas que has compartido y lo
+que soltaron, sin dónde ni cuándo jugaste. Solo tu copia de Companion, o el navegador desde el que compartiste, puede cambiar tu entrada. Con
 Companion, tu puesto aparece también en el botón del minimapa de GoldScout.</p>
 <h3>¿Qué cuenta?</h3>
 <p>Las muertes que están en los datos de la comunidad: tu exportación tiene que pasar las comprobaciones de datos y,
 como en los propios datos, de un mismo enemigo cuentan como mucho 1.000 muertes de un jugador. La clasificación se
 actualiza cada hora.</p>
 <h3>¿Puedo salir?</h3>
-<p>Desmarca <b>Show me on the public leaderboard and zone pages</b> cuando quieras y vuelves a ser anónimo. Para que
+<p>Desmarca <b>Show me on the public leaderboard, zone pages and a loot page</b> cuando quieras y vuelves a ser anónimo. Para que
 borren tus datos por completo, consulta la <a href="%(privacy)s" lang="en">política de privacidad</a> (en inglés).</p>
 </div>
 <script src="/leaderboard.js" defer></script>
@@ -1665,16 +1676,17 @@ ont le plus partagé, classés selon leurs victimes qui comptent dans les donné
 de chaque zone montre aussi ses champions : les trois joueurs avec le plus de victimes là-bas.</p>
 <h3>Comment y mettre mon nom ?</h3>
 <p>Dans GoldScout Companion, appuyez sur <b>Leaderboard...</b> sous <span lang="en">Your data</span> et cochez <b>Show
-me on the public leaderboard and zone pages</b>. Si vous partagez sur la <a href="/fr/share">page de partage</a>, le
-même choix y apparaît après le partage. Vous apparaissez sous un nom inventé par GoldScout, ou sous un nom à vous une
-fois qu'il est approuvé. Seule votre copie de Companion, ou le navigateur depuis lequel vous avez partagé, peut modifier
+me on the public leaderboard, zone pages and a loot page</b>. Si vous partagez sur la
+<a href="/fr/share">page de partage</a>, le même choix y apparaît après le partage. Vous apparaissez sous un nom
+inventé par GoldScout, ou sous un nom à vous une fois qu'il est approuvé. Votre nom mène alors à votre page de
+butin : les monstres partagés et ce qu'ils ont laissé tomber, sans où ni quand vous avez joué. Seule votre copie de Companion, ou le navigateur depuis lequel vous avez partagé, peut modifier
 votre entrée. Avec Companion, votre rang s'affiche aussi sur le bouton de la minicarte de GoldScout.</p>
 <h3>Qu'est-ce qui compte ?</h3>
 <p>Les victimes qui sont dans les données de la communauté : votre exportation doit passer les vérifications et, comme
 dans les données elles-mêmes, au plus 1 000 victimes d'un même monstre comptent par joueur. Le classement est mis à
 jour toutes les heures.</p>
 <h3>Puis-je en sortir ?</h3>
-<p>Décochez <b>Show me on the public leaderboard and zone pages</b> quand vous voulez et vous redevenez anonyme. Pour
+<p>Décochez <b>Show me on the public leaderboard, zone pages and a loot page</b> quand vous voulez et vous redevenez anonyme. Pour
 faire supprimer toutes vos données, voir la <a href="%(privacy)s" lang="en">politique de confidentialité</a> (en
 anglais).</p>
 </div>
@@ -1771,6 +1783,60 @@ notez GoldScout sur <a href="%(curseforge)s">CurseForge</a>, ou apportez bugs et
 }
 
 
+PLAYER = {
+    "en": ("A player's loot",
+           "Everything one GoldScout player has shared: the mobs they've killed and what dropped.",
+           """<p class="small" id="player-status">Loading this player's loot...</p>
+<div id="player"></div>
+<noscript><p class="small">This page needs JavaScript.</p></noscript>
+<p class="small">Players who appear on the <a href="/leaderboard">leaderboard</a> under a name get a page like this,
+with what they've shared that counts in the community data. Where and when they played stays off it. Untick
+<b>Show me on the public leaderboard, zone pages and a loot page</b> in GoldScout Companion or on the
+<a href="/share">share page</a>, and the page is gone.</p>
+<script src="/player.js" defer></script>
+"""),
+    "de": ("Die Beute eines Spielers",
+           "Alles, was ein GoldScout-Spieler geteilt hat: die Mobs, die er getötet hat, und was sie fallen ließen.",
+           """<p class="small" id="player-status">Die Beute dieses Spielers wird geladen...</p>
+<div id="player"></div>
+<noscript><p class="small">Diese Seite braucht JavaScript.</p></noscript>
+<p class="small">Wer sich in der <a href="/de/leaderboard">Bestenliste</a> mit Namen zeigen lässt, bekommt eine
+Seite wie diese, mit dem Geteilten, das in den Gemeinschaftsdaten zählt. Wo und wann gespielt wurde, steht nicht
+darauf. Nimm in GoldScout Companion oder auf der <a href="/de/share">Teilen-Seite</a> den Haken bei
+<b>Show me on the public leaderboard, zone pages and a loot page</b> heraus, und die Seite ist weg.</p>
+<script src="/player.js" defer></script>
+"""),
+    "es": ("El botín de un jugador",
+           "Todo lo que ha compartido un jugador de GoldScout: las criaturas que ha matado y lo que soltaron.",
+           """<p class="small" id="player-status">Cargando el botín de este jugador...</p>
+<div id="player"></div>
+<noscript><p class="small">Esta página necesita JavaScript.</p></noscript>
+<p class="small">Los jugadores que aparecen con un nombre en la <a href="/es/leaderboard">clasificación</a> tienen
+una página como esta, con lo que han compartido que cuenta en los datos de la comunidad. Dónde y cuándo jugaron no
+aparece. Desmarca <b>Show me on the public leaderboard, zone pages and a loot page</b> en GoldScout Companion o en la
+<a href="/es/share">página para compartir</a> y la página desaparece.</p>
+<script src="/player.js" defer></script>
+"""),
+    "fr": ("Le butin d'un joueur",
+           "Tout ce qu'un joueur de GoldScout a partagé : les monstres qu'il a tués et ce qu'ils ont laissé tomber.",
+           """<p class="small" id="player-status">Chargement du butin de ce joueur...</p>
+<div id="player"></div>
+<noscript><p class="small">Cette page a besoin de JavaScript.</p></noscript>
+<p class="small">Les joueurs qui apparaissent sous un nom au <a href="/fr/leaderboard">classement</a> ont une page
+comme celle-ci, avec ce qu'ils ont partagé qui compte dans les données de la communauté. Où et quand ils ont joué
+n'y figure pas. Décochez <b>Show me on the public leaderboard, zone pages and a loot page</b> dans GoldScout
+Companion ou sur la <a href="/fr/share">page de partage</a>, et la page disparaît.</p>
+<script src="/player.js" defer></script>
+"""),
+}
+
+
+def player_page(lang="en"):
+    """(title, description, body) for /player?p=<page> in each language: site/player.js fills it in from the
+    server (server/src/players.js). One page for every player, so it's kept out of search engines."""
+    return PLAYER[lang]
+
+
 def support_page(lang="en"):
     """(title, description, body) for /support, /de/support and /es/support: the GitHub Sponsors link. Only on the
     site: Blizzard's add-on policy rules out asking for money in the game, so the addon never links here."""
@@ -1808,8 +1874,8 @@ bringing in auction prices. No companion? This page works from any browser.</p>
 <section id="share-board" class="share-board" hidden>
   <h2>Your leaderboard entry</h2>
   <p id="board-rank" class="sub"></p>
-  <label class="check"><input type="checkbox" id="board-public"> Show me on the public leaderboard and zone
-  pages</label>
+  <label class="check"><input type="checkbox" id="board-public"> Show me on the public leaderboard, zone pages
+  and a loot page</label>
   <label for="board-name">Name (optional)</label>
   <input id="board-name" type="text" maxlength="20" autocomplete="off" spellcheck="false">
   <p class="small">Leave it empty to be shown under a name GoldScout makes up, like Patient Boar. A name of your
@@ -2028,8 +2094,8 @@ funktioniert in jedem Browser.</p>
 <section id="share-board" class="share-board" hidden>
   <h2>Dein Eintrag in der Bestenliste</h2>
   <p id="board-rank" class="sub"></p>
-  <label class="check"><input type="checkbox" id="board-public"> Zeig mich in der öffentlichen Bestenliste und auf
-  den Gebietsseiten</label>
+  <label class="check"><input type="checkbox" id="board-public"> Zeig mich in der öffentlichen Bestenliste, auf
+  den Gebietsseiten und mit einer Beuteseite</label>
   <label for="board-name">Name (optional)</label>
   <input id="board-name" type="text" maxlength="20" autocomplete="off" spellcheck="false">
   <p class="small">Lass ihn leer, dann erscheinst du unter einem Namen, den GoldScout erfindet, etwa Patient Boar.
@@ -2180,8 +2246,8 @@ navegador.</p>
 <section id="share-board" class="share-board" hidden>
   <h2>Tu entrada en la clasificación</h2>
   <p id="board-rank" class="sub"></p>
-  <label class="check"><input type="checkbox" id="board-public"> Mostrarme en la clasificación pública y en las
-  páginas de zonas</label>
+  <label class="check"><input type="checkbox" id="board-public"> Mostrarme en la clasificación pública, en las
+  páginas de zonas y con una página de botín</label>
   <label for="board-name">Nombre (opcional)</label>
   <input id="board-name" type="text" maxlength="20" autocomplete="off" spellcheck="false">
   <p class="small">Déjalo vacío y aparecerás con un nombre que inventa GoldScout, como Patient Boar. Un nombre propio
@@ -2334,8 +2400,8 @@ n'importe quel navigateur.</p>
 <section id="share-board" class="share-board" hidden>
   <h2>Votre entrée dans le classement</h2>
   <p id="board-rank" class="sub"></p>
-  <label class="check"><input type="checkbox" id="board-public"> M'afficher dans le classement public et sur les pages
-  de zones</label>
+  <label class="check"><input type="checkbox" id="board-public"> M'afficher dans le classement public, sur les pages
+  de zones et avec une page de butin</label>
   <label for="board-name">Nom (facultatif)</label>
   <input id="board-name" type="text" maxlength="20" autocomplete="off" spellcheck="false">
   <p class="small">Laissez vide et vous apparaîtrez sous un nom inventé par GoldScout, comme Patient Boar. Un nom à vous
@@ -2388,6 +2454,7 @@ def main():
     shutil.copy2(HERE / "prices.js", DIST / "prices.js")
     shutil.copy2(HERE / "flips.js", DIST / "flips.js")
     shutil.copy2(HERE / "leaderboard.js", DIST / "leaderboard.js")
+    shutil.copy2(HERE / "player.js", DIST / "player.js")
     shutil.copy2(HERE / "search.js", DIST / "search.js")
     shutil.copy2(HERE / "champions.js", DIST / "champions.js")
     shutil.copy2(HERE / "share.js", DIST / "share.js")
@@ -2412,6 +2479,7 @@ def main():
     write("companion.html", *companion_page(s))
     write("faq.html", *faq_page())
     write("leaderboard.html", *leaderboard_page())
+    write("player.html", *player_page(), index=False)
     write("share.html", *share_page())
     write("support.html", *support_page())
     paths = ["/", "/companion", "/leaderboard", "/faq", "/share", "/support"] + data_pages.build(data, LINKS, write)
@@ -2435,6 +2503,7 @@ def main():
     write_de("companion.html", *companion_page_de(s))
     write_de("share.html", *share_page_de())
     write_de("leaderboard.html", *leaderboard_page_de())
+    write_de("player.html", *player_page("de"), index=False)
     write_de("faq.html", *faq_page("de"))
     write_de("support.html", *support_page("de"))
     data_pages.LANG = "de"
@@ -2461,6 +2530,7 @@ def main():
     write_es("companion.html", *companion_page_es(s))
     write_es("share.html", *share_page_es())
     write_es("leaderboard.html", *leaderboard_page_es())
+    write_es("player.html", *player_page("es"), index=False)
     write_es("faq.html", *faq_page("es"))
     write_es("support.html", *support_page("es"))
     data_pages.LANG = "es"
@@ -2483,6 +2553,7 @@ def main():
     write_fr("companion.html", *companion_page_fr(s))
     write_fr("share.html", *share_page_fr())
     write_fr("leaderboard.html", *leaderboard_page_fr())
+    write_fr("player.html", *player_page("fr"), index=False)
     write_fr("faq.html", *faq_page("fr"))
     write_fr("support.html", *support_page("fr"))
     data_pages.LANG = "fr"

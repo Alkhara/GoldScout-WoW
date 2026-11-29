@@ -8,11 +8,14 @@
 // (site/share.js), which prove which install they speak for with that
 // install's upload token. A player who opts in is shown
 // under a made-up alias, or under a name of their own once it's approved on
-// the admin dashboard. Install IDs never leave this file.
+// the admin dashboard. Install IDs never leave this file. A named player's
+// rows carry "page", the id of their loot page (src/players.js).
 //
 //   GET  /v1/leaderboard          public: the top 100, contributor count, total kills.
+//                                 Named rows have "page": their loot page (src/players.js).
 //   GET  /v1/leaderboard/zones    public: each zone's top 3 by kills there ("zone champions").
-//   GET  /v1/leaderboard/me       the install's rank and leaderboard settings.
+//                                 Named rows have "page" too.
+//   GET  /v1/leaderboard/me       the install's rank and leaderboard settings, and "page" once public.
 //   PUT  /v1/leaderboard/me       {"public": bool, "name": "..." | null}.
 //                                 Both "me" routes need X-GoldScout-Install
 //                                 and Authorization: Bearer <upload token>.
@@ -20,6 +23,8 @@
 //                                 "zones": {uiMapID: [[install, kills], ...]}} (zones optional, each
 //                                 zone's best first, up to ZONE_SENT of them).
 // Name review (approve or reject) is on the admin dashboard (src/admin.js).
+
+import { pageId } from "./players.js";
 
 const TOP = 100;
 const INSTALL_ID = /^[a-z0-9]{12}$/;
@@ -84,7 +89,7 @@ export async function handleLeaderboard(request, env, url, h) {
         return problem;
       }
     }
-    return h.json(await mine(env, installId));
+    return h.json(await mine(env, installId, h));
   }
   if (path === "/v1/admin/leaderboard" && request.method === "PUT") {
     return await storeScores(request, env, h);
@@ -119,7 +124,7 @@ function shownName(row) {
 async function board(env, h) {
   const [top, totals] = await env.DB.batch([
     env.DB.prepare(
-      "SELECT s.kills, s.mobs, n.alias, n.name, n.approved, " +
+      "SELECT s.install_id, s.kills, s.mobs, n.alias, n.name, n.approved, " +
       "(SELECT COUNT(*) FROM leaderboard_scores o WHERE o.kills > s.kills) + 1 AS rank " +
       "FROM leaderboard_scores s LEFT JOIN leaderboard_names n USING (install_id) " +
       "ORDER BY s.kills DESC, s.mobs DESC, s.install_id LIMIT ?",
@@ -127,7 +132,8 @@ async function board(env, h) {
     env.DB.prepare("SELECT COUNT(*) AS contributors, COALESCE(SUM(kills), 0) AS kills, " +
       "MAX(updated_at) AS updated FROM leaderboard_scores"),
   ]);
-  const rows = top.results.map((row) => ({ rank: row.rank, name: shownName(row), kills: row.kills, mobs: row.mobs }));
+  const rows = await Promise.all(top.results.map(async (row) => ({ rank: row.rank, name: shownName(row),
+    kills: row.kills, mobs: row.mobs, page: await page(row, h) })));
   const { contributors, kills, updated } = totals.results[0];
   return h.publicJson(JSON.stringify({ contributors, kills, updated, top: rows }));
 }
@@ -136,7 +142,7 @@ async function board(env, h) {
 // be shown) and kills there. Install IDs stay here.
 async function zones(env, h) {
   const { results } = await env.DB.prepare(
-    "SELECT z.map_id, z.kills, n.alias, n.name, n.approved FROM leaderboard_zones z " +
+    "SELECT z.map_id, z.install_id, z.kills, n.alias, n.name, n.approved FROM leaderboard_zones z " +
     "LEFT JOIN leaderboard_names n USING (install_id) ORDER BY z.map_id, z.kills DESC, z.install_id",
   ).all();
   const byZone = {};
@@ -145,14 +151,19 @@ async function zones(env, h) {
     if (list.length < ZONE_TOP) {
       const previous = list[list.length - 1];
       const rank = previous && previous.kills === row.kills ? previous.rank : list.length + 1;   // ties share
-      list.push({ rank, name: shownName(row), kills: row.kills });
+      list.push({ rank, name: shownName(row), kills: row.kills, page: await page(row, h) });
     }
   }
   const updated = (await env.DB.prepare("SELECT MAX(updated_at) AS updated FROM leaderboard_scores").first()).updated;
   return h.publicJson(JSON.stringify({ updated, zones: byZone }));
 }
 
-async function mine(env, installId) {
+// A named row's loot page id (src/players.js); null for anonymous rows, which have none.
+async function page(row, h) {
+  return row.alias ? await pageId(row.install_id, h.sha256) : null;
+}
+
+async function mine(env, installId, h) {
   const [score, names, totals] = await env.DB.batch([
     env.DB.prepare("SELECT kills, mobs, " +
       "(SELECT COUNT(*) FROM leaderboard_scores o WHERE o.kills > s.kills) + 1 AS rank " +
@@ -172,6 +183,7 @@ async function mine(env, installId) {
     alias: n ? n.alias : null,
     name: n ? n.name : null,
     approved: Boolean(n && n.name && n.approved),
+    page: n ? await pageId(installId, h.sha256) : null,
   };
 }
 
@@ -191,6 +203,7 @@ async function change(request, env, installId, h) {
   }
   if (!body.public) {
     await env.DB.prepare("DELETE FROM leaderboard_names WHERE install_id = ?").bind(installId).run();
+    await forgetPage(new URL(request.url).origin, installId, h);
     return null;
   }
   const name = cleanName(body.name);
@@ -211,6 +224,15 @@ async function change(request, env, installId, h) {
       .bind(name, now, installId).run();
   }
   return null;
+}
+
+// Drops this data center's cached copy of the player's loot page (src/players.js); other data centers' copies
+// expire within CACHE_SECONDS.
+async function forgetPage(origin, installId, h) {
+  if (typeof caches !== "undefined") {
+    await caches.default.delete(new Request(origin + "/v1/players/" + await pageId(installId, h.sha256)))
+      .catch(() => {});
+  }
 }
 
 // PUT /v1/admin/leaderboard: replaces every score.

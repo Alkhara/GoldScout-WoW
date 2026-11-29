@@ -38,9 +38,13 @@
     rows.forEach(function (row) {
       var li = document.createElement("li");
       li.value = row.rank;   // ties share a place
-      var name = document.createElement("span");
+      var linked = row.name && /^[0-9a-f]{12}$/.test(row.page || "");   // their loot page (site/player.js)
+      var name = document.createElement(linked ? "a" : "span");
       name.className = row.name ? "champion" : "champion anon";
       name.textContent = row.name || TEXT.anonymous;
+      if (linked) {
+        name.href = (["de", "es", "fr"].indexOf(LANG) >= 0 ? "/" + LANG : "") + "/player?p=" + row.page;
+      }
       var kills = document.createElement("span");
       kills.className = "small";
       kills.textContent = " · " + number(row.kills) + TEXT.here;
