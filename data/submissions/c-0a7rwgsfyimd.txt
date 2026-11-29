@@ -1,4 +1,4 @@
-GoldScout-export 9^0a7rwgsfyimd^26
+GoldScout-export 9^0a7rwgsfyimd^27
 334^1^0^26^26^1433^0.6427^0.5576^1^Gath'Ilzogg^3633:1:1^
 429^9^0^25^26^1433^0.7581^0.5341^9^Shadowhide Darkweaver^1075:3:3,2589:2:3,2592:1:2^
 430^1^0^18^19^1433^0.2249^0.2179^1^Redridge Mystic^1212:1:1^
@@ -57,6 +57,10 @@ GoldScout-export 9^0a7rwgsfyimd^26
 1995^1^0^5^6^1438^0.5778^0.5740^1^Strigid Owl^7096:1:1^
 1996^1^0^7^8^1438^0.4312^0.6854^1^Strigid Screecher^6889:1:1^
 1998^2^0^5^6^1438^0.5755^0.5999^2^Webwood Lurker^1476:2:2,5465:1:2^
+2002^5^0^5^6^1438^0.5332^0.5025^5^Rascal Sprite^1367:1:1^
+2003^4^0^5^6^1438^0.5327^0.5081^4^Shadow Sprite^2589:2:4^
+2004^6^0^6^7^1438^0.5238^0.5052^6^Dark Sprite^1433:1:1,2635:1:1^
+2005^5^0^7^7^1438^0.5238^0.5023^5^Vicious Grell^1412:1:1^
 2009^12^0^7^8^1438^0.4448^0.5905^12^Gnarlpine Shaman^118:2:2,159:1:1,2589:3:4,5220:5:5,8363:1:1^
 2010^16^0^7^8^1438^0.4446^0.5882^16^Gnarlpine Defender^2589:3:6,4536:1:1,5220:8:8^
 2011^6^0^8^9^1438^0.4499^0.5928^6^Gnarlpine Augur^2589:2:3,5220:2:2^
@@ -244,10 +248,13 @@ GoldScout-export 9^0a7rwgsfyimd^26
 @i^1261^Midnight Orb
 @i^1288^Large Venom Sac
 @i^1366^Ragged Leather Pants
+@i^1367^Ragged Leather Boots
 @i^1372^Ragged Cloak
 @i^1376^Frayed Cloak
 @i^1377^Frayed Gloves
 @i^1380^Frayed Robe
+@i^1412^Crude Bastard Sword
+@i^1433^Patchwork Armor
 @i^1464^Buzzard Talon
 @i^1468^Murloc Fin
 @i^1476^Snapped Spider Limb
@@ -306,6 +313,7 @@ GoldScout-export 9^0a7rwgsfyimd^26
 @i^2592^Wool Cloth
 @i^2611^Crude Flint
 @i^2629^Intrepid Strongbox Key
+@i^2635^Loose Chain Belt
 @i^2763^Fisherman Knife
 @i^2766^Deft Stiletto
 @i^2785^Stiff Recurve Bow
@@ -554,10 +562,13 @@ GoldScout-export 9^0a7rwgsfyimd^26
 @q^1261^1:12:0
 @q^1288^1:7:1
 @q^1366^0:4:0
+@q^1367^0:4:0
 @q^1372^0:4:0
 @q^1376^0:4:0
 @q^1377^0:4:0
 @q^1380^0:4:0
+@q^1412^0:2:0
+@q^1433^0:4:0
 @q^1464^0:15:0
 @q^1468^1:7:1
 @q^1476^0:15:0
@@ -616,6 +627,7 @@ GoldScout-export 9^0a7rwgsfyimd^26
 @q^2592^1:7:1
 @q^2611^1:12:0
 @q^2629^1:13:0
+@q^2635^0:4:0
 @q^2763^0:2:0
 @q^2766^0:2:0
 @q^2785^0:2:0
@@ -1926,6 +1938,10 @@ GoldScout-export 9^0a7rwgsfyimd^26
 @a^1995^231:1
 @a^1996^268:1
 @a^1998^232:1,250:1
+@a^2002^190:1,210:4
+@a^2003^190:1,210:3
+@a^2004^190:2,210:4
+@a^2005^190:2,210:3
 @a^2009^228:3,229:5,248:4
 @a^2010^228:10,229:3,248:3
 @a^2011^228:2,229:2,248:2
@@ -2007,6 +2023,10 @@ GoldScout-export 9^0a7rwgsfyimd^26
 @a^272273^95:1
 @t^1996^1:97
 @t^1998^1:40
+@t^2002^5:127
+@t^2003^3:50
+@t^2004^6:110
+@t^2005^5:118
 @t^2009^1:24
 @t^2010^1:24
 @t^2025^4:173

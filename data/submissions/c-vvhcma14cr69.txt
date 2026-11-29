@@ -1,4 +1,4 @@
-GoldScout-export 9^vvhcma14cr69^8
+GoldScout-export 9^vvhcma14cr69^9
 588^2^0^34^35^1434^0.2272^0.1243^2^Bloodscalp Scout^^
 660^1^0^37^37^1434^0.2457^0.0878^1^Bloodscalp Witch Doctor^^
 667^2^0^39^40^1434^0.4469^0.3517^2^Skullsplitter Warrior^2725:1:1,3771:2:2,8151:1:1^
@@ -20,6 +20,12 @@ GoldScout-export 9^vvhcma14cr69^8
 946^3^0^3^4^1426^0.2885^0.8258^3^Frostmane Novice^117:2:2,1378:1:1,6753:3:3^
 1085^1^0^34^34^1434^0.3209^0.1618^1^Elder Stranglethorn Tiger^1686:1:1^
 1095^1^0^36^36^1434^0.4392^0.1907^1^Venture Co. Workboss^^
+1125^4^0^5^6^1426^0.4515^0.6384^4^Crag Boar^769:3:3,2886:2:2^
+1126^1^0^6^7^1426^0.4674^0.6405^1^Large Crag Boar^769:1:1,2886:1:1^
+1127^8^0^7^8^1426^0.3917^0.4877^8^Elder Crag Boar^769:6:6,2886:2:2,3171:1:1,3172:4:4^
+1128^3^0^5^6^1426^0.4142^0.6256^3^Young Black Bear^4865:1:1,6952:2:2^
+1196^2^0^7^8^1426^0.3955^0.5052^2^Ice Claw Bear^7073:2:2^
+1201^5^0^7^8^1426^0.5143^0.5830^5^Snow Leopard^4813:1:1,4814:4:4^
 3974^1^0^0^0^0^0.0000^0.0000^0^^252819:1:1,274292:1:1^
 3983^1^0^0^0^0^0.0000^0.0000^0^^274290:1:1^
 4283^1^0^0^0^0^0.0000^0.0000^0^^2222:1:1,4306:1:4^
@@ -99,6 +105,7 @@ GoldScout-export 9^vvhcma14cr69^8
 @i^159^Refreshing Spring Water
 @i^730^Murloc Eye
 @i^750^Tough Wolf Meat
+@i^769^Chunk of Boar Meat
 @i^863^Gloom Reaper of the Bandit
 @i^1155^Rod of the Sleepwalker
 @i^1205^Melon Juice
@@ -141,10 +148,13 @@ GoldScout-export 9^vvhcma14cr69^8
 @i^2745^Green Hills of Stranglethorn - Page 21
 @i^2751^Green Hills of Stranglethorn - Page 27
 @i^2786^Oiled Blunderbuss
+@i^2886^Crag Boar Rib
 @i^3010^Fine Sand
 @i^3049^Lambent Scale Breastplate
 @i^3055^Forest Leather Chestpiece
 @i^3058^Forest Leather Gloves
+@i^3171^Broken Boar Tusk
+@i^3172^Boar Intestines
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3381^Cross-stitched Bracers
@@ -164,6 +174,8 @@ GoldScout-export 9^vvhcma14cr69^8
 @i^4607^Delicious Cave Mold
 @i^4633^Heavy Bronze Lockbox
 @i^4727^Chief Brigadier Girdle
+@i^4813^Small Leather Collar
+@i^4814^Discolored Fang
 @i^4865^Ruined Pelt
 @i^5524^Thick-shelled Clam
 @i^5572^Small Green Pouch
@@ -177,6 +189,7 @@ GoldScout-export 9^vvhcma14cr69^8
 @i^6904^Bite of Serra'kis
 @i^6905^Reef Axe
 @i^6911^Moss Cinch
+@i^6952^Thick Bear Fur
 @i^7073^Broken Fang
 @i^7098^Splintered Tusk
 @i^7330^Infiltrator Buckler of the Owl
@@ -236,6 +249,7 @@ GoldScout-export 9^vvhcma14cr69^8
 @q^159^1:0:0
 @q^730^1:7:1
 @q^750^1:12:0
+@q^769^1:7:1
 @q^863^2:2:0
 @q^1155^3:2:0
 @q^1205^1:0:0
@@ -278,10 +292,13 @@ GoldScout-export 9^vvhcma14cr69^8
 @q^2745^1:12:0
 @q^2751^1:12:0
 @q^2786^0:2:0
+@q^2886^1:7:1
 @q^3010^0:15:0
 @q^3049^2:4:0
 @q^3055^2:4:0
 @q^3058^2:4:0
+@q^3171^0:15:0
+@q^3172^1:7:1
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3381^0:4:0
@@ -301,6 +318,8 @@ GoldScout-export 9^vvhcma14cr69^8
 @q^4607^1:0:0
 @q^4633^2:15:0
 @q^4727^2:4:0
+@q^4813^0:15:0
+@q^4814^0:15:0
 @q^4865^0:15:0
 @q^5524^1:7:0
 @q^5572^1:1:0
@@ -314,6 +333,7 @@ GoldScout-export 9^vvhcma14cr69^8
 @q^6904^3:2:0
 @q^6905^3:2:0
 @q^6911^3:4:0
+@q^6952^1:12:0
 @q^7073^0:15:0
 @q^7098^0:15:0
 @q^7330^2:4:0
@@ -1086,6 +1106,12 @@ GoldScout-export 9^vvhcma14cr69^8
 @a^946^325:3
 @a^1085^66:1
 @a^1095^68:1
+@a^1125^229:1,249:2,268:1
+@a^1126^249:1
+@a^1127^165:4,186:1,211:1,230:1,231:1
+@a^1128^248:2,268:1
+@a^1196^165:1,229:1
+@a^1201^229:2,230:2,231:1
 @a^4728^153:1
 @a^11559^66:1,86:1
 @a^11561^26:3,66:2,86:2,87:1,106:4,107:1,126:1
@@ -1097,4 +1123,10 @@ GoldScout-export 9^vvhcma14cr69^8
 @t^724^6:175
 @t^808^1:33
 @t^946^3:238
+@t^1125^3:239
+@t^1126^1:38
+@t^1127^7:568
+@t^1128^3:144
+@t^1196^2:448
+@t^1201^5:423
 @l^0^enUS
