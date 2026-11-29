@@ -1,4 +1,4 @@
-GoldScout-export 9^gd3uva85dcka^21
+GoldScout-export 9^gd3uva85dcka^22
 667^8^0^39^40^1434^0.4550^0.3915^8^Skullsplitter Warrior^1520:3:3,2740:1:1,2749:1:1,4306:1:1,4338:1:1,8151:1:1,8153:1:2^
 669^2^0^41^42^1434^0.4580^0.4073^2^Skullsplitter Hunter^^
 670^4^0^41^42^1434^0.4543^0.4202^4^Skullsplitter Witch Doctor^1520:1:1,4306:1:2,8153:1:1^
@@ -59,6 +59,7 @@ GoldScout-export 9^gd3uva85dcka^21
 2618^4^0^34^34^1417^0.6131^0.5645^4^Hammerfall Peon^2592:1:2^
 2619^7^0^34^35^1417^0.6031^0.5576^7^Hammerfall Grunt^1708:1:1,2592:1:2,3779:1:1,4306:1:1^
 2714^1^0^35^35^1417^0.6027^0.5906^1^Forsaken Courier^4482:1:1^
+2725^68^0^41^43^1418^0.8201^0.3248^68^Scalding Whelp^4402:8:8,4460:31:31,6444:24:24,213544:1:1,248694:1:1^
 2760^2^0^38^39^1417^0.2584^0.2950^2^Burning Exile^4479:1:1,7068:1:1^
 2761^6^0^38^39^1417^0.6671^0.2961^6^Cresting Exile^4481:3:3,4791:5:20^
 2762^30^0^38^39^1417^0.5191^0.5060^30^Thundering Exile^4480:10:10,7069:6:6,7441:1:1^
@@ -277,7 +278,9 @@ GoldScout-export 9^gd3uva85dcka^21
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
+@i^4402^Small Flame Sac
 @i^4435^Mote of Myzrael
+@i^4460^Ripped Wing Webbing
 @i^4469^Rod of Order
 @i^4479^Burning Charm
 @i^4480^Thundering Charm
@@ -308,6 +311,7 @@ GoldScout-export 9^gd3uva85dcka^21
 @i^6416^Aurora Boots
 @i^6417^Aurora Cloak
 @i^6438^Dull Elemental Bracer
+@i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6753^Feather Charm
 @i^6826^Brilliant Scale
@@ -377,6 +381,7 @@ GoldScout-export 9^gd3uva85dcka^21
 @i^215373^Silver Hand Training Hammer
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248693^Waylaid Crate: Expert Textiles
+@i^248694^Waylaid Crate: Expert Curiosities
 @i^248706^Waylaid Crate: Journeyman Ingots
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
@@ -499,7 +504,9 @@ GoldScout-export 9^gd3uva85dcka^21
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
+@q^4402^1:7:1
 @q^4435^1:12:0
+@q^4460^0:15:0
 @q^4469^1:12:0
 @q^4479^1:0:0
 @q^4480^1:0:0
@@ -530,6 +537,7 @@ GoldScout-export 9^gd3uva85dcka^21
 @q^6416^2:4:0
 @q^6417^2:4:0
 @q^6438^0:15:0
+@q^6444^0:15:0
 @q^6530^1:0:0
 @q^6753^1:12:0
 @q^6826^0:15:0
@@ -599,6 +607,7 @@ GoldScout-export 9^gd3uva85dcka^21
 @q^215373^1:2:0
 @q^248686^1:0:1
 @q^248693^1:0:1
+@q^248694^1:0:1
 @q^248706^2:0:1
 @q^248708^2:0:1
 @q^248709^2:0:1
@@ -623,6 +632,7 @@ GoldScout-export 9^gd3uva85dcka^21
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
+@m^1418^Badlands
 @m^1420^Tirisfal Glades
 @m^1424^Hillsbrad Foothills
 @m^1426^Dun Morogh
@@ -1651,6 +1661,7 @@ GoldScout-export 9^gd3uva85dcka^21
 @a^2618^212:1,232:2,252:1
 @a^2619^211:1,212:2,232:4
 @a^2714^232:1
+@a^2725^116:10,117:4,134:1,135:2,136:36,155:5,156:10
 @a^2760^105:1,125:1
 @a^2761^113:5,133:1
 @a^2762^190:9,210:21
@@ -1705,5 +1716,6 @@ GoldScout-export 9^gd3uva85dcka^21
 @t^1199^1:78
 @t^1718^2:512
 @t^1756^2:20
+@t^2725^67:2466
 @t^274902^3:29
 @l^0^enUS
