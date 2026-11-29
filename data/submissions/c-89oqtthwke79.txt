@@ -1,4 +1,4 @@
-GoldScout-export 9^89oqtthwke79^11
+GoldScout-export 9^89oqtthwke79^12
 1529^8^0^9^10^1420^0.7619^0.6106^8^Bleeding Horror^1413:1:1,2589:2:4,2963:1:1,3013:1:1,3319:1:1,4604:1:1,6337:1:1,7350:1:1^
 1532^7^0^10^11^1420^0.7650^0.6129^7^Wandering Spirit^1495:1:1,2589:2:3,4561:1:1^
 1549^1^0^9^9^1420^0.8230^0.4412^1^Ravenous Darkhound^^
@@ -176,11 +176,23 @@ GoldScout-export 9^89oqtthwke79^11
 255109^1^0^0^0^0^0.0000^0.0000^0^^268580:1:3^
 256035^1^0^0^0^0^0.0000^0.0000^0^^271211:1:1^
 256097^1^0^0^0^0^0.0000^0.0000^0^^271210:1:1^
+260322^1^0^0^0^0^0.0000^0.0000^0^^273024:1:1^
+260326^1^0^0^0^0^0.0000^0.0000^0^^270866:1:1,273029:1:1^
+260796^1^0^0^0^0^0.0000^0.0000^0^^770:1:1,3667:1:1^
+260799^2^0^0^0^0^0.0000^0.0000^0^^3685:1:1,6604:1:1^
+260800^2^0^0^0^0^0.0000^0.0000^0^^5635:1:1,271100:2:2^
+260801^3^0^0^0^0^0.0000^0.0000^0^^3180:1:1,4713:1:1,6607:1:1,271100:2:2^
+260803^2^0^27^27^1437^0.5170^0.6420^1^Highland Spider^1074:2:2^
+260804^2^0^28^28^0^0.0000^0.0000^0^Highland Lurker^1074:1:1,2251:1:1^
+260808^1^0^0^0^0^0.0000^0.0000^0^^15231:1:1^
 268622^2^0^22^22^1413^0.4892^0.7727^2^Encroaching Soldier^422:1:1,1800:1:1,2592:1:2^
 268623^1^0^23^23^1413^0.4890^0.7725^1^Outraged Pillager^^
+275044^4^0^0^0^0^0.0000^0.0000^0^^2592:1:2,4306:1:2,4705:1:1^
+275046^1^0^0^0^0^0.0000^0.0000^0^^284844:1:1^
 276020^1^0^13^13^1420^0.8230^0.4412^1^Riptear^2589:1:1,286326:1:1^
 @i^422^Dwarven Mild
 @i^730^Murloc Eye
+@i^770^Pointy Crocolisk Tooth
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^929^Healing Potion
@@ -227,6 +239,7 @@ GoldScout-export 9^89oqtthwke79^11
 @i^2217^Rectangular Shield
 @i^2219^Small Round Shield
 @i^2221^Targe Shield
+@i^2251^Gooey Spider Leg
 @i^2450^Briarthorn
 @i^2453^Bruiseweed
 @i^2455^Minor Mana Potion
@@ -274,10 +287,12 @@ GoldScout-export 9^89oqtthwke79^11
 @i^3385^Lesser Mana Potion
 @i^3401^Rough Crocolisk Scale
 @i^3402^Soft Patch of Fur
+@i^3667^Tender Crocolisk Meat
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
+@i^3685^Raptor Egg
 @i^3692^Hillsbrad Human Skull
 @i^3693^Humbert's Sword
 @i^3702^Bear Gall Bladder
@@ -298,6 +313,8 @@ GoldScout-export 9^89oqtthwke79^11
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4633^Heavy Bronze Lockbox
+@i^4705^Lambent Scale Pauldrons
+@i^4713^Silver-thread Cloak
 @i^4874^Clean Fishbones
 @i^5006^Khazgorm's Journal
 @i^5017^Nitroglycerin
@@ -330,6 +347,7 @@ GoldScout-export 9^89oqtthwke79^11
 @i^5524^Thick-shelled Clam
 @i^5569^Seaweed
 @i^5573^Green Leather Bag
+@i^5635^Sharp Claw
 @i^5637^Large Fang
 @i^5734^Super Reaper 6000 Blueprints
 @i^5784^Slimy Murloc Scale
@@ -356,6 +374,8 @@ GoldScout-export 9^89oqtthwke79^11
 @i^6557^Bard's Boots of Power
 @i^6565^Shimmering Gloves of the Whale
 @i^6574^Defender Bracers of Magic
+@i^6604^Dervish Cape of the Beast
+@i^6607^Dervish Leggings of Magic
 @i^6627^Mutant Scale Breastplate
 @i^6630^Seedcloud Buckler
 @i^6631^Living Root
@@ -395,6 +415,7 @@ GoldScout-export 9^89oqtthwke79^11
 @i^14747^Hulking Gauntlets
 @i^15017^Lupine Leggings of the Whale
 @i^15018^Lupine Vest of Frost Protection
+@i^15231^Splitting Hatchet of the Beast
 @i^15248^Gleaming Claymore of Intellect
 @i^15259^Hefty Battlehammer of Magic
 @i^15305^Feral Shoes of Arcane Wrath
@@ -420,21 +441,27 @@ GoldScout-export 9^89oqtthwke79^11
 @i^251349^Plans: Crusader's Chain Leggings
 @i^253986^Pattern: Filigreed Shining Circlet
 @i^268580^Intact Limbs
+@i^270866^Titan Relic
+@i^271100^Thicket Raptor Meat
 @i^271202^Witherbite Bracers
 @i^271208^Grip of Fear
 @i^271210^Tuskwrap Belt
 @i^271211^Vilewalkers
 @i^271213^Mirror of Rath'mael
+@i^273024^Glinteye Slippers
+@i^273029^Golemsight Long Gun
 @i^273457^Sorcerer Collar
 @i^273840^Cursed Murloc Eye
 @i^273842^Treacherous Treads
 @i^275443^Highly Toxic Strain
 @i^275895^Fading Echo
 @i^280438^Abominable Head
+@i^284844^Dragonmaw Dispatch
 @i^286326^Riptear's Heart
 @i^286980^Rotmender's Sash
 @q^422^1:0:0
 @q^730^1:7:1
+@q^770^0:15:0
 @q^818^2:7:1
 @q^858^1:0:0
 @q^929^1:0:0
@@ -481,6 +508,7 @@ GoldScout-export 9^89oqtthwke79^11
 @q^2217^0:4:0
 @q^2219^0:4:0
 @q^2221^0:4:0
+@q^2251^1:7:1
 @q^2450^1:7:1
 @q^2453^1:7:1
 @q^2455^1:0:0
@@ -528,10 +556,12 @@ GoldScout-export 9^89oqtthwke79^11
 @q^3385^1:0:0
 @q^3401^0:15:0
 @q^3402^0:15:0
+@q^3667^1:7:1
 @q^3669^0:15:0
 @q^3670^0:15:0
 @q^3674^0:15:0
 @q^3676^0:15:0
+@q^3685^1:7:1
 @q^3692^1:12:0
 @q^3693^1:12:0
 @q^3702^0:15:0
@@ -552,6 +582,8 @@ GoldScout-export 9^89oqtthwke79^11
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4633^2:15:0
+@q^4705^2:4:0
+@q^4713^2:4:0
 @q^4874^0:15:0
 @q^5006^1:12:0
 @q^5017^1:12:0
@@ -584,6 +616,7 @@ GoldScout-export 9^89oqtthwke79^11
 @q^5524^1:7:0
 @q^5569^0:15:0
 @q^5573^1:1:0
+@q^5635^1:7:1
 @q^5637^1:7:1
 @q^5734^1:12:0
 @q^5784^1:7:1
@@ -610,6 +643,8 @@ GoldScout-export 9^89oqtthwke79^11
 @q^6557^2:4:0
 @q^6565^2:4:0
 @q^6574^2:4:0
+@q^6604^2:4:0
+@q^6607^2:4:0
 @q^6627^3:4:0
 @q^6630^3:4:0
 @q^6631^3:2:0
@@ -649,6 +684,7 @@ GoldScout-export 9^89oqtthwke79^11
 @q^14747^2:4:0
 @q^15017^2:4:0
 @q^15018^2:4:0
+@q^15231^2:2:0
 @q^15248^2:2:0
 @q^15259^2:2:0
 @q^15305^2:4:0
@@ -674,17 +710,22 @@ GoldScout-export 9^89oqtthwke79^11
 @q^251349^3:9:0
 @q^253986^3:9:0
 @q^268580^1:12:0
+@q^270866^1:12:0
+@q^271100^1:12:0
 @q^271202^3:4:0
 @q^271208^3:4:0
 @q^271210^3:4:0
 @q^271211^3:4:0
 @q^271213^3:4:0
+@q^273024^3:4:0
+@q^273029^3:2:0
 @q^273457^3:4:0
 @q^273840^3:4:0
 @q^273842^3:4:0
 @q^275443^1:12:0
 @q^275895^0:15:0
 @q^280438^1:15:0
+@q^284844^1:12:0
 @q^286326^1:12:0
 @q^286980^3:4:0
 @m^1413^The Barrens
@@ -692,6 +733,7 @@ GoldScout-export 9^89oqtthwke79^11
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
+@m^1437^Wetlands
 @m^1440^Ashenvale
 @m^1442^Stonetalon Mountains
 @c^724^
@@ -1542,6 +1584,7 @@ GoldScout-export 9^89oqtthwke79^11
 @a^11911^356:4,376:3
 @a^11912^354:6,375:1,376:1
 @a^11913^354:2,375:1
+@a^260803^250:1
 @a^268622^309:2
 @a^268623^309:1
 @a^276020^176:1

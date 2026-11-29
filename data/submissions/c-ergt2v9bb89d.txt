@@ -1,4 +1,4 @@
-GoldScout-export 9^ergt2v9bb89d^31
+GoldScout-export 9^ergt2v9bb89d^32
 587^3^0^33^34^1434^0.3021^0.1895^3^Bloodscalp Warrior^1519:2:2,1708:1:1,4306:2:2,4338:1:1^
 588^12^0^34^35^1434^0.2509^0.1158^12^Bloodscalp Scout^1519:4:4,2592:1:2,2738:1:1,3771:1:1,4306:1:1,8747:1:1^
 595^6^0^34^35^1434^0.2571^0.1052^6^Bloodscalp Hunter^1519:1:1,4306:2:3^
@@ -46,8 +46,9 @@ GoldScout-export 9^ergt2v9bb89d^31
 1142^0^1^36^37^0^0.0000^0.0000^0^Mosh'Ogg Brute^^
 1152^27^0^35^36^1434^0.3999^0.2719^27^Snapjaw Crocolisk^770:12:12,3667:17:17,4104:5:5,12037:6:6^
 1421^1^0^31^31^1434^0.3798^0.0391^1^Private Merle^2592:1:1^
-1550^1^0^41^41^1434^0.3812^0.5030^1^Thrashtail Basilisk^11386:1:1^
+1550^6^0^41^42^1434^0.3952^0.5049^6^Thrashtail Basilisk^3918:2:2,4092:1:1,4093:1:1,11386:4:4,11387:1:1^
 1557^1^0^40^41^1434^0.3039^0.6678^1^Elder Mistvale Gorilla^2799:1:1,4097:1:1^
+1713^1^0^42^42^1434^0.3565^0.5529^1^Elder Shadowmaw Panther^4580:1:1^
 2635^2^0^38^38^1434^0.2587^0.2090^2^Elder Saltwater Crocolisk^770:2:2,3667:2:2,4105:1:1^
 3341^1^0^18^18^1413^0.4614^0.7541^1^Gann Stonespire^^
 3560^1^0^37^37^1434^0.2160^0.1464^1^Healing Ward^^
@@ -216,11 +217,13 @@ GoldScout-export 9^ergt2v9bb89d^31
 @i^3873^Plans: Golden Scale Cuirass
 @i^3877^Talon of Tethis
 @i^3879^Paw of Sin'Dall
+@i^3918^Singing Crystal Shard
 @i^3923^Water Elemental Bracers
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3940^Crochet Gloves
 @i^4045^Mistscape Bracers
+@i^4092^Prismatic Basilisk Scale
 @i^4093^Large Basilisk Tail
 @i^4097^Chipped Gorilla Tooth
 @i^4104^Snapjaw Crocolisk Skin
@@ -231,6 +234,7 @@ GoldScout-export 9^ergt2v9bb89d^31
 @i^4461^Raptor Hide
 @i^4539^Goldenbark Apple
 @i^4544^Mulgore Spice Bread
+@i^4580^Sabertooth Fang
 @i^4582^Soft Bushy Tail
 @i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
@@ -292,6 +296,7 @@ GoldScout-export 9^ergt2v9bb89d^31
 @i^10774^Fleshhide Shoulders
 @i^10776^Silky Spider Cape
 @i^11386^Squishy Basilisk Eye
+@i^11387^Basilisk Heart
 @i^11393^Small Bat Skull
 @i^11394^Bat Heart
 @i^12037^Mystery Meat
@@ -402,11 +407,13 @@ GoldScout-export 9^ergt2v9bb89d^31
 @q^3873^2:9:0
 @q^3877^1:12:0
 @q^3879^1:12:0
+@q^3918^1:12:0
 @q^3923^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
 @q^3940^0:4:0
 @q^4045^2:4:0
+@q^4092^0:15:0
 @q^4093^0:15:0
 @q^4097^0:15:0
 @q^4104^1:12:0
@@ -417,6 +424,7 @@ GoldScout-export 9^ergt2v9bb89d^31
 @q^4461^1:7:1
 @q^4539^1:0:0
 @q^4544^1:0:0
+@q^4580^0:15:0
 @q^4582^1:12:0
 @q^4584^0:15:0
 @q^4585^0:15:0
@@ -478,6 +486,7 @@ GoldScout-export 9^ergt2v9bb89d^31
 @q^10774^3:4:0
 @q^10776^3:4:0
 @q^11386^0:15:0
+@q^11387^0:15:0
 @q^11393^0:15:0
 @q^11394^0:15:0
 @q^12037^1:7:1
@@ -1380,8 +1389,9 @@ GoldScout-export 9^ergt2v9bb89d^31
 @a^1088^370:1
 @a^1152^87:2,88:7,107:5,108:5,127:8
 @a^1421^7:1
-@a^1550^207:1
+@a^1550^187:1,207:2,208:3
 @a^1557^266:1
+@a^1713^227:1
 @a^2635^64:1,85:1
 @a^3341^309:1
 @a^3560^44:1
@@ -1459,6 +1469,7 @@ GoldScout-export 9^ergt2v9bb89d^31
 @a^263307^251:1
 @a^269175^106:1
 @a^272228^290:1,310:1
+@t^1550^5:241
 @t^258522^1:63
 @t^258573^7:351
 @t^258574^5:378
