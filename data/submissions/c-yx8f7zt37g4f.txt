@@ -1,4 +1,4 @@
-GoldScout-export 9^yx8f7zt37g4f^48
+GoldScout-export 9^yx8f7zt37g4f^49
 92^13^0^39^40^1418^0.1435^0.3463^13^Rock Elemental^4552:1:1,4553:4:4,4784:7:7,7067:2:2,7848:4:4,7912:6:10,8150:1:1^
 681^5^0^30^31^1434^0.3399^0.1240^5^Young Stranglethorn Tiger^1686:2:2,12202:2:2^
 682^11^0^32^33^1434^0.4578^0.1521^11^Stranglethorn Tiger^1686:3:3,1687:1:1,12202:4:4^
@@ -321,6 +321,7 @@ GoldScout-export 9^yx8f7zt37g4f^48
 10617^1^0^26^26^1441^0.3798^0.3045^1^Galak Messenger^12564:1:1^
 10981^1^0^0^0^1459^0.0000^0.0000^0^^17643:1:1^
 10990^2^0^0^0^1459^0.0000^0.0000^0^^5120:1:1,17642:2:2^
+10991^2^0^0^0^1459^0.0000^0.0000^0^^^
 11561^1^0^37^43^2652^0.3325^0.0741^1^Undead Ravager^^
 11685^2^0^40^42^1414^0.3837^0.5795^2^Maraudine Priest^^
 11686^1^0^40^40^1414^0.3827^0.5796^1^Ghostly Raider^1710:1:1,4338:1:1,248690:1:1^
@@ -336,6 +337,9 @@ GoldScout-export 9^yx8f7zt37g4f^48
 11792^1^0^0^0^0^0.0000^0.0000^0^^^
 11793^1^0^0^0^0^0.0000^0.0000^0^^17684:1:1^
 11794^1^0^0^0^0^0.0000^0.0000^0^^15609:1:1^
+11837^2^0^0^0^1459^0.0000^0.0000^0^^^
+11839^3^0^0^0^1459^0.0000^0.0000^0^^^
+11840^1^0^0^0^1459^0.0000^0.0000^0^^^
 11949^1^0^0^0^1459^0.0000^0.0000^0^^14047:1:4,17327:1:1,17422:1:3^
 12046^1^0^49^49^1446^0.4120^0.5749^1^Gor'marok the Ravager^4338:1:1^
 12050^1^0^0^0^1459^0.0000^0.0000^0^^17422:1:1^
@@ -745,8 +749,11 @@ GoldScout-export 9^yx8f7zt37g4f^48
 @i^5871^Large Hoof
 @i^6149^Greater Mana Potion
 @i^6212^Head of Jammal'an
+@i^6289^Raw Longjaw Mud Snapper
+@i^6291^Raw Brilliant Smallfish
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
+@i^6308^Raw Bristle Whisker Catfish
 @i^6362^Raw Rockscale Cod
 @i^6409^Insignia Belt
 @i^6419^Glyphed Mitts
@@ -917,11 +924,14 @@ GoldScout-export 9^yx8f7zt37g4f^48
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
 @i^13491^Recipe: Elixir of the Mongoose
+@i^13758^Raw Redgill
+@i^13760^Raw Sunscale Salmon
 @i^13816^Fine Longsword
 @i^13818^Jagged Axe
 @i^13819^Balanced War Axe
 @i^13821^Bulky Maul
 @i^13824^Recurve Long Bow
+@i^13889^Raw Whitescale Salmon
 @i^14047^Runecloth
 @i^14169^Aboriginal Shoulder Pads
 @i^14199^Thistlefur Gloves of the Eagle
@@ -1365,8 +1375,11 @@ GoldScout-export 9^yx8f7zt37g4f^48
 @q^5871^0:15:0
 @q^6149^1:0:0
 @q^6212^1:12:0
+@q^6289^1:7:1
+@q^6291^1:7:1
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^6308^1:7:1
 @q^6362^1:7:1
 @q^6409^2:4:0
 @q^6419^2:4:0
@@ -1537,11 +1550,14 @@ GoldScout-export 9^yx8f7zt37g4f^48
 @q^13443^1:0:0
 @q^13446^1:0:0
 @q^13491^2:9:0
+@q^13758^1:7:1
+@q^13760^1:7:1
 @q^13816^0:2:0
 @q^13818^0:2:0
 @q^13819^0:2:0
 @q^13821^0:2:0
 @q^13824^0:2:0
+@q^13889^1:7:1
 @q^14047^1:7:1
 @q^14169^1:4:0
 @q^14199^2:4:0
@@ -1772,6 +1788,7 @@ GoldScout-export 9^yx8f7zt37g4f^48
 @m^1446^Tanaris
 @m^1447^Azshara
 @m^1448^Felwood
+@m^1454^Orgrimmar
 @m^1459^Alterac Valley
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -2242,10 +2259,13 @@ GoldScout-export 9^yx8f7zt37g4f^48
 @c^279269^
 @c^279270^
 @c^279271^
+@c^279938^
 @c^279943^
 @c^279959^
+@c^279969^
 @c^279972^
 @c^279973^
+@c^279979^
 @a^92^122:8,123:1,142:4
 @a^681^46:4,47:1
 @a^682^48:3,49:3,69:5
@@ -2567,4 +2587,6 @@ GoldScout-export 9^yx8f7zt37g4f^48
 @t^237614^3:100
 @t^237738^1:1
 @t^239942^1:9
+@f^1454^0^19^95^6289:11:11,6291:3:3,6308:5:5^133:19
+@f^1459^0^5^105^13758:1:1,13760:1:1,13889:3:3^
 @l^0^enUS

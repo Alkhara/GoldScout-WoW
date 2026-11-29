@@ -1,4 +1,4 @@
-GoldScout-export 9^0a7rwgsfyimd^30
+GoldScout-export 9^0a7rwgsfyimd^31
 334^1^0^26^26^1433^0.6427^0.5576^1^Gath'Ilzogg^3633:1:1^
 429^9^0^25^26^1433^0.7581^0.5341^9^Shadowhide Darkweaver^1075:3:3,2589:2:3,2592:1:2^
 430^1^0^18^19^1433^0.2249^0.2179^1^Redridge Mystic^1212:1:1^
@@ -74,6 +74,8 @@ GoldScout-export 9^0a7rwgsfyimd^30
 2021^7^0^11^11^1438^0.3244^0.3178^7^Bloodfeather Matriarch^159:1:1,3192:1:1,5204:1:1,17056:3:3^
 2022^16^0^5^6^1438^0.6043^0.7056^16^Timberling^159:1:1,1372:2:2,1380:1:1,2447:1:1,5168:8:8^
 2025^4^0^7^8^1438^0.5189^0.6944^4^Timberling Bark Ripper^4604:1:1^
+2029^2^0^9^10^1438^0.4286^0.3024^2^Timberling Mire Beast^765:1:1,2774:1:1,5170:2:2^
+2030^7^0^10^11^1438^0.4335^0.2844^7^Elder Timberling^2447:1:1,5170:3:3^
 2032^6^0^2^2^1438^0.5978^0.3547^6^Mangy Nightsaber^1376:1:1,1377:1:1,4865:2:2,7073:3:3,7074:1:1^
 2033^1^0^8^8^1438^0.3961^0.4500^1^Elder Nightsaber^4813:1:1^
 2034^2^0^10^11^1438^0.3924^0.2636^2^Feral Nightsaber^4813:1:1,4814:1:1^
@@ -246,6 +248,7 @@ GoldScout-export 9^0a7rwgsfyimd^30
 @i^159^Refreshing Spring Water
 @i^422^Dwarven Mild
 @i^730^Murloc Eye
+@i^765^Silverleaf
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
 @i^785^Mageroyal
@@ -340,6 +343,7 @@ GoldScout-export 9^0a7rwgsfyimd^30
 @i^2635^Loose Chain Belt
 @i^2763^Fisherman Knife
 @i^2766^Deft Stiletto
+@i^2774^Rust-covered Blunderbuss
 @i^2785^Stiff Recurve Bow
 @i^2794^An Old History Book
 @i^2798^Rethban Ore
@@ -426,6 +430,7 @@ GoldScout-export 9^0a7rwgsfyimd^30
 @i^5116^Long Tail Feather
 @i^5136^Torn Furry Ear
 @i^5168^Timberling Seed
+@i^5170^Mossy Tumor
 @i^5204^Bloodfeather Belt
 @i^5206^Bogling Root
 @i^5220^Gnarlpine Fang
@@ -577,6 +582,7 @@ GoldScout-export 9^0a7rwgsfyimd^30
 @q^159^1:0:0
 @q^422^1:0:0
 @q^730^1:7:1
+@q^765^1:7:1
 @q^769^1:7:1
 @q^770^0:15:0
 @q^785^1:7:1
@@ -671,6 +677,7 @@ GoldScout-export 9^0a7rwgsfyimd^30
 @q^2635^0:4:0
 @q^2763^0:2:0
 @q^2766^0:2:0
+@q^2774^0:2:0
 @q^2785^0:2:0
 @q^2794^1:12:0
 @q^2798^1:12:0
@@ -757,6 +764,7 @@ GoldScout-export 9^0a7rwgsfyimd^30
 @q^5116^1:7:1
 @q^5136^0:15:0
 @q^5168^1:12:0
+@q^5170^1:12:0
 @q^5204^1:12:0
 @q^5206^1:0:0
 @q^5220^1:12:0
@@ -2008,6 +2016,8 @@ GoldScout-export 9^0a7rwgsfyimd^30
 @a^2021^106:1,126:6
 @a^2022^272:1,291:2,292:13
 @a^2025^270:3,289:1
+@a^2029^108:1,128:1
+@a^2030^108:7
 @a^2032^131:1,151:4,152:1
 @a^2033^167:1
 @a^2034^107:1,108:1
@@ -2109,6 +2119,8 @@ GoldScout-export 9^0a7rwgsfyimd^30
 @t^2020^1:54
 @t^2021^6:178
 @t^2025^4:173
+@t^2029^2:55
+@t^2030^6:141
 @t^2034^2:82
 @t^2042^6:407
 @t^2043^2:135

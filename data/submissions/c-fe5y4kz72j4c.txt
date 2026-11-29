@@ -1,4 +1,4 @@
-GoldScout-export 9^fe5y4kz72j4c^9
+GoldScout-export 9^fe5y4kz72j4c^10
 3098^10^0^1^2^1411^0.4406^0.6524^10^Mottled Boar^117:1:1,1367:1:1,1370:1:1,2652:1:1,2653:1:1,3365:1:1,4865:5:5,7098:5:5^
 3101^14^0^3^4^1411^0.4426^0.5645^14^Vile Familiar^117:1:1,1364:2:2,1366:1:1,1369:3:3,1370:1:1,1377:1:1,2589:4:4,2650:1:1,2651:1:1,2654:1:1,2656:1:1,3365:1:1,6487:6:6^
 3102^5^0^3^4^1411^0.4442^0.5504^5^Felstalker^1380:1:1,4865:1:1,7073:3:3,7074:2:2^
@@ -24,12 +24,19 @@ GoldScout-export 9^fe5y4kz72j4c^9
 3206^8^0^8^9^1411^0.6684^0.8743^8^Voodoo Troll^2589:2:3^
 3207^8^0^8^9^1411^0.6657^0.8661^8^Hexed Troll^1411:1:1,1421:1:1,2138:1:1,2212:1:1,2589:2:3^
 3281^1^0^4^4^1411^0.4035^0.6700^1^Sarkoth^1367:1:1,4905:1:1,7099:1:1^
-3989^9^0^18^19^1442^0.6801^0.5338^9^Venture Co. Logger^1769:1:1,1813:1:1,2589:1:2,2592:1:2,14159:1:1^
-3991^1^0^20^20^1442^0.7094^0.5524^1^Venture Co. Deforester^2589:1:2^
+3989^10^0^18^19^1442^0.6776^0.5257^10^Venture Co. Logger^1769:1:1,1813:1:1,2589:2:3,2592:1:2,14159:1:1^
+3991^1^0^19^20^1442^0.7094^0.5524^1^Venture Co. Deforester^2589:1:2^
+3992^3^0^20^21^1442^0.6380^0.3951^3^Venture Co. Engineer^814:2:2,954:1:1,2589:2:5,4364:1:1^
+3993^1^0^22^22^1442^0.6353^0.3981^1^Venture Co. Machine Smith^^
 3999^14^0^20^22^1442^0.7264^0.6089^14^Windshear Digger^929:2:2,2592:4:7^
 4003^4^0^20^21^1442^0.7382^0.5932^4^Windshear Geomancer^818:1:1,2592:1:2^
 4004^5^0^21^22^1442^0.7294^0.6109^5^Windshear Overlord^2589:1:1,2592:1:2,4306:1:1,13136:1:1^
+4070^1^0^20^20^1442^0.6423^0.3968^1^Venture Co. Builder^^
+4202^1^0^27^27^1442^0.6279^0.4034^1^Gerenzo Wrenchwhistle^5736:1:1^
 8996^8^0^10^14^1411^0.5284^0.0836^8^Voidwalker Minion^^
+11915^1^0^16^17^1442^0.5808^0.9051^1^Gogger Rock Keeper^2589:1:3^
+264081^7^0^28^28^1412^0.3292^0.0887^7^Gloomrise Spinner^878:2:2,1081:1:1,1475:1:1,3931:1:1,211853:1:1,273181:3:3^
+264096^5^0^28^29^1412^0.3349^0.0952^5^Gnawed Corpse^6530:1:1,273001:4:4^
 266849^9^0^5^6^1411^0.5177^0.5959^9^Ridgeshade Lurker^1476:6:6,2590:1:1,5465:5:9^
 266850^6^0^5^6^1411^0.5204^0.5996^6^Ridgeshade Creeper^1476:3:3,2590:3:3,5465:5:6^
 266851^1^0^8^8^1411^0.4922^0.5683^1^Ukorsbane^275722:1:1^
@@ -37,8 +44,12 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^814^Flask of Oil
 @i^818^Tigerseye
+@i^878^Fist-sized Spinneret
 @i^929^Healing Potion
+@i^954^Scroll of Strength
+@i^1081^Crisp Spider Meat
 @i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
 @i^1367^Ragged Leather Boots
@@ -58,6 +69,7 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @i^1422^Worn Leather Gloves
 @i^1425^Worn Leather Vest
 @i^1430^Patchwork Gloves
+@i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1513^Old Greatsword
 @i^1769^Canvas Shoulderpads
@@ -87,7 +99,9 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @i^3370^Patchwork Belt
 @i^3373^Patchwork Bracers
 @i^3820^Stranglekelp
+@i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
+@i^4364^Coarse Blasting Powder
 @i^4536^Shiny Red Apple
 @i^4577^Compact Shotgun
 @i^4813^Small Leather Collar
@@ -110,10 +124,14 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @i^4905^Sarkoth's Mangled Claw
 @i^5465^Small Spider Leg
 @i^5466^Scorpid Stinger
+@i^5736^Gerenzo's Mechanical Arm
 @i^6289^Raw Longjaw Mud Snapper
 @i^6291^Raw Brilliant Smallfish
 @i^6308^Raw Bristle Whisker Catfish
+@i^6359^Firefin Snapper
+@i^6457^Rusted Engineering Parts
 @i^6487^Vile Familiar Head
+@i^6530^Nightcrawlers
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7098^Splintered Tusk
@@ -125,13 +143,20 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @i^14159^Pagan Shoes of the Owl
 @i^21113^Watertight Trunk
 @i^211787^Scroll: LOWER PING WHOMEVER
+@i^211853^Scroll: VOCE WELL
+@i^273001^Gloomrise Toxin Sample
+@i^273181^Crystalline Silk
 @i^275722^Ukor's Lost Pack
 @i^277128^Bloodtalon Matriarch Eggs
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^814^1:7:1
 @q^818^2:7:1
+@q^878^0:7:0
 @q^929^1:0:0
+@q^954^1:0:0
+@q^1081^1:7:1
 @q^1364^0:4:0
 @q^1366^0:4:0
 @q^1367^0:4:0
@@ -151,6 +176,7 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @q^1422^0:4:0
 @q^1425^0:4:0
 @q^1430^0:4:0
+@q^1475^1:7:1
 @q^1476^0:15:0
 @q^1513^0:2:0
 @q^1769^0:4:0
@@ -180,7 +206,9 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @q^3370^0:4:0
 @q^3373^0:4:0
 @q^3820^1:7:1
+@q^3931^0:15:0
 @q^4306^1:7:1
+@q^4364^1:7:1
 @q^4536^1:0:0
 @q^4577^2:2:0
 @q^4813^0:15:0
@@ -203,10 +231,14 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @q^4905^1:12:0
 @q^5465^1:7:1
 @q^5466^1:7:1
+@q^5736^1:12:0
 @q^6289^1:7:1
 @q^6291^1:7:1
 @q^6308^1:7:1
+@q^6359^1:7:1
+@q^6457^0:15:0
 @q^6487^1:12:0
+@q^6530^1:0:0
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7098^0:15:0
@@ -218,9 +250,13 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @q^14159^2:4:0
 @q^21113^1:15:0
 @q^211787^1:0:0
+@q^211853^1:0:0
+@q^273001^1:12:0
+@q^273181^1:12:0
 @q^275722^1:12:0
 @q^277128^1:12:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1442^Stonetalon Mountains
 @m^1454^Orgrimmar
 @c^118^
@@ -1498,12 +1534,19 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @a^3206^353:8
 @a^3207^333:1,353:7
 @a^3281^268:1
-@a^3989^212:1,213:4,214:1,233:2,234:1
+@a^3989^193:1,212:1,213:4,214:1,233:2,234:1
 @a^3991^234:1
+@a^3992^152:2,172:1
+@a^3993^152:1
 @a^3999^234:2,254:12
 @a^4003^234:3,254:1
 @a^4004^234:1,254:4
+@a^4070^152:1
+@a^4202^172:1
 @a^8996^30:8
+@a^11915^371:1
+@a^264081^26:6,46:1
+@a^264096^26:4,46:1
 @a^266849^210:2,230:2,250:5
 @a^266850^230:2,250:4
 @a^266851^229:1
@@ -1534,6 +1577,6 @@ GoldScout-export 9^fe5y4kz72j4c^9
 @t^266849^9:469
 @t^266850^6:231
 @t^268530^1:51
-@f^1442^0^3^174^3820:1:1,21113:2:2^214:3
+@f^1442^0^12^174^3820:1:1,6289:1:1,6359:4:4,6457:2:2,21113:4:4^192:9,214:3
 @f^1454^0^32^150^6289:23:23,6291:2:2,6308:7:7^133:32
 @l^0^enUS
