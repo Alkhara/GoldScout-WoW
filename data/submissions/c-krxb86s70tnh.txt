@@ -1,4 +1,4 @@
-GoldScout-export 8^krxb86s70tnh^33
+GoldScout-export 8^krxb86s70tnh^34
 3^3^0^24^25^1431^0.2264^0.3632^3^Comecarnes^884:2:2,929:1:1,2592:1:2^
 36^6^0^11^12^1436^0.5411^0.3504^6^Gólem de la cosecha^732:1:1,814:2:2,1274:2:2,1497:1:1,255007:1:1^
 40^4^0^6^7^1429^0.6165^0.5378^4^Minero klbold^1181:1:1,2646:1:1^
@@ -145,6 +145,12 @@ GoldScout-export 8^krxb86s70tnh^33
 1961^1^0^11^11^1426^0.7828^0.3789^1^Sarnagarra^3173:1:1,3183:1:1,9745:1:1^
 2044^2^0^26^26^1453^0.4374^0.7106^1^Espíritu abandonado^^
 2089^7^0^25^26^1437^0.2582^0.2105^7^Crocolisco gigante de Los Humedales^770:4:4,3348:6:6,3667:1:1^
+2185^1^0^12^14^1439^0.4038^0.2837^1^Trillador de la Costa Oscura^2608:1:1^
+2189^8^0^10^11^1439^0.4534^0.3708^8^Duende vil^2589:3:6,3370:1:1,5336:3:3^
+2190^7^0^11^12^1439^0.4627^0.3782^7^Grel salvaje^1495:1:1,5336:1:1^
+2202^2^0^12^13^1439^0.3970^0.2723^2^Correcostas Brumagris^5523:1:1^
+2203^1^0^13^14^1439^0.3994^0.2682^1^Profeta Brumagris^730:1:1^
+2212^7^0^12^13^1439^0.4660^0.3777^7^Sátiro Deth'ryll^2589:3:6,3305:1:1,5338:1:1^
 2240^12^0^32^33^1416^0.5024^0.7842^12^Asaltante de caminos de la Hermandad^4306:3:5,5113:1:1^
 2241^9^0^33^34^1416^0.4712^0.8188^9^Ladrón de la Hermandad^3779:1:1,3827:1:1,4306:1:2,5113:2:2^
 2242^1^0^35^35^1416^0.5755^0.4924^1^Espía de la Hermandad^5113:1:1^
@@ -400,6 +406,7 @@ GoldScout-export 8^krxb86s70tnh^33
 @i^2589^Paño de lino
 @i^2591^Paño trogg sucio
 @i^2592^Paño de lana
+@i^2608^Ámbar gris de trillanodonte
 @i^2611^Sílex rudimentario
 @i^2629^Llave de caja fuerte de intrépido
 @i^2646^Pantalones de anillas sueltas
@@ -449,11 +456,13 @@ GoldScout-export 8^krxb86s70tnh^33
 @i^3299^Canino fracturado
 @i^3300^Pata de conejo
 @i^3301^Canino afilado
+@i^3305^Leotardos de agua estancada
 @i^3336^Taladro de carne
 @i^3337^Estandarte de guerra Faucedraco
 @i^3348^Piel de crocolisco gigante
 @i^3349^Bolsa de Shida
 @i^3365^Brazales deshilachados
+@i^3370^Cinturón de retales
 @i^3375^Brazales percal
 @i^3378^Cinturón brocado
 @i^3379^Brazales brocados
@@ -519,6 +528,8 @@ GoldScout-export 8^krxb86s70tnh^33
 @i^5198^Vara para remover galletas
 @i^5243^Eructo flamígero
 @i^5334^Puerto con 99 años de antigüedad
+@i^5336^Pendiente grell
+@i^5338^Lacre de piedra lunar antiguo
 @i^5446^Brazal elemental roto
 @i^5465^Pata de araña pequeña
 @i^5523^Percebe pequeño
@@ -790,6 +801,7 @@ GoldScout-export 8^krxb86s70tnh^33
 @q^2589^1:7:1
 @q^2591^0:15:0
 @q^2592^1:7:1
+@q^2608^0:15:0
 @q^2611^1:12:0
 @q^2629^1:13:0
 @q^2646^0:4:0
@@ -839,11 +851,13 @@ GoldScout-export 8^krxb86s70tnh^33
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3301^0:15:0
+@q^3305^2:4:0
 @q^3336^2:2:0
 @q^3337^1:12:0
 @q^3348^1:12:0
 @q^3349^1:12:0
 @q^3365^0:4:0
+@q^3370^0:4:0
 @q^3375^0:4:0
 @q^3378^0:4:0
 @q^3379^0:4:0
@@ -909,6 +923,8 @@ GoldScout-export 8^krxb86s70tnh^33
 @q^5198^3:2:0
 @q^5243^3:2:0
 @q^5334^1:12:0
+@q^5336^1:12:0
+@q^5338^1:12:0
 @q^5446^0:15:0
 @q^5465^1:7:1
 @q^5523^1:7:0
@@ -1058,6 +1074,7 @@ GoldScout-export 8^krxb86s70tnh^33
 @m^1434^Vega de Tuercespina
 @m^1436^Páramos de Poniente
 @m^1437^Los Humedales
+@m^1439^Costa Oscura
 @m^1453^Ciudad de Ventormenta
 @m^2548^Clarofluvial
 @c^118^
@@ -2393,6 +2410,12 @@ GoldScout-export 8^krxb86s70tnh^33
 @a^1961^155:1
 @a^2044^288:1
 @a^2089^65:2,85:4,103:1
+@a^2185^108:1
+@a^2189^148:3,149:5
+@a^2190^149:7
+@a^2202^107:2
+@a^2203^107:1
+@a^2212^149:7
 @a^2240^271:3,309:2,329:5,330:1,349:1
 @a^2241^309:1,328:1,329:6,330:1
 @a^2242^191:1
@@ -2435,6 +2458,11 @@ GoldScout-export 8^krxb86s70tnh^33
 @a^276009^171:1
 @a^276111^236:1
 @t^1110^2:146
+@t^2189^6:341
+@t^2190^7:406
+@t^2202^2:57
+@t^2203^1:77
+@t^2212^7:429
 @t^2368^4:313
 @t^2369^1:39
 @t^2370^1:143
