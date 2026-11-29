@@ -1,4 +1,4 @@
-GoldScout-export 9^h2ijrp233o8c^42
+GoldScout-export 9^h2ijrp233o8c^43
 232^1^0^23^23^1424^0.3328^0.3467^1^Farmer Ray^^
 587^6^0^33^34^1434^0.3102^0.1790^6^Bloodscalp Warrior^1520:2:2,2751:1:1,3901:1:1,3915:3:3,4306:2:4^
 588^21^0^34^35^1434^0.2607^0.0999^21^Bloodscalp Scout^1708:1:1,2592:1:2,2749:1:1,3771:1:1,3808:1:1,3915:8:8,4052:1:1,4306:4:6^
@@ -316,10 +316,10 @@ GoldScout-export 9^h2ijrp233o8c^42
 5053^1^0^0^0^0^0.0000^0.0000^0^^3181:1:3,3401:1:3,4348:1:1^
 5055^2^0^0^0^0^0.0000^0.0000^0^^4604:1:1,4605:1:1,4606:1:1^
 5056^1^0^0^0^0^0.0000^0.0000^0^^6444:1:1^
-5616^1^0^41^41^1446^0.6333^0.2872^1^Wastewander Thief^^
-5617^1^0^42^43^1446^0.6572^0.3661^1^Wastewander Shadow Mage^4338:1:2^
+5616^6^0^40^41^1446^0.6506^0.3222^6^Wastewander Thief^4306:1:1,4338:1:2,4424:1:1,6149:1:1,8483:4:4^
+5617^4^0^42^43^1446^0.6504^0.3700^4^Wastewander Shadow Mage^4338:1:2^
 5618^1^0^41^41^1446^0.6338^0.2844^1^Wastewander Bandit^4338:1:1,8483:1:1^
-5623^2^0^44^45^1446^0.6556^0.3712^2^Wastewander Assassin^^
+5623^7^0^44^45^1446^0.6431^0.3713^7^Wastewander Assassin^3928:1:1,4306:1:2,4338:1:2,8402:2:2^
 5756^1^0^0^0^0^0.0000^0.0000^0^^6444:1:1^
 5761^2^0^0^0^0^0.0000^0.0000^0^^2455:1:1^
 5797^1^0^25^25^1413^0.4640^0.6725^1^Aean Swiftriver^10621:1:1^
@@ -698,6 +698,7 @@ GoldScout-export 9^h2ijrp233o8c^42
 @i^4412^Schematic: Moonsight Rifle
 @i^4419^Scroll of Intellect III
 @i^4421^Scroll of Protection III
+@i^4424^Scroll of Spirit III
 @i^4435^Mote of Myzrael
 @i^4459^Brittle Dragon Bone
 @i^4460^Ripped Wing Webbing
@@ -772,6 +773,7 @@ GoldScout-export 9^h2ijrp233o8c^42
 @i^5871^Large Hoof
 @i^5881^Head of Kelris
 @i^6037^Truesilver Bar
+@i^6149^Greater Mana Potion
 @i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
 @i^6311^22 Pound Catfish
@@ -842,6 +844,7 @@ GoldScout-export 9^h2ijrp233o8c^42
 @i^8365^Raw Mithril Head Trout
 @i^8366^Bloated Mithril Head Trout
 @i^8386^Pattern: Big Voodoo Robe
+@i^8402^Pattern: Tough Scorpid Helm
 @i^8483^Wastewander Water Pouch
 @i^8748^Double Mail Coif
 @i^8749^Crochet Hat
@@ -1278,6 +1281,7 @@ GoldScout-export 9^h2ijrp233o8c^42
 @q^4412^2:9:0
 @q^4419^1:0:0
 @q^4421^1:0:0
+@q^4424^1:0:0
 @q^4435^1:12:0
 @q^4459^0:15:0
 @q^4460^0:15:0
@@ -1352,6 +1356,7 @@ GoldScout-export 9^h2ijrp233o8c^42
 @q^5871^0:15:0
 @q^5881^1:12:0
 @q^6037^2:7:1
+@q^6149^1:0:0
 @q^6303^1:7:1
 @q^6308^1:7:1
 @q^6311^1:15:0
@@ -1422,6 +1427,7 @@ GoldScout-export 9^h2ijrp233o8c^42
 @q^8365^1:7:1
 @q^8366^2:15:0
 @q^8386^2:9:0
+@q^8402^2:9:0
 @q^8483^1:12:0
 @q^8748^0:4:0
 @q^8749^0:4:0
@@ -2693,10 +2699,10 @@ GoldScout-export 9^h2ijrp233o8c^42
 @a^4789^128:1,148:2
 @a^4802^128:3
 @a^4803^128:5
-@a^5616^112:1
-@a^5617^153:1
+@a^5616^112:1,132:2,133:3
+@a^5617^152:2,153:2
 @a^5618^112:1
-@a^5623^153:2
+@a^5623^152:4,153:3
 @a^5797^269:1
 @a^5798^269:1
 @a^5799^269:1
@@ -2755,7 +2761,10 @@ GoldScout-export 9^h2ijrp233o8c^42
 @t^2732^1:210
 @t^2735^1:141
 @t^3291^1:486
+@t^5616^4:175
+@t^5617^3:240
 @t^5618^1:33
+@t^5623^5:206
 @t^14123^8:438
 @t^269756^1:155
 @f^1413^0^10^225^3820:1:3,6303:1:1,6358:6:6,6361:1:1,20708:1:1^152:10
