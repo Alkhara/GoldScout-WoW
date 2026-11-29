@@ -1,4 +1,4 @@
-GoldScout-export 9^xmbtg5aos5ot^34
+GoldScout-export 9^xmbtg5aos5ot^35
 1787^7^0^54^55^1422^0.4321^0.6844^7^Bourreau Squelette^14047:2:2,14619:5:5^
 1789^13^0^55^56^1422^0.4224^0.6877^13^Acolyte Squelette^14047:4:5,14619:10:10^
 1794^1^0^54^55^1422^0.4537^0.7009^1^Goule dévastée^^
@@ -17,6 +17,10 @@ GoldScout-export 9^xmbtg5aos5ot^34
 2926^1^0^47^48^1425^0.7254^0.6209^1^Traqueur Crins-d'argent^4583:1:1,12208:1:1^
 2927^1^0^42^43^1425^0.2718^0.6896^1^Chouettard vicieux^12207:1:1^
 2929^1^0^46^47^1425^0.5421^0.5420^1^Chouettard sauvage^^
+2952^6^0^3^4^1412^0.5947^0.7915^6^Huran Dos-hirsute^159:1:1,1364:1:1,2589:2:2,4536:1:1,4770:4:4^
+2955^13^0^1^2^1412^0.4761^0.8013^13^Trotteur des plaines^1364:2:2,1376:2:2,1377:1:1,1378:1:1,4739:7:7,4740:7:7,4757:6:6,5571:1:1,7096:7:7,7097:4:4^
+2961^12^0^3^3^1412^0.4741^0.8876^12^Puma des montagnes^1364:1:1,1366:1:1,1380:1:1,3363:1:1,4742:10:10,4865:5:5,7073:2:2,7074:8:8^
+2966^13^0^3^4^1412^0.5317^0.8154^13^Sanglier de guerre^117:1:1,1364:1:1,1369:1:1,1376:1:1,4848:8:8,4849:8:8,4865:7:7,7098:6:6^
 3098^10^0^1^2^1411^0.4451^0.6887^10^Sanglier tacheté^117:2:2,1364:1:1,1370:1:1,2211:1:1,2650:1:1,4865:3:3,7098:6:6^
 3101^24^0^3^4^1411^0.4472^0.5654^24^Vil quasit^117:1:1,159:3:3,1364:3:3,1369:2:2,1380:4:5,2210:1:1,2211:1:1,2589:6:6,2654:2:2,2656:1:1,3363:1:1,3365:1:1^
 3102^8^0^3^4^1411^0.4415^0.5497^8^Traqueur corrompu^2211:1:1,3363:1:1,4865:3:3,7073:2:2,7074:3:3^
@@ -73,6 +77,7 @@ GoldScout-export 9^xmbtg5aos5ot^34
 8542^3^0^57^59^1423^0.4243^0.3687^3^Chante-mort^14047:1:1^
 8551^1^0^56^56^1423^0.2654^0.1170^1^Invocateur des ténèbres^12840:1:1^
 8553^1^0^54^54^1423^0.2657^0.1496^1^Nécromancien^14047:1:3^
+8554^1^0^5^5^1412^0.6054^0.7812^1^Chef Brochaigu Mantépine^1364:1:1,10459:1:1^
 8596^17^0^53^54^1423^0.2051^0.6272^17^Chien pestiféré chétif^4583:7:7,4584:1:1,8146:1:1,12203:5:5,12208:10:10,248695:1:1,281017:1:1^
 8597^5^0^55^56^1423^0.6088^0.5329^5^Chien pestiféré^4583:1:1,4584:1:1,12203:2:2,12208:2:2^
 8598^6^0^57^58^1423^0.4663^0.3434^6^Chien pestiféré frénétique^12203:4:4,12208:4:4^
@@ -412,10 +417,12 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @i^1074^Patte d'araignée
 @i^1181^Parchemin d'esprit
 @i^1364^Gilet rapiécé en cuir
+@i^1366^Pantalon rapiécé en cuir
 @i^1369^Ceinture rapiécée en cuir
 @i^1370^Brassards rapiécés en cuir
 @i^1374^Chaussures râpées
 @i^1376^Cape râpée
+@i^1377^Gants râpés
 @i^1378^Pantalon râpé
 @i^1380^Robe râpée
 @i^1411^Vieux bâton usé
@@ -517,11 +524,18 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @i^4603^Jaune-queue tacheté cru
 @i^4604^Tête de champignon sylvestre
 @i^4696^Chope de Tidesippe de Lapidis
+@i^4739^Viande de trotteur des plaines
+@i^4740^Plume de trotteur des plaines
+@i^4742^Peau de puma des montagnes
+@i^4757^Coquilles d'oeuf brisées
+@i^4770^Ceinture de Dos-hirsute
 @i^4784^Pierre morte
 @i^4787^Poix ardente
 @i^4791^Eau enchantée
 @i^4813^Petit collier en cuir
 @i^4814^Croc décoloré
+@i^4848^Groin de sanglier de guerre
+@i^4849^Flanc de sanglier de guerre
 @i^4859^Médaillon de la Lame ardente
 @i^4862^Queue de scorpide ouvrier
 @i^4865^Peau détruite
@@ -542,6 +556,7 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @i^5465^Petite patte d'araignée
 @i^5471^Viande de cerf
 @i^5524^Palourde à coque épaisse
+@i^5571^Petite bourse noire
 @i^5572^Petite bourse verte
 @i^5758^Coffret en mithril
 @i^5759^Coffret de thorium
@@ -571,6 +586,8 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @i^7076^Essence de terre
 @i^7077^Coeur de feu
 @i^7078^Essence de feu
+@i^7096^Plume arrachée
+@i^7097^Viande de mollet
 @i^7098^Défense brisée
 @i^7099^Pinces endommagées
 @i^7100^Ichor gluant
@@ -662,6 +679,7 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @i^10381^Ceinturon de commandant de l'aigle
 @i^10385^Bottes d'Hypérion de chevalerie
 @i^10388^Heaume d'Hypérion de chevalerie
+@i^10459^Tête du chef Brochaigu Mantépine
 @i^10999^Souillefer
 @i^11078^Clé du coffret à relique
 @i^11126^Tablette de Kurniya
@@ -1058,10 +1076,12 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @q^1074^0:15:0
 @q^1181^1:0:0
 @q^1364^0:4:0
+@q^1366^0:4:0
 @q^1369^0:4:0
 @q^1370^0:4:0
 @q^1374^0:4:0
 @q^1376^0:4:0
+@q^1377^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
 @q^1411^0:2:0
@@ -1163,11 +1183,18 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @q^4603^1:7:1
 @q^4604^1:0:0
 @q^4696^3:4:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4742^1:12:0
+@q^4757^0:15:0
+@q^4770^1:12:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
 @q^4813^0:15:0
 @q^4814^0:15:0
+@q^4848^1:12:0
+@q^4849^1:12:0
 @q^4859^1:12:0
 @q^4862^1:12:0
 @q^4865^0:15:0
@@ -1188,6 +1215,7 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @q^5465^1:7:1
 @q^5471^1:7:1
 @q^5524^1:7:0
+@q^5571^1:1:0
 @q^5572^1:1:0
 @q^5758^2:15:0
 @q^5759^2:15:0
@@ -1217,6 +1245,8 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @q^7076^2:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7098^0:15:0
 @q^7099^0:15:0
 @q^7100^0:15:0
@@ -1308,6 +1338,7 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @q^10381^2:4:0
 @q^10385^2:4:0
 @q^10388^2:4:0
+@q^10459^1:12:0
 @q^10999^1:12:0
 @q^11078^1:13:0
 @q^11126^1:12:0
@@ -3018,6 +3049,10 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @a^2926^254:1
 @a^2927^265:1
 @a^2929^210:1
+@a^2952^311:1,312:3,331:2
+@a^2955^309:6,328:1,329:5,330:1
+@a^2961^348:4,349:6,350:2
+@a^2966^310:3,330:9,351:1
 @a^3098^268:2,269:3,288:5
 @a^3101^208:6,228:9,229:9
 @a^3102^208:4,209:1,228:1,229:2
@@ -3058,6 +3093,7 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @a^8542^92:1,166:2
 @a^8551^45:1
 @a^8553^45:1
+@a^8554^312:1
 @a^8596^204:1,222:1,224:1,243:3,246:4,262:2,263:4,265:1
 @a^8597^193:1,211:1,212:1,231:2
 @a^8598^103:1,123:1,151:1,152:3
@@ -3096,6 +3132,10 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @a^272307^107:1
 @a^275662^91:12,111:6
 @a^275663^91:9,111:3
+@t^2952^6:166
+@t^2955^12:317
+@t^2961^12:410
+@t^2966^13:544
 @t^3098^9:347
 @t^3101^24:848
 @t^3102^8:154
@@ -3117,6 +3157,7 @@ GoldScout-export 9^xmbtg5aos5ot^34
 @t^3192^1:27
 @t^3206^6:203
 @t^3207^8:240
+@t^8554^1:16
 @t^9878^7:480
 @t^9879^6:380
 @t^266849^4:447
