@@ -1,4 +1,4 @@
-GoldScout-export 8^kmkq1x1obbz0^42
+GoldScout-export 8^kmkq1x1obbz0^43
 587^6^0^33^34^1434^0.3353^0.1586^6^Bloodscalp Warrior^1519:2:2,2745:1:1,3901:3:3,3915:2:2,4306:1:2^
 588^20^0^34^35^1434^0.2485^0.1216^20^Bloodscalp Scout^1519:2:2,3781:1:1,3794:1:1,3915:6:6,4306:4:6^
 595^13^0^34^35^1434^0.2485^0.1184^13^Bloodscalp Hunter^1519:1:1,1708:1:1,1710:1:1,2592:1:2,2745:1:1,3771:1:1,3785:1:1,3915:2:2,4306:4:6,262889:1:1,277957:1:1^
@@ -392,6 +392,12 @@ GoldScout-export 8^kmkq1x1obbz0^42
 7727^44^0^43^44^1444^0.6864^0.3966^44^Grimtotem Shaman^1645:1:1,3928:3:3,4019:1:1,4306:7:11,4338:18:24,4601:3:3,6149:1:1,9460:1:2,14604:1:1,213547:1:1^
 7847^1^0^46^46^1446^0.6174^0.3783^1^Caliph Scorpidsting^8723:1:1^
 7848^2^0^46^46^1444^0.5526^0.5376^2^Lurking Feral Scar^8973:2:2^
+7855^10^0^44^45^1446^0.7253^0.4560^10^Southsea Pirate^1645:1:1,3964:1:1,4338:1:1,9260:2:2,20519:3:3^
+7856^4^0^44^45^1446^0.7284^0.4539^4^Southsea Freebooter^3927:2:2,4338:1:1,20519:2:2^
+7857^4^0^44^45^1446^0.7346^0.4815^4^Southsea Dock Worker^4306:1:1,4338:2:4,9276:2:2,20519:1:1^
+7858^2^0^44^44^1446^0.7287^0.4754^2^Southsea Swashbuckler^3927:2:2^
+7883^1^0^45^45^1446^0.7308^0.4697^1^Andre Firebeard^9246:1:1^
+8203^1^0^47^47^1446^0.7239^0.4641^1^Kregg Keelhaul^3928:1:1,7529:1:1,20519:1:1^
 8996^11^0^42^43^1446^0.6095^0.3455^11^Voidwalker Minion^^
 10720^3^0^27^28^1441^0.2143^0.3196^3^Galak Assassin^^
 10756^5^0^28^29^1441^0.3579^0.3561^5^Scalding Elemental^9451:3:7^
@@ -586,6 +592,7 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @i^3940^Crochet Gloves
 @i^3941^Crochet Pants
 @i^3943^Crochet Vest
+@i^3964^Thick Cloak
 @i^3986^Protective Pavise
 @i^3989^Blocking Targe
 @i^4001^Overlinked Chain Boots
@@ -714,6 +721,7 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @i^7475^Regal Cuffs of Spirit
 @i^7492^Captain's Cloak of Agility
 @i^7525^Gossamer Bracers of the Sorcerer
+@i^7529^Cabalist Helm of the Monkey
 @i^7718^Herod's Shoulder
 @i^7721^Hand of Righteousness
 @i^7726^Aegis of the Scarlet Commander
@@ -739,7 +747,9 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @i^8749^Crochet Hat
 @i^8973^Thick Yeti Hide
 @i^9237^Woodpaw Gnoll Mane
+@i^9246^Firebeard's Head
 @i^9260^Volatile Rum
+@i^9276^Pirate's Footlocker
 @i^9294^Recipe: Wildvine Potion
 @i^9369^Iridescent Sprite Darter Wing
 @i^9371^Gordunni Orb
@@ -839,6 +849,7 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @i^19936^Dried Scorpid Carapace
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
+@i^20519^Southsea Pirate Hat
 @i^211784^Scroll: WUBBA WUBBA
 @i^211853^Scroll: VOCE WELL
 @i^211854^Scroll: OMIT KESA
@@ -1029,6 +1040,7 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @q^3940^0:4:0
 @q^3941^0:4:0
 @q^3943^0:4:0
+@q^3964^0:4:0
 @q^3986^0:4:0
 @q^3989^0:4:0
 @q^4001^0:4:0
@@ -1157,6 +1169,7 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @q^7475^2:4:0
 @q^7492^2:4:0
 @q^7525^2:4:0
+@q^7529^2:4:0
 @q^7718^3:4:0
 @q^7721^3:2:0
 @q^7726^3:4:0
@@ -1182,7 +1195,9 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @q^8749^0:4:0
 @q^8973^1:12:0
 @q^9237^1:12:0
+@q^9246^1:12:0
 @q^9260^1:0:0
+@q^9276^1:15:0
 @q^9294^2:9:0
 @q^9369^1:12:0
 @q^9371^1:12:0
@@ -1282,6 +1297,7 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @q^19936^0:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
+@q^20519^1:12:0
 @q^211784^1:0:0
 @q^211853^1:0:0
 @q^211854^1:0:0
@@ -1742,6 +1758,12 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @a^7727^153:30,154:1,173:12,193:1
 @a^7847^152:1
 @a^7848^211:2
+@a^7855^174:6,194:4
+@a^7856^174:2,194:2
+@a^7857^194:4
+@a^7858^194:2
+@a^7883^194:1
+@a^8203^194:1
 @a^8996^112:1,132:5,151:4,152:1
 @a^10720^124:3
 @a^10756^126:1,147:4
@@ -1894,6 +1916,12 @@ GoldScout-export 8^kmkq1x1obbz0^42
 @t^7726^106:6418
 @t^7727^40:1579
 @t^7847^1:88
+@t^7855^9:503
+@t^7856^4:159
+@t^7857^4:152
+@t^7858^2:132
+@t^7883^1:48
+@t^8203^1:59
 @t^8996^11:520
 @t^10928^5:238
 @t^11560^8:423
