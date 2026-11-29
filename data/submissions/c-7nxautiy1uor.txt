@@ -1,4 +1,4 @@
-GoldScout-export 9^7nxautiy1uor^7
+GoldScout-export 9^7nxautiy1uor^8
 3^5^0^24^25^1431^0.2218^0.3556^5^Flesh Eater^884:1:1,887:1:1,1819:1:1,2592:3:4,3378:1:1,4412:1:1,4606:1:1,5529:2:2,6530:2:2^
 205^12^0^28^29^1431^0.6269^0.4473^12^Nightbane Dark Runner^1205:1:1,1755:1:1,1758:1:1,248686:1:1^
 206^7^0^29^30^1431^0.7255^0.6938^7^Nightbane Vile Fang^1808:1:1,1831:1:1,4064:1:1,248687:1:1^
@@ -14,6 +14,7 @@ GoldScout-export 9^7nxautiy1uor^7
 681^11^0^30^31^1434^0.3355^0.1118^11^Young Stranglethorn Tiger^1686:2:2,1687:2:2,5637:1:1,12202:2:2^
 683^9^0^30^31^1434^0.4160^0.1145^9^Young Panther^1686:2:2,1687:2:2^
 775^2^0^32^32^1434^0.4043^0.0841^2^Kurzen's Agent^1708:1:1,2592:1:3,4306:1:1^
+858^1^0^36^36^1435^0.2373^0.6599^1^Sorrow Spinner^4585:1:1,5637:1:1^
 909^1^0^25^25^1431^0.4961^0.7649^1^Defias Night Blade^422:1:1^
 910^1^0^26^27^1431^0.4961^0.7649^1^Defias Enchanter^2592:1:1,255724:1:1^
 920^7^0^30^31^1431^0.7385^0.7795^7^Nightbane Tainted One^1205:1:1,1782:1:1,3385:1:1^
@@ -30,6 +31,8 @@ GoldScout-export 9^7nxautiy1uor^7
 1715^3^0^0^0^0^0.0000^0.0000^0^^2909:1:1,3379:1:1,4306:2:3^
 1716^1^0^0^0^0^0.0000^0.0000^0^^2926:1:1,252817:1:1,273827:1:1^
 1717^1^0^0^0^0^0.0000^0.0000^0^^273811:1:1^
+1754^1^0^31^31^1453^0.7251^0.3544^1^Lord Gregor Lescovar^1711:1:1^
+1755^1^0^30^30^1453^0.7247^0.3552^1^Marzon the Silent Blade^4306:1:2,262888:1:1^
 2044^1^0^25^25^1429^0.8559^0.6962^1^Forlorn Spirit^2592:1:1^
 2240^11^0^32^33^1416^0.5791^0.6840^11^Syndicate Footpad^4306:4:6,4338:1:1,5113:1:1,6986:1:1^
 2241^7^0^33^34^1416^0.5831^0.6746^7^Syndicate Thief^2592:1:1,4306:2:3,5113:1:1,7086:1:1^
@@ -80,6 +83,7 @@ GoldScout-export 9^7nxautiy1uor^7
 @i^1705^Lesser Moonstone
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
+@i^1711^Scroll of Stamina II
 @i^1712^Scroll of Spirit II
 @i^1747^Linked Chain Boots
 @i^1755^Reinforced Chain Boots
@@ -125,6 +129,7 @@ GoldScout-export 9^7nxautiy1uor^7
 @i^4474^Ravenwood Bow
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4585^Dripping Spider Mandible
 @i^4603^Raw Spotted Yellowtail
 @i^4606^Spongy Morel
 @i^4708^Bright Belt
@@ -170,6 +175,8 @@ GoldScout-export 9^7nxautiy1uor^7
 @i^15223^Jagged Star of the Falcon
 @i^16967^Feralas Ahi
 @i^16968^Sar'theris Striker
+@i^16969^Savage Coast Blue Sailfin
+@i^16970^Misty Reed Mahi Mahi
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
@@ -178,6 +185,8 @@ GoldScout-export 9^7nxautiy1uor^7
 @i^21113^Watertight Trunk
 @i^21114^Rumsey Rum Dark
 @i^21150^Iron Bound Trunk
+@i^21151^Rumsey Rum Black Label
+@i^21228^Mithril Bound Trunk
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^252817^Pattern: Totemic Leather Helm
@@ -206,6 +215,7 @@ GoldScout-export 9^7nxautiy1uor^7
 @q^1705^2:7:1
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^1711^1:0:0
 @q^1712^1:0:0
 @q^1747^0:4:0
 @q^1755^0:4:0
@@ -251,6 +261,7 @@ GoldScout-export 9^7nxautiy1uor^7
 @q^4474^2:2:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4585^0:15:0
 @q^4603^1:7:1
 @q^4606^1:0:0
 @q^4708^2:4:0
@@ -296,6 +307,8 @@ GoldScout-export 9^7nxautiy1uor^7
 @q^15223^2:2:0
 @q^16967^1:15:0
 @q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
@@ -304,6 +317,8 @@ GoldScout-export 9^7nxautiy1uor^7
 @q^21113^1:15:0
 @q^21114^1:0:0
 @q^21150^1:15:0
+@q^21151^1:0:0
+@q^21228^1:15:0
 @q^248686^1:0:1
 @q^248687^1:0:1
 @q^252817^3:9:0
@@ -321,9 +336,12 @@ GoldScout-export 9^7nxautiy1uor^7
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
 @m^1434^Stranglethorn Vale
+@m^1435^Swamp of Sorrows
 @m^1441^Thousand Needles
 @m^1443^Desolace
 @m^1444^Feralas
+@m^1445^Dustwallow Marsh
+@m^1453^Stormwind City
 @c^118^
 @c^858^
 @c^929^
@@ -895,12 +913,15 @@ GoldScout-export 9^7nxautiy1uor^7
 @a^681^26:5,46:4,47:2
 @a^683^28:1,48:8
 @a^775^28:2
+@a^858^264:1
 @a^909^309:1
 @a^910^309:1
 @a^920^314:7
 @a^948^144:5
 @a^949^144:2
 @a^1251^327:1
+@a^1754^154:1
+@a^1755^154:1
 @a^2044^277:1
 @a^2240^271:8,291:2,292:1
 @a^2241^251:1,271:5,291:1
@@ -934,6 +955,7 @@ GoldScout-export 9^7nxautiy1uor^7
 @a^4249^233:1
 @a^6170^314:4
 @a^11562^305:1
+@t^1754^1:29
 @t^4107^16:1598
 @t^4109^8:830
 @t^4139^3:460
@@ -946,7 +968,9 @@ GoldScout-export 9^7nxautiy1uor^7
 @t^4154^9:602
 @t^4158^1:137
 @f^1424^0^12^225^3820:3:6,13881:1:1,21113:7:7,21114:1:2^271:8,288:4
-@f^1434^0^3^225^8365:1:1,21150:2:2^48:3
+@f^1434^0^9^225^4603:1:1,6359:1:1,6362:1:1,8365:1:1,16969:1:1,21150:2:2,21151:1:1,21228:2:2^48:3,265:3,305:3
+@f^1435^0^6^225^4603:2:2,6359:1:1,6362:3:3,16970:1:1^337:4,376:2
 @f^1443^0^28^225^4603:6:6,6357:1:1,6358:4:4,6359:2:2,6362:15:15,16968:1:1^305:28
 @f^1444^0^8^225^13757:3:3,13758:4:4,13760:1:1,16967:1:1^212:8
+@f^1445^0^6^225^6308:2:2,8365:4:4^151:6
 @l^0^enUS

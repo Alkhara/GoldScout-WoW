@@ -1,4 +1,4 @@
-GoldScout-export 9^0sgwye9takkd^46
+GoldScout-export 9^0sgwye9takkd^48
 92^4^0^39^40^1418^0.4143^0.7743^4^Rock Elemental^4553:1:1,4627:3:3,4784:3:3,7067:1:1,8150:1:1^
 232^1^0^23^23^1424^0.3328^0.3861^1^Farmer Ray^1485:1:1,4538:1:1^
 587^7^0^33^34^1434^0.3373^0.1551^7^Bloodscalp Warrior^1519:4:4,3901:4:4,3915:3:3,4306:3:4^
@@ -296,6 +296,9 @@ GoldScout-export 9^0sgwye9takkd^46
 4379^5^0^38^39^1445^0.3235^0.2236^5^Darkmist Silkspinner^1074:1:1,4585:1:1,5637:1:1,5884:5:13,12205:1:1,262889:1:1^
 4386^1^0^36^36^1445^0.3463^0.3460^1^Withervine Bark Ripper^3780:1:1^
 4391^1^0^37^37^1445^0.4068^0.4827^1^Swamp Ooze^4636:1:1,20766:1:1^
+4392^1^0^39^39^1445^0.5282^0.5612^1^Corrosive Swamp Ooze^3794:1:1^
+4404^33^0^42^43^1445^0.5560^0.6284^33^Muckshell Scrabbler^1645:3:3,3928:1:1,4603:2:3,6149:1:1,7973:11:11^
+4405^34^0^43^44^1445^0.5516^0.6285^34^Muckshell Razorclaw^1645:2:2,4419:1:1,4603:1:2,7973:10:10,15163:1:1^
 4411^6^0^36^37^1445^0.3739^0.4195^6^Darkfang Lurker^4585:5:5,5959:2:2,12205:2:2^
 4412^3^0^38^39^1445^0.3780^0.5129^3^Darkfang Creeper^4337:1:1,4585:1:1,12205:2:2^
 4413^4^0^35^36^1445^0.3916^0.2599^4^Darkfang Spider^4585:1:1,5959:3:3,12205:1:1^
@@ -347,6 +350,7 @@ GoldScout-export 9^0sgwye9takkd^46
 4829^1^0^0^0^0^0.0000^0.0000^0^^^
 4832^1^0^0^0^0^0.0000^0.0000^0^^5881:1:1^
 4834^9^0^35^36^1445^0.3950^0.2626^9^Theramore Infiltrator^3827:1:1,4306:2:5,4338:1:1^
+4841^1^0^45^45^1445^0.5009^0.5477^1^Deadmire^5945:1:1^
 5044^1^0^36^36^1445^0.4254^0.3839^1^Theramore Skirmisher^4306:1:2^
 5045^1^0^36^36^1445^0.4254^0.3839^1^Private Hallan^^
 5477^1^0^39^39^1435^0.5066^0.3793^1^Noboru the Cudgel^6196:1:1^
@@ -489,6 +493,7 @@ GoldScout-export 9^0sgwye9takkd^46
 @i^1524^Skullsplitter Tusk
 @i^1532^Shrunken Head
 @i^1630^Broken Electro-lantern
+@i^1645^Moonberry Juice
 @i^1679^Korg Bat
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
@@ -645,6 +650,7 @@ GoldScout-export 9^0sgwye9takkd^46
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
 @i^4402^Small Flame Sac
+@i^4419^Scroll of Intellect III
 @i^4421^Scroll of Protection III
 @i^4424^Scroll of Spirit III
 @i^4428^Spider Palp
@@ -747,7 +753,9 @@ GoldScout-export 9^0sgwye9takkd^46
 @i^5877^Cracked Silithid Carapace
 @i^5881^Head of Kelris
 @i^5884^Unpopped Darkmist Eye
+@i^5945^Deadmire's Tooth
 @i^5959^Acidic Venom Sac
+@i^6149^Greater Mana Potion
 @i^6166^Coyote Jawbone
 @i^6196^Noboru's Cudgel
 @i^6226^Bloody Apron
@@ -844,6 +852,7 @@ GoldScout-export 9^0sgwye9takkd^46
 @i^15125^Robust Gloves of the Whale
 @i^15132^Cutthroat's Armguards of the Tiger
 @i^15136^Cutthroat's Belt of the Tiger
+@i^15163^Imposing Bracers of Intellect
 @i^15211^Militant Shortsword of the Eagle
 @i^15213^Mercenary Blade of the Falcon
 @i^15226^Giant Club of the Defender
@@ -973,6 +982,7 @@ GoldScout-export 9^0sgwye9takkd^46
 @q^1524^1:12:0
 @q^1532^1:12:0
 @q^1630^0:15:0
+@q^1645^1:0:0
 @q^1679^2:2:0
 @q^1686^0:15:0
 @q^1687^0:15:0
@@ -1129,6 +1139,7 @@ GoldScout-export 9^0sgwye9takkd^46
 @q^4337^1:7:1
 @q^4338^1:7:1
 @q^4402^1:7:1
+@q^4419^1:0:0
 @q^4421^1:0:0
 @q^4424^1:0:0
 @q^4428^0:15:0
@@ -1231,7 +1242,9 @@ GoldScout-export 9^0sgwye9takkd^46
 @q^5877^1:12:0
 @q^5881^1:12:0
 @q^5884^1:12:0
+@q^5945^1:12:0
 @q^5959^1:12:0
+@q^6149^1:0:0
 @q^6166^1:12:0
 @q^6196^0:2:0
 @q^6226^3:4:0
@@ -1328,6 +1341,7 @@ GoldScout-export 9^0sgwye9takkd^46
 @q^15125^2:4:0
 @q^15132^2:4:0
 @q^15136^2:4:0
+@q^15163^2:4:0
 @q^15211^2:2:0
 @q^15213^2:2:0
 @q^15226^2:2:0
@@ -1854,6 +1868,9 @@ GoldScout-export 9^0sgwye9takkd^46
 @a^4379^86:5
 @a^4386^126:1
 @a^4391^188:1
+@a^4392^230:1
+@a^4404^250:7,251:26
+@a^4405^250:15,251:18,271:1
 @a^4411^147:1,167:5
 @a^4412^188:1,206:1,207:1
 @a^4413^88:1,106:1,108:2
@@ -1868,6 +1885,7 @@ GoldScout-export 9^0sgwye9takkd^46
 @a^4802^128:1,148:2
 @a^4803^128:1
 @a^4834^87:4,107:1,108:2,127:1,128:1
+@a^4841^210:1
 @a^5044^148:1
 @a^5045^148:1
 @a^5477^150:1
@@ -1992,6 +2010,9 @@ GoldScout-export 9^0sgwye9takkd^46
 @t^2894^4:121
 @t^2945^1:1
 @t^3560^12:604
+@t^4392^1:50
+@t^4404^32:1012
+@t^4405^34:1147
 @t^254560^12:390
 @t^255769^7:334
 @t^255770^10:442
