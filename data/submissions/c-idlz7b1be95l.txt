@@ -1,4 +1,4 @@
-GoldScout-export 9^idlz7b1be95l^35
+GoldScout-export 9^idlz7b1be95l^36
 232^1^0^23^23^1424^0.3381^0.3484^1^Farmer Ray^^
 590^1^0^13^14^1436^0.4544^0.7018^1^Defias Looter^^
 598^3^0^0^0^0^0.0000^0.0000^0^^414:1:1,1813:1:1,2592:2:2^
@@ -91,10 +91,10 @@ GoldScout-export 9^idlz7b1be95l^35
 2451^1^0^25^25^1424^0.3543^0.4603^1^Farmer Kalaba^2592:1:1,4538:1:1^
 2503^5^0^27^28^1424^0.2825^0.5562^5^Hillsbrad Foreman^3692:1:1,4306:1:2^
 2552^1^0^30^30^1417^0.3366^0.3926^1^Witherbark Troll^4306:1:1^
-2559^8^0^30^31^1417^0.4822^0.4489^8^Highland Strider^3685:5:5,4461:2:2,12184:3:3^
+2559^23^0^30^31^1417^0.6029^0.4403^23^Highland Strider^1696:4:4,3685:12:12,4461:9:9,4512:5:5,12184:6:6,248689:1:1^
 2562^2^0^32^33^1417^0.3416^0.4029^2^Boulderfist Ogre^2592:1:1^
-2563^3^0^32^33^1417^0.4728^0.4044^3^Plains Creeper^1074:1:1,1081:2:2,2251:1:1,3182:1:1^
-2578^1^0^32^32^1417^0.3029^0.4073^1^Young Mesa Buzzard^5116:1:1,11418:1:1^
+2563^17^0^32^33^1417^0.6359^0.4626^17^Plains Creeper^878:7:7,1074:9:9,1081:9:9,2251:10:10,3182:4:4,4337:1:1,4585:1:1,5637:1:1,15285:1:1,278225:5:5^
+2578^2^0^31^32^1417^0.4935^0.4359^2^Young Mesa Buzzard^1464:1:1,5116:2:2,11418:1:1^
 2676^3^0^22^22^1442^0.6388^0.4009^3^Compact Harvest Reaper^^
 3100^9^0^8^9^1411^0.4275^0.1896^9^Elder Mottled Boar^769:6:6,3171:3:3,14099:1:1^
 3122^2^0^6^7^1411^0.4085^0.3688^2^Bloodtalon Taillasher^4878:2:2^
@@ -345,6 +345,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @i^1418^Worn Leather Belt
 @i^1420^Worn Leather Bracers
 @i^1423^Worn Leather Pants
+@i^1464^Buzzard Talon
 @i^1468^Murloc Fin
 @i^1475^Small Venom Sac
 @i^1478^Scroll of Protection II
@@ -354,6 +355,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @i^1505^Warped Cloak
 @i^1511^Commoner's Sword
 @i^1516^Worn Hatchet
+@i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
 @i^1735^Worn Mail Pants
 @i^1737^Worn Mail Vest
@@ -480,8 +482,10 @@ GoldScout-export 9^idlz7b1be95l^35
 @i^4292^Pattern: Green Woolen Bag
 @i^4294^Pattern: Hillman's Belt
 @i^4306^Silk Cloth
+@i^4337^Thick Spider's Silk
 @i^4428^Spider Palp
 @i^4461^Raptor Hide
+@i^4512^Highland Raptor Eye
 @i^4537^Tel'Abim Banana
 @i^4538^Snapvine Watermelon
 @i^4542^Moist Cornbread
@@ -489,6 +493,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @i^4561^Scalping Tomahawk of Magic
 @i^4566^Sturdy Quarterstaff of Magic
 @i^4568^Grunt Axe of Healing
+@i^4585^Dripping Spider Mandible
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
@@ -648,6 +653,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @i^15014^Lupine Buckler of Arcane Protection
 @i^15110^Rigid Belt of Arcane Wrath
 @i^15118^Rigid Tunic of the Beast
+@i^15285^Archer's Longbow
 @i^15298^Grizzly Buckler of Spirit
 @i^15300^Grizzly Gloves
 @i^15308^Feral Cord of Magic
@@ -695,6 +701,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @i^277267^Faladiel's Heart
 @i^277269^Kuramaa's Mask
 @i^277936^Glittering Sunstone
+@i^278225^Surgical Spidersilk
 @i^278242^Duskbat Wing Membrane
 @i^278243^Darkhound Hide
 @i^278244^Vile Fin Murloc Skin
@@ -728,6 +735,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @q^1418^0:4:0
 @q^1420^0:4:0
 @q^1423^0:4:0
+@q^1464^0:15:0
 @q^1468^1:7:1
 @q^1475^1:7:1
 @q^1478^1:0:0
@@ -737,6 +745,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @q^1505^0:4:0
 @q^1511^0:2:0
 @q^1516^0:2:0
+@q^1696^0:15:0
 @q^1697^0:15:0
 @q^1735^0:4:0
 @q^1737^0:4:0
@@ -863,8 +872,10 @@ GoldScout-export 9^idlz7b1be95l^35
 @q^4292^2:9:0
 @q^4294^2:9:0
 @q^4306^1:7:1
+@q^4337^1:7:1
 @q^4428^0:15:0
 @q^4461^1:7:1
+@q^4512^1:12:0
 @q^4537^1:0:0
 @q^4538^1:0:0
 @q^4542^1:0:0
@@ -872,6 +883,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @q^4561^2:2:0
 @q^4566^2:2:0
 @q^4568^2:2:0
+@q^4585^0:15:0
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
@@ -1031,6 +1043,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @q^15014^2:4:0
 @q^15110^2:4:0
 @q^15118^2:4:0
+@q^15285^2:2:0
 @q^15298^2:4:0
 @q^15300^1:4:0
 @q^15308^2:4:0
@@ -1078,6 +1091,7 @@ GoldScout-export 9^idlz7b1be95l^35
 @q^277267^1:12:0
 @q^277269^1:12:0
 @q^277936^1:12:0
+@q^278225^1:12:0
 @q^278242^1:12:0
 @q^278243^1:12:0
 @q^278244^1:12:0
@@ -2194,10 +2208,10 @@ GoldScout-export 9^idlz7b1be95l^35
 @a^2451^187:1
 @a^2503^205:2,225:3
 @a^2552^146:1
-@a^2559^144:1,170:3,172:1,189:1,208:1,209:1
+@a^2559^113:1,144:1,153:6,170:3,172:1,189:1,192:3,193:1,208:1,209:1,212:1,213:2,214:1
 @a^2562^146:1,167:1
-@a^2563^145:1,170:1,172:1
-@a^2578^166:1
+@a^2563^133:1,145:1,153:1,170:1,172:1,192:1,193:4,212:1,213:6
+@a^2578^166:1,193:1
 @a^2676^152:2,172:1
 @a^3100^68:7,88:1,108:1
 @a^3122^148:2
@@ -2376,10 +2390,10 @@ GoldScout-export 9^idlz7b1be95l^35
 @t^2449^4:99
 @t^2503^3:75
 @t^2552^1:59
-@t^2559^3:199
+@t^2559^17:879
 @t^2562^2:74
-@t^2563^1:41
-@t^2578^1:40
+@t^2563^15:748
+@t^2578^2:44
 @t^2676^3:154
 @t^3282^1:243
 @t^3712^1:906

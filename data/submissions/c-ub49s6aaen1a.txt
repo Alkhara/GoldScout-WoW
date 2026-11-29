@@ -1,4 +1,4 @@
-GoldScout-export 6^ub49s6aaen1a^28
+GoldScout-export 6^ub49s6aaen1a^29
 92^3^0^39^40^1418^0.1529^0.3511^3^Rock Elemental^4552:1:1,4553:1:1,4784:2:2,7848:1:1,8150:1:1^
 757^4^0^35^36^1435^0.5491^0.3014^4^Lost One Fisherman^3779:1:1,4306:3:7,258530:1:1^
 759^7^0^36^37^1435^0.5954^0.2534^7^Lost One Hunter^3771:1:1,3802:1:1,4306:1:1,4338:1:1,248692:1:1,262889:1:1^
@@ -45,8 +45,12 @@ GoldScout-export 6^ub49s6aaen1a^28
 4857^1^0^0^0^0^0.0000^0.0000^0^^4552:1:1,7912:1:2^
 4860^1^0^0^0^0^0.0000^0.0000^0^^4552:1:1^
 4863^1^0^0^0^0^0.0000^0.0000^0^^1702:1:1,4093:1:1^
+5229^11^0^40^41^1444^0.7800^0.3386^11^Gordunni Ogre^4306:2:3,4338:3:5^
+5232^5^0^42^43^1444^0.7741^0.3310^5^Gordunni Brute^1645:1:1,8705:1:1,248691:1:1^
+5237^10^0^41^42^1444^0.7647^0.3130^10^Gordunni Ogre Mage^4338:3:4,5011:1:1,248709:1:1^
 5268^1^0^41^42^1444^0.5827^0.5602^1^Ironfur Bear^11409:1:1^
 5272^1^0^44^44^1444^0.5305^0.4674^1^Grizzled Ironfur Bear^11409:1:1,11411:1:1^
+5278^14^0^43^45^1444^0.6900^0.4718^14^Sprite Darter^4402:2:2,4460:3:3,6444:1:1,7909:1:1,9369:5:7,213545:1:1^
 5307^1^0^42^42^1444^0.5823^0.5601^1^Vale Screecher^6444:1:1^
 5308^2^0^45^46^1444^0.5566^0.4901^2^Rogue Vale Screecher^6826:1:1^
 5419^1^0^43^43^1446^0.5137^0.3960^1^Glasshide Basilisk^9437:1:1^
@@ -112,6 +116,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 7405^2^0^0^0^0^0.0000^0.0000^0^^7481:1:1,12037:1:1,19937:1:1^
 7604^1^0^0^0^0^0.0000^0.0000^0^^8548:1:1,274648:1:1^
 7608^1^0^0^0^0^0.0000^0.0000^0^^^
+7726^1^0^42^42^1444^0.6669^0.4771^1^Grimtotem Naturalist^^
 7768^57^0^25^25^1425^0.3324^0.7050^57^Witherbark Bloodling^^
 7795^1^0^0^0^0^0.0000^0.0000^0^^9234:1:1,10661:1:1,274652:1:1^
 7796^1^0^0^0^0^0.0000^0.0000^0^^274644:1:1^
@@ -321,6 +326,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @i^4638^Reinforced Steel Lockbox
 @i^4736^Mistscape Sash
 @i^4784^Lifeless Stone
+@i^5011^Welken Ring
 @i^5116^Long Tail Feather
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
@@ -369,6 +375,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @i^8483^Wastewander Water Pouch
 @i^8548^Divino-matic Rod
 @i^8623^OOX-17 TN Distress Beacon
+@i^8705^OOX-22 FE Distress Beacon
 @i^8723^Caliph Scorpidsting's Head
 @i^8746^Interlaced Cowl
 @i^8750^Thick Leather Hat
@@ -378,6 +385,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @i^9293^Recipe: Magic Resistance Potion
 @i^9322^Undamaged Venom Sac
 @i^9355^Hoop Earring
+@i^9369^Iridescent Sprite Darter Wing
 @i^9408^Ironshod Bludgeon
 @i^9412^Galgann's Fireblaster
 @i^9418^Stoneslayer
@@ -467,6 +475,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
+@i^248709^Waylaid Crate: Expert Ingots
 @i^248710^Waylaid Crate: Expert Parts
 @i^252846^Pattern: Skycaller's Leather Shoes
 @i^252871^Pattern: Mender's Leather Gauntlets
@@ -621,6 +630,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @q^4638^2:15:0
 @q^4736^2:4:0
 @q^4784^0:15:0
+@q^5011^2:4:0
 @q^5116^1:7:1
 @q^5128^0:15:0
 @q^5133^0:15:0
@@ -669,6 +679,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @q^8483^1:12:0
 @q^8548^1:0:0
 @q^8623^2:12:0
+@q^8705^2:12:0
 @q^8723^1:12:0
 @q^8746^0:4:0
 @q^8750^0:4:0
@@ -678,6 +689,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @q^9293^2:9:0
 @q^9322^1:12:0
 @q^9355^0:15:0
+@q^9369^1:12:0
 @q^9408^3:2:0
 @q^9412^3:2:0
 @q^9418^3:2:0
@@ -767,6 +779,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @q^248693^1:0:1
 @q^248699^1:0:1
 @q^248708^2:0:1
+@q^248709^2:0:1
 @q^248710^2:0:1
 @q^252846^3:9:0
 @q^252871^3:9:0
@@ -1467,8 +1480,12 @@ GoldScout-export 6^ub49s6aaen1a^28
 @a^4846^29:3,47:9,48:1,49:6,67:5
 @a^4851^67:1
 @a^4856^66:2,67:2
+@a^5229^115:1,135:8,156:2
+@a^5232^114:1,135:3,156:1
+@a^5237^114:2,115:3,135:4,136:1
 @a^5268^231:1
 @a^5272^190:1
+@a^5278^193:11,194:3
 @a^5307^231:1
 @a^5308^190:1,211:1
 @a^5419^150:1
@@ -1488,6 +1505,7 @@ GoldScout-export 6^ub49s6aaen1a^28
 @a^5618^132:11,133:1
 @a^5622^92:1
 @a^5623^132:1,151:2,152:3,153:2
+@a^7726^193:1
 @a^7768^246:2,247:2,266:12,267:2,286:34,287:5
 @a^7847^151:1
 @a^7872^369:1
