@@ -1,8 +1,8 @@
-GoldScout-export 9^0sb8zshq8772^34
-6^10^0^1^2^1429^0.4929^0.3614^10^Kobold Vermin^159:1:1,755:6:6,1367:1:1,1368:1:1,1370:1:1,2589:3:3,4536:1:1,247834:1:1^
+GoldScout-export 9^0sb8zshq8772^35
+6^18^0^1^2^1429^0.5006^0.3622^18^Kobold Vermin^159:2:2,755:10:10,1367:1:1,1368:1:1,1370:1:1,2589:4:4,2650:1:1,3365:1:1,4536:1:1,247834:1:1,247839:2:2^
 69^3^0^2^2^1429^0.4921^0.3751^3^Timber Wolf^750:2:2,2672:1:1,3365:2:2,4865:1:1,7073:1:1,7074:1:1^
 92^10^0^39^40^1418^0.4376^0.8351^10^Rock Elemental^4552:4:4,4553:3:3,4784:4:4,7848:5:5,7912:1:1,9900:1:1^
-257^1^0^3^3^1429^0.4963^0.3534^1^Kobold Worker^1378:1:1^
+257^12^0^3^3^1429^0.5086^0.3561^12^Kobold Worker^755:2:2,1364:2:2,1369:1:1,1378:1:1,2589:4:4,3363:1:1,4536:2:2,247839:6:6^
 299^7^0^1^1^1429^0.4862^0.3850^7^Young Wolf^750:6:6,1366:1:1,1368:1:1,1370:1:1,2672:2:2,4865:5:5,7074:3:3^
 667^21^0^39^40^1434^0.4618^0.3869^21^Skullsplitter Warrior^1520:6:6,1524:4:4,1708:1:1,2725:1:1,2732:1:1,2751:1:1,4306:4:7,4338:2:2,8151:1:1,8153:1:3,9885:1:1,262889:1:1^
 669^5^0^41^42^1434^0.4639^0.4059^5^Skullsplitter Hunter^1520:1:1,1524:2:2,4306:1:1,8151:2:2^
@@ -380,9 +380,11 @@ GoldScout-export 9^0sb8zshq8772^34
 @i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
 @i^1210^Shadowgem
+@i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
 @i^1367^Ragged Leather Boots
 @i^1368^Ragged Leather Gloves
+@i^1369^Ragged Leather Belt
 @i^1370^Ragged Leather Bracers
 @i^1378^Frayed Pants
 @i^1411^Withered Staff
@@ -431,6 +433,7 @@ GoldScout-export 9^0sb8zshq8772^34
 @i^2608^Threshadon Ambergris
 @i^2643^Loose Chain Bracers
 @i^2645^Loose Chain Gloves
+@i^2650^Flimsy Chain Boots
 @i^2672^Stringy Wolf Meat
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
@@ -463,6 +466,7 @@ GoldScout-export 9^0sb8zshq8772^34
 @i^3305^Brackwater Leggings
 @i^3314^Ceremonial Leather Gloves
 @i^3358^Khadgar's Whisker
+@i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3373^Patchwork Bracers
 @i^3374^Calico Belt
@@ -796,6 +800,7 @@ GoldScout-export 9^0sb8zshq8772^34
 @i^216483^Witherbark Mallet
 @i^217161^Torn Mystical Scroll
 @i^247834^Nibbled-On Book
+@i^247839^Stolen Book
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248690^Waylaid Crate: Earthly Expert Herbs
@@ -887,9 +892,11 @@ GoldScout-export 9^0sb8zshq8772^34
 @q^1179^1:0:0
 @q^1181^1:0:0
 @q^1210^2:7:1
+@q^1364^0:4:0
 @q^1366^0:4:0
 @q^1367^0:4:0
 @q^1368^0:4:0
+@q^1369^0:4:0
 @q^1370^0:4:0
 @q^1378^0:4:0
 @q^1411^0:2:0
@@ -938,6 +945,7 @@ GoldScout-export 9^0sb8zshq8772^34
 @q^2608^0:15:0
 @q^2643^0:4:0
 @q^2645^0:4:0
+@q^2650^0:4:0
 @q^2672^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
@@ -970,6 +978,7 @@ GoldScout-export 9^0sb8zshq8772^34
 @q^3305^2:4:0
 @q^3314^2:4:0
 @q^3358^1:7:1
+@q^3363^0:4:0
 @q^3365^0:4:0
 @q^3373^0:4:0
 @q^3374^0:4:0
@@ -1303,6 +1312,7 @@ GoldScout-export 9^0sb8zshq8772^34
 @q^216483^1:0:0
 @q^217161^1:15:0
 @q^247834^1:15:0
+@q^247839^1:12:0
 @q^248683^1:0:1
 @q^248686^1:0:1
 @q^248690^1:0:1
@@ -2310,10 +2320,10 @@ GoldScout-export 9^0sb8zshq8772^34
 @c^279987^
 @c^279990^
 @c^286152^
-@a^6^149:9,150:1
+@a^6^149:10,150:8
 @a^69^149:3
 @a^92^309:1,328:4,329:2,348:3
-@a^257^149:1
+@a^257^129:2,130:1,149:2,150:7
 @a^299^149:7
 @a^667^128:3,148:2,149:12,169:4
 @a^669^149:2,169:3
@@ -2551,9 +2561,9 @@ GoldScout-export 9^0sb8zshq8772^34
 @a^272096^169:2,170:3,189:4
 @a^272116^190:1
 @a^272228^311:1
-@t^6^10:103
+@t^6^17:190
 @t^69^3:38
-@t^257^1:17
+@t^257^12:176
 @t^299^5:125
 @t^2164^8:740
 @t^2165^6:528

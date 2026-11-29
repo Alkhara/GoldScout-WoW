@@ -1,4 +1,4 @@
-GoldScout-export 9^5pqpwmqcgfwz^24
+GoldScout-export 9^5pqpwmqcgfwz^25
 1501^9^0^1^1^1420^0.3302^0.6452^9^Zombi descerebrado^159:1:1,2589:3:3,2654:1:1,4604:1:1^
 1502^10^0^1^2^1420^0.3314^0.6407^10^Zombi desdichado^1366:1:1,1369:1:1,1370:1:1,1380:1:1,2210:1:1,2589:1:1,3363:1:1,4604:2:2^
 1504^10^0^2^3^1420^0.2816^0.5893^10^Nocturácnida joven^1378:1:1,1476:3:3,2211:1:1,7100:5:5,7101:4:4^
@@ -47,7 +47,7 @@ GoldScout-export 9^5pqpwmqcgfwz^24
 1675^5^0^7^8^1420^0.6021^0.3613^5^Bastardo Putrepellejo^118:1:1,2589:1:1,2834:1:1,5572:1:1^
 1753^1^0^10^10^1420^0.5874^0.3148^1^Ojo de gusano^3635:1:1^
 1765^3^0^10^10^1421^0.6756^0.0681^3^Lupo^2672:3:3,2962:1:1,8178:1:1^
-1766^4^0^11^12^1421^0.5354^0.1867^4^Lupo jaspeado^2672:4:4^
+1766^12^0^11^12^1421^0.5518^0.1410^12^Lupo jaspeado^727:1:1,2672:12:12,3213:1:1^
 1769^2^0^10^11^1421^0.5613^0.2146^2^Canoso Furia Lunar^^
 1778^7^0^11^12^1421^0.4866^0.2414^7^Grisoso feroz^2940:1:1,3170:5:5,3173:1:1,3253:4:4^
 1779^1^0^13^13^1421^0.5020^0.2040^1^Glotón Furia Lunar^^
@@ -190,6 +190,7 @@ GoldScout-export 9^5pqpwmqcgfwz^24
 @i^118^Poción de curación menor
 @i^159^Agua de manantial refrescante
 @i^414^Pincho Dalaran
+@i^727^Espada corta despuntada de sanación
 @i^730^Ojo de múrloc
 @i^767^Bastón largo bo
 @i^769^Trozo de carne de jabalí
@@ -320,6 +321,7 @@ GoldScout-export 9^5pqpwmqcgfwz^24
 @i^3174^Icor de araña
 @i^3190^Palo para golpear
 @i^3195^Hacha de batalla barbárica de magia
+@i^3213^Brazales de veterano
 @i^3214^Brazales de guerrero
 @i^3253^Corazón de grisoso
 @i^3254^Sangre de celerácnida
@@ -559,6 +561,7 @@ GoldScout-export 9^5pqpwmqcgfwz^24
 @q^118^1:0:0
 @q^159^1:0:0
 @q^414^1:0:0
+@q^727^2:2:0
 @q^730^1:7:1
 @q^767^1:2:0
 @q^769^1:7:1
@@ -689,6 +692,7 @@ GoldScout-export 9^5pqpwmqcgfwz^24
 @q^3174^1:7:1
 @q^3190^1:2:0
 @q^3195^2:2:0
+@q^3213^1:4:0
 @q^3214^1:4:0
 @q^3253^1:12:0
 @q^3254^1:12:0
@@ -1896,7 +1900,7 @@ GoldScout-export 9^5pqpwmqcgfwz^24
 @a^1675^132:2,151:2,152:1
 @a^1753^131:1
 @a^1765^33:3
-@a^1766^32:1,51:1,89:1,109:1
+@a^1766^31:1,32:1,51:8,89:1,109:1
 @a^1769^71:1,91:1
 @a^1778^69:4,70:1,90:1,208:1
 @a^1779^90:1
@@ -2045,7 +2049,7 @@ GoldScout-export 9^5pqpwmqcgfwz^24
 @t^1674^6:192
 @t^1675^5:180
 @t^1765^2:104
-@t^1766^4:331
+@t^1766^11:518
 @t^1769^2:168
 @t^1778^6:599
 @t^1779^1:24

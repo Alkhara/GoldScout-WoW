@@ -1,4 +1,4 @@
-GoldScout-export 9^6sv9sen3uyfq^58
+GoldScout-export 9^6sv9sen3uyfq^59
 36^5^0^11^12^1436^0.4924^0.3396^5^Harvest Golem^732:3:3,814:1:1,1274:1:1,255007:1:1^
 92^6^0^39^40^1418^0.1382^0.3505^6^Rock Elemental^4552:2:2,4553:2:2,4627:3:3,4784:3:3,7912:3:5,8150:2:2^
 114^8^0^14^15^1436^0.3848^0.5281^8^Harvest Watcher^732:4:4,814:3:3,1274:4:4,4363:1:1,211786:1:1,255007:5:5^
@@ -424,6 +424,10 @@ GoldScout-export 9^6sv9sen3uyfq^58
 7268^1^0^0^0^0^0.0000^0.0000^0^^6826:1:1^
 7272^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,10660:1:1^
 7274^1^0^0^0^0^0.0000^0.0000^0^^8444:1:1^
+7430^15^0^55^56^1452^0.4978^0.0845^15^Frostsaber Cub^1688:9:9,4580:5:5,12202:7:7,21928:3:3,248699:1:1^
+7432^3^0^59^60^1452^0.4967^0.1404^3^Frostsaber Stalker^4580:2:2,21928:2:2^
+7433^15^0^58^59^1452^0.4991^0.1116^15^Frostsaber Huntress^1688:4:4,4580:5:5,4581:4:4,8146:2:2,12046:1:1,12202:7:7,21928:6:6^
+7434^8^0^59^60^1452^0.4984^0.0878^8^Frostsaber Pride Watcher^1688:1:1,4580:6:6,8146:2:2,12202:4:4,21928:3:3,250180:1:1^
 7440^7^0^55^56^1452^0.3566^0.3936^7^Winterfall Den Watcher^12820:1:1,13446:1:1,14047:3:5,20742:2:2^
 7441^4^0^54^55^1452^0.3424^0.3823^4^Winterfall Totemic^13446:1:1,20742:3:3^
 7442^6^0^53^54^1452^0.3249^0.3668^6^Winterfall Pathfinder^8953:1:1,12771:1:1,13446:1:1,14047:1:2^
@@ -1017,6 +1021,7 @@ GoldScout-export 9^6sv9sen3uyfq^58
 @i^4563^Billy Club
 @i^4569^Staunch Hammer of Magic
 @i^4571^War Knife of the Falcon
+@i^4580^Sabertooth Fang
 @i^4581^Patch of Fine Fur
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
@@ -1281,6 +1286,7 @@ GoldScout-export 9^6sv9sen3uyfq^58
 @i^12035^Obsidian Pendant of Arcane Protection
 @i^12036^Granite Necklace of the Bandit
 @i^12037^Mystery Meat
+@i^12046^Jungle Necklace of the Channeler
 @i^12184^Raptor Flesh
 @i^12202^Tiger Meat
 @i^12203^Red Wolf Meat
@@ -1470,6 +1476,7 @@ GoldScout-export 9^6sv9sen3uyfq^58
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^248713^Waylaid Crate: Artisan Parts
+@i^250180^Recipe: Swiftstrike Steak
 @i^251641^Hyjal Venison Cut
 @i^252022^Galestrider Jerky
 @i^252028^Fresh Gustberry Bread
@@ -1795,6 +1802,7 @@ GoldScout-export 9^6sv9sen3uyfq^58
 @q^4563^1:2:0
 @q^4569^2:2:0
 @q^4571^2:2:0
+@q^4580^0:15:0
 @q^4581^0:15:0
 @q^4582^1:12:0
 @q^4583^0:15:0
@@ -2059,6 +2067,7 @@ GoldScout-export 9^6sv9sen3uyfq^58
 @q^12035^2:4:0
 @q^12036^2:4:0
 @q^12037^1:7:1
+@q^12046^2:4:0
 @q^12184^1:7:1
 @q^12202^1:7:1
 @q^12203^1:7:1
@@ -2248,6 +2257,7 @@ GoldScout-export 9^6sv9sen3uyfq^58
 @q^248711^2:0:1
 @q^248712^2:0:1
 @q^248713^2:0:1
+@q^250180^1:9:0
 @q^251641^1:12:0
 @q^252022^1:0:0
 @q^252028^1:0:0
@@ -4375,6 +4385,10 @@ GoldScout-export 9^6sv9sen3uyfq^58
 @a^7156^32:1,52:1
 @a^7157^32:6,52:1
 @a^7158^32:4
+@a^7430^29:11,30:2,49:2
+@a^7432^49:2,50:1
+@a^7433^29:5,30:2,49:4,50:4
+@a^7434^29:5,30:1,49:2
 @a^7440^146:4,167:1,168:2
 @a^7441^146:3,167:1
 @a^7442^146:6
@@ -4602,6 +4616,7 @@ GoldScout-export 9^6sv9sen3uyfq^58
 @a^276416^269:2,289:2
 @t^7032^1:158
 @t^7049^1:108
+@t^7432^1:30
 @t^7442^1:82
 @t^7445^1:83
 @t^7449^2:250
