@@ -1,4 +1,4 @@
-GoldScout-export 9^uz58gsaenk2p^11
+GoldScout-export 9^uz58gsaenk2p^12
 3^6^0^24^25^1431^0.2391^0.3691^6^Flesh Eater^1129:2:2,2592:1:2,3056:1:1,5529:1:1,6530:2:2^
 48^16^0^21^22^1431^0.7984^0.7043^16^Skeletal Warrior^1800:1:1,1819:1:1,2378:6:6,2592:7:10,4306:1:1,4606:1:1,4700:1:1,262888:1:1^
 202^17^0^23^24^1431^0.2855^0.4777^17^Skeletal Horror^1206:1:1,1598:5:5,1797:1:1,2592:6:8,15230:1:1,15259:1:1,248689:2:2^
@@ -84,6 +84,11 @@ GoldScout-export 9^uz58gsaenk2p^11
 3754^1^0^28^29^1440^0.7841^0.4554^1^Xavian Betrayer^1760:1:1^
 3755^2^0^28^29^1440^0.7783^0.4568^2^Xavian Felsworn^1478:1:1,1712:1:1^
 3757^5^0^29^30^1440^0.7814^0.4520^5^Xavian Hellcaller^4306:1:1,15128:1:1,248686:1:1^
+3765^1^0^27^27^1440^0.8231^0.4999^1^Bleakheart Satyr^5481:1:1^
+3771^1^0^26^26^1440^0.8289^0.5007^1^Bleakheart Hellcaller^4306:1:2,5481:1:1,251456:1:1^
+3782^1^0^25^26^1440^0.6541^0.8025^1^Shadethicket Stone Mover^^
+3806^1^0^29^29^1440^0.7511^0.7269^1^Forsaken Infiltrator^1759:1:1^
+3808^2^0^28^29^1440^0.7533^0.7230^2^Forsaken Dark Stalker^3385:1:1,4306:1:1^
 3931^1^0^30^30^1440^0.6656^0.8222^1^Shadethicket Oracle^5508:1:1^
 4619^1^0^32^32^1440^0.7802^0.4234^1^Geltharis^5461:1:1^
 4788^1^0^20^20^1414^0.4392^0.3493^1^Fallenroot Satyr^^
@@ -111,6 +116,7 @@ GoldScout-export 9^uz58gsaenk2p^11
 6243^1^0^0^0^0^0.0000^0.0000^0^^6905:1:1,14574:1:1^
 6412^3^0^24^25^1437^0.4749^0.4680^3^Skeleton^^
 12902^1^0^0^0^0^0.0000^0.0000^0^^4306:1:3,273841:1:1^
+12922^1^0^26^26^1440^0.8305^0.4974^1^Imp Minion^^
 272291^1^0^25^25^1431^0.2450^0.3307^1^Lost Knight^275895:1:1,281147:1:1^
 @i^422^Dwarven Mild
 @i^730^Murloc Eye
@@ -140,6 +146,7 @@ GoldScout-export 9^uz58gsaenk2p^11
 @i^1705^Lesser Moonstone
 @i^1712^Scroll of Spirit II
 @i^1750^Linked Chain Gloves
+@i^1759^Reinforced Chain Pants
 @i^1760^Reinforced Chain Shoulderpads
 @i^1772^Brocade Shoes
 @i^1776^Brocade Pants
@@ -214,6 +221,7 @@ GoldScout-export 9^uz58gsaenk2p^11
 @i^4705^Lambent Scale Pauldrons
 @i^5233^Stone of Relu
 @i^5461^Branch of Cenarius
+@i^5481^Satyr Horns
 @i^5508^Fallen Moonstone
 @i^5524^Thick-shelled Clam
 @i^5529^Tomb Dust
@@ -254,6 +262,7 @@ GoldScout-export 9^uz58gsaenk2p^11
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248705^Waylaid Crate: Journeyman Fabrics
+@i^251456^Plans: Iron Fists
 @i^262888^Sealed Journeyman's Writ
 @i^273804^Executioner Mantle
 @i^273810^Ogre Grips
@@ -292,6 +301,7 @@ GoldScout-export 9^uz58gsaenk2p^11
 @q^1705^2:7:1
 @q^1712^1:0:0
 @q^1750^0:4:0
+@q^1759^0:4:0
 @q^1760^0:4:0
 @q^1772^0:4:0
 @q^1776^0:4:0
@@ -366,6 +376,7 @@ GoldScout-export 9^uz58gsaenk2p^11
 @q^4705^2:4:0
 @q^5233^1:12:0
 @q^5461^1:12:0
+@q^5481^1:12:0
 @q^5508^1:12:0
 @q^5524^1:7:0
 @q^5529^0:15:0
@@ -406,6 +417,7 @@ GoldScout-export 9^uz58gsaenk2p^11
 @q^248687^1:0:1
 @q^248689^1:0:1
 @q^248705^2:0:1
+@q^251456^2:9:0
 @q^262888^3:0:0
 @q^273804^3:4:0
 @q^273810^3:4:0
@@ -1223,6 +1235,11 @@ GoldScout-export 9^uz58gsaenk2p^11
 @a^3754^195:1
 @a^3755^195:2
 @a^3757^175:2,195:3
+@a^3765^196:1
+@a^3771^216:1
+@a^3782^333:1
+@a^3806^295:1
+@a^3808^295:2
 @a^3931^333:1
 @a^4619^175:1
 @a^4788^128:1
@@ -1230,5 +1247,10 @@ GoldScout-export 9^uz58gsaenk2p^11
 @a^4802^128:3
 @a^4803^128:3,148:1
 @a^6412^169:1,189:2
+@a^12922^196:1
 @a^272291^124:1
+@t^3765^1:474
+@t^3771^1:22
+@t^3808^2:43
+@t^12922^1:15
 @l^0^enUS
