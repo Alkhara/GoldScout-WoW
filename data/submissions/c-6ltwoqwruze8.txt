@@ -1,4 +1,4 @@
-GoldScout-export 9^6ltwoqwruze8^15
+GoldScout-export 9^6ltwoqwruze8^16
 6^19^0^1^2^1429^0.5011^0.3701^19^Kobold Vermin^755:2:2,1377:1:1,2589:3:3,2649:1:1,2656:1:1,4536:2:2,247839:2:2^
 38^21^0^3^4^1429^0.5416^0.4946^21^Defias Thug^159:1:1,752:12:12,1367:1:1,2070:1:1,2210:2:2,2589:6:6,2653:1:1,2654:1:1,5571:1:1^
 69^4^0^2^2^1429^0.4958^0.3891^4^Timber Wolf^750:2:2,2654:1:1,2672:1:1,3365:1:1,4865:1:1,7073:1:1,7074:1:1^
@@ -11,8 +11,10 @@ GoldScout-export 9^6ltwoqwruze8^15
 729^1^0^37^37^1434^0.3303^0.1713^1^Sin'Dall^12202:1:1^
 736^3^0^32^33^1434^0.2851^0.1426^3^Panther^1686:1:1,5637:2:2^
 937^13^0^32^33^1434^0.4435^0.0988^13^Kurzen Jungle Fighter^2592:2:6,4306:4:5^
-938^2^0^34^35^1434^0.4601^0.0824^2^Kurzen Commando^^
+938^14^0^34^35^1434^0.4604^0.0781^14^Kurzen Commando^1707:2:2,4306:2:3,4338:1:1,248694:1:1^
 940^5^0^32^33^1434^0.4473^0.1036^5^Kurzen Medicine Man^1708:1:1,1710:2:2,2751:1:1,3357:2:2,4306:3:6^
+941^6^0^35^35^1434^0.4735^0.0725^6^Kurzen Headshrinker^2633:5:5,4306:1:1^
+978^1^0^38^38^1434^0.4935^0.0624^1^Kurzen Subchief^216616:1:1^
 1085^8^0^34^35^1434^0.3310^0.1844^8^Elder Stranglethorn Tiger^1686:2:2,1687:2:2,12202:5:5^
 1096^18^0^35^36^1434^0.4483^0.1912^18^Venture Co. Geologist^1630:2:2,1708:1:1,2592:2:2,2748:1:1,2749:1:1,3385:1:1,4106:8:8,4306:7:10,8748:1:1,248692:1:1^
 1097^4^0^34^35^1434^0.4237^0.1849^4^Venture Co. Mechanic^4306:2:4^
@@ -132,6 +134,7 @@ GoldScout-export 9^6ltwoqwruze8^15
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1703^Crystal Basilisk Spine
+@i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
 @i^2070^Darnassian Bleu
@@ -140,6 +143,7 @@ GoldScout-export 9^6ltwoqwruze8^15
 @i^2251^Gooey Spider Leg
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2633^Jungle Remedy
 @i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
 @i^2652^Flimsy Chain Cloak
@@ -180,6 +184,7 @@ GoldScout-export 9^6ltwoqwruze8^15
 @i^4106^Tumbled Crystal
 @i^4296^Pattern: Dark Leather Shoulders
 @i^4306^Silk Cloth
+@i^4338^Mageweave Cloth
 @i^4428^Spider Palp
 @i^4461^Raptor Hide
 @i^4482^Sealed Folder
@@ -269,6 +274,7 @@ GoldScout-export 9^6ltwoqwruze8^15
 @i^213544^Scroll: TOPAZ YORAK
 @i^213545^Scroll: PEATCHY ATTAX
 @i^213547^Scroll: THAW WORDS
+@i^216616^Compound Cage Key
 @i^247834^Nibbled-On Book
 @i^247839^Stolen Book
 @i^247886^Sack of Picture Books
@@ -311,6 +317,7 @@ GoldScout-export 9^6ltwoqwruze8^15
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1703^1:0:0
+@q^1707^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^2070^1:0:0
@@ -319,6 +326,7 @@ GoldScout-export 9^6ltwoqwruze8^15
 @q^2251^1:7:1
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2633^1:0:0
 @q^2649^0:4:0
 @q^2650^0:4:0
 @q^2652^0:4:0
@@ -359,6 +367,7 @@ GoldScout-export 9^6ltwoqwruze8^15
 @q^4106^1:12:0
 @q^4296^2:9:0
 @q^4306^1:7:1
+@q^4338^1:7:1
 @q^4428^0:15:0
 @q^4461^1:7:1
 @q^4482^1:12:0
@@ -448,6 +457,7 @@ GoldScout-export 9^6ltwoqwruze8^15
 @q^213544^1:0:0
 @q^213545^1:0:0
 @q^213547^1:0:0
+@q^216616^1:12:0
 @q^247834^1:15:0
 @q^247839^1:12:0
 @q^247886^1:12:0
@@ -1179,8 +1189,10 @@ GoldScout-export 9^6ltwoqwruze8^15
 @a^729^66:1
 @a^736^45:2,65:1
 @a^937^28:7,29:1,48:5
-@a^938^29:2
+@a^938^28:2,29:12
 @a^940^28:1,29:1,48:3
+@a^941^29:6
+@a^978^29:1
 @a^1085^66:7,86:1
 @a^1096^68:8,69:3,88:1,89:6
 @a^1097^68:4
@@ -1273,6 +1285,9 @@ GoldScout-export 9^6ltwoqwruze8^15
 @a^248362^109:1
 @a^255560^313:2
 @a^260429^88:1
+@t^938^11:428
+@t^941^6:289
+@t^978^1:128
 @t^3560^1:26
 @t^4632^4:171
 @t^4633^6:578
