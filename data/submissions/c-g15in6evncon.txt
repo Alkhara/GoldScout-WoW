@@ -1,4 +1,4 @@
-GoldScout-export 9^g15in6evncon^4
+GoldScout-export 9^g15in6evncon^5
 689^21^0^34^35^1434^0.2528^0.1776^21^Crystal Spine Basilisk^1701:3:3,1702:8:8,1703:5:5,3918:8:8,4093:1:1,5637:2:2,11386:2:2,248690:1:1^
 702^1^0^33^34^1434^0.3245^0.1392^1^Bloodscalp Scavenger^2725:1:1^
 1151^1^0^35^36^1434^0.2924^0.2235^1^Saltwater Crocolisk^3667:1:1,12037:1:1^
@@ -30,7 +30,8 @@ GoldScout-export 9^g15in6evncon^4
 6488^1^0^0^0^0^0.0000^0.0000^0^^7689:1:1^
 6575^4^0^0^0^0^0.0000^0.0000^0^^2592:1:2,4306:2:3^
 263307^1^0^37^38^2548^0.6359^0.6030^1^Glade Viper^6444:1:1^
-263343^8^0^37^38^2548^0.6520^0.5961^8^Low Plains Buzzard^1464:7:7,3404:3:3,5636:1:1,5829:1:1,11418:1:1,12037:4:4,271793:4:4^
+263343^12^0^37^38^2548^0.6531^0.5777^12^Low Plains Buzzard^1464:8:8,3404:4:4,5636:1:1,5829:2:2,11418:1:1,12037:6:6,271793:6:6^
+263348^6^0^37^38^2548^0.6513^0.5555^6^Roving Tallstrider^4043:1:1,5116:1:1,5636:1:1,5829:2:2,11416:1:1,11418:2:2,271778:1:1^
 263380^1^0^42^42^2548^0.5893^0.4375^1^Ghostmaw^770:1:1,5128:1:1,271828:1:1^
 @i^770^Pointy Crocolisk Tooth
 @i^1464^Buzzard Talon
@@ -51,6 +52,7 @@ GoldScout-export 9^g15in6evncon^4
 @i^3780^Long-barreled Musket
 @i^3799^Interlaced Vest
 @i^3918^Singing Crystal Shard
+@i^4043^Aurora Bracers
 @i^4093^Large Basilisk Tail
 @i^4105^Elder Crocolisk Skin
 @i^4306^Silk Cloth
@@ -58,6 +60,7 @@ GoldScout-export 9^g15in6evncon^4
 @i^4539^Goldenbark Apple
 @i^4636^Strong Iron Lockbox
 @i^5113^Mark of the Syndicate
+@i^5116^Long Tail Feather
 @i^5128^Shed Lizard Skin
 @i^5431^Empty Hip Flask
 @i^5538^Vorrel's Wedding Ring
@@ -70,6 +73,7 @@ GoldScout-export 9^g15in6evncon^4
 @i^7685^Orb of the Forgotten Seer
 @i^7689^Morbid Dawn
 @i^11386^Squishy Basilisk Eye
+@i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
 @i^12037^Mystery Meat
 @i^16883^Worn Junkbox
@@ -79,6 +83,7 @@ GoldScout-export 9^g15in6evncon^4
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^254044^Pattern: Black Cord
 @i^262888^Sealed Journeyman's Writ
+@i^271778^Intact Tallstrider Beak
 @i^271793^Plains Buzzard Feather
 @i^271828^Ghostmaw's Fang
 @i^274290^Painwalker Buckler
@@ -102,6 +107,7 @@ GoldScout-export 9^g15in6evncon^4
 @q^3780^0:2:0
 @q^3799^0:4:0
 @q^3918^1:12:0
+@q^4043^2:4:0
 @q^4093^0:15:0
 @q^4105^1:12:0
 @q^4306^1:7:1
@@ -109,6 +115,7 @@ GoldScout-export 9^g15in6evncon^4
 @q^4539^1:0:0
 @q^4636^2:15:0
 @q^5113^0:15:0
+@q^5116^1:7:1
 @q^5128^0:15:0
 @q^5431^0:15:0
 @q^5538^1:12:0
@@ -121,6 +128,7 @@ GoldScout-export 9^g15in6evncon^4
 @q^7685^3:4:0
 @q^7689^3:2:0
 @q^11386^0:15:0
+@q^11416^0:15:0
 @q^11418^0:15:0
 @q^12037^1:7:1
 @q^16883^1:15:0
@@ -130,6 +138,7 @@ GoldScout-export 9^g15in6evncon^4
 @q^248690^1:0:1
 @q^254044^3:9:0
 @q^262888^3:0:0
+@q^271778^1:12:0
 @q^271793^1:12:0
 @q^271828^1:12:0
 @q^274290^3:4:0
@@ -178,7 +187,8 @@ GoldScout-export 9^g15in6evncon^4
 @a^5422^73:1
 @a^5618^91:1
 @a^263307^252:1
-@a^263343^212:1,213:1,232:1,233:1,252:1,253:2,273:1
+@a^263343^212:2,213:2,232:2,233:2,252:1,253:2,273:1
+@a^263348^192:1,212:1,213:1,233:2,253:1
 @a^263380^171:1
 @t^689^21:1780
 @t^702^1:612
@@ -191,7 +201,8 @@ GoldScout-export 9^g15in6evncon^4
 @t^3985^1:57
 @t^5422^1:124
 @t^263307^1:169
-@t^263343^7:294
+@t^263343^11:498
+@t^263348^5:167
 @t^263380^1:143
 @f^1416^0^3^200^21153:3:3^87:3
 @f^1434^0^9^200^6358:5:5,21153:4:4^26:3,64:3,67:1,85:2

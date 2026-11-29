@@ -1,4 +1,4 @@
-GoldScout-export 9^y74sc1kbssgl^51
+GoldScout-export 9^y74sc1kbssgl^52
 587^18^0^33^34^1434^0.3084^0.1906^18^Bloodscalp Warrior^1519:6:6,1520:4:4,1708:1:1,2592:1:1,2735:1:1,3771:1:1,3901:2:2,3915:6:6,4306:3:4,262888:1:1^
 588^8^0^34^35^1434^0.2404^0.1185^8^Bloodscalp Scout^3771:2:2,3915:1:1^
 595^18^0^34^35^1434^0.2468^0.1128^18^Bloodscalp Hunter^2740:1:1,4306:9:13^
@@ -323,6 +323,9 @@ GoldScout-export 9^y74sc1kbssgl^51
 5855^6^0^46^48^1427^0.4196^0.4743^6^Magma Elemental^3857:2:2,4787:2:2,10509:3:3,10511:1:1^
 5858^12^0^47^49^1427^0.2886^0.4571^12^Searing Lava Spider^1074:5:5,4337:1:1,4585:3:3,12205:7:7,14227:2:4^
 5861^1^0^49^49^1427^0.2569^0.4033^1^Twilight Fire Guard^4338:1:4,10552:1:1^
+5982^9^0^46^48^1419^0.4873^0.1866^9^Black Slayer^1464:5:5,3404:2:2,5829:2:2,8168:7:7,8396:2:2,11418:3:3,12037:4:4,12207:2:2^
+5984^14^0^45^46^1419^0.4692^0.2088^14^Starving Snickerfang^4583:4:4,4584:3:3,8391:4:4,10593:2:2,12037:5:5,12203:6:6,12208:4:4^
+5988^16^0^50^51^1419^0.4676^0.2029^16^Scorpok Stinger^8393:4:4,12037:7:7,19933:1:1,19934:3:3,19936:2:2,248712:1:1,255645:1:1^
 6116^6^0^45^46^1447^0.1704^0.6961^6^Highborne Apparition^4338:2:5,4608:1:1,6149:1:1^
 6117^6^0^46^47^1447^0.1703^0.6946^6^Highborne Lichling^4338:5:11,6149:1:1,7972:1:1^
 6125^6^0^45^46^1447^0.1974^0.6226^6^Haldarr Satyr^4338:4:9^
@@ -838,10 +841,14 @@ GoldScout-export 9^y74sc1kbssgl^51
 @i^8151^Flask of Mojo
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
+@i^8168^Jet Black Feather
 @i^8188^Explosive Shotgun
 @i^8196^Ebon Scimitar of the Eagle
 @i^8248^Imperial Red Cloak
 @i^8365^Raw Mithril Head Trout
+@i^8391^Snickerfang Jowl
+@i^8393^Scorpok Pincer
+@i^8396^Vulture Gizzard
 @i^8463^Warchief's Orders
 @i^8483^Wastewander Water Pouch
 @i^8587^Centipaar Insect Parts
@@ -884,6 +891,7 @@ GoldScout-export 9^y74sc1kbssgl^51
 @i^10511^Golem Oil
 @i^10551^Thorium Plated Dagger
 @i^10552^Symbol of Ragnaros
+@i^10593^Imperfect Draenethyst Fragment
 @i^11225^Formula: Enchant Bracer - Greater Stamina
 @i^11386^Squishy Basilisk Eye
 @i^11391^Spined Bat Wing
@@ -945,6 +953,8 @@ GoldScout-export 9^y74sc1kbssgl^51
 @i^19064^Shackle Key
 @i^19509^Dusty Mail Boots
 @i^19933^Glowing Scorpid Blood
+@i^19934^Large Scorpid Claw
+@i^19936^Dried Scorpid Carapace
 @i^19938^Heavy Scorpid Leg
 @i^20519^Southsea Pirate Hat
 @i^20763^Broken Weapon
@@ -975,12 +985,14 @@ GoldScout-export 9^y74sc1kbssgl^51
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248705^Waylaid Crate: Journeyman Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
+@i^248712^Waylaid Crate: Artisan Ingots
 @i^250186^Recipe: Giant Scrambled Eggs
 @i^250366^Recipe: Minor Cleric's Elixir
 @i^251397^Plans: Shining Mithril Gauntlet
 @i^252794^Pattern: Defender's Leather Pants
 @i^252929^Pattern: Supple Scorpid Belt
 @i^254432^Carved Centaur Totem
+@i^255645^Swollen Venom Sac
 @i^255728^Manual: Potent Anti-Venom
 @i^256036^Handful of Dirt
 @i^256037^Grass Clippings
@@ -1379,10 +1391,14 @@ GoldScout-export 9^y74sc1kbssgl^51
 @q^8151^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8168^1:7:1
 @q^8188^2:2:0
 @q^8196^2:2:0
 @q^8248^2:4:0
 @q^8365^1:7:1
+@q^8391^1:12:0
+@q^8393^1:12:0
+@q^8396^1:12:0
 @q^8463^1:12:0
 @q^8483^1:12:0
 @q^8587^1:12:0
@@ -1425,6 +1441,7 @@ GoldScout-export 9^y74sc1kbssgl^51
 @q^10511^1:12:0
 @q^10551^1:12:0
 @q^10552^1:12:0
+@q^10593^2:12:0
 @q^11225^2:9:0
 @q^11386^0:15:0
 @q^11391^0:15:0
@@ -1486,6 +1503,8 @@ GoldScout-export 9^y74sc1kbssgl^51
 @q^19064^1:12:0
 @q^19509^3:4:0
 @q^19933^1:15:0
+@q^19934^0:15:0
+@q^19936^0:15:0
 @q^19938^0:15:0
 @q^20519^1:12:0
 @q^20763^0:15:0
@@ -1516,12 +1535,14 @@ GoldScout-export 9^y74sc1kbssgl^51
 @q^248698^1:0:1
 @q^248705^2:0:1
 @q^248709^2:0:1
+@q^248712^2:0:1
 @q^250186^1:9:0
 @q^250366^1:9:0
 @q^251397^2:9:0
 @q^252794^3:9:0
 @q^252929^2:9:0
 @q^254432^2:15:0
+@q^255645^1:7:1
 @q^255728^2:9:0
 @q^256036^0:15:0
 @q^256037^0:15:0
@@ -1576,6 +1597,7 @@ GoldScout-export 9^y74sc1kbssgl^51
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
+@m^1419^Blasted Lands
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1425^The Hinterlands
@@ -3298,6 +3320,9 @@ GoldScout-export 9^y74sc1kbssgl^51
 @a^5855^149:1,166:1,167:3,311:1
 @a^5858^146:1,165:3,166:2,185:5,205:1
 @a^5861^165:1
+@a^5982^69:5,70:3,108:1
+@a^5984^69:6,70:1,89:5,108:2
+@a^5988^69:9,88:2,89:5
 @a^6116^263:3,283:3
 @a^6117^263:4,283:2
 @a^6125^243:4,244:2
@@ -3469,6 +3494,9 @@ GoldScout-export 9^y74sc1kbssgl^51
 @t^5855^5:638
 @t^5858^9:536
 @t^5861^1:112
+@t^5982^9:329
+@t^5984^13:720
+@t^5988^16:644
 @t^6125^4:148
 @t^6126^4:331
 @t^6127^3:31
