@@ -1,5 +1,7 @@
-GoldScout-export 9^gqp6t89t81wr^3
+GoldScout-export 9^gqp6t89t81wr^4
 2408^14^0^30^31^1416^0.2445^0.4416^14^Snapjaw^3712:5:7,4555:2:2,4556:5:5,5524:7:7,6308:1:1,211854:1:1^
+2727^4^0^35^36^1418^0.5004^0.4047^4^Crag Coyote^4582:1:1,5637:1:1,6166:4:4,10301:1:1,12203:1:1^
+2729^1^0^39^40^1418^0.2242^0.5126^1^Elder Crag Coyote^4583:1:1,6166:1:1,12203:1:1^
 3984^1^0^33^33^1416^0.3154^0.3255^1^Nancy Vishas^3798:1:1,5538:1:1^
 4420^1^0^0^0^0^0.0000^0.0000^0^^274161:1:1^
 4421^1^0^0^0^0^0.0000^0.0000^0^^3782:1:1,5793:1:1,6692:1:1,17008:1:1^
@@ -48,22 +50,30 @@ GoldScout-export 9^gqp6t89t81wr^3
 @i^4538^Snapvine Watermelon
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4582^Soft Bushy Tail
+@i^4583^Thick Furry Mane
+@i^4603^Raw Spotted Yellowtail
 @i^5002^Glowing Green Talisman
 @i^5524^Thick-shelled Clam
 @i^5538^Vorrel's Wedding Ring
+@i^5637^Large Fang
 @i^5793^Razorflank's Heart
 @i^5801^Kraul Guano
+@i^6166^Coyote Jawbone
 @i^6308^Raw Bristle Whisker Catfish
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
+@i^6362^Raw Rockscale Cod
 @i^6679^Armor Piercer
 @i^6691^Swinetusk Shank
 @i^6692^Pronged Reaver
 @i^6696^Nightstalker Bow
+@i^10301^Pattern: White Bandit Mask
 @i^11391^Spined Bat Wing
 @i^11392^Severed Bat Claw
 @i^11394^Bat Heart
 @i^12037^Mystery Meat
+@i^12203^Red Wolf Meat
 @i^13422^Stonescale Eel
 @i^14409^Stonecloth Cape
 @i^17008^Small Scroll
@@ -71,6 +81,7 @@ GoldScout-export 9^gqp6t89t81wr^3
 @i^21150^Iron Bound Trunk
 @i^21151^Rumsey Rum Black Label
 @i^21153^Raw Greater Sagefish
+@i^21228^Mithril Bound Trunk
 @i^211854^Scroll: OMIT KESA
 @i^254432^Carved Centaur Totem
 @i^274161^Quillord Mail Leggings
@@ -96,22 +107,30 @@ GoldScout-export 9^gqp6t89t81wr^3
 @q^4538^1:0:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4582^1:12:0
+@q^4583^0:15:0
+@q^4603^1:7:1
 @q^5002^2:4:0
 @q^5524^1:7:0
 @q^5538^1:12:0
+@q^5637^1:7:1
 @q^5793^1:12:0
 @q^5801^1:12:0
+@q^6166^1:12:0
 @q^6308^1:7:1
 @q^6358^1:7:1
 @q^6359^1:7:1
+@q^6362^1:7:1
 @q^6679^2:2:0
 @q^6691^3:2:0
 @q^6692^3:2:0
 @q^6696^3:2:0
+@q^10301^2:9:0
 @q^11391^0:15:0
 @q^11392^0:15:0
 @q^11394^0:15:0
 @q^12037^1:7:1
+@q^12203^1:7:1
 @q^13422^1:7:1
 @q^14409^2:4:0
 @q^17008^1:15:0
@@ -119,12 +138,15 @@ GoldScout-export 9^gqp6t89t81wr^3
 @q^21150^1:15:0
 @q^21151^1:0:0
 @q^21153^1:7:1
+@q^21228^1:15:0
 @q^211854^1:0:0
 @q^254432^2:15:0
 @q^274161^3:4:0
 @m^1416^Alterac Mountains
+@m^1418^Badlands
 @m^1434^Stranglethorn Vale
 @m^1443^Desolace
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -886,6 +908,8 @@ GoldScout-export 9^gqp6t89t81wr^3
 @c^279982^
 @c^286152^
 @a^2408^145:2,146:2,165:3,183:2,184:3,203:2
+@a^2727^149:1,150:1,169:2
+@a^2729^204:1
 @a^3984^126:1
 @a^4632^193:3
 @a^4634^194:1
@@ -895,6 +919,7 @@ GoldScout-export 9^gqp6t89t81wr^3
 @a^4677^309:1
 @a^4697^309:1
 @t^2408^14:1136
+@t^2727^4:621
 @t^4632^2:109
 @t^4634^1:40
 @t^4635^3:150
@@ -903,4 +928,5 @@ GoldScout-export 9^gqp6t89t81wr^3
 @t^4677^1:92
 @f^1416^0^7^257^21150:2:2,21153:5:5^146:4,165:3
 @f^1434^0^25^254^3820:2:3,6358:4:4,6359:5:5,13422:12:24,21150:1:1,21151:1:2^85:7,126:2,228:4,247:6,265:6
+@f^2548^0^40^258^3820:3:3,4603:1:1,6358:1:1,6359:16:16,6362:2:2,13422:8:17,21151:2:4,21228:7:7^74:5,75:3,96:7,137:6,196:3,216:5,255:6,294:5
 @l^0^enUS

@@ -1,4 +1,4 @@
-GoldScout-export 9^gscr7mjrqqkr^44
+GoldScout-export 9^gscr7mjrqqkr^45
 92^51^0^39^40^1418^0.1404^0.3464^51^Rock Elemental^4552:6:6,4553:13:13,4784:29:29,7067:8:8,7491:1:1,7848:4:4,7912:10:17,8150:4:4^
 232^1^0^23^23^1424^0.3370^0.3480^1^Farmer Ray^^
 1529^16^0^9^10^1420^0.7623^0.6104^16^Bleeding Horror^159:2:2,1415:1:1,1421:1:1,1422:1:1,1433:1:1,2138:1:1,2589:3:4,3319:1:1,4604:2:2^
@@ -361,6 +361,10 @@ GoldScout-export 9^gscr7mjrqqkr^44
 7291^2^0^0^0^0^0.0000^0.0000^0^^11310:1:1^
 7320^7^0^0^0^0^0.0000^0.0000^0^^3928:1:1,4338:3:7,7543:1:1,248690:1:1^
 7321^4^0^0^0^0^0.0000^0.0000^0^^4599:1:1^
+7369^16^0^55^56^1430^0.5606^0.6293^16^Deadwind Brute^3947:1:1,8952:1:1,13446:1:1,14047:7:16^
+7371^6^0^56^57^1430^0.5947^0.7062^6^Deadwind Mauler^3996:1:1,8952:1:1,14047:2:4^
+7372^5^0^57^58^1430^0.6070^0.6959^5^Deadwind Warlock^8952:1:1^
+7379^18^0^55^57^1430^0.5721^0.6448^18^Deadwind Ogre Mage^3947:1:1,8752:1:1,8952:2:2,13446:1:1,13817:1:1,14047:6:10,15765:1:1,249884:1:1^
 7396^18^0^0^0^0^0.0000^0.0000^0^^3395:1:1,3928:1:1,3940:1:1,4306:2:3,4338:6:10,4601:1:1,248693:1:1^
 7397^4^0^0^0^0^0.0000^0.0000^0^^4338:1:2,4601:1:1^
 7405^1^0^0^0^0^0.0000^0.0000^0^^12037:1:1^
@@ -878,6 +882,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @i^3943^Crochet Vest
 @i^3945^Twill Boots
 @i^3946^Twill Bracers
+@i^3947^Twill Cloak
 @i^3948^Twill Gloves
 @i^3949^Twill Pants
 @i^3950^Twill Shoulderpads
@@ -891,6 +896,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @i^3989^Blocking Targe
 @i^3994^Laminated Scale Bracers
 @i^3995^Laminated Scale Cloak
+@i^3996^Laminated Scale Gloves
 @i^4000^Overlinked Chain Belt
 @i^4001^Overlinked Chain Boots
 @i^4003^Overlinked Chain Cloak
@@ -1330,6 +1336,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @i^13758^Raw Redgill
 @i^13759^Raw Nightfin Snapper
 @i^13760^Raw Sunscale Salmon
+@i^13817^Tapered Greatsword
 @i^13818^Jagged Axe
 @i^13820^Clout Mace
 @i^13821^Bulky Maul
@@ -1525,6 +1532,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @i^249695^Fel-Tainted Flesh
 @i^249696^Tusks of the Unbroken
 @i^249697^Claws of the Great Bear
+@i^249884^Recipe: Sage's Tea
 @i^250187^Recipe: Tasty Raptor Bites
 @i^250976^Recipe: Minor Spellblasting Potion
 @i^251398^Plans: Officer's Boots
@@ -1777,6 +1785,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @q^3943^0:4:0
 @q^3945^0:4:0
 @q^3946^0:4:0
+@q^3947^0:4:0
 @q^3948^0:4:0
 @q^3949^0:4:0
 @q^3950^0:4:0
@@ -1790,6 +1799,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @q^3989^0:4:0
 @q^3994^0:4:0
 @q^3995^0:4:0
+@q^3996^0:4:0
 @q^4000^0:4:0
 @q^4001^0:4:0
 @q^4003^0:4:0
@@ -2229,6 +2239,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @q^13758^1:7:1
 @q^13759^1:7:1
 @q^13760^1:7:1
+@q^13817^0:2:0
 @q^13818^0:2:0
 @q^13820^0:2:0
 @q^13821^0:2:0
@@ -2424,6 +2435,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @q^249695^1:12:0
 @q^249696^1:12:0
 @q^249697^1:12:0
+@q^249884^1:9:0
 @q^250187^1:9:0
 @q^250976^1:9:0
 @q^251398^3:9:0
@@ -2503,6 +2515,7 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@m^1430^Deadwind Pass
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1437^Wetlands
@@ -4564,6 +4577,10 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @a^7156^32:29,52:5
 @a^7157^32:45,52:8
 @a^7158^32:31,52:3
+@a^7369^230:6,250:1,251:4,271:2,291:3
+@a^7371^250:1,251:1,291:1,292:1,312:2
+@a^7372^252:2,291:1,292:1,312:1
+@a^7379^230:2,231:2,250:1,251:6,271:2,291:5
 @a^7584^234:2
 @a^7725^153:4,193:3
 @a^7726^153:4,173:1,193:5
@@ -4684,6 +4701,10 @@ GoldScout-export 9^gscr7mjrqqkr^44
 @t^7156^4:217
 @t^7157^6:374
 @t^7158^2:192
+@t^7369^16:669
+@t^7371^6:267
+@t^7372^5:195
+@t^7379^17:1048
 @t^8531^1:41
 @t^8548^1:27
 @t^8551^1:178
