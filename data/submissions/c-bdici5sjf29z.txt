@@ -1,4 +1,4 @@
-GoldScout-export 9^bdici5sjf29z^34
+GoldScout-export 9^bdici5sjf29z^35
 114^1^0^15^15^1436^0.3732^0.5061^1^Harvest Watcher^1274:1:1,1499:1:1,255007:1:1^
 154^2^0^16^17^1436^0.5915^0.6248^2^Greater Fleshripper^3399:1:1,4775:1:1,4776:1:1,5114:1:1,6889:1:1,17056:2:2^
 707^2^0^1^2^1426^0.3318^0.7536^2^Rockjaw Trogg^2589:1:1,4496:1:1^
@@ -129,9 +129,10 @@ GoldScout-export 9^bdici5sjf29z^34
 3640^2^0^0^0^0^0.0000^0.0000^0^^3669:1:1,14096:1:1,15507:1:1^
 3641^1^0^17^17^1414^0.5246^0.5490^1^Deviate Lurker^2608:1:1^
 3655^1^0^18^18^1414^0.5214^0.5513^1^Mad Magglish^2592:1:2,5334:1:1^
-3765^2^0^26^27^1440^0.7995^0.5012^2^Bleakheart Satyr^2221:1:1^
-3767^3^0^27^28^1440^0.8103^0.4894^3^Bleakheart Trickster^4306:1:1,16648:1:1^
-3770^2^0^28^28^1440^0.8077^0.4849^2^Bleakheart Shadowstalker^2592:1:2,16651:1:1,16656:1:1^
+3765^7^0^26^27^1440^0.8016^0.4998^7^Bleakheart Satyr^2221:1:1,2222:1:1,5481:2:2,248689:1:1^
+3767^6^0^27^28^1440^0.8078^0.4965^6^Bleakheart Trickster^4306:2:2,5481:2:2,16648:1:1^
+3770^4^0^28^28^1440^0.8044^0.4924^4^Bleakheart Shadowstalker^2592:2:4,5481:1:1,16651:1:1,16656:1:1^
+3771^2^0^26^27^1440^0.8085^0.5032^2^Bleakheart Hellcaller^4306:1:2,16645:1:1^
 3782^7^0^24^26^1440^0.6596^0.8202^7^Shadethicket Stone Mover^1798:1:1,15230:1:1,16656:1:1^
 3784^4^0^26^27^1440^0.6630^0.8192^4^Shadethicket Bark Ripper^1825:1:1,3356:1:1,190232:1:1^
 3819^1^0^20^21^1413^0.4765^0.0503^1^Wildthorn Stalker^1081:1:1^
@@ -308,6 +309,7 @@ GoldScout-export 9^bdici5sjf29z^34
 @i^2214^Wooden Buckler
 @i^2216^Simple Buckler
 @i^2221^Targe Shield
+@i^2222^Tower Shield
 @i^2251^Gooey Spider Leg
 @i^2287^Haunch of Meat
 @i^2455^Minor Mana Potion
@@ -434,6 +436,7 @@ GoldScout-export 9^bdici5sjf29z^34
 @i^5469^Strider Meat
 @i^5470^Thunder Lizard Tail
 @i^5471^Stag Meat
+@i^5481^Satyr Horns
 @i^5523^Small Barnacled Clam
 @i^5566^Broken Antler
 @i^5582^Stonetalon Sap
@@ -490,6 +493,7 @@ GoldScout-export 9^bdici5sjf29z^34
 @i^16192^Besseleth's Fang
 @i^16305^Sharptalon's Claw
 @i^16312^Incendrites
+@i^16645^Shredder Operating Manual - Page 1
 @i^16646^Shredder Operating Manual - Page 2
 @i^16648^Shredder Operating Manual - Page 4
 @i^16651^Shredder Operating Manual - Page 7
@@ -506,6 +510,7 @@ GoldScout-export 9^bdici5sjf29z^34
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248684^Waylaid Crate: Apprentice Textiles
 @i^248685^Waylaid Crate: Apprentice Curiosities
+@i^248689^Waylaid Crate: Journeyman Curiosities
 @i^249880^Recipe: Royal Tea
 @i^253710^Bruuz's Dorsal Fin
 @i^255007^Golem Isospring
@@ -595,6 +600,7 @@ GoldScout-export 9^bdici5sjf29z^34
 @q^2214^0:4:0
 @q^2216^0:4:0
 @q^2221^0:4:0
+@q^2222^0:4:0
 @q^2251^1:7:1
 @q^2287^1:0:0
 @q^2455^1:0:0
@@ -721,6 +727,7 @@ GoldScout-export 9^bdici5sjf29z^34
 @q^5469^1:7:1
 @q^5470^1:7:1
 @q^5471^1:7:1
+@q^5481^1:12:0
 @q^5523^1:7:0
 @q^5566^0:15:0
 @q^5582^1:12:0
@@ -777,6 +784,7 @@ GoldScout-export 9^bdici5sjf29z^34
 @q^16192^1:12:0
 @q^16305^2:12:0
 @q^16312^1:12:0
+@q^16645^1:12:0
 @q^16646^1:12:0
 @q^16648^1:12:0
 @q^16651^1:12:0
@@ -793,6 +801,7 @@ GoldScout-export 9^bdici5sjf29z^34
 @q^248683^1:0:1
 @q^248684^1:0:1
 @q^248685^1:0:1
+@q^248689^1:0:1
 @q^249880^1:9:0
 @q^253710^1:12:0
 @q^255007^1:7:1
@@ -1692,9 +1701,10 @@ GoldScout-export 9^bdici5sjf29z^34
 @a^3638^210:6,230:1
 @a^3641^210:1
 @a^3655^230:1
-@a^3765^195:1,216:1
-@a^3767^196:3
-@a^3770^196:2
+@a^3765^195:3,196:1,216:3
+@a^3767^196:3,216:3
+@a^3770^196:3,215:1
+@a^3771^196:1,216:1
 @a^3782^313:1,333:6
 @a^3784^313:1,333:3
 @a^3819^29:1
