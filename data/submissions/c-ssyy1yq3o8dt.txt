@@ -1,4 +1,4 @@
-GoldScout-export 5^ssyy1yq3o8dt^57
+GoldScout-export 5^ssyy1yq3o8dt^58
 114^1^0^14^15^1436^0.3749^0.5112^1^Harvest Watcher^814:1:1^
 232^1^0^23^23^1424^0.3320^0.3430^1^Farmer Ray^1485:1:1^
 667^5^3^39^40^1434^0.4577^0.4025^5^Skullsplitter Warrior^2289:1:1,3771:1:1,3916:1:1,4306:3:7,4338:1:1,8151:2:2,8153:1:1^5427:1:1,16883:1:1
@@ -162,6 +162,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 3633^1^0^17^17^1414^0.5229^0.5463^1^Deviate Slayer^5124:1:1^
 3634^1^0^17^17^1414^0.5237^0.5512^1^Deviate Stalker^5124:1:1^
 3641^1^0^17^17^1414^0.5214^0.5457^1^Deviate Lurker^6443:1:1^
+3711^1^0^20^21^1440^0.0720^0.1416^1^Wrathtail Myrmidon^^
 3809^6^0^21^22^1440^0.3934^0.5639^6^Ashenvale Bear^2940:2:2,3730:2:2,11406:2:2,11407:1:1,15111:1:1^
 3817^2^0^22^23^1440^0.4248^0.6467^2^Shadowhorn Stag^5471:1:1,5566:1:1,5871:1:1,248683:1:1^
 3819^3^0^20^21^1440^0.5808^0.6307^3^Wildthorn Stalker^1081:1:1,3174:2:2,4428:1:1,14121:1:1^
@@ -172,6 +173,12 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 3924^5^0^23^24^1440^0.3254^0.4171^5^Thistlefur Shaman^1478:1:1,211784:1:1^
 3925^9^0^23^24^1440^0.3294^0.3994^9^Thistlefur Avenger^2592:5:6,4538:1:1,14179:1:1,16649:1:1,16655:1:1^
 3928^1^0^20^22^1440^0.6991^0.7621^1^Rotting Slime^3669:1:1^
+3988^2^0^19^20^1442^0.7015^0.5106^2^Venture Co. Operator^2592:1:1^
+3989^7^0^18^19^1442^0.7353^0.5798^7^Venture Co. Logger^2589:1:2,2592:1:1^
+3991^5^0^19^20^1442^0.7273^0.5561^5^Venture Co. Deforester^858:1:1,1812:1:1,2592:1:2^
+3999^38^2^21^22^1442^0.7269^0.6120^38^Windshear Digger^1205:2:2,1750:1:1,1798:1:1,1823:2:2,2589:4:9,2592:9:14,3379:1:1,4538:1:1,5207:1:1,14562:1:1^929:1:1
+4003^5^0^20^21^1442^0.7337^0.6011^5^Windshear Geomancer^1820:1:1,2589:1:3,2592:2:2^
+4004^7^0^21^22^1442^0.7259^0.6147^7^Windshear Overlord^954:1:1,2220:1:1,2589:1:3,4306:2:2^
 4127^2^0^15^16^1413^0.5281^0.4260^2^Hecklefang Hyena^3301:2:2^
 4128^2^0^22^23^1413^0.4793^0.7657^2^Hecklefang Stalker^3301:2:2^
 4129^2^0^18^19^1413^0.4846^0.5309^2^Hecklefang Snarler^3301:2:2^
@@ -240,6 +247,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 5860^7^5^47^48^1427^0.2326^0.3622^7^Twilight Dark Shaman^4338:1:2,4601:1:1,10552:1:1^3927:1:1,7909:1:1,7910:1:1
 5861^5^5^48^49^1427^0.2401^0.3680^5^Twilight Fire Guard^4338:1:1,7993:1:1^5432:1:1,16884:1:1
 5881^1^0^45^45^1444^0.5468^0.6752^1^Cursed Sycamore^^
+5932^1^0^22^22^1442^0.6271^0.5534^1^Taskmaster Whipfang^284386:1:1^
 5982^2^0^46^48^1419^0.5531^0.4477^2^Black Slayer^1464:2:2,5829:1:1,8168:2:2,8396:1:1,12037:1:1,12207:1:1^
 6116^3^0^45^46^1447^0.1710^0.6909^3^Highborne Apparition^^
 6117^4^0^46^47^1447^0.1597^0.7033^4^Highborne Lichling^4338:1:2^
@@ -443,6 +451,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @i^858^Lesser Healing Potion
 @i^872^Rockslicer
 @i^929^Healing Potion
+@i^954^Scroll of Strength
 @i^1015^Lean Wolf Flank
 @i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
@@ -474,6 +483,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @i^1744^Laced Mail Shoulderpads
 @i^1745^Laced Mail Vest
 @i^1748^Linked Chain Bracers
+@i^1750^Linked Chain Gloves
 @i^1751^Linked Chain Pants
 @i^1752^Linked Chain Shoulderpads
 @i^1764^Canvas Shoes
@@ -483,19 +493,23 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @i^1788^Patched Leather Boots
 @i^1789^Patched Leather Bracers
 @i^1791^Patched Leather Gloves
+@i^1798^Rawhide Cloak
 @i^1811^Blunt Claymore
+@i^1812^Short-handled Battle Axe
 @i^1813^Chipped Quarterstaff
 @i^1814^Battered Mallet
 @i^1815^Ornamental Mace
 @i^1816^Unbalanced Axe
 @i^1817^Stock Shortsword
 @i^1819^Gouging Pick
+@i^1820^Wooden Maul
 @i^1823^Bludgeoning Cudgel
 @i^1937^Buzz Saw
 @i^1994^Ebonclaw Reaver of Defense
 @i^2078^Northern Shortsword of the Boar
 @i^2216^Simple Buckler
 @i^2217^Rectangular Shield
+@i^2220^Box Shield
 @i^2287^Haunch of Meat
 @i^2289^Scroll of Strength II
 @i^2447^Peacebloom
@@ -546,6 +560,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @i^3374^Calico Belt
 @i^3376^Canvas Belt
 @i^3377^Canvas Bracers
+@i^3379^Brocade Bracers
 @i^3385^Lesser Mana Potion
 @i^3401^Rough Crocolisk Scale
 @i^3419^Red Rose
@@ -880,6 +895,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @i^10196^Crusader's Gauntlets of the Eagle
 @i^10285^Shadow Silk
 @i^10286^Heart of the Wild
+@i^10308^Scroll of Intellect IV
 @i^10320^Pattern: Red Mageweave Headband
 @i^10338^Fresh Zhevra Carcass
 @i^10410^Leggings of the Fang
@@ -1035,6 +1051,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @i^14479^Pattern: Brightcloth Gloves
 @i^14498^Pattern: Runecloth Headband
 @i^14549^Boots of Avoidance
+@i^14562^Prospector's Chestpiece
 @i^14656^Scorpashi Cape
 @i^14665^Keeper's Cloak
 @i^14745^Hulking Cloak
@@ -1108,6 +1125,15 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @i^17764^Gem of the Fourth Khan
 @i^17765^Gem of the Fifth Khan
 @i^17943^Fist of Stone
+@i^18285^Crystallized Mana Shard
+@i^18286^Condensed Mana Fragment
+@i^18333^Libram of Focus
+@i^18372^Blade of the New Moon
+@i^18373^Chestplate of Tranquility
+@i^18375^Bracers of the Eclipse
+@i^18390^Tanglemoss Leggings
+@i^18391^Eyestalk Cord
+@i^18397^Elder Magus Pendant
 @i^18600^Tome of Arcane Brilliance
 @i^18721^Barrage Girdle
 @i^18726^Magistrate's Cuffs
@@ -1250,6 +1276,8 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @i^280438^Abominable Head
 @i^280459^Crystal Infused Scale
 @i^282028^Broken Frond of Celastrus
+@i^282712^Libram of Binding
+@i^284386^Whipfang's Skinsearer
 @i^284871^Recipe: Transmute Legionite
 @i^285338^Kodohide Legguards
 @i^286978^Rotmender's Garb
@@ -1264,6 +1292,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @q^858^1:0:0
 @q^872^3:2:0
 @q^929^1:0:0
+@q^954^1:0:0
 @q^1015^1:7:1
 @q^1074^0:15:0
 @q^1081^1:7:1
@@ -1295,6 +1324,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @q^1744^0:4:0
 @q^1745^0:4:0
 @q^1748^0:4:0
+@q^1750^0:4:0
 @q^1751^0:4:0
 @q^1752^0:4:0
 @q^1764^0:4:0
@@ -1304,19 +1334,23 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @q^1788^0:4:0
 @q^1789^0:4:0
 @q^1791^0:4:0
+@q^1798^0:4:0
 @q^1811^0:2:0
+@q^1812^0:2:0
 @q^1813^0:2:0
 @q^1814^0:2:0
 @q^1815^0:2:0
 @q^1816^0:2:0
 @q^1817^0:2:0
 @q^1819^0:2:0
+@q^1820^0:2:0
 @q^1823^0:2:0
 @q^1937^3:2:0
 @q^1994^2:2:0
 @q^2078^2:2:0
 @q^2216^0:4:0
 @q^2217^0:4:0
+@q^2220^0:4:0
 @q^2287^1:0:0
 @q^2289^1:0:0
 @q^2447^1:7:1
@@ -1367,6 +1401,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @q^3374^0:4:0
 @q^3376^0:4:0
 @q^3377^0:4:0
+@q^3379^0:4:0
 @q^3385^1:0:0
 @q^3401^0:15:0
 @q^3419^1:4:0
@@ -1701,6 +1736,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @q^10196^2:4:0
 @q^10285^1:7:1
 @q^10286^1:7:1
+@q^10308^1:0:0
 @q^10320^2:9:0
 @q^10338^1:12:0
 @q^10410^3:4:0
@@ -1856,6 +1892,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @q^14479^2:9:0
 @q^14498^2:9:0
 @q^14549^4:4:0
+@q^14562^2:4:0
 @q^14656^2:4:0
 @q^14665^2:4:0
 @q^14745^2:4:0
@@ -1929,6 +1966,15 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @q^17764^1:12:0
 @q^17765^1:12:0
 @q^17943^3:2:0
+@q^18285^0:15:0
+@q^18286^0:15:0
+@q^18333^2:9:0
+@q^18372^3:2:0
+@q^18373^3:4:0
+@q^18375^3:4:0
+@q^18390^3:4:0
+@q^18391^3:4:0
+@q^18397^3:4:0
 @q^18600^3:9:0
 @q^18721^3:4:0
 @q^18726^3:4:0
@@ -2071,6 +2117,8 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @q^280438^1:15:0
 @q^280459^1:12:0
 @q^282028^1:12:0
+@q^282712^2:9:0
+@q^284386^3:2:0
 @q^284871^1:9:0
 @q^285338^3:4:0
 @q^286978^3:4:0
@@ -2088,6 +2136,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
 @m^1440^Ashenvale
+@m^1442^Stonetalon Mountains
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
@@ -3174,6 +3223,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @a^3633^210:1
 @a^3634^230:1
 @a^3641^210:1
+@a^3711^41:1
 @a^3809^126:1,166:1,248:2,268:2
 @a^3817^248:1,268:1
 @a^3819^166:1,295:1,312:1
@@ -3184,6 +3234,12 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @a^3924^146:2,166:3
 @a^3925^127:1,146:4,166:3,186:1
 @a^3928^313:1
+@a^3988^193:1,234:1
+@a^3989^213:1,234:6
+@a^3991^193:1,234:4
+@a^3999^234:6,254:32
+@a^4003^234:3,254:2
+@a^4004^254:7
 @a^4127^170:2
 @a^4128^289:1,309:1
 @a^4129^209:1,210:1
@@ -3252,6 +3308,7 @@ GoldScout-export 5^ssyy1yq3o8dt^57
 @a^5860^124:1,144:6
 @a^5861^125:1,144:3,145:1
 @a^5881^270:1
+@a^5932^232:1
 @a^5982^171:2
 @a^6116^263:2,283:1
 @a^6117^263:2,282:1,283:1
