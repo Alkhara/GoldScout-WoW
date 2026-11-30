@@ -1,4 +1,4 @@
-GoldScout-export 9^7xy7oeygltkz^58
+GoldScout-export 9^7xy7oeygltkz^59
 92^7^0^39^40^1418^0.2819^0.5534^7^Elémentaire de roche^4553:2:2,4627:3:3,4784:5:5,7848:3:3,7912:1:2,8150:2:2^
 587^8^10^33^34^1434^0.3182^0.1756^8^Guerrier Bloodscalp^1519:2:2,2290:1:1,2730:1:1,3771:2:2,3901:2:2,3915:5:5,4306:2:4^1710:1:1,3771:1:1,5427:2:2
 588^4^4^34^35^1434^0.2314^0.1301^4^Eclaireur Bloodscalp^2592:1:3,4306:1:1^
@@ -248,8 +248,12 @@ GoldScout-export 9^7xy7oeygltkz^58
 5184^0^4^36^36^0^0.0000^0.0000^0^Sentinelle de Theramore^^
 5477^1^1^39^39^1435^0.4231^0.3304^1^Noboru le Gourdin^6196:1:1^
 5600^1^1^35^35^1443^0.7446^0.4891^1^Khan Dez'hepah^4306:1:2,6066:1:1^
+5615^2^3^43^43^1446^0.6455^0.3774^2^Voleuse Bat-le-désert^^5432:1:1
+5616^11^12^40^41^1446^0.6418^0.3106^11^Larronnesse Bat-le-désert^3927:1:1,4306:1:2,4338:3:4,8398:1:1,8483:5:5^3864:1:1,5431:2:2,16883:1:1
+5617^1^2^43^43^1446^0.6340^0.3795^1^Mage de l'ombre Bat-le-désert^^3927:1:1,4601:1:1
+5618^11^14^41^42^1446^0.6358^0.3110^11^Bandit Bat-le-désert^3927:2:2,3928:1:1,4306:1:1,4338:3:5,8483:4:4,15375:1:1,248692:1:1^4601:1:1,4602:1:1,5432:2:2
 6466^0^1^12^12^0^0.0000^0.0000^0^Gamon^^
-8996^7^0^10^14^1411^0.5265^0.0846^7^Sbire marcheur du Vide^^
+8996^9^0^0^0^1411^0.5265^0.0846^7^Sbire marcheur du Vide^^
 10928^1^0^42^43^1434^0.2729^0.8239^1^Succube démoniaque^^
 11562^3^0^33^34^1443^0.2213^0.7552^3^Rampant Claquesec^3806:1:1,6362:2:4,248691:1:1^
 11563^1^0^34^34^1443^0.2119^0.7608^1^Pinceur Claquesec^^
@@ -691,6 +695,8 @@ GoldScout-export 9^7xy7oeygltkz^58
 @i^8181^Carabine de chasse
 @i^8196^Cimeterre d'ébène de médecine
 @i^8365^Truite tête-mithril crue
+@i^8398^Patron : Gants armés du scorpide
+@i^8483^Outre de Bat-le-désert
 @i^8746^Capuche entrelacée
 @i^8747^Casque en cuir durci
 @i^8748^Camail doublentin
@@ -734,6 +740,7 @@ GoldScout-export 9^7xy7oeygltkz^58
 @i^15005^Poignets primordiaux
 @i^15244^Lame rasoir de l'ours
 @i^15299^Cape du grizzly
+@i^15375^Protège-épaules de chevaucheur de loup de sorcellerie
 @i^15472^Ceinture du destrier
 @i^15546^Cuirasse en écailles épaisses de la chouette
 @i^16882^Coffret endommagé
@@ -1159,6 +1166,8 @@ GoldScout-export 9^7xy7oeygltkz^58
 @q^8181^1:2:0
 @q^8196^2:2:0
 @q^8365^1:7:1
+@q^8398^2:9:0
+@q^8483^1:12:0
 @q^8746^0:4:0
 @q^8747^0:4:0
 @q^8748^0:4:0
@@ -1202,6 +1211,7 @@ GoldScout-export 9^7xy7oeygltkz^58
 @q^15005^1:4:0
 @q^15244^2:2:0
 @q^15299^1:4:0
+@q^15375^2:4:0
 @q^15472^1:4:0
 @q^15546^2:4:0
 @q^16882^1:15:0
@@ -1300,6 +1310,7 @@ GoldScout-export 9^7xy7oeygltkz^58
 @m^1441^Mille pointes
 @m^1443^Désolace
 @m^1445^Marécage d'Âprefange
+@m^1446^Tanaris
 @m^1454^Orgrimmar
 @m^2548^Rives Claires
 @m^2652^Shen'dralas
@@ -2981,6 +2992,10 @@ GoldScout-export 9^7xy7oeygltkz^58
 @a^5046^148:2
 @a^5477^128:1
 @a^5600^194:1
+@a^5615^152:1,153:1
+@a^5616^112:4,132:4,133:3
+@a^5617^152:1
+@a^5618^112:5,132:5,133:1
 @a^8996^30:7
 @a^10928^325:1
 @a^11562^284:2,304:1
@@ -3146,7 +3161,11 @@ GoldScout-export 9^7xy7oeygltkz^58
 @t^4459^1:444
 @t^4461^1:92
 @t^5477^1:5
-@t^8996^7:141
+@t^5615^2:263
+@t^5616^11:644
+@t^5617^1:24
+@t^5618^10:424
+@t^8996^9:376
 @t^12433^1:21
 @t^14356^4:1972
 @t^16093^2:2
