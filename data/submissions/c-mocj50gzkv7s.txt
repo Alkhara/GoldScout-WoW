@@ -1,4 +1,8 @@
-GoldScout-export 9^mocj50gzkv7s^8
+GoldScout-export 9^mocj50gzkv7s^10
+3098^31^0^1^2^1411^0.4390^0.6419^31^Mottled Boar^117:4:4,1369:1:1,1376:1:1,1378:1:1,2210:1:1,2211:2:2,2653:1:1,4865:14:14,7098:16:16^
+3101^3^0^3^4^1411^0.4626^0.5664^3^Vile Familiar^159:2:2,1378:1:1,2589:1:1^
+3124^20^0^3^3^1411^0.4056^0.6250^20^Scorpid Worker^1376:1:1,1377:1:1,2210:1:1,2652:1:1,2654:1:1,3363:1:1,4862:10:10,4867:3:3,7099:7:7,7100:7:7,7101:3:3^
+3281^2^0^4^4^1411^0.4076^0.6648^2^Sarkoth^3365:1:1,4867:1:1,4905:1:1,7101:1:1^
 3840^1^0^0^0^0^0.0000^0.0000^0^^^
 5055^1^0^0^0^0^0.0000^0.0000^0^^4604:1:1,4605:1:1,4606:1:1^
 5056^1^0^0^0^0^0.0000^0.0000^0^^6044:1:1^
@@ -27,7 +31,21 @@ GoldScout-export 9^mocj50gzkv7s^8
 260818^1^0^58^58^2482^0.4242^0.7248^1^Frezzlie Popwhiz^273290:1:1^
 264306^1^0^58^58^2482^0.4043^0.8030^1^Awakened Fel Ash Slime^^
 272386^1^0^60^60^1419^0.5793^0.4467^1^Snickerfang Matriarch^8391:1:1^
+@i^117^Tough Jerky
+@i^159^Refreshing Spring Water
+@i^1369^Ragged Leather Belt
+@i^1376^Frayed Cloak
+@i^1377^Frayed Gloves
+@i^1378^Frayed Pants
 @i^1464^Buzzard Talon
+@i^2210^Battered Buckler
+@i^2211^Bent Large Shield
+@i^2589^Linen Cloth
+@i^2652^Flimsy Chain Cloak
+@i^2653^Flimsy Chain Gloves
+@i^2654^Flimsy Chain Pants
+@i^3363^Frayed Belt
+@i^3365^Frayed Bracers
 @i^3404^Buzzard Wing
 @i^3671^Lifeless Skull
 @i^3946^Twill Bracers
@@ -37,9 +55,17 @@ GoldScout-export 9^mocj50gzkv7s^8
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
+@i^4862^Scorpid Worker Tail
+@i^4865^Ruined Pelt
+@i^4867^Broken Scorpid Leg
+@i^4905^Sarkoth's Mangled Claw
 @i^5120^Long Tail Hair
 @i^5471^Stag Meat
 @i^6044^Plans: Iron Shield Spike
+@i^7098^Splintered Tusk
+@i^7099^Severed Pincer
+@i^7100^Sticky Ichor
+@i^7101^Bug Eye
 @i^8168^Jet Black Feather
 @i^8391^Snickerfang Jowl
 @i^8766^Morning Glory Dew
@@ -78,7 +104,21 @@ GoldScout-export 9^mocj50gzkv7s^8
 @i^273292^Bones of Dazka Shadowsleep
 @i^274396^Fel Ash Experimentation Notes
 @i^282028^Broken Frond of Celastrus
+@q^117^1:0:0
+@q^159^1:0:0
+@q^1369^0:4:0
+@q^1376^0:4:0
+@q^1377^0:4:0
+@q^1378^0:4:0
 @q^1464^0:15:0
+@q^2210^0:4:0
+@q^2211^0:4:0
+@q^2589^1:7:1
+@q^2652^0:4:0
+@q^2653^0:4:0
+@q^2654^0:4:0
+@q^3363^0:4:0
+@q^3365^0:4:0
 @q^3404^1:7:1
 @q^3671^0:15:0
 @q^3946^0:4:0
@@ -88,9 +128,17 @@ GoldScout-export 9^mocj50gzkv7s^8
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
+@q^4862^1:12:0
+@q^4865^0:15:0
+@q^4867^0:15:0
+@q^4905^1:12:0
 @q^5120^0:15:0
 @q^5471^1:7:1
 @q^6044^2:9:0
+@q^7098^0:15:0
+@q^7099^0:15:0
+@q^7100^0:15:0
+@q^7101^0:15:0
 @q^8168^1:7:1
 @q^8391^1:12:0
 @q^8766^1:0:0
@@ -129,6 +177,7 @@ GoldScout-export 9^mocj50gzkv7s^8
 @q^273292^1:12:0
 @q^274396^1:12:0
 @q^282028^1:12:0
+@m^1411^Durotar
 @m^1419^Blasted Lands
 @m^1459^Alterac Valley
 @m^2482^Mount Hyjal
@@ -1163,6 +1212,10 @@ GoldScout-export 9^mocj50gzkv7s^8
 @c^285277^
 @c^285278^
 @c^286152^
+@a^3098^248:20,249:5,268:2,269:4
+@a^3101^229:3
+@a^3124^228:3,247:5,248:10,268:2
+@a^3281^268:2
 @a^5982^151:2
 @a^243509^289:3,308:4,309:6,312:1,328:11,329:3,348:2,349:2
 @a^244525^294:1,295:2
@@ -1179,6 +1232,10 @@ GoldScout-export 9^mocj50gzkv7s^8
 @a^260818^288:1
 @a^264306^328:1
 @a^272386^171:1
+@t^3098^30:1224
+@t^3101^2:88
+@t^3124^20:553
+@t^3281^2:43
 @t^243509^32:1335
 @t^244525^2:103
 @t^244530^2:206

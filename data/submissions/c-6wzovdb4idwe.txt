@@ -1,4 +1,4 @@
-GoldScout-export 9^6wzovdb4idwe^22
+GoldScout-export 9^6wzovdb4idwe^23
 667^2^0^39^40^1434^0.4624^0.3219^2^Guerrero Machacacráneos^1524:1:1,4306:2:4^
 670^1^0^41^42^1434^0.4564^0.4255^1^Médico brujo Machacacráneos^^
 672^1^0^44^44^1434^0.4456^0.4393^1^Cazaespíritus Machacacráneos^4338:1:1^
@@ -39,6 +39,8 @@ GoldScout-export 9^6wzovdb4idwe^22
 2831^8^0^39^41^1418^0.2105^0.6415^8^Águila ratonera gigante^3404:1:1,5116:1:1,5829:1:1,7847:1:1,11416:1:1,12037:1:1^
 2925^3^0^45^46^1425^0.4681^0.5552^3^Aullador melenargenta^4584:1:1,12203:1:1,12208:1:1^
 2929^1^0^46^47^1425^0.5590^0.4567^1^Lechubestia salvaje^8146:1:1^
+2955^4^0^1^2^1412^0.4618^0.8269^4^Zancudo de llanura^1369:1:1,4740:2:2,4757:1:1,7096:1:1^
+2961^2^0^3^3^1412^0.4672^0.8711^2^Puma montés^4742:1:1,4865:1:1^
 4196^5^0^49^49^1446^0.3346^0.4518^5^Enjambre silítido^^
 4374^1^0^47^49^1445^0.7038^0.1914^1^Hidra Strashaz^5569:1:1,7973:1:1^
 4466^4^0^46^47^1425^0.6381^0.4384^4^Arrancacabelleras Vilrama^1520:2:2,4022:1:1,9259:3:3,12689:1:1^
@@ -293,6 +295,7 @@ GoldScout-export 9^6wzovdb4idwe^22
 @i^769^Trozo de carne de jabalí
 @i^770^Diente de crocolisco puntiagudo
 @i^1074^Punta de pata de araña dura
+@i^1369^Cinturón de cuero harapiento
 @i^1464^Garfa de águila ratonera
 @i^1477^Pergamino de agilidad II
 @i^1520^Sudor trol
@@ -381,8 +384,12 @@ GoldScout-export 9^6wzovdb4idwe^22
 @i^4608^Trufa negra cruda
 @i^4614^Colgante de Myzrael
 @i^4638^Arcón de acero reforzado
+@i^4740^Pluma de zancudo de llanura
+@i^4742^Pelambre de puma montés
+@i^4757^Cáscaras de huevo rotas
 @i^4784^Piedra inerte
 @i^4787^Brea ardiente
+@i^4865^Pelambre estropeada
 @i^5116^Pluma de cola larga
 @i^5128^Muda de piel de lagarto
 @i^5133^Mollejas húmedas
@@ -408,6 +415,7 @@ GoldScout-export 9^6wzovdb4idwe^22
 @i^7067^Tierra elemental
 @i^7068^Fuego elemental
 @i^7075^Núcleo de tierra
+@i^7096^Pluma arrancada
 @i^7469^Leotardos regios del anciano
 @i^7482^Sobrehombros de forestal del canalizador
 @i^7525^Brazales delicados de aguante
@@ -629,6 +637,7 @@ GoldScout-export 9^6wzovdb4idwe^22
 @q^769^1:7:1
 @q^770^0:15:0
 @q^1074^0:15:0
+@q^1369^0:4:0
 @q^1464^0:15:0
 @q^1477^1:0:0
 @q^1520^0:15:0
@@ -717,8 +726,12 @@ GoldScout-export 9^6wzovdb4idwe^22
 @q^4608^1:0:0
 @q^4614^2:4:0
 @q^4638^2:15:0
+@q^4740^1:12:0
+@q^4742^1:12:0
+@q^4757^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
+@q^4865^0:15:0
 @q^5116^1:7:1
 @q^5128^0:15:0
 @q^5133^0:15:0
@@ -744,6 +757,7 @@ GoldScout-export 9^6wzovdb4idwe^22
 @q^7067^1:7:1
 @q^7068^1:7:1
 @q^7075^1:7:1
+@q^7096^0:15:0
 @q^7469^2:4:0
 @q^7482^2:4:0
 @q^7525^2:4:0
@@ -962,6 +976,7 @@ GoldScout-export 9^6wzovdb4idwe^22
 @q^287013^3:4:0
 @q^287014^3:4:0
 @q^287070^3:2:0
+@m^1412^Mulgore
 @m^1413^Los Baldíos
 @m^1414^Kalimdor
 @m^1415^Reinos del Este
@@ -1554,6 +1569,8 @@ GoldScout-export 9^6wzovdb4idwe^22
 @a^2831^183:1,223:2,245:1,266:2,281:1,282:1
 @a^2925^190:1,229:1,248:1
 @a^2929^191:1
+@a^2955^328:2,329:2
+@a^2961^349:2
 @a^4196^186:5
 @a^4374^74:1
 @a^4466^150:1,173:1,193:1,194:1
@@ -1657,6 +1674,8 @@ GoldScout-export 9^6wzovdb4idwe^22
 @t^2656^3:77
 @t^2925^2:451
 @t^2929^1:546
+@t^2955^3:611
+@t^2961^2:103
 @t^4196^5:33
 @t^4466^3:1236
 @t^5455^1:63
