@@ -845,7 +845,7 @@ class CronTests(unittest.TestCase):
 
     def test_each_cron_starts_its_workflow(self):
         for cron, workflows in (("7,22,37,52 * * * *", ["ah-prices.yml"]), ("17 * * * *", ["data-merge.yml"]),
-                                ("0 15 * * *", ["data-release.yml", "site-refresh.yml"])):
+                                ("0 15 * * *", ["data-release.yml", "site-refresh.yml", "backup.yml"])):
             with self.subTest(cron):
                 self.run_cron(cron)
                 self.assertEqual(self.started(), [(

@@ -26,9 +26,10 @@ rules can't reach.
 
 It fits in Cloudflare's free plan.
 
-It also starts two GitHub workflows on a schedule, because GitHub's own
+It also starts GitHub workflows on a schedule, because GitHub's own
 schedule can skip runs for hours: `Auction prices` at :07, :22, :37 and :52,
-and `Merge community data` at :17 (cron triggers in `wrangler.toml`, mapped to
+`Merge community data` at :17, and every day at 15:00 UTC the daily data
+release, the site refresh and `Back up database` (cron triggers in `wrangler.toml`, mapped to
 workflows by `SCHEDULE` in `src/index.js`). This needs the
 `GITHUB_DISPATCH_TOKEN` secret (step 6 below); without it the crons do nothing
 and the workflows rely on GitHub's schedule alone.

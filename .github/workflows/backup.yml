@@ -1,4 +1,7 @@
 # Backs up the upload server's D1 database every day to a private R2 bucket.
+# The server's cron starts it at 15:00 UTC (SCHEDULE in server/src/index.js);
+# GitHub's own schedule below ran it hours late or not at all, and stays as a
+# fallback (a second run the same day replaces that day's backup).
 # Each backup is first restored into a throwaway local database
 # (tools/check_backup.py) and only kept if every table comes back. The bucket's
 # lifecycle rule deletes backups after 90 days. Restoring: server/README.md.

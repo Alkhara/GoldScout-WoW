@@ -98,7 +98,8 @@ const SCHEDULE = {
   "7,22,37,52 * * * *": ["ah-prices.yml"], // Blizzard's snapshots land around :16
   "17 * * * *": ["data-merge.yml"],
   // Daily; GitHub skipped its own 15:00 runs. site-refresh rebuilds the site when main had no push in 20 hours.
-  "0 15 * * *": ["data-release.yml", "site-refresh.yml"],
+  // GitHub also ran the database backup's 10:44 schedule 6 to 12 hours late, or not at all, from 2026-11-20.
+  "0 15 * * *": ["data-release.yml", "site-refresh.yml", "backup.yml"],
 };
 // Hourly: alerts.js checks what the dashboard marks red and tells Discord.
 const ALERT_CRON = "17 * * * *";
