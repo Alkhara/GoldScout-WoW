@@ -1334,7 +1334,9 @@ function UI:RegroupByMob()
     row.child, row.sources = nil, nil
   end
   local list = {}
-  for _, row in ipairs(ns.Engine:MobFarms(self.allRows or {})) do
+  -- The build groups its list by mob as it goes (Engine:FarmsInSteps); only another list is grouped here.
+  local byMob = self.allRows == self.farmRows and self.farmByMob or ns.Engine:MobFarms(self.allRows or {})
+  for _, row in ipairs(byMob) do
     list[#list + 1] = row
     if row.items then
       row.sources = #row.items + (row.otherRow and 1 or 0)
@@ -1423,12 +1425,12 @@ function UI:BuildFarms()
 end
 
 farmBuilder:SetScript("OnUpdate", function(builder)
-  local done, rows = UI.farmStep()
+  local done, rows, byMob = UI.farmStep()
   if not done then
     return
   end
   UI.farmStep = nil
-  UI.farmRows = rows
+  UI.farmRows, UI.farmByMob = rows, byMob
   builder:Hide()
   local f = UI.frame
   if f and f:IsShown() and UI.tab == "farm" and UI:FarmView() ~= "wanted" then

@@ -633,17 +633,27 @@ class StepTests(unittest.TestCase):
 
     def test_steps_end_with_the_same_list(self):
         self.farm_data()
-        whole = [(row.kind, row.item, row.hour) for row in self.ns.Engine.Farms(self.ns.Engine).values()]
-        self.ns.Engine.STEP_MS = -1          # hand the frame back at every chance
-        step = self.ns.Engine.FarmsInSteps(self.ns.Engine)
-        steps, done, rows = 0, False, None
+        self.ns.db.settings.allLoot = True   # every mob also drops gray trash: a group row with its other loot
+        self.item(5100, price=0, sell=50, quality=0, reagent=False)
+        for npc in range(3000, 3040):
+            self.ns.db.drops[npc].i[5100] = self.lua.table_from({"d": 20, "q": 20})
+        engine = self.ns.Engine
+        farms = engine.Farms(engine)
+        whole = [(row.kind, row.item, row.hour) for row in farms.values()]
+        mobs = [(row.kind, row.npc, row.item, row.hour) for row in engine.MobFarms(engine, farms).values()]
+        self.assertTrue(any(kind == "Mob" for kind, *_ in mobs))
+        engine.STEP_MS = -1          # hand the frame back at every chance
+        step = engine.FarmsInSteps(engine)
+        steps, done, rows, by_mob = 0, False, None, None
         while not done:
             steps += 1
             result = step()
-            done, rows = result if isinstance(result, tuple) else (result, None)
+            done, rows, by_mob = (result + (None,))[:3] if isinstance(result, tuple) else (result, None, None)
             self.assertLess(steps, 10000)
         self.assertGreater(steps, 40)        # it yielded in its loops, not just once
         self.assertEqual([(row.kind, row.item, row.hour) for row in rows.values()], whole)
+        # The By mob rows come with the build, so showing them never values every mob's loot in one frame.
+        self.assertEqual([(row.kind, row.npc, row.item, row.hour) for row in by_mob.values()], mobs)
         self.assertIsNone(self.ns.BuildCache())   # the cache ends with the build
 
     def test_an_error_ends_the_build_without_rows(self):
@@ -655,7 +665,7 @@ class StepTests(unittest.TestCase):
         result = step()
         while result is False or (isinstance(result, tuple) and not result[0]):
             result = step()
-        done, rows = result
+        done, rows = result[:2]
         self.assertTrue(done)
         self.assertEqual(len(list(rows.values())), 0)
         self.assertTrue(any("broken" in message for message in reported))

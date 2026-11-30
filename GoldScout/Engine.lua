@@ -1238,13 +1238,16 @@ function Engine:FarmsInSteps()
     ns.CacheLootValues(true, true)    -- kept across frames until the build ends
     sightings = nil
     local shown = BuildFarms(self)
+    -- The By mob view's rows too, in steps and while item values are cached: valuing every mob's other loot
+    -- in one frame, uncached, ran too long on big lists ("script ran too long" in KillLootValue).
+    local byMob = self:MobFarms(shown)
     ns.CacheLootValues(false)
     sightings = nil
-    return shown
+    return shown, byMob
   end)
   return function()
     stepStart = clock()
-    local ok, result = coroutine.resume(thread)
+    local ok, result, byMob = coroutine.resume(thread)
     stepStart = nil
     if not ok then
       ns.CacheLootValues(false)
@@ -1256,7 +1259,7 @@ function Engine:FarmsInSteps()
       return true, {}
     end
     if coroutine.status(thread) == "dead" then
-      return true, result
+      return true, result, byMob
     end
     return false
   end
@@ -1359,6 +1362,7 @@ function Engine:MobFarms(rows)
   end
   local list = {}
   for _, entry in ipairs(order) do
+    Yield()
     local items = entry.rows
     if #items == 1 and not items[1].otherLoot then
       list[#list + 1] = items[1]
