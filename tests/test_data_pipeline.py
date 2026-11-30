@@ -539,10 +539,10 @@ class BotTests(unittest.TestCase):
     def test_odd_rates_on_many_mobs_wait_for_review(self):
         result = submission.Result()
         result.mobs = [None] * 1000
-        result.outliers = [submission.Outlier(npc, "i", 1, 30, 40, 1, 3000) for npc in (1, 2, 3, 3)]
-        self.assertEqual(data_bot.mobs_to_leave_out(result), [1, 2, 3])   # two odd rates on one mob: one mob
-        result.outliers.append(submission.Outlier(4, "pi", 1, 30, 40, 1, 3000))
-        self.assertIsNone(data_bot.mobs_to_leave_out(result))              # four mobs
+        result.outliers = [submission.Outlier(npc, "i", 1, 30, 40, 1, 3000) for npc in (1, 2, 3, 4, 5, 5)]
+        self.assertEqual(data_bot.mobs_to_leave_out(result), [1, 2, 3, 4, 5])   # two odd rates on one mob: one mob
+        result.outliers.append(submission.Outlier(6, "pi", 1, 30, 40, 1, 3000))
+        self.assertIsNone(data_bot.mobs_to_leave_out(result))                    # six mobs
         result.outliers, result.mobs = result.outliers[:1], [None] * 19
         self.assertIsNone(data_bot.mobs_to_leave_out(result))              # one of 19 is over 5%
         result.outliers = []

@@ -282,7 +282,9 @@ def small_differences(result):
 # 100% and one who wasn't 0%; or a few lucky drops among the thousands of rates a big export holds. Holding the
 # whole upload threw away hundreds of good mobs. Leaving out those few lines keeps them out of everyone's rates
 # and takes the rest in. Odd rates on more mobs, or on a big share of a small export, still wait for review.
-LEAVE_OUT_MOBS = 3
+# The limit was 3 mobs until 2026-11-30, when a 433-mob export kept waiting over 4 Stratholme mobs: two with a
+# scroll that drops only now and then, two with more Motes of Unstable Magic than other players got.
+LEAVE_OUT_MOBS = 5
 LEAVE_OUT_SHARE = 0.05
 
 
