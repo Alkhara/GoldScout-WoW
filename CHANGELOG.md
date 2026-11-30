@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+## v0.12.66
+
 - **Loot pages:** if you're on the leaderboard by name, the website now has a page for you, linked from your name: every mob you've shared with its kills and what it dropped, and what you've fished up, with a filter. Where and when you played stays off it. In GoldScout Companion the option is now **Show me on the public leaderboard, zone pages and a loot page**, and **Leaderboard...** links to your page.
 
 ## v0.12.60
