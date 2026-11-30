@@ -1,4 +1,4 @@
-GoldScout-export 9^aefvv7lj9pen^44
+GoldScout-export 9^aefvv7lj9pen^45
 36^2^0^11^12^1436^0.3284^0.3550^2^Harvest Golem^732:2:2,814:1:1,1274:1:1,4363:1:1^
 92^4^0^39^40^1418^0.1457^0.3456^4^Rock Elemental^3864:1:1,4552:1:1,4553:2:2,4627:3:3,4784:2:2,7067:1:1^
 237^1^0^20^20^1436^0.6006^0.1900^1^Farmer Furlbrow^^
@@ -33,6 +33,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 1763^1^0^0^0^0^0.0000^0.0000^0^^2592:1:4,5199:1:1^
 2248^27^0^30^31^1424^0.4372^0.3022^27^Cave Yeti^3771:2:2,213547:1:1^
 2249^17^0^31^32^1424^0.4331^0.3110^17^Ferocious Yeti^1708:1:1,1710:1:1,3804:1:1^
+2505^14^0^49^50^1425^0.7683^0.6827^14^Saltwater Snapjaw^3712:7:7,4555:9:9,4556:8:8,7973:4:4^
 2545^1^0^39^39^1434^0.2719^0.6952^1^Pretty Boy Duncan^^
 2635^1^0^38^38^1434^0.2617^0.1932^1^Elder Saltwater Crocolisk^770:1:1,12037:1:1^
 2641^2^0^46^47^1425^0.6701^0.7047^2^Vilebranch Headhunter^4338:1:3,9259:2:2^
@@ -179,6 +180,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 7872^1^0^33^34^1413^0.4864^0.9546^1^Death's Head Cultist^^
 7873^3^0^33^34^1413^0.4719^0.9151^3^Razorfen Battleguard^15339:1:1^
 7874^1^0^33^34^1413^0.4801^0.9448^1^Razorfen Thornweaver^^
+7977^1^0^48^48^1425^0.7719^0.6221^1^Gammerita^3712:1:1,4555:1:1,4556:1:3,19023:1:1^
 7996^2^0^50^50^1425^0.4850^0.6794^2^Qiaga the Keeper^9241:2:2^
 8095^1^0^0^0^0^0.0000^0.0000^0^^15252:1:1^
 8127^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,9639:1:1^
@@ -399,6 +401,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 @i^3669^Gelatinous Goo
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
+@i^3712^Turtle Meat
 @i^3771^Wild Hog Shank
 @i^3778^Taut Compound Bow
 @i^3779^Hefty War Axe
@@ -464,6 +467,8 @@ GoldScout-export 9^aefvv7lj9pen^44
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
 @i^4554^Shiny Polished Stone
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^4566^Sturdy Quarterstaff of Magic
 @i^4567^Merc Sword of Intellect
 @i^4577^Compact Shotgun
@@ -633,6 +638,8 @@ GoldScout-export 9^aefvv7lj9pen^44
 @i^12205^White Spider Meat
 @i^12206^Tender Crab Meat
 @i^12208^Tender Wolf Meat
+@i^13422^Stonescale Eel
+@i^13754^Raw Glossy Mightfish
 @i^13758^Raw Redgill
 @i^14166^Buccaneer's Bracers of the Eagle
 @i^14227^Ironweb Spider Silk
@@ -693,6 +700,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 @i^18946^Head of Overseer Maltorius
 @i^18959^Smithing Tuyere
 @i^18960^Lookout's Spyglass
+@i^19023^Katoom's Best Lure
 @i^19064^Shackle Key
 @i^19507^Inquisitor's Shawl
 @i^19508^Branded Leather Bracers
@@ -843,6 +851,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 @q^3669^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
+@q^3712^1:7:1
 @q^3771^1:0:0
 @q^3778^0:2:0
 @q^3779^0:2:0
@@ -908,6 +917,8 @@ GoldScout-export 9^aefvv7lj9pen^44
 @q^4552^0:15:0
 @q^4553^0:15:0
 @q^4554^0:15:0
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4566^2:2:0
 @q^4567^2:2:0
 @q^4577^2:2:0
@@ -1077,6 +1088,8 @@ GoldScout-export 9^aefvv7lj9pen^44
 @q^12205^1:7:1
 @q^12206^1:7:1
 @q^12208^1:7:1
+@q^13422^1:7:1
+@q^13754^1:7:1
 @q^13758^1:7:1
 @q^14166^2:4:0
 @q^14227^1:7:1
@@ -1137,6 +1150,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 @q^18946^1:12:0
 @q^18959^1:12:0
 @q^18960^1:12:0
+@q^19023^1:12:0
 @q^19064^1:12:0
 @q^19507^3:4:0
 @q^19508^3:4:0
@@ -1831,6 +1845,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 @a^1562^265:1,286:1
 @a^2248^108:7,109:5,128:15
 @a^2249^108:1,109:1,128:15
+@a^2505^255:2,275:7,294:1,295:4
 @a^2545^265:1
 @a^2635^65:1
 @a^2641^293:2
@@ -1894,6 +1909,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 @a^7872^389:1
 @a^7873^369:3
 @a^7874^369:1
+@a^7977^255:1
 @a^7996^269:2
 @a^8504^148:1
 @a^8566^206:1,247:1
@@ -1974,6 +1990,7 @@ GoldScout-export 9^aefvv7lj9pen^44
 @a^269254^150:1
 @a^270664^247:2
 @a^270667^269:7
+@t^2505^13:666
 @t^2686^2:180
 @t^5840^14:784
 @t^5843^2:98
@@ -1982,9 +1999,11 @@ GoldScout-export 9^aefvv7lj9pen^44
 @t^5854^20:1463
 @t^5858^10:1012
 @t^7768^6:9
+@t^7977^1:421
 @t^8566^1:33
 @t^9318^7:620
 @t^269254^1:245
+@f^1425^0^17^225^4603:8:8,6359:1:1,6362:1:1,13422:3:6,13754:4:4^336:17
 @f^1434^0^8^225^6359:1:1,6362:3:3,16969:1:1,21150:2:2,21151:2:2^85:8
 @f^1435^0^10^225^4603:2:2,6358:3:3,6359:1:1,6362:4:4,16970:1:1^357:10
 @f^1443^0^3^225^6359:2:2,6362:1:1,16968:1:1^305:3
