@@ -1,4 +1,4 @@
-GoldScout-export 9^towe7gqq2b9q^52
+GoldScout-export 9^towe7gqq2b9q^53
 92^15^0^39^40^1418^0.1452^0.3417^15^Rock Elemental^4552:2:2,4553:8:8,4627:3:3,4784:8:8,7067:2:2,7848:3:3,7912:1:1,8150:3:3^
 667^56^0^39^40^1434^0.4516^0.3517^56^Skullsplitter Warrior^1520:15:15,1524:6:6,1708:1:1,2289:1:1,2735:1:1,2740:1:1,2748:1:1,2749:1:1,3781:1:1,3797:1:1,3812:1:1,3916:14:14,4306:18:39,4338:3:3,4424:1:1,6416:1:1,8151:8:8,8153:3:6,248693:1:1,248694:1:1^
 670^1^0^41^41^1434^0.4639^0.4072^1^Skullsplitter Witch Doctor^1524:1:1^
@@ -65,6 +65,9 @@ GoldScout-export 9^towe7gqq2b9q^52
 1563^18^0^42^43^1434^0.2852^0.8186^18^Bloodsail Swashbuckler^1645:1:1,2750:1:1,3430:1:1,3910:6:6,3927:1:1,3928:1:1,4338:7:11,7533:1:1,9260:1:1^
 1564^17^0^42^43^1434^0.2806^0.8237^17^Bloodsail Warlock^3897:1:1,3910:8:8,4338:1:2,217161:1:1^
 1713^3^0^43^43^1434^0.3429^0.5538^3^Elder Shadowmaw Panther^1688:1:1,4580:1:1^
+1783^2^0^50^51^1422^0.3835^0.5504^2^Skeletal Flayer^^
+1784^4^0^51^52^1422^0.3827^0.5473^4^Skeletal Sorcerer^14047:2:4^
+1791^2^0^50^52^1422^0.3836^0.5525^2^Slavering Ghoul^^
 1907^27^0^43^44^1434^0.2666^0.6176^27^Naga Explorer^2728:1:1,2734:1:1,2738:1:1,2751:1:1,3928:1:1,4029:10:10,4419:1:1,4603:1:3,7973:12:12,9909:1:1,17058:9:9,248691:1:1^
 2105^1^0^30^30^1432^0.2543^0.0567^1^Mountaineer Dokkin^^
 2253^1^0^35^35^1416^0.4843^0.5760^1^Crushridge Brute^2592:1:2^
@@ -757,6 +760,9 @@ GoldScout-export 9^towe7gqq2b9q^52
 @i^6302^Delicate Insect Wing
 @i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
+@i^6357^Sealed Crate
+@i^6358^Oily Blackmouth
+@i^6359^Firefin Snapper
 @i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
 @i^6375^Formula: Enchant Bracer - Lesser Spirit
@@ -914,6 +920,7 @@ GoldScout-export 9^towe7gqq2b9q^52
 @i^12208^Tender Wolf Meat
 @i^12243^Smoldering Claw
 @i^12465^Nightfall Drape
+@i^14047^Runecloth
 @i^14124^Ritual Gloves of Intellect
 @i^14129^Ritual Sandals of the Eagle
 @i^14131^Ritual Belt of the Whale
@@ -1322,6 +1329,9 @@ GoldScout-export 9^towe7gqq2b9q^52
 @q^6302^0:15:0
 @q^6303^1:7:1
 @q^6308^1:7:1
+@q^6357^1:15:0
+@q^6358^1:7:1
+@q^6359^1:7:1
 @q^6361^1:7:1
 @q^6362^1:7:1
 @q^6375^2:9:0
@@ -1479,6 +1489,7 @@ GoldScout-export 9^towe7gqq2b9q^52
 @q^12208^1:7:1
 @q^12243^3:2:0
 @q^12465^3:4:0
+@q^14047^1:7:1
 @q^14124^2:4:0
 @q^14129^2:4:0
 @q^14131^2:4:0
@@ -1602,6 +1613,7 @@ GoldScout-export 9^towe7gqq2b9q^52
 @m^1417^Arathi Highlands
 @m^1418^Badlands
 @m^1420^Tirisfal Glades
+@m^1422^Western Plaguelands
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
@@ -2347,6 +2359,9 @@ GoldScout-export 9^towe7gqq2b9q^52
 @a^1563^306:1,325:17
 @a^1564^306:1,325:13,326:3
 @a^1713^207:2,225:1
+@a^1783^207:1,227:1
+@a^1784^207:3,227:1
+@a^1791^227:2
 @a^1907^224:1,225:3,245:23
 @a^2105^25:1
 @a^2253^229:1
@@ -2657,6 +2672,9 @@ GoldScout-export 9^towe7gqq2b9q^52
 @t^750^3:97
 @t^751^5:208
 @t^752^1:241
+@t^1783^2:73
+@t^1784^3:20
+@t^1791^2:136
 @t^2505^14:792
 @t^2640^4:488
 @t^2649^11:432
@@ -2754,6 +2772,6 @@ GoldScout-export 9^towe7gqq2b9q^52
 @t^262838^4:710
 @t^263681^2:30
 @f^1413^0^3^164^6303:1:1,6361:2:2^152:3
-@f^1434^0^5^163^4603:1:1,6362:4:4^285:5
+@f^1434^0^59^163^4603:13:13,6357:1:1,6358:7:7,6359:6:6,6362:32:32^285:5,305:54
 @f^1443^0^18^165^6308:6:6,8365:12:12^331:18
 @l^0^enUS
