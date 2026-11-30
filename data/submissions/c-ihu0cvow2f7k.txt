@@ -1,4 +1,4 @@
-GoldScout-export 9^ihu0cvow2f7k^5
+GoldScout-export 9^ihu0cvow2f7k^6
 589^1^0^14^14^1436^0.4546^0.7032^1^Defias Pillager^1731:1:1^
 590^1^0^13^13^1436^0.4535^0.6976^1^Defias Looter^^
 1197^1^0^15^15^1432^0.3651^0.9081^1^Stonesplinter Shaman^^
@@ -11,6 +11,8 @@ GoldScout-export 9^ihu0cvow2f7k^5
 3809^1^0^22^22^1440^0.4568^0.5572^1^Ashenvale Bear^2940:1:1,3702:1:1,3730:1:1^
 3825^1^0^28^28^1440^0.6649^0.6997^1^Ghostpaw Alpha^1015:1:1^
 4113^1^0^28^29^1441^0.1096^0.1700^1^Gravelsnout Digger^^
+4396^4^0^36^37^1445^0.6369^0.3796^4^Mudrock Tortoise^4555:1:1,4556:3:3,5883:2:2^
+4397^2^0^37^37^1445^0.6261^0.3250^2^Mudrock Spikeshell^3712:1:1,4555:2:2,4556:1:1,5883:2:2^
 4420^1^0^0^0^0^0.0000^0.0000^0^^6686:1:1^
 4421^1^0^0^0^0^0.0000^0.0000^0^^6694:1:1^
 4422^1^0^0^0^0^0.0000^0.0000^0^^3172:1:1,3403:1:1,6691:1:1^
@@ -114,6 +116,7 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
 @i^3702^Bear Gall Bladder
+@i^3712^Turtle Meat
 @i^3730^Big Bear Meat
 @i^3779^Hefty War Axe
 @i^3784^Metal Stave
@@ -131,6 +134,8 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
 @i^4552^Smooth Stone Chip
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
 @i^4599^Cured Ham Steak
@@ -140,6 +145,7 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @i^4637^Steel Lockbox
 @i^4738^Imperial Leather Belt
 @i^5116^Long Tail Feather
+@i^5883^Forked Mudrock Tongue
 @i^6149^Greater Mana Potion
 @i^6530^Nightcrawlers
 @i^6679^Armor Piercer
@@ -221,6 +227,7 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @q^3674^0:15:0
 @q^3676^0:15:0
 @q^3702^0:15:0
+@q^3712^1:7:1
 @q^3730^1:7:1
 @q^3779^0:2:0
 @q^3784^0:2:0
@@ -238,6 +245,8 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @q^4337^1:7:1
 @q^4338^1:7:1
 @q^4552^0:15:0
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4582^1:12:0
 @q^4583^0:15:0
 @q^4599^1:0:0
@@ -247,6 +256,7 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @q^4637^2:15:0
 @q^4738^2:4:0
 @q^5116^1:7:1
+@q^5883^1:12:0
 @q^6149^1:0:0
 @q^6530^1:0:0
 @q^6679^2:2:0
@@ -312,6 +322,7 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1443^Desolace
+@m^1445^Dustwallow Marsh
 @c^2300^
 @c^2302^
 @c^2303^
@@ -919,6 +930,8 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @a^3809^229:1
 @a^3825^273:1
 @a^4113^62:1
+@a^4396^112:1,152:1,172:2
+@a^4397^112:1,152:1
 @a^4692^72:1
 @a^4728^112:1,132:1
 @a^4844^49:2
@@ -933,6 +946,8 @@ GoldScout-export 9^ihu0cvow2f7k^5
 @t^2727^2:138
 @t^2729^1:59
 @t^3825^1:491
+@t^4396^3:195
+@t^4397^2:130
 @t^4728^2:173
 @t^12864^1:372
 @l^0^enUS
