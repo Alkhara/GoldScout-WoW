@@ -1,4 +1,4 @@
-GoldScout-export 9^z62t6r7n6jpm^15
+GoldScout-export 9^z62t6r7n6jpm^16
 1995^1^0^5^6^1438^0.4607^0.4917^1^Strigid Owl^6889:1:2^
 1996^14^0^7^8^1438^0.4042^0.5415^14^Strigid Screecher^4757:4:4,4775:4:4,4776:3:3,6889:9:16,7096:1:1^
 1997^4^0^8^8^1438^0.3912^0.4686^4^Strigid Hunter^4757:1:1,4775:2:2,6889:4:6,7096:1:1^
@@ -34,11 +34,17 @@ GoldScout-export 9^z62t6r7n6jpm^15
 3444^8^0^1^1^1413^0.4744^0.8505^8^Dig Rat^5051:8:8^
 3461^8^0^15^16^1413^0.5538^0.4288^8^Oasis Snapjaw^4555:2:2,5098:8:8,5523:4:4^
 3939^5^0^7^8^1413^0.5874^0.2513^5^Razormane Wolf^^
+4007^5^0^17^18^1442^0.5010^0.4346^5^Deepmoss Venomspitter^1081:4:4,1475:2:2,3174:1:1,3931:2:2^
+4009^2^0^18^19^1442^0.4859^0.3701^2^Raging Cliff Stormer^5470:1:1,211784:1:1,211854:1:1^
+4013^2^0^24^24^1442^0.4641^0.4188^2^Pridewing Skyhunter^5136:2:2^
+4014^1^0^22^22^1442^0.5141^0.4552^1^Pridewing Consort^5135:1:1^
 4127^3^0^15^16^1413^0.5704^0.3838^3^Hecklefang Hyena^3301:3:3^
 4128^1^0^22^22^1413^0.4592^0.8236^1^Hecklefang Stalker^3301:1:1^
 @i^954^Scroll of Strength
+@i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1180^Scroll of Stamina
+@i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1501^Calico Tunic
 @i^1509^Warped Leather Vest
@@ -56,9 +62,12 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @i^2675^Crawler Claw
 @i^2778^Cheap Blunderbuss
 @i^2782^Mishandled Recurve Bow
+@i^3174^Spider Ichor
 @i^3301^Sharp Canine
 @i^3379^Brocade Bracers
 @i^3385^Lesser Mana Potion
+@i^3820^Stranglekelp
+@i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
 @i^4537^Tel'Abim Banana
 @i^4542^Moist Cornbread
@@ -86,10 +95,13 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @i^5123^Steel Arrowhead
 @i^5133^Seeping Gizzard
 @i^5134^Small Furry Paw
+@i^5135^Thin Black Claw
+@i^5136^Torn Furry Ear
 @i^5165^Sunscale Feather
 @i^5385^Crawler Leg
 @i^5412^Thresher Eye
 @i^5465^Small Spider Leg
+@i^5470^Thunder Lizard Tail
 @i^5506^Beady Eye Stalk
 @i^5523^Small Barnacled Clam
 @i^5635^Sharp Claw
@@ -98,6 +110,7 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @i^6292^10 Pound Mud Snapper
 @i^6294^12 Pound Mud Snapper
 @i^6303^Raw Slitherskin Mackerel
+@i^6308^Raw Bristle Whisker Catfish
 @i^6344^Formula: Enchant Bracer - Minor Spirit
 @i^6358^Oily Blackmouth
 @i^6361^Raw Rainbow Fin Albacore
@@ -106,9 +119,15 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @i^12238^Darkshore Grouper
 @i^14102^Native Handwraps
 @i^17056^Light Feather
+@i^21071^Raw Sagefish
+@i^21114^Rumsey Rum Dark
+@i^211784^Scroll: WUBBA WUBBA
+@i^211854^Scroll: OMIT KESA
 @q^954^1:0:0
+@q^1081^1:7:1
 @q^1179^1:0:0
 @q^1180^1:0:0
+@q^1475^1:7:1
 @q^1476^0:15:0
 @q^1501^0:4:0
 @q^1509^0:4:0
@@ -126,9 +145,12 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @q^2675^1:7:1
 @q^2778^0:2:0
 @q^2782^0:2:0
+@q^3174^1:7:1
 @q^3301^0:15:0
 @q^3379^0:4:0
 @q^3385^1:0:0
+@q^3820^1:7:1
+@q^3931^0:15:0
 @q^4306^1:7:1
 @q^4537^1:0:0
 @q^4542^1:0:0
@@ -156,10 +178,13 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @q^5123^0:15:0
 @q^5133^0:15:0
 @q^5134^1:12:0
+@q^5135^0:15:0
+@q^5136^0:15:0
 @q^5165^1:12:0
 @q^5385^1:12:0
 @q^5412^1:12:0
 @q^5465^1:7:1
+@q^5470^1:7:1
 @q^5506^0:15:0
 @q^5523^1:7:0
 @q^5635^1:7:1
@@ -168,6 +193,7 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @q^6292^1:15:0
 @q^6294^1:15:0
 @q^6303^1:7:1
+@q^6308^1:7:1
 @q^6344^2:9:0
 @q^6358^1:7:1
 @q^6361^1:7:1
@@ -176,10 +202,15 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @q^12238^1:0:0
 @q^14102^1:4:0
 @q^17056^1:15:1
+@q^21071^1:7:1
+@q^21114^1:0:0
+@q^211784^1:0:0
+@q^211854^1:0:0
 @m^1412^Mulgore
 @m^1413^The Barrens
 @m^1438^Teldrassil
 @m^1439^Darkshore
+@m^1442^Stonetalon Mountains
 @c^118^
 @c^724^
 @c^733^
@@ -1525,6 +1556,10 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @a^3444^329:4,349:4
 @a^3461^171:8
 @a^3939^91:3,111:2
+@a^4007^169:2,170:2,190:1
+@a^4009^149:2
+@a^4013^169:2
+@a^4014^190:1
 @a^4127^151:2,171:1
 @a^4128^329:1
 @t^1995^1:99
@@ -1558,9 +1593,14 @@ GoldScout-export 9^z62t6r7n6jpm^15
 @t^3444^7:280
 @t^3461^8:412
 @t^3939^5:347
+@t^4007^4:712
+@t^4009^2:535
+@t^4013^2:273
+@t^4014^1:32
 @t^4127^3:241
 @t^4128^1:150
 @f^1412^0^67^20^6289:23:23,6291:42:42,6294:2:2^229:57,248:10
 @f^1438^0^42^1^6289:15:15,6291:26:26,6292:1:1^247:42
 @f^1439^0^27^43^6303:6:6,6358:5:5,6361:6:6,12238:10:10^167:27
+@f^1442^0^19^92^3820:1:3,6308:1:1,21071:15:15,21114:2:3^169:12,170:7
 @l^0^enUS

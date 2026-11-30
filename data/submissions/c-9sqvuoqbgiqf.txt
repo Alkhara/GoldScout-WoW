@@ -1,4 +1,4 @@
-GoldScout-export 9^9sqvuoqbgiqf^36
+GoldScout-export 9^9sqvuoqbgiqf^37
 6^16^0^1^2^1429^0.4990^0.3634^16^Kobold Vermin^755:6:6,1368:1:1,2589:8:8,2650:1:1,2656:2:2,3363:1:1,4536:4:4,247834:1:1,247839:3:3^
 38^20^0^3^4^1429^0.5367^0.4782^20^Defias Thug^159:1:1,752:12:12,1366:1:1,1378:2:2,2070:1:1,2210:1:1,2589:4:4,2650:1:1^
 40^7^0^6^7^1429^0.4938^0.6776^7^Kobold Miner^159:1:1,772:1:1,773:1:1,1415:1:1,1427:1:1,2589:1:2,4536:1:1,248001:2:2^
@@ -134,6 +134,10 @@ GoldScout-export 9^9sqvuoqbgiqf^36
 4466^1^0^46^47^1425^0.4558^0.6331^1^Vilebranch Scalper^1520:1:1^
 4540^9^0^0^0^0^0.0000^0.0000^0^^2080:1:1,3781:1:1,3798:1:1,4306:3:6,7453:1:1,7609:1:1^
 4542^2^0^0^0^0^0.0000^0.0000^0^^9926:1:1,19507:1:1,19508:1:1^
+4655^2^0^37^38^1443^0.3251^0.5800^2^Maraudine Wrangler^3771:1:1,4306:1:1,254432:1:1^
+4656^5^0^38^39^1443^0.3141^0.5882^5^Maraudine Mauler^3792:1:1,4306:2:6,254432:2:2,274047:1:1^
+4657^7^0^38^39^1443^0.3145^0.5774^7^Maraudine Windchaser^4306:1:1,4338:1:1,254432:1:1,274047:4:4^
+4658^1^0^40^40^1443^0.2880^0.5823^1^Maraudine Stormer^3385:1:1,254432:1:1^
 4699^1^0^38^39^1443^0.4943^0.8802^1^Scorpashi Venomlash^12037:1:1,19937:1:1^
 4844^1^0^35^35^1418^0.3884^0.1938^1^Shadowforge Surveyor^4338:1:2,8052:1:1^
 4845^1^0^37^37^1418^0.4051^0.1529^1^Shadowforge Ruffian^3814:1:1,4306:1:4^
@@ -409,6 +413,7 @@ GoldScout-export 9^9sqvuoqbgiqf^36
 @i^3781^Broad Claymore
 @i^3782^Large War Club
 @i^3784^Metal Stave
+@i^3792^Interlaced Belt
 @i^3793^Interlaced Boots
 @i^3794^Interlaced Bracers
 @i^3797^Interlaced Pants
@@ -662,6 +667,7 @@ GoldScout-export 9^9sqvuoqbgiqf^36
 @i^252772^Pattern: Trapper's Leather Armor
 @i^252845^Pattern: Warden's Leather Shoes
 @i^254044^Pattern: Black Cord
+@i^254432^Carved Centaur Totem
 @i^255730^Manual: Surgical Tourniquet
 @i^256036^Handful of Dirt
 @i^256037^Grass Clippings
@@ -684,6 +690,7 @@ GoldScout-export 9^9sqvuoqbgiqf^36
 @i^274044^Twisted Fire Totem
 @i^274045^Twisted Earth Totem
 @i^274046^Twisted Water Totem
+@i^274047^Twisted Air Totem
 @i^274385^Abomination Chain
 @i^274425^White Obsidian Wand
 @i^274638^Sandfury Pauldrons
@@ -848,6 +855,7 @@ GoldScout-export 9^9sqvuoqbgiqf^36
 @q^3781^0:2:0
 @q^3782^0:2:0
 @q^3784^0:2:0
+@q^3792^0:4:0
 @q^3793^0:4:0
 @q^3794^0:4:0
 @q^3797^0:4:0
@@ -1101,6 +1109,7 @@ GoldScout-export 9^9sqvuoqbgiqf^36
 @q^252772^3:9:0
 @q^252845^3:9:0
 @q^254044^3:9:0
+@q^254432^2:15:0
 @q^255730^2:9:0
 @q^256036^0:15:0
 @q^256037^0:15:0
@@ -1123,6 +1132,7 @@ GoldScout-export 9^9sqvuoqbgiqf^36
 @q^274044^1:12:0
 @q^274045^1:12:0
 @q^274046^1:12:0
+@q^274047^1:12:0
 @q^274385^3:4:0
 @q^274425^3:2:0
 @q^274638^3:4:0
@@ -2657,6 +2667,10 @@ GoldScout-export 9^9sqvuoqbgiqf^36
 @a^4362^112:1
 @a^4363^32:3,112:3
 @a^4466^249:1
+@a^4655^226:1,246:1
+@a^4656^225:2,226:1,246:2
+@a^4657^206:1,225:1,226:3,246:2
+@a^4658^225:1
 @a^4699^349:1
 @a^4844^67:1
 @a^4845^68:1

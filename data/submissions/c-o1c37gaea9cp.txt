@@ -1,4 +1,4 @@
-GoldScout-export 9^o1c37gaea9cp^66
+GoldScout-export 9^o1c37gaea9cp^67
 587^2^0^33^34^1434^0.3190^0.1707^2^Bloodscalp Warrior^1519:2:2,1520:1:1,2289:1:1,3901:2:2,4306:1:2^
 588^10^0^34^35^1434^0.2366^0.1255^10^Bloodscalp Scout^1519:1:1,2730:1:1,2750:1:1,3806:1:1,4306:2:3,213546:1:1^
 595^14^0^34^35^1434^0.2432^0.1234^14^Bloodscalp Hunter^1519:2:2,1708:1:1,2732:1:1,3771:2:2,3915:1:1,4306:6:7^
@@ -343,6 +343,10 @@ GoldScout-export 9^o1c37gaea9cp^66
 7355^1^0^0^0^0^0.0000^0.0000^0^^10776:1:1^
 7357^1^0^0^0^0^0.0000^0.0000^0^^10771:1:1^
 7358^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2,7910:1:1,10420:1:1,10761:1:1,254038:1:1,274381:1:1^
+7855^4^0^44^45^1446^0.7304^0.4632^4^Southsea Pirate^4338:1:1,20519:3:3,213546:1:1^
+7856^8^0^44^45^1446^0.7333^0.4575^8^Southsea Freebooter^9260:1:1,20519:4:4^
+7857^8^0^44^45^1446^0.7440^0.4729^8^Southsea Dock Worker^3927:1:1,4306:1:1,4338:2:4,9260:1:1,20519:2:2^
+7858^6^0^44^45^1446^0.7471^0.4619^6^Southsea Swashbuckler^3927:1:1,4306:1:1,4338:1:2,9276:1:1,20519:2:2^
 7872^3^0^33^34^1413^0.4796^0.9148^3^Death's Head Cultist^1705:1:1,4417:1:1^
 7873^2^0^33^34^1413^0.4840^0.9179^2^Razorfen Battleguard^12039:1:1^
 7874^1^0^33^34^1413^0.4819^0.9201^1^Razorfen Thornweaver^4306:1:4^
@@ -625,6 +629,7 @@ GoldScout-export 9^o1c37gaea9cp^66
 @i^3916^Split Bone Necklace
 @i^3917^Singing Blue Crystal
 @i^3918^Singing Crystal Shard
+@i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3931^Poisoned Spider Fang
 @i^3986^Protective Pavise
@@ -746,6 +751,8 @@ GoldScout-export 9^o1c37gaea9cp^66
 @i^8184^Firestarter
 @i^8483^Wastewander Water Pouch
 @i^8751^Overlinked Coif
+@i^9260^Volatile Rum
+@i^9276^Pirate's Footlocker
 @i^9288^Field Plate Girdle of Power
 @i^9451^Bubbling Water
 @i^9772^Greenweave Leggings of the Owl
@@ -826,6 +833,7 @@ GoldScout-export 9^o1c37gaea9cp^66
 @i^19936^Dried Scorpid Carapace
 @i^19938^Heavy Scorpid Leg
 @i^20310^Flayed Demon Skin
+@i^20519^Southsea Pirate Hat
 @i^20763^Broken Weapon
 @i^21113^Watertight Trunk
 @i^23192^Tabard of the Scarlet Crusade
@@ -1047,6 +1055,7 @@ GoldScout-export 9^o1c37gaea9cp^66
 @q^3916^1:12:0
 @q^3917^1:12:0
 @q^3918^1:12:0
+@q^3927^1:0:0
 @q^3928^1:0:0
 @q^3931^0:15:0
 @q^3986^0:4:0
@@ -1168,6 +1177,8 @@ GoldScout-export 9^o1c37gaea9cp^66
 @q^8184^2:2:0
 @q^8483^1:12:0
 @q^8751^0:4:0
+@q^9260^1:0:0
+@q^9276^1:15:0
 @q^9288^2:4:0
 @q^9451^1:0:0
 @q^9772^2:4:0
@@ -1248,6 +1259,7 @@ GoldScout-export 9^o1c37gaea9cp^66
 @q^19936^0:15:0
 @q^19938^0:15:0
 @q^20310^1:12:0
+@q^20519^1:12:0
 @q^20763^0:15:0
 @q^21113^1:15:0
 @q^23192^1:4:0
@@ -2408,6 +2420,10 @@ GoldScout-export 9^o1c37gaea9cp^66
 @a^5618^132:2
 @a^7332^290:1
 @a^7335^290:1
+@a^7855^194:4
+@a^7856^174:2,194:6
+@a^7857^194:8
+@a^7858^194:4,195:2
 @a^7872^349:1,369:2
 @a^7873^369:2
 @a^7874^369:1
@@ -2662,6 +2678,10 @@ GoldScout-export 9^o1c37gaea9cp^66
 @t^5045^1:38
 @t^5616^1:291
 @t^5618^2:235
+@t^7855^4:177
+@t^7856^7:691
+@t^7857^8:320
+@t^7858^6:260
 @t^8996^2:730
 @t^11559^5:158
 @t^11561^9:555
