@@ -1,4 +1,4 @@
-GoldScout-export 9^ggtcbrddnn1t^4
+GoldScout-export 9^ggtcbrddnn1t^5
 36^1^0^11^11^1436^0.5560^0.3640^1^Golem des moissons^732:1:1,1514:1:1^
 154^10^0^16^17^1436^0.6153^0.5770^10^Grand déchireur^729:6:6,4775:8:8,5114:1:1,5115:1:1,6889:3:3,17056:4:4^
 157^1^0^15^15^1436^0.6045^0.4646^1^Broche-tripes^731:1:1,774:1:1,3172:1:1^
@@ -13,7 +13,9 @@ GoldScout-export 9^ggtcbrddnn1t^4
 2579^1^0^34^34^1417^0.5383^0.5732^1^Busard des mésas^5829:1:1,11416:1:1,12037:1:1^
 2586^9^0^30^31^1417^0.3267^0.2884^9^Malandrin du Syndicat^1757:1:1,2592:1:2,4306:3:6,5113:1:1^
 2587^3^0^32^33^1417^0.3230^0.3116^3^Eclaireuse du Syndicat^1711:1:1,2592:1:1^
+2588^18^0^36^37^1417^0.2700^0.6326^18^Rôdeur du Syndicat^1708:1:1,3807:1:1,4306:6:12,4338:1:3,4506:9:12,5113:3:3,6986:1:1,248693:1:1^
 2589^7^0^31^32^1417^0.3259^0.2922^7^Mercenaire du Syndicat^4306:2:3,5113:1:1,6986:1:1,255723:2:2^
+2590^8^0^35^36^1417^0.2756^0.6435^8^Conjuratrice du Syndicat^3804:1:1,4306:3:10,4506:2:3,6986:1:1,9855:1:1^
 2762^2^0^38^38^1417^0.5198^0.4860^2^Exilé foudroyant^4480:1:1,7069:2:2^
 3560^10^0^33^34^1417^0.7024^0.6571^10^Gardien Guérisseur^^
 4040^45^0^21^22^1437^0.4872^0.6111^45^Traqueuse des grottes^878:5:5,1081:24:24,1288:2:2,2251:20:20,2985:1:1,3174:20:20,3182:4:4,4428:11:11,5575:1:1,211853:2:2,248687:1:1,262888:1:1^
@@ -44,6 +46,7 @@ GoldScout-export 9^ggtcbrddnn1t^4
 7079^1^0^0^0^0^0.0000^0.0000^0^^9452:1:1^
 7603^19^0^0^0^0^0.0000^0.0000^0^^1810:1:1,4306:7:10,4542:3:3,9309:1:1^
 7800^1^0^0^0^0^0.0000^0.0000^0^^9461:1:1^
+8996^1^0^35^36^1417^0.2606^0.6141^1^Sbire marcheur du Vide^^
 245999^1^0^0^0^1416^0.0000^0.0000^0^^273035:1:1^
 246003^1^0^0^0^1416^0.0000^0.0000^0^^273039:1:1^
 246016^1^0^0^0^1416^0.0000^0.0000^0^^273043:1:1^
@@ -107,12 +110,15 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @i^3770^Côtelette de mouton
 @i^3771^Jarret de cochon sauvage
 @i^3782^Grand gourdin de guerre
+@i^3804^Gants en cuir durci
+@i^3807^Tunique en cuir durci
 @i^4306^Etoffe de soie
 @i^4338^Etoffe de tisse-mage
 @i^4363^Modulateur en cuivre
 @i^4428^Palpe d'araignée
 @i^4480^Charme de tonnerre
 @i^4503^Défense de Witherbark
+@i^4506^Insigne de Stromgarde
 @i^4522^Bourse-médecine Witherbark
 @i^4542^Pain de maïs moelleux
 @i^4698^Mantelet de prophète
@@ -149,6 +155,7 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @i^9798^Robe en étoffe de lierre tressé d'ancienneté
 @i^9822^Cape solide de la bête
 @i^9825^Pantalon solide d'ancienneté
+@i^9855^Ceinture d'archer de la chouette
 @i^9860^Cape d'archer de chevalerie
 @i^11416^Cage thoracique délicate
 @i^12037^Viande mystère
@@ -162,6 +169,7 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @i^216483^Massette fânécorce
 @i^248683^Caisse détournée : minerai d'apprenti
 @i^248687^Caisse détournée : minerai de compagnon
+@i^248693^Caisse détournée : textiles d'expert
 @i^248707^Caisse détournée : composants de compagnon
 @i^251961^Granule arcanique
 @i^255723^Manuel : potion de soins supérieure
@@ -216,12 +224,15 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @q^3770^1:0:0
 @q^3771^1:0:0
 @q^3782^0:2:0
+@q^3804^0:4:0
+@q^3807^0:4:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4363^1:7:1
 @q^4428^0:15:0
 @q^4480^1:0:0
 @q^4503^1:12:0
+@q^4506^1:12:0
 @q^4522^1:12:0
 @q^4542^1:0:0
 @q^4698^1:4:0
@@ -258,6 +269,7 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @q^9798^2:4:0
 @q^9822^2:4:0
 @q^9825^2:4:0
+@q^9855^2:4:0
 @q^9860^2:4:0
 @q^11416^0:15:0
 @q^12037^1:7:1
@@ -271,6 +283,7 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @q^216483^1:0:0
 @q^248683^1:0:1
 @q^248687^1:0:1
+@q^248693^1:0:1
 @q^248707^2:0:1
 @q^251961^1:12:0
 @q^255723^2:9:0
@@ -664,7 +677,9 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @a^2579^230:1
 @a^2586^86:1,105:1,106:4,126:3
 @a^2587^126:3
+@a^2588^245:15,265:3
 @a^2589^106:3,126:4
+@a^2590^245:5,265:3
 @a^2762^190:2
 @a^3560^253:2,254:2,274:4,293:2
 @a^4040^229:11,230:1,249:21,250:12
@@ -673,6 +688,7 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @a^6213^208:8
 @a^6221^208:3
 @a^6231^208:1
+@a^8996^245:1
 @t^36^1:112
 @t^154^8:334
 @t^157^1:4
@@ -691,4 +707,5 @@ GoldScout-export 9^ggtcbrddnn1t^4
 @t^4040^45:2111
 @t^6208^3:469
 @t^6213^1:10
+@t^8996^1:226
 @l^0^frFR

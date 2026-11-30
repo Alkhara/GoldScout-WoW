@@ -1,4 +1,4 @@
-GoldScout-export 9^cu63e0lfti1t^34
+GoldScout-export 9^cu63e0lfti1t^35
 587^1^0^33^33^1434^0.2921^0.1997^1^Bloodscalp Warrior^2592:1:2^
 588^1^0^35^35^1434^0.2603^0.1145^1^Bloodscalp Scout^2734:1:1,3771:1:1,4306:1:2^
 597^5^0^36^37^1434^0.2137^0.1153^5^Bloodscalp Berserker^3771:1:1,4306:2:2^
@@ -175,6 +175,12 @@ GoldScout-export 9^cu63e0lfti1t^34
 4543^1^0^0^0^0^0.0000^0.0000^0^^7685:1:1^
 4627^3^0^0^0^0^0.0000^0.0000^0^^6438:3:3^
 4723^1^0^38^38^1434^0.4266^0.1840^1^Foreman Cozzle^3782:1:1,4306:1:2^
+5419^1^0^42^43^1446^0.5022^0.3257^1^Glasshide Basilisk^11386:1:1^
+5422^1^0^41^41^1446^0.4865^0.2832^1^Scorpid Hunter^19937:1:1^
+5615^2^0^43^44^1446^0.6463^0.3730^2^Wastewander Rogue^^
+5616^3^0^40^41^1446^0.6242^0.2983^3^Wastewander Thief^3927:1:1,4338:2:4,8483:2:2^
+5618^4^0^41^42^1446^0.6332^0.3141^4^Wastewander Bandit^4017:1:1,4338:1:2,8483:1:1^
+5623^1^0^44^44^1446^0.6539^0.3694^1^Wastewander Assassin^4306:1:1^
 5676^1^0^10^10^1458^0.8640^0.2641^1^Summoned Voidwalker^^
 6206^3^0^0^0^0^0.0000^0.0000^0^^9308:3:3,9799:1:1^
 6207^8^0^0^0^0^0.0000^0.0000^0^^1705:1:1,1748:1:1,1782:1:1,2592:2:4,3770:1:1,4306:3:4,9308:2:2,15259:1:1^
@@ -544,9 +550,11 @@ GoldScout-export 9^cu63e0lfti1t^34
 @i^3827^Mana Potion
 @i^3864^Citrine
 @i^3915^Bloody Bone Necklace
+@i^3927^Fine Aged Cheddar
 @i^4000^Overlinked Chain Belt
 @i^4004^Overlinked Chain Gloves
 @i^4006^Overlinked Chain Shoulderpads
+@i^4017^Sharp Shortsword
 @i^4020^Splintering Battle Axe
 @i^4041^Aurora Cowl
 @i^4042^Aurora Gloves
@@ -692,6 +700,7 @@ GoldScout-export 9^cu63e0lfti1t^34
 @i^8186^Dire Wand
 @i^8188^Explosive Shotgun
 @i^8386^Pattern: Big Voodoo Robe
+@i^8483^Wastewander Water Pouch
 @i^8746^Interlaced Cowl
 @i^8748^Double Mail Coif
 @i^9299^Thermaplugg's Safe Combination
@@ -733,6 +742,7 @@ GoldScout-export 9^cu63e0lfti1t^34
 @i^10774^Fleshhide Shoulders
 @i^10775^Carapace of Tuten'kash
 @i^10776^Silky Spider Cape
+@i^11386^Squishy Basilisk Eye
 @i^11390^Broken Bat Fang
 @i^11392^Severed Bat Claw
 @i^11416^Delicate Ribcage
@@ -791,6 +801,7 @@ GoldScout-export 9^cu63e0lfti1t^34
 @i^19507^Inquisitor's Shawl
 @i^19508^Branded Leather Bracers
 @i^19509^Dusty Mail Boots
+@i^19937^Small Scorpid Claw
 @i^20763^Broken Weapon
 @i^211854^Scroll: OMIT KESA
 @i^213422^Illegible Recipe
@@ -1088,9 +1099,11 @@ GoldScout-export 9^cu63e0lfti1t^34
 @q^3827^1:0:0
 @q^3864^2:7:1
 @q^3915^1:12:0
+@q^3927^1:0:0
 @q^4000^0:4:0
 @q^4004^0:4:0
 @q^4006^0:4:0
+@q^4017^0:2:0
 @q^4020^0:2:0
 @q^4041^2:4:0
 @q^4042^2:4:0
@@ -1236,6 +1249,7 @@ GoldScout-export 9^cu63e0lfti1t^34
 @q^8186^2:2:0
 @q^8188^2:2:0
 @q^8386^2:9:0
+@q^8483^1:12:0
 @q^8746^0:4:0
 @q^8748^0:4:0
 @q^9299^1:13:0
@@ -1277,6 +1291,7 @@ GoldScout-export 9^cu63e0lfti1t^34
 @q^10774^3:4:0
 @q^10775^3:4:0
 @q^10776^3:4:0
+@q^11386^0:15:0
 @q^11390^0:15:0
 @q^11392^0:15:0
 @q^11416^0:15:0
@@ -1335,6 +1350,7 @@ GoldScout-export 9^cu63e0lfti1t^34
 @q^19507^3:4:0
 @q^19508^3:4:0
 @q^19509^3:4:0
+@q^19937^0:15:0
 @q^20763^0:15:0
 @q^211854^1:0:0
 @q^213422^1:12:0
@@ -3567,6 +3583,12 @@ GoldScout-export 9^cu63e0lfti1t^34
 @a^4480^151:1
 @a^4481^150:1
 @a^4723^68:1
+@a^5419^130:1
+@a^5422^109:1
+@a^5615^152:1,153:1
+@a^5616^92:1,132:2
+@a^5618^112:1,132:3
+@a^5623^153:1
 @a^5676^117:1
 @a^7332^290:1
 @a^7872^349:5,369:6
@@ -3662,6 +3684,11 @@ GoldScout-export 9^cu63e0lfti1t^34
 @t^1890^12:346
 @t^1919^1:294
 @t^4723^1:36
+@t^5419^1:179
+@t^5615^2:60
+@t^5616^3:375
+@t^5618^4:192
+@t^5623^1:31
 @t^7872^7:729
 @t^7873^10:1653
 @t^7874^10:1698
