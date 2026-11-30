@@ -1,4 +1,4 @@
-GoldScout-export 9^exsgadq8fg23^49
+GoldScout-export 9^exsgadq8fg23^50
 597^4^0^36^37^1434^0.2337^0.0965^4^Berserker Bloodscalp^^
 660^3^0^37^37^1434^0.2349^0.0920^3^Sorcier-docteur Bloodscalp^15260:1:1^
 669^5^0^41^42^1434^0.4517^0.4112^5^Chasseur Skullsplitter^1520:2:2^
@@ -162,6 +162,7 @@ GoldScout-export 9^exsgadq8fg23^49
 6196^4^0^50^51^1447^0.4660^0.4770^4^Myrmidon Fouette-bile^7973:2:2^
 6198^9^0^51^52^1447^0.5810^0.2821^9^Géomètre elfe de sang^3945:1:1,13443:1:1,14047:3:6^
 6199^11^0^52^53^1447^0.5709^0.2780^11^Vengeur elfe de sang^13446:1:1,14047:3:3^
+6498^1^0^54^54^1449^0.7422^0.3598^1^Diablosaure^4587:1:2,11018:1:1^
 6505^10^0^48^49^1449^0.6424^0.6349^10^Ravasaure^4587:3:3,4588:1:1,8146:1:1,11018:1:1,11116:1:1,11477:4:4,12184:5:5,20015:1:1,280459:1:1^
 6506^3^0^49^50^1449^0.6449^0.6963^3^Ravasaure coureur^12184:1:1,20015:1:1^
 6507^5^0^49^50^1449^0.6327^0.5562^5^Ravasaure chasseur^4587:2:2,11018:3:3,11477:2:2,12184:1:1^
@@ -181,7 +182,7 @@ GoldScout-export 9^exsgadq8fg23^49
 6556^1^0^48^49^1449^0.7375^0.5510^1^Limon de mucus^^
 6557^6^0^50^52^1449^0.4692^0.6787^6^Limon primitif^3671:1:1,3676:1:1,4023:1:1,11018:3:3,15177:1:1,20763:2:2,20767:1:1^
 6559^1^0^52^54^1449^0.3739^0.6631^1^Limon gluant^11018:1:1,20770:1:1^
-6560^4^0^60^61^1449^0.6620^0.4587^4^Garde de pierre^3970:1:1,4552:1:1,4554:1:1,7912:2:3,8150:1:1,12809:1:1,13819:1:1^
+6560^17^0^60^61^1449^0.5754^0.4142^17^Garde de pierre^3969:1:1,3970:1:1,3973:1:1,4552:9:9,4554:2:2,7076:2:2,7912:5:8,8150:2:2,11018:4:4,12809:5:5,13819:2:2,14865:1:1,262890:1:1^
 7036^1^0^54^54^1428^0.6355^0.3793^1^Espion de Thaurissan^14047:1:2^
 7038^1^0^55^55^1428^0.6280^0.3854^1^Agent de Thaurissan^^
 7047^7^0^51^52^1428^0.9063^0.3555^7^Rejeton noir^7910:2:2^
@@ -536,7 +537,9 @@ GoldScout-export 9^exsgadq8fg23^49
 @i^3963^Brassards en cuir épais
 @i^3965^Gants en cuir épais
 @i^3968^Tunique en cuir épais
+@i^3969^Ceinture en cuir lisse
 @i^3970^Bottes en cuir lisse
+@i^3973^Gants en cuir lisse
 @i^3975^Protège-épaules en cuir lisse
 @i^3976^Armure en cuir lisse
 @i^3993^Bottes en écailles laminées
@@ -617,6 +620,7 @@ GoldScout-export 9^exsgadq8fg23^49
 @i^7067^Terre élémentaire
 @i^7068^Feu élémentaire
 @i^7075^Noyau de terre
+@i^7076^Essence de terre
 @i^7077^Coeur de feu
 @i^7080^Essence d'eau
 @i^7909^Aigue-marine
@@ -787,6 +791,7 @@ GoldScout-export 9^exsgadq8fg23^49
 @i^14788^Garde-bras de protecteur
 @i^14833^Gantelets de tyran
 @i^14843^Heaume de tyran
+@i^14865^Bottes de chef de guerre
 @i^14909^Epaulières brutales de défense
 @i^15177^Epaulières toutes-puissantes de brigandage
 @i^15178^Ceinture toute-puissante de puissance
@@ -983,7 +988,9 @@ GoldScout-export 9^exsgadq8fg23^49
 @q^3963^0:4:0
 @q^3965^0:4:0
 @q^3968^0:4:0
+@q^3969^0:4:0
 @q^3970^0:4:0
+@q^3973^0:4:0
 @q^3975^0:4:0
 @q^3976^0:4:0
 @q^3993^0:4:0
@@ -1064,6 +1071,7 @@ GoldScout-export 9^exsgadq8fg23^49
 @q^7067^1:7:1
 @q^7068^1:7:1
 @q^7075^1:7:1
+@q^7076^2:7:1
 @q^7077^1:7:1
 @q^7080^2:7:1
 @q^7909^2:7:1
@@ -1234,6 +1242,7 @@ GoldScout-export 9^exsgadq8fg23^49
 @q^14788^2:4:0
 @q^14833^2:4:0
 @q^14843^2:4:0
+@q^14865^2:4:0
 @q^14909^2:4:0
 @q^15177^2:4:0
 @q^15178^2:4:0
@@ -2140,6 +2149,7 @@ GoldScout-export 9^exsgadq8fg23^49
 @a^6196^189:3,209:1
 @a^6198^91:1,111:5,131:3
 @a^6199^91:1,111:7,131:3
+@a^6498^154:1
 @a^6505^252:3,253:4,272:3
 @a^6506^253:1,273:1,311:1
 @a^6507^212:3,232:2
@@ -2159,7 +2169,7 @@ GoldScout-export 9^exsgadq8fg23^49
 @a^6556^234:1
 @a^6557^249:1,269:3,289:2
 @a^6559^267:1
-@a^6560^150:1,171:1,215:2
+@a^6560^50:1,108:1,128:2,148:3,149:1,150:1,151:1,154:1,171:1,195:1,215:2,274:1,294:1
 @a^7036^152:1
 @a^7038^152:1
 @a^7047^137:2,138:2,158:2,177:1
@@ -2363,7 +2373,8 @@ GoldScout-export 9^exsgadq8fg23^49
 @a^280423^127:1
 @a^280426^107:1
 @t^3560^2:8
-@t^6560^2:384
+@t^6498^1:172
+@t^6560^11:3082
 @t^7036^1:176
 @t^11735^1:182
 @t^11736^16:868
