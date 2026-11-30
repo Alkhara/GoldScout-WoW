@@ -1,4 +1,4 @@
-GoldScout-export 9^bk1hw0uha9b3^35
+GoldScout-export 9^bk1hw0uha9b3^36
 742^2^0^41^41^1435^0.6247^0.5502^2^Grüner Wyrmkin^^
 743^1^0^42^42^1435^0.6448^0.6182^1^Traumwandlerwyrmkin^^
 745^5^0^43^44^1435^0.7305^0.4879^5^Bannschuppencaptain^^
@@ -70,7 +70,7 @@ GoldScout-export 9^bk1hw0uha9b3^35
 5363^4^0^48^49^1444^0.3896^0.1362^4^Wildfeder der Nordschwingen^1645:1:1,4019:1:1,4338:2:4,4599:1:1^
 5364^5^0^49^50^1444^0.3863^0.1492^5^Töterin der Nordschwingen^5117:1:1^
 5366^4^0^49^50^1444^0.3849^0.1394^4^Windruferin der Nordschwingen^1639:1:1,1645:1:1,4338:1:1,5117:1:1,9530:1:1^
-5431^574^0^48^50^1446^0.5541^0.8999^574^Brandungsgleiter^3712:229:229,4555:346:346,4556:347:347,4603:60:89,4638:1:1,7973:224:224,13126:1:1,14291:1:1,15164:1:1,15630:1:1,15638:1:1,213543:2:2,248695:1:1,248696:1:1,248697:1:1,248699:1:1,248712:1:1,262890:1:1^
+5431^701^0^48^50^1446^0.5544^0.8992^701^Brandungsgleiter^3712:288:288,4555:433:433,4556:425:425,4603:73:107,4638:1:1,7910:1:1,7973:289:289,13126:1:1,14291:1:1,14786:1:1,14913:1:1,15164:1:1,15235:1:1,15630:1:1,15638:1:1,213543:2:2,248695:1:1,248696:1:1,248697:1:1,248698:1:1,248699:1:1,248709:1:1,248712:1:1,262890:1:1^
 5450^1^0^49^49^1446^0.5567^0.6938^1^Stecher der Hazzali^6302:1:1^
 5451^3^0^49^50^1446^0.5544^0.7167^3^Schwärmer der Hazzali^^
 5452^2^0^47^48^1446^0.5681^0.7181^2^Arbeiter der Hazzali^6302:1:1^
@@ -189,6 +189,8 @@ GoldScout-export 9^bk1hw0uha9b3^35
 7809^3^0^47^47^1425^0.6923^0.6260^3^Wegelagerer der Vilebranch^4338:2:4,9259:2:2,248699:1:1^
 7856^1^0^45^45^1446^0.7284^0.4805^1^Seeräuberin der Südmeerfreibeuter^^
 7864^1^0^48^50^1447^0.3528^0.5143^1^Verweilender Hochgeborener^3942:1:1^
+7899^1^0^44^45^1446^0.5418^0.9535^1^Schatzsuchender Pirat^^
+7901^1^0^44^44^1446^0.5419^0.9528^1^Schatzsuchender Schwadroneur^^
 7977^1^0^48^48^1425^0.7967^0.5855^1^Gammerita^4555:1:1,19023:1:1^
 8075^1^0^50^50^1444^0.4054^0.0863^1^Edana Hasskralle^5117:1:1,9528:1:1^
 8120^1^0^0^0^0^0.0000^0.0000^0^^4092:1:1^
@@ -513,14 +515,16 @@ GoldScout-export 9^bk1hw0uha9b3^35
 @i^14470^Muster: Runenstofftunika
 @i^14506^Muster: Teufelsstoffrobe
 @i^14510^Muster: Bodenlose Tasche
+@i^14786^Khans Beinschützer
 @i^14799^Kampfrauschstiefel
 @i^14846^Sonnenschuppenstulpen
 @i^14850^Sonnenschuppenbeinplatten
+@i^14913^Jadeschienbeinschützer des Champions
 @i^14942^Kriegshetzerstulpen des Champions
 @i^14972^Glorreiche Sabatons des Adlers
 @i^15164^Imposante Weste des Adlers
 @i^15168^Imposante Hose des arkanen Zorns
-@i^15235^Sichelschneide des Bären
+@i^15235^Sichelschneide des Verteidigers
 @i^15237^Leichenspalter der Beweglichkeit
 @i^15281^Leuchtstern-Rute des Hierophanten
 @i^15385^Zornprankengamaschen der Beweglichkeit
@@ -574,6 +578,7 @@ GoldScout-export 9^bk1hw0uha9b3^35
 @i^248698^Abgefangene Kiste: Textilien des Fachmanns
 @i^248699^Abgefangene Kiste: Kuriositäten des Fachmanns
 @i^248708^Abgefangene Kiste: Stoffe des Experten
+@i^248709^Abgefangene Kiste: Barren des Experten
 @i^248711^Abgefangene Kiste: Stoffe des Fachmanns
 @i^248712^Abgefangene Kiste: Barren des Fachmanns
 @i^248713^Abgefangene Kiste: Bauteile des Fachmanns
@@ -843,9 +848,11 @@ GoldScout-export 9^bk1hw0uha9b3^35
 @q^14470^2:9:0
 @q^14506^2:9:0
 @q^14510^3:9:0
+@q^14786^2:4:0
 @q^14799^2:4:0
 @q^14846^2:4:0
 @q^14850^2:4:0
+@q^14913^2:4:0
 @q^14942^2:4:0
 @q^14972^2:4:0
 @q^15164^2:4:0
@@ -904,6 +911,7 @@ GoldScout-export 9^bk1hw0uha9b3^35
 @q^248698^1:0:1
 @q^248699^1:0:1
 @q^248708^2:0:1
+@q^248709^2:0:1
 @q^248711^2:0:1
 @q^248712^2:0:1
 @q^248713^2:0:1
@@ -2333,7 +2341,7 @@ GoldScout-export 9^bk1hw0uha9b3^35
 @a^5363^47:3,67:1
 @a^5364^47:2,67:3
 @a^5366^47:4
-@a^5431^252:17,253:6,272:4,273:1,331:2,332:56,349:45,351:40,352:29,369:25,370:146,371:111,390:81,391:11
+@a^5431^252:21,253:6,272:4,273:2,331:2,332:71,349:56,351:50,352:42,369:30,370:174,371:129,390:100,391:14
 @a^5450^271:1
 @a^5451^290:1,291:2
 @a^5452^291:2
@@ -2425,6 +2433,8 @@ GoldScout-export 9^bk1hw0uha9b3^35
 @a^7809^253:3
 @a^7856^194:1
 @a^7864^207:1
+@a^7899^390:1
+@a^7901^390:1
 @a^7977^235:1
 @a^8075^28:1
 @a^8578^131:1
@@ -2481,6 +2491,7 @@ GoldScout-export 9^bk1hw0uha9b3^35
 @a^247470^209:1,229:2,249:2
 @a^270772^264:1
 @a^270807^264:3,265:1
+@t^5431^125:7911
 @t^6116^6:254
 @t^6117^6:462
 @t^6125^6:635
