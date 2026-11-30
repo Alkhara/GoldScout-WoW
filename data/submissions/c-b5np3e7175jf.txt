@@ -1,4 +1,4 @@
-GoldScout-export 9^b5np3e7175jf^8
+GoldScout-export 9^b5np3e7175jf^9
 1783^1^0^50^51^1422^0.4975^0.7697^1^Skeletal Flayer^8766:1:1^
 1789^4^0^55^56^1422^0.3968^0.6755^4^Skeletal Acolyte^8948:1:1,12840:1:1^
 1794^3^0^54^55^1422^0.4064^0.6863^3^Soulless Ghoul^12840:1:1,13446:1:1,14047:1:1^
@@ -6,8 +6,10 @@ GoldScout-export 9^b5np3e7175jf^8
 1884^1^0^55^56^1422^0.4823^0.3153^1^Scarlet Lumberjack^^
 7438^6^0^57^58^1452^0.6757^0.3887^6^Winterfall Ursa^8953:1:1,13446:1:1,14047:1:3^
 7439^5^0^56^57^1452^0.6729^0.3623^5^Winterfall Shaman^12820:1:1,14047:4:7^
-7440^9^0^55^56^1452^0.6680^0.3526^9^Winterfall Den Watcher^8953:2:2,12820:1:1,14047:2:2,20742:1:1^
-7443^1^0^55^56^1452^0.6652^0.2722^1^Shardtooth Mauler^11409:1:1,11411:1:1^
+7440^11^0^55^56^1452^0.6189^0.3676^11^Winterfall Den Watcher^8953:2:2,12820:2:2,14047:2:2,15747:1:1,20742:1:1^
+7441^6^0^54^55^1452^0.4093^0.4315^6^Winterfall Totemic^12820:2:2,13818:1:1,14047:1:2^
+7442^12^0^53^54^1452^0.4144^0.4345^12^Winterfall Pathfinder^1203:1:1,12771:1:1,12820:1:1,14047:3:6^
+7443^2^0^55^56^1452^0.6183^0.3049^2^Shardtooth Mauler^11409:2:2,11411:1:1^
 7445^1^0^57^58^1452^0.5982^0.2106^1^Elder Shardtooth^11411:1:1^
 7448^7^0^55^57^1452^0.6568^0.2889^7^Chillwind Chimaera^6444:1:1,6826:1:1,12444:5:5,281241:4:4^
 7449^7^0^57^59^1452^0.6076^0.2268^7^Chillwind Ravager^6444:2:2,6826:3:3,12444:3:3,281241:1:1^
@@ -44,6 +46,7 @@ GoldScout-export 9^b5np3e7175jf^8
 11886^1^0^57^57^1423^0.2263^0.7163^1^Mercutio Filthgorger^14613:1:1^
 12248^1^0^60^60^1423^0.6069^0.1088^1^Infiltrator Hameya^14047:1:1,15767:1:1^
 12250^1^0^55^55^1423^0.2306^0.7378^1^Zaeldarr the Outcast^15785:1:1^
+@i^1203^Aegis of Stormwind
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
 @i^3951^Twill Vest
@@ -81,18 +84,21 @@ GoldScout-export 9^b5np3e7175jf^8
 @i^12366^Thick Yeti Fur
 @i^12444^Uncracked Chillwind Horn
 @i^12524^Blue-feathered Amulet
+@i^12771^Empty Firewater Flask
 @i^12804^Powerful Mojo
 @i^12820^Winterfall Firewater
 @i^12840^Minion's Scourgestone
 @i^12841^Invader's Scourgestone
 @i^13446^Major Healing Potion
 @i^13817^Tapered Greatsword
+@i^13818^Jagged Axe
 @i^13853^Slab of Carrion Worm Meat
 @i^14047^Runecloth
 @i^14302^Bonecaster's Gloves of the Channeler
 @i^14613^Taelan's Hammer
 @i^15253^Beheading Blade of Healing
 @i^15420^Ironfeather
+@i^15747^Pattern: Frostsaber Leggings
 @i^15767^Hameya's Key
 @i^15785^Zaeldarr's Head
 @i^18512^Larval Acid
@@ -100,6 +106,7 @@ GoldScout-export 9^b5np3e7175jf^8
 @i^281015^Scroll: DOST OREM
 @i^281241^Chillwind Chimaera Fur
 @i^281242^Winterspring Owl Feather
+@q^1203^3:4:0
 @q^3669^0:15:0
 @q^3676^0:15:0
 @q^3951^0:4:0
@@ -137,18 +144,21 @@ GoldScout-export 9^b5np3e7175jf^8
 @q^12366^1:12:0
 @q^12444^1:12:0
 @q^12524^1:12:0
+@q^12771^1:12:0
 @q^12804^1:7:1
 @q^12820^1:0:0
 @q^12840^1:12:0
 @q^12841^1:12:0
 @q^13446^1:0:0
 @q^13817^0:2:0
+@q^13818^0:2:0
 @q^13853^1:12:0
 @q^14047^1:7:1
 @q^14302^2:4:0
 @q^14613^1:12:0
 @q^15253^2:2:0
 @q^15420^1:7:1
+@q^15747^2:9:0
 @q^15767^1:12:0
 @q^15785^1:12:0
 @q^18512^1:7:1
@@ -408,8 +418,10 @@ GoldScout-export 9^b5np3e7175jf^8
 @a^1884^129:1
 @a^7438^153:6
 @a^7439^133:1,153:4
-@a^7440^133:3,153:6
-@a^7443^113:1
+@a^7440^133:3,153:6,167:1,168:1
+@a^7441^167:1,168:5
+@a^7442^168:12
+@a^7443^113:1,131:1
 @a^7445^91:1
 @a^7448^112:1,113:3,132:1,133:2
 @a^7449^91:3,92:3,112:1
@@ -452,6 +464,8 @@ GoldScout-export 9^b5np3e7175jf^8
 @t^7438^3:238
 @t^7439^2:161
 @t^7440^5:197
+@t^7441^4:155
+@t^7442^7:519
 @t^7443^1:23
 @t^7445^1:32
 @t^7448^7:435
