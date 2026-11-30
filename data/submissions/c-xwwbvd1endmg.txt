@@ -1,4 +1,4 @@
-GoldScout-export 9^xwwbvd1endmg^32
+GoldScout-export 9^xwwbvd1endmg^33
 587^3^0^33^34^1434^0.3164^0.1762^3^Guerrier Bloodscalp^1519:1:1,3816:1:1,3901:1:1,3915:1:1^
 588^12^0^34^35^1434^0.2460^0.1193^12^Eclaireur Bloodscalp^1519:4:4,1708:1:1,2592:1:3,2738:1:1,2748:1:1,3771:1:1,3915:4:4,4306:1:2^
 595^10^0^34^35^1434^0.2488^0.1226^10^Chasseur Bloodscalp^1519:1:1,3915:4:4,4306:4:7^
@@ -53,6 +53,9 @@ GoldScout-export 9^xwwbvd1endmg^32
 2359^8^0^32^33^1416^0.2343^0.5402^8^Elémentaire asservi^2838:1:1,3715:4:4,4553:1:1,4784:3:3,7067:1:1,8150:3:3^
 2408^1^0^30^30^1424^0.6796^0.1634^1^Gueule d'acier^5524:1:1^
 2540^1^0^17^17^1421^0.6237^0.6398^1^Serpent de Dalaran^^
+2561^38^0^36^37^1417^0.4894^0.7493^38^Charognard des hautes-terres^1696:3:3,3685:12:12,4461:19:19,4513:12:12,4586:1:1,5637:3:3,7909:1:1,12184:14:14,213544:1:1^
+2566^8^0^35^36^1417^0.5383^0.7454^8^Brute Rochepoing^1710:1:1,2592:1:3,4306:2:3^
+2567^3^0^36^37^1417^0.5298^0.7563^3^Magus Rochepoing^4306:1:2,4338:1:1^
 2572^11^0^35^36^1417^0.7966^0.3837^11^Kobold Sèche-moustache^4306:4:5,4435:2:2,4539:1:1^
 2573^8^0^37^38^1417^0.8484^0.3107^8^Géomètre Sèche-moustache^4306:1:3,4435:3:3,4480:1:1^
 2574^13^0^36^37^1417^0.8464^0.3199^13^Terrassier Sèche-moustache^1708:2:2,4306:3:5,4338:1:1,4435:7:7,4481:1:1,4539:1:1,248708:1:1^
@@ -289,6 +292,7 @@ GoldScout-export 9^xwwbvd1endmg^32
 @i^4469^Bâtonnet de l'ordre
 @i^4480^Charme de tonnerre
 @i^4481^Charme armorié
+@i^4513^Coeur de raptor
 @i^4539^Pomme dorette
 @i^4553^Morceau de pierre délabré
 @i^4555^Epaisse queue écailleuse
@@ -344,6 +348,7 @@ GoldScout-export 9^xwwbvd1endmg^32
 @i^7682^Tisonnier de torture
 @i^7685^Orbe du Prophète oublié
 @i^7689^Aube morbide
+@i^7909^Aigue-marine
 @i^8146^Serre cruelle
 @i^8150^Sel de Fonderoc
 @i^8188^Fusil explosif
@@ -392,6 +397,7 @@ GoldScout-export 9^xwwbvd1endmg^32
 @i^211247^Patron : Bandages du phénix
 @i^211269^Dessin primitif
 @i^212792^Œil de la tempête
+@i^213544^Parchemin : ZOO ET DU KAFÊ
 @i^213545^Parchemin : CHUTE D'AGUERRI
 @i^213546^Parchemin : TAGADAAA
 @i^216616^Clé de cage de la base
@@ -538,6 +544,7 @@ GoldScout-export 9^xwwbvd1endmg^32
 @q^4469^1:12:0
 @q^4480^1:0:0
 @q^4481^1:0:0
+@q^4513^1:12:0
 @q^4539^1:0:0
 @q^4553^0:15:0
 @q^4555^0:15:0
@@ -593,6 +600,7 @@ GoldScout-export 9^xwwbvd1endmg^32
 @q^7682^3:2:0
 @q^7685^3:4:0
 @q^7689^3:2:0
+@q^7909^2:7:1
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8188^2:2:0
@@ -641,6 +649,7 @@ GoldScout-export 9^xwwbvd1endmg^32
 @q^211247^2:9:0
 @q^211269^1:12:0
 @q^212792^1:12:0
+@q^213544^1:0:0
 @q^213545^1:0:0
 @q^213546^1:0:0
 @q^216616^1:12:0
@@ -1485,6 +1494,9 @@ GoldScout-export 9^xwwbvd1endmg^32
 @a^2359^204:5,224:2,225:1
 @a^2408^73:1
 @a^2540^252:1
+@a^2561^250:1,269:1,270:9,271:1,289:4,290:1,309:11,329:10
+@a^2566^290:6,310:2
+@a^2567^290:1,310:2
 @a^2572^155:5,156:4,175:2
 @a^2573^116:1,136:4,137:3
 @a^2574^116:1,136:5,137:5,156:2
@@ -1575,6 +1587,9 @@ GoldScout-export 9^xwwbvd1endmg^32
 @t^762^1:395
 @t^767^2:113
 @t^858^1:364
+@t^2561^37:1691
+@t^2566^6:177
+@t^2567^2:39
 @t^2572^10:261
 @t^2573^8:204
 @t^2574^13:397
