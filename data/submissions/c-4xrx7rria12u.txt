@@ -1,4 +1,4 @@
-GoldScout-export 9^4xrx7rria12u^49
+GoldScout-export 9^4xrx7rria12u^50
 3^9^0^24^25^1431^0.2428^0.3563^9^Dévoreur^885:1:1,887:2:2,1129:3:3,1205:1:1,2589:1:1,2592:2:3,2783:1:1,6530:2:2^
 48^12^0^21^22^1431^0.7991^0.6958^12^Guerrier squelette^929:1:1,1747:1:1,1751:1:1,1798:1:1,1824:1:1,2378:6:6,2592:4:5,3012:1:1^
 121^5^0^15^16^1436^0.5003^0.7668^5^Eclaireuse défias^1766:1:1,2217:1:1,2589:1:1,7997:1:1^
@@ -246,6 +246,8 @@ GoldScout-export 9^4xrx7rria12u^49
 3988^5^0^19^20^1442^0.6337^0.5373^5^Opérateur de la KapitalRisk^1179:1:1,5734:2:2^
 3989^13^0^18^19^1442^0.6267^0.5429^13^Déboiseur de la KapitalRisk^1179:2:2,1770:1:1,2217:1:1,2589:1:1,2592:1:2^
 3991^10^0^19^20^1442^0.6425^0.5351^10^Défricheur de la KapitalRisk^2287:1:1,2589:2:6,2592:5:7^
+4041^1^0^27^27^1442^0.3312^0.7249^1^Basilic cramoisi^1701:1:1,11385:1:1^
+4044^1^0^24^24^1442^0.3754^0.5267^1^Basilic noirci^3857:1:1,5635:1:1,11384:1:1^
 4062^1^0^31^31^1417^0.4805^0.8813^1^Bombardier Sombrefer^1710:1:1^
 4064^1^0^20^21^1433^0.6090^0.4912^1^Eclaireur rochenoire^3014:1:1^
 4107^13^0^28^29^1441^0.1130^0.3542^13^Wyverne de Haut-perchoir^5136:1:1,5137:8:8,5635:2:2,5637:1:1,5809:7:7^
@@ -494,6 +496,7 @@ GoldScout-export 9^4xrx7rria12u^49
 @i^3740^Tranche-tête de guérison
 @i^3770^Côtelette de mouton
 @i^3784^Bâton en métal
+@i^3857^Charbon
 @i^3882^Plume de busard
 @i^3918^Eclat de cristal chantant
 @i^3931^Croc d'araignée empoisonné
@@ -590,6 +593,8 @@ GoldScout-export 9^4xrx7rria12u^49
 @i^10403^Ceinture défias noircie
 @i^10405^Epaulières de bandit
 @i^10424^Plans : Jambières en bronze argenté
+@i^11384^Dents de basilic cassées
+@i^11385^Ecaille de basilic
 @i^11416^Cage thoracique délicate
 @i^11965^Anneau de quartz du singe
 @i^11982^Anneau viridien de la chouette
@@ -860,6 +865,7 @@ GoldScout-export 9^4xrx7rria12u^49
 @q^3740^2:2:0
 @q^3770^1:0:0
 @q^3784^0:2:0
+@q^3857^1:7:1
 @q^3882^0:15:0
 @q^3918^1:12:0
 @q^3931^0:15:0
@@ -956,6 +962,8 @@ GoldScout-export 9^4xrx7rria12u^49
 @q^10403^3:4:0
 @q^10405^1:4:0
 @q^10424^2:9:0
+@q^11384^0:15:0
+@q^11385^0:15:0
 @q^11416^0:15:0
 @q^11965^2:4:0
 @q^11982^2:4:0
@@ -2017,6 +2025,8 @@ GoldScout-export 9^4xrx7rria12u^49
 @a^3988^212:4,213:1
 @a^3989^211:2,212:3,213:3,232:5
 @a^3991^212:4,213:4,232:2
+@a^4041^286:1
+@a^4044^207:1
 @a^4062^349:1
 @a^4064^192:1
 @a^4107^122:5,142:8
@@ -2062,6 +2072,7 @@ GoldScout-export 9^4xrx7rria12u^49
 @t^937^12:613
 @t^1085^7:639
 @t^1150^2:184
+@t^4041^1:233
 @t^4107^12:507
 @t^4109^5:236
 @t^4140^8:422
