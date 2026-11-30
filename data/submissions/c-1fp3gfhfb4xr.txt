@@ -1,4 +1,4 @@
-GoldScout-export 9^1fp3gfhfb4xr^65
+GoldScout-export 9^1fp3gfhfb4xr^66
 92^18^0^39^40^1418^0.4197^0.8074^18^Rock Elemental^4552:2:2,4553:9:9,4784:12:12,7067:2:2,7848:5:5,7912:4:8,8150:2:2^
 705^19^0^1^1^1426^0.2994^0.7282^19^Ragged Young Wolf^750:16:16,1368:1:1,1369:1:1,1370:1:1,1372:1:1,1377:1:1,1380:2:2,2654:1:1,4865:7:7,7073:5:5,7074:10:10^
 706^21^0^3^4^1426^0.2376^0.7840^21^Frostmane Troll Whelp^117:1:1,159:1:1,1369:1:1,1372:1:1,1374:1:1,2589:7:7,2650:1:1,3363:1:1,264356:2:2^
@@ -311,8 +311,10 @@ GoldScout-export 9^1fp3gfhfb4xr^65
 13601^1^0^0^0^0^0.0000^0.0000^0^^17719:1:1^
 13696^2^0^0^0^0^0.0000^0.0000^0^^4088:1:1,4791:1:4,7909:1:1^
 13718^1^0^41^41^1414^0.3831^0.5818^1^The Nameless Prophet^4338:1:4,17757:1:1^
+221928^1^0^50^50^1447^0.3459^0.4888^1^Hippogryph Avatar^^
 221933^1^0^50^50^1425^0.6612^0.5303^1^Moonkin Avatar^^
 221935^1^0^50^50^1444^0.5856^0.5212^1^Treant Avatar^^
+222580^1^0^50^50^1447^0.4301^0.3114^1^Child of Apa'ro^5120:1:1,5471:1:1,5566:1:1,221326:1:1^
 252711^9^0^42^43^2652^0.4734^0.3371^9^Decrepit Pylon Protector^260348:1:1,260349:1:1,260350:1:1,260351:1:1,260352:1:1,260353:1:1,260354:1:1,286647:1:1^
 253272^3^0^42^43^2652^0.3383^0.1336^2^Magram Necromancer^3771:1:1,4306:1:1^
 254560^13^0^39^40^2548^0.4746^0.4976^13^Twilight Shadowmancer^4306:3:5,4338:2:2,5431:1:1,266425:4:9,266427:1:1,267073:1:1^
@@ -584,11 +586,14 @@ GoldScout-export 9^1fp3gfhfb4xr^65
 @i^4865^Ruined Pelt
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
+@i^5120^Long Tail Hair
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
+@i^5471^Stag Meat
 @i^5524^Thick-shelled Clam
+@i^5566^Broken Antler
 @i^5567^Silver Hook
 @i^5569^Seaweed
 @i^5572^Small Green Pouch
@@ -836,6 +841,7 @@ GoldScout-export 9^1fp3gfhfb4xr^65
 @i^213544^Scroll: TOPAZ YORAK
 @i^213545^Scroll: PEATCHY ATTAX
 @i^213547^Scroll: THAW WORDS
+@i^221326^Sacred Stag Heart
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
@@ -1099,11 +1105,14 @@ GoldScout-export 9^1fp3gfhfb4xr^65
 @q^4865^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
+@q^5120^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5429^0:15:0
 @q^5431^0:15:0
+@q^5471^1:7:1
 @q^5524^1:7:0
+@q^5566^0:15:0
 @q^5567^0:15:0
 @q^5569^0:15:0
 @q^5572^1:1:0
@@ -1351,6 +1360,7 @@ GoldScout-export 9^1fp3gfhfb4xr^65
 @q^213544^1:0:0
 @q^213545^1:0:0
 @q^213547^1:0:0
+@q^221326^1:15:0
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248692^1:0:1
@@ -1475,6 +1485,7 @@ GoldScout-export 9^1fp3gfhfb4xr^65
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
+@m^1447^Azshara
 @m^1449^Un'Goro Crater
 @m^1453^Stormwind City
 @m^2548^Riverglades
@@ -2032,8 +2043,10 @@ GoldScout-export 9^1fp3gfhfb4xr^65
 @a^12241^227:1
 @a^12580^155:1
 @a^13718^227:1
+@a^221928^186:1
 @a^221933^213:1
 @a^221935^211:1
+@a^222580^128:1
 @a^252711^94:1,128:3,148:4,149:1
 @a^253272^6:1,87:1
 @a^254560^189:7,209:6
@@ -2172,6 +2185,7 @@ GoldScout-export 9^1fp3gfhfb4xr^65
 @t^11559^22:1633
 @t^11561^1:168
 @t^12239^1:219
+@t^221928^1:172
 @t^253272^2:55
 @t^272386^1:189
 @t^274902^3:72
