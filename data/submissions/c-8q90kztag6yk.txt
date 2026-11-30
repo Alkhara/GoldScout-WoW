@@ -1,4 +1,4 @@
-GoldScout-export 9^8q90kztag6yk^6
+GoldScout-export 9^8q90kztag6yk^7
 1501^17^0^1^1^1420^0.3157^0.6444^17^Mindless Zombie^2589:1:1,2650:1:1,2652:1:1^
 1502^27^0^1^2^1420^0.3175^0.6452^27^Wretched Zombie^1366:1:1,1370:1:1,2589:5:5,2650:1:1,3363:1:1,4604:2:2^
 1504^10^0^2^3^1420^0.2801^0.5745^10^Young Night Web Spider^1366:1:1,1476:4:4,7100:5:5,7101:2:2^
@@ -44,6 +44,13 @@ GoldScout-export 9^8q90kztag6yk^6
 1941^14^0^6^7^1420^0.5505^0.4121^14^Rot Hide Graverobber^159:2:2,2138:1:1,2589:6:11,2774:1:1,2834:5:5,4604:1:1^
 250282^4^0^9^10^1420^0.1460^0.5410^4^Vile Fin Seer^779:2:2^
 250283^3^0^9^10^1420^0.1461^0.5409^3^Vile Fin Attacker^779:1:1,1429:1:1^
+259433^4^0^10^11^1420^0.1150^0.6362^4^Tarnished Zealot^2589:3:5,7108:1:1^
+259434^1^0^10^11^1420^0.1210^0.6210^1^Tarnished Drudge^2589:1:1^
+260396^1^0^13^13^1420^0.0878^0.5987^1^Whispering Horror^268812:1:1^
+260428^4^0^10^12^1420^0.0977^0.6620^4^Shadowvale Lurcher^774:1:1,286259:2:2^
+260430^5^0^11^12^1420^0.0987^0.6686^5^Shadowvale Mystic^159:1:1,1510:1:1,2589:1:2,211780:1:1,286259:4:4^
+260431^1^0^12^12^1420^0.0953^0.6353^1^Shadowvale Lurcher^211786:1:1^
+260432^2^0^12^12^1420^0.0908^0.6080^2^Shadowvale Mystic^^
 267006^9^0^11^12^1420^0.6892^0.6488^9^Dark Neophyte^159:1:1,1735:1:1,2589:3:6,275851:5:5^
 271961^6^0^2^3^1420^0.2518^0.5970^6^Webbed Forsaken^^
 275437^9^0^10^12^1420^0.6848^0.6411^9^Dark Enforcer^117:2:2,118:1:1,159:1:1,1181:1:1,2589:6:12,275851:5:5^
@@ -74,6 +81,7 @@ GoldScout-export 9^8q90kztag6yk^6
 @i^1423^Worn Leather Pants
 @i^1429^Patchwork Cloak
 @i^1476^Snapped Spider Limb
+@i^1510^Heavy Hammer
 @i^1735^Worn Mail Pants
 @i^2070^Darnassian Bleu
 @i^2138^Sharpened Letter Opener
@@ -123,16 +131,20 @@ GoldScout-export 9^8q90kztag6yk^6
 @i^7074^Chipped Claw
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
+@i^7108^Infantry Shield of Shadow Protection
 @i^9744^Simple Bands
 @i^12223^Meaty Bat Wing
 @i^15932^Disciple's Stein of the Owl
 @i^16333^Samuel's Remains
+@i^211780^Scroll: KWYJIBO
 @i^211785^Scroll: CWAL
 @i^211786^Scroll: CHAP BALK WELLES
 @i^211787^Scroll: LOWER PING WHOMEVER
+@i^268812^Whispering Horror Residue
 @i^275851^Necrotic Crystal Fragment
 @i^278242^Duskbat Wing Membrane
 @i^278243^Darkhound Hide
+@i^286259^Faintly Glowing Bone
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
@@ -160,6 +172,7 @@ GoldScout-export 9^8q90kztag6yk^6
 @q^1423^0:4:0
 @q^1429^0:4:0
 @q^1476^0:15:0
+@q^1510^0:2:0
 @q^1735^0:4:0
 @q^2070^1:0:0
 @q^2138^0:2:0
@@ -209,16 +222,20 @@ GoldScout-export 9^8q90kztag6yk^6
 @q^7074^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
+@q^7108^2:4:0
 @q^9744^1:4:0
 @q^12223^1:7:1
 @q^15932^2:4:0
 @q^16333^1:12:0
+@q^211780^1:0:0
 @q^211785^1:0:0
 @q^211786^1:0:0
 @q^211787^1:0:0
+@q^268812^1:12:0
 @q^275851^1:12:0
 @q^278242^1:12:0
 @q^278243^1:12:0
+@q^286259^1:12:0
 @m^1420^Tirisfal Glades
 @c^724^
 @c^733^
@@ -481,6 +498,13 @@ GoldScout-export 9^8q90kztag6yk^6
 @a^1941^151:1,170:6,171:7
 @a^250282^202:2,203:1,222:1
 @a^250283^202:2,203:1
+@a^259433^242:4
+@a^259434^242:1
+@a^260396^221:1
+@a^260428^261:2,262:2
+@a^260430^241:1,261:3,262:1
+@a^260431^241:1
+@a^260432^221:1,241:1
 @a^267006^253:3,273:6
 @a^271961^224:2,225:3,245:1
 @a^275437^253:8,273:1

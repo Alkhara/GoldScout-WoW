@@ -1,4 +1,4 @@
-GoldScout-export 9^kn4rfytnyw0w^32
+GoldScout-export 9^kn4rfytnyw0w^34
 92^19^0^39^40^1418^0.4347^0.8219^19^Rock Elemental^4552:2:2,4553:8:8,4627:4:4,4784:13:13,7067:1:1,7848:5:5,7912:5:6,8150:6:6^
 315^1^0^32^32^1431^0.7726^0.3452^1^Stalvan Mistmantle^3629:1:1,4306:1:2^
 431^2^0^25^26^1433^0.7412^0.4873^2^Shadowhide Slayer^^
@@ -252,6 +252,11 @@ GoldScout-export 9^kn4rfytnyw0w^32
 5337^4^0^42^43^1444^0.2639^0.5395^4^Hatecrest Siren^4419:1:1,7973:1:1,17058:1:1,213543:1:1^
 5461^1^0^48^49^1444^0.3451^0.3380^1^Sea Elemental^4791:1:3^
 5600^1^0^35^35^1443^0.7267^0.4402^1^Khan Dez'hepah^^
+5615^6^0^43^44^1446^0.6141^0.3484^6^Wastewander Rogue^1645:1:1,4306:1:1,8401:1:1,8483:1:1,14246:1:1^
+5616^10^0^40^41^1446^0.6338^0.3184^10^Wastewander Thief^4306:5:7,8483:4:4,262889:1:1^
+5617^3^0^42^43^1446^0.6074^0.3281^3^Wastewander Shadow Mage^^
+5618^11^0^41^42^1446^0.6331^0.3232^11^Wastewander Bandit^4306:1:2,4338:2:3,8395:1:1,8483:4:4^
+5623^1^0^44^45^1446^0.6094^0.3188^1^Wastewander Assassin^8483:1:1^
 5643^1^0^36^36^1443^0.5295^0.2902^1^Tyranis Malem^6767:1:1^
 6487^1^0^0^0^0^0.0000^0.0000^0^^7714:1:1^
 6549^1^0^40^40^1445^0.4550^0.5678^1^Demon of the Orb^^
@@ -297,6 +302,7 @@ GoldScout-export 9^kn4rfytnyw0w^32
 7996^1^0^50^50^1425^0.4834^0.6823^1^Qiaga the Keeper^9241:1:1^
 8136^1^0^47^47^1444^0.2817^0.6961^1^Lord Shalzaru^7973:1:1,9248:1:1^
 8567^1^0^0^0^0^0.0000^0.0000^0^^252846:1:1,274385:1:1^
+8996^3^0^42^43^1446^0.6067^0.3339^3^Voidwalker Minion^^
 10698^1^0^55^55^1423^0.2637^0.1373^1^Summoned Zombie^^
 10758^3^0^25^26^1441^0.3386^0.3655^3^Grimtotem Bandit^^
 10759^1^0^26^26^1441^0.3433^0.3693^1^Grimtotem Stomper^^
@@ -675,6 +681,9 @@ GoldScout-export 9^kn4rfytnyw0w^32
 @i^8150^Deeprock Salt
 @i^8151^Flask of Mojo
 @i^8153^Wildvine
+@i^8395^Pattern: Tough Scorpid Breastplate
+@i^8401^Pattern: Tough Scorpid Leggings
+@i^8483^Wastewander Water Pouch
 @i^8704^OOX-09 HL Distress Beacon
 @i^8705^OOX-22 FE Distress Beacon
 @i^8750^Thick Leather Hat
@@ -731,6 +740,7 @@ GoldScout-export 9^kn4rfytnyw0w^32
 @i^12208^Tender Wolf Meat
 @i^13093^Blush Ember Ring
 @i^14194^Raincaller Cord of the Elder
+@i^14246^Darkmist Wizard Hat of Spirit
 @i^14400^Resilient Cape
 @i^14430^Windchaser Cloak
 @i^14760^Enduring Breastplate
@@ -1092,6 +1102,9 @@ GoldScout-export 9^kn4rfytnyw0w^32
 @q^8150^1:7:1
 @q^8151^1:7:1
 @q^8153^1:7:1
+@q^8395^2:9:0
+@q^8401^2:9:0
+@q^8483^1:12:0
 @q^8704^2:12:0
 @q^8705^2:12:0
 @q^8750^0:4:0
@@ -1148,6 +1161,7 @@ GoldScout-export 9^kn4rfytnyw0w^32
 @q^12208^1:7:1
 @q^13093^3:4:0
 @q^14194^2:4:0
+@q^14246^2:4:0
 @q^14400^2:4:0
 @q^14430^2:4:0
 @q^14760^2:4:0
@@ -1274,6 +1288,7 @@ GoldScout-export 9^kn4rfytnyw0w^32
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^2548^Riverglades
 @m^2652^Shen'dralas
 @c^118^
@@ -2215,6 +2230,11 @@ GoldScout-export 9^kn4rfytnyw0w^32
 @a^5337^205:4
 @a^5461^126:1
 @a^5600^174:1
+@a^5615^132:3,152:3
+@a^5616^132:10
+@a^5617^132:3
+@a^5618^132:11
+@a^5623^132:1
 @a^5643^110:1
 @a^6549^229:1
 @a^6550^229:12
@@ -2225,6 +2245,7 @@ GoldScout-export 9^kn4rfytnyw0w^32
 @a^7848^210:3
 @a^7996^269:1
 @a^8136^265:1
+@a^8996^132:3
 @a^10698^45:1
 @a^10758^146:3
 @a^10759^146:1
@@ -2353,10 +2374,16 @@ GoldScout-export 9^kn4rfytnyw0w^32
 @t^5335^6:2019
 @t^5336^13:1300
 @t^5337^2:82
+@t^5615^6:245
+@t^5616^9:751
+@t^5617^3:39
+@t^5618^11:346
+@t^5623^1:36
 @t^6550^11:846
 @t^7725^2:2
 @t^7726^6:422
 @t^7727^1:13
 @t^7848^3:177
 @t^8136^1:14
+@t^8996^2:109
 @l^0^enUS
