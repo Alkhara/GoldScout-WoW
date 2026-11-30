@@ -1,4 +1,4 @@
-GoldScout-export 7^l83pb5gjjihl^25
+GoldScout-export 7^l83pb5gjjihl^26
 92^3^0^39^40^1418^0.3724^0.7536^3^Rock Elemental^4552:1:1,4627:3:3,4784:1:1,7067:1:1,8150:1:1^
 587^30^0^33^34^1434^0.3014^0.1922^30^Bloodscalp Warrior^1520:2:2,1708:1:1,2592:1:1,2730:1:1,2732:1:1,2745:1:1,2751:1:1,3385:1:1,3771:2:2,3809:1:1,3814:1:1,3901:1:1,3915:2:2,4306:14:20,9719:1:1,10408:1:1^
 588^9^0^34^35^1434^0.2556^0.1135^9^Bloodscalp Scout^2725:1:1,3771:1:1,3915:3:3,4306:3:6,4338:1:1^
@@ -148,6 +148,8 @@ GoldScout-export 7^l83pb5gjjihl^25
 259046^1^0^38^39^2548^0.4312^0.6460^1^Freshwater Crocolisk^5128:1:1^
 259267^28^0^36^37^2548^0.5421^0.8485^28^Plains Coyote^4582:10:10,4583:3:3,5637:2:2,12203:19:19,213546:1:1,262889:1:1^
 260429^1^0^39^39^1434^0.4352^0.2029^1^Venture Co. Agent^^
+262473^38^0^39^40^2548^0.2975^0.7309^38^Cinderscale Whelp^4402:3:3,4460:16:16,6444:14:14^
+262477^23^0^41^42^2548^0.2988^0.7375^23^Cinderscale Warrior^1645:2:2,3928:1:1,4599:1:1,6149:1:1^
 266357^1^0^36^36^1416^0.6284^0.4489^1^Barton^^
 @i^770^Pointy Crocolisk Tooth
 @i^878^Fist-sized Spinneret
@@ -157,6 +159,7 @@ GoldScout-export 7^l83pb5gjjihl^25
 @i^1477^Scroll of Agility II
 @i^1520^Troll Sweat
 @i^1532^Shrunken Head
+@i^1645^Moonberry Juice
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
 @i^1688^Long Soft Tail
@@ -221,12 +224,15 @@ GoldScout-export 7^l83pb5gjjihl^25
 @i^3864^Citrine
 @i^3901^Bloodscalp Tusk
 @i^3915^Bloody Bone Necklace
+@i^3928^Superior Healing Potion
 @i^4068^Chief Brigadier Shield
 @i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
+@i^4402^Small Flame Sac
 @i^4435^Mote of Myzrael
+@i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
 @i^4469^Rod of Order
 @i^4481^Cresting Charm
@@ -240,6 +246,7 @@ GoldScout-export 7^l83pb5gjjihl^25
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
 @i^4587^Tribal Raptor Feathers
+@i^4599^Cured Ham Steak
 @i^4626^Small Stone Shard
 @i^4627^Large Stone Slab
 @i^4634^Iron Lockbox
@@ -264,9 +271,11 @@ GoldScout-export 7^l83pb5gjjihl^25
 @i^5959^Acidic Venom Sac
 @i^6066^Khan Dez'hepah's Head
 @i^6067^Centaur Ear
+@i^6149^Greater Mana Potion
 @i^6166^Coyote Jawbone
 @i^6362^Raw Rockscale Cod
 @i^6441^Shadowstalker Scalp
+@i^6444^Forked Tongue
 @i^6986^Crimson Lotus
 @i^7067^Elemental Earth
 @i^7070^Elemental Water
@@ -329,6 +338,7 @@ GoldScout-export 7^l83pb5gjjihl^25
 @q^1477^1:0:0
 @q^1520^0:15:0
 @q^1532^1:12:0
+@q^1645^1:0:0
 @q^1686^0:15:0
 @q^1687^0:15:0
 @q^1688^0:15:0
@@ -393,12 +403,15 @@ GoldScout-export 7^l83pb5gjjihl^25
 @q^3864^2:7:1
 @q^3901^1:12:0
 @q^3915^1:12:0
+@q^3928^1:0:0
 @q^4068^2:4:0
 @q^4093^0:15:0
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
+@q^4402^1:7:1
 @q^4435^1:12:0
+@q^4460^0:15:0
 @q^4461^1:7:1
 @q^4469^1:12:0
 @q^4481^1:0:0
@@ -412,6 +425,7 @@ GoldScout-export 7^l83pb5gjjihl^25
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4587^0:15:0
+@q^4599^1:0:0
 @q^4626^1:12:0
 @q^4627^1:12:0
 @q^4634^2:15:0
@@ -436,9 +450,11 @@ GoldScout-export 7^l83pb5gjjihl^25
 @q^5959^1:12:0
 @q^6066^1:12:0
 @q^6067^1:12:0
+@q^6149^1:0:0
 @q^6166^1:12:0
 @q^6362^1:7:1
 @q^6441^1:12:0
+@q^6444^0:15:0
 @q^6986^0:15:0
 @q^7067^1:7:1
 @q^7070^1:7:1
@@ -1383,6 +1399,8 @@ GoldScout-export 7^l83pb5gjjihl^25
 @a^259046^248:1
 @a^259267^329:1,330:13,331:1,350:12,351:1
 @a^260429^88:1
+@a^262473^285:17,286:15,305:4,306:2
+@a^262477^285:10,286:8,305:4,306:1
 @a^266357^172:1
 @t^92^2:60
 @t^595^1:4
@@ -1426,4 +1444,6 @@ GoldScout-export 7^l83pb5gjjihl^25
 @t^258522^2:9
 @t^259046^1:112
 @t^259267^26:1480
+@t^262473^37:1410
+@t^262477^23:638
 @l^0^enUS
