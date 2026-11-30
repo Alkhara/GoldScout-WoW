@@ -1,4 +1,4 @@
-GoldScout-export 9^6ckk8mmdkmpt^41
+GoldScout-export 9^6ckk8mmdkmpt^42
 36^17^0^11^12^1436^0.3616^0.3937^17^Erntegolem^732:6:6,814:4:4,816:1:1,1274:3:3,2214:1:1,2215:1:1,4361:1:1,255007:7:7^
 95^1^0^11^12^1436^0.4291^0.4239^1^Schmuggler der Defias^^
 114^4^0^14^15^1436^0.4329^0.4127^4^Erntebehüter^732:2:2,1274:1:1,1506:1:1,6555:1:1,255007:1:1^
@@ -24,8 +24,8 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 1779^1^0^13^13^1421^0.5363^0.1696^1^Moonrage-Nimmersatt^^
 2142^1^0^32^32^1431^0.8169^0.1994^1^Behüter Callahan^^
 2248^1^0^31^31^1424^0.4494^0.3383^1^Höhlenyeti^1708:1:1,248705:1:1^
-2252^6^0^34^35^1416^0.5033^0.4687^6^Crushridge-Oger^2289:1:1,2592:1:3,4634:1:1^
-2253^4^0^35^36^1416^0.4953^0.5280^4^Crushridge-Schläger^4306:1:1^
+2252^47^0^34^35^1416^0.5141^0.4530^47^Crushridge-Oger^2289:1:1,2592:3:7,3771:3:3,3786:1:1,3792:1:1,3814:1:1,4306:13:18,4634:1:1,251391:3:3,262889:1:1^
+2253^38^0^35^36^1416^0.5121^0.4557^38^Crushridge-Schläger^1710:2:2,3771:2:2,3784:1:1,3801:1:1,4306:15:21,4718:1:1^
 2258^1^0^37^37^1416^0.8082^0.4580^1^Steinwüter^7435:1:1,8150:1:1^
 2271^5^0^31^32^1416^0.2192^0.5960^5^Schildwache von Dalaran^4306:1:1^
 2272^1^0^32^33^1416^0.2535^0.5586^1^Theurgin von Dalaran^1990:1:1^
@@ -339,6 +339,7 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @i^1705^Geringer Mondstein
 @i^1707^Brie aus Stormwind
 @i^1708^Süßer Nektar
+@i^1710^Großer Heiltrank
 @i^1711^Rolle der Ausdauer II
 @i^1731^Abgenutzte Panzerstiefel
 @i^1732^Abgenutzte Panzerarmschienen
@@ -450,7 +451,12 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @i^3770^Hammelkoteletts
 @i^3771^Wildschweinschenkel
 @i^3778^Gespannter Kompaktbogen
+@i^3784^Metallstock
+@i^3786^Glänzender Langdolch
 @i^3787^Steinkeule
+@i^3792^Geflochtener Gürtel
+@i^3801^Gehärtete Lederstiefel
+@i^3814^Doppelpanzerschulterpolster
 @i^3820^Würgetang
 @i^3827^Manatrank
 @i^3874^Pläne: Polierte Stahlstiefel
@@ -481,6 +487,7 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @i^4634^Eisenschließkassette
 @i^4666^Brandledergürtel
 @i^4699^Sehergürtel
+@i^4718^Nachthauchmantel
 @i^4757^Gesprungene Eierschalen
 @i^4775^Gesprungener Schnabel
 @i^4776^Gesträubte Feder
@@ -710,6 +717,7 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @i^251341^Pläne: Kettenhemd des Gardisten
 @i^251351^Pläne: Kettenhelm des Gardisten
 @i^251352^Pläne: Kettenhelm des Beschützers
+@i^251391^Pläne: Hartgoldschulterstücke
 @i^251402^Pläne: Stiefel des Rechtsprechers
 @i^251961^Arkanpartikel
 @i^252847^Muster: Lederschuhe des Heilers
@@ -818,6 +826,7 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @q^1705^2:7:1
 @q^1707^1:0:0
 @q^1708^1:0:0
+@q^1710^1:0:0
 @q^1711^1:0:0
 @q^1731^0:4:0
 @q^1732^0:4:0
@@ -929,7 +938,12 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @q^3770^1:0:0
 @q^3771^1:0:0
 @q^3778^0:2:0
+@q^3784^0:2:0
+@q^3786^0:2:0
 @q^3787^0:2:0
+@q^3792^0:4:0
+@q^3801^0:4:0
+@q^3814^0:4:0
 @q^3820^1:7:1
 @q^3827^1:0:0
 @q^3874^2:9:0
@@ -960,6 +974,7 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @q^4634^2:15:0
 @q^4666^1:4:0
 @q^4699^2:4:0
+@q^4718^2:4:0
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
@@ -1189,6 +1204,7 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @q^251341^3:9:0
 @q^251351^3:9:0
 @q^251352^3:9:0
+@q^251391^2:9:0
 @q^251402^3:9:0
 @q^251961^1:12:0
 @q^252847^3:9:0
@@ -2519,8 +2535,8 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @a^1779^70:1
 @a^2142^76:1
 @a^2248^128:1
-@a^2252^169:2,170:3,249:1
-@a^2253^170:1,189:1,249:2
+@a^2252^149:3,169:10,170:8,190:25,249:1
+@a^2253^129:2,149:2,169:4,170:9,189:1,190:18,249:2
 @a^2258^196:1
 @a^2271^204:3,224:1,343:1
 @a^2272^225:1
@@ -2648,8 +2664,8 @@ GoldScout-export 9^6ckk8mmdkmpt^41
 @t^833^23:1063
 @t^834^24:977
 @t^1109^11:728
-@t^2252^6:149
-@t^2253^3:86
+@t^2252^47:1809
+@t^2253^36:1495
 @t^2408^14:1291
 @t^4095^1:32
 @t^4099^3:92
