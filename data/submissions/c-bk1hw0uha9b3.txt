@@ -1,4 +1,4 @@
-GoldScout-export 9^bk1hw0uha9b3^31
+GoldScout-export 9^bk1hw0uha9b3^32
 742^2^0^41^41^1435^0.6247^0.5502^2^Grüner Wyrmkin^^
 743^1^0^42^42^1435^0.6448^0.6182^1^Traumwandlerwyrmkin^^
 745^5^0^43^44^1435^0.7305^0.4879^5^Bannschuppencaptain^^
@@ -173,9 +173,9 @@ GoldScout-export 9^bk1hw0uha9b3^31
 7451^14^0^54^56^1452^0.5805^0.3118^14^Tobende Eulenbestie^5636:1:1,8086:1:1,8952:1:1,12207:5:5,13446:1:1,13822:1:1,15420:7:14^
 7455^10^0^54^56^1452^0.6116^0.3135^10^Winterspringeule^5117:5:5,8146:1:1,11417:3:3,12207:2:2,15420:5:11,281242:5:5^
 7457^6^0^53^55^1452^0.3676^0.4011^6^Wilder Eisdistelyeti^8766:1:1,8952:2:2^
-7458^38^0^55^56^1452^0.6442^0.3993^38^Eisdistelyeti^8146:3:3,8766:2:2,8952:1:1,12366:9:9,15237:1:1,248695:1:1,248698:1:1^
-7459^4^0^56^57^1452^0.6769^0.4140^4^Eisdistelmatriarchin^^
-7460^9^0^57^58^1452^0.6747^0.4233^9^Eisdistelpatriarch^8952:1:1,13822:1:1^
+7458^48^0^55^56^1452^0.6509^0.4044^48^Eisdistelyeti^8146:3:3,8766:2:2,8952:2:2,12366:9:9,14468:1:1,15237:1:1,248695:1:1,248698:1:1^
+7459^10^0^56^57^1452^0.6846^0.4170^10^Eisdistelmatriarchin^12367:2:2,13446:1:1,15391:1:1^
+7460^14^0^57^58^1452^0.6788^0.4183^14^Eisdistelpatriarch^8766:1:1,8952:1:1,13822:1:1^
 7604^1^0^0^0^0^0.0000^0.0000^0^^274647:1:1^
 7768^47^0^25^25^1425^0.3442^0.6826^47^Blutling der Witherbark^^
 7769^14^0^45^45^1446^0.5580^0.7022^14^Parasit der Hazzali^^
@@ -471,6 +471,7 @@ GoldScout-export 9^bk1hw0uha9b3^31
 @i^12235^Un'Goro-Brühschleimer-Probe
 @i^12291^Verschmolzene Brühschlammerprobe
 @i^12366^Dickes Yetifell
+@i^12367^Makelloses Yetihorn
 @i^12465^Nachtlauertuch
 @i^12466^Kordel der Morgenröte
 @i^12662^Dämonische Rune
@@ -498,6 +499,7 @@ GoldScout-export 9^bk1hw0uha9b3^31
 @i^14281^Opulente Krone der Eule
 @i^14291^Arachnidenarmreifen des Zauberers
 @i^14452^Hochgeborenenschulterstücke
+@i^14468^Muster: Runenstofftasche
 @i^14470^Muster: Runenstofftunika
 @i^14506^Muster: Teufelsstoffrobe
 @i^14799^Kampfrauschstiefel
@@ -511,6 +513,7 @@ GoldScout-export 9^bk1hw0uha9b3^31
 @i^15237^Leichenspalter der Beweglichkeit
 @i^15281^Leuchtstern-Rute des Hierophanten
 @i^15385^Zornprankengamaschen der Beweglichkeit
+@i^15391^Jadefeuerkappe des Adlers
 @i^15420^Eisenfeder
 @i^15628^Greifenpanzerschulterstücke des Banditen
 @i^15630^Formidable Sabatons des Naturzorns
@@ -794,6 +797,7 @@ GoldScout-export 9^bk1hw0uha9b3^31
 @q^12235^1:12:0
 @q^12291^1:12:0
 @q^12366^1:12:0
+@q^12367^1:12:0
 @q^12465^3:4:0
 @q^12466^3:4:0
 @q^12662^2:7:1
@@ -821,6 +825,7 @@ GoldScout-export 9^bk1hw0uha9b3^31
 @q^14281^2:4:0
 @q^14291^2:4:0
 @q^14452^2:4:0
+@q^14468^1:9:0
 @q^14470^2:9:0
 @q^14506^2:9:0
 @q^14799^2:4:0
@@ -834,6 +839,7 @@ GoldScout-export 9^bk1hw0uha9b3^31
 @q^15237^2:2:0
 @q^15281^2:2:0
 @q^15385^2:4:0
+@q^15391^2:4:0
 @q^15420^1:7:1
 @q^15628^2:4:0
 @q^15630^2:4:0
@@ -2390,9 +2396,9 @@ GoldScout-export 9^bk1hw0uha9b3^31
 @a^7451^111:5,131:5,132:4
 @a^7455^111:2,112:2,113:1,131:2,132:2,151:1
 @a^7457^147:3,148:1,166:1,185:1
-@a^7458^111:3,131:5,132:3,154:1,172:2,173:19,174:1,193:4
-@a^7459^173:3,174:1
-@a^7460^154:1,173:7,193:1
+@a^7458^111:3,131:5,132:3,154:1,172:2,173:28,174:1,193:5
+@a^7459^173:7,174:2,193:1
+@a^7460^154:1,172:1,173:10,174:1,193:1
 @a^7768^246:2,247:10,266:12,267:8,286:15
 @a^7769^271:8,290:2,291:4
 @a^7809^253:3
@@ -2493,9 +2499,9 @@ GoldScout-export 9^bk1hw0uha9b3^31
 @t^7451^14:794
 @t^7455^9:376
 @t^7457^5:281
-@t^7458^38:2319
-@t^7459^4:333
-@t^7460^9:498
+@t^7458^48:3325
+@t^7459^9:693
+@t^7460^14:963
 @t^7864^1:686
 @t^8578^1:46
 @t^8581^3:523
