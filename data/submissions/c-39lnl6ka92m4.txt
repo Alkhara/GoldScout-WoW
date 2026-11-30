@@ -1,4 +1,4 @@
-GoldScout-export 9^39lnl6ka92m4^86
+GoldScout-export 9^39lnl6ka92m4^87
 61^1^0^11^11^1429^0.5078^0.8283^1^Thuros Lightfingers^1507:1:1,6203:1:1^
 587^42^12^33^34^1434^0.2973^0.1960^42^Bloodscalp Warrior^1519:6:6,1520:5:5,1710:2:2,2592:4:10,2728:1:1,2730:2:2,2750:2:2,3385:1:1,3771:3:3,3901:3:3,3915:10:10,4306:7:13,4338:1:1,8748:1:1^5427:1:1,16883:1:1
 588^10^0^34^35^1434^0.2510^0.1156^10^Bloodscalp Scout^2732:1:1,2735:1:1,4306:3:5^
@@ -275,6 +275,9 @@ GoldScout-export 9^39lnl6ka92m4^86
 7158^5^2^53^54^1448^0.6252^0.0854^5^Deadwood Shaman^3944:1:1,8766:1:1,14916:1:1^
 7327^5^0^34^35^1414^0.5286^0.7109^2^Withered Warrior^15550:1:1^
 7335^6^0^35^36^1414^0.5302^0.7112^1^Death's Head Geomancer^4338:1:2,8748:1:1,15142:1:1^
+7458^36^0^55^56^1452^0.6590^0.4244^36^Ice Thistle Yeti^3947:1:1,3950:1:1,8146:1:1,8766:1:1,8952:1:1,12366:9:9,13820:1:1,13822:1:1,14468:1:1,248695:1:1,262890:1:1^
+7459^6^0^56^57^1452^0.6643^0.4300^6^Ice Thistle Matriarch^^
+7460^2^0^57^58^1452^0.6470^0.4038^2^Ice Thistle Patriarch^^
 7584^2^0^44^46^1444^0.6190^0.5547^2^Wandering Forest Walker^9590:2:2,9592:2:2^
 7725^17^12^42^43^1444^0.6813^0.3918^17^Grimtotem Raider^1645:1:1,3928:1:1,4306:2:2,4338:3:4,4421:1:1,9460:5:6^5428:1:1
 7726^10^9^41^42^1444^0.6772^0.3904^10^Grimtotem Naturalist^4306:1:1,4338:3:4,9460:6:10^4599:1:1,5428:1:1
@@ -600,6 +603,8 @@ GoldScout-export 9^39lnl6ka92m4^86
 @i^3940^Crochet Gloves
 @i^3942^Crochet Shoulderpads
 @i^3944^Twill Belt
+@i^3947^Twill Cloak
+@i^3950^Twill Shoulderpads
 @i^3951^Twill Vest
 @i^3962^Thick Leather Boots
 @i^3964^Thick Cloak
@@ -838,6 +843,7 @@ GoldScout-export 9^39lnl6ka92m4^86
 @i^12230^Felwood Slime Sample
 @i^12235^Un'Goro Slime Sample
 @i^12291^Merged Ooze Sample
+@i^12366^Thick Yeti Fur
 @i^12662^Demonic Rune
 @i^12738^Dalson Outhouse Key
 @i^12739^Dalson Cabinet Key
@@ -849,7 +855,9 @@ GoldScout-export 9^39lnl6ka92m4^86
 @i^13815^Some Rune
 @i^13817^Tapered Greatsword
 @i^13818^Jagged Axe
+@i^13820^Clout Mace
 @i^13821^Bulky Maul
+@i^13822^Spiked Dagger
 @i^13823^Stout War Staff
 @i^13824^Recurve Long Bow
 @i^14047^Runecloth
@@ -857,6 +865,7 @@ GoldScout-export 9^39lnl6ka92m4^86
 @i^14300^Bonecaster's Cape of the Elder
 @i^14314^Celestial Handwraps of the Prophet
 @i^14446^Venomshroud Belt
+@i^14468^Pattern: Runecloth Bag
 @i^14756^Slayer's Slippers
 @i^14778^Khan's Bindings
 @i^14791^Protector Cape
@@ -1147,6 +1156,8 @@ GoldScout-export 9^39lnl6ka92m4^86
 @q^3940^0:4:0
 @q^3942^0:4:0
 @q^3944^0:4:0
+@q^3947^0:4:0
+@q^3950^0:4:0
 @q^3951^0:4:0
 @q^3962^0:4:0
 @q^3964^0:4:0
@@ -1385,6 +1396,7 @@ GoldScout-export 9^39lnl6ka92m4^86
 @q^12230^1:12:0
 @q^12235^1:12:0
 @q^12291^1:12:0
+@q^12366^1:12:0
 @q^12662^2:7:1
 @q^12738^1:12:0
 @q^12739^1:12:0
@@ -1396,7 +1408,9 @@ GoldScout-export 9^39lnl6ka92m4^86
 @q^13815^1:12:0
 @q^13817^0:2:0
 @q^13818^0:2:0
+@q^13820^0:2:0
 @q^13821^0:2:0
+@q^13822^0:2:0
 @q^13823^0:2:0
 @q^13824^0:2:0
 @q^14047^1:7:1
@@ -1404,6 +1418,7 @@ GoldScout-export 9^39lnl6ka92m4^86
 @q^14300^2:4:0
 @q^14314^2:4:0
 @q^14446^2:4:0
+@q^14468^1:9:0
 @q^14756^2:4:0
 @q^14778^2:4:0
 @q^14791^2:4:0
@@ -1580,6 +1595,7 @@ GoldScout-export 9^39lnl6ka92m4^86
 @m^1447^Azshara
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
+@m^1452^Winterspring
 @m^1458^Undercity
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -2643,6 +2659,9 @@ GoldScout-export 9^39lnl6ka92m4^86
 @a^7158^32:4,52:1
 @a^7327^290:2
 @a^7335^290:1
+@a^7458^152:3,153:3,172:2,173:23,193:5
+@a^7459^173:6
+@a^7460^172:2
 @a^7584^173:1,270:1
 @a^7725^153:15,154:1,173:1
 @a^7726^153:9,173:1
@@ -2868,6 +2887,9 @@ GoldScout-export 9^39lnl6ka92m4^86
 @t^7154^4:149
 @t^7155^1:25
 @t^7156^1:1
+@t^7458^35:1450
+@t^7459^6:224
+@t^7460^2:54
 @t^7768^8:96
 @t^8578^1:150
 @t^8581^4:76

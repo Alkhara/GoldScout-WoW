@@ -1,4 +1,4 @@
-GoldScout-export 9^3i3wchbl9rn8^16
+GoldScout-export 9^3i3wchbl9rn8^17
 587^7^0^33^34^1434^0.3023^0.1890^7^Guerrier Bloodscalp^1519:5:5,3779:1:1,4306:1:2,4338:1:1,9435:1:1^
 588^5^0^34^35^1434^0.2510^0.1065^5^Eclaireur Bloodscalp^1708:1:1,2745:1:1,3771:1:1,3786:1:1,9855:1:1^
 595^9^0^34^35^1434^0.2484^0.1182^9^Chasseur Bloodscalp^1519:2:2,3771:1:1,4306:1:1^
@@ -48,6 +48,8 @@ GoldScout-export 9^3i3wchbl9rn8^16
 2635^1^0^38^38^1434^0.2513^0.1946^1^Ancien crocilisque marin^3667:1:1,4105:1:1,12037:1:1^
 4341^1^0^35^35^1445^0.5372^0.3348^1^Crocilisque Sèchefange^770:1:1^
 4351^1^0^35^36^1445^0.4846^0.2772^1^Raptor Rougefange^12184:1:1^
+4396^9^0^36^37^1445^0.6136^0.2263^9^Tortue Rochefange^3712:2:2,4555:2:2,4556:2:2,5883:4:4,6362:2:4^
+4397^18^0^37^38^1445^0.6223^0.2543^18^Epineuse Rochefange^3712:9:9,4555:8:8,4556:7:7,5883:4:4,6362:3:5^
 4411^1^0^37^37^1445^0.4500^0.2742^1^Rôdeuse Sombrecroc^4585:1:1,12205:1:1^
 4413^3^0^35^36^1445^0.4876^0.2838^3^Araignée Sombrecroc^5637:1:1,12205:2:2,14203:1:1^
 4457^1^0^35^35^1434^0.3458^0.2091^1^Fourrageur Branchie-bistre^17057:1:1^
@@ -91,6 +93,7 @@ GoldScout-export 9^3i3wchbl9rn8^16
 @i^3615^Tête de Kurzen
 @i^3667^Viande de crocilisque tendre
 @i^3685^Oeuf de raptor
+@i^3712^Viande de tortue
 @i^3771^Jarret de cochon sauvage
 @i^3779^Hache de guerre impitoyable
 @i^3785^Hache funèbre
@@ -116,14 +119,18 @@ GoldScout-export 9^3i3wchbl9rn8^16
 @i^4306^Etoffe de soie
 @i^4338^Etoffe de tisse-mage
 @i^4461^Peau de raptor
+@i^4555^Epaisse queue écailleuse
+@i^4556^Fragment de carapace moucheté
 @i^4585^Mandibule d'araignée visqueuse
 @i^4586^Peau lisse de raptor
 @i^4718^Mantelet nocturne
 @i^4791^Eau enchantée
 @i^5637^Grand croc
+@i^5883^Langue fourchue de Rochefange
 @i^6308^Poisson-chat moustachu cru
 @i^6358^Bouche-noire huileux
 @i^6359^Lutjan de nagefeu
+@i^6362^Morue rochécaille crue
 @i^6418^Echarpe de l'aurore
 @i^7446^Cape de sentinelle de canalisation
 @i^8151^Flacon de mojo
@@ -186,6 +193,7 @@ GoldScout-export 9^3i3wchbl9rn8^16
 @q^3615^1:12:0
 @q^3667^1:7:1
 @q^3685^1:7:1
+@q^3712^1:7:1
 @q^3771^1:0:0
 @q^3779^0:2:0
 @q^3785^0:2:0
@@ -211,14 +219,18 @@ GoldScout-export 9^3i3wchbl9rn8^16
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4461^1:7:1
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4718^2:4:0
 @q^4791^1:0:0
 @q^5637^1:7:1
+@q^5883^1:12:0
 @q^6308^1:7:1
 @q^6358^1:7:1
 @q^6359^1:7:1
+@q^6362^1:7:1
 @q^6418^2:4:0
 @q^7446^2:4:0
 @q^8151^1:7:1
@@ -667,6 +679,8 @@ GoldScout-export 9^3i3wchbl9rn8^16
 @a^2635^65:1
 @a^4341^130:1
 @a^4351^109:1
+@a^4396^51:2,71:1,92:3,112:2,152:1
+@a^4397^51:1,71:1,72:2,92:5,112:5,113:1,132:1,172:2
 @a^4411^108:1
 @a^4413^109:2,130:1
 @a^4457^86:1
@@ -682,9 +696,12 @@ GoldScout-export 9^3i3wchbl9rn8^16
 @t^1152^6:709
 @t^2635^1:248
 @t^4341^1:58
+@t^4396^4:372
+@t^4397^8:483
 @t^4411^1:246
 @t^4413^3:231
 @t^4969^1:2
 @f^1424^0^52^134^3820:5:11,6358:28:28,6359:17:17,21113:1:1,21114:1:1^270:52
 @f^1434^0^102^130^3820:6:10,6308:6:6,6358:11:11,6359:13:13,8365:10:10,21150:18:18,21151:1:1,21153:37:37^26:4,27:5,47:32,48:4,64:12,68:8,84:1,85:21,87:2,88:9,107:4
+@f^1445^0^12^173^3820:2:4,6358:2:2,6359:1:1,21150:6:6,21151:1:2^72:1,152:2,172:9
 @l^0^frFR
