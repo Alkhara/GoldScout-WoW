@@ -1,7 +1,10 @@
-GoldScout-export 5^yu9jodv54cqm^11
+GoldScout-export 9^yu9jodv54cqm^12
 1913^1^0^16^16^1421^0.6301^0.6400^1^Dalaran Warder^2589:1:1^
 1915^1^0^17^17^1421^0.6309^0.6374^1^Dalaran Conjuror^^
 2529^5^0^0^0^0^0.0000^0.0000^0^^929:1:1^
+2686^3^0^44^45^1425^0.3640^0.6576^3^Witherbark Broodguard^1074:1:1,4337:1:1,4585:1:1,9322:1:1,12205:2:2^
+2924^1^0^43^44^1425^0.2591^0.6579^1^Silvermane Wolf^4583:1:1,12208:1:1^
+2927^1^0^42^42^1425^0.3775^0.6270^1^Vicious Owlbeast^8146:1:1^
 3098^13^0^1^2^1411^0.4474^0.6452^13^Mottled Boar^117:3:3,1376:1:1,2653:1:1,4865:6:6,7098:5:5^
 3101^38^0^3^4^1411^0.4461^0.5578^38^Vile Familiar^117:5:5,159:4:4,828:1:1,1368:3:3,1372:3:3,1374:3:4,1377:2:2,1378:2:2,1380:5:5,2211:3:3,2589:15:15,2649:3:3,2652:1:1,2653:1:1,2654:2:2,3365:1:1^
 3102^18^0^3^4^1411^0.4458^0.5457^18^Felstalker^1367:1:1,1368:1:1,1380:1:1,2210:1:1,2650:1:1,4865:7:7,6640:2:2,7073:6:6,7074:9:9^
@@ -77,12 +80,14 @@ GoldScout-export 5^yu9jodv54cqm^11
 11562^11^0^33^34^1443^0.1942^0.7717^11^Drysnap Crawler^6362:1:2,17057:4:4^
 11563^3^0^34^35^1443^0.1974^0.7673^3^Drysnap Pincer^1711:1:1,6362:1:2,17057:1:1,262889:1:1^
 12902^1^0^0^0^0^0.0000^0.0000^0^^2592:1:3^
+270772^1^0^49^49^1425^0.2562^0.6589^1^Witch Doctor Ti'ik^279913:1:1^
 @i^117^Tough Jerky
 @i^159^Refreshing Spring Water
 @i^730^Murloc Eye
 @i^828^Small Blue Pouch
 @i^929^Healing Potion
 @i^1015^Lean Wolf Flank
+@i^1074^Hard Spider Leg Tip
 @i^1205^Melon Juice
 @i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
@@ -130,6 +135,9 @@ GoldScout-export 5^yu9jodv54cqm^11
 @i^3820^Stranglekelp
 @i^3928^Superior Healing Potion
 @i^4306^Silk Cloth
+@i^4337^Thick Spider's Silk
+@i^4583^Thick Furry Mane
+@i^4585^Dripping Spider Mandible
 @i^4603^Raw Spotted Yellowtail
 @i^4784^Lifeless Stone
 @i^4859^Burning Blade Medallion
@@ -165,10 +173,14 @@ GoldScout-export 5^yu9jodv54cqm^11
 @i^7487^Captain's Leggings of the Hierophant
 @i^7910^Star Ruby
 @i^7973^Big-mouth Clam
+@i^8146^Wicked Claw
 @i^8365^Raw Mithril Head Trout
+@i^9322^Undamaged Venom Sac
 @i^9451^Bubbling Water
 @i^11391^Spined Bat Wing
 @i^11392^Severed Bat Claw
+@i^12205^White Spider Meat
+@i^12208^Tender Wolf Meat
 @i^13422^Stonescale Eel
 @i^13754^Raw Glossy Mightfish
 @i^13755^Raw Winter Squid
@@ -191,12 +203,14 @@ GoldScout-export 5^yu9jodv54cqm^11
 @i^211853^Scroll: VOCE WELL
 @i^248685^Waylaid Crate: Apprentice Curiosities
 @i^262889^Sealed Expert's Writ
+@i^279913^Ti'ik's Head
 @q^117^1:0:0
 @q^159^1:0:0
 @q^730^1:7:1
 @q^828^1:1:0
 @q^929^1:0:0
 @q^1015^1:7:1
+@q^1074^0:15:0
 @q^1205^1:0:0
 @q^1364^0:4:0
 @q^1366^0:4:0
@@ -244,6 +258,9 @@ GoldScout-export 5^yu9jodv54cqm^11
 @q^3820^1:7:1
 @q^3928^1:0:0
 @q^4306^1:7:1
+@q^4337^1:7:1
+@q^4583^0:15:0
+@q^4585^0:15:0
 @q^4603^1:7:1
 @q^4784^0:15:0
 @q^4859^1:12:0
@@ -279,10 +296,14 @@ GoldScout-export 5^yu9jodv54cqm^11
 @q^7487^2:4:0
 @q^7910^2:7:1
 @q^7973^1:7:0
+@q^8146^1:7:1
 @q^8365^1:7:1
+@q^9322^1:12:0
 @q^9451^1:0:0
 @q^11391^0:15:0
 @q^11392^0:15:0
+@q^12205^1:7:1
+@q^12208^1:7:1
 @q^13422^1:7:1
 @q^13754^1:7:1
 @q^13755^1:0:1
@@ -305,10 +326,12 @@ GoldScout-export 5^yu9jodv54cqm^11
 @q^211853^1:0:0
 @q^248685^1:0:1
 @q^262889^3:0:0
+@q^279913^1:12:0
 @m^1411^Durotar
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1421^Silverpine Forest
+@m^1425^The Hinterlands
 @m^1434^Stranglethorn Vale
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
@@ -1821,6 +1844,9 @@ GoldScout-export 5^yu9jodv54cqm^11
 @c^286152^
 @a^1913^252:1
 @a^1915^252:1
+@a^2686^247:1,267:2
+@a^2924^265:1
+@a^2927^247:1
 @a^3098^248:4,249:4,268:4,269:1
 @a^3101^208:10,228:14,229:14
 @a^3102^208:8,209:1,228:2,229:7
@@ -1857,6 +1883,7 @@ GoldScout-export 5^yu9jodv54cqm^11
 @a^10761^167:1
 @a^11562^283:1,284:3,303:4,324:1,343:2
 @a^11563^303:2,304:1
+@a^270772^265:1
 @f^1434^0^161^168^3820:2:2,6308:56:56,6358:11:11,6359:4:4,6362:1:1,6363:1:1,8365:79:79,21150:5:5,21151:2:3^105:11,106:150
 @f^1440^0^1^224^6361:1:1^62:1
 @f^1444^0^133^224^3928:1:1,6149:1:1,6358:13:13,7487:1:1,7910:1:1,8365:11:11,13758:77:77,13759:8:8,13760:19:19,13881:3:3,13885:1:1^69:84,89:49

@@ -1,4 +1,4 @@
-GoldScout-export 9^0t5s8i0zi1xy^21
+GoldScout-export 9^0t5s8i0zi1xy^22
 705^12^0^1^1^1426^0.3026^0.7366^12^Jeune loup décharné^750:8:8,1364:1:1,2651:1:1,3363:1:1,4865:7:7,7073:3:3,7074:2:2^
 706^23^0^3^4^1426^0.2514^0.7858^23^Jeune troll Frostmane^117:5:5,1369:1:1,1376:1:1,1380:2:2,2589:10:10,2652:1:1,2656:1:1^
 707^11^0^1^2^1426^0.2908^0.7487^11^Trogg Mâcheroc^117:1:1,159:2:2,1368:2:2,1370:1:1,2589:2:2^
@@ -11,6 +11,13 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 1051^11^0^27^28^1437^0.4796^0.1672^11^Nain Sombrefer^1206:1:1,1805:1:1,1828:1:1,4306:1:3,5108:1:1,248706:1:1^
 1052^8^0^28^29^1437^0.4762^0.1654^8^Saboteur Sombrefer^929:1:1,1205:1:1,4306:2:4^
 1053^18^0^29^30^1437^0.5129^0.1971^18^Tunnelier Sombrefer^756:2:2,1780:1:1,4037:1:1,4306:4:12,6395:1:1,262889:1:1^
+1125^5^0^5^6^1426^0.4610^0.5237^5^Sanglier des rochers^769:1:1,771:1:1,2886:3:3,3171:2:2^
+1128^1^0^6^6^1426^0.4602^0.4982^1^Jeune ours noir^4865:1:1^
+1131^1^0^8^8^1426^0.4993^0.4580^1^Loup blanc^2672:1:1^
+1135^1^0^6^7^1426^0.4255^0.5496^1^Wendigo^^
+1199^1^0^6^6^1426^0.4492^0.5819^1^Jeune Léopard des neiges^4814:1:1^
+1201^1^0^7^7^1426^0.4926^0.6086^1^Léopard des neiges^4814:1:1^
+1718^3^0^4^4^1426^0.3513^0.6780^3^Ecumeur Mâcheroc^2211:1:1,2589:2:2^
 2762^20^0^38^39^1417^0.5185^0.5033^20^Exilé foudroyant^4480:16:16,7069:6:6,213547:1:1,248693:1:1^
 2923^70^0^41^42^1425^0.1833^0.5224^70^Crins-d'argent galeux^4583:31:31,4584:7:7,4738:1:1,9906:1:1,12203:36:36,12208:33:33,248694:1:1,262889:2:2^
 2924^9^0^43^44^1425^0.2583^0.5500^9^Loup Crins-d'argent^4583:2:2,4584:2:2,12203:4:4,12208:5:5^
@@ -133,6 +140,7 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @i^750^Viande de loup coriace
 @i^756^Pioche de tunnelier
 @i^769^Morceau de viande de sanglier
+@i^771^Défense ébréchée de sanglier
 @i^864^Epée longue des chevaliers d'hiérophante
 @i^929^Potion de soins
 @i^1081^Chair croustillante d'araignée
@@ -164,6 +172,7 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @i^1955^Bottes en mailles Dragonmaw
 @i^1990^Maillet lesté de sorcellerie
 @i^2004^Journal de Grelin Whitebeard
+@i^2211^Grand bouclier endommagé
 @i^2222^Pavois
 @i^2289^Parchemin de Force II
 @i^2295^Grande défense de sanglier
@@ -173,9 +182,12 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @i^2652^Cape en anneaux fins
 @i^2653^Gants en anneaux fins
 @i^2656^Lorica fine
+@i^2672^Viande de loup maigre
 @i^2766^Stylet rapide
 @i^2787^Dague trogg
+@i^2886^Côtes de sanglier des rochers
 @i^3010^Sable fin
+@i^3171^Défense de sanglier cassée
 @i^3174^Ichor d'araignée
 @i^3363^Ceinture râpée
 @i^3671^Crâne pourrissant
@@ -211,6 +223,7 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @i^4727^Ceinturon de général de brigade
 @i^4731^Epaulettes glyphées
 @i^4738^Ceinture impériale en cuir
+@i^4814^Croc décoloré
 @i^4865^Peau détruite
 @i^5072^Crâne de Lok
 @i^5073^Crâne de Nak
@@ -342,6 +355,7 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @q^750^1:12:0
 @q^756^2:2:0
 @q^769^1:7:1
+@q^771^0:15:0
 @q^864^2:2:0
 @q^929^1:0:0
 @q^1081^1:7:1
@@ -373,6 +387,7 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @q^1955^2:4:0
 @q^1990^2:2:0
 @q^2004^1:12:0
+@q^2211^0:4:0
 @q^2222^0:4:0
 @q^2289^1:0:0
 @q^2295^0:15:0
@@ -382,9 +397,12 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @q^2652^0:4:0
 @q^2653^0:4:0
 @q^2656^0:4:0
+@q^2672^1:7:1
 @q^2766^0:2:0
 @q^2787^1:2:0
+@q^2886^1:7:1
 @q^3010^0:15:0
+@q^3171^0:15:0
 @q^3174^1:7:1
 @q^3363^0:4:0
 @q^3671^0:15:0
@@ -420,6 +438,7 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @q^4727^2:4:0
 @q^4731^2:4:0
 @q^4738^2:4:0
+@q^4814^0:15:0
 @q^4865^0:15:0
 @q^5072^1:12:0
 @q^5073^1:12:0
@@ -2678,6 +2697,13 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @a^1051^49:1,69:10
 @a^1052^49:1,69:7
 @a^1053^69:13,112:5
+@a^1125^189:2,209:1,228:2
+@a^1128^189:1
+@a^1131^189:1
+@a^1135^208:1
+@a^1199^228:1
+@a^1201^249:1
+@a^1718^266:1,267:2
 @a^2762^190:6,210:14
 @a^2923^183:9,202:3,203:34,204:14,223:9,224:1
 @a^2924^204:4,205:1,225:3,265:1
@@ -2800,6 +2826,13 @@ GoldScout-export 9^0t5s8i0zi1xy^21
 @t^707^11:307
 @t^708^12:422
 @t^724^6:107
+@t^1125^4:211
+@t^1128^1:568
+@t^1131^1:73
+@t^1135^1:54
+@t^1199^1:52
+@t^1201^1:164
+@t^1718^2:82
 @t^2762^19:3958
 @t^2923^67:3986
 @t^2924^9:525
