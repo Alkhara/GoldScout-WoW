@@ -1,4 +1,4 @@
-GoldScout-export 9^ngcu3n2c2b19^41
+GoldScout-export 9^ngcu3n2c2b19^42
 598^9^0^0^0^0^0.0000^0.0000^0^^858:1:1,2592:2:2,2836:1:2^
 634^3^0^0^0^0^0.0000^0.0000^0^^1206:1:1,1741:1:1,2592:1:2,7997:2:2^
 644^1^0^0^0^0^0.0000^0.0000^0^^5187:1:1,252774:1:1^
@@ -220,6 +220,9 @@ GoldScout-export 9^ngcu3n2c2b19^41
 7113^7^0^50^51^1448^0.3621^0.6089^7^Gardienne de Jaedenar^3928:1:1,3938:1:1,4338:2:5^
 7115^7^0^51^52^1448^0.3518^0.6080^7^Adepte de Jaedenar^14047:2:2^
 7125^2^0^50^51^1448^0.3553^0.6171^2^Molosse de Jaedenar^4583:1:1,15642:1:1^
+7138^3^0^52^53^1448^0.5058^0.2196^3^Arbrefer errant^8948:1:1,20613:2:2^
+7139^24^0^52^53^1448^0.5033^0.2259^24^Arbrefer marteleur^765:1:1,3950:1:1,4625:1:1,8845:1:1,8948:1:1,10286:3:3,12803:1:1,20613:7:7,281018:1:1^
+7149^1^0^56^56^1448^0.5075^0.1871^1^Protecteur flétri^13464:1:1,20613:1:1^
 7153^5^0^48^49^1448^0.4888^0.9204^5^Guerrier Mort-bois^4425:1:1^
 7154^4^0^48^49^1448^0.4854^0.9174^4^Jardinier Mort-bois^4338:1:1^
 7155^6^0^49^50^1448^0.4848^0.9246^6^Guide Mort-bois^3928:1:1,4338:2:3^
@@ -392,6 +395,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 270772^1^0^49^49^1425^0.2464^0.6557^1^Féticheur Ti'ik^279913:1:1^
 276401^1^0^43^43^2652^0.5636^0.7906^1^Protecteur de pylône naissant^260349:1:1^
 @i^537^Ecaille de Furie terne
+@i^765^Feuillargent
 @i^769^Morceau de viande de sanglier
 @i^770^Croc pointu de crocilisque
 @i^858^Potion de soins inférieure
@@ -474,6 +478,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @i^3940^Gants en crochet
 @i^3942^Protège-épaules en crochet
 @i^3943^Gilet en crochet
+@i^3950^Protège-épaules sergés
 @i^3963^Brassards en cuir épais
 @i^3964^Cape épaisse
 @i^3966^Pantalon en cuir épais
@@ -529,6 +534,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @i^4603^Jaune-queue tacheté cru
 @i^4607^Délicieux humus des grottes
 @i^4608^Truffe noire brute
+@i^4625^Fleur de feu
 @i^4637^Coffret d'acier
 @i^4638^Coffret d'acier renforcé
 @i^4784^Pierre morte
@@ -613,6 +619,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @i^8766^Soupe de rosée matinale
 @i^8831^Lotus pourpre
 @i^8845^Champignon fantôme
+@i^8948^Cèpe des rois séché
 @i^8952^Poulet rôti
 @i^8953^Bananes frites
 @i^8973^Peau de yéti épaisse
@@ -676,7 +683,9 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @i^12239^Recette : Chili de souffle de dragon
 @i^12471^Cane du marcheur du désert
 @i^12662^Rune démoniaque
+@i^12803^Essence de vie
 @i^13443^Potion de mana excellente
+@i^13464^Sansam doré
 @i^13815^Une rune
 @i^13821^Maillet massif
 @i^14047^Etoffe runique
@@ -734,6 +743,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @i^19935^Glande à venin vide
 @i^19936^Carapace de scorpide desséchée
 @i^20519^Chapeau de pirate des Mers du sud
+@i^20613^Bois pourri
 @i^20614^Essence de Vénéneuse
 @i^20763^Arme brisée
 @i^20770^Ichor vert bouillonnant
@@ -833,11 +843,13 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @i^279913^Tête de Ti'ik
 @i^280459^Écaille imprégnée de cristaux
 @i^281017^Parchemin : NAÉF CORCOINCH
+@i^281018^Parchemin : RANSTOR TEULÀ TRES
 @i^281052^Peau d'Ombassa
 @i^286429^Ceinture à gros bidon
 @i^286647^Cœur de cristal épuisé
 @i^287011^Semblance de bataille
 @q^537^0:15:0
+@q^765^1:7:1
 @q^769^1:7:1
 @q^770^0:15:0
 @q^858^1:0:0
@@ -920,6 +932,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @q^3940^0:4:0
 @q^3942^0:4:0
 @q^3943^0:4:0
+@q^3950^0:4:0
 @q^3963^0:4:0
 @q^3964^0:4:0
 @q^3966^0:4:0
@@ -975,6 +988,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @q^4603^1:7:1
 @q^4607^1:0:0
 @q^4608^1:0:0
+@q^4625^1:7:1
 @q^4637^2:15:0
 @q^4638^2:15:0
 @q^4784^0:15:0
@@ -1059,6 +1073,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @q^8766^1:0:0
 @q^8831^1:7:1
 @q^8845^1:7:1
+@q^8948^1:0:0
 @q^8952^1:0:0
 @q^8953^1:0:0
 @q^8973^1:12:0
@@ -1122,7 +1137,9 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @q^12239^1:9:0
 @q^12471^3:4:0
 @q^12662^2:7:1
+@q^12803^2:7:1
 @q^13443^1:0:0
+@q^13464^1:7:1
 @q^13815^1:12:0
 @q^13821^0:2:0
 @q^14047^1:7:1
@@ -1180,6 +1197,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^20519^1:12:0
+@q^20613^1:15:0
 @q^20614^1:15:0
 @q^20763^0:15:0
 @q^20770^0:15:0
@@ -1279,6 +1297,7 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @q^279913^1:12:0
 @q^280459^1:12:0
 @q^281017^1:0:0
+@q^281018^1:0:0
 @q^281052^1:12:0
 @q^286429^3:4:0
 @q^286647^1:12:0
@@ -2234,6 +2253,9 @@ GoldScout-export 9^ngcu3n2c2b19^41
 @a^7113^226:1,246:1,247:5
 @a^7115^246:4,247:3
 @a^7125^246:1,247:1
+@a^7138^70:1,89:1,90:1
+@a^7139^69:3,70:6,89:2,90:6,109:5,110:2
+@a^7149^70:1
 @a^7153^369:5
 @a^7154^369:4
 @a^7155^369:6
