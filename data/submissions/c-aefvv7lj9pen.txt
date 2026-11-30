@@ -1,4 +1,4 @@
-GoldScout-export 9^aefvv7lj9pen^45
+GoldScout-export 9^aefvv7lj9pen^46
 36^2^0^11^12^1436^0.3284^0.3550^2^Harvest Golem^732:2:2,814:1:1,1274:1:1,4363:1:1^
 92^4^0^39^40^1418^0.1457^0.3456^4^Rock Elemental^3864:1:1,4552:1:1,4553:2:2,4627:3:3,4784:2:2,7067:1:1^
 237^1^0^20^20^1436^0.6006^0.1900^1^Farmer Furlbrow^^
@@ -233,6 +233,8 @@ GoldScout-export 9^aefvv7lj9pen^45
 14621^1^0^50^50^1427^0.4078^0.3566^1^Overseer Maltorius^18946:1:1^
 213795^1^0^40^40^1418^0.2238^0.6795^1^Gharrik^5116:1:1,211293:1:1^
 250187^1^0^0^0^0^0.0000^0.0000^0^^213546:1:1^
+250927^1^0^10^10^2521^0.5913^0.3380^1^Shadowgale Ursera^4775:1:1^
+251676^3^0^10^11^2521^0.5876^0.3222^3^Wind Hollow^14098:1:1,255663:2:2,257226:1:1^
 254560^17^0^39^40^2548^0.4727^0.4684^17^Twilight Shadowmancer^4306:5:9,4338:1:1,5429:2:2,5431:1:1,15260:1:1,265745:3:3^
 255262^2^0^0^0^0^0.0000^0.0000^0^^274028:1:1^
 255267^2^0^0^0^0^0.0000^0.0000^0^^4583:1:1,12208:1:1,14272:1:1^
@@ -255,6 +257,7 @@ GoldScout-export 9^aefvv7lj9pen^45
 255906^1^0^40^40^2548^0.1611^0.7329^1^Snargl^265357:1:1^
 255995^4^0^0^0^0^0.0000^0.0000^0^^4018:1:1^
 255997^3^0^0^0^0^0.0000^0.0000^0^^273883:1:1,276735:2:2^
+256092^2^0^10^11^2521^0.6178^0.3795^2^Shadowgale Shriekling^252671:2:2^
 256236^1^0^0^0^0^0.0000^0.0000^0^^274029:1:1,276741:1:1^
 256383^12^0^35^36^2548^0.4568^0.8187^12^Meadowsbrook Farmhand^1990:1:1,4306:3:3,4338:1:1^
 256433^1^0^32^33^2548^0.3875^0.6483^1^Woodworker^2592:1:2^
@@ -493,6 +496,7 @@ GoldScout-export 9^aefvv7lj9pen^45
 @i^4677^Veteran Cloak
 @i^4731^Glyphed Epaulets
 @i^4736^Mistscape Sash
+@i^4775^Cracked Bill
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^5116^Long Tail Feather
@@ -641,6 +645,7 @@ GoldScout-export 9^aefvv7lj9pen^45
 @i^13422^Stonescale Eel
 @i^13754^Raw Glossy Mightfish
 @i^13758^Raw Redgill
+@i^14098^Native Cloak
 @i^14166^Buccaneer's Bracers of the Eagle
 @i^14227^Ironweb Spider Silk
 @i^14244^Darkmist Wraps of the Whale
@@ -726,11 +731,14 @@ GoldScout-export 9^aefvv7lj9pen^45
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^251341^Plans: Guard's Chain Shirt
 @i^251401^Plans: Prefect's Boots
+@i^252671^Hoarder's Foot
 @i^252846^Pattern: Skycaller's Leather Shoes
 @i^252859^Pattern: Blue Suede Shoes
 @i^252868^Pattern: Skulker's Leather Gauntlets
 @i^252870^Pattern: Skycaller's Leather Gauntlets
 @i^254098^Pattern: Frothing Gloves
+@i^255663^Windstone
+@i^257226^Lesser Essence of the Four Winds
 @i^262889^Sealed Expert's Writ
 @i^262890^Sealed Artisan's Writ
 @i^263972^Woodworker's Axe
@@ -943,6 +951,7 @@ GoldScout-export 9^aefvv7lj9pen^45
 @q^4677^1:4:0
 @q^4731^2:4:0
 @q^4736^2:4:0
+@q^4775^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^5116^1:7:1
@@ -1091,6 +1100,7 @@ GoldScout-export 9^aefvv7lj9pen^45
 @q^13422^1:7:1
 @q^13754^1:7:1
 @q^13758^1:7:1
+@q^14098^1:4:0
 @q^14166^2:4:0
 @q^14227^1:7:1
 @q^14244^2:4:0
@@ -1176,11 +1186,14 @@ GoldScout-export 9^aefvv7lj9pen^45
 @q^248711^2:0:1
 @q^251341^3:9:0
 @q^251401^3:9:0
+@q^252671^0:15:0
 @q^252846^3:9:0
 @q^252859^2:9:0
 @q^252868^3:9:0
 @q^252870^3:9:0
 @q^254098^3:9:0
+@q^255663^1:0:0
+@q^257226^0:15:0
 @q^262889^3:0:0
 @q^262890^3:0:0
 @q^263972^1:12:0
@@ -1264,6 +1277,7 @@ GoldScout-export 9^aefvv7lj9pen^45
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1449^Un'Goro Crater
+@m^2521^Zephras Isle
 @m^2548^Riverglades
 @c^118^
 @c^858^
@@ -1927,6 +1941,8 @@ GoldScout-export 9^aefvv7lj9pen^45
 @a^13718^227:1
 @a^14621^148:1
 @a^213795^264:1
+@a^250927^131:1
+@a^251676^131:3
 @a^254560^169:3,188:2,189:12
 @a^255769^225:1,226:1,246:1,266:3,283:2
 @a^255770^225:2,226:2,246:2,266:2,283:3
@@ -1937,6 +1953,7 @@ GoldScout-export 9^aefvv7lj9pen^45
 @a^255899^274:9,293:20,294:8
 @a^255901^274:3,292:2,293:2
 @a^255906^283:1
+@a^256092^152:2
 @a^256383^308:1,328:4,329:7
 @a^256433^247:1
 @a^256434^227:3,228:6,247:5,248:8,267:3
@@ -2002,6 +2019,8 @@ GoldScout-export 9^aefvv7lj9pen^45
 @t^7977^1:421
 @t^8566^1:33
 @t^9318^7:620
+@t^251676^3:200
+@t^256092^2:175
 @t^269254^1:245
 @f^1425^0^17^225^4603:8:8,6359:1:1,6362:1:1,13422:3:6,13754:4:4^336:17
 @f^1434^0^8^225^6359:1:1,6362:3:3,16969:1:1,21150:2:2,21151:2:2^85:8
