@@ -1,4 +1,4 @@
-GoldScout-export 9^g15in6evncon^6
+GoldScout-export 9^g15in6evncon^8
 689^21^0^34^35^1434^0.2528^0.1776^21^Crystal Spine Basilisk^1701:3:3,1702:8:8,1703:5:5,3918:8:8,4093:1:1,5637:2:2,11386:2:2,248690:1:1^
 702^1^0^33^34^1434^0.3245^0.1392^1^Bloodscalp Scavenger^2725:1:1^
 1151^1^0^35^36^1434^0.2924^0.2235^1^Saltwater Crocolisk^3667:1:1,12037:1:1^
@@ -38,15 +38,19 @@ GoldScout-export 9^g15in6evncon^6
 257017^1^0^38^38^2548^0.4470^0.4741^1^Twilight Worg^^
 257926^0^1^38^39^0^0.0000^0.0000^0^Farholde Scout^^16883:1:1
 259050^1^0^30^30^2548^0.4345^0.8248^1^Eleanor Holmsby^^
+259055^3^0^38^39^2548^0.6009^0.5334^3^Wildplains Huntress^1686:1:1,1688:1:1,266888:2:2^
 259158^1^0^38^38^2548^0.4170^0.4789^1^Fuzzle^^
 259179^2^0^38^39^2548^0.4152^0.4826^2^Redridge Thug^^
-263307^4^0^37^38^2548^0.6320^0.5777^4^Glade Viper^6444:3:3,248690:1:1^
+263307^12^0^37^38^2548^0.6200^0.5770^12^Glade Viper^6444:5:5,6826:4:4,248690:1:1,271776:4:4^
+263315^1^0^41^41^2548^0.5939^0.5387^1^Ombassa^281052:1:1^
 263343^12^0^36^38^2548^0.6531^0.5777^12^Low Plains Buzzard^1464:8:8,3404:4:4,5636:1:1,5829:2:2,11418:1:1,12037:6:6,271793:6:6^
 263348^6^0^37^38^2548^0.6513^0.5555^6^Roving Tallstrider^4043:1:1,5116:1:1,5636:1:1,5829:2:2,11416:1:1,11418:2:2,271778:1:1^
 263380^1^0^42^42^2548^0.5893^0.4375^1^Ghostmaw^770:1:1,5128:1:1,271828:1:1^
 @i^770^Pointy Crocolisk Tooth
 @i^1464^Buzzard Talon
 @i^1529^Jade
+@i^1686^Bristly Whisker
+@i^1688^Long Soft Tail
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1703^Crystal Basilisk Spine
@@ -89,6 +93,7 @@ GoldScout-export 9^g15in6evncon^6
 @i^6422^Glyphed Helm
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
+@i^6826^Brilliant Scale
 @i^6986^Crimson Lotus
 @i^7463^Sentinel Buckler of the Physician
 @i^7685^Orb of the Forgotten Seer
@@ -108,15 +113,20 @@ GoldScout-export 9^g15in6evncon^6
 @i^254044^Pattern: Black Cord
 @i^262888^Sealed Journeyman's Writ
 @i^263972^Woodworker's Axe
+@i^266888^Prized Lion Hide
 @i^267073^Twilight Finger Bone
+@i^271776^Glade Viper Venom
 @i^271778^Intact Tallstrider Beak
 @i^271793^Plains Buzzard Feather
 @i^271828^Ghostmaw's Fang
 @i^274290^Painwalker Buckler
 @i^274295^Band of Crimson Light
+@i^281052^Ombassa's Hide
 @q^770^0:15:0
 @q^1464^0:15:0
 @q^1529^2:7:1
+@q^1686^0:15:0
+@q^1688^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1703^1:0:0
@@ -159,6 +169,7 @@ GoldScout-export 9^g15in6evncon^6
 @q^6422^2:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
+@q^6826^0:15:0
 @q^6986^0:15:0
 @q^7463^2:4:0
 @q^7685^3:4:0
@@ -178,12 +189,15 @@ GoldScout-export 9^g15in6evncon^6
 @q^254044^3:9:0
 @q^262888^3:0:0
 @q^263972^1:12:0
+@q^266888^1:12:0
 @q^267073^1:12:0
+@q^271776^1:12:0
 @q^271778^1:12:0
 @q^271793^1:12:0
 @q^271828^1:12:0
 @q^274290^3:4:0
 @q^274295^3:4:0
+@q^281052^1:12:0
 @m^1416^Alterac Mountains
 @m^1434^Stranglethorn Vale
 @m^1446^Tanaris
@@ -399,9 +413,11 @@ GoldScout-export 9^g15in6evncon^6
 @a^256952^188:4,189:4,208:1,209:2,230:1
 @a^257017^188:1
 @a^259050^328:1
+@a^259055^211:1,212:2
 @a^259158^188:1
 @a^259179^188:2
-@a^263307^212:1,232:2,252:1
+@a^263307^212:2,231:2,232:7,252:1
+@a^263315^211:1
 @a^263343^212:2,213:2,232:2,233:2,252:1,253:2,273:1
 @a^263348^192:1,212:1,213:1,233:2,253:1
 @a^263380^171:1
@@ -423,9 +439,10 @@ GoldScout-export 9^g15in6evncon^6
 @t^256952^12:643
 @t^257017^1:88
 @t^259050^1:113
+@t^259055^2:191
 @t^259158^1:78
 @t^259179^2:40
-@t^263307^4:706
+@t^263307^10:1024
 @t^263343^11:498
 @t^263348^5:167
 @t^263380^1:143
