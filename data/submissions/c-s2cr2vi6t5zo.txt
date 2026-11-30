@@ -1,4 +1,4 @@
-GoldScout-export 9^s2cr2vi6t5zo^10
+GoldScout-export 9^s2cr2vi6t5zo^11
 2640^1^0^47^47^1425^0.4748^0.6956^1^Hexendoktorin der Vilebranch^^
 2649^4^5^40^41^1425^0.2344^0.5653^4^Skalpierer der Witherbark^1520:1:1,4338:2:2,9259:1:1^
 2650^2^4^41^42^1425^0.2354^0.5635^2^Zelot der Witherbark^1520:1:1,4338:1:2^4601:1:1,5428:1:1
@@ -20,6 +20,8 @@ GoldScout-export 9^s2cr2vi6t5zo^10
 5860^1^3^47^48^1427^0.2531^0.2753^1^Dunkelschamanin des Schattenhammers^^5432:1:1
 5861^11^11^48^49^1427^0.2677^0.2614^11^Twilight-Feuerwache^4338:3:7,8749:1:1^3927:1:1,3928:2:2,5432:1:1
 5862^13^10^49^50^1427^0.2738^0.2613^13^Geomantin des Schattenhammers^1645:1:1,4338:5:16,10129:1:1,10458:1:1^4601:1:1
+5990^1^0^47^48^1419^0.5824^0.3592^1^Rotsteinbasilisk^4093:1:1,11387:1:1^
+5991^1^0^51^51^1419^0.5390^0.4055^1^Rotsteinkristallhaut^8146:1:1,8394:1:1^
 7996^1^1^50^50^1425^0.4848^0.6787^1^Qiaga die Bewahrerin^9241:1:1,9259:1:1^
 8281^1^0^49^49^1427^0.5664^0.4535^1^Scald^3857:1:1,15176:1:1^
 8337^3^0^44^45^1427^0.6541^0.4682^3^Stahlschieber der Dunkeleisenzwerge^^
@@ -123,8 +125,10 @@ GoldScout-export 9^s2cr2vi6t5zo^10
 @i^7068^Elementarfeuer
 @i^7912^Robuster Stein
 @i^7973^Großmaulmuschel
+@i^8146^Tückische Klaue
 @i^8150^Tiefsteinsalz
 @i^8153^Wildranke
+@i^8394^Basiliskengehirn
 @i^8749^Häkelhut
 @i^9241^Hochheiliger Schlaghammer
 @i^9259^Troll-Stammeshalskette
@@ -136,6 +140,7 @@ GoldScout-export 9^s2cr2vi6t5zo^10
 @i^10511^Golemöl
 @i^10551^Thoriumbeschichteter Dolch
 @i^11386^Matschiges Basiliskenauge
+@i^11387^Basiliskenherz
 @i^11818^Schlüssel für Grimesilt-Nebengebäude
 @i^12043^Wüstenhalsschmuck des Tigers
 @i^12205^Weißes Spinnenfleisch
@@ -234,8 +239,10 @@ GoldScout-export 9^s2cr2vi6t5zo^10
 @q^7068^1:7:1
 @q^7912^1:7:1
 @q^7973^1:7:0
+@q^8146^1:7:1
 @q^8150^1:7:1
 @q^8153^1:7:1
+@q^8394^1:12:0
 @q^8749^0:4:0
 @q^9241^1:12:0
 @q^9259^1:15:0
@@ -247,6 +254,7 @@ GoldScout-export 9^s2cr2vi6t5zo^10
 @q^10511^1:12:0
 @q^10551^1:12:0
 @q^11386^0:15:0
+@q^11387^0:15:0
 @q^11818^1:12:0
 @q^12043^2:4:0
 @q^12205^1:7:1
@@ -293,6 +301,7 @@ GoldScout-export 9^s2cr2vi6t5zo^10
 @q^275864^3:4:0
 @q^279225^1:12:0
 @m^1414^Kalimdor
+@m^1419^Verwüstete Lande
 @m^1425^Hinterland
 @m^1427^Sengende Schlucht
 @m^1434^Schlingendorntal
@@ -1069,6 +1078,8 @@ GoldScout-export 9^s2cr2vi6t5zo^10
 @a^5860^105:1
 @a^5861^85:1,104:1,105:9
 @a^5862^104:1,105:11,106:1
+@a^5990^151:1
+@a^5991^170:1
 @a^7996^269:1
 @a^8281^191:1
 @a^8337^173:2,212:1
@@ -1103,6 +1114,7 @@ GoldScout-export 9^s2cr2vi6t5zo^10
 @t^5854^19:853
 @t^5855^2:74
 @t^5858^15:1028
+@t^5991^1:126
 @t^8281^1:263
 @t^8566^4:160
 @t^8637^1:1

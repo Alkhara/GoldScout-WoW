@@ -1,4 +1,4 @@
-GoldScout-export 9^2vt25sy0lepc^6
+GoldScout-export 9^2vt25sy0lepc^7
 588^9^0^34^35^1434^0.2376^0.1331^9^Explorador Cabellesangre^2592:2:4,3385:1:1,4306:1:2^
 595^10^0^34^35^1434^0.2423^0.1241^10^Cazador Cabellesangre^1708:1:1,2738:1:1,3771:1:1,4306:2:3^
 597^3^0^37^37^1434^0.2406^0.1162^3^Rabioso Cabellesangre^3771:1:1,4306:2:2^
@@ -6,6 +6,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 671^3^0^36^37^1434^0.2360^0.1140^3^Rebanacabezas Cabellesangre^1532:3:7^
 681^1^0^31^31^1434^0.3599^0.0791^1^Tigre joven de Tuercespina^1686:1:1,12202:1:1^
 682^2^0^32^33^1434^0.4276^0.1525^2^Tigre de Tuercespina^12202:2:2^
+684^2^0^37^38^1434^0.3697^0.3517^2^Pantera Faucesombría^1688:1:1,3838:2:2^
 685^7^0^33^34^1434^0.2732^0.1637^7^Raptor de Tuercespina^1696:3:3,3685:1:1,4461:3:3,4586:1:1,5637:1:1,12184:4:4^
 688^3^0^31^32^1434^0.3536^0.0704^3^Basilisco Morropietra^1701:1:1,1702:2:2,3918:3:3,11386:1:1^
 689^8^0^34^35^1434^0.2457^0.1771^8^Basilisco Espina de Cristal^1701:2:2,1702:2:2,3918:7:7,11386:1:1^
@@ -14,6 +15,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 701^10^0^34^35^1434^0.2452^0.1251^10^Místico Cabellesangre^1710:1:1,2750:1:1,4306:6:8,277957:1:1^
 729^1^0^37^37^1434^0.3213^0.1749^1^Sin'Dall^1688:1:1,3879:1:1,12202:1:1^
 736^1^0^32^33^1434^0.2882^0.1131^1^Pantera^1686:1:1^
+772^4^0^37^38^1434^0.3656^0.3548^4^Tigresa de Tuercespina^1688:1:1,3839:1:1,8146:1:1,12202:1:1,248692:1:1^
 1085^5^0^34^35^1434^0.3351^0.1877^5^Tigre de Tuercespina mayor^1686:3:3,1687:1:1,12202:3:3^
 1096^13^0^35^36^1434^0.4347^0.1832^13^Geólogo de Ventura y Cía.^1630:1:1,1710:1:1,2745:1:1,2748:1:1,2751:1:1,3771:2:2,4106:8:8,4306:3:5,4338:1:1^
 1097^4^0^34^35^1434^0.4233^0.1870^4^Mecánico de Ventura y Cía.^3771:1:1,4306:1:1^
@@ -180,6 +182,8 @@ GoldScout-export 9^2vt25sy0lepc^6
 @i^3814^Hombreras de malla doble
 @i^3815^Jubón de malla doble
 @i^3827^Poción de maná
+@i^3838^Garra Faucesombrías
+@i^3839^Colmillo de tigre prístino
 @i^3864^Citrino
 @i^3879^Garra de Sin'Dall
 @i^3918^Fragmento de cristal canto
@@ -221,6 +225,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 @i^7714^Hoja hipnótica
 @i^7719^Yelmo de rabioso enfurecido
 @i^7786^Partecabezas
+@i^8146^Garra maligna
 @i^8188^Escopeta explosiva
 @i^8747^Yelmo de cuero endurecido
 @i^9299^Combinación de la caja fuerte de Termochufe
@@ -259,6 +264,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 @i^248687^Cajón saqueado: menas de oficial
 @i^248690^Cajón saqueado: hierbas de experto terrenales
 @i^248691^Cajón saqueado: hierbas de experto en flor
+@i^248692^Cajón saqueado: menas de experto
 @i^248694^Cajón saqueado: curiosidades de experto
 @i^248708^Cajón saqueado: tejidos de experto
 @i^251353^Diseño: yelmo de anillas de acólito
@@ -343,6 +349,8 @@ GoldScout-export 9^2vt25sy0lepc^6
 @q^3814^0:4:0
 @q^3815^0:4:0
 @q^3827^1:0:0
+@q^3838^1:12:0
+@q^3839^1:12:0
 @q^3864^2:7:1
 @q^3879^1:12:0
 @q^3918^1:12:0
@@ -384,6 +392,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 @q^7714^3:2:0
 @q^7719^3:4:0
 @q^7786^3:2:0
+@q^8146^1:7:1
 @q^8188^2:2:0
 @q^8747^0:4:0
 @q^9299^1:13:0
@@ -422,6 +431,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 @q^248687^1:0:1
 @q^248690^1:0:1
 @q^248691^1:0:1
+@q^248692^1:0:1
 @q^248694^1:0:1
 @q^248708^2:0:1
 @q^251353^3:9:0
@@ -1173,6 +1183,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 @a^671^44:3
 @a^681^27:1
 @a^682^48:1,68:1
+@a^684^127:1,147:1
 @a^685^45:1,65:6
 @a^688^26:1,27:2
 @a^689^64:6,65:2
@@ -1181,6 +1192,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 @a^701^44:7,45:3
 @a^729^66:1
 @a^736^45:1
+@a^772^127:2,147:2
 @a^1085^66:4,67:1
 @a^1096^68:11,69:1,88:1
 @a^1097^68:4
@@ -1199,6 +1211,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 @t^595^8:457
 @t^681^1:172
 @t^682^2:64
+@t^684^2:119
 @t^685^7:358
 @t^688^3:355
 @t^689^8:452
@@ -1206,6 +1219,7 @@ GoldScout-export 9^2vt25sy0lepc^6
 @t^699^1:12
 @t^701^8:688
 @t^729^1:217
+@t^772^3:168
 @t^1085^5:638
 @t^1096^13:715
 @t^1097^4:232
