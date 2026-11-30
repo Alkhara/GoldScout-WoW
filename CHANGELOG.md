@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+## v0.12.68
+
 - **No more "script ran too long" in the Farm tab's By mob view:** the list itself was already built a few milliseconds at a time, but grouping it by mob, with each mob's other loot counted, still ran in one go after it. On a big list that could take longer than WoW lets one script run. It's now done as part of the same step-by-step build.
 
 ## v0.12.66
