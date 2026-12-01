@@ -1,4 +1,4 @@
-GoldScout-export 9^dgeryxod1ca3^6
+GoldScout-export 9^dgeryxod1ca3^8
 3821^1^0^28^28^1440^0.8934^0.4566^1^Wildthorn Lurker^878:1:1,3174:1:1^
 5232^8^0^42^43^1444^0.6112^0.5589^8^Gordunni Brute^4338:2:4^
 5234^5^0^43^44^1444^0.5897^0.6413^5^Gordunni Mauler^4338:2:4^
@@ -11,6 +11,7 @@ GoldScout-export 9^dgeryxod1ca3^6
 5359^3^0^48^49^1444^0.3715^0.3450^3^Shore Strider^4023:1:1,4338:2:3,7973:3:3,18956:3:3^
 5360^4^0^48^49^1444^0.3674^0.3463^4^Zapped Deep Strider^4338:1:2,7973:2:2,18956:4:4^
 5361^7^0^47^48^1444^0.3590^0.3430^7^Zapped Wave Strider^4338:3:8,7973:5:5,18956:7:7^
+5428^1^0^42^42^1446^0.4390^0.2805^1^Roc^1464:1:1,12207:1:1^
 5461^15^0^47^49^1444^0.3595^0.3425^15^Sea Elemental^4791:7:18,7070:1:1,7079:3:3,18958:7:7,262890:1:1^
 5462^10^0^46^48^1444^0.3658^0.3466^10^Sea Spray^4791:7:21,7070:2:2,18958:3:3,262890:1:1^
 6116^6^0^45^46^1447^0.1569^0.7185^6^Highborne Apparition^1645:1:1,4338:1:1,4608:1:1,7972:1:1,248690:1:1^
@@ -54,6 +55,7 @@ GoldScout-export 9^dgeryxod1ca3^6
 236028^4^0^47^49^1447^0.1774^0.5927^4^Honey Wasp^6302:2:2,238503:4:6^
 @i^878^Fist-sized Spinneret
 @i^1074^Hard Spider Leg Tip
+@i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1645^Moonberry Juice
 @i^1708^Sweet Nectar
@@ -90,8 +92,10 @@ GoldScout-export 9^dgeryxod1ca3^6
 @i^5120^Long Tail Hair
 @i^5471^Stag Meat
 @i^6302^Delicate Insect Wing
+@i^6303^Raw Slitherskin Mackerel
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
+@i^6361^Raw Rainbow Fin Albacore
 @i^6530^Nightcrawlers
 @i^7070^Elemental Water
 @i^7079^Globe of Water
@@ -105,6 +109,7 @@ GoldScout-export 9^dgeryxod1ca3^6
 @i^10761^Coldrage Dagger
 @i^10770^Mordresh's Lifeless Skull
 @i^10776^Silky Spider Cape
+@i^12207^Giant Egg
 @i^14827^Symbolic Belt
 @i^15598^Steadfast Girdle of Strength
 @i^15620^Gryphon Mail Bracelets of the Channeler
@@ -128,6 +133,7 @@ GoldScout-export 9^dgeryxod1ca3^6
 @i^286639^Ambassador's Bloodrobes
 @q^878^0:7:0
 @q^1074^0:15:0
+@q^1464^0:15:0
 @q^1477^1:0:0
 @q^1645^1:0:0
 @q^1708^1:0:0
@@ -164,8 +170,10 @@ GoldScout-export 9^dgeryxod1ca3^6
 @q^5120^0:15:0
 @q^5471^1:7:1
 @q^6302^0:15:0
+@q^6303^1:7:1
 @q^6358^1:7:1
 @q^6359^1:7:1
+@q^6361^1:7:1
 @q^6530^1:0:0
 @q^7070^1:7:1
 @q^7079^1:7:1
@@ -179,6 +187,7 @@ GoldScout-export 9^dgeryxod1ca3^6
 @q^10761^3:2:0
 @q^10770^3:4:0
 @q^10776^3:4:0
+@q^12207^1:7:1
 @q^14827^2:4:0
 @q^15598^2:4:0
 @q^15620^2:4:0
@@ -203,6 +212,7 @@ GoldScout-export 9^dgeryxod1ca3^6
 @m^1413^The Barrens
 @m^1440^Ashenvale
 @m^1444^Feralas
+@m^1446^Tanaris
 @m^1447^Azshara
 @c^118^
 @c^858^
@@ -847,6 +857,7 @@ GoldScout-export 9^dgeryxod1ca3^6
 @a^5359^126:1,127:1,147:1
 @a^5360^127:2,147:2
 @a^5361^126:2,127:3,147:2
+@a^5428^108:1
 @a^5461^126:4,127:8,147:3
 @a^5462^126:2,127:4,147:3,148:1
 @a^6116^263:1,282:3,283:2
@@ -894,5 +905,6 @@ GoldScout-export 9^dgeryxod1ca3^6
 @t^8759^8:449
 @t^12922^11:378
 @t^236028^3:196
+@f^1413^0^7^272^6303:2:2,6361:5:5^152:7
 @f^1444^0^15^271^3820:1:3,4603:1:1,6358:5:5,6359:6:6,21228:2:2^126:3,127:2,146:3,147:4,148:2,168:1
 @l^0^enUS

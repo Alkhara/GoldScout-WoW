@@ -1,7 +1,10 @@
-GoldScout-export 5^r89n9islex2r^6
+GoldScout-export 9^r89n9islex2r^7
 92^20^0^39^40^1418^0.4030^0.7921^20^Rock Elemental^4553:1:1,7067:1:1^
 2727^1^0^35^35^1418^0.5483^0.2456^1^Crag Coyote^^
 2748^1^0^0^0^0^0.0000^0.0000^0^^^
+3098^18^0^1^2^1411^0.4311^0.6850^18^Mottled Boar^117:3:3,1376:1:1,1377:1:1,1378:1:1,1380:2:2,2210:1:1,2652:1:1,2654:1:1,4865:8:8,7098:9:9^
+3124^1^0^3^3^1411^0.4113^0.6474^1^Scorpid Worker^4867:1:1^
+3281^1^0^4^4^1411^0.4074^0.6666^1^Sarkoth^4905:1:1,7099:1:1^
 4328^4^0^43^44^1445^0.4730^0.7489^4^Firemane Scalebane^6149:1:1^
 4329^3^0^41^42^1445^0.3837^0.6623^3^Firemane Scout^^
 4331^2^0^42^43^1445^0.3926^0.6644^2^Firemane Ash Tail^^
@@ -96,11 +99,19 @@ GoldScout-export 5^r89n9islex2r^6
 9396^1^0^41^43^1446^0.4861^0.2814^1^Ground Pounder^4554:1:1,7912:1:1^
 10081^1^0^0^0^0^0.0000^0.0000^0^^^
 14661^1^0^47^47^1444^0.7521^0.6182^1^Stinglasher^6300:1:1,18961:1:1,18962:1:1^
+@i^117^Tough Jerky
+@i^1376^Frayed Cloak
+@i^1377^Frayed Gloves
+@i^1378^Frayed Pants
+@i^1380^Frayed Robe
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1710^Greater Healing Potion
+@i^2210^Battered Buckler
+@i^2652^Flimsy Chain Cloak
+@i^2654^Flimsy Chain Pants
 @i^3798^Interlaced Shoulderpads
 @i^3827^Mana Potion
 @i^3864^Citrine
@@ -124,6 +135,9 @@ GoldScout-export 5^r89n9islex2r^6
 @i^4599^Cured Ham Steak
 @i^4601^Soft Banana Bread
 @i^4784^Lifeless Stone
+@i^4865^Ruined Pelt
+@i^4867^Broken Scorpid Leg
+@i^4905^Sarkoth's Mangled Claw
 @i^5117^Vibrant Plume
 @i^5829^Razor-sharp Beak
 @i^6149^Greater Mana Potion
@@ -132,6 +146,8 @@ GoldScout-export 5^r89n9islex2r^6
 @i^6444^Forked Tongue
 @i^6826^Brilliant Scale
 @i^7067^Elemental Earth
+@i^7098^Splintered Tusk
+@i^7099^Severed Pincer
 @i^7666^Shattered Necklace
 @i^7912^Solid Stone
 @i^8150^Deeprock Salt
@@ -174,11 +190,19 @@ GoldScout-export 5^r89n9islex2r^6
 @i^248692^Waylaid Crate: Expert Ore
 @i^277112^Zum'rah's Head
 @i^278186^Brilliantly Polished Bangle
+@q^117^1:0:0
+@q^1376^0:4:0
+@q^1377^0:4:0
+@q^1378^0:4:0
+@q^1380^0:4:0
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1710^1:0:0
+@q^2210^0:4:0
+@q^2652^0:4:0
+@q^2654^0:4:0
 @q^3798^0:4:0
 @q^3827^1:0:0
 @q^3864^2:7:1
@@ -202,6 +226,9 @@ GoldScout-export 5^r89n9islex2r^6
 @q^4599^1:0:0
 @q^4601^1:0:0
 @q^4784^0:15:0
+@q^4865^0:15:0
+@q^4867^0:15:0
+@q^4905^1:12:0
 @q^5117^1:12:0
 @q^5829^0:15:0
 @q^6149^1:0:0
@@ -210,6 +237,8 @@ GoldScout-export 5^r89n9islex2r^6
 @q^6444^0:15:0
 @q^6826^0:15:0
 @q^7067^1:7:1
+@q^7098^0:15:0
+@q^7099^0:15:0
 @q^7666^2:12:0
 @q^7912^1:7:1
 @q^8150^1:7:1
@@ -252,6 +281,7 @@ GoldScout-export 5^r89n9islex2r^6
 @q^248692^1:0:1
 @q^277112^1:12:0
 @q^278186^1:12:0
+@m^1411^Durotar
 @m^1418^Badlands
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
@@ -342,6 +372,9 @@ GoldScout-export 5^r89n9islex2r^6
 @c^279987^
 @a^92^287:2,307:8,308:3,328:2,329:2,348:3
 @a^2727^90:1
+@a^3098^248:3,268:6,288:9
+@a^3124^248:1
+@a^3281^268:1
 @a^4328^267:1,309:1,310:2
 @a^4329^267:3
 @a^4331^267:2
@@ -392,4 +425,7 @@ GoldScout-export 5^r89n9islex2r^6
 @a^7727^153:1
 @a^9396^109:1
 @a^14661^255:1
+@t^3098^17:370
+@t^3124^1:19
+@t^3281^1:32
 @l^0^enUS
