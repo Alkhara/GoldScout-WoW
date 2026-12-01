@@ -1,4 +1,4 @@
-GoldScout-export 9^w7auhaboly1b^38
+GoldScout-export 9^w7auhaboly1b^39
 92^5^0^39^40^1418^0.1375^0.3462^5^Rock Elemental^4553:2:2,4784:4:4,7912:2:3,8150:2:2^
 506^1^0^18^18^1436^0.3716^0.3183^1^Sergeant Brashclaw^2203:1:1,2592:1:2^
 569^1^0^21^21^1431^0.1679^0.7338^1^Green Recluse^3174:1:1^
@@ -46,6 +46,10 @@ GoldScout-export 9^w7auhaboly1b^38
 3103^6^0^6^7^1411^0.6052^0.5074^6^Makrura Clacker^4873:2:2,4887:3:3^
 3104^5^0^6^7^1411^0.6203^0.4281^5^Makrura Shellhide^159:1:1,1414:1:1,1418:1:1,4887:1:1^
 3106^12^0^5^6^1411^0.5579^0.8003^12^Pygmy Surf Crawler^774:1:1,4873:7:7,4874:1:1,4888:8:8^
+3111^6^0^6^7^1411^0.4959^0.4912^6^Razormane Quilboar^1429:1:1,2589:2:3^
+3112^5^0^7^8^1411^0.4896^0.4860^5^Razormane Scout^118:1:1,2589:2:3,4562:1:1^
+3113^6^0^8^9^1411^0.4377^0.4044^6^Razormane Dustrunner^159:1:1,2213:1:1,2589:1:2,2645:1:1,3013:1:1^
+3114^4^0^9^9^1411^0.4345^0.3981^4^Razormane Battleguard^3284:1:1,4536:1:1^
 3119^15^0^6^7^1411^0.4985^0.7999^15^Kolkar Drudge^117:1:1,159:2:2,767:1:1,1419:1:1,2589:10:17,3370:1:1,4870:6:6^
 3120^6^0^7^8^1411^0.4755^0.7905^6^Kolkar Outrunner^118:1:1,768:1:1,2589:3:5,4870:2:2^
 3121^9^0^7^8^1411^0.6785^0.7671^9^Durotar Tiger^4813:1:1,4814:5:5,4892:3:3,8182:1:1^
@@ -335,6 +339,7 @@ GoldScout-export 9^w7auhaboly1b^38
 @i^1415^Carpenter's Mallet
 @i^1418^Worn Leather Belt
 @i^1419^Worn Leather Boots
+@i^1429^Patchwork Cloak
 @i^1431^Patchwork Pants
 @i^1464^Buzzard Talon
 @i^1465^Tigerbane
@@ -369,6 +374,7 @@ GoldScout-export 9^w7auhaboly1b^38
 @i^2203^Brashclaw's Chopper
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
+@i^2213^Worn Large Shield
 @i^2251^Gooey Spider Leg
 @i^2289^Scroll of Strength II
 @i^2295^Large Boar Tusk
@@ -378,6 +384,7 @@ GoldScout-export 9^w7auhaboly1b^38
 @i^2589^Linen Cloth
 @i^2590^Forest Spider Webbing
 @i^2592^Wool Cloth
+@i^2645^Loose Chain Gloves
 @i^2651^Flimsy Chain Bracers
 @i^2653^Flimsy Chain Gloves
 @i^2654^Flimsy Chain Pants
@@ -392,11 +399,13 @@ GoldScout-export 9^w7auhaboly1b^38
 @i^2774^Rust-covered Blunderbuss
 @i^2966^Warrior's Pants
 @i^3010^Fine Sand
+@i^3013^Scroll of Protection
 @i^3172^Boar Intestines
 @i^3174^Spider Ichor
 @i^3180^Flecked Raptor Scale
 @i^3182^Spider's Silk
 @i^3214^Warrior's Bracers
+@i^3284^Tribal Boots
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3363^Frayed Belt
@@ -470,11 +479,13 @@ GoldScout-export 9^w7auhaboly1b^38
 @i^4419^Scroll of Intellect III
 @i^4424^Scroll of Spirit III
 @i^4460^Ripped Wing Webbing
+@i^4536^Shiny Red Apple
 @i^4539^Goldenbark Apple
 @i^4544^Mulgore Spice Bread
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
 @i^4554^Shiny Polished Stone
+@i^4562^Severing Axe of Frost Protection
 @i^4577^Compact Shotgun
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
@@ -879,6 +890,7 @@ GoldScout-export 9^w7auhaboly1b^38
 @q^1415^0:2:0
 @q^1418^0:4:0
 @q^1419^0:4:0
+@q^1429^0:4:0
 @q^1431^0:4:0
 @q^1464^0:15:0
 @q^1465^2:2:0
@@ -913,6 +925,7 @@ GoldScout-export 9^w7auhaboly1b^38
 @q^2203^2:2:0
 @q^2210^0:4:0
 @q^2211^0:4:0
+@q^2213^0:4:0
 @q^2251^1:7:1
 @q^2289^1:0:0
 @q^2295^0:15:0
@@ -922,6 +935,7 @@ GoldScout-export 9^w7auhaboly1b^38
 @q^2589^1:7:1
 @q^2590^0:15:0
 @q^2592^1:7:1
+@q^2645^0:4:0
 @q^2651^0:4:0
 @q^2653^0:4:0
 @q^2654^0:4:0
@@ -936,11 +950,13 @@ GoldScout-export 9^w7auhaboly1b^38
 @q^2774^0:2:0
 @q^2966^2:4:0
 @q^3010^0:15:0
+@q^3013^1:0:0
 @q^3172^1:7:1
 @q^3174^1:7:1
 @q^3180^0:15:0
 @q^3182^1:7:1
 @q^3214^1:4:0
+@q^3284^1:4:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3363^0:4:0
@@ -1014,11 +1030,13 @@ GoldScout-export 9^w7auhaboly1b^38
 @q^4419^1:0:0
 @q^4424^1:0:0
 @q^4460^0:15:0
+@q^4536^1:0:0
 @q^4539^1:0:0
 @q^4544^1:0:0
 @q^4552^0:15:0
 @q^4553^0:15:0
 @q^4554^0:15:0
+@q^4562^2:2:0
 @q^4577^2:2:0
 @q^4582^1:12:0
 @q^4583^0:15:0
@@ -2415,6 +2433,10 @@ GoldScout-export 9^w7auhaboly1b^38
 @a^3103^172:2,192:3,330:1
 @a^3104^172:5
 @a^3106^311:6,330:5,331:1
+@a^3111^189:3,190:2,210:1
+@a^3112^189:5
+@a^3113^168:6
+@a^3114^148:2,168:2
 @a^3119^309:6,310:3,329:2,330:4
 @a^3120^309:5,329:1
 @a^3121^293:3,294:2,313:1,333:2,353:1
@@ -2529,6 +2551,10 @@ GoldScout-export 9^w7auhaboly1b^38
 @t^3103^5:94
 @t^3104^4:140
 @t^3106^11:152
+@t^3111^5:171
+@t^3112^5:148
+@t^3113^6:251
+@t^3114^4:43
 @t^3119^15:449
 @t^3120^6:142
 @t^3121^9:601
