@@ -1,4 +1,4 @@
-GoldScout-export 6^ap1w90jr85h6^15
+GoldScout-export 9^ap1w90jr85h6^16
 117^7^0^11^12^1436^0.5625^0.1319^7^Gnoll der Flusspfoten^1499:1:1,2287:2:2^
 157^9^0^14^15^1436^0.3727^0.3484^9^Geiferzahn^723:2:2,731:6:6,769:7:9,771:3:3,2677:2:2,3172:2:2^
 199^13^0^10^11^1436^0.4499^0.1915^13^Junger Fleischreißer^555:7:7,729:5:5,3399:1:1,4757:1:1,6269:1:1,6506:1:1,6889:8:8,7096:4:4,7351:1:1,17056:5:5^
@@ -27,6 +27,8 @@ GoldScout-export 6^ap1w90jr85h6^15
 2268^5^0^25^26^1424^0.3170^0.4263^5^Fußsoldat von Hillsbrad^1712:1:1,2592:1:1,4306:1:1^
 2269^9^0^26^27^1424^0.2917^0.5492^9^Minenarbeiter von Hillsbrad^1205:1:1,4306:3:5^
 2270^2^0^27^28^1424^0.2698^0.5884^2^Wachposten von Hillsbrad^^
+2344^8^0^28^29^1424^0.6980^0.7496^8^Gebirgsjäger von Dun Garok^929:1:1,1754:1:1,1756:1:1,1828:1:1,2592:1:2,3385:1:1,4306:2:5,4542:1:1^
+2345^4^0^29^30^1424^0.6882^0.7678^4^Scharfschütze von Dun Garok^3693:1:1^
 2349^1^0^24^24^1424^0.2785^0.5007^1^Riesiger Mooskrabbler^1081:1:1,3477:1:1,211853:1:1^
 2350^16^0^20^21^1424^0.6181^0.2305^16^Waldmooskrabbler^878:1:1,1081:4:4,2251:7:7,3182:1:1,4428:5:5,4700:1:1,211784:1:1^
 2351^25^0^21^22^1424^0.6156^0.2525^25^Graubär^2940:12:12,3476:7:7,3730:2:2,11406:4:4,11407:4:4^
@@ -180,6 +182,8 @@ GoldScout-export 6^ap1w90jr85h6^15
 @i^1743^Geschnürte Panzerhose
 @i^1749^Gekettelter Umhang
 @i^1752^Gekettelte Schulterpolster
+@i^1754^Verstärkter Kettengürtel
+@i^1756^Verstärkte Kettenarmschienen
 @i^1760^Verstärkte Kettenschulterpolster
 @i^1768^Segeltuchhose
 @i^1772^Brokatschuhe
@@ -197,6 +201,7 @@ GoldScout-export 6^ap1w90jr85h6^15
 @i^1821^Verformte Klinge
 @i^1822^Zedernholz-Wanderstecken
 @i^1827^Fleischerbeil
+@i^1828^Steinkriegsaxt
 @i^1829^Kurzer Entersäbel
 @i^1930^Steinmetz-Umhang
 @i^2079^Sergeants Kriegshammer der Heilung
@@ -255,6 +260,7 @@ GoldScout-export 6^ap1w90jr85h6^15
 @i^3477^Krabblersekret
 @i^3496^Berglöwenblut
 @i^3499^Polierter goldener Schlüssel
+@i^3693^Humberts Schwert
 @i^3702^Bärengallenblase
 @i^3712^Schildkrötenfleisch
 @i^3730^Großbärenfleisch
@@ -414,6 +420,8 @@ GoldScout-export 6^ap1w90jr85h6^15
 @q^1743^0:4:0
 @q^1749^0:4:0
 @q^1752^0:4:0
+@q^1754^0:4:0
+@q^1756^0:4:0
 @q^1760^0:4:0
 @q^1768^0:4:0
 @q^1772^0:4:0
@@ -431,6 +439,7 @@ GoldScout-export 6^ap1w90jr85h6^15
 @q^1821^0:2:0
 @q^1822^0:2:0
 @q^1827^0:2:0
+@q^1828^0:2:0
 @q^1829^0:2:0
 @q^1930^2:4:0
 @q^2079^2:2:0
@@ -489,6 +498,7 @@ GoldScout-export 6^ap1w90jr85h6^15
 @q^3477^1:12:0
 @q^3496^1:12:0
 @q^3499^1:13:0
+@q^3693^1:12:0
 @q^3702^0:15:0
 @q^3712^1:7:1
 @q^3730^1:7:1
@@ -1334,6 +1344,8 @@ GoldScout-export 6^ap1w90jr85h6^15
 @a^2268^146:1,165:1,166:2,187:1
 @a^2269^205:3,206:3,225:3
 @a^2270^225:2
+@a^2344^293:1,294:3,313:4
+@a^2345^313:4
 @a^2349^205:1
 @a^2350^32:1,33:2,50:1,52:1,91:1,93:1,111:3,113:2,131:1,132:3
 @a^2351^32:1,33:2,52:1,73:2,91:1,93:2,111:4,112:2,113:3,131:3,132:2,152:1,186:1
