@@ -1,4 +1,4 @@
-GoldScout-export 9^iyirxku9bmhk^18
+GoldScout-export 9^iyirxku9bmhk^19
 30^1^0^6^6^1429^0.2797^0.6734^1^Forest Spider^5465:1:2^
 94^4^0^5^6^1429^0.4147^0.5670^4^Defias Cutpurse^1427:1:1^
 122^1^0^18^18^1436^0.3794^0.7860^1^Defias Highwayman^^
@@ -99,7 +99,10 @@ GoldScout-export 9^iyirxku9bmhk^18
 3380^3^0^11^12^1413^0.4753^0.1812^3^Burning Blade Acolyte^2589:2:5^
 3416^3^0^17^18^1413^0.6187^0.3352^3^Savannah Matriarch^5135:2:2,14161:1:1^
 3662^2^0^17^17^1439^0.5667^0.2678^2^Delmanis the Hated^2592:2:3^
+3713^8^0^18^19^1440^0.1450^0.2354^8^Wrathtail Wave Rider^1205:1:1,5490:8:8,5523:3:3^
+3717^8^0^18^19^1440^0.1389^0.2584^8^Wrathtail Sorceress^1712:1:1,5490:8:8,5523:2:2^
 3740^1^0^21^21^1440^0.2099^0.4210^1^Saltspittle Muckdweller^1468:1:1,5784:1:1,17057:1:1^
+3814^1^0^20^20^1440^0.1242^0.2803^1^Spined Crawler^2674:1:1,5523:1:1,5569:1:1^
 3819^21^0^20^21^1440^0.2974^0.5099^21^Wildthorn Stalker^878:5:5,1081:8:8,1288:2:2,2251:8:8,3174:11:11,3182:3:3,4428:3:3,15307:1:1,248689:1:1^
 3823^2^0^19^20^1440^0.2527^0.4991^2^Ghostpaw Runner^1015:2:2^
 3925^1^0^23^24^1440^0.3201^0.4312^1^Thistlefur Avenger^^
@@ -173,6 +176,7 @@ GoldScout-export 9^iyirxku9bmhk^18
 @i^1513^Old Greatsword
 @i^1514^Rusty Warhammer
 @i^1697^Keen Raptor Tooth
+@i^1712^Scroll of Spirit II
 @i^1730^Worn Mail Belt
 @i^1732^Worn Mail Bracers
 @i^1733^Worn Cloak
@@ -270,7 +274,9 @@ GoldScout-export 9^iyirxku9bmhk^18
 @i^5386^Fine Moonstalker Pelt
 @i^5465^Small Spider Leg
 @i^5469^Strider Meat
+@i^5490^Wrathtail Head
 @i^5523^Small Barnacled Clam
+@i^5569^Seaweed
 @i^5635^Sharp Claw
 @i^5784^Slimy Murloc Scale
 @i^6211^Recipe: Elixir of Ogre's Strength
@@ -385,6 +391,7 @@ GoldScout-export 9^iyirxku9bmhk^18
 @q^1513^0:2:0
 @q^1514^0:2:0
 @q^1697^0:15:0
+@q^1712^1:0:0
 @q^1730^0:4:0
 @q^1732^0:4:0
 @q^1733^0:4:0
@@ -482,7 +489,9 @@ GoldScout-export 9^iyirxku9bmhk^18
 @q^5386^1:12:0
 @q^5465^1:7:1
 @q^5469^1:7:1
+@q^5490^1:12:0
 @q^5523^1:7:0
+@q^5569^0:15:0
 @q^5635^1:7:1
 @q^5784^1:7:1
 @q^6211^1:9:0
@@ -1859,7 +1868,10 @@ GoldScout-export 9^iyirxku9bmhk^18
 @a^3380^69:3
 @a^3416^132:3
 @a^3662^111:2
+@a^3713^62:2,82:2,102:3,103:1
+@a^3717^82:3,83:1,102:3,103:1
 @a^3740^164:1
+@a^3814^102:1
 @a^3819^166:2,167:1,184:3,185:1,186:1,205:8,206:1,226:2,227:2
 @a^3823^184:1,205:1
 @a^3925^166:1
@@ -1889,5 +1901,8 @@ GoldScout-export 9^iyirxku9bmhk^18
 @t^1027^1:2
 @t^1032^6:451
 @t^1040^1:1
+@t^3713^7:336
+@t^3717^8:622
+@t^3814^1:17
 @t^6180^11:169
 @l^0^enUS
