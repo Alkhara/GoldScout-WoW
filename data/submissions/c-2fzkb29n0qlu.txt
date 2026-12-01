@@ -1,4 +1,4 @@
-GoldScout-export 9^2fzkb29n0qlu^39
+GoldScout-export 9^2fzkb29n0qlu^41
 589^3^0^14^15^1436^0.3459^0.5369^3^Defias Pillager^^
 590^4^0^13^14^1436^0.4014^0.6124^4^Defias Looter^^
 594^1^0^16^16^1415^0.4111^0.7934^1^Defias Henchman^2589:1:4^
@@ -228,7 +228,7 @@ GoldScout-export 9^2fzkb29n0qlu^39
 11741^2^0^57^58^1451^0.3770^0.6336^2^Dredge Crusher^3669:1:1,3676:1:1^
 11744^23^0^55^57^1451^0.2404^0.2343^23^Dust Stormer^5758:1:1,7069:3:3,7081:4:4,7082:3:3,262890:1:1,281018:1:1^
 11745^12^0^57^59^1451^0.3874^0.7103^12^Cyclone Warrior^7069:1:1,7081:4:4,7082:5:5^
-11746^412^0^56^58^1451^0.2343^0.1435^412^Desert Rumbler^4784:372:372,5759:1:1,7067:41:41,7075:48:48,7076:18:18,7909:2:2,7910:3:3,7912:125:187,8150:94:94,14284:1:1,248698:1:1,281015:1:1,281016:1:1^
+11746^522^0^56^58^1451^0.2339^0.1420^522^Desert Rumbler^4784:468:468,5759:1:1,7067:54:54,7075:58:58,7076:28:28,7909:3:3,7910:3:3,7912:157:232,8150:121:121,14284:1:1,14683:1:1,14805:1:1,15281:1:1,15668:1:1,15986:1:1,248698:1:1,248699:2:2,262890:1:1,281015:1:1,281016:1:1^
 11747^2^0^58^58^1451^0.4049^0.7498^2^Desert Rager^4784:2:2,7075:1:1,7912:1:2^
 11880^2^0^58^59^1451^0.3865^0.4567^2^Twilight Avenger^14047:1:2^
 11881^2^0^59^60^1451^0.3837^0.4624^2^Twilight Geolord^^
@@ -741,6 +741,7 @@ GoldScout-export 9^2fzkb29n0qlu^39
 @i^14522^Maelstrom Leggings
 @i^14537^Corpselight Greaves
 @i^14622^Deathbone Gauntlets
+@i^14683^Indomitable Cloak
 @i^14805^Bloodlust Britches
 @i^14967^Glorious Gauntlets of the Physician
 @i^15212^Fighter Broadsword of the Eagle
@@ -751,9 +752,12 @@ GoldScout-export 9^2fzkb29n0qlu^39
 @i^15249^Polished Zweihander of the Whale
 @i^15268^Twin-bladed Axe of Agility
 @i^15269^Massive Battle Axe of Magic
+@i^15281^Glowstar Rod of the Channeler
+@i^15668^Magnificent Bracers of Strength
 @i^15743^Pattern: Heavy Scorpid Belt
 @i^15798^Chipped Ogre Teeth
 @i^15933^Simple Branch of the Gorilla
+@i^15986^Bonecaster's Star of the Prophet
 @i^16727^Lightforge Helm
 @i^16734^Boots of Valor
 @i^17414^Codex: Prayer of Fortitude II
@@ -806,6 +810,7 @@ GoldScout-export 9^2fzkb29n0qlu^39
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248698^Waylaid Crate: Artisan Textiles
+@i^248699^Waylaid Crate: Artisan Curiosities
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^249695^Fel-Tainted Flesh
 @i^250175^Recipe: Bat Hachee
@@ -1287,6 +1292,7 @@ GoldScout-export 9^2fzkb29n0qlu^39
 @q^14522^3:4:0
 @q^14537^3:4:0
 @q^14622^3:4:0
+@q^14683^2:4:0
 @q^14805^2:4:0
 @q^14967^2:4:0
 @q^15212^2:2:0
@@ -1297,9 +1303,12 @@ GoldScout-export 9^2fzkb29n0qlu^39
 @q^15249^2:2:0
 @q^15268^2:2:0
 @q^15269^2:2:0
+@q^15281^2:2:0
+@q^15668^2:4:0
 @q^15743^2:9:0
 @q^15798^0:15:0
 @q^15933^2:4:0
+@q^15986^2:4:0
 @q^16727^3:4:0
 @q^16734^3:4:0
 @q^17414^3:9:0
@@ -1352,6 +1361,7 @@ GoldScout-export 9^2fzkb29n0qlu^39
 @q^248696^1:0:1
 @q^248697^1:0:1
 @q^248698^1:0:1
+@q^248699^1:0:1
 @q^248711^2:0:1
 @q^249695^1:12:0
 @q^250175^1:9:0
@@ -1710,7 +1720,7 @@ GoldScout-export 9^2fzkb29n0qlu^39
 @a^11741^247:2
 @a^11744^45:2,46:1,63:2,64:1,65:2,83:3,84:1,103:1,104:5,123:2,124:2,132:1
 @a^11745^208:1,227:1,247:1,267:3,287:2,308:2,325:1,328:1
-@a^11746^24:23,25:3,44:122,45:96,63:15,64:143,65:10
+@a^11746^24:37,25:3,44:166,45:114,63:15,64:177,65:10
 @a^11747^267:1,329:1
 @a^11880^187:2
 @a^11881^187:2
@@ -1810,7 +1820,7 @@ GoldScout-export 9^2fzkb29n0qlu^39
 @t^11740^3:10
 @t^11744^3:252
 @t^11745^3:72
-@t^11746^305:10505
+@t^11746^411:14194
 @t^11747^1:57
 @t^11880^2:65
 @t^11881^2:127

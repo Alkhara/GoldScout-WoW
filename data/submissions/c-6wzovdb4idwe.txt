@@ -1,4 +1,4 @@
-GoldScout-export 9^6wzovdb4idwe^28
+GoldScout-export 9^6wzovdb4idwe^29
 667^2^0^39^40^1434^0.4624^0.3219^2^Guerrero Machacacráneos^1524:1:1,4306:2:4^
 670^1^0^41^42^1434^0.4564^0.4255^1^Médico brujo Machacacráneos^^
 672^1^0^44^44^1434^0.4456^0.4393^1^Cazaespíritus Machacacráneos^4338:1:1^
@@ -111,6 +111,13 @@ GoldScout-export 9^6wzovdb4idwe^28
 5719^1^0^0^0^0^0.0000^0.0000^0^^252918:1:1^
 5721^1^0^0^0^0^0.0000^0.0000^0^^10795:1:1^
 5722^1^0^0^0^0^0.0000^0.0000^0^^4460:1:1^
+5840^6^0^46^47^1427^0.3993^0.4989^6^Vapoherrero Hierro Negro^4338:2:5,10551:2:2^
+5844^3^0^45^46^1427^0.3839^0.5789^3^Esclavista Hierro Negro^21547:1:1^
+5846^1^0^47^48^1427^0.4274^0.5194^1^Capataz Hierro Negro^^
+5850^2^0^45^47^1427^0.5921^0.4349^2^Elemental llameante^3857:1:1,7068:1:1,248690:1:1^
+5852^3^0^47^49^1427^0.3653^0.5809^3^Elemental del infierno^4787:2:2,10509:1:1^
+5854^4^0^47^49^1427^0.3471^0.4997^4^Gólem de guerra pesado^4552:2:2,4554:1:1,7912:1:1,10511:2:2^
+5855^3^0^46^48^1427^0.3715^0.6320^3^Elemental de magma^4787:1:1,10509:1:1,10511:1:1^
 6116^2^0^45^46^1447^0.1670^0.7112^2^Aparecida Altonato^^
 6117^2^0^46^47^1447^0.1797^0.6937^2^Exanimato Altonato^4338:1:2^
 6125^3^0^45^46^1447^0.1990^0.6102^3^Sátiro Haldarr^1645:1:1,4024:1:1,4338:1:1,8750:1:1^
@@ -219,6 +226,7 @@ GoldScout-export 9^6wzovdb4idwe^28
 8384^7^0^0^0^0^0.0000^0.0000^0^^3928:1:1,4426:1:1,11318:3:3,248699:1:1^
 8440^1^0^0^0^0^0.0000^0.0000^0^^10663:1:1,10842:1:1,10846:1:1^
 8497^1^0^0^0^0^0.0000^0.0000^0^^^
+8566^2^0^47^48^1427^0.3646^0.6059^2^Oteador Hierro Negro^^
 8567^1^0^0^0^0^0.0000^0.0000^0^^10774:1:1^
 8580^1^0^0^0^0^0.0000^0.0000^0^^10798:1:1^
 8581^1^0^52^53^1447^0.5648^0.2847^1^Defensor elfo de sangre^^
@@ -520,6 +528,9 @@ GoldScout-export 9^6wzovdb4idwe^28
 @i^10285^Seda de las Sombras
 @i^10286^Corazón de lo Salvaje
 @i^10420^Cráneo del Gélido
+@i^10509^Corazón de llama
+@i^10511^Aceite gólem
+@i^10551^Daga bañada en torio
 @i^10626^Martillo de ira
 @i^10663^Esencia de Hakkar
 @i^10760^Puños de puerco
@@ -638,11 +649,13 @@ GoldScout-export 9^6wzovdb4idwe^28
 @i^20767^Bolsa cubierta de suciedad
 @i^21153^Sabiola cruda superior
 @i^21377^Pluma de penacho de Muertobosque
+@i^21547^Receta: elixir de poder sagrado
 @i^213545^Pergamino: TOPSE ALTOMIAGU
 @i^213546^Pergamino: CUCAMONGA
 @i^238463^Pellejo de pezuñamusgo
 @i^238503^Miel de abeja silvestre
 @i^246684^Fragmento de tesoro Altonato
+@i^248690^Cajón arrebatado: Hierbas de experto terrenal
 @i^248692^Cajón arrebatado: Mena de experto
 @i^248699^Cajón arrebatado: Curiosidades de artesano
 @i^248708^Cajón arrebatado: Tejidos de experto
@@ -882,6 +895,9 @@ GoldScout-export 9^6wzovdb4idwe^28
 @q^10285^1:7:1
 @q^10286^1:7:1
 @q^10420^1:12:0
+@q^10509^1:12:0
+@q^10511^1:12:0
+@q^10551^1:12:0
 @q^10626^3:2:0
 @q^10663^1:0:0
 @q^10760^3:4:0
@@ -1000,11 +1016,13 @@ GoldScout-export 9^6wzovdb4idwe^28
 @q^20767^1:15:0
 @q^21153^1:7:1
 @q^21377^1:12:0
+@q^21547^2:9:0
 @q^213545^1:0:0
 @q^213546^1:0:0
 @q^238463^1:12:0
 @q^238503^1:12:0
 @q^246684^1:12:0
+@q^248690^1:0:1
 @q^248692^1:0:1
 @q^248699^1:0:1
 @q^248708^2:0:1
@@ -1064,6 +1082,7 @@ GoldScout-export 9^6wzovdb4idwe^28
 @m^1421^Bosque de Argénteos
 @m^1422^Tierras de la Peste del Oeste
 @m^1425^Tierras del Interior
+@m^1427^La Garganta de Fuego
 @m^1434^Vega de Tuercespina
 @m^1435^Pantano de las Penas
 @m^1444^Feralas
@@ -1686,6 +1705,13 @@ GoldScout-export 9^6wzovdb4idwe^28
 @a^5617^91:1,132:1,152:2,153:1
 @a^5618^91:1,92:1,112:1,132:1
 @a^5623^132:1,153:2
+@a^5840^188:3,207:2,208:1
+@a^5844^227:2,228:1
+@a^5846^208:1
+@a^5850^171:2
+@a^5852^167:1,228:1,286:1
+@a^5854^186:2,187:1,227:1
+@a^5855^228:2,306:1
 @a^6116^283:2
 @a^6117^263:2
 @a^6125^243:2,244:1
@@ -1739,6 +1765,7 @@ GoldScout-export 9^6wzovdb4idwe^28
 @a^7873^369:1,389:1
 @a^7874^369:1
 @a^7883^194:1
+@a^8566^227:1,247:1
 @a^8581^111:1
 @a^8759^244:1,264:1
 @a^8956^309:1,328:2,329:1
