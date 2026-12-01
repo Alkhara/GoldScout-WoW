@@ -1,4 +1,4 @@
-GoldScout-export 9^7bj8ia0yhshh^57
+GoldScout-export 9^7bj8ia0yhshh^58
 95^6^0^11^12^1436^0.4727^0.3577^6^Schmugglerin der Defias^829:3:3,1513:1:1,2961:1:1,4564:1:1^
 121^2^0^15^16^1436^0.4946^0.7615^2^Pfadpirscher der Defias^2589:2:6^
 122^6^0^17^18^1436^0.4485^0.7884^6^Straßenräuber der Defias^414:1:1,829:2:2,2592:1:1^
@@ -77,6 +77,8 @@ GoldScout-export 9^7bj8ia0yhshh^57
 1083^10^0^16^17^1433^0.4416^0.7066^10^Murlocküstenschläger^730:5:5,1467:2:2,1468:3:3,1787:1:1,5523:6:6,5784:1:1^
 1085^8^0^34^35^1434^0.3172^0.1759^8^Alter Schlingendorntiger^1686:4:4,12202:6:6,248693:1:1^
 1114^1^0^37^38^1434^0.4483^0.3795^1^Dschungeldonnerer^4097:1:1^
+1115^1^0^8^9^1426^0.6839^0.6055^1^Schädelhauer der Felsenkiefer^^
+1116^1^0^9^10^1426^0.7356^0.5548^1^Wegelagerer der Felsenkiefer^117:1:1,1411:1:1,2591:1:1^
 1120^1^0^7^7^1426^0.7028^0.3906^1^Troll der Frostmane^^
 1131^2^0^7^8^1426^0.3406^0.4075^2^Winterwolf^2672:2:2,3300:1:1^
 1132^1^0^10^10^1426^0.3404^0.4119^1^Holzplanke^805:1:1,2672:1:1^
@@ -280,6 +282,7 @@ GoldScout-export 9^7bj8ia0yhshh^57
 4887^2^0^0^0^0^0.0000^0.0000^0^^6908:1:1,273839:1:1^
 5643^1^0^36^36^1443^0.5295^0.2913^1^Tyranis Malem^6767:1:1^
 6035^5^0^0^0^0^0.0000^0.0000^0^^1806:1:1,1810:1:1,2072:1:1,4306:1:2^
+6123^4^0^10^11^1426^0.7757^0.6160^4^Spion der Dunkeleisenzwerge^2589:1:1,2643:1:1,4540:1:1,274268:1:1^
 6128^1^0^10^10^1438^0.4727^0.6356^1^Vorlus Elendshuf^6805:1:1^
 6133^1^0^11^11^1439^0.3175^0.4451^1^Eluras Schemen^6809:1:1^
 6206^9^0^0^0^0^0.0000^0.0000^0^^1711:1:1,1807:1:1,1824:1:1,3385:1:1,4306:1:2,6591:1:1,7356:1:1,9309:2:2,15249:1:1^
@@ -620,6 +623,7 @@ GoldScout-export 9^7bj8ia0yhshh^57
 @i^2455^Schwacher Manatrank
 @i^2466^Fetisch der Skullsplitter
 @i^2589^Leinenstoff
+@i^2591^Schmutziger Trogg-Stoff
 @i^2592^Wollstoff
 @i^2608^Dreschadonambra
 @i^2633^Dschungelarznei
@@ -1077,6 +1081,7 @@ GoldScout-export 9^7bj8ia0yhshh^57
 @i^274092^Geschärftes Besteck
 @i^274160^Wurfaxt des Stachelwüters
 @i^274161^Panzergamaschen des Stachelfürsten
+@i^274268^Dunkeleisenkarte
 @i^274290^Rundschild des Schmerzschreiters
 @i^274291^Polierte Schädelkappe
 @i^274598^Bluthiebaxt
@@ -1263,6 +1268,7 @@ GoldScout-export 9^7bj8ia0yhshh^57
 @q^2455^1:0:0
 @q^2466^1:12:0
 @q^2589^1:7:1
+@q^2591^0:15:0
 @q^2592^1:7:1
 @q^2608^0:15:0
 @q^2633^1:0:0
@@ -1720,6 +1726,7 @@ GoldScout-export 9^7bj8ia0yhshh^57
 @q^274092^3:2:0
 @q^274160^3:2:0
 @q^274161^3:4:0
+@q^274268^1:12:0
 @q^274290^3:4:0
 @q^274291^3:4:0
 @q^274598^3:2:0
@@ -4149,6 +4156,8 @@ GoldScout-export 9^7bj8ia0yhshh^57
 @a^1083^268:2,269:1,288:5,289:2
 @a^1085^46:1,66:7
 @a^1114^148:1
+@a^1115^253:1
+@a^1116^234:1
 @a^1120^154:1
 @a^1131^166:2
 @a^1132^166:1
@@ -4256,6 +4265,7 @@ GoldScout-export 9^7bj8ia0yhshh^57
 @a^4729^211:2
 @a^4802^128:2
 @a^5643^110:1
+@a^6123^255:4
 @a^6128^249:1
 @a^6133^166:1
 @a^6221^208:2

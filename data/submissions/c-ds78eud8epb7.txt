@@ -1,5 +1,8 @@
-GoldScout-export 9^ds78eud8epb7^16
+GoldScout-export 9^ds78eud8epb7^17
 92^5^0^39^40^1418^0.2522^0.4929^5^Rock Elemental^4553:1:1,4784:5:5,7067:1:1,7848:1:1,8150:1:1^
+2650^1^0^42^42^1425^0.2323^0.5846^1^Witherbark Zealot^4306:1:1^
+2651^3^0^42^43^1425^0.2997^0.5709^3^Witherbark Hideskinner^1520:1:1,8151:1:1,248691:1:1^
+2652^2^0^43^43^1425^0.2999^0.5707^2^Witherbark Venomblood^1520:1:1,9259:2:2^
 2729^20^0^39^40^1418^0.3274^0.6414^20^Elder Crag Coyote^4582:4:4,4583:3:3,5637:5:5,7846:7:11,8146:1:1,12203:8:8,248710:1:1^
 2735^9^0^37^39^1418^0.2187^0.4518^9^Lesser Rock Elemental^4552:1:1,4553:1:1,4784:4:4,7848:4:4,7912:1:2,8150:2:2^
 2736^2^0^43^44^1418^0.1491^0.8758^2^Greater Rock Elemental^4552:1:1,4784:2:2,8150:1:1,12031:1:1^
@@ -131,6 +134,7 @@ GoldScout-export 9^ds78eud8epb7^16
 @i^1177^Oil of Olaf
 @i^1207^Murphstar of the Hierophant
 @i^1464^Buzzard Talon
+@i^1520^Troll Sweat
 @i^1640^Monstrous War Axe of the Wolf
 @i^1645^Moonberry Juice
 @i^1686^Bristly Whisker
@@ -233,9 +237,11 @@ GoldScout-export 9^ds78eud8epb7^16
 @i^8140^Chromite Girdle
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
+@i^8151^Flask of Mojo
 @i^8194^Goblin Nutcracker of Shadow Protection
 @i^8389^Pattern: Big Voodoo Pants
 @i^8747^Hardened Leather Helm
+@i^9259^Troll Tribal Necklace
 @i^9388^Revelosh's Armguards of Intellect
 @i^9390^Revelosh's Gloves of Stamina
 @i^9394^Horned Viking Helmet
@@ -280,6 +286,7 @@ GoldScout-export 9^ds78eud8epb7^16
 @i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
 @i^213546^Scroll: SHOOBEEDOOP
+@i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
@@ -339,6 +346,7 @@ GoldScout-export 9^ds78eud8epb7^16
 @q^1177^1:0:0
 @q^1207^2:2:0
 @q^1464^0:15:0
+@q^1520^0:15:0
 @q^1640^2:2:0
 @q^1645^1:0:0
 @q^1686^0:15:0
@@ -441,9 +449,11 @@ GoldScout-export 9^ds78eud8epb7^16
 @q^8140^2:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
+@q^8151^1:7:1
 @q^8194^2:2:0
 @q^8389^2:9:0
 @q^8747^0:4:0
+@q^9259^1:15:0
 @q^9388^3:4:0
 @q^9390^3:4:0
 @q^9394^3:4:0
@@ -488,6 +498,7 @@ GoldScout-export 9^ds78eud8epb7^16
 @q^213543^1:0:0
 @q^213544^1:0:0
 @q^213546^1:0:0
+@q^248691^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
 @q^248708^2:0:1
@@ -544,6 +555,7 @@ GoldScout-export 9^ds78eud8epb7^16
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1418^Badlands
+@m^1425^The Hinterlands
 @m^1446^Tanaris
 @m^2548^Riverglades
 @c^118^
@@ -1787,6 +1799,9 @@ GoldScout-export 9^ds78eud8epb7^16
 @c^285281^
 @c^286152^
 @a^92^123:3,287:1,308:1
+@a^2650^224:1
+@a^2651^225:1,226:2
+@a^2652^225:1,226:1
 @a^2729^185:2,225:2,226:2,245:3,267:5,268:3,286:3
 @a^2735^164:5,184:4
 @a^2736^342:1,343:1
@@ -1847,6 +1862,9 @@ GoldScout-export 9^ds78eud8epb7^16
 @a^270310^308:1,309:1
 @a^270667^248:1,268:1,269:2
 @t^92^5:561
+@t^2650^1:118
+@t^2651^2:4
+@t^2652^2:35
 @t^2729^20:1199
 @t^2735^8:398
 @t^2736^2:453
