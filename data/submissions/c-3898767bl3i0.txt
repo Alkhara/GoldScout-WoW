@@ -1,4 +1,4 @@
-GoldScout-export 9^3898767bl3i0^97
+GoldScout-export 9^3898767bl3i0^99
 6^10^0^1^2^1429^0.5088^0.3711^10^Alimaña kóbold^159:2:2,755:2:2,1370:1:1,1380:1:1,2589:3:3,3365:1:1,4536:1:1,247834:1:1,247839:3:3^
 30^2^0^6^6^1429^0.3937^0.6633^2^Araña del bosque^5465:2:4^
 36^1^0^11^12^1436^0.5824^0.3370^1^Gólem de la cosecha^732:1:1,816:1:1,1274:1:1,255007:1:1^
@@ -283,6 +283,8 @@ GoldScout-export 9^3898767bl3i0^97
 6378^5^0^51^52^1447^0.6023^0.1687^5^Asaltacielo Tronatesta^4590:1:1,5829:2:2,10450:2:2^
 6379^3^0^52^54^1447^0.6711^0.4459^3^Patriarca Tronatesta^10450:1:1,15420:2:3^
 6380^4^0^52^54^1447^0.7002^0.2767^4^Consorte Tronatesta^5117:1:1,10450:4:4,11417:1:1,15420:2:3^
+6518^5^0^52^54^1449^0.4682^0.1873^5^Rondador de alquitrán^3997:1:1,8948:1:1,11018:1:1,11834:1:1,12803:1:1,13446:1:1^
+6519^7^0^53^54^1449^0.4768^0.1995^7^Señor de alquitrán^8766:1:1,11116:1:1,11834:2:2,13821:1:1^
 6867^1^0^30^30^1434^0.3093^0.7142^1^Sabueso^^
 6910^3^0^0^0^0^0.0000^0.0000^0^^9387:1:1,9388:1:1,252843:1:1^
 7011^24^0^0^0^0^0.0000^0.0000^0^^3928:1:1,4306:3:4,4338:7:11,4601:2:2,6149:1:1^
@@ -751,6 +753,7 @@ GoldScout-export 9^3898767bl3i0^97
 @i^3975^Hombreras de cuero liso
 @i^3986^Pavés protector
 @i^3989^Tarja de bloqueo
+@i^3997^Pantalones de escamas laminadas
 @i^4002^Brazales de anillas superpuestas
 @i^4005^Pantalones de anillas superpuestas
 @i^4016^Mezcla de Zanzil
@@ -939,6 +942,7 @@ GoldScout-export 9^3898767bl3i0^97
 @i^8747^Gorro de cuero endurecido
 @i^8748^Almófar de malla doble
 @i^8750^Casquete de cuero grueso
+@i^8766^Rocío de gloria matinal
 @i^8836^Lágrimas de Arthas
 @i^8948^Boletus edulis seco
 @i^8952^Codorniz asada
@@ -998,6 +1002,8 @@ GoldScout-export 9^3898767bl3i0^97
 @i^10660^Primera tablilla Mosh'aru
 @i^10661^Segunda tablilla Mosh'aru
 @i^10940^Polvo extraño
+@i^11018^Tierra de Un'Goro
+@i^11116^Un diario destrozado
 @i^11118^Piedra arcádica del bandido
 @i^11225^Fórmula: encantar brazales: aguante superior
 @i^11310^Manto de vidente de llamas
@@ -1014,6 +1020,7 @@ GoldScout-export 9^3898767bl3i0^97
 @i^11417^Ala emplumada
 @i^11503^Ámbar de sangre
 @i^11515^Fragmento de alma corrupto
+@i^11834^Alquitrán muy pegajoso
 @i^11973^Eslabón de hematites de espíritu
 @i^11975^Anillo de topacio del canalizador
 @i^12029^Dije de piedra verde de intelecto
@@ -1027,7 +1034,10 @@ GoldScout-export 9^3898767bl3i0^97
 @i^12208^Carne de lobo tierna
 @i^12471^Bastón de Caminadesiertos
 @i^12662^Runa demoníaca
+@i^12803^Esencia viva
 @i^13058^Punta de Khoo
+@i^13446^Poción de sanación sublime
+@i^13821^Gran maza enorme
 @i^14047^Paño rúnico
 @i^14439^Guardabrazos de embozo de veneno
 @i^14494^Patrón: pantalones de paño brillante
@@ -1465,6 +1475,7 @@ GoldScout-export 9^3898767bl3i0^97
 @q^3975^0:4:0
 @q^3986^0:4:0
 @q^3989^0:4:0
+@q^3997^0:4:0
 @q^4002^0:4:0
 @q^4005^0:4:0
 @q^4016^1:12:0
@@ -1653,6 +1664,7 @@ GoldScout-export 9^3898767bl3i0^97
 @q^8747^0:4:0
 @q^8748^0:4:0
 @q^8750^0:4:0
+@q^8766^1:0:0
 @q^8836^1:7:1
 @q^8948^1:0:0
 @q^8952^1:0:0
@@ -1712,6 +1724,8 @@ GoldScout-export 9^3898767bl3i0^97
 @q^10660^1:12:0
 @q^10661^1:12:0
 @q^10940^1:7:1
+@q^11018^1:12:0
+@q^11116^2:15:0
 @q^11118^3:4:0
 @q^11225^2:9:0
 @q^11310^3:4:0
@@ -1728,6 +1742,7 @@ GoldScout-export 9^3898767bl3i0^97
 @q^11417^0:15:0
 @q^11503^1:12:0
 @q^11515^1:12:0
+@q^11834^1:12:0
 @q^11973^2:4:0
 @q^11975^2:4:0
 @q^12029^2:4:0
@@ -1741,7 +1756,10 @@ GoldScout-export 9^3898767bl3i0^97
 @q^12208^1:7:1
 @q^12471^3:4:0
 @q^12662^2:7:1
+@q^12803^2:7:1
 @q^13058^3:2:0
+@q^13446^1:0:0
+@q^13821^0:2:0
 @q^14047^1:7:1
 @q^14439^2:4:0
 @q^14494^2:9:0
@@ -1942,6 +1960,7 @@ GoldScout-export 9^3898767bl3i0^97
 @m^1446^Tanaris
 @m^1447^Azshara
 @m^1448^Frondavil
+@m^1449^Cráter de Un'Goro
 @m^1453^Ciudad de Ventormenta
 @m^2548^Claros del Río
 @m^2652^Shen'dralas
@@ -3512,6 +3531,8 @@ GoldScout-export 9^3898767bl3i0^97
 @a^6378^52:1,71:3,92:1
 @a^6379^96:1,134:1,308:1
 @a^6380^93:1,113:1,134:2
+@a^6518^49:1,68:1,69:1,88:1,89:1
+@a^6519^68:1,69:3,89:1,90:2
 @a^6867^286:1
 @a^7100^70:1,71:2,91:4
 @a^7101^70:1,71:6,91:1
@@ -3626,6 +3647,8 @@ GoldScout-export 9^3898767bl3i0^97
 @t^6378^5:94
 @t^6379^3:128
 @t^6380^3:159
+@t^6518^3:90
+@t^6519^7:264
 @t^7100^6:207
 @t^7101^8:298
 @t^7106^1:24

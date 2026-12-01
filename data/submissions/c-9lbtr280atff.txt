@@ -1,4 +1,5 @@
-GoldScout-export 9^9lbtr280atff^4
+GoldScout-export 9^9lbtr280atff^5
+2349^1^0^24^24^1421^0.7067^0.5763^1^Giant Moss Creeper^4428:1:1^
 4420^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2^
 4421^1^0^0^0^0^0.0000^0.0000^0^^6692:1:1,253980:1:1^
 4422^1^0^0^0^0^0.0000^0.0000^0^^3172:1:1,3403:1:1,6690:1:1^
@@ -119,6 +120,19 @@ GoldScout-export 9^9lbtr280atff^4
 11744^2^0^56^57^1451^0.2988^0.1785^2^Dust Stormer^7081:2:2^
 11746^36^0^56^58^1451^0.2374^0.1201^36^Desert Rumbler^4784:33:33,7067:10:10,7075:4:4,7910:1:1,7912:10:15,8150:11:11,262890:1:1^
 11747^2^0^58^59^1451^0.3469^0.7719^2^Desert Rager^4784:2:2^
+246008^1^0^0^0^1416^0.0000^0.0000^0^^273040:1:1^
+246017^1^0^0^0^1416^0.0000^0.0000^0^^273047:1:1^
+246020^1^0^0^0^1416^0.0000^0.0000^0^^273049:1:1^
+246664^4^0^0^0^1416^0.0000^0.0000^0^^1804:1:1,4722:1:1,7419:1:1,276160:3:3^
+246888^2^0^0^0^1416^0.0000^0.0000^0^^6439:1:1,276158:1:1,276160:1:1^
+247001^2^0^0^0^1416^0.0000^0.0000^0^^6438:1:1,276160:2:2^
+247003^2^0^0^0^1416^0.0000^0.0000^0^^1786:1:1,276160:2:2^
+255065^1^0^0^0^1416^0.0000^0.0000^0^^1831:1:1^
+255066^1^0^0^0^1416^0.0000^0.0000^0^^4606:1:1^
+255069^4^0^0^0^1416^0.0000^0.0000^0^^^
+255070^1^0^0^0^1416^0.0000^0.0000^0^^^
+255071^1^0^0^0^1416^0.0000^0.0000^0^^15241:1:1^
+269134^3^0^0^0^1416^0.0000^0.0000^0^^^
 @i^865^Leaden Mace of Intellect
 @i^929^Healing Potion
 @i^1205^Melon Juice
@@ -127,7 +141,9 @@ GoldScout-export 9^9lbtr280atff^4
 @i^1756^Reinforced Chain Bracers
 @i^1760^Reinforced Chain Shoulderpads
 @i^1785^Cross-stitched Shoulderpads
+@i^1786^Cross-stitched Vest
 @i^1797^Rawhide Bracers
+@i^1804^Tough Leather Boots
 @i^1805^Tough Leather Bracers
 @i^1807^Tough Leather Gloves
 @i^1810^Tough Leather Armor
@@ -159,16 +175,21 @@ GoldScout-export 9^9lbtr280atff^4
 @i^4306^Silk Cloth
 @i^4363^Copper Modulator
 @i^4425^Scroll of Agility III
+@i^4428^Spider Palp
 @i^4538^Snapvine Watermelon
 @i^4542^Moist Cornbread
 @i^4554^Shiny Polished Stone
 @i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
+@i^4606^Spongy Morel
+@i^4722^Insignia Cloak
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^5108^Dark Iron Leather
 @i^5637^Large Fang
 @i^5759^Thorium Lockbox
+@i^6438^Dull Elemental Bracer
+@i^6439^Broken Binding Bracer
 @i^6530^Nightcrawlers
 @i^6597^Battleforge Shoulderguards of Fire Protection
 @i^6679^Armor Piercer
@@ -182,6 +203,7 @@ GoldScout-export 9^9lbtr280atff^4
 @i^7078^Essence of Fire
 @i^7081^Breath of Wind
 @i^7410^Infiltrator Bracers of Stamina
+@i^7419^Phalanx Cloak of Agility
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7912^Solid Stone
@@ -245,6 +267,7 @@ GoldScout-export 9^9lbtr280atff^4
 @i^13824^Recurve Long Bow
 @i^14047^Runecloth
 @i^14372^Sanguine Armor
+@i^15241^Battle Knife of the Hierophant
 @i^15249^Polished Zweihander of the Beast
 @i^15259^Hefty Battlehammer of the Falcon
 @i^15264^Backbreaker of the Eagle
@@ -270,10 +293,15 @@ GoldScout-export 9^9lbtr280atff^4
 @i^252819^Pattern: Wisdom's Leather Helm
 @i^253980^Pattern: Filigreed Flame Circlet
 @i^262890^Sealed Artisan's Writ
+@i^273040^Spine of the Devourer
+@i^273047^Unstable Crystalline Shoulderpads
+@i^273049^Archmagister's Faceted Pendant
 @i^274043^Irradiated Shield
 @i^274149^Thornweaver Drape
 @i^274158^Death Prophet Spine
 @i^274964^Mote of Unstable Magic
+@i^276158^Crystallized Shard
+@i^276160^Mana Fragment
 @i^276397^Hand of the Zealous
 @i^276404^Masterwork Crimson Hammer
 @q^865^2:2:0
@@ -284,7 +312,9 @@ GoldScout-export 9^9lbtr280atff^4
 @q^1756^0:4:0
 @q^1760^0:4:0
 @q^1785^0:4:0
+@q^1786^0:4:0
 @q^1797^0:4:0
+@q^1804^0:4:0
 @q^1805^0:4:0
 @q^1807^0:4:0
 @q^1810^0:4:0
@@ -316,16 +346,21 @@ GoldScout-export 9^9lbtr280atff^4
 @q^4306^1:7:1
 @q^4363^1:7:1
 @q^4425^1:0:0
+@q^4428^0:15:0
 @q^4538^1:0:0
 @q^4542^1:0:0
 @q^4554^0:15:0
 @q^4584^0:15:0
 @q^4585^0:15:0
+@q^4606^1:0:0
+@q^4722^2:4:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^5108^1:4:0
 @q^5637^1:7:1
 @q^5759^2:15:0
+@q^6438^0:15:0
+@q^6439^0:15:0
 @q^6530^1:0:0
 @q^6597^2:4:0
 @q^6679^2:2:0
@@ -339,6 +374,7 @@ GoldScout-export 9^9lbtr280atff^4
 @q^7078^2:7:1
 @q^7081^1:7:1
 @q^7410^2:4:0
+@q^7419^2:4:0
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
@@ -402,6 +438,7 @@ GoldScout-export 9^9lbtr280atff^4
 @q^13824^0:2:0
 @q^14047^1:7:1
 @q^14372^2:4:0
+@q^15241^2:2:0
 @q^15249^2:2:0
 @q^15259^2:2:0
 @q^15264^2:2:0
@@ -427,13 +464,20 @@ GoldScout-export 9^9lbtr280atff^4
 @q^252819^3:9:0
 @q^253980^3:9:0
 @q^262890^3:0:0
+@q^273040^3:2:0
+@q^273047^3:4:0
+@q^273049^3:4:0
 @q^274043^3:4:0
 @q^274149^3:4:0
 @q^274158^3:2:0
 @q^274964^1:15:0
+@q^276158^0:15:0
+@q^276160^0:15:0
 @q^276397^3:2:0
 @q^276404^3:2:0
 @m^1413^The Barrens
+@m^1416^Alterac Mountains
+@m^1421^Silverpine Forest
 @m^1447^Azshara
 @m^1448^Felwood
 @m^1451^Silithus
@@ -1121,6 +1165,7 @@ GoldScout-export 9^9lbtr280atff^4
 @c^279985^
 @c^279987^
 @c^286152^
+@a^2349^234:1
 @a^6132^368:1
 @a^6200^70:1,91:13
 @a^6201^91:7

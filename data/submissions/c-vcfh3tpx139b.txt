@@ -1,4 +1,4 @@
-GoldScout-export 9^vcfh3tpx139b^36
+GoldScout-export 9^vcfh3tpx139b^37
 205^12^0^28^29^1431^0.6107^0.4195^12^Nightbane Dark Runner^1825:1:1,1830:1:1,5635:2:2^
 206^9^0^29^30^1431^0.7162^0.6841^9^Nightbane Vile Fang^865:1:1,3770:1:1,5637:1:1,7416:1:1^
 212^8^0^29^30^1431^0.3305^0.7382^8^Splinter Fist Warrior^2592:2:3,3770:1:1,4306:1:2^
@@ -162,6 +162,11 @@ GoldScout-export 9^vcfh3tpx139b^36
 5643^1^0^36^36^1443^0.5312^0.2855^1^Tyranis Malem^6767:1:1^
 6412^2^0^24^25^1437^0.5120^0.5007^2^Skeleton^^
 214519^1^0^23^23^1433^0.7172^0.8439^1^Incinerator Gar'im^271872:1:1^
+258522^1^0^38^38^2548^0.5376^0.8620^1^Sootfur^1988:1:1,4582:1:1,265738:1:1^
+258573^9^0^36^37^2548^0.4974^0.7719^9^Mudfin Oracle^3786:1:1,3799:1:1,3928:1:1,17058:2:2,267266:4:4^
+258574^8^0^37^38^2548^0.4941^0.7624^8^Mudfin Warrior^3782:1:1,3928:1:1,5524:2:2,17058:1:1,267266:4:4^
+258588^3^0^38^40^2548^0.4807^0.7324^3^Jumbo Crawfish^5524:2:2,266157:2:2^
+259267^7^0^36^37^2548^0.5375^0.8386^7^Plains Coyote^4582:4:4,4583:1:1,7448:1:1,12203:2:2^
 260157^7^0^9^10^1426^0.7270^0.5433^7^Elder Snow Leopard^4813:1:1,4814:3:3,267414:6:6^
 270094^1^0^30^30^1441^0.6047^0.5766^1^Stormheart^5128:1:1^
 271334^1^0^25^26^1437^0.6711^0.5343^1^Maddened Rotclaw^3730:1:1,11407:1:1^
@@ -225,6 +230,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @i^1825^Bulky Bludgeon
 @i^1830^Long Bastard Sword
 @i^1831^Oaken War Staff
+@i^1988^Chief Brigadier Gauntlets
 @i^2066^Skull Hatchet
 @i^2138^Sharpened Letter Opener
 @i^2251^Gooey Spider Leg
@@ -290,10 +296,13 @@ GoldScout-export 9^vcfh3tpx139b^36
 @i^3771^Wild Hog Shank
 @i^3778^Taut Compound Bow
 @i^3779^Hefty War Axe
+@i^3782^Large War Club
 @i^3783^Light Scimitar
 @i^3784^Metal Stave
+@i^3786^Shiny Dirk
 @i^3787^Stone Club
 @i^3797^Interlaced Pants
+@i^3799^Interlaced Vest
 @i^3800^Hardened Leather Belt
 @i^3802^Hardened Leather Bracers
 @i^3811^Double-Stitched Cloak
@@ -302,6 +311,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @i^3818^Fadeleaf
 @i^3820^Stranglekelp
 @i^3918^Singing Crystal Shard
+@i^3928^Superior Healing Potion
 @i^3931^Poisoned Spider Fang
 @i^4050^Emblazoned Leggings
 @i^4053^Large River Crocolisk Skin
@@ -316,6 +326,8 @@ GoldScout-export 9^vcfh3tpx139b^36
 @i^4556^Speckled Shell Fragment
 @i^4561^Scalping Tomahawk of Defense
 @i^4577^Compact Shotgun
+@i^4582^Soft Bushy Tail
+@i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
 @i^4587^Tribal Raptor Feathers
@@ -372,6 +384,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @i^7109^Pioneer Buckler
 @i^7413^Infiltrator Cap of the Bandit
 @i^7416^Phalanx Bracers of the Falcon
+@i^7448^Sentinel Girdle of Stamina
 @i^7973^Big-mouth Clam
 @i^8146^Wicked Claw
 @i^8177^Practice Sword
@@ -396,6 +409,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
 @i^12202^Tiger Meat
+@i^12203^Red Wolf Meat
 @i^12205^White Spider Meat
 @i^13422^Stonescale Eel
 @i^13754^Raw Glossy Mightfish
@@ -444,6 +458,9 @@ GoldScout-export 9^vcfh3tpx139b^36
 @i^254432^Carved Centaur Totem
 @i^255724^Manual: Clever Poultice
 @i^262889^Sealed Expert's Writ
+@i^265738^Sootfur's Pelt
+@i^266157^Jumbo Crawfish Shell
+@i^267266^Mudfin Murloc Head
 @i^267414^Pristine Leopard Pelt
 @i^267415^Stolen Blasting Powder
 @i^268548^Empty Powder Keg
@@ -514,6 +531,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @q^1825^0:2:0
 @q^1830^0:2:0
 @q^1831^0:2:0
+@q^1988^2:4:0
 @q^2066^1:2:0
 @q^2138^0:2:0
 @q^2251^1:7:1
@@ -579,10 +597,13 @@ GoldScout-export 9^vcfh3tpx139b^36
 @q^3771^1:0:0
 @q^3778^0:2:0
 @q^3779^0:2:0
+@q^3782^0:2:0
 @q^3783^0:2:0
 @q^3784^0:2:0
+@q^3786^0:2:0
 @q^3787^0:2:0
 @q^3797^0:4:0
+@q^3799^0:4:0
 @q^3800^0:4:0
 @q^3802^0:4:0
 @q^3811^0:4:0
@@ -591,6 +612,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @q^3818^1:7:1
 @q^3820^1:7:1
 @q^3918^1:12:0
+@q^3928^1:0:0
 @q^3931^0:15:0
 @q^4050^2:4:0
 @q^4053^1:12:0
@@ -605,6 +627,8 @@ GoldScout-export 9^vcfh3tpx139b^36
 @q^4556^0:15:0
 @q^4561^2:2:0
 @q^4577^2:2:0
+@q^4582^1:12:0
+@q^4583^0:15:0
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4587^0:15:0
@@ -661,6 +685,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @q^7109^1:4:0
 @q^7413^2:4:0
 @q^7416^2:4:0
+@q^7448^2:4:0
 @q^7973^1:7:0
 @q^8146^1:7:1
 @q^8177^1:2:0
@@ -685,6 +710,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @q^12037^1:7:1
 @q^12184^1:7:1
 @q^12202^1:7:1
+@q^12203^1:7:1
 @q^12205^1:7:1
 @q^13422^1:7:1
 @q^13754^1:7:1
@@ -733,6 +759,9 @@ GoldScout-export 9^vcfh3tpx139b^36
 @q^254432^2:15:0
 @q^255724^2:9:0
 @q^262889^3:0:0
+@q^265738^1:12:0
+@q^266157^1:12:0
+@q^267266^1:12:0
 @q^267414^1:12:0
 @q^267415^1:12:0
 @q^268548^1:12:0
@@ -758,6 +787,7 @@ GoldScout-export 9^vcfh3tpx139b^36
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1453^Stormwind City
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -2145,6 +2175,11 @@ GoldScout-export 9^vcfh3tpx139b^36
 @a^5643^110:1
 @a^6412^190:1,209:1
 @a^214519^334:1
+@a^258522^350:1
+@a^258573^309:5,310:4
+@a^258574^289:1,309:4,310:3
+@a^258588^268:1,290:1,310:1
+@a^259267^330:5,331:1,350:1
 @a^260157^214:4,234:3
 @a^270094^232:1
 @a^271334^213:1
@@ -2192,6 +2227,11 @@ GoldScout-export 9^vcfh3tpx139b^36
 @t^4969^1:3
 @t^5600^2:45
 @t^5643^1:59
+@t^258522^1:39
+@t^258573^9:637
+@t^258574^8:344
+@t^258588^2:49
+@t^259267^7:742
 @t^270094^1:43
 @f^1417^0^12^202^3820:2:4,6358:3:3,6362:1:1,21150:5:5,21151:1:2^325:1,326:3,345:8
 @f^1434^0^311^171^3820:1:1,4603:50:50,6308:2:2,6357:4:4,6358:52:52,6359:42:42,6362:123:123,7973:1:1,8365:11:11,13422:2:4,13754:5:5,13755:2:2,16969:1:1,21150:1:1,21151:3:3,21153:5:5,21228:7:7^47:10,85:6,126:14,264:12,265:3,285:168,305:41,307:55,327:2

@@ -1,4 +1,4 @@
-GoldScout-export 9^7hfo5bg2fzh1^7
+GoldScout-export 9^7hfo5bg2fzh1^8
 2244^14^0^21^22^1424^0.6858^0.4692^14^Syndicate Shadow Mage^2589:2:3,2592:2:3,3193:1:1^
 2260^11^0^21^22^1424^0.7028^0.4620^11^Syndicate Rogue^929:1:1,2589:2:4,2592:3:3,211784:1:1,211855:1:1^
 2261^21^0^20^21^1424^0.7404^0.4491^21^Syndicate Watchman^422:2:2,1788:1:1,2589:1:2,2592:6:10,4306:1:1,211784:1:1^
@@ -9,6 +9,8 @@ GoldScout-export 9^7hfo5bg2fzh1^7
 2427^1^0^24^24^1424^0.7510^0.4244^1^Jailor Eston^1818:1:1,2592:1:2^
 2450^1^0^29^29^1424^0.2986^0.5533^1^Miner Hackett^^
 2503^8^0^27^28^1424^0.2997^0.5487^8^Hillsbrad Foreman^2592:2:4,4306:1:1^
+3111^3^2^6^7^1411^0.4715^0.4879^3^Razormane Quilboar^2589:1:1^
+3112^6^0^7^8^1411^0.4730^0.4896^6^Razormane Scout^1423:1:1,1430:1:1,3013:1:1,3373:1:1^
 3238^2^0^22^23^1413^0.4640^0.7939^2^Stormhide^5128:1:1,5133:1:1^
 3239^1^0^20^21^1413^0.4896^0.5857^1^Thunderhead^5470:1:1^
 3240^2^0^18^19^1413^0.5239^0.5684^2^Stormsnout^5128:1:1,211853:1:1^
@@ -112,6 +114,8 @@ GoldScout-export 9^7hfo5bg2fzh1^7
 @i^1179^Ice Cold Milk
 @i^1205^Melon Juice
 @i^1206^Moss Agate
+@i^1423^Worn Leather Pants
+@i^1430^Patchwork Gloves
 @i^1464^Buzzard Talon
 @i^1468^Murloc Fin
 @i^1486^Tree Bark Jacket
@@ -146,9 +150,11 @@ GoldScout-export 9^7hfo5bg2fzh1^7
 @i^2940^Bloody Bear Paw
 @i^3010^Fine Sand
 @i^3012^Scroll of Agility
+@i^3013^Scroll of Protection
 @i^3078^Naga Heartpiercer
 @i^3182^Spider's Silk
 @i^3193^Oak Mallet of Shadow Protection
+@i^3373^Patchwork Bracers
 @i^3404^Buzzard Wing
 @i^3712^Turtle Meat
 @i^3730^Big Bear Meat
@@ -266,6 +272,8 @@ GoldScout-export 9^7hfo5bg2fzh1^7
 @q^1179^1:0:0
 @q^1205^1:0:0
 @q^1206^2:7:1
+@q^1423^0:4:0
+@q^1430^0:4:0
 @q^1464^0:15:0
 @q^1468^1:7:1
 @q^1486^3:4:0
@@ -300,9 +308,11 @@ GoldScout-export 9^7hfo5bg2fzh1^7
 @q^2940^0:15:0
 @q^3010^0:15:0
 @q^3012^1:0:0
+@q^3013^1:0:0
 @q^3078^3:2:0
 @q^3182^1:7:1
 @q^3193^2:2:0
+@q^3373^0:4:0
 @q^3404^1:7:1
 @q^3712^1:7:1
 @q^3730^1:7:1
@@ -412,6 +422,7 @@ GoldScout-export 9^7hfo5bg2fzh1^7
 @q^277277^1:12:0
 @q^278186^1:12:0
 @q^285346^3:2:0
+@m^1411^Durotar
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1424^Hillsbrad Foothills
@@ -1540,6 +1551,8 @@ GoldScout-export 9^7hfo5bg2fzh1^7
 @a^2427^175:1
 @a^2450^225:1
 @a^2503^205:2,206:4,225:2
+@a^3111^189:3
+@a^3112^189:6
 @a^3238^309:2
 @a^3239^229:1
 @a^3240^230:2
@@ -1616,6 +1629,8 @@ GoldScout-export 9^7hfo5bg2fzh1^7
 @t^2261^17:355
 @t^2349^2:1
 @t^2356^3:239
+@t^3111^2:45
+@t^3112^6:95
 @t^5420^1:60
 @t^5426^1:371
 @t^5428^6:502

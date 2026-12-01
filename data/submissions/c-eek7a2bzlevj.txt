@@ -1,4 +1,4 @@
-GoldScout-export 9^eek7a2bzlevj^38
+GoldScout-export 9^eek7a2bzlevj^39
 1756^2^0^60^60^1453^0.7852^0.4034^2^Onyxia's Elite Guard^^
 1783^15^0^50^51^1422^0.4797^0.7817^15^Skeletal Flayer^8948:1:1,12840:5:5,14047:5:9,14619:3:3^
 1787^7^0^54^55^1422^0.4462^0.6867^7^Skeletal Executioner^12840:3:3,14047:1:1,14619:3:3^
@@ -26,6 +26,9 @@ GoldScout-export 9^eek7a2bzlevj^38
 2042^6^0^5^6^1438^0.4960^0.5237^6^Nightsaber^4814:3:3,280087:4:4^
 2152^5^0^6^7^1438^0.4615^0.5350^5^Gnarlpine Ambusher^1415:1:1,2589:3:5,8177:1:1^
 2162^1^0^8^8^1438^0.4629^0.5186^1^Agal^^
+2163^1^0^11^12^1439^0.3905^0.4882^1^Thistle Bear^2940:1:1^
+2167^10^0^12^13^1439^0.3922^0.5263^10^Blackwood Pathfinder^1513:1:1,2589:6:13^
+2324^13^0^13^14^1439^0.3924^0.5256^13^Blackwood Windtalker^1179:1:1,1501:1:1,2075:1:1,2455:1:1,2589:8:13,4537:1:1,4567:1:1^
 3560^2^0^56^57^2482^0.3427^0.7108^2^Healing Ward^^
 5840^1^0^47^47^1427^0.3827^0.5075^1^Dark Iron Steamsmith^4601:1:1^
 5843^16^0^45^47^1427^0.3760^0.4358^16^Slave Worker^1645:1:1,4306:3:6,4338:2:3,8115:1:1,10551:7:7^
@@ -268,6 +271,7 @@ GoldScout-export 9^eek7a2bzlevj^38
 @i^159^Refreshing Spring Water
 @i^774^Malachite
 @i^1074^Hard Spider Leg Tip
+@i^1179^Ice Cold Milk
 @i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
 @i^1374^Frayed Shoes
@@ -284,12 +288,16 @@ GoldScout-export 9^eek7a2bzlevj^38
 @i^1429^Patchwork Cloak
 @i^1433^Patchwork Armor
 @i^1476^Snapped Spider Limb
+@i^1501^Calico Tunic
+@i^1513^Old Greatsword
 @i^1645^Moonberry Juice
+@i^2075^Priest's Mace of the Owl
 @i^2138^Sharpened Letter Opener
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
 @i^2212^Cracked Buckler
 @i^2213^Worn Large Shield
+@i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2635^Loose Chain Belt
 @i^2642^Loose Chain Boots
@@ -297,6 +305,7 @@ GoldScout-export 9^eek7a2bzlevj^38
 @i^2656^Flimsy Chain Vest
 @i^2773^Cracked Shortbow
 @i^2774^Rust-covered Blunderbuss
+@i^2940^Bloody Bear Paw
 @i^3190^Beatstick
 @i^3297^Fel Moss
 @i^3363^Frayed Belt
@@ -325,8 +334,10 @@ GoldScout-export 9^eek7a2bzlevj^38
 @i^4460^Ripped Wing Webbing
 @i^4500^Traveler's Backpack
 @i^4536^Shiny Red Apple
+@i^4537^Tel'Abim Banana
 @i^4552^Smooth Stone Chip
 @i^4557^Fiery Gland
+@i^4567^Merc Sword of Healing
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
@@ -618,6 +629,7 @@ GoldScout-export 9^eek7a2bzlevj^38
 @q^159^1:0:0
 @q^774^2:7:1
 @q^1074^0:15:0
+@q^1179^1:0:0
 @q^1364^0:4:0
 @q^1366^0:4:0
 @q^1374^0:4:0
@@ -634,12 +646,16 @@ GoldScout-export 9^eek7a2bzlevj^38
 @q^1429^0:4:0
 @q^1433^0:4:0
 @q^1476^0:15:0
+@q^1501^0:4:0
+@q^1513^0:2:0
 @q^1645^1:0:0
+@q^2075^2:2:0
 @q^2138^0:2:0
 @q^2210^0:4:0
 @q^2211^0:4:0
 @q^2212^0:4:0
 @q^2213^0:4:0
+@q^2455^1:0:0
 @q^2589^1:7:1
 @q^2635^0:4:0
 @q^2642^0:4:0
@@ -647,6 +663,7 @@ GoldScout-export 9^eek7a2bzlevj^38
 @q^2656^0:4:0
 @q^2773^0:2:0
 @q^2774^0:2:0
+@q^2940^0:15:0
 @q^3190^1:2:0
 @q^3297^1:12:0
 @q^3363^0:4:0
@@ -675,8 +692,10 @@ GoldScout-export 9^eek7a2bzlevj^38
 @q^4460^0:15:0
 @q^4500^2:1:0
 @q^4536^1:0:0
+@q^4537^1:0:0
 @q^4552^0:15:0
 @q^4557^0:15:0
+@q^4567^2:2:0
 @q^4583^0:15:0
 @q^4584^0:15:0
 @q^4585^0:15:0
@@ -967,6 +986,7 @@ GoldScout-export 9^eek7a2bzlevj^38
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
 @m^1438^Teldrassil
+@m^1439^Darkshore
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
 @m^1452^Winterspring
@@ -2373,6 +2393,9 @@ GoldScout-export 9^eek7a2bzlevj^38
 @a^2042^209:5,230:1
 @a^2152^209:5
 @a^2162^209:1
+@a^2163^187:1
+@a^2167^207:10
+@a^2324^207:13
 @a^3560^267:1,286:1
 @a^5840^207:1
 @a^5843^147:3,167:8,168:2,187:1,207:2
@@ -2473,6 +2496,8 @@ GoldScout-export 9^eek7a2bzlevj^38
 @t^1989^5:263
 @t^2031^8:321
 @t^2032^7:86
+@t^2167^10:220
+@t^2324^13:302
 @t^3560^2:92
 @t^7132^2:451
 @t^7157^2:60
