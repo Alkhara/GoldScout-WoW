@@ -1,4 +1,4 @@
-GoldScout-export 9^2kg1v25x82h1^9
+GoldScout-export 9^2kg1v25x82h1^10
 92^5^0^39^40^1418^0.2921^0.6087^5^Rock Elemental^4552:2:2,4553:1:1,4627:3:3,4784:2:2,7067:1:1,7912:1:1,8150:2:2^
 2735^24^0^37^39^1418^0.1929^0.4383^24^Lesser Rock Elemental^3864:1:1,4552:4:4,4553:7:7,4626:10:10,4784:15:15,7067:4:4,7440:1:1,7912:4:5,8150:7:7^
 2736^10^0^42^44^1418^0.0432^0.8013^10^Greater Rock Elemental^4552:4:4,4628:5:5,4784:5:5,7912:1:2^
@@ -14,8 +14,14 @@ GoldScout-export 9^2kg1v25x82h1^9
 6008^1^0^54^54^1419^0.4293^0.4191^1^Shadowsworn Warlock^^
 6009^1^0^55^55^1419^0.4288^0.4164^1^Shadowsworn Dreadweaver^14047:1:2^
 6011^1^0^54^54^1419^0.5705^0.4844^1^Felguard Sentry^^
+6135^2^0^54^54^1447^0.7642^0.4517^2^Arkkoran Clacker^^
+6136^2^0^53^54^1447^0.7583^0.3718^2^Arkkoran Muckdweller^7973:1:1,13825:1:1^
+6137^1^0^55^55^1447^0.7672^0.3634^1^Arkkoran Pincer^^
+6138^2^0^54^55^1447^0.7744^0.4187^2^Arkkoran Oracle^^
+6140^1^0^55^55^1447^0.5849^0.4371^1^Hetaera^10598:1:1,10599:1:1,10600:1:1^
 6194^1^0^48^48^1447^0.4149^0.5233^1^Spitelash Serpent Guard^^
 6195^1^0^52^52^1447^0.3875^0.5422^1^Spitelash Siren^8959:1:2^
+6377^1^0^49^49^1447^0.3296^0.8053^1^Thunderhead Stagwing^10450:1:1^
 7113^2^0^50^51^1448^0.3540^0.5847^2^Jaedenar Guardian^4338:1:1^
 7432^1^0^59^60^1452^0.5462^0.1252^1^Frostsaber Stalker^1688:1:1^
 7443^1^0^56^56^1452^0.6081^0.3300^1^Shardtooth Mauler^11408:1:1^
@@ -87,6 +93,7 @@ GoldScout-export 9^2kg1v25x82h1^9
 @i^7909^Aquamarine
 @i^7912^Solid Stone
 @i^7972^Ichor of Undeath
+@i^7973^Big-mouth Clam
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
 @i^8168^Jet Black Feather
@@ -101,7 +108,11 @@ GoldScout-export 9^2kg1v25x82h1^9
 @i^10307^Scroll of Stamina IV
 @i^10308^Scroll of Intellect IV
 @i^10310^Scroll of Strength IV
+@i^10450^Undamaged Hippogryph Feather
 @i^10593^Imperfect Draenethyst Fragment
+@i^10598^Hetaera's Bloodied Head
+@i^10599^Hetaera's Beaten Head
+@i^10600^Hetaera's Bruised Head
 @i^11408^Bear Jaw
 @i^11409^Bear Flank
 @i^11418^Hollow Wing Bone
@@ -118,6 +129,7 @@ GoldScout-export 9^2kg1v25x82h1^9
 @i^13818^Jagged Axe
 @i^13820^Clout Mace
 @i^13823^Stout War Staff
+@i^13825^Primed Musket
 @i^14047^Runecloth
 @i^15420^Ironfeather
 @i^18590^Raging Beast's Blood
@@ -175,6 +187,7 @@ GoldScout-export 9^2kg1v25x82h1^9
 @q^7909^2:7:1
 @q^7912^1:7:1
 @q^7972^1:7:1
+@q^7973^1:7:0
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8168^1:7:1
@@ -189,7 +202,11 @@ GoldScout-export 9^2kg1v25x82h1^9
 @q^10307^1:0:0
 @q^10308^1:0:0
 @q^10310^1:0:0
+@q^10450^1:12:0
 @q^10593^2:12:0
+@q^10598^1:12:0
+@q^10599^1:12:0
+@q^10600^1:12:0
 @q^11408^0:15:0
 @q^11409^0:15:0
 @q^11418^0:15:0
@@ -206,6 +223,7 @@ GoldScout-export 9^2kg1v25x82h1^9
 @q^13818^0:2:0
 @q^13820^0:2:0
 @q^13823^0:2:0
+@q^13825^0:2:0
 @q^14047^1:7:1
 @q^15420^1:7:1
 @q^18590^1:12:0
@@ -618,8 +636,14 @@ GoldScout-export 9^2kg1v25x82h1^9
 @a^6008^168:1
 @a^6009^168:1
 @a^6011^191:1
+@a^6135^195:2
+@a^6136^154:1,155:1
+@a^6137^155:1
+@a^6138^175:2
+@a^6140^171:1
 @a^6194^208:1
 @a^6195^207:1
+@a^6377^326:1
 @a^7113^227:2
 @a^7432^50:1
 @a^7443^132:1
@@ -675,6 +699,10 @@ GoldScout-export 9^2kg1v25x82h1^9
 @t^6008^1:2
 @t^6009^1:279
 @t^6011^1:67
+@t^6135^2:165
+@t^6136^1:31
+@t^6137^1:44
+@t^6138^2:114
 @t^6194^1:103
 @t^7113^2:279
 @t^7432^1:192
