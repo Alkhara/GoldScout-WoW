@@ -1,4 +1,4 @@
-GoldScout-export 6^l8gsrjwf2g76^37
+GoldScout-export 6^l8gsrjwf2g76^38
 117^1^0^11^12^1436^0.4178^0.2092^1^Riverpaw Gnoll^^
 154^14^0^16^17^1436^0.6140^0.5681^14^Greater Fleshripper^555:1:1,729:4:4,3399:1:1,4775:7:7,4776:1:1,5114:4:4,5115:1:1,6889:11:11,17056:1:1^
 157^99^0^14^15^1436^0.4264^0.5088^99^Goretusk^723:37:37,731:34:34,769:77:116,771:19:19,774:1:1,2073:1:1,2677:28:28,2970:1:1,2983:1:1,3171:5:5,3172:38:38,4571:1:1,4689:1:1,4690:1:1,4701:1:1,6336:1:1,15933:1:1,211780:1:1,211786:1:1,248704:1:1^
@@ -389,6 +389,9 @@ GoldScout-export 6^l8gsrjwf2g76^37
 5044^2^0^36^36^1445^0.4258^0.3805^2^Theramore Skirmisher^4338:1:1^
 5045^1^0^36^36^1445^0.4257^0.3826^1^Private Hallan^4306:1:2^
 5046^1^0^37^37^1445^0.4259^0.3845^1^Lieutenant Caldwell^4306:1:1,248690:1:1^
+5249^3^0^41^41^1444^0.7280^0.3849^3^Woodpaw Mongrel^9237:2:2^
+5251^14^0^41^42^1444^0.7264^0.3767^14^Woodpaw Trapper^1645:1:1,4338:3:5,7552:1:1,9237:3:3,9298:1:1,15370:1:1,248694:1:1^
+5253^16^0^41^42^1444^0.7278^0.3742^16^Woodpaw Brute^4338:5:7,4599:1:1,9237:5:5^
 5307^1^0^42^42^1444^0.5701^0.5289^1^Vale Screecher^6826:1:1^
 5308^2^0^44^46^1444^0.5745^0.5020^2^Rogue Vale Screecher^6444:1:1^
 5419^2^0^42^43^1446^0.4531^0.2528^2^Glasshide Basilisk^9437:2:2,11386:1:1^
@@ -1140,6 +1143,7 @@ GoldScout-export 6^l8gsrjwf2g76^37
 @i^7475^Regal Cuffs of the Eagle
 @i^7489^Captain's Gauntlets of the Eagle
 @i^7492^Captain's Cloak of the Channeler
+@i^7552^Falcon's Hook
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7912^Solid Stone
@@ -1159,8 +1163,10 @@ GoldScout-export 6^l8gsrjwf2g76^37
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
+@i^9237^Woodpaw Gnoll Mane
 @i^9259^Troll Tribal Necklace
 @i^9260^Volatile Rum
+@i^9298^Recipe: Elixir of Giants
 @i^9434^Elemental Raiment
 @i^9437^Untested Basilisk Sample
 @i^9439^Untested Hyena Sample
@@ -1233,6 +1239,7 @@ GoldScout-export 6^l8gsrjwf2g76^37
 @i^15300^Grizzly Gloves
 @i^15303^Grizzly Pants of Spirit
 @i^15322^Smoothbore Gun
+@i^15370^Wolf Rider's Boots of the Bandit
 @i^15491^Bloodspattered Gloves of Power
 @i^15496^Bloodspattered Shoulder Pads
 @i^15526^Sentry's Cape of Defense
@@ -1941,6 +1948,7 @@ GoldScout-export 6^l8gsrjwf2g76^37
 @q^7475^2:4:0
 @q^7489^2:4:0
 @q^7492^2:4:0
+@q^7552^2:4:0
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
@@ -1960,8 +1968,10 @@ GoldScout-export 6^l8gsrjwf2g76^37
 @q^8746^0:4:0
 @q^8747^0:4:0
 @q^8748^0:4:0
+@q^9237^1:12:0
 @q^9259^1:15:0
 @q^9260^1:0:0
+@q^9298^2:9:0
 @q^9434^3:4:0
 @q^9437^1:12:0
 @q^9439^1:12:0
@@ -2034,6 +2044,7 @@ GoldScout-export 6^l8gsrjwf2g76^37
 @q^15300^1:4:0
 @q^15303^2:4:0
 @q^15322^2:2:0
+@q^15370^2:4:0
 @q^15491^2:4:0
 @q^15496^1:4:0
 @q^15526^2:4:0
@@ -3266,6 +3277,9 @@ GoldScout-export 6^l8gsrjwf2g76^37
 @a^5044^148:2
 @a^5045^148:1
 @a^5046^148:1
+@a^5249^154:3
+@a^5251^154:14
+@a^5253^154:16
 @a^5307^211:1
 @a^5308^191:1,211:1
 @a^5419^89:1,109:1
