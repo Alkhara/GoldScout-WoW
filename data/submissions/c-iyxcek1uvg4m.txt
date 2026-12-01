@@ -1,5 +1,7 @@
-GoldScout-export 6^iyxcek1uvg4m^6
+GoldScout-export 9^iyxcek1uvg4m^7
 3^1^0^25^25^1431^0.2222^0.3265^1^Flesh Eater^884:1:1,6530:1:1^
+40^14^0^6^7^1429^0.4070^0.7978^14^Kobold Miner^772:2:2,773:6:6,2138:1:1,2774:1:1,4536:1:1,248001:3:3^
+113^24^0^5^6^1429^0.4136^0.8735^24^Stonetusk Boar^769:14:14,771:3:3,3171:9:9,286215:6:6^
 202^3^0^23^23^1431^0.7950^0.5967^3^Skeletal Horror^2592:1:1,281146:1:1^
 205^14^0^28^29^1431^0.6344^0.4543^14^Nightbane Dark Runner^1782:1:1,3770:1:1,5635:1:1^
 206^8^0^29^30^1431^0.7389^0.6990^8^Nightbane Vile Fang^929:1:1,1759:1:1^
@@ -9,6 +11,8 @@ GoldScout-export 6^iyxcek1uvg4m^6
 215^1^0^25^25^1431^0.2096^0.6962^1^Defias Night Runner^^
 300^1^0^30^30^1431^0.3534^0.8028^1^Zzarc' Vul^^
 314^1^0^31^31^1431^0.2891^0.3239^1^Eliza^2382:1:1^
+327^2^0^8^8^1429^0.4158^0.7909^2^Goldtooth^2774:1:1^
+475^10^0^5^6^1429^0.3991^0.8017^10^Kobold Tunneler^118:1:1,772:5:5,773:3:3,2210:1:1,2589:2:2,3370:1:1,248001:2:2^
 533^3^0^27^28^1431^0.6391^0.4457^3^Nightbane Shadow Weaver^^
 570^14^0^28^29^1431^0.2344^0.3057^14^Brain Eater^884:2:2,887:2:2,2592:1:2,4306:2:4,4606:1:1,5529:2:2,6530:3:3,262888:1:1^
 604^21^0^27^28^1431^0.2464^0.3221^21^Plague Spreader^884:2:2,887:3:3,1205:1:1,1760:1:1,2592:6:9,4306:2:4,5529:1:1^
@@ -26,8 +30,14 @@ GoldScout-export 6^iyxcek1uvg4m^6
 4788^3^0^20^21^1414^0.4390^0.3492^3^Fallenroot Satyr^1205:1:1,1799:1:1,2589:2:8,3770:1:1,14727:1:1,15506:1:1^
 6170^1^0^32^32^1431^0.7308^0.7516^1^Gutspill^1205:1:1,5635:1:1^
 8996^5^0^28^29^1439^0.5616^0.2600^5^Voidwalker Minion^^
+248464^1^0^6^6^1429^0.4156^0.7995^1^Nimsy^248002:1:1^
+@i^118^Minor Healing Potion
 @i^414^Dalaran Sharp
 @i^422^Dwarven Mild
+@i^769^Chunk of Boar Meat
+@i^771^Chipped Boar Tusk
+@i^772^Large Candle
+@i^773^Gold Dust
 @i^878^Fist-sized Spinneret
 @i^884^Ghoul Rib
 @i^887^Pound of Flesh
@@ -42,17 +52,23 @@ GoldScout-export 6^iyxcek1uvg4m^6
 @i^1799^Rawhide Gloves
 @i^1804^Tough Leather Boots
 @i^1810^Tough Leather Armor
+@i^2138^Sharpened Letter Opener
+@i^2210^Battered Buckler
 @i^2251^Gooey Spider Leg
 @i^2382^The Embalmer's Heart
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2774^Rust-covered Blunderbuss
+@i^3171^Broken Boar Tusk
 @i^3174^Spider Ichor
+@i^3370^Patchwork Belt
 @i^3381^Cross-stitched Bracers
 @i^3385^Lesser Mana Potion
 @i^3770^Mutton Chop
 @i^3820^Stranglekelp
 @i^4306^Silk Cloth
 @i^4428^Spider Palp
+@i^4536^Shiny Red Apple
 @i^4606^Spongy Morel
 @i^5529^Tomb Dust
 @i^5635^Sharp Claw
@@ -64,11 +80,19 @@ GoldScout-export 6^iyxcek1uvg4m^6
 @i^15506^Grunt's AnkleWraps of the Gorilla
 @i^20708^Tightly Sealed Trunk
 @i^20709^Rumsey Rum Light
+@i^248001^Lost Book
+@i^248002^Picture Book: Fun with Elementals
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^262888^Sealed Journeyman's Writ
 @i^281146^Grant's Mace
+@i^286215^Vial of Animal Blood
+@q^118^1:0:0
 @q^414^1:0:0
 @q^422^1:0:0
+@q^769^1:7:1
+@q^771^0:15:0
+@q^772^1:12:0
+@q^773^1:12:0
 @q^878^0:7:0
 @q^884^1:12:0
 @q^887^0:15:0
@@ -83,17 +107,23 @@ GoldScout-export 6^iyxcek1uvg4m^6
 @q^1799^0:4:0
 @q^1804^0:4:0
 @q^1810^0:4:0
+@q^2138^0:2:0
+@q^2210^0:4:0
 @q^2251^1:7:1
 @q^2382^1:12:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2774^0:2:0
+@q^3171^0:15:0
 @q^3174^1:7:1
+@q^3370^0:4:0
 @q^3381^0:4:0
 @q^3385^1:0:0
 @q^3770^1:0:0
 @q^3820^1:7:1
 @q^4306^1:7:1
 @q^4428^0:15:0
+@q^4536^1:0:0
 @q^4606^1:0:0
 @q^5529^0:15:0
 @q^5635^1:7:1
@@ -105,10 +135,14 @@ GoldScout-export 6^iyxcek1uvg4m^6
 @q^15506^2:4:0
 @q^20708^1:15:0
 @q^20709^1:0:0
+@q^248001^1:12:0
+@q^248002^1:12:0
 @q^248687^1:0:1
 @q^262888^3:0:0
 @q^281146^1:12:0
+@q^286215^1:12:0
 @m^1414^Kalimdor
+@m^1429^Elwynn Forest
 @m^1431^Duskwood
 @m^1439^Darkshore
 @m^1440^Ashenvale
@@ -801,6 +835,8 @@ GoldScout-export 6^iyxcek1uvg4m^6
 @c^285281^
 @c^286152^
 @a^3^124:1
+@a^40^307:2,308:6,327:2,328:4
+@a^113^347:2,348:22
 @a^202^235:1,255:2
 @a^205^152:2,171:2,172:2,173:1,192:1,193:2,212:2,213:2
 @a^206^254:1,274:2,294:5
@@ -810,6 +846,8 @@ GoldScout-export 6^iyxcek1uvg4m^6
 @a^215^264:1
 @a^300^327:1
 @a^314^125:1
+@a^327^308:2
+@a^475^308:6,327:4
 @a^533^171:1,172:1,193:1
 @a^570^104:8,124:2,125:3,145:1
 @a^604^104:6,124:1,125:12,144:2
@@ -827,5 +865,6 @@ GoldScout-export 6^iyxcek1uvg4m^6
 @a^4788^128:2,148:1
 @a^6170^314:1
 @a^8996^111:5
+@a^248464^308:1
 @f^1439^0^26^78^3820:6:14,6358:14:14,20708:5:5,20709:1:1^227:10,307:2,326:14
 @l^0^enUS
