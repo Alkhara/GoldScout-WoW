@@ -1,4 +1,4 @@
-GoldScout-export 9^7xy7oeygltkz^64
+GoldScout-export 9^7xy7oeygltkz^65
 92^7^0^39^40^1418^0.2819^0.5534^7^Elémentaire de roche^4553:2:2,4627:3:3,4784:5:5,7848:3:3,7912:1:2,8150:2:2^
 587^8^10^33^34^1434^0.3182^0.1756^8^Guerrier Bloodscalp^1519:2:2,2290:1:1,2730:1:1,3771:2:2,3901:2:2,3915:5:5,4306:2:4^1710:1:1,3771:1:1,5427:2:2
 588^4^4^34^35^1434^0.2314^0.1301^4^Eclaireur Bloodscalp^2592:1:3,4306:1:1^
@@ -265,6 +265,10 @@ GoldScout-export 9^7xy7oeygltkz^64
 5623^3^4^44^45^1446^0.6445^0.3904^3^Assassin Bat-le-désert^8483:2:2^
 6466^0^1^12^12^0^0.0000^0.0000^0^Gamon^^
 7847^1^0^46^46^1446^0.6025^0.3872^1^Caliph Dard-de-scorpide^8723:1:1^
+7855^5^9^44^45^1446^0.7136^0.4429^5^Pirate des Mers du sud^3927:1:1,4338:3:5,9276:1:1,20519:3:3^5432:1:1,7909:1:1
+7856^6^10^44^45^1446^0.7235^0.4679^6^Flibustier des Mers du sud^3927:1:1,3939:1:1,4338:1:1,9260:2:2,9276:1:1,20519:1:1^16884:2:2
+7857^1^3^44^45^1446^0.7424^0.4811^1^Portefaix des Mers du sud^4338:1:2^
+7858^2^4^44^45^1446^0.7258^0.4683^2^Bretteur des Mers du sud^4338:1:2,9276:1:1,20519:1:1^4602:1:1
 8996^9^0^0^0^1411^0.5265^0.0846^7^Sbire marcheur du Vide^^
 10928^1^0^42^43^1434^0.2729^0.8239^1^Succube démoniaque^^
 11318^6^0^0^0^0^0.0000^0.0000^0^^818:1:1,1179:1:1,1498:2:2,2589:1:5,4570:1:1^
@@ -566,6 +570,7 @@ GoldScout-export 9^7xy7oeygltkz^64
 @i^3926^Grand anneau de Chucky
 @i^3927^Cheddar affiné
 @i^3928^Potion de soins excellente
+@i^3939^Cape en crochet
 @i^3943^Gilet en crochet
 @i^3967^Protège-épaules en cuir épais
 @i^3968^Tunique en cuir épais
@@ -756,6 +761,7 @@ GoldScout-export 9^7xy7oeygltkz^64
 @i^8748^Camail doublentin
 @i^8749^Chapeau en crochet
 @i^9260^Rhum explosif
+@i^9276^Coffre de pirate
 @i^9294^Recette : Potion de sauvageonne
 @i^9355^Boucle d'oreille
 @i^9747^Pantalon simple d'endurance
@@ -819,6 +825,7 @@ GoldScout-export 9^7xy7oeygltkz^64
 @i^17751^Jambières de Brusslehide
 @i^17757^Amulette des esprits
 @i^17765^Gemme du cinquième khan
+@i^20519^Chapeau de pirate des Mers du sud
 @i^20763^Arme brisée
 @i^20767^Sac couvert de crasse
 @i^21150^Malle cerclée de fer
@@ -1078,6 +1085,7 @@ GoldScout-export 9^7xy7oeygltkz^64
 @q^3926^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
+@q^3939^0:4:0
 @q^3943^0:4:0
 @q^3967^0:4:0
 @q^3968^0:4:0
@@ -1268,6 +1276,7 @@ GoldScout-export 9^7xy7oeygltkz^64
 @q^8748^0:4:0
 @q^8749^0:4:0
 @q^9260^1:0:0
+@q^9276^1:15:0
 @q^9294^2:9:0
 @q^9355^0:15:0
 @q^9747^2:4:0
@@ -1331,6 +1340,7 @@ GoldScout-export 9^7xy7oeygltkz^64
 @q^17751^3:4:0
 @q^17757^1:12:0
 @q^17765^1:12:0
+@q^20519^1:12:0
 @q^20763^0:15:0
 @q^20767^1:15:0
 @q^21150^1:15:0
@@ -3112,6 +3122,10 @@ GoldScout-export 9^7xy7oeygltkz^64
 @a^5618^112:5,132:5,133:1
 @a^5623^152:3
 @a^7847^152:1
+@a^7855^174:3,194:2
+@a^7856^174:1,194:5
+@a^7857^194:1
+@a^7858^194:2
 @a^8996^30:7
 @a^10928^325:1
 @a^11562^284:2,304:1
@@ -3291,6 +3305,10 @@ GoldScout-export 9^7xy7oeygltkz^64
 @t^5617^1:24
 @t^5618^10:424
 @t^5623^3:283
+@t^7855^4:265
+@t^7856^6:345
+@t^7857^1:82
+@t^7858^2:111
 @t^8996^9:376
 @t^12433^1:21
 @t^14356^4:1972
