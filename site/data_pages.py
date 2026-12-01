@@ -1350,10 +1350,28 @@ ES[RATES_BODY] = RATES_BODY_ES
 FR[RATES_BODY] = RATES_BODY_FR
 
 
+CREDIT_EXAMPLE = "/item/7069"   # Elemental Air: an item page every language has
+
+
+def credit_section(links):
+    """How to quote GoldScout's numbers: credit and a link to the page, and who to ask for more."""
+    example = SITE_URL + P(CREDIT_EXAMPLE)
+    contact = links.get("contact", "mailto:admin@wowgoldscout.com")
+    return ("<h2>%s</h2><p>%s</p><p><code>%s</code></p><p>%s</p>"
+            % (T("Quoting these numbers"),
+               T("A few drop rates in a guide, video or forum post are welcome. Credit GoldScout and link the page "
+                 "you took them from, for example:"),
+               e(T("Drop rates from GoldScout players' kills in WoW Forever: %s") % example),
+               T("Using more than a few, in a tool, website or data set, needs permission under the "
+                 "<a href=\"%s\">GoldScout Data License</a>. Ask at <a href=\"%s\">%s</a>.")
+               % (links.get("data_license", ""), contact, contact.replace("mailto:", ""))))
+
+
 def rates_page(data, links):
     levels = "".join("<li>%s: %s</li>" % (badge(minimum), T(text)) for minimum, text in RATES_LEVELS)
     trail = [("/", T("Home")), ("/drop-rates", T("How drop rates work"))]
-    body = crumbs(trail) + T(RATES_BODY) % (levels, MIN_ATTEMPTS, num(PLAYER_CAP), T(SOURCE)) + cta(links)
+    body = (crumbs(trail) + T(RATES_BODY) % (levels, MIN_ATTEMPTS, num(PLAYER_CAP), T(SOURCE))
+            + credit_section(links) + cta(links))
     return (T("How GoldScout drop rates work"),
             T("Where GoldScout's WoW Forever drop rates come from, what the chance and confidence mean, and how the "
               "data is checked."), body)

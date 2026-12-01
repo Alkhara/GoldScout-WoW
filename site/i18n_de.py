@@ -285,6 +285,14 @@ DE = {
     "about one every %d hours": "etwa einer alle %d Stunden",
     "Best farm: %s": "Beste Farm: %s",
     "about %s kills an hour": "etwa %s Kills pro Stunde",
+    'Quoting these numbers':
+        'Diese Zahlen zitieren',
+    'A few drop rates in a guide, video or forum post are welcome. Credit GoldScout and link the page you took them from, for example:':
+        'Ein paar Dropraten in einem Guide, Video oder Forenbeitrag sind willkommen. Nenne GoldScout als Quelle und verlinke die Seite, von der sie stammen, zum Beispiel:',
+    "Drop rates from GoldScout players' kills in WoW Forever: %s":
+        'Dropraten aus den Kills der GoldScout-Spieler in WoW Forever: %s',
+    'Using more than a few, in a tool, website or data set, needs permission under the <a href="%s">GoldScout Data License</a>. Ask at <a href="%s">%s</a>.':
+        'Für mehr als ein paar, in einem Tool, auf einer Website oder in einem Datensatz, brauchst du eine Erlaubnis nach der <a href="%s">GoldScout-Datenlizenz</a>. Frag unter <a href="%s">%s</a> nach.',
     "Updated %s": "Aktualisiert am %s",
     "the best spot is %s in %s, which gave it on %s of %s catches.":
         "der beste Ort ist %s in %s, mit dem Gegenstand bei %s von %s Fängen.",

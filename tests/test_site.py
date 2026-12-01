@@ -1297,5 +1297,32 @@ class FaqTests(unittest.TestCase):
         self.assertIn('href="mailto:admin@wowgoldscout.com"', body)
 
 
+class CreditTests(unittest.TestCase):
+    """The drop rates page says how to quote GoldScout's numbers, in every language."""
+
+    LINKS = dict(LINKS, data_license="https://license", contact="mailto:admin@wowgoldscout.com")
+
+    def test_how_to_credit_and_who_to_ask(self):
+        _, _, body = data_pages.rates_page(dataset(), self.LINKS)
+        self.assertIn("<h2>Quoting these numbers</h2>", body)
+        self.assertIn("<code>Drop rates from GoldScout players&#x27;", body.replace("&#39;", "&#x27;"))
+        self.assertIn("https://wowgoldscout.com/item/7069</code>", body)
+        self.assertIn('<a href="https://license">GoldScout Data License</a>', body)
+        self.assertIn('<a href="mailto:admin@wowgoldscout.com">admin@wowgoldscout.com</a>', body)
+
+    def test_translated_with_a_link_in_that_language(self):
+        for lang, heading in (("de", "Diese Zahlen zitieren"), ("es", "Citar estos números"),
+                              ("fr", "Citer ces chiffres")):
+            data_pages.LANG = lang
+            data_pages.MISSING.clear()
+            try:
+                body = data_pages.credit_section(self.LINKS)
+            finally:
+                data_pages.LANG = "en"
+            self.assertIn("<h2>%s</h2>" % heading, body)
+            self.assertIn("https://wowgoldscout.com/%s/item/7069</code>" % lang, body)
+            self.assertEqual(data_pages.MISSING, set())
+
+
 if __name__ == "__main__":
     unittest.main()
