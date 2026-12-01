@@ -132,5 +132,19 @@ class ServerDeployTests(unittest.TestCase):
         self.assertIn("export version", problem)
 
 
+class ConsoleTests(unittest.TestCase):
+    def test_wrangler_emoji_print_on_a_windows_console(self):
+        import subprocess
+        tools = str(Path(server_deploy.__file__).parent)
+        script = ("import sys; sys.path.insert(0, %r); import server_deploy; server_deploy.utf8_output(); "
+                  "print('\\u26c5\\ufe0f wrangler')" % tools)
+        env = dict(os.environ, PYTHONIOENCODING="cp1252")   # a Windows console's code page
+        done = subprocess.run([sys.executable, "-c", script], env=env, capture_output=True)
+        self.assertEqual(done.returncode, 0, done.stderr)
+        self.assertEqual(done.stdout.decode("utf-8").strip(), "⛅️ wrangler")
+        source = Path(server_deploy.__file__).read_text(encoding="utf-8")
+        self.assertIn('if __name__ == "__main__":\n    utf8_output()', source)
+
+
 if __name__ == "__main__":
     unittest.main()

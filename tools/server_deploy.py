@@ -41,6 +41,13 @@ TRIES, WAIT = 6, 10
 USER_AGENT = "GoldScout-deploy-check (+https://github.com/Alkhara/GoldScout-WoW)"
 
 
+def utf8_output():
+    """Prints UTF-8 whatever the console's code page: wrangler's output has emoji, and on a Windows console
+    (cp1252) printing it crashed the script after wrangler deploy, before its checks and rollback (2026-12-01)."""
+    for stream in (sys.stdout, sys.stderr):
+        stream.reconfigure(encoding="utf-8", errors="replace")
+
+
 def run(command, show=True):
     """Runs a wrangler command in server/: (succeeded, stdout)."""
     # shutil.which finds npx.cmd on Windows, where subprocess alone wouldn't.
@@ -135,4 +142,5 @@ def main(runner=run, checker=check, drill=False):
 
 
 if __name__ == "__main__":
+    utf8_output()
     sys.exit(main(drill=os.environ.get("DEPLOY_DRILL") == "true"))
