@@ -1,4 +1,7 @@
-GoldScout-export 9^qclmusmcklxp^4
+GoldScout-export 9^qclmusmcklxp^5
+1766^8^0^11^12^1421^0.5608^0.1094^8^Mottled Worg^2672:8:8,3164:3:3,3299:1:1,6515:1:1^
+1769^6^0^10^11^1421^0.5059^0.4140^6^Moonrage Whitescalp^1733:1:1^
+1778^3^0^11^12^1421^0.5065^0.3931^3^Ferocious Grizzled Bear^3170:1:1,3173:2:2,3253:3:3,9745:1:1^
 5839^6^0^43^44^1427^0.6479^0.5524^6^Dark Iron Geologist^4306:1:1^
 5840^9^0^46^47^1427^0.4037^0.4983^9^Dark Iron Steamsmith^4338:1:3,4426:1:1,10551:3:3^
 5844^6^0^45^46^1427^0.4389^0.4174^6^Dark Iron Slaver^3986:1:1,4338:2:4,8750:1:1,10551:4:4^
@@ -9,6 +12,7 @@ GoldScout-export 9^qclmusmcklxp^4
 5855^6^0^46^48^1427^0.5388^0.4904^6^Magma Elemental^4787:3:3,7077:1:1,10509:2:2,10511:1:1^
 5858^13^0^47^49^1427^0.2748^0.6497^13^Searing Lava Spider^1074:1:1,4337:1:1,4585:9:9,12205:5:5,14227:5:12^
 5862^2^0^49^50^1427^0.2242^0.2710^2^Twilight Geomancer^10552:1:1^
+6497^1^0^13^13^1421^0.4972^0.3147^1^Astor Hadren^2589:1:3,7231:1:1^
 7034^5^0^51^52^1428^0.8199^0.3943^5^Firegut Ogre Mage^14047:4:5^
 7035^16^0^52^53^1428^0.8161^0.4320^16^Firegut Brute^8766:1:1,13446:1:1,13820:1:1,14047:3:4,15732:1:1,16251:1:1^
 7036^1^0^53^53^1428^0.5416^0.4036^1^Thaurissan Spy^^
@@ -23,6 +27,14 @@ GoldScout-export 9^qclmusmcklxp^4
 9318^5^0^47^49^1427^0.4864^0.2660^5^Incendosaur^5128:1:1,5133:4:4^
 14621^1^0^50^50^1427^0.4054^0.3573^1^Overseer Maltorius^18946:1:1^
 @i^1074^Hard Spider Leg Tip
+@i^1733^Worn Cloak
+@i^2589^Linen Cloth
+@i^2672^Stringy Wolf Meat
+@i^3164^Discolored Worg Heart
+@i^3170^Large Bear Tooth
+@i^3173^Bear Meat
+@i^3253^Grizzled Bear Heart
+@i^3299^Fractured Canine
 @i^3857^Coal
 @i^3941^Crochet Pants
 @i^3986^Protective Pavise
@@ -37,11 +49,14 @@ GoldScout-export 9^qclmusmcklxp^4
 @i^4787^Burning Pitch
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
+@i^6515^Disciple's Gloves
 @i^7077^Heart of Fire
+@i^7231^Astor's Letter of Introduction
 @i^7912^Solid Stone
 @i^8150^Deeprock Salt
 @i^8750^Thick Leather Hat
 @i^8766^Morning Glory Dew
+@i^9745^Simple Cape
 @i^10509^Heart of Flame
 @i^10511^Golem Oil
 @i^10551^Thorium Plated Dagger
@@ -61,6 +76,14 @@ GoldScout-export 9^qclmusmcklxp^4
 @i^18946^Head of Overseer Maltorius
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @q^1074^0:15:0
+@q^1733^0:4:0
+@q^2589^1:7:1
+@q^2672^1:7:1
+@q^3164^1:12:0
+@q^3170^0:15:0
+@q^3173^1:7:1
+@q^3253^1:12:0
+@q^3299^0:15:0
 @q^3857^1:7:1
 @q^3941^0:4:0
 @q^3986^0:4:0
@@ -75,11 +98,14 @@ GoldScout-export 9^qclmusmcklxp^4
 @q^4787^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
+@q^6515^1:4:0
 @q^7077^1:7:1
+@q^7231^1:12:0
 @q^7912^1:7:1
 @q^8150^1:7:1
 @q^8750^0:4:0
 @q^8766^1:0:0
+@q^9745^1:4:0
 @q^10509^1:12:0
 @q^10511^1:12:0
 @q^10551^1:12:0
@@ -98,8 +124,12 @@ GoldScout-export 9^qclmusmcklxp^4
 @q^16251^2:9:0
 @q^18946^1:12:0
 @q^248696^1:0:1
+@m^1421^Silverpine Forest
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@a^1766^31:3,50:2,51:3
+@a^1769^150:2,169:1,170:3
+@a^1778^150:1,170:2
 @a^5839^134:1,232:3,252:2
 @a^5840^187:2,188:2,207:2,208:3
 @a^5844^148:2,169:2,188:1,208:1
@@ -110,6 +140,7 @@ GoldScout-export 9^qclmusmcklxp^4
 @a^5855^171:1,190:2,191:1,210:2
 @a^5858^145:1,185:2,226:1,265:2,266:1,284:1,285:2,304:2,305:1
 @a^5862^104:2
+@a^6497^129:1
 @a^7034^156:4,196:1
 @a^7035^156:3,175:4,176:5,195:1,196:3
 @a^7036^170:1
@@ -123,6 +154,9 @@ GoldScout-export 9^qclmusmcklxp^4
 @a^8977^196:1
 @a^9318^89:2,109:1,110:1,150:1
 @a^14621^148:1
+@t^1766^7:240
+@t^1769^6:201
+@t^1778^3:121
 @t^5839^4:534
 @t^5840^9:445
 @t^5844^4:190
@@ -132,6 +166,7 @@ GoldScout-export 9^qclmusmcklxp^4
 @t^5855^6:801
 @t^5858^12:959
 @t^5862^2:400
+@t^6497^1:498
 @t^7034^5:591
 @t^7035^16:584
 @t^7039^24:2178

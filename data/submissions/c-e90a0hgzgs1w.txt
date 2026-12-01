@@ -1,4 +1,4 @@
-GoldScout-export 9^e90a0hgzgs1w^63
+GoldScout-export 9^e90a0hgzgs1w^64
 672^0^1^44^44^0^0.0000^0.0000^0^Geisterjäger der Skullsplitter^^
 772^1^0^38^38^1434^0.3897^0.3320^1^Schlingendorntigerin^^
 780^1^0^40^40^1434^0.4380^0.3922^1^Mystiker der Skullsplitter^8151:1:1^
@@ -368,9 +368,11 @@ GoldScout-export 9^e90a0hgzgs1w^63
 249222^1^1^57^57^2482^0.5541^0.5898^1^Wegelagerin der Wurmschwingen^268997:1:1^
 249224^4^0^57^58^2482^0.3591^0.4777^4^Abkömmling von Tortolla^3712:1:1,4555:3:3,4556:1:1,8959:1:1^
 249228^17^3^57^58^2482^0.2361^0.5475^17^Fleischschinderräuber^6530:1:1,7972:2:2,8948:2:2,13444:1:1,14047:7:20^3419:1:1
-249229^1^0^58^58^2482^0.4989^0.3155^1^Teufelswächter^^
+249229^5^5^58^59^2482^0.5685^0.3670^5^Teufelswächter^14047:1:2,14256:1:1,274949:2:2^16885:1:1
+249230^4^0^58^59^2482^0.5845^0.4036^4^Besudelnder Bluthund^4583:2:2,10381:1:1,12662:1:1,271220:2:2^
 249237^7^0^57^58^2482^0.2452^0.5230^7^Ewiger Wachposten^7972:1:1,8948:1:1,13825:1:1,273322:6:8^
 249247^6^2^57^58^2482^0.2520^0.5634^6^Vergessener Soldat^6530:1:1,14047:2:6^
+249490^1^0^59^59^2482^0.7038^0.4004^1^Wildatem-Chimaerok^6444:1:1,274288:1:1^
 251199^1^0^60^60^2482^0.3583^0.7179^1^Kopfkratzer^11408:1:1,251781:1:1^
 252063^9^7^56^57^2482^0.3019^0.6853^9^Höhlenwächter der Totenwaldfelle^8766:1:1,14047:3:4,263439:2:2^5430:1:1,16885:1:1
 252096^6^4^56^57^2482^0.3289^0.6885^6^Teufelspfleger der Totenwaldfelle^14047:4:7,263439:3:3^16885:1:1
@@ -759,6 +761,7 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @i^10307^Rolle der Ausdauer IV
 @i^10312^Muster: Rote Magiestoffhandschuhe
 @i^10374^Magieerfüllte Plattenschulterstücke
+@i^10381^Kommandanten-Gurt des Arkanschutzes
 @i^10509^Herz der Flamme
 @i^10511^Golemöl
 @i^10551^Thoriumbeschichteter Dolch
@@ -830,6 +833,7 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @i^12223^Fleischiger Fledermausflügel
 @i^12235^Un'Goro-Brühschleimer-Probe
 @i^12550^Runenverzierte Golemfesseln
+@i^12662^Dämonische Rune
 @i^12722^Andere Glücksbringerhälfte
 @i^12803^Essenz des Lebens
 @i^13194^Kesselschlüssel: Teufelssteinfeld
@@ -850,6 +854,7 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @i^14122^Rituelle Bänder der Eule
 @i^14161^Heiden-Cape der Intelligenz
 @i^14227^Eisenweberseide
+@i^14256^Teufelsstoff
 @i^14259^Blutgewebte Stiefel des arkanen Zorns
 @i^14474^Muster: Winterzwirnhandschuhe
 @i^14479^Muster: Hellstoffhandschuhe
@@ -968,6 +973,7 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @i^269257^Schädelspalter
 @i^269351^Streitkolben des Henkers
 @i^269715^Savannenlöwenbalg
+@i^271220^Ephemere Essenz
 @i^271776^Lichtungsviperngift
 @i^271778^Intakter Weitschreiterschnabel
 @i^271793^Ebenenbussardfeder
@@ -976,7 +982,9 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @i^273113^Bauplan: Meisterschmiede
 @i^273127^Golemherz
 @i^273322^Auge des Beobachters
+@i^274288^Öliges Schimärenhaar
 @i^274396^Hinweise zum Experimentieren mit Teufelsasche
+@i^274949^Hordewappenfragment
 @i^276070^Chol'aruks Kopf
 @i^276877^Nachthaube des Braumanten
 @i^276879^Hinterzimmerbollwerk
@@ -1285,6 +1293,7 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @q^10307^1:0:0
 @q^10312^2:9:0
 @q^10374^2:4:0
+@q^10381^2:4:0
 @q^10509^1:12:0
 @q^10511^1:12:0
 @q^10551^1:12:0
@@ -1356,6 +1365,7 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @q^12223^1:7:1
 @q^12235^1:12:0
 @q^12550^3:4:0
+@q^12662^2:7:1
 @q^12722^1:12:0
 @q^12803^2:7:1
 @q^13194^1:12:0
@@ -1376,6 +1386,7 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @q^14122^2:4:0
 @q^14161^2:4:0
 @q^14227^1:7:1
+@q^14256^1:7:1
 @q^14259^2:4:0
 @q^14474^2:9:0
 @q^14479^2:9:0
@@ -1494,6 +1505,7 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @q^269257^1:12:0
 @q^269351^1:12:0
 @q^269715^1:12:0
+@q^271220^1:12:0
 @q^271776^1:12:0
 @q^271778^1:12:0
 @q^271793^1:12:0
@@ -1502,7 +1514,9 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @q^273113^2:9:0
 @q^273127^2:15:1
 @q^273322^1:12:0
+@q^274288^1:12:0
 @q^274396^1:12:0
+@q^274949^1:12:0
 @q^276070^1:12:0
 @q^276877^3:4:0
 @q^276879^3:4:0
@@ -3275,9 +3289,11 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @a^249222^231:1
 @a^249224^187:4
 @a^249228^184:1,204:9,205:1,224:5,225:1
-@a^249229^129:1
+@a^249229^129:1,151:3,152:1
+@a^249230^151:2,171:2
 @a^249237^204:4,205:3
 @a^249247^204:1,205:1,224:1,225:2,245:1
+@a^249490^174:1
 @a^251199^287:1
 @a^252063^244:1,264:2,267:4,284:1,286:1
 @a^252096^264:1,266:2,267:2,286:1
@@ -3479,6 +3495,8 @@ GoldScout-export 9^e90a0hgzgs1w^63
 @t^249222^1:60
 @t^249224^3:120
 @t^249228^17:906
+@t^249229^4:393
+@t^249230^4:303
 @t^249237^6:242
 @t^249247^6:636
 @t^252063^8:772
