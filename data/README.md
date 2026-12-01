@@ -9,3 +9,58 @@ A newer export from the same player replaces their file.
 Contributions are covered by the [Contributor Terms](../docs/CONTRIBUTOR_TERMS.md).
 Everything in this folder is covered by the [GoldScout Data License](../DATA_LICENSE.md),
 not the MIT License.
+
+## Reading the combined data
+
+The merged data ships in [`GoldScout/Data_Community.lua`](../GoldScout/Data_Community.lua),
+rebuilt with each daily data release; its git history keeps every earlier version.
+Using it outside GoldScout needs permission under the
+[GoldScout Data License](../DATA_LICENSE.md).
+
+It's a Lua file that fills a table the add-on passes in. To load it in plain Lua:
+
+```lua
+local ns = {}
+loadfile("GoldScout/Data_Community.lua")(nil, ns)
+```
+
+Everything is keyed by game IDs (creature, item, uiMapID); names of items and
+zones aren't included.
+
+### `ns.COMMUNITY[npcID]`: one entry per mob
+
+| Field | Meaning |
+|---|---|
+| `k` | Kills recorded |
+| `p` | Pickpockets recorded |
+| `lmin`, `lmax` | Level range seen |
+| `n` | Name (the one reported most) |
+| `m` | uiMapID of the zone where it was looted most |
+| `x`, `y` | Average loot position on that map, 0 to 1 |
+| `c` | Loots with a position behind `x` and `y` |
+| `a` | Where on that map it was looted: `{ [cell] = loots }` on a 20x20 grid, `cell = row * 20 + column`, with `column = floor(x * 20)` and `row = floor(y * 20)` |
+| `t`, `s` | Kill pace: `t` timed kills took `s` seconds, at the pace on mobs of the player's own level. Kills an hour = `3600 * t / s`. Present only once at least 30 kills from at least 2 players were timed. |
+| `i` | Items from kills: `{ [itemID] = { d = loots it was in, q = total quantity } }` |
+| `pi` | The same for pickpockets |
+
+Inside a dungeon the game gives no position, so those mobs have `m` alone.
+
+Drop chance per kill is `d / k`, and the average stack is `q / d`. For
+pickpockets, use `pi` and `p`. Mobs with very few kills and pickpockets are
+left out.
+
+Each player counts for at most `ns.COMMUNITY_CAP` kills (and pickpockets) of
+any one mob. A player over that has their item counts scaled down to match, so
+`d / k` stays a fair rate.
+
+### `ns.COMMUNITY_FISH[uiMapID][spot]`: fishing
+
+`spot` is 0 for open water, or a fishing pool's object ID. `n` is catches,
+`s` the lowest Fishing skill seen, `i` items as above (chance per catch is
+`d / n`), and `a` where on the map, on the same grid.
+
+### Other tables
+
+- `ns.COMMUNITY_CRAFTED`: item IDs players' professions can make.
+- `ns.COMMUNITY_SOURCES`: which export of each install is included, so the
+  add-on can take a player's own shared loot back out. Not useful for analysis.
