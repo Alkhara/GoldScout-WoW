@@ -1,4 +1,4 @@
-GoldScout-export 9^6bmyl87sqgtm^11
+GoldScout-export 9^6bmyl87sqgtm^12
 215^1^0^24^24^1431^0.2279^0.6590^1^Defias Night Runner^^
 684^3^0^37^38^1434^0.4197^0.3450^3^Shadowmaw Panther^1688:2:2,5637:1:1^
 686^1^0^35^36^1434^0.3900^0.2222^1^Lashtail Raptor^4586:1:1^
@@ -7,8 +7,13 @@ GoldScout-export 9^6bmyl87sqgtm^11
 772^3^0^37^38^1434^0.3584^0.3685^3^Stranglethorn Tigress^1686:1:1,1688:1:1,12202:1:1^
 909^2^0^25^25^1431^0.2372^0.7155^2^Defias Night Blade^422:2:2^
 910^2^0^26^27^1431^0.2380^0.7155^2^Defias Enchanter^4306:1:1^
+937^8^0^32^33^1434^0.4431^0.1009^8^Kurzen Jungle Fighter^2592:1:1,4306:4:5^
+938^3^0^34^35^1434^0.4638^0.0783^3^Kurzen Commando^248694:1:1^
+940^6^0^32^33^1434^0.4463^0.1002^6^Kurzen Medicine Man^1707:1:1,2633:3:3,3357:1:1^
+941^3^0^34^34^1434^0.4694^0.0763^3^Kurzen Headshrinker^1708:1:1,2633:1:1,3783:1:1,4306:3:6^
 1096^1^0^35^36^1434^0.4301^0.2335^1^Venture Co. Geologist^2730:1:1^
 1152^7^0^35^36^1434^0.3990^0.2945^7^Snapjaw Crocolisk^770:3:3,3667:4:4,4104:2:2,12037:3:3^
+1421^1^0^31^31^1434^0.3833^0.0490^1^Private Merle^2732:1:1,3805:1:1,4306:1:2^
 4139^6^0^33^34^1441^0.8428^0.8052^6^Scorpid Terror^5794:1:1,12037:3:3,19937:2:2,19938:3:3^
 4140^7^0^31^32^1441^0.7823^0.6975^7^Scorpid Reaver^1288:2:2,5794:5:5,12037:3:3^
 4143^11^0^34^35^1441^0.8198^0.6925^11^Sparkleshell Snapper^3712:3:3,4555:6:6,4556:3:3,5795:7:7,6362:2:3,248693:1:1^
@@ -40,18 +45,25 @@ GoldScout-export 9^6bmyl87sqgtm^11
 @i^1688^Long Soft Tail
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
+@i^1707^Stormwind Brie
+@i^1708^Sweet Nectar
 @i^1780^Cross-stitched Sandals
 @i^1803^Tough Leather Belt
 @i^1810^Tough Leather Armor
 @i^1827^Meat Cleaver
 @i^2072^Dwarven Magestaff of Power
 @i^2592^Wool Cloth
+@i^2633^Jungle Remedy
 @i^2730^Green Hills of Stranglethorn - Page 6
+@i^2732^Green Hills of Stranglethorn - Page 8
 @i^2766^Deft Stiletto
 @i^3201^Barbarian War Axe of Strength
+@i^3357^Liferoot
 @i^3399^Vulture Talon
 @i^3667^Tender Crocolisk Meat
 @i^3712^Turtle Meat
+@i^3783^Light Scimitar
+@i^3805^Hardened Leather Pants
 @i^3876^Fang of Bhag'thera
 @i^3879^Paw of Sin'Dall
 @i^4064^Emblazoned Buckler
@@ -84,6 +96,7 @@ GoldScout-export 9^6bmyl87sqgtm^11
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
 @i^248693^Waylaid Crate: Expert Textiles
+@i^248694^Waylaid Crate: Expert Curiosities
 @i^251961^Arcane Mote
 @i^273031^Runemender's Seal
 @i^273043^Wand of Mana Concentration
@@ -100,18 +113,25 @@ GoldScout-export 9^6bmyl87sqgtm^11
 @q^1688^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
+@q^1707^1:0:0
+@q^1708^1:0:0
 @q^1780^0:4:0
 @q^1803^0:4:0
 @q^1810^0:4:0
 @q^1827^0:2:0
 @q^2072^2:2:0
 @q^2592^1:7:1
+@q^2633^1:0:0
 @q^2730^1:12:0
+@q^2732^1:12:0
 @q^2766^0:2:0
 @q^3201^2:2:0
+@q^3357^1:7:1
 @q^3399^0:15:0
 @q^3667^1:7:1
 @q^3712^1:7:1
+@q^3783^0:2:0
+@q^3805^0:4:0
 @q^3876^1:12:0
 @q^3879^1:12:0
 @q^4064^2:4:0
@@ -144,6 +164,7 @@ GoldScout-export 9^6bmyl87sqgtm^11
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^248693^1:0:1
+@q^248694^1:0:1
 @q^251961^1:12:0
 @q^273031^3:4:0
 @q^273043^3:2:0
@@ -766,8 +787,13 @@ GoldScout-export 9^6bmyl87sqgtm^11
 @a^772^147:3
 @a^909^284:2
 @a^910^284:2
+@a^937^28:2,29:1,48:5
+@a^938^29:3
+@a^940^28:3,48:3
+@a^941^29:3
 @a^1096^88:1
 @a^1152^107:2,108:2,127:2,128:1
+@a^1421^7:1
 @a^4139^297:1,316:3,356:2
 @a^4140^275:3,276:1,295:3
 @a^4143^257:1,275:3,276:3,295:1,296:1,297:2
@@ -782,6 +808,10 @@ GoldScout-export 9^6bmyl87sqgtm^11
 @t^772^3:135
 @t^909^2:3
 @t^910^1:2
+@t^937^7:362
+@t^938^3:114
+@t^940^6:149
+@t^941^3:91
 @t^1096^1:138
 @t^1152^6:754
 @t^4139^6:474
