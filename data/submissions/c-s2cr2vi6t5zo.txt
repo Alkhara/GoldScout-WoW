@@ -1,4 +1,4 @@
-GoldScout-export 9^s2cr2vi6t5zo^12
+GoldScout-export 9^s2cr2vi6t5zo^13
 2640^1^0^47^47^1425^0.4748^0.6956^1^Hexendoktorin der Vilebranch^^
 2649^4^5^40^41^1425^0.2344^0.5653^4^Skalpierer der Witherbark^1520:1:1,4338:2:2,9259:1:1^
 2650^2^4^41^42^1425^0.2354^0.5635^2^Zelot der Witherbark^1520:1:1,4338:1:2^4601:1:1,5428:1:1
@@ -26,6 +26,11 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 5990^1^0^47^48^1419^0.5824^0.3592^1^Rotsteinbasilisk^4093:1:1,11387:1:1^
 5991^1^0^51^51^1419^0.5390^0.4055^1^Rotsteinkristallhaut^8146:1:1,8394:1:1^
 6506^1^0^49^50^1449^0.6750^0.7199^1^Ravasaurusläufer^4587:1:1,12184:1:1,248695:1:1^
+6509^3^0^48^49^1449^0.6939^0.2195^3^Blutblütenpeitscher^4606:1:1,4607:1:1,11018:1:1,11316:2:2^
+6510^5^0^51^52^1449^0.5591^0.2076^5^Blutblütenschinder^4606:2:2,4607:3:3,11018:1:1,11316:2:2^
+6511^5^0^49^50^1449^0.7024^0.2716^5^Blutblütendrescher^4606:1:1,4607:1:1,4608:1:1,10286:1:1,11018:2:2,213546:1:1^
+6519^1^0^53^54^1449^0.4738^0.1492^1^Teerfürst^10286:1:1,11834:1:1^
+6527^1^0^51^52^1449^0.5980^0.2228^1^Teerkriecher^^
 7246^9^7^0^0^0^0.0000^0.0000^0^^1520:1:1,4338:3:6,4424:1:1,14264:1:1^3928:1:1,5428:1:1
 7247^1^1^0^0^0^0.0000^0.0000^0^^^
 7269^2^0^0^0^0^0.0000^0.0000^0^^6300:1:1,9298:1:1^
@@ -52,6 +57,9 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 8504^0^2^48^48^0^0.0000^0.0000^0^Wachposten der Dunkeleisenzwerge^^3927:1:1
 8566^4^4^47^48^1427^0.3337^0.5293^4^Ausguck der Dunkeleisenzwerge^18960:1:1^
 8637^1^0^44^44^1427^0.6357^0.5817^1^Wachmann der Dunkeleisenzwerge^4306:1:2^
+9162^2^0^49^50^1449^0.7019^0.2804^2^Junger Dimetrodon^5128:1:1,5133:1:1,11018:2:2,11114:1:1,11830:1:1^
+9163^1^0^51^51^1449^0.5070^0.1870^1^Dimetrodon^11114:1:1,11116:1:1^
+9165^1^0^48^48^1449^0.7042^0.2421^1^Pterrordaxjunges^11018:1:1,11831:1:1^
 10082^1^0^0^0^0^0.0000^0.0000^0^^274658:1:1^
 11685^1^0^40^40^1414^0.3840^0.5800^1^Priester der Maraudine^4338:1:1^
 11686^1^0^40^41^1414^0.3835^0.5816^1^Geisterhafter Räuber^4306:1:1^
@@ -170,15 +178,23 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 @i^9471^Nekrums Medaillon
 @i^9473^Verwunschene Hoodoohaut
 @i^10129^Klagegeiststulpen des Gorillas
+@i^10286^Herz der Wildnis
 @i^10446^Herz von Obsidion
 @i^10447^Kopf von Lathoric dem Schwarzem
 @i^10458^Gebet an Elune
 @i^10509^Herz der Flamme
 @i^10511^Golemöl
 @i^10551^Thoriumbeschichteter Dolch
+@i^11018^Un'Goro-Erde
+@i^11114^Dinosaurierknochen
+@i^11116^Ein zerfleddertes Tagebuch
+@i^11316^Blutblüte
 @i^11386^Matschiges Basiliskenauge
 @i^11387^Basiliskenherz
 @i^11818^Schlüssel für Grimesilt-Nebengebäude
+@i^11830^Eingesponnene Dimetrodonschuppe
+@i^11831^Eingesponnene Pterrordaxschuppe
+@i^11834^Superklebriger Teer
 @i^12043^Wüstenhalsschmuck des Tigers
 @i^12184^Raptorfleisch
 @i^12205^Weißes Spinnenfleisch
@@ -223,6 +239,7 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 @i^21150^Eisenbeschlagener Koffer
 @i^21228^Mithrilbeschlagener Koffer
 @i^213544^Schriftrolle: TOPAZ YORAK
+@i^213546^Schriftrolle: SCHUBIDU
 @i^248692^Abgefangene Kiste: Erz des Experten
 @i^248695^Abgefangene Kiste: Weltliche Kräuter des Fachmanns
 @i^248711^Abgefangene Kiste: Stoffe des Fachmanns
@@ -313,15 +330,23 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 @q^9471^1:12:0
 @q^9473^3:4:0
 @q^10129^2:4:0
+@q^10286^1:7:1
 @q^10446^1:12:0
 @q^10447^1:12:0
 @q^10458^1:12:0
 @q^10509^1:12:0
 @q^10511^1:12:0
 @q^10551^1:12:0
+@q^11018^1:12:0
+@q^11114^1:12:0
+@q^11116^2:15:0
+@q^11316^1:12:0
 @q^11386^0:15:0
 @q^11387^0:15:0
 @q^11818^1:12:0
+@q^11830^1:12:0
+@q^11831^1:12:0
+@q^11834^1:12:0
 @q^12043^2:4:0
 @q^12184^1:7:1
 @q^12205^1:7:1
@@ -366,6 +391,7 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 @q^21150^1:15:0
 @q^21228^1:15:0
 @q^213544^1:0:0
+@q^213546^1:0:0
 @q^248692^1:0:1
 @q^248695^1:0:1
 @q^248711^2:0:1
@@ -1163,6 +1189,11 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 @a^5990^151:1
 @a^5991^170:1
 @a^6506^293:1
+@a^6509^93:2,94:1
+@a^6510^71:2,90:1,91:2
+@a^6511^93:1,113:1,114:1,134:2
+@a^6519^49:1
+@a^6527^91:1
 @a^7996^269:1
 @a^8281^191:1
 @a^8337^173:2,212:1
@@ -1171,6 +1202,9 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 @a^8419^85:1,105:4,106:1
 @a^8566^206:4
 @a^8637^232:1
+@a^9162^113:1,134:1
+@a^9163^70:1
+@a^9165^94:1
 @a^11685^227:1
 @a^11686^227:1
 @a^11687^227:3
@@ -1198,9 +1232,16 @@ GoldScout-export 9^s2cr2vi6t5zo^12
 @t^5855^2:74
 @t^5858^15:1028
 @t^5991^1:126
+@t^6509^3:168
+@t^6510^5:285
+@t^6511^5:286
+@t^6527^1:149
 @t^8281^1:263
 @t^8566^4:160
 @t^8637^1:1
+@t^9162^2:95
+@t^9163^1:54
+@t^9165^1:60
 @t^11687^1:318
 @t^269254^3:653
 @f^1434^0^41^225^3820:2:3,4603:2:2,6358:3:3,6359:2:2,6362:4:4,13422:1:3,19807:26:26,21150:1:1^106:2,126:10,145:3,165:7,184:2,204:2,224:5,264:5,265:5
