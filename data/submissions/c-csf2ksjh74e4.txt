@@ -1,4 +1,9 @@
-GoldScout-export 9^csf2ksjh74e4^41
+GoldScout-export 9^csf2ksjh74e4^42
+1767^1^0^12^12^1421^0.6675^0.1119^1^Vile Fin Shredder^5523:1:1^
+1768^3^0^13^14^1421^0.6697^0.1185^3^Vile Fin Tidehunter^730:1:1,858:1:1,5523:1:1^
+2271^1^0^32^32^1416^0.2366^0.5642^1^Dalaran Shield Guard^^
+2356^4^0^25^26^1424^0.7868^0.3341^4^Elder Gray Bear^3702:3:3,11406:1:1^
+2358^4^0^32^33^1416^0.2152^0.5285^4^Dalaran Summoner^3745:1:1,4306:1:2,248694:1:1^
 3098^19^0^1^2^1411^0.4302^0.6695^19^Mottled Boar^117:3:3,1370:2:2,1372:1:1,1374:1:1,2211:1:1,3363:1:1,4865:5:5,7098:13:13^
 3099^2^0^6^7^1411^0.5399^0.5807^2^Dire Mottled Boar^769:2:2^
 3101^20^0^3^4^1411^0.4467^0.5539^20^Vile Familiar^117:2:2,1368:2:2,1369:1:1,1370:2:2,1376:1:1,2210:1:2,2589:5:5,2650:1:1,2656:1:1^
@@ -154,6 +159,7 @@ GoldScout-export 9^csf2ksjh74e4^41
 @i^769^Chunk of Boar Meat
 @i^774^Malachite
 @i^805^Small Red Pouch
+@i^858^Lesser Healing Potion
 @i^878^Fist-sized Spinneret
 @i^929^Healing Potion
 @i^954^Scroll of Strength
@@ -234,6 +240,7 @@ GoldScout-export 9^csf2ksjh74e4^41
 @i^3702^Bear Gall Bladder
 @i^3712^Turtle Meat
 @i^3730^Big Bear Meat
+@i^3745^Rune of Opening
 @i^3770^Mutton Chop
 @i^3779^Hefty War Axe
 @i^3820^Stranglekelp
@@ -372,6 +379,7 @@ GoldScout-export 9^csf2ksjh74e4^41
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^248688^Waylaid Crate: Journeyman Textiles
+@i^248694^Waylaid Crate: Expert Curiosities
 @i^250182^Recipe: Bear Brisket
 @i^252804^Pattern: Hillman's Leather Boots
 @i^275722^Ukor's Lost Pack
@@ -386,6 +394,7 @@ GoldScout-export 9^csf2ksjh74e4^41
 @q^769^1:7:1
 @q^774^2:7:1
 @q^805^1:1:0
+@q^858^1:0:0
 @q^878^0:7:0
 @q^929^1:0:0
 @q^954^1:0:0
@@ -466,6 +475,7 @@ GoldScout-export 9^csf2ksjh74e4^41
 @q^3702^0:15:0
 @q^3712^1:7:1
 @q^3730^1:7:1
+@q^3745^1:12:0
 @q^3770^1:0:0
 @q^3779^0:2:0
 @q^3820^1:7:1
@@ -604,6 +614,7 @@ GoldScout-export 9^csf2ksjh74e4^41
 @q^248686^1:0:1
 @q^248687^1:0:1
 @q^248688^1:0:1
+@q^248694^1:0:1
 @q^250182^1:9:0
 @q^252804^2:9:0
 @q^275722^1:12:0
@@ -613,6 +624,9 @@ GoldScout-export 9^csf2ksjh74e4^41
 @m^1411^Durotar
 @m^1413^The Barrens
 @m^1414^Kalimdor
+@m^1416^Alterac Mountains
+@m^1421^Silverpine Forest
+@m^1424^Hillsbrad Foothills
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
@@ -1625,6 +1639,11 @@ GoldScout-export 9^csf2ksjh74e4^41
 @c^285277^
 @c^285278^
 @c^286152^
+@a^1767^53:1
+@a^1768^53:3
+@a^2271^224:1
+@a^2356^135:3,136:1
+@a^2358^203:1,204:2,224:1
 @a^3098^248:10,268:4,288:5
 @a^3099^190:1,271:1
 @a^3101^208:9,228:6,229:5
@@ -1772,6 +1791,11 @@ GoldScout-export 9^csf2ksjh74e4^41
 @a^266850^210:1,230:2,250:4
 @a^266851^229:1
 @a^268530^293:1
+@t^1767^1:21
+@t^1768^2:9
+@t^2271^1:18
+@t^2356^3:624
+@t^2358^3:161
 @t^3113^1:404
 @t^3560^4:655
 @t^3811^36:3246

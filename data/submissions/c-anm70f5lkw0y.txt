@@ -1,4 +1,4 @@
-GoldScout-export 9^anm70f5lkw0y^37
+GoldScout-export 9^anm70f5lkw0y^38
 92^1^0^39^40^1418^0.1211^0.3388^1^Rock Elemental^7848:1:1^
 699^1^0^35^35^1434^0.2311^0.1317^1^Bloodscalp Beastmaster^1519:1:1^
 701^2^0^34^35^1434^0.2323^0.1268^2^Bloodscalp Mystic^^
@@ -37,8 +37,10 @@ GoldScout-export 9^anm70f5lkw0y^37
 2829^2^0^37^37^1418^0.5336^0.2634^2^Starving Buzzard^5116:1:1,11416:1:1,12037:1:1^
 2831^15^0^39^41^1418^0.1714^0.6143^15^Giant Buzzard^1464:5:5,3404:4:4,5116:4:4,5636:1:1,5829:2:2,7847:5:5,11416:3:3,11418:2:2,12037:5:5^
 2965^1^0^10^10^1412^0.4012^0.2087^1^Windfury Matriarch^^
-3098^8^0^1^2^1411^0.4571^0.6301^8^Mottled Boar^3363:1:1,4865:4:4,7098:7:7^
+3098^13^0^1^2^1411^0.4535^0.6372^13^Mottled Boar^1364:1:1,3363:1:1,4865:8:8,7098:9:9^
 3099^1^0^6^6^1411^0.5441^0.3101^1^Dire Mottled Boar^769:1:1,771:1:1^
+3101^4^0^3^4^1411^0.4533^0.5760^4^Vile Familiar^117:3:3,1368:1:1^
+3124^20^0^3^3^1411^0.4168^0.6036^20^Scorpid Worker^1366:1:1,1372:1:1,1378:1:1,1380:1:1,2649:1:1,4862:9:9,4867:3:3,7099:3:3,7100:4:4,7101:5:5^
 3126^1^0^7^7^1411^0.5404^0.3411^1^Armored Scorpid^^
 3127^1^0^9^9^1411^0.5046^0.1648^1^Venomtail Scorpid^5466:1:1^
 3130^12^0^9^10^1411^0.3980^0.2922^12^Thunder Lizard^4879:7:7,8178:1:1,14089:1:1,15477:1:1,275720:4:4^
@@ -291,6 +293,7 @@ GoldScout-export 9^anm70f5lkw0y^37
 270664^5^0^37^38^2548^0.3837^0.5901^5^Venomweb Spitter^1074:1:1,4585:3:3,5637:1:1,12205:1:1^
 270667^3^0^38^39^2548^0.4763^0.6727^3^Farholde Priest^^
 275666^1^0^11^11^1411^0.5884^0.1678^1^Aggor the Young^286009:1:1^
+@i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
@@ -304,7 +307,13 @@ GoldScout-export 9^anm70f5lkw0y^37
 @i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1205^Melon Juice
+@i^1364^Ragged Leather Vest
+@i^1366^Ragged Leather Pants
+@i^1368^Ragged Leather Gloves
+@i^1372^Ragged Cloak
 @i^1377^Frayed Gloves
+@i^1378^Frayed Pants
+@i^1380^Frayed Robe
 @i^1433^Patchwork Armor
 @i^1464^Buzzard Talon
 @i^1465^Tigerbane
@@ -337,6 +346,7 @@ GoldScout-export 9^anm70f5lkw0y^37
 @i^2295^Large Boar Tusk
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2649^Flimsy Chain Belt
 @i^2672^Stringy Wolf Meat
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
@@ -442,7 +452,9 @@ GoldScout-export 9^anm70f5lkw0y^37
 @i^4732^Glyphed Cloak
 @i^4775^Cracked Bill
 @i^4784^Lifeless Stone
+@i^4862^Scorpid Worker Tail
 @i^4865^Ruined Pelt
+@i^4867^Broken Scorpid Leg
 @i^4879^Squashed Rabbit Carcass
 @i^5050^Ignition Key
 @i^5067^Serena's Head
@@ -494,6 +506,9 @@ GoldScout-export 9^anm70f5lkw0y^37
 @i^7073^Broken Fang
 @i^7084^Pattern: Crimson Silk Shoulders
 @i^7098^Splintered Tusk
+@i^7099^Severed Pincer
+@i^7100^Sticky Ichor
+@i^7101^Bug Eye
 @i^7368^Elder's Pants of the Whale
 @i^7419^Phalanx Cloak of the Prophet
 @i^7430^Twilight Robe of the Whale
@@ -705,6 +720,7 @@ GoldScout-export 9^anm70f5lkw0y^37
 @i^286009^Aggor's Belt
 @i^286646^Gill's Gills
 @i^287012^Krol'dok Warplate Gauntlets
+@q^117^1:0:0
 @q^118^1:0:0
 @q^769^1:7:1
 @q^770^0:15:0
@@ -718,7 +734,13 @@ GoldScout-export 9^anm70f5lkw0y^37
 @q^1081^1:7:1
 @q^1179^1:0:0
 @q^1205^1:0:0
+@q^1364^0:4:0
+@q^1366^0:4:0
+@q^1368^0:4:0
+@q^1372^0:4:0
 @q^1377^0:4:0
+@q^1378^0:4:0
+@q^1380^0:4:0
 @q^1433^0:4:0
 @q^1464^0:15:0
 @q^1465^2:2:0
@@ -751,6 +773,7 @@ GoldScout-export 9^anm70f5lkw0y^37
 @q^2295^0:15:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2649^0:4:0
 @q^2672^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
@@ -856,7 +879,9 @@ GoldScout-export 9^anm70f5lkw0y^37
 @q^4732^2:4:0
 @q^4775^0:15:0
 @q^4784^0:15:0
+@q^4862^1:12:0
 @q^4865^0:15:0
+@q^4867^0:15:0
 @q^4879^0:15:0
 @q^5050^1:13:0
 @q^5067^1:12:0
@@ -908,6 +933,9 @@ GoldScout-export 9^anm70f5lkw0y^37
 @q^7073^0:15:0
 @q^7084^2:9:0
 @q^7098^0:15:0
+@q^7099^0:15:0
+@q^7100^0:15:0
+@q^7101^0:15:0
 @q^7368^2:4:0
 @q^7419^2:4:0
 @q^7430^2:4:0
@@ -2490,8 +2518,10 @@ GoldScout-export 9^anm70f5lkw0y^37
 @a^2829^110:2
 @a^2831^223:3,243:9,245:1,266:1,282:1
 @a^2965^88:1
-@a^3098^249:6,269:2
+@a^3098^248:1,249:7,268:2,269:3
 @a^3099^130:1
+@a^3101^228:2,229:2
+@a^3124^228:14,248:6
 @a^3126^130:1
 @a^3127^70:1
 @a^3130^107:6,108:2,127:2,128:2
