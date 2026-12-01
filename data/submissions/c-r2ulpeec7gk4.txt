@@ -1,4 +1,4 @@
-GoldScout-export 9^r2ulpeec7gk4^30
+GoldScout-export 9^r2ulpeec7gk4^31
 587^3^0^33^34^1434^0.3409^0.1533^3^Bloodscalp Warrior^1519:2:2,4306:1:1^
 681^4^0^30^31^1434^0.3363^0.1075^4^Young Stranglethorn Tiger^1686:3:3,12202:1:1,211853:1:1^
 682^1^0^32^32^1434^0.3517^0.1716^1^Stranglethorn Tiger^1686:1:1,12202:1:1^
@@ -241,6 +241,10 @@ GoldScout-export 9^r2ulpeec7gk4^30
 12860^1^0^24^24^1440^0.6461^0.7537^1^Duriel Moonfire^^
 12896^11^0^22^23^1440^0.6520^0.7518^11^Silverwing Sentinel^1205:1:1,1751:1:1,2589:1:3,2592:3:4,4306:1:1,4538:1:1^
 12897^12^0^21^22^1440^0.6517^0.7511^12^Silverwing Warrior^2589:1:2,2592:1:2,2782:1:1^
+250873^8^0^1^1^2521^0.4510^0.2495^8^Juvenile Vuldren^2672:4:4,4865:3:3,7073:4:4,7074:4:4^
+251169^8^0^1^1^2521^0.4639^0.2618^8^Pesky Cirrusfly^1369:1:1,2211:2:2,2654:1:1,251927:6:6,251928:2:2^
+251402^3^0^2^2^2521^0.4772^0.2698^3^Cirrusfly Soldier^251928:3:3,251932:1:1^
+251404^1^0^3^3^2521^0.4820^0.2765^1^Cirrusfly Queen^251927:1:1^
 264079^3^0^27^28^1412^0.3352^0.1022^3^Gloomrise Hatchling^3167:3:3^
 264081^5^0^28^28^1412^0.3340^0.0914^5^Gloomrise Spinner^878:1:1,1081:1:1,248705:1:1,273181:3:3^
 264082^1^0^30^30^1412^0.3362^0.0700^1^Broodmother Valraxx^273658:1:1^
@@ -268,6 +272,7 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @i^1205^Melon Juice
 @i^1210^Shadowgem
 @i^1288^Large Venom Sac
+@i^1369^Ragged Leather Belt
 @i^1420^Worn Leather Bracers
 @i^1429^Patchwork Cloak
 @i^1475^Small Venom Sac
@@ -315,6 +320,7 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @i^1827^Meat Cleaver
 @i^1828^Stone War Axe
 @i^1829^Short Cutlass
+@i^2211^Bent Large Shield
 @i^2215^Wooden Shield
 @i^2219^Small Round Shield
 @i^2251^Gooey Spider Leg
@@ -324,6 +330,8 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2654^Flimsy Chain Pants
+@i^2672^Stringy Wolf Meat
 @i^2751^Green Hills of Stranglethorn - Page 27
 @i^2763^Fisherman Knife
 @i^2765^Hunting Knife
@@ -407,6 +415,7 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
 @i^4784^Lifeless Stone
+@i^4865^Ruined Pelt
 @i^4874^Clean Fishbones
 @i^4896^Kodo Liver
 @i^4897^Thunderhawk Saliva Gland
@@ -489,6 +498,8 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @i^6631^Living Root
 @i^6986^Crimson Lotus
 @i^7067^Elemental Earth
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^8150^Deeprock Salt
 @i^8365^Raw Mithril Head Trout
 @i^8748^Double Mail Coif
@@ -580,6 +591,9 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248705^Waylaid Crate: Journeyman Fabrics
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
+@i^251932^Sharpened Cirrusfly Stinger
 @i^273001^Gloomrise Toxin Sample
 @i^273181^Crystalline Silk
 @i^273658^Bloody Parchment
@@ -605,6 +619,7 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @q^1205^1:0:0
 @q^1210^2:7:1
 @q^1288^1:7:1
+@q^1369^0:4:0
 @q^1420^0:4:0
 @q^1429^0:4:0
 @q^1475^1:7:1
@@ -652,6 +667,7 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @q^1827^0:2:0
 @q^1828^0:2:0
 @q^1829^0:2:0
+@q^2211^0:4:0
 @q^2215^0:4:0
 @q^2219^0:4:0
 @q^2251^1:7:1
@@ -661,6 +677,8 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2654^0:4:0
+@q^2672^1:7:1
 @q^2751^1:12:0
 @q^2763^0:2:0
 @q^2765^0:2:0
@@ -744,6 +762,7 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @q^4605^1:0:0
 @q^4606^1:0:0
 @q^4784^0:15:0
+@q^4865^0:15:0
 @q^4874^0:15:0
 @q^4896^1:12:0
 @q^4897^1:12:0
@@ -826,6 +845,8 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @q^6631^3:2:0
 @q^6986^0:15:0
 @q^7067^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^8150^1:7:1
 @q^8365^1:7:1
 @q^8748^0:4:0
@@ -917,6 +938,9 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @q^248689^1:0:1
 @q^248702^2:0:1
 @q^248705^2:0:1
+@q^251927^0:15:0
+@q^251928^0:15:0
+@q^251932^1:2:0
 @q^273001^1:12:0
 @q^273181^1:12:0
 @q^273658^1:15:0
@@ -937,6 +961,7 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1443^Desolace
+@m^2521^Zephras Isle
 @c^118^
 @c^724^
 @c^733^
@@ -1850,6 +1875,10 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @a^12860^312:1
 @a^12896^293:2,312:5,313:4
 @a^12897^292:1,293:3,312:6,313:2
+@a^250873^89:5,108:3
+@a^251169^108:1,109:7
+@a^251402^109:3
+@a^251404^109:1
 @a^264079^26:1,46:2
 @a^264081^26:5
 @a^264082^26:1
@@ -1916,6 +1945,10 @@ GoldScout-export 9^r2ulpeec7gk4^30
 @t^6132^3:210
 @t^7873^1:164
 @t^12856^1:300
+@t^250873^7:94
+@t^251169^8:101
+@t^251402^3:348
+@t^251404^1:38
 @f^1413^0^3^200^6358:1:1,20708:1:1,20709:1:1^152:3
 @f^1424^0^6^199^21071:5:5,21113:1:1^132:6
 @f^1434^0^71^225^3820:3:3,6359:24:24,13422:10:21,21150:13:13,21151:5:7,21153:12:12,21228:4:4,21243:1:1^26:6,27:8,63:6,64:3,84:2,85:14,106:8,146:5,204:5,228:3,265:1,267:2,306:3,325:5
