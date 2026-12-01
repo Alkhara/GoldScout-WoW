@@ -1378,15 +1378,23 @@ def page_fr(s):
            drops=spaced(s["drops"])))
 
 
-def language_links(path, lang):
+# The community data the pages are built from (main() sets it), so a page's hreflang alternates name only the
+# languages its page is offered to search engines in (data_pages.indexed_in). None: every language.
+DATA = None
+
+
+def language_links(path, lang, index=True):
     """hreflang alternates and the English path of a page that exists in every language, or ("", None).
-    path is the page's own path (/de/... for German, /es/... for Spanish)."""
+    path is the page's own path (/de/... for German, /es/... for Spanish). A page kept out of search engines
+    (index=False) gets no alternates, and the alternates leave out languages whose copy is kept out."""
     english = path[len("/" + lang):] if lang != "en" else path
     if not data_pages.is_local_page(english):
         return "", None
-    links = ['<link rel="alternate" hreflang="en" href="%s%s">' % (SITE_URL, english)]
-    links += ['<link rel="alternate" hreflang="%s" href="%s/%s%s">' % (other, SITE_URL, other, english)
-              for other in data_pages.LANGUAGES]
+    langs = [other for other in ["en", *data_pages.LANGUAGES] if data_pages.indexed_in(DATA, english, other)]
+    if not index or len(langs) < 2:
+        return "", english
+    links = ['<link rel="alternate" hreflang="%s" href="%s%s%s">'
+             % (other, SITE_URL, "" if other == "en" else "/" + other, english) for other in langs]
     links.append('<link rel="alternate" hreflang="x-default" href="%s%s">' % (SITE_URL, english))
     return "\n" + "\n".join(links), english
 
@@ -1395,7 +1403,7 @@ def layout(title, description, path, body, index=True, lang="en"):
     """A data page: the site's header and footer around body. index=False keeps it out of search engines.
     lang: the page's language (German pages live under /de/)."""
     chrome = CHROME[lang]
-    alternates, english = language_links(path, lang)
+    alternates, english = language_links(path, lang, index)
     switch = lang_switch(lang, english)
     if lang == "fr":
         title, description = data_pages.french_typography(title), data_pages.french_typography(description)
@@ -2443,6 +2451,36 @@ ticket public avec votre compte GitHub.</p>
             "pour WoW Forever.", body)
 
 
+SITEMAP_LIMIT = 50000   # URLs in one sitemap file (sitemaps.org; Google reads no more)
+
+
+def write_sitemaps(paths):
+    """sitemap.xml, an index of one sitemap per language (sitemap-en.xml, sitemap-de.xml, ...), each split
+    into numbered parts if it ever passes SITEMAP_LIMIT URLs. No lastmod: every build would stamp every page
+    with the day's date, true for the prices but not the page, and Google stops trusting a sitemap's dates
+    when they always change."""
+    by_lang = {lang: [] for lang in ["en", *data_pages.LANGUAGES]}
+    for path in paths:
+        lang = path.split("/")[1]
+        by_lang[lang if lang in data_pages.LANGUAGES else "en"].append(path)
+    files = []
+    for lang, lang_paths in by_lang.items():
+        parts = [lang_paths[i:i + SITEMAP_LIMIT] for i in range(0, len(lang_paths), SITEMAP_LIMIT)]
+        for number, part in enumerate(parts, 1):
+            name = "sitemap-%s%s.xml" % (lang, "" if len(parts) == 1 else "-%d" % number)
+            lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+                     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+            lines += ["  <url><loc>%s%s</loc></url>" % (SITE_URL, path) for path in part]
+            lines.append("</urlset>")
+            (DIST / name).write_text("\n".join(lines) + "\n", encoding="utf-8")
+            files.append(name)
+    index = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    index += ["  <sitemap><loc>%s/%s</loc></sitemap>" % (SITE_URL, name) for name in files]
+    index.append("</sitemapindex>")
+    (DIST / "sitemap.xml").write_text("\n".join(index) + "\n", encoding="utf-8")
+
+
 def main():
     if DIST.exists():
         shutil.rmtree(DIST)
@@ -2464,6 +2502,8 @@ def main():
     merged = merge_data.merge([r.mobs for r in results], 1000)
     s = stats(results, merged)
     data = data_pages.Dataset(results, merged, merge_data.merge_fish([r.fishing for r in results], 1000))
+    global DATA
+    DATA = data
     s["targets"] = data_pages.targets_section(data)
     (DIST / "index.html").write_text(page(s), encoding="utf-8")
 
@@ -2566,12 +2606,7 @@ def main():
     paths += ["/fr/companion", "/fr/share", "/fr/leaderboard", "/fr/faq", "/fr/support", "/fr/"]
     (DIST / "search-fr.json").write_text(json.dumps(index_fr, ensure_ascii=False, separators=(",", ":")),
                                          encoding="utf-8")
-    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
-               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    lastmod = "<lastmod>%s</lastmod>" % s["updated_iso"] if s["updated_iso"] else ""
-    sitemap += ["  <url><loc>%s%s</loc>%s</url>" % (SITE_URL, path, lastmod) for path in paths]
-    sitemap.append("</urlset>")
-    (DIST / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
+    write_sitemaps(paths)
     robots = ["User-agent: *", "Allow: /", "Sitemap: %s/sitemap.xml" % SITE_URL]
     (DIST / "robots.txt").write_text("\n".join(robots) + "\n", encoding="utf-8")
     (DIST / "404.html").write_text(

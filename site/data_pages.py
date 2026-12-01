@@ -3,9 +3,16 @@ per mob, one per item players loot or fish up (everything but gray vendor
 trash), one per zone, one per level range, fishing by zone, and how the
 numbers work.
 
-Pages whose numbers rest on fewer than INDEX_MIN kills are built but kept out
-of search engines (noindex, left out of the sitemap) until more players loot
-there: thin pages drag down how a search engine rates the whole site.
+Thin pages are built but kept out of search engines (noindex, left out of the
+sitemap) until more players loot there: a mob page until INDEX_MOB_KILLS kills,
+an item page until players have looted it INDEX_ITEM_DROPS times, a fishing
+page until a spot has INDEX_MIN catches. A German, Spanish or French copy is
+offered only when the English page is and the game's name for the mob or item
+is recorded in that language; until then it shows the English name and is
+little more than a copy. Thin pages drag down how a search engine rates the
+whole site: after Google's November 2026 core update the site's item and mob
+pages fell from around 7th to 40th-99th in search results while searches for
+GoldScout itself kept ranking first.
 
 Names come from players' exports (@i, @m lines and mob names) and are always
 HTML-escaped. Item kinds come from @q lines (export version 4): until an item
@@ -41,7 +48,9 @@ from i18n_fr import FR, RATES_BODY as RATES_BODY_FR
 
 SITE_URL = "https://wowgoldscout.com"
 MIN_ATTEMPTS = 5                 # same threshold as the shipped community data
-INDEX_MIN = 15                   # kills (or pickpockets) before a page is offered to search engines
+INDEX_MIN = 15                   # kills (or catches) before a number counts as more than a first look
+INDEX_MOB_KILLS = 50             # kills (and pickpockets) before a mob page is offered to search engines
+INDEX_ITEM_DROPS = 10            # times players looted (or fished up) an item before its page is offered
 RARE_CLASSES = {2, 4, 9}         # weapons, armor, recipes: rare world drops
 GEM_CLASS = 3
 ADDON = Path(__file__).resolve().parent.parent / "GoldScout"
@@ -82,6 +91,28 @@ def num(n):
 
 def is_local_page(path):
     return path == "/" or any(path == prefix.rstrip("/") or path.startswith(prefix) for prefix in LOCAL_PAGES)
+
+
+_MOB_OR_ITEM = re.compile(r"^/(mob|item|fishing)/(\d+)$")
+
+
+def indexed_in(data, path, lang):
+    """Whether the page at English path is offered to search engines in lang ("en", "de", ...), as build()
+    decides. Every page but a mob, item or fishing zone page is, in every language it exists in."""
+    match = _MOB_OR_ITEM.match(path)
+    if not match or data is None:
+        return True
+    kind, key = match.group(1), int(match.group(2))
+    global LANG
+    previous, LANG = LANG, lang
+    try:
+        if kind == "mob":
+            return key in data.mobs and data.mob_indexed(key) and (lang == "en" or indexed_in(data, path, "en"))
+        if kind == "item":
+            return key in data.items and data.item_indexed(key) and (lang == "en" or indexed_in(data, path, "en"))
+        return key in data.fish_zones and fishing_zone_indexed(data, key)
+    finally:
+        LANG = previous
 
 
 def P(path):
@@ -355,11 +386,19 @@ class Dataset:
         return self.mobs[npc]["k"] + self.mobs[npc]["p"]
 
     def mob_indexed(self, npc):
-        return self.attempts(npc) >= INDEX_MIN
+        """Whether the mob's page in the language being built is offered to search engines."""
+        return self.attempts(npc) >= INDEX_MOB_KILLS and self.is_local("mobs", npc)
+
+    def item_drops(self, item):
+        """How many times players have looted, pickpocketed or fished up the item."""
+        return (sum(round(rate * attempts) for _, rate, _, attempts, _ in self.sources.get(item, ()))
+                + sum(round(rate * catches) for _, _, rate, _, catches in self.fish_sources.get(item, ())))
 
     def item_indexed(self, item):
-        return (any(attempts >= INDEX_MIN for _, _, _, attempts, _ in self.sources.get(item, ()))
-                or any(catches >= INDEX_MIN for _, _, _, _, catches in self.fish_sources.get(item, ())))
+        """Whether the item's page in the language being built is offered to search engines."""
+        recorded = (any(attempts >= INDEX_MIN for _, _, _, attempts, _ in self.sources.get(item, ()))
+                    or any(catches >= INDEX_MIN for _, _, _, _, catches in self.fish_sources.get(item, ())))
+        return recorded and self.item_drops(item) >= INDEX_ITEM_DROPS and self.is_local("items", item)
 
     def has_page(self, item):
         return item in self.sources or item in self.fish_sources
@@ -1441,9 +1480,9 @@ def build(data, links, write):
         if data.bracket_mobs(bracket):
             page(bracket_path(bracket)[1:], bracket_page(data, bracket, links))
     for npc in sorted(data.mobs):
-        page("mob/%d" % npc, mob_page(data, npc, links), data.mob_indexed(npc))
+        page("mob/%d" % npc, mob_page(data, npc, links), indexed_in(data, "/mob/%d" % npc, LANG))
     for item in data.items:
-        page("item/%d" % item, item_page(data, item, links), data.item_indexed(item))
+        page("item/%d" % item, item_page(data, item, links), indexed_in(data, "/item/%d" % item, LANG))
     for map_id in sorted(data.zones):
         page("zone/%d" % map_id, zone_page(data, map_id, links))
     if data.fish:

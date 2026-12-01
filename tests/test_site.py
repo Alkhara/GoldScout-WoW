@@ -126,7 +126,7 @@ class DataPagesTests(unittest.TestCase):
     def test_item_pages_and_farms(self):
         paths, pages, _ = self.build(dataset())
         self.assertIn("/item/3730", paths)
-        self.assertIn("/item/14728", paths)                 # gear gets a page too
+        self.assertIn("item/14728.html", pages)             # gear gets a page too
         self.assertNotIn("item/11407.html", pages)          # gray vendor trash doesn't
         title, _, item = pages["item/3730.html"]
         self.assertEqual(title, "Where to farm Big Bear Meat (WoW Forever)")
@@ -146,13 +146,49 @@ class DataPagesTests(unittest.TestCase):
         self.assertEqual([source[0] for source in data.sources[3730]], [3809, 4054])
 
     def test_thin_pages_stay_out_of_search(self):
+        self.assertEqual((data_pages.INDEX_MOB_KILLS, data_pages.INDEX_ITEM_DROPS), (50, 10))
         paths, pages, index = self.build(dataset())
-        self.assertTrue(index["mob/3809.html"])             # 20 kills
-        self.assertFalse(index["mob/4054.html"])            # 10 kills: built, but noindex and not in the sitemap
-        self.assertIn("mob/4054.html", pages)
-        self.assertNotIn("/mob/4054", paths)
+        self.assertFalse(index["mob/3809.html"])            # 20 kills: built, but noindex and not in the sitemap
+        self.assertIn("mob/3809.html", pages)
+        self.assertNotIn("/mob/3809", paths)
+        self.assertTrue(index["item/3730.html"])            # looted 10 times
+        more = V4.replace("3809^20^0^21^22^1440^0.5400^0.5400^20^Ashenvale Bear^3730:8:8",
+                          "3809^60^0^21^22^1440^0.5400^0.5400^60^Ashenvale Bear^3730:24:24")
+        paths, pages, index = self.build(dataset(more))
+        self.assertTrue(index["mob/3809.html"])             # 60 kills
+        self.assertIn("/mob/3809", paths)
+        self.assertFalse(index["mob/4054.html"])            # 10 kills
+        self.assertTrue(index["item/3730.html"])            # looted 26 times
+        self.assertFalse(index["item/3702.html"])           # 4 times, even from a mob with 60 kills
         self.assertFalse(index["item/1205.html"])           # only from the 10-kill mob
-        self.assertTrue(index["item/3730.html"])
+
+    def test_translations_are_offered_only_with_the_name_in_that_language(self):
+        more = V4.replace("3809^20^0^21^22^1440^0.5400^0.5400^20^Ashenvale Bear^3730:8:8,3702:4:4",
+                          "3809^60^0^21^22^1440^0.5400^0.5400^60^Ashenvale Bear^3730:24:24,3702:12:12")
+        data = dataset(more)
+        data.local_names["de"]["items"][3730] = "Großes Bärenfleisch"
+        data.local_names["de"]["mobs"].pop(3809, None)
+        self.assertTrue(data_pages.indexed_in(data, "/item/3730", "de"))
+        self.assertFalse(data_pages.indexed_in(data, "/item/3702", "de"))   # no German name yet: English shows
+        self.assertTrue(data_pages.indexed_in(data, "/item/3702", "en"))
+        self.assertFalse(data_pages.indexed_in(data, "/mob/3809", "de"))
+        self.assertFalse(data_pages.indexed_in(data, "/item/1205", "de"))   # not offered in English either
+        german = {}
+        data_pages.build_language("de", data, LINKS, lambda path, *page, index=True: german.update({path: index}))
+        self.assertEqual((german["item/3730.html"], german["item/3702.html"]), (True, False))
+        build = site_build()
+        build.DATA = data
+        try:
+            english = build.layout("T", "D", "/item/3730", "<p>x</p>")
+            self.assertIn('hreflang="de" href="https://wowgoldscout.com/de/item/3730"', english)
+            self.assertNotIn('<link rel="alternate" hreflang="fr"', english)   # no French name: no French copy
+            alone = build.layout("T", "D", "/item/3702", "<p>x</p>")
+            self.assertNotIn("<link rel=\"alternate\"", alone)          # English only: nothing to point to
+            self.assertIn('class="lang-switch"', alone)                   # visitors can still switch
+            thin = build.layout("T", "D", "/de/item/3702", "<p>x</p>", index=False, lang="de")
+            self.assertNotIn("<link rel=\"alternate\"", thin)
+        finally:
+            build.DATA = None
 
     def test_pickpocket_sources(self):
         rogue = V4.replace("4054^10^0^24^25", "4054^10^20^24^25").replace(
