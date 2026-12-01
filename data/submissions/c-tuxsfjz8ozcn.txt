@@ -1,4 +1,4 @@
-GoldScout-export 9^tuxsfjz8ozcn^38
+GoldScout-export 9^tuxsfjz8ozcn^39
 1501^9^0^1^1^1420^0.3166^0.6357^9^Mindless Zombie^159:1:1,1368:1:1,1372:1:1,2589:3:3,4604:3:3^
 1502^11^0^1^2^1420^0.3187^0.6374^11^Wretched Zombie^159:1:1,1376:1:1,2589:1:1,4604:3:3^
 1504^10^0^2^3^1420^0.2886^0.5758^10^Young Night Web Spider^1476:7:7,2210:1:1,7100:1:1,7101:3:3^
@@ -338,10 +338,20 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 4499^1^0^30^30^1441^0.2389^0.4329^1^Rok'Alim the Pounder^4784:1:1,5741:1:1,5844:1:1,15126:1:1^
 4504^1^0^37^37^1416^0.3937^0.7232^1^Frostmaw^5811:1:1^
 4548^1^0^30^30^1441^0.1675^0.2202^1^Steelsnap^5837:1:1^
+4634^1^0^31^32^1443^0.7294^0.4397^1^Kolkar Mauler^^
+4635^4^0^31^32^1443^0.7326^0.4420^4^Kolkar Windchaser^4306:2:3,254432:1:1^
+4636^1^0^33^33^1443^0.7355^0.4885^1^Kolkar Battle Lord^4306:1:2^
+4637^1^0^32^33^1443^0.7322^0.4339^1^Kolkar Destroyer^^
 4654^1^0^37^38^1443^0.2995^0.6241^1^Maraudine Scout^^
 4664^2^0^31^31^1443^0.5406^0.2996^2^Burning Blade Reaver^4306:1:2,6986:1:1,20310:1:1^
 4666^5^0^32^32^1443^0.5516^0.2974^5^Burning Blade Felsworn^4306:1:1^
+4670^4^0^31^32^1443^0.7634^0.2728^4^Hatefury Rogue^213543:1:1^
+4672^3^0^31^32^1443^0.7429^0.2591^3^Hatefury Felsworn^4306:1:2^
+4673^1^0^33^33^1443^0.7695^0.2629^1^Hatefury Betrayer^^
+4674^2^0^32^33^1443^0.7417^0.2473^2^Hatefury Shadowstalker^4306:2:4^
+4675^2^0^32^33^1443^0.7589^0.2505^2^Hatefury Hellcaller^2289:1:1,4306:1:1^
 5409^5^0^24^24^1413^0.4489^0.7193^5^Harvester Swarm^^
+5600^1^0^35^35^1443^0.7333^0.4317^1^Khan Dez'hepah^6066:1:1^
 5806^3^0^24^25^1442^0.3636^0.1471^3^Treant Ally^^
 5837^1^0^15^15^1413^0.4230^0.2690^1^Stonearm^6551:1:1^
 5839^8^0^43^44^1427^0.6362^0.5747^8^Dark Iron Geologist^3928:1:1,4338:3:5^
@@ -878,6 +888,7 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 @i^2222^Tower Shield
 @i^2251^Gooey Spider Leg
 @i^2287^Haunch of Meat
+@i^2289^Scroll of Strength II
 @i^2409^Pattern: Dark Leather Tunic
 @i^2449^Earthroot
 @i^2452^Swiftthistle
@@ -1200,6 +1211,7 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 @i^5867^Etched Phial
 @i^5871^Large Hoof
 @i^5877^Cracked Silithid Carapace
+@i^6066^Khan Dez'hepah's Head
 @i^6149^Greater Mana Potion
 @i^6293^Dried Bat Blood
 @i^6300^Husk Fragment
@@ -1582,6 +1594,7 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 @i^253597^Lowlands Galestrider Tenderloin
 @i^253710^Bruuz's Dorsal Fin
 @i^254120^Pattern: Earthenweave Mantle
+@i^254432^Carved Centaur Totem
 @i^255663^Windstone
 @i^255723^Manual: Greater Healing Potion
 @i^256036^Handful of Dirt
@@ -1789,6 +1802,7 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 @q^2222^0:4:0
 @q^2251^1:7:1
 @q^2287^1:0:0
+@q^2289^1:0:0
 @q^2409^2:9:0
 @q^2449^1:7:1
 @q^2452^1:7:1
@@ -2111,6 +2125,7 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 @q^5867^1:12:0
 @q^5871^0:15:0
 @q^5877^1:12:0
+@q^6066^1:12:0
 @q^6149^1:0:0
 @q^6293^0:15:0
 @q^6300^0:15:0
@@ -2493,6 +2508,7 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 @q^253597^1:12:0
 @q^253710^1:12:0
 @q^254120^2:9:0
+@q^254432^2:15:0
 @q^255663^1:0:0
 @q^255723^2:9:0
 @q^256036^0:15:0
@@ -4263,10 +4279,20 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 @a^4499^164:1
 @a^4504^287:1
 @a^4548^83:1
+@a^4634^174:1
+@a^4635^174:3,194:1
+@a^4636^194:1
+@a^4637^174:1
 @a^4654^245:1
 @a^4664^110:1,130:1
 @a^4666^110:1,111:2,130:1,131:1
+@a^4670^114:1,115:2,135:1
+@a^4672^114:3
+@a^4673^115:1
+@a^4674^94:2
+@a^4675^95:1,115:1
 @a^5409^288:5
+@a^5600^174:1
 @a^5806^47:2,67:1
 @a^5837^108:1
 @a^5839^133:1,232:1,252:6
@@ -4788,9 +4814,18 @@ GoldScout-export 9^tuxsfjz8ozcn^38
 @t^4481^1:70
 @t^4504^1:59
 @t^4548^1:29
+@t^4635^4:536
+@t^4636^1:40
+@t^4637^1:18
 @t^4664^2:58
 @t^4666^4:122
+@t^4670^4:113
+@t^4672^3:177
+@t^4673^1:54
+@t^4674^2:38
+@t^4675^2:43
 @t^5409^5:80
+@t^5600^1:35
 @t^5806^3:181
 @t^7360^2:90
 @t^9524^1:228
