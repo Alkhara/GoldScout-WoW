@@ -1,4 +1,4 @@
-GoldScout-export 9^2dzfelkoskp3^13
+GoldScout-export 9^2dzfelkoskp3^14
 1783^25^0^50^51^1422^0.3639^0.5757^25^Skeletal Flayer^4019:1:1,7972:2:2,8766:1:1,8948:1:1,9296:1:1,12840:6:6,13446:1:1,14047:5:6,14619:7:7^
 1784^19^0^51^52^1422^0.3676^0.5769^19^Skeletal Sorcerer^4425:1:1,7972:3:3,8766:1:1,12840:3:3,13446:1:1,14047:1:2,14619:8:8^
 1787^4^0^54^55^1422^0.4115^0.6555^4^Skeletal Executioner^14047:1:1,248699:1:1^
@@ -25,9 +25,9 @@ GoldScout-export 9^2dzfelkoskp3^13
 7046^1^0^56^58^1428^0.2930^0.4519^1^Searscale Drake^4557:1:1^
 7048^2^0^53^54^1428^0.3504^0.5467^2^Scalding Broodling^^
 7049^6^0^55^56^1428^0.2681^0.5929^6^Flamescale Broodling^4557:1:1,7910:1:1,8146:1:1^
-7448^14^0^55^57^1452^0.6205^0.4395^14^Chillwind Chimaera^6444:3:3,6826:6:6,12444:4:4,248698:1:1,281018:1:1,281241:4:4^
+7448^17^0^55^57^1452^0.6268^0.4134^17^Chillwind Chimaera^6444:3:3,6826:7:7,12444:7:7,248698:1:1,281018:1:1,281241:4:4^
 7449^3^0^57^59^1452^0.6018^0.5996^3^Chillwind Ravager^6444:1:1,12444:1:1,281241:1:1^
-7455^1^0^56^56^1452^0.6303^0.3422^1^Winterspring Owl^281242:1:1^
+7455^5^0^54^56^1452^0.6447^0.3189^5^Winterspring Owl^5117:1:1,11417:2:2,11419:1:1,12207:1:1,14961:1:1,15420:2:6,281242:3:3^
 8561^1^0^58^58^1423^0.6366^0.1033^1^Mossflayer Shadowhunter^^
 8562^1^0^59^59^1423^0.6325^0.0923^1^Mossflayer Cannibal^^
 8596^2^0^53^54^1423^0.4214^0.6626^2^Plaguehound Runt^4583:1:1,4584:1:1^
@@ -123,6 +123,7 @@ GoldScout-export 9^2dzfelkoskp3^13
 @i^4608^Raw Black Truffle
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
+@i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5758^Mithril Lockbox
@@ -168,6 +169,8 @@ GoldScout-export 9^2dzfelkoskp3^13
 @i^11408^Bear Jaw
 @i^11409^Bear Flank
 @i^11411^Large Bear Bone
+@i^11417^Feathery Wing
+@i^11419^Mysterious Unhatched Egg
 @i^11510^Lar'korwi's Head
 @i^11610^Plans: Dark Iron Pulverizer
 @i^11625^Enthralled Sphere
@@ -193,6 +196,7 @@ GoldScout-export 9^2dzfelkoskp3^13
 @i^12184^Raptor Flesh
 @i^12203^Red Wolf Meat
 @i^12205^White Spider Meat
+@i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12223^Meaty Bat Wing
 @i^12444^Uncracked Chillwind Horn
@@ -209,8 +213,10 @@ GoldScout-export 9^2dzfelkoskp3^13
 @i^13853^Slab of Carrion Worm Meat
 @i^14047^Runecloth
 @i^14619^Skeletal Fragments
+@i^14961^High Chief's Crown of the Beast
 @i^15255^Gallant Flamberge of the Bandit
 @i^15275^Thaumaturgist Staff of the Wolf
+@i^15420^Ironfeather
 @i^15748^Pattern: Heavy Scorpid Leggings
 @i^15785^Zaeldarr's Head
 @i^17682^Book: Gift of the Wild
@@ -260,6 +266,7 @@ GoldScout-export 9^2dzfelkoskp3^13
 @q^4608^1:0:0
 @q^4784^0:15:0
 @q^4787^0:15:0
+@q^5117^1:12:0
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5758^2:15:0
@@ -305,6 +312,8 @@ GoldScout-export 9^2dzfelkoskp3^13
 @q^11408^0:15:0
 @q^11409^0:15:0
 @q^11411^0:2:0
+@q^11417^0:15:0
+@q^11419^0:15:0
 @q^11510^1:12:0
 @q^11610^3:9:0
 @q^11625^3:4:0
@@ -330,6 +339,7 @@ GoldScout-export 9^2dzfelkoskp3^13
 @q^12184^1:7:1
 @q^12203^1:7:1
 @q^12205^1:7:1
+@q^12207^1:7:1
 @q^12208^1:7:1
 @q^12223^1:7:1
 @q^12444^1:12:0
@@ -346,8 +356,10 @@ GoldScout-export 9^2dzfelkoskp3^13
 @q^13853^1:12:0
 @q^14047^1:7:1
 @q^14619^1:12:0
+@q^14961^2:4:0
 @q^15255^2:2:0
 @q^15275^2:2:0
+@q^15420^1:7:1
 @q^15748^2:9:0
 @q^15785^1:12:0
 @q^17682^3:9:0
@@ -561,9 +573,9 @@ GoldScout-export 9^2dzfelkoskp3^13
 @a^7046^185:1
 @a^7048^207:1,227:1
 @a^7049^184:1,225:2,226:1,245:1,284:1
-@a^7448^132:1,133:2,171:2,191:3,192:3,213:3
+@a^7448^112:1,113:2,132:1,133:2,171:2,191:3,192:3,213:3
 @a^7449^232:1,251:1,252:1
-@a^7455^132:1
+@a^7455^112:1,113:1,132:3
 @a^8561^52:1
 @a^8562^32:1
 @a^8596^248:1,268:1
@@ -607,9 +619,9 @@ GoldScout-export 9^2dzfelkoskp3^13
 @t^7029^1:1
 @t^7048^2:204
 @t^7049^4:425
-@t^7448^13:985
+@t^7448^15:1069
 @t^7449^2:381
-@t^7455^1:17
+@t^7455^5:174
 @t^8561^1:107
 @t^8596^2:283
 @t^8600^5:1067
