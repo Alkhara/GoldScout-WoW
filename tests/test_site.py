@@ -245,10 +245,57 @@ class DataPagesTests(unittest.TestCase):
         self.assertIn("Big Bear Meat 40%", description)
         _, description, body = data_pages.item_page(data, 3730, LINKS)
         self.assertIn("Big Bear Meat is a crafting reagent in WoW Forever. GoldScout players have looted it from "
-                      "2 mobs; the best source is Ashenvale Bear (level 21-22, Ashenvale), "
-                      "which gave it on 40% of 20 kills.", body)
+                      "2 mobs; the best farm is Ashenvale Bear (level 21-22, Ashenvale), "
+                      "which gave it on 40% of 20 kills.", body)   # no timed kills: no promise per hour
         self.assertIn("and 1 other mob in", description)
         self.assertIn('href="/item/3702"', body)          # other items the same mobs drop
+        self.assertIn('<p class=facts>Best farm: <a href="/mob/3809">Ashenvale Bear</a> &middot; '
+                      '<a href="/zone/1440">Ashenvale</a></p>', body)
+        self.assertIn('<a href="/farms/levels-21-30">Levels 21-30</a>', body)   # up to the best farm's range
+        self.assertNotIn("Updated", body)                  # no data date given
+
+    def test_the_best_farm_is_not_a_lucky_rare_spawn(self):
+        # A rare spawn with 92% over 38 kills tops the table by chance, but a bear with 2,000 kills is the farm.
+        rare = V4.replace("^Laughing Sister & Co's^3730:2:2", "^Laughing Sister & Co's^3730:2:2") + (
+            "5000^38^0^56^56^1440^0.5^0.5^38^Ursius^3730:35:35^\n")
+        common = rare.replace("3809^20^0^21^22^1440^0.5400^0.5400^20^Ashenvale Bear^3730:8:8",
+                              "3809^2000^0^21^22^1440^0.5400^0.5400^2000^Ashenvale Bear^3730:760:760")
+        data = dataset(common)
+        self.assertEqual(data.sources[3730][0][0], 5000)   # first in the table: the best chance per kill
+        self.assertEqual(data_pages.best_farm(data, data.sources[3730])[0], 3809)
+        _, _, body = data_pages.item_page(data, 3730, LINKS)
+        self.assertIn("the best farm is Ashenvale Bear", body)
+        self.assertNotIn("Help fill this in.</b> Its best source", body)   # the farm is solid: nothing to nag
+        data = dataset(rare)                               # no solid source yet: the best of the thin ones
+        self.assertEqual(data_pages.best_farm(data, data.sources[3730])[0], 5000)
+
+    def test_per_hour_text(self):
+        self.assertEqual(data_pages.per_hour_text(27.4), "about 27 an hour")
+        self.assertEqual(data_pages.per_hour_text(1.0), "about one an hour")
+        self.assertEqual(data_pages.per_hour_text(0.3), "about one every 3 hours")
+        self.assertEqual(data_pages.per_hour_text(0.01), "")   # rarer than once a day: no promise
+
+    def test_pages_show_the_data_date_and_pace(self):
+        data = dataset()
+        timed = merge_data.PACE_MIN_KILLS                       # timed kills at 80 an hour, by enough players
+        data.mobs[3809].update(t=timed, s=3600 * timed / 80, tp=merge_data.PACE_MIN_PLAYERS)
+        data_pages.UPDATED = datetime.date(2026, 12, 1)
+        try:
+            _, _, mob = data_pages.mob_page(data, 3809, LINKS)
+            _, _, item = data_pages.item_page(data, 3730, LINKS)
+            data_pages.LANG = "de"
+            try:
+                _, _, german = data_pages.mob_page(data, 3809, LINKS)
+            finally:
+                data_pages.LANG = "en"
+        finally:
+            data_pages.UPDATED = None
+        self.assertIn("Updated December 1, 2026", mob)
+        self.assertIn("Updated December 1, 2026", item)
+        self.assertIn("which gave it on 40% of 20 kills, about 32 an hour.", item)   # 40% at 80 timed kills an hour
+        self.assertIn("Aktualisiert am 1. Dezember 2026", german)
+        self.assertIn("about 80 kills an hour", mob)
+        self.assertNotIn("kills an hour", data_pages.mob_page(dataset(), 3809, LINKS)[2])   # untimed: no pace
 
     def test_zone_pages_and_links(self):
         data = dataset()

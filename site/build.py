@@ -2504,6 +2504,7 @@ def main():
     data = data_pages.Dataset(results, merged, merge_data.merge_fish([r.fishing for r in results], 1000))
     global DATA
     DATA = data
+    data_pages.UPDATED = datetime.date.fromisoformat(s["updated_iso"]) if s.get("updated_iso") else None
     s["targets"] = data_pages.targets_section(data)
     (DIST / "index.html").write_text(page(s), encoding="utf-8")
 

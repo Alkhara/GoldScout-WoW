@@ -276,10 +276,16 @@ DE = {
     "GoldScout players have pickpocketed it from %d mobs;": "GoldScout-Spieler haben es %d Gegnern gestohlen;",
     "GoldScout players have fished it up in %d zone;": "GoldScout-Spieler haben es in %d Gebiet geangelt;",
     "GoldScout players have fished it up in %d zones;": "GoldScout-Spieler haben es in %d Gebieten geangelt;",
-    "the best source is %s%s, which gave it on %s of %s kills.":
-        "die beste Quelle ist %s%s, mit dem Gegenstand bei %s von %s Kills.",
-    "the best source is %s%s, which gave it on %s of %s pickpockets.":
-        "die beste Quelle ist %s%s, mit dem Gegenstand bei %s von %s Taschendiebstählen.",
+    "the best farm is %s%s, which gave it on %s of %s kills":
+        "die beste Farm ist %s%s, mit dem Gegenstand bei %s von %s Kills",
+    "the best farm is %s%s, which gave it on %s of %s pickpockets":
+        "die beste Farm ist %s%s, mit dem Gegenstand bei %s von %s Taschendiebstählen",
+    "about %s an hour": "etwa %s pro Stunde",
+    "about one an hour": "etwa einer pro Stunde",
+    "about one every %d hours": "etwa einer alle %d Stunden",
+    "Best farm: %s": "Beste Farm: %s",
+    "about %s kills an hour": "etwa %s Kills pro Stunde",
+    "Updated %s": "Aktualisiert am %s",
     "the best spot is %s in %s, which gave it on %s of %s catches.":
         "der beste Ort ist %s in %s, mit dem Gegenstand bei %s von %s Fängen.",
     "It's also fished up in %d zone.": "Geangelt wird es außerdem in %d Gebiet.",

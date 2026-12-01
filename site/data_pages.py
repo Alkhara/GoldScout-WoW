@@ -828,6 +828,11 @@ def mob_page(data, npc, links):
     if zone_id is not None:
         facts.append(zone_link(data, npc))
     facts.append(T("%s kills recorded %s") % (num(entry["k"]), badge(entry["k"])))
+    pace, timed = data.kills_per_hour(npc)
+    if timed:
+        facts.append(T("about %s kills an hour") % num(round(pace)))
+    if UPDATED:
+        facts.append(updated_text())
     best = data.best_drops(npc)
     worth = ""
     if best:
@@ -908,11 +913,35 @@ def fish_source_table(data, item, sources):
                % CATCHES_PER_HOUR))
 
 
+def source_pace(data, source):
+    """Kills (or pickpockets) an hour for one of an item's sources."""
+    npc, _, _, _, per = source
+    return data.kills_per_hour(npc)[0] if per == "kill" else PICKS_PER_HOUR
+
+
+def best_farm(data, sources):
+    """The source to farm an item from: the most of it an hour at the low end of its chance's range, among
+    sources with solid rates (SOLID+ kills) when there are any. The table ranks by chance per kill, where a rare
+    spawn with a lucky few dozen kills can come first (Ursius: 92% of 38 kills), but nobody farms a rare spawn."""
+    solid = [source for source in sources if source[3] >= SOLID] or sources
+    return max(solid, key=lambda source: (data.cautious(source) * source_pace(data, source), -source[0]))
+
+
+def per_hour_text(count):
+    """ "about 27 an hour", "about one every 3 hours", or "" for rarer than one a day."""
+    if count >= 1.5:
+        return T("about %s an hour") % num(round(count))
+    if count >= 0.75:
+        return T("about one an hour")
+    hours = round(1 / count) if count > 0 else 0
+    return T("about one every %d hours") % hours if 0 < hours <= 24 else ""
+
+
 def item_need(data, item):
-    """cta() sentence for an item whose best source is still thin."""
+    """cta() sentence for an item whose best farm is still thin."""
     sources, fishing = data.sources.get(item, []), data.fish_sources.get(item, [])
     if sources:
-        npc, _, _, attempts, per = sources[0]
+        npc, _, _, attempts, per = best_farm(data, sources)
         return kills_needed(T("Its best source, %s,") % data.mob_name(npc), attempts,
                             "kills" if per == "kill" else "pickpockets")
     map_id, spot, _, _, catches = fishing[0]
@@ -936,19 +965,29 @@ def item_page(data, item, links):
     picks = [source for source in sources if source[4] == "pickpocket"]
     kind = T(KIND_TEXT[data.kind(item)])
     fish_zones = len({source[0] for source in fishing})
+    facts = []
     if sources:
-        top_npc, top_rate, _, top_attempts, top_per = sources[0]
+        best = best_farm(data, sources)
+        top_npc, top_rate, top_stack, top_attempts, top_per = best
         where = source_where(data, top_npc)
         count = len({source[0] for source in sources})
         looted = (plural(count, "GoldScout players have looted it from %d mob;",
                          "GoldScout players have looted it from %d mobs;") if kills else
                   plural(count, "GoldScout players have pickpocketed it from %d mob;",
                          "GoldScout players have pickpocketed it from %d mobs;"))
+        # Only at a pace players timed: the default 70 kills an hour would promise 66 Margol's Horns an hour
+        # from Margol the Rager, one named mob.
+        timed = top_per == "kill" and data.kills_per_hour(top_npc)[1]
+        hourly = per_hour_text(top_rate * top_stack * source_pace(data, best)) if timed else ""
         summary = (T("%s is %s in WoW Forever.") % (name, kind) + " " + looted + " "
-                   + (T("the best source is %s%s, which gave it on %s of %s kills.") if top_per == "kill" else
-                      T("the best source is %s%s, which gave it on %s of %s pickpockets."))
+                   + (T("the best farm is %s%s, which gave it on %s of %s kills") if top_per == "kill" else
+                      T("the best farm is %s%s, which gave it on %s of %s pickpockets"))
                    % (data.mob_name(top_npc), " (%s)" % where if where else "", percent(top_rate),
-                      num(top_attempts)))
+                      num(top_attempts))
+                   + (", " + hourly if hourly else "") + ".")
+        facts.append(T("Best farm: %s") % mob_link(data, top_npc))
+        if data.zone_id(top_npc) is not None:
+            facts.append(zone_link(data, top_npc))
         if fishing:
             summary += " " + plural(fish_zones, "It's also fished up in %d zone.", "It's also fished up in %d zones.")
         others = count - 1
@@ -991,13 +1030,17 @@ def item_page(data, item, links):
         sections.append("<h2>%s</h2><p class=sub>%s</p>%s" % (
             T("Farm these at the same time"), T("Other items from the same mobs and fishing spots."),
             link_list(item_link(data, other) for other in related[:RELATED])))
-    trail = [("/", T("Home")), ("/fishing" if not sources else "/farms",
-                                T("Fishing") if not sources else T("Farms by level")), ("/item/%d" % item, name)]
+    # Up to the best farm's level range (or Fishing), so the page sits under the overview pages that rank it.
+    trail = ((farms_trail(data, top_npc) if sources else [("/", T("Home")), ("/fishing", T("Fishing"))])
+             + [("/item/%d" % item, name)])
+    if UPDATED:
+        facts.append(updated_text())
     price = ('<p class=facts>%s <b data-price="%d">%s</b> <span class=small data-qty="%d"></span></p>'
              % (T("Lowest price:"), item, LOADING, item))
-    body = ("%s<h1>%s</h1><p class=summary>%s</p>%s%s%s%s"
-            % (crumbs(trail), item_html(data, item), e(summary), price_bar(), price, "".join(sections),
-               cta(links, item_need(data, item))))
+    body = ("%s<h1>%s</h1>%s<p class=summary>%s</p>%s%s%s%s"
+            % (crumbs(trail), item_html(data, item),
+               "<p class=facts>%s</p>" % " &middot; ".join(facts) if facts else "", e(summary), price_bar(), price,
+               "".join(sections), cta(links, item_need(data, item))))
     title = (T("Where to farm %s (WoW Forever)") if sources else T("Where to fish %s (WoW Forever)")) % name
     return title, description, body
 
@@ -1415,6 +1458,22 @@ MONTHS = {"en": ("January", "February", "March", "April", "May", "June", "July",
                  "noviembre", "diciembre"),
           "fr": ("janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre",
                  "novembre", "décembre")}
+
+
+UPDATED = None   # the day of the community data the pages are built from (site/build.py sets it); None: not shown
+
+
+def updated_text():
+    """ "Updated December 1, 2026" in the page language: a mob or item page's numbers change with every day's
+    data, and a visible date shows visitors (and search engines) they're current."""
+    day = UPDATED
+    if LANG == "en":
+        text = "%s, %d" % (day_text(day), day.year)
+    elif LANG == "es":
+        text = "%s de %d" % (day_text(day), day.year)
+    else:
+        text = "%s %d" % (day_text(day), day.year)
+    return T("Updated %s") % text
 
 
 def day_text(day):
