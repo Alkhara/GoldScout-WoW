@@ -1,4 +1,6 @@
-GoldScout-export 9^2kg1v25x82h1^6
+GoldScout-export 9^2kg1v25x82h1^7
+92^5^0^39^40^1418^0.2921^0.6087^5^Rock Elemental^4552:2:2,4553:1:1,4627:3:3,4784:2:2,7067:1:1,7912:1:1,8150:2:2^
+2735^24^0^37^39^1418^0.1929^0.4383^24^Lesser Rock Elemental^3864:1:1,4552:4:4,4553:7:7,4626:10:10,4784:15:15,7067:4:4,7440:1:1,7912:4:5,8150:7:7^
 3560^12^0^56^57^2482^0.3486^0.7130^12^Healing Ward^^
 6194^1^0^48^48^1447^0.4149^0.5233^1^Spitelash Serpent Guard^^
 6195^1^0^52^52^1447^0.3875^0.5422^1^Spitelash Siren^8959:1:2^
@@ -32,15 +34,25 @@ GoldScout-export 9^2kg1v25x82h1^6
 276138^5^0^56^57^2482^0.4961^0.7218^5^Subjugated Assistant^^
 278137^4^0^55^56^2482^0.6568^0.7341^4^Fungal Bloom^^
 @i^3671^Lifeless Skull
+@i^3864^Citrine
 @i^3972^Smooth Cloak
+@i^4552^Smooth Stone Chip
+@i^4553^Jagged Piece of Stone
+@i^4626^Small Stone Shard
+@i^4627^Large Stone Slab
+@i^4784^Lifeless Stone
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
 @i^5120^Long Tail Hair
 @i^5471^Stag Meat
 @i^5566^Broken Antler
 @i^6530^Nightcrawlers
+@i^7067^Elemental Earth
+@i^7440^Sentinel Trousers of Intellect
+@i^7912^Solid Stone
 @i^7972^Ichor of Undeath
 @i^8146^Wicked Claw
+@i^8150^Deeprock Salt
 @i^8766^Morning Glory Dew
 @i^8839^Blindweed
 @i^8948^Dried King Bolete
@@ -78,15 +90,25 @@ GoldScout-export 9^2kg1v25x82h1^6
 @i^281242^Winterspring Owl Feather
 @i^282028^Broken Frond of Celastrus
 @q^3671^0:15:0
+@q^3864^2:7:1
 @q^3972^0:4:0
+@q^4552^0:15:0
+@q^4553^0:15:0
+@q^4626^1:12:0
+@q^4627^1:12:0
+@q^4784^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
 @q^5120^0:15:0
 @q^5471^1:7:1
 @q^5566^0:15:0
 @q^6530^1:0:0
+@q^7067^1:7:1
+@q^7440^2:4:0
+@q^7912^1:7:1
 @q^7972^1:7:1
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8766^1:0:0
 @q^8839^1:7:1
 @q^8948^1:0:0
@@ -123,6 +145,7 @@ GoldScout-export 9^2kg1v25x82h1^6
 @q^278091^1:12:0
 @q^281242^1:12:0
 @q^282028^1:12:0
+@m^1418^Badlands
 @m^1447^Azshara
 @m^1452^Winterspring
 @m^2482^Mount Hyjal
@@ -490,6 +513,8 @@ GoldScout-export 9^2kg1v25x82h1^6
 @c^279982^
 @c^279990^
 @c^286152^
+@a^92^142:2,307:3
+@a^2735^142:2,163:11,164:4,183:1,184:6
 @a^3560^266:2,267:3,286:4,287:1,306:1,326:1
 @a^6194^208:1
 @a^6195^207:1
@@ -522,6 +547,8 @@ GoldScout-export 9^2kg1v25x82h1^6
 @a^269213^233:1
 @a^276138^269:1,289:1,290:2,310:1
 @a^278137^293:4
+@t^92^5:536
+@t^2735^23:786
 @t^3560^12:1154
 @t^6194^1:103
 @t^7452^1:36

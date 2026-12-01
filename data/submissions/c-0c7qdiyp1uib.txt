@@ -1,4 +1,4 @@
-GoldScout-export 9^0c7qdiyp1uib^10
+GoldScout-export 9^0c7qdiyp1uib^12
 522^1^0^35^35^1431^0.1869^0.4225^1^Mor'Ladim^3514:1:1^
 570^3^0^28^29^1431^0.1780^0.3362^3^Devora-Cérebros^887:1:1,2592:1:1,5529:1:1,6530:1:1^
 587^4^0^33^34^1434^0.3081^0.1857^4^Guerreiro Sanguescalpo^1519:2:2,1520:1:1,4306:1:1^
@@ -93,9 +93,19 @@ GoldScout-export 9^0c7qdiyp1uib^10
 2089^5^0^26^26^1437^0.1714^0.2812^5^Crocolisco do Pantanal Gigante^770:2:2,3348:5:5,3667:3:3^
 2091^1^0^32^32^1437^0.5171^0.5263^1^Chefe Nek'rosh^3625:1:1^
 2108^1^0^29^29^1437^0.3903^0.4662^1^Garneg Carbocrânio^6200:1:1^
+2552^1^0^30^30^1417^0.3577^0.4923^1^Troll Cascasseca^1708:1:1,216483:1:1^
+2553^1^0^32^32^1417^0.3517^0.4628^1^Lança-sombras Cascasseca^4503:1:1^
+2554^5^0^32^33^1417^0.7285^0.6453^5^Arremessador Cascasseca^1708:1:1,4306:1:2,4503:4:4^
+2555^13^0^33^34^1417^0.7094^0.6688^13^Mandingueiro Cascasseca^3771:1:1,3806:1:1,4306:5:8,4503:3:3,4522:4:4,7460:1:1,8747:1:1^
+2556^14^0^34^35^1417^0.6884^0.7348^14^Caçador de Cabeças Cascasseca^4306:2:3,4338:1:1,4503:2:2,7331:1:1,11166:1:1,216483:3:3^
+2557^2^0^35^36^1417^0.6805^0.7948^2^Caçador Sombrio Cascasseca^4306:1:2,5040:1:1^
+2570^3^0^38^39^1417^0.2013^0.6869^3^Xamã Punho de Pedra^4338:1:2,213422:1:1^
 2575^1^0^32^32^1417^0.4858^0.8805^1^Fornecedor Ferro Negro^1529:1:1^
+2586^10^0^30^31^1417^0.3193^0.2591^10^Bandoleiro da Camarilha^1710:2:2,4306:1:2,4338:2:2,5113:2:2,6986:1:1,213545:1:1^
+2587^3^0^32^33^1417^0.3229^0.2766^3^Tocaiante da Camarilha^3771:1:1,4306:1:1,5113:3:3^
+2589^6^0^31^32^1417^0.3203^0.2714^6^Mercenário da Camarilha^1708:1:1,4306:2:3,5113:2:2^
 2635^1^0^38^38^1434^0.2226^0.1973^1^Crocolisco de Água Salgada Ancião^3667:1:1,4105:1:1^
-3560^1^0^37^37^1434^0.2494^0.0886^1^Manancial de Cura^^
+3560^3^0^33^37^1417^0.7079^0.6598^2^Manancial de Cura^^
 4062^1^0^30^31^1437^0.5105^0.0801^1^Bombardeiro Ferro Negro^5108:1:1^
 6412^1^0^24^25^1437^0.4461^0.4205^1^Esqueleto^^
 14424^1^0^25^25^1437^0.1725^0.2788^1^Lamedo^6594:1:1^
@@ -154,6 +164,7 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @i^1706^Estilhaços Azul-profundo
 @i^1707^Brie de Ventobravo
 @i^1708^Néctar Doce
+@i^1710^Poção Maior de Cura
 @i^1749^Manto de Malha Articulada
 @i^1752^Ombreiras de Malha Articulada
 @i^1774^Manto Brocado
@@ -221,6 +232,7 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @i^3784^Báculo de Metal
 @i^3794^Braçadeiras Entrelaçadas
 @i^3798^Ombreiras Entrelaçadas
+@i^3806^Ombreiras de Couro Endurecido
 @i^3818^Some-folha
 @i^3879^Pata de Sin'Dall
 @i^3917^Cristal Azul Canoro
@@ -237,13 +249,17 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @i^4402^Pequena Bolsa de Chamas
 @i^4428^Palpo de Aranha
 @i^4461^Pelego de Raptor
+@i^4503^Presa de Cascasseca
+@i^4522^Bolsa Medicinal de Cascasseca
 @i^4553^Pedaço de Pedra Pontudo
 @i^4555^Cauda Escamosa Grossa
 @i^4586^Pele Lisa de Raptor
 @i^4606^Morel Esponjoso
 @i^4707^Cinturão Bruxuleante de Escama
 @i^4791^Água Encantada
+@i^5040^Faca de Caçador Sombrio
 @i^5108^Couro Ferro Negro
+@i^5113^Marca da Camarilha
 @i^5529^Poeira de Tumba
 @i^5635^Garra Afiada
 @i^5637^Presa Grande
@@ -257,19 +273,24 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @i^6586^Luvas de Observação de Proteção contra a Natureza
 @i^6594^Cinturão Forja da Batalha do Defensor
 @i^6612^Botas do Sábio do Espírito
+@i^6986^Lótus Rubro
+@i^7331^Escudo da Falange da Águia
 @i^7355^Braçadeiras do Ancião da Águia
 @i^7363^Molde: Luvas do Surrupiador
 @i^7434^Botas Crepusculares de Proteção contra a Natureza
+@i^7460^Manto do Cavaleiro da Magia
 @i^8146^Garra Maléfica
 @i^8183^Arco de Precisão
 @i^8499^Dragonetinho Carmesim
 @i^8746^Capucho Entrelaçado
+@i^8747^Elmo de Couro Endurecido
 @i^9795^Luvas de Pano-de-hera do Intelecto
 @i^9805^Manto Superior da Proteção contra o Gelo
 @i^9837^Braçadeiras Atadas do Cavaleiro
 @i^9869^Cinto do Renegado da Fera
 @i^10288^Diadema do Sábio da Baleia
 @i^10601^Diagrama: Óculos Brilho-do-olhar
+@i^11166^Fórmula: Encantamento de Esfolamento - Luvas
 @i^11386^Olho Esponjoso de Basilisco
 @i^11407^Pelagem Rasgada de Urso
 @i^12037^Carne Misteriosa
@@ -285,9 +306,11 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @i^17057^Escamas Brilhantes de Peixe
 @i^211853^Pergaminho: POÇO VOCE
 @i^211854^Pergaminho: OMITIR KESA
+@i^213422^Receita Ilegível
 @i^213543^Pergaminho: FALAÊ
 @i^213545^Pergaminho: TOSIM DOPOTAG
 @i^213547^Pergaminho: DASPE AQUE
+@i^216483^Marreta Cascasseca
 @i^216616^Chave da Jaula Composta
 @i^248684^Caixote Extraviado: Têxteis de Aprendiz
 @i^248688^Caixote Extraviado: Têxteis de Profissional
@@ -342,6 +365,7 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @q^1706^0:15:0
 @q^1707^1:0:0
 @q^1708^1:0:0
+@q^1710^1:0:0
 @q^1749^0:4:0
 @q^1752^0:4:0
 @q^1774^0:4:0
@@ -409,6 +433,7 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @q^3784^0:2:0
 @q^3794^0:4:0
 @q^3798^0:4:0
+@q^3806^0:4:0
 @q^3818^1:7:1
 @q^3879^1:12:0
 @q^3917^1:12:0
@@ -425,13 +450,17 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @q^4402^1:7:1
 @q^4428^0:15:0
 @q^4461^1:7:1
+@q^4503^1:12:0
+@q^4522^1:12:0
 @q^4553^0:15:0
 @q^4555^0:15:0
 @q^4586^0:15:0
 @q^4606^1:0:0
 @q^4707^2:4:0
 @q^4791^1:0:0
+@q^5040^1:2:0
 @q^5108^1:4:0
+@q^5113^0:15:0
 @q^5529^0:15:0
 @q^5635^1:7:1
 @q^5637^1:7:1
@@ -445,19 +474,24 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @q^6586^2:4:0
 @q^6594^2:4:0
 @q^6612^2:4:0
+@q^6986^0:15:0
+@q^7331^2:4:0
 @q^7355^2:4:0
 @q^7363^2:9:0
 @q^7434^2:4:0
+@q^7460^2:4:0
 @q^8146^1:7:1
 @q^8183^2:2:0
 @q^8499^1:15:0
 @q^8746^0:4:0
+@q^8747^0:4:0
 @q^9795^2:4:0
 @q^9805^2:4:0
 @q^9837^2:4:0
 @q^9869^2:4:0
 @q^10288^2:4:0
 @q^10601^2:9:0
+@q^11166^2:9:0
 @q^11386^0:15:0
 @q^11407^1:12:0
 @q^12037^1:7:1
@@ -473,9 +507,11 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @q^17057^1:15:0
 @q^211853^1:0:0
 @q^211854^1:0:0
+@q^213422^1:12:0
 @q^213543^1:0:0
 @q^213545^1:0:0
 @q^213547^1:0:0
+@q^216483^1:0:0
 @q^216616^1:12:0
 @q^248684^1:0:1
 @q^248688^1:0:1
@@ -1321,9 +1357,19 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @a^2089^103:5
 @a^2091^210:1
 @a^2108^187:1
+@a^2552^187:1
+@a^2553^187:1
+@a^2554^254:2,274:3
+@a^2555^254:3,274:7,293:2,294:1
+@a^2556^254:1,273:1,274:2,293:2,294:1,313:7
+@a^2557^313:2
+@a^2570^263:1,264:2
 @a^2575^349:1
+@a^2586^86:3,106:6,126:1
+@a^2587^106:2,126:1
+@a^2589^106:5,126:1
 @a^2635^64:1
-@a^3560^24:1
+@a^3560^254:1,274:1
 @a^4062^30:1
 @a^6412^168:1
 @a^14424^103:1
@@ -1399,7 +1445,16 @@ GoldScout-export 9^0c7qdiyp1uib^10
 @t^1160^1:300
 @t^1353^1:280
 @t^2089^5:264
+@t^2553^1:48
+@t^2554^5:132
+@t^2555^13:386
+@t^2556^14:637
+@t^2557^2:117
+@t^2586^10:925
+@t^2587^3:86
+@t^2589^6:168
 @t^2635^1:301
+@t^3560^2:28
 @t^6412^1:12
 @t^14424^1:161
 @t^14425^1:72

@@ -1,4 +1,4 @@
-GoldScout-export 9^icyiqfjcvrbf^105
+GoldScout-export 9^icyiqfjcvrbf^108
 92^8^0^39^40^1418^0.3314^0.6315^8^Rock Elemental^4552:1:1,4553:4:4,4627:3:3,4784:4:4,7067:3:3,7912:4:8,8150:2:2^
 587^9^0^33^34^1434^0.3060^0.1805^9^Bloodscalp Warrior^1519:2:2,1520:2:2,1708:1:1,1710:1:1,2740:1:1,3778:1:1,3901:4:4,3915:5:5,4306:3:5^
 588^9^0^34^35^1434^0.2448^0.1200^9^Bloodscalp Scout^2730:1:1,3785:1:1,3901:3:3,3915:1:1,4306:2:4^
@@ -274,11 +274,11 @@ GoldScout-export 9^icyiqfjcvrbf^105
 14229^1^0^35^35^1443^0.3083^0.1880^1^Accursed Slitherblade^2080:1:1,7072:1:1,17057:1:1^
 14277^1^0^33^33^1424^0.6510^0.7958^1^Lady Zephris^9847:1:1,17057:1:1^
 14426^1^0^27^27^1441^0.3516^0.3090^1^Harb Foulmountain^285212:1:1^
-255898^2^0^38^39^2548^0.7216^0.6071^2^Murloc Oracle^4078:1:1,268344:2:2^
+255898^7^0^38^39^2548^0.7515^0.6782^7^Murloc Oracle^4078:1:1,4422:1:1,5524:1:1,268344:6:10^
 255899^2^0^37^38^2548^0.7516^0.6226^2^Murloc Tideskimmer^^
-255901^2^0^37^37^2548^0.7595^0.6041^2^Sand Crawler^5569:1:1,12206:1:1,17057:1:1^
+255901^6^0^36^37^2548^0.7481^0.6066^6^Sand Crawler^5524:1:1,5569:3:3,12206:2:2,17057:3:3,268345:1:1^
 256798^1^0^37^38^2548^0.4736^0.4549^1^Twilight Neophyte^^
-256801^2^0^40^41^2548^0.7120^0.6043^2^Murloc Warrior^5524:1:1,7472:1:1,268344:1:1^
+256801^6^0^40^41^2548^0.7420^0.6589^6^Murloc Warrior^3989:1:1,4419:1:1,5524:2:2,7472:1:1,15322:1:1,268344:2:2^
 256952^1^0^40^40^2548^0.4981^0.4334^1^Twilight Raider^4306:1:3^
 260429^1^0^39^39^1434^0.4372^0.2025^1^Venture Co. Agent^2589:1:3,15606:1:1^
 263343^11^0^37^38^2548^0.6619^0.5110^11^Low Plains Buzzard^1464:4:4,3404:5:5,5636:1:1,11418:1:1,12037:2:2,271793:6:6^
@@ -420,6 +420,7 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @i^3917^Singing Blue Crystal
 @i^3918^Singing Crystal Shard
 @i^3931^Poisoned Spider Fang
+@i^3989^Blocking Targe
 @i^4036^Silver-thread Cuffs
 @i^4053^Large River Crocolisk Skin
 @i^4073^Glimmering Mail Greaves
@@ -431,6 +432,8 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
 @i^4377^Heavy Blasting Powder
+@i^4419^Scroll of Intellect III
+@i^4422^Scroll of Stamina III
 @i^4428^Spider Palp
 @i^4435^Mote of Myzrael
 @i^4461^Raptor Hide
@@ -585,6 +588,7 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @i^15225^Sequoia Hammer of Shadow Protection
 @i^15232^Hacking Cleaver of the Bandit
 @i^15286^Long Redwood Bow
+@i^15322^Smoothbore Gun
 @i^15330^Wrangler's Boots of the Monkey
 @i^15334^Wrangler's Gloves of the Elder
 @i^15531^Sentry's Shoulderguards of Stamina
@@ -645,6 +649,7 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
 @i^268344^Saltwater Murloc Eye
+@i^268345^Sand Crawler Meat
 @i^271793^Plains Buzzard Feather
 @i^273181^Crystalline Silk
 @i^273658^Bloody Parchment
@@ -785,6 +790,7 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @q^3917^1:12:0
 @q^3918^1:12:0
 @q^3931^0:15:0
+@q^3989^0:4:0
 @q^4036^2:4:0
 @q^4053^1:12:0
 @q^4073^2:4:0
@@ -796,6 +802,8 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @q^4337^1:7:1
 @q^4338^1:7:1
 @q^4377^1:7:1
+@q^4419^1:0:0
+@q^4422^1:0:0
 @q^4428^0:15:0
 @q^4435^1:12:0
 @q^4461^1:7:1
@@ -950,6 +958,7 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @q^15225^2:2:0
 @q^15232^2:2:0
 @q^15286^2:2:0
+@q^15322^2:2:0
 @q^15330^2:4:0
 @q^15334^2:4:0
 @q^15531^2:4:0
@@ -1010,6 +1019,7 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @q^262888^3:0:0
 @q^262889^3:0:0
 @q^268344^1:12:0
+@q^268345^1:12:0
 @q^271793^1:12:0
 @q^273181^1:12:0
 @q^273658^1:15:0
@@ -1983,11 +1993,11 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @a^14229^66:1
 @a^14277^313:1
 @a^14426^127:1
-@a^255898^254:2
+@a^255898^254:2,274:1,295:4
 @a^255899^255:2
-@a^255901^254:1,255:1
+@a^255901^254:4,255:2
 @a^256798^189:1
-@a^256801^234:1,254:1
+@a^256801^234:1,254:1,274:1,275:1,295:2
 @a^256952^169:1
 @a^260429^88:1
 @a^263343^193:3,212:2,213:5,232:1
@@ -2044,10 +2054,11 @@ GoldScout-export 9^icyiqfjcvrbf^105
 @t^5044^2:173
 @t^5045^1:2
 @t^5184^2:196
-@t^255898^2:25
+@t^255898^7:228
 @t^255899^2:293
+@t^255901^3:176
 @t^256798^1:55
-@t^256801^2:187
+@t^256801^4:278
 @t^263343^9:901
 @f^1413^0^2^219^6358:1:1,6361:1:1^152:2
 @f^1424^0^88^204^3820:4:10,6289:5:5,6308:12:12,6358:6:6,6359:9:9,6361:5:5,21071:41:41,21113:3:3,21114:3:6^112:18,113:18,132:7,152:1,153:21,268:3,312:2,333:6,353:12
