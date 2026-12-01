@@ -1,4 +1,4 @@
-GoldScout-export 6^kr1x8uc8s9tk^66
+GoldScout-export 6^kr1x8uc8s9tk^67
 92^6^0^39^40^1418^0.2477^0.5553^6^Rock Elemental^4553:3:3,4627:3:3,4784:2:2,7848:2:2,8150:1:1^
 232^1^0^23^23^1424^0.3324^0.3496^1^Farmer Ray^4538:1:1^
 587^7^0^33^34^1434^0.3150^0.1693^7^Bloodscalp Warrior^1519:4:4,3771:1:1,3811:1:1,3901:1:1,3915:4:4,4306:3:5^
@@ -384,6 +384,8 @@ GoldScout-export 6^kr1x8uc8s9tk^66
 4386^2^0^37^37^1445^0.4297^0.2761^2^Withervine Bark Ripper^3357:1:1^
 4401^1^0^40^40^1445^0.4648^0.3272^1^Muckshell Clacker^^
 4402^1^0^40^40^1445^0.4747^0.3031^1^Muckshell Snapclaw^7973:1:1^
+4404^11^0^42^43^1445^0.5523^0.6306^11^Muckshell Scrabbler^7973:3:3^
+4405^7^0^43^44^1445^0.5464^0.6343^7^Muckshell Razorclaw^4000:1:1,7973:3:3^
 4411^4^0^36^37^1445^0.4025^0.2708^4^Darkfang Lurker^4585:2:2,5959:2:2,12205:3:3,262889:1:1^
 4413^4^0^35^36^1445^0.4307^0.2207^4^Darkfang Spider^4337:1:1,4585:3:3,5637:1:1,5959:3:3,10285:1:1,12205:2:2^
 4414^2^0^37^38^1445^0.3971^0.3835^2^Darkfang Venomspitter^4585:1:1,5959:1:1,12205:1:1^
@@ -428,6 +430,7 @@ GoldScout-export 6^kr1x8uc8s9tk^66
 4728^5^0^31^32^1443^0.7213^0.4069^5^Gritjaw Basilisk^1701:3:3,4093:1:1,11386:2:2^
 4729^1^0^35^35^1443^0.5127^0.5074^1^Hulking Gritjaw Basilisk^1701:1:1^
 4834^8^0^35^36^1445^0.3950^0.2959^8^Theramore Infiltrator^4306:5:11,4338:1:1^
+4841^1^0^45^45^1445^0.5112^0.5340^1^Deadmire^5945:1:1^
 5044^2^0^36^36^1445^0.4232^0.3784^2^Theramore Skirmisher^4306:2:4^
 5045^1^0^36^36^1445^0.4255^0.3819^1^Private Hallan^^
 5046^1^0^37^37^1445^0.4250^0.3804^1^Lieutenant Caldwell^^
@@ -1143,6 +1146,7 @@ GoldScout-export 6^kr1x8uc8s9tk^66
 @i^3995^Laminated Scale Cloak
 @i^3997^Laminated Scale Pants
 @i^3998^Laminated Scale Shoulderpads
+@i^4000^Overlinked Chain Belt
 @i^4017^Sharp Shortsword
 @i^4053^Large River Crocolisk Skin
 @i^4066^Insignia Buckler
@@ -1339,6 +1343,7 @@ GoldScout-export 6^kr1x8uc8s9tk^66
 @i^5871^Large Hoof
 @i^5877^Cracked Silithid Carapace
 @i^5884^Unpopped Darkmist Eye
+@i^5945^Deadmire's Tooth
 @i^5959^Acidic Venom Sac
 @i^6044^Plans: Iron Shield Spike
 @i^6045^Plans: Iron Counterweight
@@ -2246,6 +2251,7 @@ GoldScout-export 6^kr1x8uc8s9tk^66
 @q^3995^0:4:0
 @q^3997^0:4:0
 @q^3998^0:4:0
+@q^4000^0:4:0
 @q^4017^0:2:0
 @q^4053^1:12:0
 @q^4066^2:4:0
@@ -2442,6 +2448,7 @@ GoldScout-export 6^kr1x8uc8s9tk^66
 @q^5871^0:15:0
 @q^5877^1:12:0
 @q^5884^1:12:0
+@q^5945^1:12:0
 @q^5959^1:12:0
 @q^6044^2:9:0
 @q^6045^2:9:0
@@ -4180,6 +4187,8 @@ GoldScout-export 6^kr1x8uc8s9tk^66
 @a^4386^68:1,148:1
 @a^4401^129:1
 @a^4402^129:1
+@a^4404^250:4,251:6,271:1
+@a^4405^250:4,251:3
 @a^4411^87:1,88:1,108:1,147:1
 @a^4413^50:1,87:1,107:1,108:1
 @a^4414^147:1,168:1
@@ -4224,6 +4233,7 @@ GoldScout-export 6^kr1x8uc8s9tk^66
 @a^4728^134:2,155:1,156:1,251:1
 @a^4729^210:1
 @a^4834^87:1,107:2,108:2,127:1,147:1,148:1
+@a^4841^210:1
 @a^5044^148:2
 @a^5045^148:1
 @a^5046^148:1
