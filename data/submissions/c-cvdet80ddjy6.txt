@@ -1,4 +1,4 @@
-GoldScout-export 9^cvdet80ddjy6^1
+GoldScout-export 9^cvdet80ddjy6^2
 2558^2^0^36^37^1417^0.2336^0.6559^2^Rabiosa Secacorteza^4306:1:4^
 2560^1^0^33^33^1417^0.2412^0.4829^1^Vándalo de las Tierras Altas^4461:1:1^
 2569^2^0^37^38^1417^0.2369^0.6494^2^Destructor Puño de Roca^213422:1:1^
@@ -7,16 +7,18 @@ GoldScout-export 9^cvdet80ddjy6^1
 2590^5^0^35^36^1417^0.2601^0.6344^5^Conjuradora de la Hermandad^3786:1:1,4306:1:1,5113:2:2,6045:1:1^
 2591^4^0^37^38^1417^0.2736^0.6279^4^Magus de la Hermandad^1707:1:1,4306:1:3,4338:1:1^
 2783^1^0^40^40^1417^0.2940^0.6167^1^Marez Cowl^4515:1:1^
-4139^1^0^33^33^1441^0.8037^0.8838^1^Terror escórpido^19937:1:1^
+4139^2^0^33^34^1441^0.8026^0.8829^2^Terror escórpido^1288:1:1,12037:1:1,19937:1:1,19938:1:1^
 4144^5^0^32^33^1441^0.8125^0.8699^5^Cavapozos caparallante^3712:3:3,4555:2:2,6362:1:1^
-4150^68^0^34^35^1441^0.7824^0.8829^68^Observador Gapo Salino^1701:26:26,1702:31:31,4093:11:11,5637:5:5,11386:9:9,12010:1:1,213547:1:1^
-4151^80^0^32^33^1441^0.7837^0.8818^80^Vitropiel Gapo Salino^1701:32:32,1702:35:35,4093:10:10,5637:2:2,11386:11:11,15344:1:1,213547:1:1,248687:1:1,248688:1:1,251457:1:1^
-4158^10^0^32^34^1441^0.7793^0.8869^10^Buitre de los Llanos de Sal^729:4:4,3399:5:5,5116:3:3,5829:1:1,11416:3:3,11418:1:1,12037:2:2^
+4150^93^0^34^35^1441^0.7828^0.8849^93^Observador Gapo Salino^1701:35:35,1702:39:39,2080:1:1,4093:17:17,5637:5:5,11386:12:12,12010:1:1,213547:1:1,248692:1:1^
+4151^98^0^32^33^1441^0.7848^0.8830^98^Vitropiel Gapo Salino^1701:39:39,1702:41:41,4093:11:11,5214:1:1,5637:4:4,11386:13:13,15344:1:1,213547:1:1,248687:1:1,248688:1:1,251457:2:2^
+4158^13^0^32^34^1441^0.7801^0.8889^13^Buitre de los Llanos de Sal^729:5:5,3399:6:6,5116:5:5,5829:1:1,11416:4:4,11418:1:1,12037:5:5^
 @i^729^Carne fibrosa de buitre
+@i^1288^Glándula de veneno grande
 @i^1477^Pergamino de Agilidad II
 @i^1701^Garra de basilisco curva
 @i^1702^Espina de basilisco intacta
 @i^1707^Brie de Ventormenta
+@i^2080^Hacha Natocolina del bandido
 @i^3399^Talón de buitre
 @i^3712^Carne de tortuga
 @i^3782^Garrote de guerra grande
@@ -31,6 +33,7 @@ GoldScout-export 9^cvdet80ddjy6^1
 @i^4727^Faja de jefe de brigada
 @i^5113^Marca de la Hermandad
 @i^5116^Pluma de cola larga
+@i^5214^Varita de Manto de la noche
 @i^5637^Colmillo grande
 @i^5829^Pico afilado
 @i^6045^Diseño: contrapeso de hierro
@@ -44,16 +47,20 @@ GoldScout-export 9^cvdet80ddjy6^1
 @i^12037^Carne misteriosa
 @i^15344^Pantalones de abrecaminos del bandido
 @i^19937^Garra de escórpido pequeña
+@i^19938^Pierna de escórpido pesado
 @i^213422^Receta ilegible
 @i^213547^Pergamino: QÉU PESADA
 @i^248687^Cajón saqueado: menas de oficial
 @i^248688^Cajón saqueado: textiles de oficial
+@i^248692^Cajón saqueado: menas de experto
 @i^251457^Diseño: lanza de acero
 @q^729^1:7:1
+@q^1288^1:7:1
 @q^1477^1:0:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1707^1:0:0
+@q^2080^2:2:0
 @q^3399^0:15:0
 @q^3712^1:7:1
 @q^3782^0:2:0
@@ -68,6 +75,7 @@ GoldScout-export 9^cvdet80ddjy6^1
 @q^4727^2:4:0
 @q^5113^0:15:0
 @q^5116^1:7:1
+@q^5214^2:2:0
 @q^5637^1:7:1
 @q^5829^0:15:0
 @q^6045^2:9:0
@@ -81,10 +89,12 @@ GoldScout-export 9^cvdet80ddjy6^1
 @q^12037^1:7:1
 @q^15344^2:4:0
 @q^19937^0:15:0
+@q^19938^0:15:0
 @q^213422^1:12:0
 @q^213547^1:0:0
 @q^248687^1:0:1
 @q^248688^1:0:1
+@q^248692^1:0:1
 @q^251457^2:9:0
 @m^1417^Tierras Altas de Arathi
 @m^1441^Las Mil Agujas
@@ -692,14 +702,14 @@ GoldScout-export 9^cvdet80ddjy6^1
 @a^2590^245:5
 @a^2591^245:3,265:1
 @a^2783^245:1
-@a^4139^356:1
+@a^4139^356:2
 @a^4144^356:5
-@a^4150^355:61,356:1,375:6
-@a^4151^335:2,355:69,356:1,375:8
-@a^4158^355:9,375:1
-@t^4139^1:56
+@a^4150^355:80,356:2,375:11
+@a^4151^335:2,355:84,356:2,375:10
+@a^4158^355:11,375:2
+@t^4139^2:156
 @t^4144^5:180
-@t^4150^65:2687
-@t^4151^72:2624
-@t^4158^10:699
+@t^4150^89:3781
+@t^4151^90:3585
+@t^4158^13:807
 @l^0^esES

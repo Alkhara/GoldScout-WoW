@@ -1,4 +1,4 @@
-GoldScout-export 9^scuzgwnzhp66^22
+GoldScout-export 9^scuzgwnzhp66^23
 98^2^0^17^18^1436^0.6057^0.7432^2^Riverpaw Taskmaster^858:1:1,2589:1:3,2592:1:1^
 453^1^0^19^19^1436^0.6074^0.7407^1^Riverpaw Mystic^2589:1:3^
 598^16^0^0^0^0^0.0000^0.0000^0^^414:3:3,1814:1:1,1930:1:1,2217:1:1,2589:2:4,2592:3:4,7997:1:1^
@@ -60,6 +60,8 @@ GoldScout-export 9^scuzgwnzhp66^22
 2762^4^0^38^39^1417^0.5112^0.5122^4^Thundering Exile^4480:3:3,7069:1:1,13119:1:1^
 2783^1^0^40^40^1417^0.2926^0.6118^1^Marez Cowl^4510:1:1^
 2793^1^0^39^39^1417^0.5466^0.8042^1^Kor'gresh Coldrage^^
+2955^10^0^1^2^1412^0.4608^0.7620^10^Plainstrider^1380:1:1,2211:1:1,2650:2:2,4739:7:7,4740:7:7,4757:5:5,7096:4:4,7097:2:2^
+2961^14^0^3^3^1412^0.4260^0.8452^14^Mountain Cougar^1377:1:1,2656:1:1,3365:1:1,4742:10:10,4865:8:8,7073:2:2,7074:4:4^
 3098^12^0^1^2^1411^0.4396^0.6155^12^Mottled Boar^117:2:2,1376:1:1,1380:1:1,4865:4:4,7098:7:7^
 3124^5^0^3^3^1411^0.4113^0.6274^5^Scorpid Worker^1372:1:1,1380:1:1,3363:1:1,4862:2:2,7099:1:1,7100:2:2,7101:2:2^
 3374^1^0^21^21^1413^0.4703^0.8351^1^Bael'dun Excavator^^
@@ -298,6 +300,7 @@ GoldScout-export 9^scuzgwnzhp66^22
 @i^1292^Butcher's Cleaver
 @i^1372^Ragged Cloak
 @i^1376^Frayed Cloak
+@i^1377^Frayed Gloves
 @i^1380^Frayed Robe
 @i^1427^Patchwork Shoes
 @i^1464^Buzzard Talon
@@ -345,6 +348,7 @@ GoldScout-export 9^scuzgwnzhp66^22
 @i^1929^Silk-threaded Trousers
 @i^1930^Stonemason Cloak
 @i^1988^Chief Brigadier Gauntlets
+@i^2211^Bent Large Shield
 @i^2212^Cracked Buckler
 @i^2217^Rectangular Shield
 @i^2287^Haunch of Meat
@@ -353,6 +357,8 @@ GoldScout-export 9^scuzgwnzhp66^22
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2650^Flimsy Chain Boots
+@i^2656^Flimsy Chain Vest
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
 @i^2677^Boar Ribs
@@ -380,6 +386,7 @@ GoldScout-export 9^scuzgwnzhp66^22
 @i^3230^Black Wolf Bracers
 @i^3301^Sharp Canine
 @i^3363^Frayed Belt
+@i^3365^Frayed Bracers
 @i^3376^Canvas Belt
 @i^3381^Cross-stitched Bracers
 @i^3396^Recipe: Elixir of Lesser Agility
@@ -453,6 +460,10 @@ GoldScout-export 9^scuzgwnzhp66^22
 @i^4607^Delicious Cave Mold
 @i^4701^Inscribed Cloak
 @i^4720^Nightsky Sash
+@i^4739^Plainstrider Meat
+@i^4740^Plainstrider Feather
+@i^4742^Mountain Cougar Pelt
+@i^4757^Cracked Egg Shells
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4862^Scorpid Worker Tail
@@ -522,7 +533,11 @@ GoldScout-export 9^scuzgwnzhp66^22
 @i^7067^Elemental Earth
 @i^7069^Elemental Air
 @i^7072^Naga Scale
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7090^Pattern: Green Silk Armor
+@i^7096^Plucked Feather
+@i^7097^Leg Meat
 @i^7098^Splintered Tusk
 @i^7099^Severed Pincer
 @i^7100^Sticky Ichor
@@ -667,6 +682,7 @@ GoldScout-export 9^scuzgwnzhp66^22
 @q^1292^3:2:0
 @q^1372^0:4:0
 @q^1376^0:4:0
+@q^1377^0:4:0
 @q^1380^0:4:0
 @q^1427^0:4:0
 @q^1464^0:15:0
@@ -714,6 +730,7 @@ GoldScout-export 9^scuzgwnzhp66^22
 @q^1929^3:4:0
 @q^1930^2:4:0
 @q^1988^2:4:0
+@q^2211^0:4:0
 @q^2212^0:4:0
 @q^2217^0:4:0
 @q^2287^1:0:0
@@ -722,6 +739,8 @@ GoldScout-export 9^scuzgwnzhp66^22
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2650^0:4:0
+@q^2656^0:4:0
 @q^2674^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
@@ -749,6 +768,7 @@ GoldScout-export 9^scuzgwnzhp66^22
 @q^3230^3:4:0
 @q^3301^0:15:0
 @q^3363^0:4:0
+@q^3365^0:4:0
 @q^3376^0:4:0
 @q^3381^0:4:0
 @q^3396^2:9:0
@@ -822,6 +842,10 @@ GoldScout-export 9^scuzgwnzhp66^22
 @q^4607^1:0:0
 @q^4701^2:4:0
 @q^4720^2:4:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4742^1:12:0
+@q^4757^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4862^1:12:0
@@ -891,7 +915,11 @@ GoldScout-export 9^scuzgwnzhp66^22
 @q^7067^1:7:1
 @q^7069^1:7:1
 @q^7072^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7090^2:9:0
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7098^0:15:0
 @q^7099^0:15:0
 @q^7100^0:15:0
@@ -1019,6 +1047,7 @@ GoldScout-export 9^scuzgwnzhp66^22
 @q^286981^3:4:0
 @q^286992^3:4:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
@@ -1784,9 +1813,12 @@ GoldScout-export 9^scuzgwnzhp66^22
 @c^279940^
 @c^279941^
 @c^279945^
+@c^279947^
 @c^279951^
 @c^279957^
 @c^279961^
+@c^279962^
+@c^279964^
 @c^279965^
 @c^279966^
 @c^279967^
@@ -1843,6 +1875,8 @@ GoldScout-export 9^scuzgwnzhp66^22
 @a^2762^190:2,210:2
 @a^2783^245:1
 @a^2793^330:1
+@a^2955^288:1,289:2,309:7
+@a^2961^328:10,348:3,349:1
 @a^3098^228:1,229:1,248:7,249:2,269:1
 @a^3124^248:5
 @a^3374^329:1
@@ -1952,6 +1986,8 @@ GoldScout-export 9^scuzgwnzhp66^22
 @a^268831^154:1
 @a^276020^176:1
 @t^2572^4:333
+@t^2955^9:407
+@t^2961^14:886
 @t^3098^10:502
 @t^3124^5:625
 @t^3984^1:88
