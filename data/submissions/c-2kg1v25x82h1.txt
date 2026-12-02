@@ -1,4 +1,4 @@
-GoldScout-export 9^2kg1v25x82h1^16
+GoldScout-export 9^2kg1v25x82h1^17
 92^5^0^39^40^1418^0.2921^0.6087^5^Rock Elemental^4552:2:2,4553:1:1,4627:3:3,4784:2:2,7067:1:1,7912:1:1,8150:2:2^
 1787^5^0^54^55^1422^0.4044^0.6796^5^Skeletal Executioner^14619:5:5,248699:1:1^
 1789^7^0^55^56^1422^0.4059^0.6871^7^Skeletal Acolyte^3992:1:1,14047:3:5,14619:7:7^
@@ -27,8 +27,10 @@ GoldScout-export 9^2kg1v25x82h1^16
 6195^1^0^51^52^1447^0.3875^0.5422^1^Spitelash Siren^8959:1:2^
 6377^1^0^49^49^1447^0.3296^0.8053^1^Thunderhead Stagwing^10450:1:1^
 6379^2^0^54^54^1447^0.6036^0.8601^2^Thunderhead Patriarch^10450:1:1,15420:1:3^
-6520^2^0^54^54^1449^0.5096^0.4459^2^Scorching Elemental^4787:1:1,7077:1:1,252882:1:1^
+6520^3^0^53^54^1449^0.5246^0.4618^3^Scorching Elemental^4787:2:2,7077:1:1,252882:1:1^
+6559^1^0^52^52^1449^0.3893^0.3361^1^Glutinous Ooze^3671:1:1,11018:1:1^
 7113^2^0^50^51^1448^0.3540^0.5847^2^Jaedenar Guardian^4338:1:1^
+7376^3^0^55^55^1430^0.4044^0.4830^3^Sky Shadow^556:1:1,3404:1:1,5117:1:1,11417:2:2,11419:2:2,12207:1:1,248712:1:1^
 7432^1^0^59^60^1452^0.5462^0.1252^1^Frostsaber Stalker^1688:1:1^
 7443^1^0^56^56^1452^0.6081^0.3300^1^Shardtooth Mauler^11408:1:1^
 7451^1^0^55^55^1452^0.6082^0.3302^1^Raging Owlbeast^15420:1:2^
@@ -78,6 +80,7 @@ GoldScout-export 9^2kg1v25x82h1^16
 269213^1^0^60^60^1452^0.6658^0.5712^1^Hailspite^278091:1:1^
 276138^5^0^56^57^2482^0.4961^0.7218^5^Subjugated Assistant^^
 278137^4^0^55^56^2482^0.6568^0.7341^4^Fungal Bloom^^
+@i^556^Buzzard Beak
 @i^1464^Buzzard Talon
 @i^1688^Long Soft Tail
 @i^3404^Buzzard Wing
@@ -137,8 +140,10 @@ GoldScout-export 9^2kg1v25x82h1^16
 @i^10754^Amulet of Sevine
 @i^10755^Amulet of Allistarj
 @i^10759^Severed Horn of the Defiler
+@i^11018^Un'Goro Soil
 @i^11408^Bear Jaw
 @i^11409^Bear Flank
+@i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
 @i^11419^Mysterious Unhatched Egg
 @i^11420^Elegant Writing Tool
@@ -171,6 +176,7 @@ GoldScout-export 9^2kg1v25x82h1^16
 @i^247892^Verdant Leaves
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248699^Waylaid Crate: Artisan Curiosities
+@i^248712^Waylaid Crate: Artisan Ingots
 @i^251443^Plans: Blessed Plate Leggings
 @i^251641^Hyjal Venison Cut
 @i^252882^Pattern: Tooled Leather Crown
@@ -187,6 +193,7 @@ GoldScout-export 9^2kg1v25x82h1^16
 @i^278091^Hailspite Frostmoss
 @i^281242^Winterspring Owl Feather
 @i^282028^Broken Frond of Celastrus
+@q^556^0:15:0
 @q^1464^0:15:0
 @q^1688^0:15:0
 @q^3404^1:7:1
@@ -246,8 +253,10 @@ GoldScout-export 9^2kg1v25x82h1^16
 @q^10754^1:12:0
 @q^10755^1:12:0
 @q^10759^1:12:0
+@q^11018^1:12:0
 @q^11408^0:15:0
 @q^11409^0:15:0
+@q^11417^0:15:0
 @q^11418^0:15:0
 @q^11419^0:15:0
 @q^11420^0:15:0
@@ -280,6 +289,7 @@ GoldScout-export 9^2kg1v25x82h1^16
 @q^247892^1:12:0
 @q^248698^1:0:1
 @q^248699^1:0:1
+@q^248712^2:0:1
 @q^251443^2:9:0
 @q^251641^1:12:0
 @q^252882^2:9:0
@@ -301,6 +311,7 @@ GoldScout-export 9^2kg1v25x82h1^16
 @m^1419^Blasted Lands
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
+@m^1430^Deadwind Pass
 @m^1447^Azshara
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
@@ -698,8 +709,10 @@ GoldScout-export 9^2kg1v25x82h1^16
 @a^6195^207:1
 @a^6377^326:1
 @a^6379^331:1,352:1
-@a^6520^170:1,189:1
+@a^6520^170:1,189:1,191:1
+@a^6559^127:1
 @a^7113^227:2
+@a^7376^147:1,188:1,228:1
 @a^7432^50:1
 @a^7443^132:1
 @a^7451^132:1
@@ -770,8 +783,9 @@ GoldScout-export 9^2kg1v25x82h1^16
 @t^6138^3:327
 @t^6194^1:103
 @t^6379^1:233
-@t^6520^1:74
+@t^6520^2:330
 @t^7113^2:279
+@t^7376^2:442
 @t^7432^1:192
 @t^7451^1:3
 @t^7452^25:919
