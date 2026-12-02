@@ -1,4 +1,4 @@
-GoldScout-export 9^xwwbvd1endmg^39
+GoldScout-export 9^xwwbvd1endmg^40
 587^3^0^33^34^1434^0.3164^0.1762^3^Guerrier Bloodscalp^1519:1:1,3816:1:1,3901:1:1,3915:1:1^
 588^12^0^34^35^1434^0.2460^0.1193^12^Eclaireur Bloodscalp^1519:4:4,1708:1:1,2592:1:3,2738:1:1,2748:1:1,3771:1:1,3915:4:4,4306:1:2^
 595^11^0^34^35^1434^0.2468^0.1223^11^Chasseur Bloodscalp^1519:1:1,3915:4:4,4306:5:9^
@@ -201,6 +201,10 @@ GoldScout-export 9^xwwbvd1endmg^39
 255068^2^0^0^0^1416^0.0000^0.0000^0^^9831:1:1^
 255069^2^0^0^0^1416^0.0000^0.0000^0^^1803:1:1,2592:1:2^
 255072^2^0^0^0^1416^0.0000^0.0000^0^^2592:1:2^
+255898^2^0^38^39^2548^0.7468^0.6263^2^Oracle murloc^3808:1:1,5524:1:1,268344:2:4^
+255899^13^0^37^38^2548^0.7586^0.6228^13^Frôle-marée murloc^268344:8:8^
+255901^4^0^36^37^2548^0.7635^0.6292^4^Clampant des sables^5524:2:2,5569:1:1,12206:2:2,17057:1:1,268345:1:1^
+256801^1^0^40^40^2548^0.7542^0.6318^1^Guerrier murloc^^
 258792^5^0^0^0^0^0.0000^0.0000^0^^1465:1:1,4306:1:3,7433:1:1^
 258797^4^0^0^0^0^0.0000^0.0000^0^^1725:1:1,3782:2:2,3787:1:1^
 258799^8^0^0^0^0^0.0000^0.0000^0^^863:1:1,3779:1:1,3793:1:1,4306:2:6,4636:1:1,7447:1:1^
@@ -319,6 +323,7 @@ GoldScout-export 9^xwwbvd1endmg^39
 @i^3803^Cape en cuir durci
 @i^3805^Pantalon en cuir durci
 @i^3807^Tunique en cuir durci
+@i^3808^Ceinture doublentine
 @i^3809^Bottes doublentines
 @i^3810^Brassards doublentins
 @i^3816^Ecu réfléchissant
@@ -377,6 +382,7 @@ GoldScout-export 9^xwwbvd1endmg^39
 @i^5523^Petite palourde spiralée
 @i^5524^Palourde à coque épaisse
 @i^5538^Anneau de mariage de Vorrel
+@i^5569^Algue
 @i^5637^Grand croc
 @i^5785^Ecailles de murloc épaisses
 @i^5794^Venin de scorpide acide
@@ -457,6 +463,7 @@ GoldScout-export 9^xwwbvd1endmg^39
 @i^12184^Chair de raptor
 @i^12202^Viande de tigre
 @i^12205^Viande d'araignée blanche
+@i^12206^Viande de crabe tendre
 @i^14200^Capuche crin-de-chardon de canalisation
 @i^14209^Echarpe vitale de sorcellerie
 @i^14236^Bottes de braise-soie d'ancienneté
@@ -506,6 +513,8 @@ GoldScout-export 9^xwwbvd1endmg^39
 @i^256037^Herbes coupées
 @i^258530^Appât porte-bonheur
 @i^262889^Commission d'expert scellée
+@i^268344^Œil de Murloc d'eau de mer
+@i^268345^Chair de clampant des sables
 @i^268812^Résidu d'horreur murmurante
 @i^270305^Trident d'écaille-de-mer
 @i^270333^Artéfact imprégné de magie vaudoue
@@ -626,6 +635,7 @@ GoldScout-export 9^xwwbvd1endmg^39
 @q^3803^0:4:0
 @q^3805^0:4:0
 @q^3807^0:4:0
+@q^3808^0:4:0
 @q^3809^0:4:0
 @q^3810^0:4:0
 @q^3816^0:4:0
@@ -684,6 +694,7 @@ GoldScout-export 9^xwwbvd1endmg^39
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5538^1:12:0
+@q^5569^0:15:0
 @q^5637^1:7:1
 @q^5785^1:7:1
 @q^5794^1:12:0
@@ -764,6 +775,7 @@ GoldScout-export 9^xwwbvd1endmg^39
 @q^12184^1:7:1
 @q^12202^1:7:1
 @q^12205^1:7:1
+@q^12206^1:7:1
 @q^14200^2:4:0
 @q^14209^2:4:0
 @q^14236^2:4:0
@@ -813,6 +825,8 @@ GoldScout-export 9^xwwbvd1endmg^39
 @q^256037^0:15:0
 @q^258530^1:12:0
 @q^262889^3:0:0
+@q^268344^1:12:0
+@q^268345^1:12:0
 @q^268812^1:12:0
 @q^270305^1:12:0
 @q^270333^1:12:0
@@ -866,6 +880,7 @@ GoldScout-export 9^xwwbvd1endmg^39
 @m^1445^Marécage d'Âprefange
 @m^1454^Orgrimmar
 @m^1456^Thunder Bluff
+@m^2548^Rives Claires
 @c^724^
 @c^733^
 @c^787^
@@ -1726,6 +1741,10 @@ GoldScout-export 9^xwwbvd1endmg^39
 @a^12865^369:1
 @a^12922^92:1,93:1
 @a^216474^147:1
+@a^255898^254:2
+@a^255899^254:6,255:7
+@a^255901^255:4
+@a^256801^255:1
 @a^259431^242:1
 @a^259433^242:7
 @a^259434^242:6,262:2
@@ -1783,6 +1802,10 @@ GoldScout-export 9^xwwbvd1endmg^39
 @t^7873^6:515
 @t^7874^1:300
 @t^12922^2:219
+@t^255898^2:24
+@t^255899^12:261
+@t^255901^4:149
+@t^256801^1:28
 @t^262397^16:765
 @f^1411^0^81^20^6289:26:26,6291:55:55^128:81
 @f^1431^0^104^112^6289:40:40,6308:64:64^73:33,74:71
