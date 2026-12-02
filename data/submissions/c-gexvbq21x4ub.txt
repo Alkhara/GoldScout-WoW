@@ -1,4 +1,4 @@
-GoldScout-export 9^gexvbq21x4ub^40
+GoldScout-export 9^gexvbq21x4ub^41
 92^6^0^39^40^1418^0.1416^0.3588^6^Rock Elemental^4553:4:4,4784:3:3,7848:3:3,7912:2:2,8150:2:2^
 587^4^0^33^34^1434^0.2886^0.2009^4^Bloodscalp Warrior^1519:3:3,2592:1:3,4306:1:1,213543:1:1^
 588^4^0^34^35^1434^0.2443^0.1303^4^Bloodscalp Scout^4306:2:4^
@@ -226,6 +226,10 @@ GoldScout-export 9^gexvbq21x4ub^40
 4723^1^0^38^38^1434^0.4256^0.1835^1^Foreman Cozzle^5851:1:1^
 4834^7^0^35^36^1445^0.3934^0.2649^7^Theramore Infiltrator^1707:1:1,4306:5:6^
 4842^1^0^0^0^0^0.0000^0.0000^0^^1205:1:1^
+5422^1^0^40^41^1446^0.5714^0.2580^1^Scorpid Hunter^19935:1:1^
+5425^1^0^42^42^1446^0.5817^0.2669^1^Starving Blisterpaw^4583:1:1^
+5616^2^0^40^41^1446^0.6060^0.2452^2^Wastewander Thief^4338:2:3,8483:2:2^
+5618^2^0^41^42^1446^0.6038^0.2370^2^Wastewander Bandit^4338:1:2,8395:1:1,14252:1:1^
 6035^2^0^0^0^0^0.0000^0.0000^0^^1529:1:1,1758:1:1^
 6168^1^0^0^0^0^0.0000^0.0000^0^^274152:1:1^
 6426^1^0^0^0^0^0.0000^0.0000^0^^4607:1:1^
@@ -630,6 +634,8 @@ GoldScout-export 9^gexvbq21x4ub^40
 @i^8152^Flask of Big Mojo
 @i^8158^Jouster's Gauntlets
 @i^8177^Practice Sword
+@i^8395^Pattern: Tough Scorpid Breastplate
+@i^8483^Wastewander Water Pouch
 @i^8748^Double Mail Coif
 @i^8749^Crochet Hat
 @i^9287^Field Plate Gauntlets of Spirit
@@ -667,6 +673,7 @@ GoldScout-export 9^gexvbq21x4ub^40
 @i^13114^Troll's Bane Leggings
 @i^13542^Demon Box
 @i^14207^Vital Leggings of Fiery Wrath
+@i^14252^Lunar Coronet of the Eagle
 @i^15153^Nocturnal Cloak of Arcane Protection
 @i^15213^Mercenary Blade of the Falcon
 @i^15260^Stone Hammer of Strength
@@ -682,6 +689,7 @@ GoldScout-export 9^gexvbq21x4ub^40
 @i^17058^Fish Oil
 @i^19508^Branded Leather Bracers
 @i^19509^Dusty Mail Boots
+@i^19935^Empty Venom Sac
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
 @i^20310^Flayed Demon Skin
@@ -1045,6 +1053,8 @@ GoldScout-export 9^gexvbq21x4ub^40
 @q^8152^1:7:1
 @q^8158^2:4:0
 @q^8177^1:2:0
+@q^8395^2:9:0
+@q^8483^1:12:0
 @q^8748^0:4:0
 @q^8749^0:4:0
 @q^9287^2:4:0
@@ -1082,6 +1092,7 @@ GoldScout-export 9^gexvbq21x4ub^40
 @q^13114^3:4:0
 @q^13542^1:12:0
 @q^14207^2:4:0
+@q^14252^2:4:0
 @q^15153^2:4:0
 @q^15213^2:2:0
 @q^15260^2:2:0
@@ -1097,6 +1108,7 @@ GoldScout-export 9^gexvbq21x4ub^40
 @q^17058^1:15:0
 @q^19508^3:4:0
 @q^19509^3:4:0
+@q^19935^0:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^20310^1:12:0
@@ -1207,6 +1219,7 @@ GoldScout-export 9^gexvbq21x4ub^40
 @m^1441^Thousand Needles
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^2548^Riverglades
 @c^118^
 @c^724^
@@ -2129,6 +2142,10 @@ GoldScout-export 9^gexvbq21x4ub^40
 @a^4718^86:1
 @a^4723^68:1
 @a^4834^87:3,107:2,108:1,127:1
+@a^5422^111:1
+@a^5425^111:1
+@a^5616^92:2
+@a^5618^91:1,92:1
 @a^6549^229:1
 @a^6733^172:1
 @a^11876^111:1
@@ -2248,6 +2265,10 @@ GoldScout-export 9^gexvbq21x4ub^40
 @t^2970^1:62
 @t^2975^1:561
 @t^3035^2:70
+@t^5422^1:34
+@t^5425^1:89
+@t^5616^2:58
+@t^5618^1:30
 @t^6733^1:302
 @t^255769^8:155
 @t^255770^18:603
