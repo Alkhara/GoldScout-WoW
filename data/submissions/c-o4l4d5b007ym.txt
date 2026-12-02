@@ -1,4 +1,4 @@
-GoldScout-export 9^o4l4d5b007ym^37
+GoldScout-export 9^o4l4d5b007ym^38
 92^2^0^39^40^1418^0.4256^0.7260^2^Rock Elemental^4553:1:1,4784:2:2,7067:1:1,7912:1:1^
 588^1^0^34^35^1434^0.2259^0.1211^1^Bloodscalp Scout^3901:1:1^
 595^1^0^34^35^1434^0.2270^0.1246^1^Bloodscalp Hunter^3901:1:1^
@@ -7,6 +7,10 @@ GoldScout-export 9^o4l4d5b007ym^37
 671^2^0^36^37^1434^0.2368^0.1086^2^Bloodscalp Headhunter^3771:1:1,3915:1:1^
 701^6^0^34^35^1434^0.2400^0.1207^6^Bloodscalp Mystic^2592:1:1,3901:3:3,3915:1:1,4306:3:4,248694:1:1^
 769^2^0^40^41^1435^0.6469^0.7580^2^Deathstrike Tarantula^4585:1:1,10285:2:2,12205:1:1,213529:2:2^
+1765^1^0^11^11^1421^0.4588^0.4980^1^Worg^3164:1:1^
+1766^2^0^11^12^1421^0.4782^0.2358^2^Mottled Worg^2672:2:2,3164:2:2^
+1767^2^0^12^13^1421^0.6062^0.1546^2^Vile Fin Shredder^730:1:1,5523:1:1^
+1768^2^0^14^14^1421^0.5918^0.1786^2^Vile Fin Tidehunter^730:1:1^
 2554^3^0^32^33^1417^0.6431^0.6661^3^Witherbark Axe Thrower^216483:1:1^
 2555^2^0^33^34^1417^0.6718^0.7118^2^Witherbark Witch Doctor^^
 2556^1^0^34^35^1417^0.6757^0.7746^1^Witherbark Headhunter^^
@@ -277,6 +281,7 @@ GoldScout-export 9^o4l4d5b007ym^37
 269134^1^0^0^0^0^0.0000^0.0000^0^^^
 270664^1^0^37^38^2548^0.4001^0.5772^1^Venomweb Spitter^7431:1:1^
 270667^6^0^38^39^2548^0.5071^0.6929^6^Farholde Priest^4306:1:1^
+@i^730^Murloc Eye
 @i^765^Silverleaf
 @i^770^Pointy Crocolisk Tooth
 @i^878^Fist-sized Spinneret
@@ -302,10 +307,12 @@ GoldScout-export 9^o4l4d5b007ym^37
 @i^2459^Swiftness Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2672^Stringy Wolf Meat
 @i^2735^Green Hills of Stranglethorn - Page 11
 @i^2738^Green Hills of Stranglethorn - Page 14
 @i^3010^Fine Sand
 @i^3058^Forest Leather Gloves
+@i^3164^Discolored Worg Heart
 @i^3172^Boar Intestines
 @i^3182^Spider's Silk
 @i^3187^Sacrificial Kris of the Gorilla
@@ -386,6 +393,7 @@ GoldScout-export 9^o4l4d5b007ym^37
 @i^5116^Long Tail Feather
 @i^5128^Shed Lizard Skin
 @i^5429^A Pretty Rock
+@i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5569^Seaweed
 @i^5636^Delicate Feather
@@ -627,6 +635,7 @@ GoldScout-export 9^o4l4d5b007ym^37
 @i^282560^Earth-Infused Rockguards
 @i^286428^Band of Bossman
 @i^287010^Outrider's Gloves
+@q^730^1:7:1
 @q^765^1:7:1
 @q^770^0:15:0
 @q^878^0:7:0
@@ -652,10 +661,12 @@ GoldScout-export 9^o4l4d5b007ym^37
 @q^2459^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2672^1:7:1
 @q^2735^1:12:0
 @q^2738^1:12:0
 @q^3010^0:15:0
 @q^3058^2:4:0
+@q^3164^1:12:0
 @q^3172^1:7:1
 @q^3182^1:7:1
 @q^3187^2:2:0
@@ -736,6 +747,7 @@ GoldScout-export 9^o4l4d5b007ym^37
 @q^5116^1:7:1
 @q^5128^0:15:0
 @q^5429^0:15:0
+@q^5523^1:7:0
 @q^5524^1:7:0
 @q^5569^0:15:0
 @q^5636^0:15:0
@@ -981,6 +993,7 @@ GoldScout-export 9^o4l4d5b007ym^37
 @m^1415^Eastern Kingdoms
 @m^1417^Arathi Highlands
 @m^1418^Badlands
+@m^1421^Silverpine Forest
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1443^Desolace
@@ -1357,6 +1370,10 @@ GoldScout-export 9^o4l4d5b007ym^37
 @a^671^44:2
 @a^701^44:4,45:2
 @a^769^272:1,333:1
+@a^1765^189:1
+@a^1766^88:1,90:1
+@a^1767^72:2
+@a^1768^71:2
 @a^2554^253:1,272:2
 @a^2555^293:2
 @a^2556^313:1
@@ -1471,6 +1488,10 @@ GoldScout-export 9^o4l4d5b007ym^37
 @a^263380^191:1
 @a^270664^228:1
 @a^270667^269:1,270:3,290:2
+@t^1765^1:205
+@t^1766^1:118
+@t^1767^2:74
+@t^1768^2:539
 @t^4323^20:1391
 @t^4324^14:1018
 @t^4328^4:361

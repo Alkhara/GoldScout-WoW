@@ -1,4 +1,4 @@
-GoldScout-export 9^jf2k7klvs68w^39
+GoldScout-export 9^jf2k7klvs68w^40
 48^5^0^21^22^1431^0.8051^0.7085^5^Guerrier squelette^1205:1:1,2589:1:1,2592:1:2,2783:1:1^
 118^1^0^9^10^1429^0.8455^0.7178^1^Rôdeur^2672:1:1,3299:1:1^
 202^22^0^23^24^1431^0.1989^0.4517^22^Squelette infernal^929:2:2,1598:4:4,2589:2:3,2592:4:5,3198:1:1,4606:1:1,13016:1:1^
@@ -92,9 +92,10 @@ GoldScout-export 9^jf2k7klvs68w^39
 2089^3^0^25^25^1437^0.2131^0.2055^3^Crocilisque géant des Paluns^770:1:1,3667:3:3^
 2349^1^0^24^25^1416^0.1601^0.8446^1^Rampemousse géante^878:1:1,2251:1:1^
 2384^1^0^23^24^1424^0.5053^0.4081^1^Lion des montagnes affamé^3731:1:1^
-2559^2^0^30^31^1417^0.2283^0.3786^2^Arpenteur des hautes-terres^12184:2:2^
+2559^3^0^30^31^1417^0.2347^0.3734^3^Arpenteur des hautes-terres^3685:1:1,12184:3:3^
 2562^1^0^32^33^1417^0.3258^0.5006^1^Ogre Rochepoing^4306:1:2,213545:1:1^
 2563^1^0^32^32^1417^0.2079^0.3929^1^Rampant des plaines^1074:1:1,1081:1:1,2251:1:1^
+2760^8^0^38^39^1417^0.2666^0.3162^8^Exilé ardent^4479:4:4,4787:6:6,7068:3:3,248693:1:1^
 3260^1^0^17^17^1413^0.5261^0.5238^1^Sourcier Dos-hirsute^5075:1:2^
 3425^1^0^15^15^1413^0.4017^0.2315^1^Rôdeur des savanes^5635:1:1^
 3457^1^0^22^23^1413^0.4433^0.8325^1^Traqueur Tranchecrin^2589:1:3^
@@ -584,6 +585,7 @@ GoldScout-export 9^jf2k7klvs68w^39
 @i^4413^Schéma : Rayon discombobulateur
 @i^4417^Schéma : Grande charge d'hydroglycérine
 @i^4428^Palpe d'araignée
+@i^4479^Charme ardent
 @i^4538^Pastèque claquevigne
 @i^4540^Morceau de pain rassis
 @i^4542^Pain de maïs moelleux
@@ -599,6 +601,7 @@ GoldScout-export 9^jf2k7klvs68w^39
 @i^4757^Coquilles d'oeuf brisées
 @i^4775^Bec craquelé
 @i^4776^Plume ébouriffée
+@i^4787^Poix ardente
 @i^4865^Peau détruite
 @i^4999^Volonté d'Azora
 @i^5011^Anneau de Welken
@@ -661,6 +664,7 @@ GoldScout-export 9^jf2k7klvs68w^39
 @i^6893^Clé d'atelier
 @i^6901^Cape luminescente du batteur
 @i^6909^Frappe de l'Hydre
+@i^7068^Feu élémentaire
 @i^7073^Croc brisé
 @i^7074^Griffes émoussées
 @i^7086^Patron : Ceinture terrestre en soie
@@ -1156,6 +1160,7 @@ GoldScout-export 9^jf2k7klvs68w^39
 @q^4413^2:9:0
 @q^4417^2:9:0
 @q^4428^0:15:0
+@q^4479^1:0:0
 @q^4538^1:0:0
 @q^4540^1:0:0
 @q^4542^1:0:0
@@ -1171,6 +1176,7 @@ GoldScout-export 9^jf2k7klvs68w^39
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
+@q^4787^0:15:0
 @q^4865^0:15:0
 @q^4999^2:4:0
 @q^5011^2:4:0
@@ -1233,6 +1239,7 @@ GoldScout-export 9^jf2k7klvs68w^39
 @q^6893^1:13:0
 @q^6901^3:4:0
 @q^6909^3:2:0
+@q^7068^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7086^2:9:0
@@ -3080,9 +3087,10 @@ GoldScout-export 9^jf2k7klvs68w^39
 @a^2089^65:1,83:2
 @a^2349^323:1
 @a^2384^170:1
-@a^2559^144:2
+@a^2559^144:3
 @a^2562^206:1
 @a^2563^144:1
+@a^2760^105:1,124:2,125:5
 @a^3260^210:1
 @a^3425^88:1
 @a^3457^328:1
@@ -3177,7 +3185,9 @@ GoldScout-export 9^jf2k7klvs68w^39
 @a^270664^227:1,247:1
 @a^271334^111:1
 @a^272228^291:1
+@t^2559^1:168
 @t^2563^1:37
+@t^2760^7:732
 @t^250868^4:158
 @t^250874^1:35
 @t^250927^1:71
