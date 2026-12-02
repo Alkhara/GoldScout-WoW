@@ -1,4 +1,4 @@
-GoldScout-export 9^9m6dgsru11z4^9
+GoldScout-export 9^9m6dgsru11z4^10
 3244^1^0^12^12^1413^0.4781^0.2755^1^Greater Plainstrider^3282:1:1,4775:1:1^
 3246^4^0^12^13^1413^0.4556^0.3061^4^Fleeting Plainstrider^5087:2:2,5469:1:1,17056:2:2^
 3255^6^0^13^15^1413^0.4445^0.3304^6^Sunscale Screecher^818:1:1,5062:6:6,5123:1:1,5165:2:2^
@@ -6,6 +6,12 @@ GoldScout-export 9^9m6dgsru11z4^9
 3457^5^0^22^23^1413^0.4318^0.8277^5^Razormane Stalker^2589:1:1,2592:1:1,4306:1:1^
 3458^8^0^23^24^1413^0.4222^0.8123^8^Razormane Seer^1818:1:1,2589:1:2,2592:1:2,4306:1:1,4538:1:1,248704:1:1^
 3459^4^0^24^25^1413^0.4198^0.8138^4^Razormane Warfrenzy^1205:1:1,2592:2:3,5094:1:1^
+4006^1^0^19^20^1442^0.7675^0.4457^1^Deepmoss Webspinner^248685:1:1^
+4022^1^0^23^24^1442^0.3630^0.4731^1^Bloodfury Harpy^5116:1:1^
+4026^1^0^24^24^1442^0.3548^0.6351^1^Bloodfury Windcaller^2592:1:1^
+4027^1^0^26^27^1442^0.2795^0.6983^1^Bloodfury Storm Witch^4306:1:1^
+4035^1^0^27^27^1442^0.2953^0.7269^1^Furious Stone Spirit^4784:1:1^
+4073^1^0^23^23^1442^0.6606^0.4875^1^XT 4^^
 4093^6^0^25^26^1441^0.4240^0.3652^6^Galak Wrangler^1205:1:1,3770:1:1^
 4094^4^0^24^25^1441^0.4503^0.3846^4^Galak Scout^1821:1:1,4306:1:1^
 4095^8^0^27^28^1441^0.4291^0.3399^8^Galak Mauler^929:1:1,1205:1:1,2592:1:2,4306:2:3^
@@ -46,6 +52,8 @@ GoldScout-export 9^9m6dgsru11z4^9
 4490^1^0^31^31^1441^0.2695^0.5527^1^Grenka Bloodscreech^5843:1:1^
 4499^1^0^30^30^1441^0.1299^0.2645^1^Rok'Alim the Pounder^5844:1:1^
 4543^2^0^0^0^0^0.0000^0.0000^0^^3817:1:1,7685:1:1,274291:1:1^
+4696^1^0^31^31^1443^0.5383^0.1185^1^Scorpashi Snapper^12037:1:1^
+4728^1^0^31^32^1443^0.5201^0.0800^1^Gritjaw Basilisk^1702:1:1^
 6427^3^0^0^0^0^0.0000^0.0000^0^^1708:1:1,4306:2:2^
 6489^1^0^0^0^0^0.0000^0.0000^0^^7686:1:1^
 9377^4^0^33^34^1441^0.7798^0.7209^4^Swirling Vortex^7069:2:2,15130:1:1,213544:1:1^
@@ -162,6 +170,7 @@ GoldScout-export 9^9m6dgsru11z4^9
 @i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
+@i^4784^Lifeless Stone
 @i^4873^Dry Hardened Barnacle
 @i^5062^Raptor Head
 @i^5087^Plainstrider Beak
@@ -192,6 +201,8 @@ GoldScout-export 9^9m6dgsru11z4^9
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6308^Raw Bristle Whisker Catfish
+@i^6358^Oily Blackmouth
+@i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
 @i^6889^Small Egg
 @i^7069^Elemental Air
@@ -221,10 +232,12 @@ GoldScout-export 9^9m6dgsru11z4^9
 @i^17056^Light Feather
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
+@i^20708^Tightly Sealed Trunk
 @i^211780^Scroll: KWYJIBO
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
+@i^248685^Waylaid Crate: Apprentice Curiosities
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248704^Waylaid Crate: Apprentice Parts
 @i^248707^Waylaid Crate: Journeyman Parts
@@ -326,6 +339,7 @@ GoldScout-export 9^9m6dgsru11z4^9
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
+@q^4784^0:15:0
 @q^4873^0:15:0
 @q^5062^1:12:0
 @q^5087^1:12:0
@@ -356,6 +370,8 @@ GoldScout-export 9^9m6dgsru11z4^9
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6308^1:7:1
+@q^6358^1:7:1
+@q^6361^1:7:1
 @q^6362^1:7:1
 @q^6889^1:7:1
 @q^7069^1:7:1
@@ -385,10 +401,12 @@ GoldScout-export 9^9m6dgsru11z4^9
 @q^17056^1:15:1
 @q^19937^0:15:0
 @q^19938^0:15:0
+@q^20708^1:15:0
 @q^211780^1:0:0
 @q^211787^1:0:0
 @q^213543^1:0:0
 @q^213544^1:0:0
+@q^248685^1:0:1
 @q^248686^1:0:1
 @q^248704^2:0:1
 @q^248707^2:0:1
@@ -426,6 +444,8 @@ GoldScout-export 9^9m6dgsru11z4^9
 @m^1413^The Barrens
 @m^1420^Tirisfal Glades
 @m^1441^Thousand Needles
+@m^1442^Stonetalon Mountains
+@m^1443^Desolace
 @m^2521^Zephras Isle
 @c^724^
 @c^733^
@@ -1153,6 +1173,9 @@ GoldScout-export 9^9m6dgsru11z4^9
 @c^279957^
 @c^279960^
 @c^279961^
+@c^279965^
+@c^279966^
+@c^279967^
 @c^279974^
 @c^279976^
 @c^279981^
@@ -1171,6 +1194,12 @@ GoldScout-export 9^9m6dgsru11z4^9
 @a^3457^328:5
 @a^3458^308:2,328:6
 @a^3459^328:4
+@a^4006^175:1
+@a^4022^187:1
+@a^4026^247:1
+@a^4027^265:1
+@a^4035^285:1
+@a^4073^193:1
 @a^4093^128:1,147:1,148:4
 @a^4094^147:1,148:1,169:2
 @a^4095^128:5,148:3
@@ -1206,6 +1235,8 @@ GoldScout-export 9^9m6dgsru11z4^9
 @a^4280^136:1
 @a^4490^225:1
 @a^4499^102:1
+@a^4696^50:1
+@a^4728^30:1
 @a^9377^236:1,294:1,296:1,354:1
 @a^10617^126:1,127:1
 @a^10756^126:1,127:1
@@ -1255,4 +1286,5 @@ GoldScout-export 9^9m6dgsru11z4^9
 @a^271712^208:1
 @t^3246^4:104
 @t^3255^6:215
+@f^1413^0^7^22^6358:5:5,6361:1:1,20708:1:1^152:7
 @l^0^enUS
