@@ -1,9 +1,15 @@
-GoldScout-export 9^o7gcud6sol0f^37
+GoldScout-export 9^o7gcud6sol0f^38
 92^11^0^39^40^1418^0.3984^0.7743^11^Rock Elemental^4552:5:5,4553:3:3,4784:5:5,7067:1:1,7848:5:5,7912:1:2,8150:2:2^
 1161^1^0^11^12^1432^0.3104^0.8109^1^Stonesplinter Trogg^1179:1:1^
 1197^5^0^15^16^1432^0.3651^0.9065^5^Stonesplinter Shaman^1499:1:1,2589:2:5^
 1207^1^0^16^16^1432^0.3438^0.9158^1^Brawler^^
 1562^1^0^41^41^1434^0.2686^0.6759^1^Bloodsail Mage^4306:1:2^
+1783^6^0^50^51^1422^0.4965^0.7994^6^Skeletal Flayer^8766:1:1,12840:2:2^
+1784^1^0^51^51^1422^0.5350^0.7984^1^Skeletal Sorcerer^12840:1:1^
+1787^3^0^54^55^1422^0.3920^0.6959^3^Skeletal Executioner^8948:1:1,12840:2:2,13446:1:1,14047:1:2^
+1791^8^0^50^52^1422^0.5004^0.7841^8^Slavering Ghoul^6530:2:2,7972:1:1,8766:1:1,12840:3:3,13443:1:1,14047:2:2^
+1794^2^0^55^55^1422^0.3935^0.7094^2^Soulless Ghoul^8948:1:1^
+1795^3^0^55^56^1422^0.4125^0.7068^3^Searing Ghoul^6530:1:1,12840:3:3,13821:1:1,14047:2:4^
 2254^2^0^37^37^1416^0.4532^0.4680^2^Crushridge Mauler^^
 2255^2^0^37^38^1416^0.4307^0.4703^2^Crushridge Mage^4306:1:2^
 2287^1^0^39^40^1416^0.3770^0.4772^1^Crushridge Warmonger^^
@@ -568,6 +574,7 @@ GoldScout-export 9^o7gcud6sol0f^37
 @i^7848^Rock Elemental Shard
 @i^7910^Star Ruby
 @i^7912^Solid Stone
+@i^7972^Ichor of Undeath
 @i^7973^Big-mouth Clam
 @i^8052^An'Alleum Power Stone
 @i^8141^Chromite Greaves
@@ -678,12 +685,15 @@ GoldScout-export 9^o7gcud6sol0f^37
 @i^12208^Tender Wolf Meat
 @i^12463^Drakefang Butcher
 @i^12662^Demonic Rune
+@i^12840^Minion's Scourgestone
 @i^13422^Stonescale Eel
 @i^13443^Superior Mana Potion
+@i^13446^Major Healing Potion
 @i^13754^Raw Glossy Mightfish
 @i^13755^Raw Winter Squid
 @i^13758^Raw Redgill
 @i^13815^Some Rune
+@i^13821^Bulky Maul
 @i^13822^Spiked Dagger
 @i^13824^Recurve Long Bow
 @i^14047^Runecloth
@@ -992,6 +1002,7 @@ GoldScout-export 9^o7gcud6sol0f^37
 @q^7848^1:12:0
 @q^7910^2:7:1
 @q^7912^1:7:1
+@q^7972^1:7:1
 @q^7973^1:7:0
 @q^8052^1:12:0
 @q^8141^2:4:0
@@ -1102,12 +1113,15 @@ GoldScout-export 9^o7gcud6sol0f^37
 @q^12208^1:7:1
 @q^12463^3:2:0
 @q^12662^2:7:1
+@q^12840^1:12:0
 @q^13422^1:7:1
 @q^13443^1:0:0
+@q^13446^1:0:0
 @q^13754^1:7:1
 @q^13755^1:0:1
 @q^13758^1:7:1
 @q^13815^1:12:0
+@q^13821^0:2:0
 @q^13822^0:2:0
 @q^13824^0:2:0
 @q^14047^1:7:1
@@ -1261,6 +1275,7 @@ GoldScout-export 9^o7gcud6sol0f^37
 @m^1416^Alterac Mountains
 @m^1418^Badlands
 @m^1419^Blasted Lands
+@m^1422^Western Plaguelands
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
@@ -1725,6 +1740,12 @@ GoldScout-export 9^o7gcud6sol0f^37
 @a^1197^347:2,366:1,367:2
 @a^1207^366:1
 @a^1562^265:1
+@a^1783^309:2,329:1,330:3
+@a^1784^310:1
+@a^1787^267:1,287:2
+@a^1791^309:3,310:3,329:2
+@a^1794^287:1,288:1
+@a^1795^288:3
 @a^2254^188:1,189:1
 @a^2255^188:1,189:1
 @a^2287^187:1
@@ -1988,6 +2009,11 @@ GoldScout-export 9^o7gcud6sol0f^37
 @a^263615^131:1
 @a^263749^93:1
 @a^272228^310:2,311:1
+@t^1783^2:54
+@t^1787^3:103
+@t^1791^1:128
+@t^1794^2:207
+@t^1795^3:127
 @t^3560^3:526
 @t^243509^4:386
 @t^244525^6:1063
