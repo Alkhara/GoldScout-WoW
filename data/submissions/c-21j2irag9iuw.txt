@@ -1,4 +1,4 @@
-GoldScout-export 9^21j2irag9iuw^7
+GoldScout-export 9^21j2irag9iuw^8
 587^11^0^33^34^1434^0.3419^0.1444^11^Bloodscalp Warrior^1519:6:6,1520:2:2,4306:2:4,248693:1:1^
 588^17^0^34^35^1434^0.2485^0.1143^17^Bloodscalp Scout^1477:1:1,1708:2:2,2592:1:1,2734:1:1,2751:1:1,3783:1:1,4306:8:14^
 595^10^0^34^35^1434^0.2513^0.1133^10^Bloodscalp Hunter^2592:1:2,2734:1:1,3771:2:2,4306:3:5,277957:1:1^
@@ -13,6 +13,7 @@ GoldScout-export 9^21j2irag9iuw^7
 702^2^0^33^34^1434^0.3225^0.1428^2^Bloodscalp Scavenger^4306:1:1^
 736^3^0^32^33^1434^0.2993^0.1522^3^Panther^1686:2:2,1687:1:1,5637:1:1^
 1150^6^0^30^31^1434^0.3794^0.1099^6^River Crocolisk^770:4:4,3667:1:1,4053:2:2,12037:4:4^
+1555^5^0^9^10^1420^0.8530^0.4844^5^Vicious Night Web Spider^1476:3:3,3328:1:1,4563:1:1,5465:3:3^
 4139^3^0^33^34^1441^0.8095^0.8867^3^Scorpid Terror^5794:1:1,12037:2:2,19937:1:1^
 4140^13^0^31^32^1441^0.7927^0.6410^13^Scorpid Reaver^1288:1:1,1529:1:1,5794:5:5,12037:7:7,19938:2:2^
 4142^6^0^30^31^1441^0.7733^0.5802^6^Sparkleshell Tortoise^3712:1:1,4555:2:2,4556:2:2,5795:4:4,14197:1:1,15242:1:1^
@@ -27,6 +28,7 @@ GoldScout-export 9^21j2irag9iuw^7
 @i^729^Stringy Vulture Meat
 @i^770^Pointy Crocolisk Tooth
 @i^1288^Large Venom Sac
+@i^1476^Snapped Spider Limb
 @i^1477^Scroll of Agility II
 @i^1519^Bloodscalp Ear
 @i^1520^Troll Sweat
@@ -41,6 +43,7 @@ GoldScout-export 9^21j2irag9iuw^7
 @i^2734^Green Hills of Stranglethorn - Page 10
 @i^2749^Green Hills of Stranglethorn - Page 25
 @i^2751^Green Hills of Stranglethorn - Page 27
+@i^3328^Spider Web Robe
 @i^3399^Vulture Talon
 @i^3402^Soft Patch of Fur
 @i^3667^Tender Crocolisk Meat
@@ -56,10 +59,12 @@ GoldScout-export 9^21j2irag9iuw^7
 @i^4461^Raptor Hide
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4563^Billy Club
 @i^4586^Smooth Raptor Skin
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
+@i^5465^Small Spider Leg
 @i^5635^Sharp Claw
 @i^5637^Large Fang
 @i^5794^Salty Scorpid Venom
@@ -86,6 +91,7 @@ GoldScout-export 9^21j2irag9iuw^7
 @q^729^1:7:1
 @q^770^0:15:0
 @q^1288^1:7:1
+@q^1476^0:15:0
 @q^1477^1:0:0
 @q^1519^1:12:0
 @q^1520^0:15:0
@@ -100,6 +106,7 @@ GoldScout-export 9^21j2irag9iuw^7
 @q^2734^1:12:0
 @q^2749^1:12:0
 @q^2751^1:12:0
+@q^3328^1:4:0
 @q^3399^0:15:0
 @q^3402^0:15:0
 @q^3667^1:7:1
@@ -115,10 +122,12 @@ GoldScout-export 9^21j2irag9iuw^7
 @q^4461^1:7:1
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4563^1:2:0
 @q^4586^0:15:0
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
+@q^5465^1:7:1
 @q^5635^1:7:1
 @q^5637^1:7:1
 @q^5794^1:12:0
@@ -142,6 +151,7 @@ GoldScout-export 9^21j2irag9iuw^7
 @q^248693^1:0:1
 @q^277957^1:12:0
 @q^279472^1:12:0
+@m^1420^Tirisfal Glades
 @m^1434^Stranglethorn Vale
 @m^1441^Thousand Needles
 @c^118^
@@ -1342,6 +1352,7 @@ GoldScout-export 9^21j2irag9iuw^7
 @a^702^46:2
 @a^736^46:1,65:2
 @a^1150^26:1,27:1,47:3,48:1
+@a^1555^196:2,197:3
 @a^4139^356:3
 @a^4140^215:1,234:1,237:1,254:1,256:2,274:2,276:3,277:1,294:1
 @a^4142^234:2,235:1,236:2,254:1
@@ -1361,6 +1372,7 @@ GoldScout-export 9^21j2irag9iuw^7
 @t^702^2:156
 @t^736^3:315
 @t^1150^5:806
+@t^1555^4:118
 @t^4139^3:213
 @t^4140^11:1248
 @t^4142^6:1016
