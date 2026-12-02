@@ -1,4 +1,4 @@
-GoldScout-export 9^2cb0pn661r4g^6
+GoldScout-export 9^2cb0pn661r4g^7
 1806^8^0^54^55^1422^0.6364^0.3731^8^Vile Slime^20763:2:2,20768:1:1,20770:2:2^
 1808^15^0^55^56^1422^0.6301^0.3554^15^Devouring Ooze^14504:1:1,20763:2:2,20770:4:4,248696:1:1^
 1809^3^0^51^52^1422^0.3289^0.6135^3^Carrion Vulture^556:1:1,3404:2:3,5117:2:2,11417:1:1,11420:1:1,12037:1:1,12207:3:3,15420:1:1^
@@ -36,8 +36,15 @@ GoldScout-export 9^2cb0pn661r4g^6
 10437^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,18738:1:1^
 10438^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13524:1:1^
 10439^1^0^0^0^0^0.0000^0.0000^0^^10251:1:1,12735:1:1,12843:1:1,13373:1:1^
+10440^1^0^0^0^0^0.0000^0.0000^0^^3993:1:1^
 10516^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,16717:1:1^
 11121^1^0^0^0^0^0.0000^0.0000^0^^276456:1:1^
+11737^2^0^57^58^1451^0.3528^0.8063^2^Stonelash Flayer^12037:2:2,19933:1:1,19934:1:1^
+11739^46^0^57^58^1451^0.3936^0.7822^46^Rock Stalker^1074:2:2,4337:11:11,4585:26:26,10285:8:8,12205:19:19,14227:6:12,19441:3:3,248699:1:1,262890:1:1^
+11744^24^0^55^57^1451^0.2075^0.2753^24^Dust Stormer^7069:8:8,7081:8:8,7082:7:7,281016:1:1^
+11745^1^0^57^58^1451^0.2945^0.8181^1^Cyclone Warrior^7081:1:1^
+11746^1^0^56^58^1451^0.2281^0.1693^1^Desert Rumbler^4784:1:1^
+11747^2^0^58^59^1451^0.4050^0.7440^2^Desert Rager^4784:1:1,7076:1:1,8150:1:1^
 12387^2^0^56^57^1422^0.6285^0.3647^2^Large Vile Slime^20763:1:1,20770:1:1^
 253201^1^0^0^0^1414^0.0000^0.0000^0^^280011:1:1^
 253214^3^0^0^0^1414^0.0000^0.0000^0^^4588:1:1,271972:2:2^
@@ -72,6 +79,7 @@ GoldScout-export 9^2cb0pn661r4g^6
 @i^3946^Twill Bracers
 @i^3951^Twill Vest
 @i^3976^Smooth Leather Armor
+@i^3993^Laminated Scale Boots
 @i^3996^Laminated Scale Gloves
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
@@ -80,13 +88,19 @@ GoldScout-export 9^2cb0pn661r4g^6
 @i^4585^Dripping Spider Mandible
 @i^4587^Tribal Raptor Feathers
 @i^4588^Pristine Raptor Skull
+@i^4784^Lifeless Stone
 @i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^6530^Nightcrawlers
+@i^7069^Elemental Air
+@i^7076^Essence of Earth
+@i^7081^Breath of Wind
+@i^7082^Essence of Air
 @i^7910^Star Ruby
 @i^7972^Ichor of Undeath
 @i^8146^Wicked Claw
+@i^8150^Deeprock Salt
 @i^8153^Wildvine
 @i^8838^Sungrass
 @i^8932^Alterac Swiss
@@ -137,6 +151,9 @@ GoldScout-export 9^2cb0pn661r4g^6
 @i^17414^Codex: Prayer of Fortitude II
 @i^18728^Anastari Heirloom
 @i^18738^Carapace Spine Crossbow
+@i^19441^Huge Venom Sac
+@i^19933^Glowing Scorpid Blood
+@i^19934^Large Scorpid Claw
 @i^20015^Elder Raptor Feathers
 @i^20763^Broken Weapon
 @i^20768^Oozing Bag
@@ -144,7 +161,9 @@ GoldScout-export 9^2cb0pn661r4g^6
 @i^22393^Codex: Prayer of Shadow Protection
 @i^23198^Idol of Brutality
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
+@i^248699^Waylaid Crate: Artisan Curiosities
 @i^248710^Waylaid Crate: Expert Parts
+@i^262890^Sealed Artisan's Writ
 @i^271972^Partially Digested Journal Page
 @i^272028^Freya's Sigil
 @i^273128^Maker's Spark
@@ -172,6 +191,7 @@ GoldScout-export 9^2cb0pn661r4g^6
 @q^3946^0:4:0
 @q^3951^0:4:0
 @q^3976^0:4:0
+@q^3993^0:4:0
 @q^3996^0:4:0
 @q^4337^1:7:1
 @q^4338^1:7:1
@@ -180,13 +200,19 @@ GoldScout-export 9^2cb0pn661r4g^6
 @q^4585^0:15:0
 @q^4587^0:15:0
 @q^4588^0:15:0
+@q^4784^0:15:0
 @q^5117^1:12:0
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^6530^1:0:0
+@q^7069^1:7:1
+@q^7076^2:7:1
+@q^7081^1:7:1
+@q^7082^2:7:1
 @q^7910^2:7:1
 @q^7972^1:7:1
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8153^1:7:1
 @q^8838^1:7:1
 @q^8932^1:0:0
@@ -237,6 +263,9 @@ GoldScout-export 9^2cb0pn661r4g^6
 @q^17414^3:9:0
 @q^18728^3:4:0
 @q^18738^3:2:0
+@q^19441^1:7:1
+@q^19933^1:15:0
+@q^19934^0:15:0
 @q^20015^0:15:0
 @q^20763^0:15:0
 @q^20768^1:15:0
@@ -244,7 +273,9 @@ GoldScout-export 9^2cb0pn661r4g^6
 @q^22393^3:9:0
 @q^23198^3:4:0
 @q^248696^1:0:1
+@q^248699^1:0:1
 @q^248710^2:0:1
+@q^262890^3:0:0
 @q^271972^1:12:0
 @q^272028^3:12:0
 @q^273128^2:15:1
@@ -266,6 +297,7 @@ GoldScout-export 9^2cb0pn661r4g^6
 @m^1422^Western Plaguelands
 @m^1425^The Hinterlands
 @m^1446^Tanaris
+@m^1451^Silithus
 @c^118^
 @c^724^
 @c^733^
@@ -643,6 +675,12 @@ GoldScout-export 9^2cb0pn661r4g^6
 @a^7996^269:1
 @a^8257^132:25,152:48
 @a^8636^269:1
+@a^11737^308:1,325:1
+@a^11739^286:4,287:10,288:1,306:5,307:1,308:8,309:5,325:1,327:3,328:2,329:1,348:4,349:1
+@a^11744^83:2,84:1,85:1,86:1,103:7,104:7,123:4,124:1
+@a^11745^325:1
+@a^11746^64:1
+@a^11747^287:1,309:1
 @a^12387^152:2
 @t^1806^8:308
 @t^1808^15:178
@@ -655,5 +693,11 @@ GoldScout-export 9^2cb0pn661r4g^6
 @t^4465^5:429
 @t^8257^73:1446
 @t^8636^1:9
+@t^11737^2:96
+@t^11739^45:1643
+@t^11744^23:2704
+@t^11745^1:72
+@t^11746^1:173
+@t^11747^2:48
 @t^12387^2:15
 @l^0^enUS
