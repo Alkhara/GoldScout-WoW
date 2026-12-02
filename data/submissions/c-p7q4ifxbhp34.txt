@@ -1,4 +1,4 @@
-GoldScout-export 5^p7q4ifxbhp34^51
+GoldScout-export 5^p7q4ifxbhp34^52
 30^1^0^5^5^1429^0.3842^0.7465^1^Forest Spider^1476:1:1,5465:1:1^
 38^32^0^3^4^1429^0.5322^0.4786^32^Defias Thug^159:3:3,752:12:12,1366:1:1,1367:1:1,1368:2:2,1369:1:1,1374:1:1,1376:1:1,1378:1:1,2070:3:3,2211:1:1,2589:6:6,2650:1:1,2656:1:1^
 40^8^0^6^7^1429^0.4105^0.7974^8^Kobold Miner^772:1:1,773:2:2,2589:3:5^
@@ -48,7 +48,7 @@ GoldScout-export 5^p7q4ifxbhp34^51
 1388^1^0^11^11^1426^0.6227^0.4840^1^Vagash^3374:1:1,3627:1:1^
 1397^6^0^8^9^1426^0.4163^0.4320^6^Frostmane Seer^818:1:1,1181:1:1,1413:1:1,2589:1:1,5767:1:1^
 1689^11^0^9^10^1426^0.7907^0.4670^11^Scarred Crag Boar^769:2:2,771:2:2,2886:5:5,3171:2:2^
-1756^5^0^60^60^1453^0.7998^0.3905^5^Stormwind Royal Guard^^
+1756^5^0^60^60^1453^0.7998^0.3905^5^Onyxia's Elite Guard^^
 1783^35^18^50^51^1422^0.4594^0.7202^35^Skeletal Flayer^7972:1:1,8766:1:1,8948:1:1,12840:4:4,13446:2:2,13816:1:1,14047:10:14,213546:1:1^3419:2:2,3928:3:3,4608:1:1
 1784^7^2^51^52^1422^0.3956^0.5954^7^Skeletal Sorcerer^7972:1:1,12840:3:3,14047:2:2^
 1785^1^0^52^52^1422^0.4628^0.5141^1^Skeletal Terror^12840:1:1^
@@ -720,6 +720,7 @@ GoldScout-export 5^p7q4ifxbhp34^51
 @i^14340^Freezing Lich Robes
 @i^14457^Elunarian Cuffs
 @i^14458^Elunarian Boots
+@i^14459^Elunarian Cloak
 @i^14468^Pattern: Runecloth Bag
 @i^14502^Frostbite Girdle
 @i^14503^Death's Clutch
@@ -774,9 +775,18 @@ GoldScout-export 5^p7q4ifxbhp34^51
 @i^18102^Dragonrider Boots
 @i^18236^Gordok Chew Toy
 @i^18237^Mastiff Jawbone
+@i^18333^Libram of Focus
+@i^18334^Libram of Protection
+@i^18460^Unsophisticated Hand Cannon
+@i^18463^Ogre Pocket Knife
+@i^18485^Observer's Shield
+@i^18496^Heliotrope Cloak
+@i^18507^Boots of the Full Moon
 @i^18512^Larval Acid
+@i^18520^Barbarous Blade
 @i^18521^Grimy Metal Boots
 @i^18524^Leggings of Destruction
+@i^18525^Bracers of Prosperity
 @i^18526^Crown of the Ogre King
 @i^18600^Tome of Arcane Brilliance
 @i^18654^Schematic: Gnomish Alarm-O-Bot
@@ -786,6 +796,7 @@ GoldScout-export 5^p7q4ifxbhp34^51
 @i^18945^Dark Iron Residue
 @i^19227^Ace of Beasts
 @i^19231^Three of Beasts
+@i^19263^Six of Warlords
 @i^19269^Two of Elementals
 @i^19775^Sealed Azure Bag
 @i^19933^Glowing Scorpid Blood
@@ -832,6 +843,7 @@ GoldScout-export 5^p7q4ifxbhp34^51
 @i^248713^Waylaid Crate: Artisan Parts
 @i^249520^Formula: Molten Heart of the Mountain
 @i^250375^Recipe: Minor Mageblood Elixir
+@i^251452^Plans: Martyr's Legplates
 @i^251641^Hyjal Venison Cut
 @i^253341^Hyjal Owl Feather
 @i^254102^Pattern: Black Gloves
@@ -1375,6 +1387,7 @@ GoldScout-export 5^p7q4ifxbhp34^51
 @q^14340^3:4:0
 @q^14457^2:4:0
 @q^14458^2:4:0
+@q^14459^2:4:0
 @q^14468^1:9:0
 @q^14502^3:4:0
 @q^14503^3:4:0
@@ -1429,9 +1442,18 @@ GoldScout-export 5^p7q4ifxbhp34^51
 @q^18102^3:4:0
 @q^18236^0:15:0
 @q^18237^0:15:0
+@q^18333^2:9:0
+@q^18334^2:9:0
+@q^18460^2:2:0
+@q^18463^2:2:0
+@q^18485^3:4:0
+@q^18496^3:4:0
+@q^18507^3:4:0
 @q^18512^1:7:1
+@q^18520^3:2:0
 @q^18521^3:4:0
 @q^18524^3:4:0
+@q^18525^3:4:0
 @q^18526^3:4:0
 @q^18600^3:9:0
 @q^18654^2:9:0
@@ -1441,6 +1463,7 @@ GoldScout-export 5^p7q4ifxbhp34^51
 @q^18945^1:12:0
 @q^19227^3:12:0
 @q^19231^3:12:0
+@q^19263^3:12:0
 @q^19269^3:12:0
 @q^19775^1:15:0
 @q^19933^1:15:0
@@ -1487,6 +1510,7 @@ GoldScout-export 5^p7q4ifxbhp34^51
 @q^248713^2:0:1
 @q^249520^3:9:0
 @q^250375^1:9:0
+@q^251452^4:9:0
 @q^251641^1:12:0
 @q^253341^1:12:0
 @q^254102^3:9:0

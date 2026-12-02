@@ -1,10 +1,12 @@
-GoldScout-export 9^yu9jodv54cqm^18
+GoldScout-export 9^yu9jodv54cqm^19
 1913^1^0^16^16^1421^0.6301^0.6400^1^Dalaran Warder^2589:1:1^
 1915^1^0^17^17^1421^0.6309^0.6374^1^Dalaran Conjuror^^
 2529^5^0^0^0^0^0.0000^0.0000^0^^929:1:1^
+2648^4^0^50^51^1425^0.5688^0.8415^4^Vilebranch Aman'zasi Guard^4019:1:1,4338:1:2,4599:1:1,8152:1:1,8153:1:2,213545:1:1^
 2686^3^0^44^45^1425^0.3640^0.6576^3^Witherbark Broodguard^1074:1:1,4337:1:1,4585:1:1,9322:1:1,12205:2:2^
+2707^1^0^55^55^1425^0.3333^0.7284^1^Shadra^1074:1:1,9324:1:1^
 2924^1^0^43^44^1425^0.2591^0.6579^1^Silvermane Wolf^4583:1:1,12208:1:1^
-2927^1^0^42^42^1425^0.3775^0.6270^1^Vicious Owlbeast^8146:1:1^
+2927^1^0^42^43^1425^0.3775^0.6270^1^Vicious Owlbeast^8146:1:1^
 3098^13^0^1^2^1411^0.4474^0.6452^13^Mottled Boar^117:3:3,1376:1:1,2653:1:1,4865:6:6,7098:5:5^
 3101^38^0^3^4^1411^0.4461^0.5578^38^Vile Familiar^117:5:5,159:4:4,828:1:1,1368:3:3,1372:3:3,1374:3:4,1377:2:2,1378:2:2,1380:5:5,2211:3:3,2589:15:15,2649:3:3,2652:1:1,2653:1:1,2654:2:2,3365:1:1^
 3102^18^0^3^4^1411^0.4458^0.5457^18^Felstalker^1367:1:1,1368:1:1,1380:1:1,2210:1:1,2650:1:1,4865:7:7,6640:2:2,7073:6:6,7074:9:9^
@@ -246,6 +248,7 @@ GoldScout-export 9^yu9jodv54cqm^18
 @i^3928^Superior Healing Potion
 @i^3936^Crochet Belt
 @i^3943^Crochet Vest
+@i^4019^Heavy Flint Axe
 @i^4026^Sentinel Musket
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
@@ -309,8 +312,11 @@ GoldScout-export 9^yu9jodv54cqm^18
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
 @i^8151^Flask of Mojo
+@i^8152^Flask of Big Mojo
+@i^8153^Wildvine
 @i^8365^Raw Mithril Head Trout
 @i^9322^Undamaged Venom Sac
+@i^9324^Shadra's Venom
 @i^9451^Bubbling Water
 @i^9639^The Hand of Antu'sul
 @i^10660^First Mosh'aru Tablet
@@ -371,6 +377,7 @@ GoldScout-export 9^yu9jodv54cqm^18
 @i^211784^Scroll: WUBBA WUBBA
 @i^211853^Scroll: VOCE WELL
 @i^213544^Scroll: TOPAZ YORAK
+@i^213545^Scroll: PEATCHY ATTAX
 @i^213546^Scroll: SHOOBEEDOOP
 @i^248685^Waylaid Crate: Apprentice Curiosities
 @i^248693^Waylaid Crate: Expert Textiles
@@ -475,6 +482,7 @@ GoldScout-export 9^yu9jodv54cqm^18
 @q^3928^1:0:0
 @q^3936^0:4:0
 @q^3943^0:4:0
+@q^4019^0:2:0
 @q^4026^0:2:0
 @q^4306^1:7:1
 @q^4337^1:7:1
@@ -538,8 +546,11 @@ GoldScout-export 9^yu9jodv54cqm^18
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8151^1:7:1
+@q^8152^1:7:1
+@q^8153^1:7:1
 @q^8365^1:7:1
 @q^9322^1:12:0
+@q^9324^1:12:0
 @q^9451^1:0:0
 @q^9639^3:2:0
 @q^10660^1:12:0
@@ -600,6 +611,7 @@ GoldScout-export 9^yu9jodv54cqm^18
 @q^211784^1:0:0
 @q^211853^1:0:0
 @q^213544^1:0:0
+@q^213545^1:0:0
 @q^213546^1:0:0
 @q^248685^1:0:1
 @q^248693^1:0:1
@@ -2146,7 +2158,9 @@ GoldScout-export 9^yu9jodv54cqm^18
 @c^286152^
 @a^1913^252:1
 @a^1915^252:1
+@a^2648^311:1,331:1,351:2
 @a^2686^247:1,267:2
+@a^2707^286:1
 @a^2924^265:1
 @a^2927^247:1
 @a^3098^248:4,249:4,268:4,269:1
