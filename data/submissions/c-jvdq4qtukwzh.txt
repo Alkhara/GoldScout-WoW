@@ -1,4 +1,4 @@
-GoldScout-export 9^jvdq4qtukwzh^20
+GoldScout-export 9^jvdq4qtukwzh^21
 202^13^0^23^24^1431^0.3005^0.4784^13^Skeletal Horror^1598:1:1,1818:1:1,2589:1:2,2592:4:7,4306:1:1,4606:1:1,211855:1:1^
 206^4^0^29^30^1431^0.7291^0.6653^4^Nightbane Vile Fang^6590:1:1^
 218^2^0^25^25^1431^0.2189^0.4425^2^Grave Robber^^
@@ -41,6 +41,17 @@ GoldScout-export 9^jvdq4qtukwzh^20
 1716^2^0^0^0^0^0.0000^0.0000^0^^422:1:1,2909:1:1,2926:1:1,11164:1:1,273827:1:1,273829:1:1^
 1717^2^0^0^0^0^0.0000^0.0000^0^^1829:1:1,4306:2:5,273809:2:2^
 2044^1^0^26^26^1453^0.4259^0.7233^1^Forlorn Spirit^^
+2240^12^0^32^33^1416^0.5679^0.6686^12^Syndicate Footpad^1707:2:2,2592:1:2,4306:4:7,5113:1:1^
+2241^8^0^33^34^1416^0.5598^0.6861^8^Syndicate Thief^1707:1:1,2592:1:1,4306:5:5,6986:1:1^
+2250^16^0^32^33^1416^0.3871^0.7022^16^Mountain Yeti^1711:1:1,3720:2:2,3771:1:1^
+2251^21^0^33^34^1416^0.4025^0.6616^21^Giant Yeti^3720:8:8,3771:2:2,7420:1:1^
+2252^12^0^34^35^1416^0.4798^0.6138^12^Crushridge Ogre^2843:8:8,3771:2:2,3811:1:1,4306:2:2^
+2253^6^0^35^36^1416^0.4853^0.6063^6^Crushridge Brute^2843:1:1,3771:1:1,4306:2:4,4338:1:1^
+2319^3^0^34^35^1416^0.5807^0.6778^3^Syndicate Wizard^^
+2333^1^0^30^30^1416^0.5750^0.6834^1^Henchman Valik^^
+2406^3^0^32^33^1416^0.4639^0.7663^3^Mountain Lion^1686:3:3,3731:2:2^
+2407^2^0^33^34^1416^0.4506^0.7851^2^Hulking Mountain Lion^1686:2:2^
+2440^2^0^32^33^1416^0.5714^0.6746^2^Drunken Footpad^3703:2:2^
 2462^2^0^25^25^1431^0.2428^0.3808^2^Flesh Eating Worm^^
 2946^1^0^44^44^1424^0.5179^0.5291^1^Puppet of Helcular^^
 3633^1^0^16^16^1414^0.5234^0.5446^1^Deviate Slayer^5124:1:1^
@@ -192,9 +203,11 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @i^1468^Murloc Fin
 @i^1478^Scroll of Protection II
 @i^1598^Rot Blossom
+@i^1686^Bristly Whisker
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1705^Lesser Moonstone
+@i^1707^Stormwind Brie
 @i^1711^Scroll of Stamina II
 @i^1747^Linked Chain Boots
 @i^1749^Linked Chain Cloak
@@ -243,6 +256,7 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @i^2766^Deft Stiletto
 @i^2780^Light Hunting Bow
 @i^2785^Stiff Recurve Bow
+@i^2843^Dirty Knucklebones
 @i^2882^Plans: Silvered Bronze Shoulders
 @i^2909^Red Wool Bandana
 @i^2924^Crocolisk Meat
@@ -274,14 +288,20 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
 @i^3702^Bear Gall Bladder
+@i^3703^Southshore Stout
 @i^3712^Turtle Meat
+@i^3720^Yeti Fur
 @i^3730^Big Bear Meat
+@i^3731^Lion Meat
 @i^3740^Decapitating Sword of Magic
 @i^3770^Mutton Chop
+@i^3771^Wild Hog Shank
 @i^3778^Taut Compound Bow
 @i^3795^Interlaced Cloak
+@i^3811^Double-Stitched Cloak
 @i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
+@i^4338^Mageweave Cloth
 @i^4428^Spider Palp
 @i^4537^Tel'Abim Banana
 @i^4538^Snapvine Watermelon
@@ -296,6 +316,7 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @i^4709^Forest Leather Mantle
 @i^4712^Glimmering Mail Girdle
 @i^4775^Cracked Bill
+@i^5113^Mark of the Syndicate
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5124^Small Raptor Tooth
@@ -350,7 +371,9 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @i^6889^Small Egg
 @i^6893^Workshop Key
 @i^6911^Moss Cinch
+@i^6986^Crimson Lotus
 @i^7356^Elder's Cloak of the Sorcerer
+@i^7420^Phalanx Headguard of the Beast
 @i^9277^Techbot's Memory Core
 @i^9279^White Punch Card
 @i^9308^Grime-Encrusted Object
@@ -458,9 +481,11 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @q^1468^1:7:1
 @q^1478^1:0:0
 @q^1598^1:12:0
+@q^1686^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1705^2:7:1
+@q^1707^1:0:0
 @q^1711^1:0:0
 @q^1747^0:4:0
 @q^1749^0:4:0
@@ -509,6 +534,7 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @q^2766^0:2:0
 @q^2780^0:2:0
 @q^2785^0:2:0
+@q^2843^1:12:0
 @q^2882^2:9:0
 @q^2909^1:12:0
 @q^2924^1:7:1
@@ -540,14 +566,20 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @q^3674^0:15:0
 @q^3676^0:15:0
 @q^3702^0:15:0
+@q^3703^1:0:0
 @q^3712^1:7:1
+@q^3720^1:12:0
 @q^3730^1:7:1
+@q^3731^1:7:1
 @q^3740^2:2:0
 @q^3770^1:0:0
+@q^3771^1:0:0
 @q^3778^0:2:0
 @q^3795^0:4:0
+@q^3811^0:4:0
 @q^4093^0:15:0
 @q^4306^1:7:1
+@q^4338^1:7:1
 @q^4428^0:15:0
 @q^4537^1:0:0
 @q^4538^1:0:0
@@ -562,6 +594,7 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @q^4709^2:4:0
 @q^4712^2:4:0
 @q^4775^0:15:0
+@q^5113^0:15:0
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5124^0:15:0
@@ -616,7 +649,9 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @q^6889^1:7:1
 @q^6893^1:13:0
 @q^6911^3:4:0
+@q^6986^0:15:0
 @q^7356^2:4:0
+@q^7420^2:4:0
 @q^9277^1:12:0
 @q^9279^1:12:0
 @q^9308^1:12:0
@@ -1107,6 +1142,17 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @a^949^143:2,163:1,164:5
 @a^1110^123:7,143:8
 @a^2044^288:1
+@a^2240^271:12
+@a^2241^271:7,309:1
+@a^2250^267:4,268:1,287:11
+@a^2251^248:8,267:6,268:5,287:2
+@a^2252^230:1,249:11
+@a^2253^229:1,230:1,249:4
+@a^2319^271:3
+@a^2333^271:1
+@a^2406^289:1,308:1,309:1
+@a^2407^308:1,309:1
+@a^2440^271:2
 @a^2462^144:2
 @a^2946^210:1
 @a^3633^210:1
@@ -1158,6 +1204,17 @@ GoldScout-export 9^jvdq4qtukwzh^20
 @a^6231^208:1
 @a^12922^26:1
 @a^214519^354:1
+@t^2240^11:576
+@t^2241^8:346
+@t^2250^16:560
+@t^2251^21:883
+@t^2252^12:567
+@t^2253^6:252
+@t^2319^3:39
+@t^2333^1:30
+@t^2406^3:261
+@t^2407^2:78
+@t^2440^2:52
 @t^3759^2:14
 @t^3762^1:86
 @t^3763^2:163

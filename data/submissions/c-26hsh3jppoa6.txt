@@ -1,4 +1,4 @@
-GoldScout-export 9^26hsh3jppoa6^18
+GoldScout-export 9^26hsh3jppoa6^19
 1765^1^0^11^11^1421^0.4629^0.4463^1^Worg^2672:1:1^
 1766^6^0^11^12^1421^0.5585^0.1179^6^Mottled Worg^2672:5:5,3299:1:1,3300:1:1,6518:1:1^
 1767^15^0^12^13^1421^0.6020^0.1784^15^Vile Fin Shredder^730:4:4,858:1:1,1509:1:1,2763:1:1,5523:5:5,6289:1:2,7108:1:1^
@@ -34,6 +34,10 @@ GoldScout-export 9^26hsh3jppoa6^18
 3254^7^0^11^13^1413^0.5207^0.3710^7^Sunscale Lashtail^4577:1:1,5062:6:6,5123:1:1,5165:2:2^
 3255^6^0^13^15^1413^0.5193^0.3955^6^Sunscale Screecher^5062:6:6,5165:3:3^
 3256^8^0^16^18^1413^0.4693^0.1963^8^Sunscale Scytheclaw^1210:1:1,5055:5:5,5124:1:1,5165:4:4,14560:1:1^
+3258^20^0^17^18^1413^0.4448^0.5266^20^Bristleback Hunter^1764:1:1,1766:1:1,2589:3:4,2592:5:7,5075:8:15,5085:18:28^
+3260^14^0^16^17^1413^0.4625^0.5402^14^Bristleback Water Seeker^858:1:1,1210:1:1,1813:1:1,2079:1:1,2589:1:3,2592:1:2,5075:9:13,5085:13:16^
+3261^14^0^18^19^1413^0.4498^0.5223^14^Bristleback Thornweaver^1815:1:1,1817:1:1,2216:1:1,2589:1:3,2592:5:7,4537:2:2,5075:6:8,5085:10:16,15508:1:1^
+3263^12^0^19^20^1413^0.5281^0.5300^12^Bristleback Geomancer^1764:1:1,2589:2:4,2592:3:6,5075:7:10^
 3265^3^0^11^12^1413^0.5439^0.2542^3^Razormane Hunter^8180:1:1^
 3266^10^0^12^13^1413^0.5726^0.2527^10^Razormane Defender^1497:1:1,1515:1:1,2589:2:4,4537:1:1^
 3267^11^0^10^11^1413^0.5463^0.2598^11^Razormane Water Seeker^727:1:1,1179:1:1,2213:1:1,2589:5:9,4537:1:1^
@@ -118,14 +122,20 @@ GoldScout-export 9^26hsh3jppoa6^18
 @i^1733^Worn Cloak
 @i^1737^Worn Mail Vest
 @i^1741^Laced Cloak
+@i^1764^Canvas Shoes
 @i^1766^Canvas Cloak
 @i^1767^Canvas Gloves
 @i^1770^Canvas Vest
 @i^1790^Patched Cloak
 @i^1811^Blunt Claymore
+@i^1813^Chipped Quarterstaff
+@i^1815^Ornamental Mace
 @i^1816^Unbalanced Axe
+@i^1817^Stock Shortsword
+@i^2079^Sergeant's Warhammer of the Falcon
 @i^2213^Worn Large Shield
 @i^2215^Wooden Shield
+@i^2216^Simple Buckler
 @i^2287^Haunch of Meat
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
@@ -179,8 +189,10 @@ GoldScout-export 9^26hsh3jppoa6^18
 @i^5064^Witchwing Talon
 @i^5065^Harpy Lieutenant Ring
 @i^5067^Serena's Head
+@i^5075^Blood Shard
 @i^5078^Theramore Medal
 @i^5084^Baron Longshore's Head
+@i^5085^Bristleback Quilboar Tusk
 @i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
 @i^5089^Console Key
@@ -216,6 +228,7 @@ GoldScout-export 9^26hsh3jppoa6^18
 @i^14560^Prospector's Boots
 @i^15306^Feral Bindings of the Gorilla
 @i^15491^Bloodspattered Gloves of the Boar
+@i^15508^Grunt's Cape of Holy Wrath
 @i^17056^Light Feather
 @i^211784^Scroll: WUBBA WUBBA
 @i^248683^Waylaid Crate: Apprentice Ore
@@ -255,14 +268,20 @@ GoldScout-export 9^26hsh3jppoa6^18
 @q^1733^0:4:0
 @q^1737^0:4:0
 @q^1741^0:4:0
+@q^1764^0:4:0
 @q^1766^0:4:0
 @q^1767^0:4:0
 @q^1770^0:4:0
 @q^1790^0:4:0
 @q^1811^0:2:0
+@q^1813^0:2:0
+@q^1815^0:2:0
 @q^1816^0:2:0
+@q^1817^0:2:0
+@q^2079^2:2:0
 @q^2213^0:4:0
 @q^2215^0:4:0
+@q^2216^0:4:0
 @q^2287^1:0:0
 @q^2455^1:0:0
 @q^2589^1:7:1
@@ -316,8 +335,10 @@ GoldScout-export 9^26hsh3jppoa6^18
 @q^5064^1:12:0
 @q^5065^1:12:0
 @q^5067^1:12:0
+@q^5075^1:12:0
 @q^5078^1:12:0
 @q^5084^1:12:0
+@q^5085^1:12:0
 @q^5086^1:12:0
 @q^5087^1:12:0
 @q^5089^1:13:0
@@ -353,6 +374,7 @@ GoldScout-export 9^26hsh3jppoa6^18
 @q^14560^2:4:0
 @q^15306^2:4:0
 @q^15491^2:4:0
+@q^15508^2:4:0
 @q^17056^1:15:1
 @q^211784^1:0:0
 @q^248683^1:0:1
@@ -1088,6 +1110,10 @@ GoldScout-export 9^26hsh3jppoa6^18
 @a^3254^110:1,150:3,169:3
 @a^3255^150:2,151:1,169:3
 @a^3256^48:1,49:2,68:3,69:1,212:1
+@a^3258^208:15,209:5
+@a^3260^208:2,209:10,210:1,229:1
+@a^3261^208:12,210:2
+@a^3263^210:12
 @a^3265^90:1,110:2
 @a^3266^91:2,111:8
 @a^3267^110:8,111:3
@@ -1153,6 +1179,10 @@ GoldScout-export 9^26hsh3jppoa6^18
 @t^3254^7:193
 @t^3255^5:446
 @t^3256^8:427
+@t^3258^19:624
+@t^3260^14:346
+@t^3261^14:377
+@t^3263^12:743
 @t^3265^2:42
 @t^3266^10:513
 @t^3267^9:236
