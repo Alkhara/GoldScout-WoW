@@ -1,4 +1,4 @@
-GoldScout-export 9^utd3wt1197ab^45
+GoldScout-export 9^utd3wt1197ab^46
 92^6^0^39^40^1418^0.1473^0.3466^6^Rock Elemental^4553:3:3,4627:3:3,4784:4:4,7912:2:3,8150:1:1^
 681^5^0^30^31^1434^0.3595^0.1274^5^Young Stranglethorn Tiger^1686:1:1,5637:1:1,12202:2:2^
 682^7^0^32^33^1434^0.4600^0.1489^7^Stranglethorn Tiger^1686:2:2,1687:1:1,5637:3:3,12202:4:4^
@@ -53,8 +53,8 @@ GoldScout-export 9^utd3wt1197ab^45
 2716^4^0^40^41^1418^0.1137^0.8228^4^Dustbelcher Wyrmhunter^3783:1:1^
 2717^2^0^41^42^1418^0.0946^0.8282^2^Dustbelcher Mauler^4338:1:2,4599:1:1,211269:1:1^
 2718^4^0^42^43^1418^0.0865^0.8592^4^Dustbelcher Shaman^4338:1:2^
-2719^27^0^44^45^1418^0.0785^0.9300^27^Dustbelcher Lord^3928:1:1,4022:1:1,4306:4:6,4338:2:3,4599:1:1,6149:1:1^
-2720^51^0^43^44^1418^0.0833^0.8969^51^Dustbelcher Ogre Mage^1645:3:3,4006:1:1,4306:6:10,4338:10:15,4424:1:1,4599:3:3,12031:1:1^
+2719^46^0^44^45^1418^0.0805^0.9293^46^Dustbelcher Lord^1645:1:1,3928:1:1,4022:1:1,4306:5:8,4338:9:14,4421:1:1,4599:1:1,6149:1:1,7522:1:1^
+2720^76^0^43^44^1418^0.0840^0.9008^76^Dustbelcher Ogre Mage^1645:3:3,4006:1:1,4306:9:15,4338:16:25,4422:1:1,4424:1:1,4599:5:5,12031:1:1,213546:1:1^
 2727^1^0^35^36^1418^0.5033^0.1120^1^Crag Coyote^12203:1:1^
 2729^23^0^39^40^1418^0.1745^0.6891^23^Elder Crag Coyote^4582:3:3,4583:3:3,5637:2:2,6166:18:18,7846:6:10,12203:6:6^
 2731^2^0^36^37^1418^0.3625^0.4560^2^Ridge Stalker^^
@@ -504,6 +504,8 @@ GoldScout-export 9^utd3wt1197ab^45
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
+@i^4421^Scroll of Protection III
+@i^4422^Scroll of Stamina III
 @i^4424^Scroll of Spirit III
 @i^4435^Mote of Myzrael
 @i^4460^Ripped Wing Webbing
@@ -596,6 +598,7 @@ GoldScout-export 9^utd3wt1197ab^45
 @i^7458^Knight's Boots of Frost Protection
 @i^7462^Knight's Girdle of Spirit
 @i^7463^Sentinel Buckler of the Elder
+@i^7522^Gossamer Boots of Nature Protection
 @i^7556^Twilight Orb of the Owl
 @i^7666^Shattered Necklace
 @i^7685^Orb of the Forgotten Seer
@@ -737,6 +740,7 @@ GoldScout-export 9^utd3wt1197ab^45
 @i^213422^Illegible Recipe
 @i^213544^Scroll: TOPAZ YORAK
 @i^213545^Scroll: PEATCHY ATTAX
+@i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
 @i^215375^Tactician's Staff
 @i^216483^Witherbark Mallet
@@ -941,6 +945,8 @@ GoldScout-export 9^utd3wt1197ab^45
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
+@q^4421^1:0:0
+@q^4422^1:0:0
 @q^4424^1:0:0
 @q^4435^1:12:0
 @q^4460^0:15:0
@@ -1033,6 +1039,7 @@ GoldScout-export 9^utd3wt1197ab^45
 @q^7458^2:4:0
 @q^7462^2:4:0
 @q^7463^2:4:0
+@q^7522^2:4:0
 @q^7556^2:4:0
 @q^7666^2:12:0
 @q^7685^3:4:0
@@ -1174,6 +1181,7 @@ GoldScout-export 9^utd3wt1197ab^45
 @q^213422^1:12:0
 @q^213544^1:0:0
 @q^213545^1:0:0
+@q^213546^1:0:0
 @q^213547^1:0:0
 @q^215375^1:2:0
 @q^216483^1:0:0
@@ -2012,8 +2020,8 @@ GoldScout-export 9^utd3wt1197ab^45
 @a^2716^322:4
 @a^2717^321:2
 @a^2718^321:1,341:3
-@a^2719^341:3,361:22,381:2
-@a^2720^341:33,361:18
+@a^2719^341:5,361:36,381:5
+@a^2720^341:43,361:32,381:1
 @a^2727^50:1
 @a^2729^224:1,241:2,242:4,243:1,244:1,262:4,265:1,284:3,303:3,304:2,324:1
 @a^2731^166:1,187:1
@@ -2177,8 +2185,8 @@ GoldScout-export 9^utd3wt1197ab^45
 @t^943^3:125
 @t^976^2:43
 @t^2718^1:78
-@t^2719^27:886
-@t^2720^47:1636
+@t^2719^45:1666
+@t^2720^71:2394
 @t^2791^1:400
 @t^2829^1:89
 @t^2932^1:63
