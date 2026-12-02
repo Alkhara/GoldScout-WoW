@@ -1,4 +1,4 @@
-GoldScout-export 9^7xy7oeygltkz^69
+GoldScout-export 9^7xy7oeygltkz^70
 92^7^0^39^40^1418^0.2819^0.5534^7^Elémentaire de roche^4553:2:2,4627:3:3,4784:5:5,7848:3:3,7912:1:2,8150:2:2^
 587^8^10^33^34^1434^0.3182^0.1756^8^Guerrier Bloodscalp^1519:2:2,2290:1:1,2730:1:1,3771:2:2,3901:2:2,3915:5:5,4306:2:4^1710:1:1,3771:1:1,5427:2:2
 588^4^4^34^35^1434^0.2314^0.1301^4^Eclaireur Bloodscalp^2592:1:3,4306:1:1^
@@ -270,6 +270,8 @@ GoldScout-export 9^7xy7oeygltkz^69
 5255^0^1^43^43^0^0.0000^0.0000^0^Ravageur Griffebois^^4599:1:1,5430:1:1
 5258^0^1^43^43^0^0.0000^0.0000^0^Alpha Griffebois^^
 5286^1^0^40^40^1444^0.8234^0.4428^1^Messager Longues-dents^12203:1:1,12208:1:1^
+5292^9^0^43^44^1444^0.5585^0.5680^9^Yéti Griffe farouche^3928:1:1,3938:1:1,4021:1:1,7975:1:1,8973:4:4^
+5307^1^0^41^43^1444^0.5600^0.5429^1^Hurleur des vallées^6826:1:1^
 5350^1^0^47^47^1444^0.7795^0.6412^1^Qirot^14784:1:1^
 5477^1^1^39^39^1435^0.4231^0.3304^1^Noboru le Gourdin^6196:1:1^
 5600^1^1^35^35^1443^0.7446^0.4891^1^Khan Dez'hepah^4306:1:2,6066:1:1^
@@ -587,6 +589,7 @@ GoldScout-export 9^7xy7oeygltkz^69
 @i^3926^Grand anneau de Chucky
 @i^3927^Cheddar affiné
 @i^3928^Potion de soins excellente
+@i^3938^Brassards en crochet
 @i^3939^Cape en crochet
 @i^3943^Gilet en crochet
 @i^3967^Protège-épaules en cuir épais
@@ -762,6 +765,7 @@ GoldScout-export 9^7xy7oeygltkz^69
 @i^7910^Rubis étoilé
 @i^7912^Pierre solide
 @i^7973^Palourde à large bouche
+@i^7975^Plans : Jambières lourdes en mithril
 @i^8146^Serre cruelle
 @i^8150^Sel de Fonderoc
 @i^8151^Flacon de mojo
@@ -779,6 +783,7 @@ GoldScout-export 9^7xy7oeygltkz^69
 @i^8747^Casque en cuir durci
 @i^8748^Camail doublentin
 @i^8749^Chapeau en crochet
+@i^8973^Peau de yéti épaisse
 @i^9246^Tête de Barbe-en-feu
 @i^9260^Rhum explosif
 @i^9276^Coffre de pirate
@@ -1112,6 +1117,7 @@ GoldScout-export 9^7xy7oeygltkz^69
 @q^3926^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
+@q^3938^0:4:0
 @q^3939^0:4:0
 @q^3943^0:4:0
 @q^3967^0:4:0
@@ -1287,6 +1293,7 @@ GoldScout-export 9^7xy7oeygltkz^69
 @q^7910^2:7:1
 @q^7912^1:7:1
 @q^7973^1:7:0
+@q^7975^2:9:0
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8151^1:7:1
@@ -1304,6 +1311,7 @@ GoldScout-export 9^7xy7oeygltkz^69
 @q^8747^0:4:0
 @q^8748^0:4:0
 @q^8749^0:4:0
+@q^8973^1:12:0
 @q^9246^1:12:0
 @q^9260^1:0:0
 @q^9276^1:15:0
@@ -3162,6 +3170,8 @@ GoldScout-export 9^7xy7oeygltkz^69
 @a^5246^255:3
 @a^5247^255:8,275:1
 @a^5286^176:1
+@a^5292^211:1,231:8
+@a^5307^211:1
 @a^5350^255:1
 @a^5477^128:1
 @a^5600^194:1
@@ -3356,6 +3366,8 @@ GoldScout-export 9^7xy7oeygltkz^69
 @t^5245^4:213
 @t^5246^2:110
 @t^5247^9:404
+@t^5292^8:358
+@t^5307^1:172
 @t^5350^1:96
 @t^5477^1:5
 @t^5615^4:474

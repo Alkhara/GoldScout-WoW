@@ -1,4 +1,4 @@
-GoldScout-export 9^fjx85kbyn2hs^22
+GoldScout-export 9^fjx85kbyn2hs^23
 588^18^0^34^35^1434^0.2420^0.1213^18^Eclaireur Bloodscalp^2289:1:1,2749:1:1,2751:1:1,3771:1:1,3815:1:1,3901:1:1,3915:2:2,4306:3:4,9845:1:1^
 595^21^0^34^35^1434^0.2448^0.1232^21^Chasseur Bloodscalp^1708:1:1,2725:1:1,2728:1:1,2745:1:1,2748:1:1,3797:1:1,3915:8:8,4306:7:11,4634:1:1,277957:1:1^
 597^2^0^36^37^1434^0.2304^0.1265^2^Berserker Bloodscalp^4306:2:2^
@@ -479,6 +479,7 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @i^3807^Tunique en cuir durci
 @i^3810^Brassards doublentins
 @i^3815^Haubergeon doublentin
+@i^3820^Etouffante
 @i^3827^Potion de mana
 @i^3839^Croc de tigresse en parfait état
 @i^3867^Plans : Destructeur en fer doré
@@ -539,6 +540,8 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @i^5811^Crinière de Gueule-glacée
 @i^5829^Bec acéré
 @i^5837^Côte de Broie-l'acier
+@i^6359^Lutjan de nagefeu
+@i^6362^Morue rochécaille crue
 @i^6402^Jambières de guerre en mailles
 @i^6444^Langue fourchue
 @i^6530^Asticots
@@ -663,11 +666,14 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @i^13401^La main cruelle de Timmy
 @i^13403^Collet de Noirsang
 @i^13409^Brassards des larmes d'endurance
+@i^13422^Anguille pierre-écaille
 @i^13446^Potion de soins majeure
 @i^13514^Complainte de la Banshee
 @i^13515^Eclairs de Ramstein
 @i^13521^Recette : Flacon de pouvoir suprême
 @i^13532^Griffes de la sombre fileuse
+@i^13754^Barracuda luisant cru
+@i^13755^Calmar hivernal cru
 @i^13757^Anguille électrique
 @i^13758^Rouget cru
 @i^13759^Lutjan nagenuit cru
@@ -729,8 +735,10 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @i^19933^Sang de scorpide luminescent
 @i^19934^Grande griffe de scorpide
 @i^20520^Rune ténébreuse
+@i^21151^Rhum de Rumsey label noir
 @i^21162^Bouche-noire huileux boursouflé
 @i^21164^Morue rochécaille boursouflée
+@i^21228^Malle cerclée de mithril
 @i^22381^Echantillon de venin de Silithus
 @i^22403^Collier de coquillages nacrés
 @i^22412^Mantelet de Thuzadin
@@ -927,6 +935,7 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @q^3807^0:4:0
 @q^3810^0:4:0
 @q^3815^0:4:0
+@q^3820^1:7:1
 @q^3827^1:0:0
 @q^3839^1:12:0
 @q^3867^2:9:0
@@ -987,6 +996,8 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @q^5811^1:12:0
 @q^5829^0:15:0
 @q^5837^1:12:0
+@q^6359^1:7:1
+@q^6362^1:7:1
 @q^6402^2:4:0
 @q^6444^0:15:0
 @q^6530^1:0:0
@@ -1111,11 +1122,14 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @q^13401^3:2:0
 @q^13403^3:4:0
 @q^13409^3:4:0
+@q^13422^1:7:1
 @q^13446^1:0:0
 @q^13514^2:0:0
 @q^13515^3:4:0
 @q^13521^2:9:0
 @q^13532^3:4:0
+@q^13754^1:7:1
+@q^13755^1:0:1
 @q^13757^1:7:1
 @q^13758^1:7:1
 @q^13759^1:7:1
@@ -1177,8 +1191,10 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @q^19933^1:15:0
 @q^19934^0:15:0
 @q^20520^2:7:1
+@q^21151^1:0:0
 @q^21162^2:15:0
 @q^21164^2:15:0
+@q^21228^1:15:0
 @q^22381^1:12:0
 @q^22403^3:4:0
 @q^22412^3:4:0
@@ -1271,6 +1287,7 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @m^1441^Mille pointes
 @m^1443^Désolace
 @m^1444^Féralas
+@m^1446^Tanaris
 @m^1451^Silithus
 @m^1454^Orgrimmar
 @m^2548^Rives Claires
@@ -3070,4 +3087,5 @@ GoldScout-export 9^fjx85kbyn2hs^22
 @t^269175^2:122
 @t^270664^2:103
 @f^1423^0^66^300^2772:1:1,4234:1:1,6643:1:1,8169:1:1,11138:1:1,13757:5:5,13758:9:9,13759:18:20,13760:7:8,13889:31:36,13890:20:23,21162:1:1,21164:1:1^45:28,271:38
+@f^1446^0^76^300^3820:1:3,4603:37:41,6359:9:11,6362:6:6,7973:10:10,13422:10:23,13754:7:7,13755:8:8,21151:1:2,21228:1:1^153:71,174:5
 @l^0^frFR
