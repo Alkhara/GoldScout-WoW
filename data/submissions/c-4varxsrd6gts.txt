@@ -1,4 +1,4 @@
-GoldScout-export 9^4varxsrd6gts^86
+GoldScout-export 9^4varxsrd6gts^87
 92^22^0^39^40^1418^0.3671^0.7213^22^Felselementar^4552:3:3,4553:6:6,4627:3:3,4784:12:12,7067:1:1,7455:1:1,7848:6:6,7912:8:10,8150:5:5,9881:1:1^
 232^1^0^23^23^1424^0.3341^0.3661^1^Bauer Ray^^
 587^2^0^33^34^1434^0.3231^0.1698^2^Krieger der Bloodscalp^^
@@ -704,7 +704,11 @@ GoldScout-export 9^4varxsrd6gts^86
 7397^4^0^0^0^0^0.0000^0.0000^0^^4338:1:2,4601:1:1,7910:1:1^
 7405^2^0^0^0^0^0.0000^0.0000^0^^12037:1:1,19936:1:1^
 7441^1^0^55^55^1452^0.3314^0.3693^1^Totemiker der Winterfelle^^
-7444^1^0^54^54^1452^0.3121^0.3869^1^Splitterzahnbär^3730:1:1,11408:1:1^
+7444^3^0^53^54^1452^0.3902^0.3826^3^Splitterzahnbär^3730:2:2,11408:1:1,11409:1:1,11410:1:1,11411:1:1^
+7450^15^0^53^55^1452^0.4372^0.3830^15^Struppige Eulenbestie^5636:2:2,8146:1:1,11419:3:3,12207:8:8,15420:5:6^
+7451^10^0^54^56^1452^0.5825^0.2915^10^Tobende Eulenbestie^8952:1:1,11420:1:1,12207:4:4,15420:7:11^
+7457^17^0^53^55^1452^0.4144^0.3875^17^Wilder Eisdistelyeti^8146:1:1,8952:3:3,12366:4:4^
+7458^4^0^55^56^1452^0.5648^0.2927^4^Eisdistelyeti^^
 7584^4^0^44^46^1444^0.6500^0.5782^4^Wandernder Waldgänger^9590:2:2,10286:1:1^
 7603^13^0^0^0^0^0.0000^0.0000^0^^1785:1:1,2592:1:2,4306:4:6,6595:1:1,12047:1:1^
 7604^2^0^0^0^0^0.0000^0.0000^0^^8548:1:1,274646:1:1,274647:1:1^
@@ -1796,6 +1800,8 @@ GoldScout-export 9^4varxsrd6gts^86
 @i^11416^Zierlicher Brustkorb
 @i^11417^Gefiederter Flügel
 @i^11418^Hohler Flügelknochen
+@i^11419^Mysteriöses unausgebrütetes Ei
+@i^11420^Elegantes Schreibwerkzeug
 @i^11476^U'chas Pelz
 @i^11477^Weiße Ravasaurusklaue
 @i^11478^Un'Goro-Gorillapelz
@@ -1828,6 +1834,7 @@ GoldScout-export 9^4varxsrd6gts^86
 @i^12206^Zartes Krebsfleisch
 @i^12207^Riesenei
 @i^12208^Zartes Wolfsfleisch
+@i^12366^Dickes Yetifell
 @i^12470^Sandpirscherknöchelschutz
 @i^12471^Stock des Wüstenläufers
 @i^12564^Auftragsmordnotiz
@@ -1927,6 +1934,7 @@ GoldScout-export 9^4varxsrd6gts^86
 @i^15374^Wolfreitergamaschen der Stärke
 @i^15376^Gefütterte Wolfreiterrüstung des Propheten
 @i^15382^Zornprankenumhang des Wolfs
+@i^15420^Eisenfeder
 @i^15480^Gebrauchter Gurt
 @i^15485^Gebrauchte Hose des Arkanschutzes
 @i^15490^Blutbespritzter Mantel
@@ -2999,6 +3007,8 @@ GoldScout-export 9^4varxsrd6gts^86
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
+@q^11419^0:15:0
+@q^11420^0:15:0
 @q^11476^1:12:0
 @q^11477^1:12:0
 @q^11478^1:12:0
@@ -3031,6 +3041,7 @@ GoldScout-export 9^4varxsrd6gts^86
 @q^12206^1:7:1
 @q^12207^1:7:1
 @q^12208^1:7:1
+@q^12366^1:12:0
 @q^12470^3:4:0
 @q^12471^3:4:0
 @q^12564^1:12:0
@@ -3130,6 +3141,7 @@ GoldScout-export 9^4varxsrd6gts^86
 @q^15374^2:4:0
 @q^15376^2:4:0
 @q^15382^2:4:0
+@q^15420^1:7:1
 @q^15480^1:4:0
 @q^15485^2:4:0
 @q^15490^1:4:0
@@ -4880,7 +4892,11 @@ GoldScout-export 9^4varxsrd6gts^86
 @a^7332^290:1
 @a^7335^290:1
 @a^7441^146:1
-@a^7444^146:1
+@a^7444^146:1,147:1,149:1
+@a^7450^146:1,147:1,148:4,149:6,150:1,167:2
+@a^7451^111:7,112:2,131:1
+@a^7457^146:1,147:3,148:5,149:4,166:2,167:1,168:1
+@a^7458^111:3,131:1
 @a^7584^155:1,214:1,270:1,291:1
 @a^7725^193:3
 @a^7726^193:9
@@ -5155,6 +5171,11 @@ GoldScout-export 9^4varxsrd6gts^86
 @t^7157^2:134
 @t^7158^3:132
 @t^7441^1:98
+@t^7444^2:144
+@t^7450^14:767
+@t^7451^10:591
+@t^7457^17:951
+@t^7458^4:144
 @t^7584^4:922
 @t^7725^3:65
 @t^7726^8:235

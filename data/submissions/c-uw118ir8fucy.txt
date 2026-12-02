@@ -1,4 +1,4 @@
-GoldScout-export 9^uw118ir8fucy^30
+GoldScout-export 9^uw118ir8fucy^31
 687^17^0^40^41^1434^0.3305^0.3882^17^Jungle Stalker^3863:10:10,4461:12:12,4586:7:7,4587:3:3,5637:1:1,7472:1:1,12184:7:7,248690:1:1^
 690^4^0^39^40^1434^0.3079^0.3721^4^Cold Eye Basilisk^1701:1:1,1702:2:2,4093:1:1^
 742^1^0^42^42^1435^0.6249^0.5920^1^Green Wyrmkin^^
@@ -75,6 +75,7 @@ GoldScout-export 9^uw118ir8fucy^30
 7584^5^0^44^46^1444^0.6192^0.6550^5^Wandering Forest Walker^1645:1:1,9590:2:2,9592:3:3,10286:1:1^
 7977^3^0^48^48^1425^0.7888^0.6107^3^Gammerita^3712:1:1,4555:1:1,4556:2:6,19023:1:1^
 8554^1^0^5^5^1412^0.6066^0.7829^1^Chief Sharptusk Thornmantle^10459:1:1^
+8957^5^0^51^52^1448^0.5079^0.1312^5^Angerclaw Grizzly^11408:1:1,11409:1:1,11410:2:2,11411:1:1,262890:1:1^
 10928^2^0^42^43^1434^0.3051^0.8149^2^Succubus Minion^^
 11560^8^0^38^39^2652^0.3517^0.2673^8^Centaur Spectre^15849:8:8^
 11563^1^0^35^35^1443^0.2622^0.7677^1^Drysnap Pincer^^
@@ -232,7 +233,10 @@ GoldScout-export 9^uw118ir8fucy^30
 @i^9902^Jazeraint Helm of Frost Protection
 @i^10286^Heart of the Wild
 @i^10459^Chief Sharptusk Thornmantle's Head
+@i^11408^Bear Jaw
 @i^11409^Bear Flank
+@i^11410^Savage Bear Claw
+@i^11411^Large Bear Bone
 @i^11416^Delicate Ribcage
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
@@ -275,6 +279,7 @@ GoldScout-export 9^uw118ir8fucy^30
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^255728^Manual: Potent Anti-Venom
 @i^262889^Sealed Expert's Writ
+@i^262890^Sealed Artisan's Writ
 @i^271793^Plains Buzzard Feather
 @i^287505^Tender Strider Meat
 @q^117^1:0:0
@@ -419,7 +424,10 @@ GoldScout-export 9^uw118ir8fucy^30
 @q^9902^2:4:0
 @q^10286^1:7:1
 @q^10459^1:12:0
+@q^11408^0:15:0
 @q^11409^0:15:0
+@q^11410^0:15:0
+@q^11411^0:2:0
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
@@ -462,6 +470,7 @@ GoldScout-export 9^uw118ir8fucy^30
 @q^248698^1:0:1
 @q^255728^2:9:0
 @q^262889^3:0:0
+@q^262890^3:0:0
 @q^271793^1:12:0
 @q^287505^1:12:0
 @m^1412^Mulgore
@@ -473,6 +482,7 @@ GoldScout-export 9^uw118ir8fucy^30
 @m^1444^Feralas
 @m^1446^Tanaris
 @m^1447^Azshara
+@m^1448^Felwood
 @m^2548^Riverglades
 @m^2652^Shen'dralas
 @c^118^
@@ -1694,6 +1704,9 @@ GoldScout-export 9^uw118ir8fucy^30
 @c^279957^
 @c^279959^
 @c^279961^
+@c^279965^
+@c^279966^
+@c^279967^
 @c^279968^
 @c^279969^
 @c^279972^
@@ -1780,6 +1793,7 @@ GoldScout-export 9^uw118ir8fucy^30
 @a^7584^234:2,270:1,290:1,291:1
 @a^7977^216:1,255:1,275:1
 @a^8554^312:1
+@a^8957^50:5
 @a^10928^325:1,326:1
 @a^11560^106:2,107:6
 @a^11563^305:1
@@ -1816,6 +1830,7 @@ GoldScout-export 9^uw118ir8fucy^30
 @t^5881^1:59
 @t^7584^5:748
 @t^7977^2:136
+@t^8957^4:121
 @t^14661^3:466
 @f^1434^0^21^215^4603:1:1,6359:2:2,6362:1:1,13422:9:18,21151:3:5,21228:5:5^145:6,146:9,326:6
 @f^1443^0^11^225^6358:2:2,6359:7:7,6362:1:1,16968:1:1,21150:1:1^305:11
