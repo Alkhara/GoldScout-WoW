@@ -1,4 +1,5 @@
-GoldScout-export 9^kb0i1n11eq15^6
+GoldScout-export 9^kb0i1n11eq15^7
+1766^6^0^11^12^1421^0.5600^0.1194^6^Worg chamarré^818:1:1,2672:5:5,3164:3:3,5635:1:1^
 1769^1^0^11^11^1421^0.5212^0.4676^1^Poil-blanc Ragelune^^
 1772^3^0^11^12^1421^0.4608^0.2254^3^Coureur des champs Poil-Putride^2589:1:2,2777:1:1^
 1773^1^0^12^12^1421^0.4565^0.2079^1^Mystique Poil-Putride^^
@@ -27,6 +28,8 @@ GoldScout-export 9^kb0i1n11eq15^6
 3115^4^0^7^8^1411^0.5030^0.2646^4^Harpie Terrevent^117:2:2,1421:1:1,2589:1:2^
 3117^7^0^9^10^1411^0.5343^0.2288^7^Terrevent sauvage^2589:1:2,2773:1:1,4776:1:1^
 3118^5^0^10^11^1411^0.5188^0.2181^5^Sorcière des tempêtes Terrevent^2589:1:2,4775:1:1,17056:2:2,277661:1:1^
+3246^2^0^12^13^1413^0.4856^0.1968^2^Trotteur des plaines fugitif^4775:1:1,5087:1:1^
+3380^2^0^12^12^1413^0.4812^0.1926^2^Acolyte de la Lame ardente^^
 3560^3^0^33^34^1417^0.6779^0.7164^3^Gardien Guérisseur^^
 4479^1^0^33^33^1417^0.5660^0.3877^1^Fardel Dabyrie^4306:1:2,5831:1:1^
 4480^1^0^35^35^1417^0.5627^0.3606^1^Kenata Dabyrie^4306:1:2,5830:1:1^
@@ -49,6 +52,7 @@ GoldScout-export 9^kb0i1n11eq15^6
 275437^8^0^10^12^1420^0.6902^0.6528^8^Massacreuse sombre^2589:2:5,2643:1:1,6513:1:1,275851:3:3^
 @i^117^Viande séchée coriace
 @i^159^Eau de source
+@i^818^Oeil de tigre
 @i^878^Petite filière
 @i^1074^Patte d'araignée
 @i^1081^Chair croustillante d'araignée
@@ -66,8 +70,10 @@ GoldScout-export 9^kb0i1n11eq15^6
 @i^2589^Etoffe de lin
 @i^2592^Etoffe de laine
 @i^2643^Brassards en anneaux distendus
+@i^2672^Viande de loup maigre
 @i^2773^Arc court craquelé
 @i^2777^Arc court médiocre
+@i^3164^Coeur de worg décoloré
 @i^3169^Dent d'ours abîmée
 @i^3170^Grand croc d'ours
 @i^3173^Viande d'ours
@@ -95,8 +101,10 @@ GoldScout-export 9^kb0i1n11eq15^6
 @i^4775^Bec craquelé
 @i^4776^Plume ébouriffée
 @i^4791^Eau enchantée
+@i^5087^Bec de trotteur des plaines
 @i^5110^Robe de sorcier de Dalaran
 @i^5429^Un joli caillou
+@i^5635^Griffe aiguisée
 @i^5637^Grand croc
 @i^5830^Tête de Kenata
 @i^5831^Tête de Fardel
@@ -128,6 +136,7 @@ GoldScout-export 9^kb0i1n11eq15^6
 @i^278225^Soie d'araignée chirurgicale
 @q^117^1:0:0
 @q^159^1:0:0
+@q^818^2:7:1
 @q^878^0:7:0
 @q^1074^0:15:0
 @q^1081^1:7:1
@@ -145,8 +154,10 @@ GoldScout-export 9^kb0i1n11eq15^6
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2643^0:4:0
+@q^2672^1:7:1
 @q^2773^0:2:0
 @q^2777^0:2:0
+@q^3164^1:12:0
 @q^3169^0:15:0
 @q^3170^0:15:0
 @q^3173^1:7:1
@@ -174,8 +185,10 @@ GoldScout-export 9^kb0i1n11eq15^6
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4791^1:0:0
+@q^5087^1:12:0
 @q^5110^1:4:0
 @q^5429^0:15:0
+@q^5635^1:7:1
 @q^5637^1:7:1
 @q^5830^1:12:0
 @q^5831^1:12:0
@@ -206,6 +219,7 @@ GoldScout-export 9^kb0i1n11eq15^6
 @q^277661^1:12:0
 @q^278225^1:12:0
 @m^1411^Durotar
+@m^1413^Les Tarides
 @m^1417^Hautes-terres d'Arathi
 @m^1420^Clairières de Tirisfal
 @m^1421^Forêt des Pins argentés
@@ -377,6 +391,7 @@ GoldScout-export 9^kb0i1n11eq15^6
 @c^279981^
 @c^279982^
 @c^286152^
+@a^1766^51:6
 @a^1769^190:1
 @a^1772^89:3
 @a^1773^89:1
@@ -405,6 +420,8 @@ GoldScout-export 9^kb0i1n11eq15^6
 @a^3115^89:1,110:3
 @a^3117^90:6,110:1
 @a^3118^90:5
+@a^3246^69:2
+@a^3380^69:2
 @a^3560^274:1,292:1,293:1
 @a^4479^151:1
 @a^4480^151:1
@@ -425,6 +442,7 @@ GoldScout-export 9^kb0i1n11eq15^6
 @a^262169^189:5,209:4
 @a^267006^253:5,273:4,274:1
 @a^275437^253:3,273:4,274:1
+@t^1766^5:244
 @t^1769^1:55
 @t^1772^2:466
 @t^1773^1:68
@@ -445,6 +463,8 @@ GoldScout-export 9^kb0i1n11eq15^6
 @t^2761^2:96
 @t^3115^3:288
 @t^3118^2:104
+@t^3246^2:81
+@t^3380^1:14
 @t^3560^3:103
 @t^267006^9:237
 @t^275437^8:241
