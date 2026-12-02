@@ -1,4 +1,4 @@
-GoldScout-export 9^sq936bsp94l7^21
+GoldScout-export 9^sq936bsp94l7^22
 2505^7^0^49^50^1425^0.7906^0.5919^7^Saltwater Snapjaw^3712:3:3,4555:6:6,4556:6:6,7973:4:4^
 2573^14^0^37^38^1417^0.8510^0.3228^14^Drywhisker Surveyor^4306:5:9,4539:1:1^
 2574^30^0^36^37^1417^0.8523^0.3167^30^Drywhisker Digger^1708:1:1,3792:1:1,4306:14:29,4539:1:1,9886:1:1^
@@ -513,6 +513,7 @@ GoldScout-export 9^sq936bsp94l7^21
 @i^4093^Large Basilisk Tail
 @i^4096^Coarse Gorilla Hair
 @i^4099^Tuft of Gorilla Hair
+@i^4235^Heavy Hide
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4421^Scroll of Protection III
@@ -589,6 +590,7 @@ GoldScout-export 9^sq936bsp94l7^21
 @i^8151^Flask of Mojo
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
+@i^8170^Rugged Leather
 @i^8199^Battlefield Destroyer of Strength
 @i^8281^Valorous Pauldrons
 @i^8365^Raw Mithril Head Trout
@@ -611,7 +613,9 @@ GoldScout-export 9^sq936bsp94l7^21
 @i^8752^Laminated Scale Circlet
 @i^8754^Twill Cover
 @i^8766^Morning Glory Dew
+@i^8836^Arthas' Tears
 @i^8838^Sungrass
+@i^8925^Crystal Vial
 @i^8948^Dried King Bolete
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
@@ -774,6 +778,7 @@ GoldScout-export 9^sq936bsp94l7^21
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
 @i^13491^Recipe: Elixir of the Mongoose
+@i^13757^Lightning Eel
 @i^13758^Raw Redgill
 @i^13759^Raw Nightfin Snapper
 @i^13760^Raw Sunscale Salmon
@@ -787,6 +792,10 @@ GoldScout-export 9^sq936bsp94l7^21
 @i^13825^Primed Musket
 @i^13881^Bloated Redgill
 @i^13885^34 Pound Redgill
+@i^13889^Raw Whitescale Salmon
+@i^13890^Raw Plated Armorfish
+@i^13891^Bloated Whitescale Salmon
+@i^13901^15 Pound Salmon
 @i^14047^Runecloth
 @i^14220^Geomancer's Cap of the Channeler
 @i^14227^Ironweb Spider Silk
@@ -1079,6 +1088,7 @@ GoldScout-export 9^sq936bsp94l7^21
 @q^4093^0:15:0
 @q^4096^1:15:0
 @q^4099^0:15:0
+@q^4235^1:7:1
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4421^1:0:0
@@ -1155,6 +1165,7 @@ GoldScout-export 9^sq936bsp94l7^21
 @q^8151^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8170^1:7:1
 @q^8199^2:2:0
 @q^8281^2:4:0
 @q^8365^1:7:1
@@ -1177,7 +1188,9 @@ GoldScout-export 9^sq936bsp94l7^21
 @q^8752^0:4:0
 @q^8754^0:4:0
 @q^8766^1:0:0
+@q^8836^1:7:1
 @q^8838^1:7:1
+@q^8925^1:7:1
 @q^8948^1:0:0
 @q^8950^1:0:0
 @q^8952^1:0:0
@@ -1340,6 +1353,7 @@ GoldScout-export 9^sq936bsp94l7^21
 @q^13444^1:0:0
 @q^13446^1:0:0
 @q^13491^2:9:0
+@q^13757^1:7:1
 @q^13758^1:7:1
 @q^13759^1:7:1
 @q^13760^1:7:1
@@ -1353,6 +1367,10 @@ GoldScout-export 9^sq936bsp94l7^21
 @q^13825^0:2:0
 @q^13881^2:15:0
 @q^13885^1:15:0
+@q^13889^1:7:1
+@q^13890^1:12:1
+@q^13891^2:15:0
+@q^13901^1:15:0
 @q^14047^1:7:1
 @q^14220^2:4:0
 @q^14227^1:7:1
@@ -2648,6 +2666,6 @@ GoldScout-export 9^sq936bsp94l7^21
 @f^1444^0^121^261^6358:10:10,8365:19:19,13758:61:61,13759:13:13,13760:17:17,13881:7:7,13885:1:1^175:121
 @f^1446^0^12^275^3820:1:2,7973:1:1,13422:10:24^113:5,153:7
 @f^1447^0^3^276^13422:3:5,21151:1:1^170:3
-@f^2482^0^3^277^21151:2:3,21228:1:1^264:3
+@f^2482^0^69^277^4235:1:1,8170:1:1,8836:1:1,8925:1:1,13443:1:1,13757:11:11,13758:2:2,13759:21:21,13760:16:16,13889:33:36,13890:11:11,13891:4:4,13901:1:1,21151:2:3,21228:1:1^155:66,264:3
 @f^2548^0^2^261^3820:1:1,21228:1:1^117:2
 @l^0^enUS
