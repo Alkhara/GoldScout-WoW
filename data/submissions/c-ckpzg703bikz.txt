@@ -1,4 +1,4 @@
-GoldScout-export 9^ckpzg703bikz^36
+GoldScout-export 9^ckpzg703bikz^37
 92^1^0^39^40^1418^0.3595^0.7635^1^Rock Elemental^4553:1:1,4784:1:1^
 587^2^0^34^34^1434^0.3063^0.1865^2^Bloodscalp Warrior^2592:1:3,4306:1:1^
 588^1^0^35^35^1434^0.2639^0.1335^1^Bloodscalp Scout^4306:1:1^
@@ -58,8 +58,9 @@ GoldScout-export 9^ckpzg703bikz^36
 1512^8^0^1^2^1420^0.3008^0.6844^8^Duskbat^1366:2:2,1367:2:2,3264:6:6,4865:2:2,7073:2:2,7074:4:4^
 1514^1^0^44^44^1434^0.3467^0.6191^1^Mokk the Savage^2797:1:1^
 1535^1^0^7^7^1420^0.3399^0.5212^1^Scarlet Warrior^2070:1:1^
-1548^1^0^8^8^1420^0.5790^0.5852^1^Cursed Darkhound^2672:1:1^
+1548^3^0^7^8^1420^0.5757^0.5962^3^Cursed Darkhound^2672:3:3,2858:2:2^
 1551^10^0^43^44^1434^0.4314^0.4905^10^Ironjaw Basilisk^3911:3:3,4092:1:1,4093:2:2,11386:4:4,11387:2:2^
+1553^3^0^6^7^1420^0.6275^0.5722^3^Greater Duskbat^2876:1:1,6293:1:1,7073:1:1,278242:2:2^
 1557^19^0^40^41^1434^0.3334^0.6606^19^Elder Mistvale Gorilla^2799:9:9,3862:1:1,3919:5:5,4096:7:7,4097:5:5^
 1558^15^0^42^43^1434^0.3680^0.6237^15^Silverback Patriarch^2799:9:9,4096:6:6,4099:1:1^
 1561^4^0^40^41^1434^0.2871^0.7091^4^Bloodsail Raider^2749:1:1,4306:1:2,9260:1:1^
@@ -517,6 +518,8 @@ GoldScout-export 9^ckpzg703bikz^36
 @i^2751^Green Hills of Stranglethorn - Page 27
 @i^2797^Heart of Mokk
 @i^2799^Gorilla Fang
+@i^2858^Darkhound Blood
+@i^2876^Duskbat Pelt
 @i^2885^Scarlet Crusade Documents
 @i^3010^Fine Sand
 @i^3013^Scroll of Protection
@@ -685,6 +688,7 @@ GoldScout-export 9^ckpzg703bikz^36
 @i^5637^Large Fang
 @i^5829^Razor-sharp Beak
 @i^6149^Greater Mana Potion
+@i^6293^Dried Bat Blood
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6303^Raw Slitherskin Mackerel
@@ -951,6 +955,7 @@ GoldScout-export 9^ckpzg703bikz^36
 @i^277958^Putrescent Bear Organs
 @i^277959^Putrescent Wolf Organs
 @i^278186^Brilliantly Polished Bangle
+@i^278242^Duskbat Wing Membrane
 @i^280459^Crystal Infused Scale
 @i^281015^Scroll: DOST OREM
 @i^281016^Scroll: FORGOT HOOF THUD
@@ -1031,6 +1036,8 @@ GoldScout-export 9^ckpzg703bikz^36
 @q^2751^1:12:0
 @q^2797^1:12:0
 @q^2799^1:12:0
+@q^2858^1:12:0
+@q^2876^1:12:0
 @q^2885^1:12:0
 @q^3010^0:15:0
 @q^3013^1:0:0
@@ -1199,6 +1206,7 @@ GoldScout-export 9^ckpzg703bikz^36
 @q^5637^1:7:1
 @q^5829^0:15:0
 @q^6149^1:0:0
+@q^6293^0:15:0
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6303^1:7:1
@@ -1465,6 +1473,7 @@ GoldScout-export 9^ckpzg703bikz^36
 @q^277958^1:12:0
 @q^277959^1:12:0
 @q^278186^1:12:0
+@q^278242^1:12:0
 @q^280459^1:12:0
 @q^281015^1:0:0
 @q^281016^1:0:0
@@ -3109,8 +3118,9 @@ GoldScout-export 9^ckpzg703bikz^36
 @a^1512^265:5,266:3
 @a^1514^246:1
 @a^1535^206:1
-@a^1548^231:1
+@a^1548^231:2,251:1
 @a^1551^188:10
+@a^1553^232:2,252:1
 @a^1557^246:5,266:14
 @a^1558^247:15
 @a^1561^265:3,286:1
@@ -3432,6 +3442,8 @@ GoldScout-export 9^ckpzg703bikz^36
 @a^266850^210:2,230:1,250:3
 @a^268831^153:1,155:1,174:1
 @a^271961^225:4,244:2
+@t^1548^1:54
+@t^1553^3:135
 @t^1783^12:704
 @t^1784^9:282
 @t^1785^5:258

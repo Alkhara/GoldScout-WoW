@@ -1,7 +1,12 @@
-GoldScout-export 9^a5yx3wuirqcy^19
+GoldScout-export 9^a5yx3wuirqcy^20
 92^12^0^39^40^1418^0.4329^0.8164^12^Elemental de roca^4552:2:2,4553:4:4,4784:6:6,7848:5:5,7912:4:7,8150:2:2^
 1125^1^0^6^6^1426^0.4406^0.5861^1^Jabalí del risco^2886:1:1,3609:1:1^
 1199^1^0^6^6^1426^0.4416^0.5958^1^Leopardo de las nieves juvenil^4813:1:1^
+1666^1^0^0^0^0^0.0000^0.0000^0^^6388:1:1,253978:1:1,273807:1:1^
+1706^2^0^0^0^0^0.0000^0.0000^0^^1818:1:1,2592:1:4,4306:1:3^
+1707^1^0^0^0^0^0.0000^0.0000^0^^^
+1711^1^0^0^0^0^0.0000^0.0000^0^^2765:1:1^
+1715^1^0^0^0^0^0.0000^0.0000^0^^^
 2417^1^0^39^39^1416^0.3964^0.4803^1^Grel'borg el Avaro^4646:1:1^
 2649^1^0^41^41^1425^0.2387^0.5911^1^Arrancacabelleras Secacorteza^4306:1:1,9259:1:1^
 2651^1^0^42^42^1425^0.3121^0.5614^1^Desollador Secacorteza^^
@@ -147,8 +152,11 @@ GoldScout-export 9^a5yx3wuirqcy^19
 @i^1701^Garra de basilisco curva
 @i^1708^Néctar dulce
 @i^1710^Poción de sanación superior
+@i^1818^Mandoble estándar
 @i^1829^Alfanje corto
 @i^1990^Gran maza de grava de agilidad
+@i^2592^Paño de lana
+@i^2765^Cuchillo de caza
 @i^2836^Piedra burda
 @i^2886^Costilla de jabalí del risco
 @i^3010^Arena fina
@@ -214,6 +222,7 @@ GoldScout-export 9^a5yx3wuirqcy^19
 @i^6149^Poción de maná superior
 @i^6300^Trozo de coraza
 @i^6302^Ala de insecto delicada
+@i^6388^Espaldares de malla de luz trémula
 @i^6405^Calzas Cielo Nocturno
 @i^6444^Lengua bífida
 @i^6826^Escama luminosa
@@ -312,6 +321,7 @@ GoldScout-export 9^a5yx3wuirqcy^19
 @i^248709^Cajón arrebatado: Lingote de experto
 @i^251461^Diseño: garras de mitril
 @i^252845^Patrón: zapatos de cuero de celador
+@i^253978^Patrón: aro sedoso de filigrana
 @i^255645^Glándula de veneno hinchada
 @i^260350^Anotación de diario apenas legible, página III
 @i^260353^Anotación de diario apenas legible, página VI
@@ -328,6 +338,7 @@ GoldScout-export 9^a5yx3wuirqcy^19
 @i^271650^Escupitajo de reptador
 @i^271778^Pico de zancaalta intacto
 @i^272190^Llave de Gronok
+@i^273807^Faja de demolición
 @i^274431^Bastón Tormenta de Arena
 @i^274432^Vara de vigilante de piedra
 @i^274638^Espaldares Furiarena
@@ -358,8 +369,11 @@ GoldScout-export 9^a5yx3wuirqcy^19
 @q^1701^0:15:0
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^1818^0:2:0
 @q^1829^0:2:0
 @q^1990^2:2:0
+@q^2592^1:7:1
+@q^2765^0:2:0
 @q^2836^1:7:1
 @q^2886^1:7:1
 @q^3010^0:15:0
@@ -425,6 +439,7 @@ GoldScout-export 9^a5yx3wuirqcy^19
 @q^6149^1:0:0
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^6388^2:4:0
 @q^6405^2:4:0
 @q^6444^0:15:0
 @q^6826^0:15:0
@@ -523,6 +538,7 @@ GoldScout-export 9^a5yx3wuirqcy^19
 @q^248709^2:0:1
 @q^251461^2:9:0
 @q^252845^3:9:0
+@q^253978^3:9:0
 @q^255645^1:7:1
 @q^260350^1:15:0
 @q^260353^1:15:0
@@ -539,6 +555,7 @@ GoldScout-export 9^a5yx3wuirqcy^19
 @q^271650^1:12:0
 @q^271778^1:12:0
 @q^272190^1:12:0
+@q^273807^3:4:0
 @q^274431^3:2:0
 @q^274432^3:2:0
 @q^274638^3:4:0
