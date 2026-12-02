@@ -1,4 +1,4 @@
-GoldScout-export 9^6pobn07dot0n^48
+GoldScout-export 9^6pobn07dot0n^50
 36^1^0^11^12^1436^0.4753^0.3285^1^Harvest Golem^732:1:1,4562:1:1^
 48^9^0^21^22^1431^0.7970^0.7015^9^Skeletal Warrior^1205:1:1,1821:1:1,2378:3:3,2589:1:1,2592:1:2,4306:1:1^
 92^4^0^39^40^1418^0.2209^0.4606^4^Rock Elemental^4552:1:1,4553:1:1,4784:2:2^
@@ -186,6 +186,10 @@ GoldScout-export 9^6pobn07dot0n^48
 5856^23^0^42^45^1427^0.6513^0.5661^23^Glassweb Spider^1074:3:3,4337:1:1,4585:12:12,10285:1:1,11725:9:22,12205:11:11,248692:1:1^
 5858^14^0^47^49^1427^0.2884^0.6486^14^Searing Lava Spider^1074:2:2,4337:2:2,4585:6:6,12205:5:5^
 5861^2^0^48^49^1427^0.2508^0.3682^2^Twilight Fire Guard^4023:1:1,10552:1:1^
+5981^1^0^51^53^1419^0.5367^0.3637^1^Portal Seeker^15727:1:1^
+5982^5^0^46^48^1419^0.5423^0.3504^5^Black Slayer^1464:3:3,3404:3:3,5117:1:1,8168:3:3,8396:3:3,11418:1:1,12037:2:2,12207:1:1^
+5990^1^0^47^48^1419^0.5811^0.2797^1^Redstone Basilisk^4092:1:1,4093:1:1,8394:1:1^
+5991^1^0^51^52^1419^0.4577^0.3425^1^Redstone Crystalhide^8394:1:1^
 6206^4^0^0^0^0^0.0000^0.0000^0^^^
 6207^10^0^0^0^0^0.0000^0.0000^0^^1802:1:1,4306:2:2,9308:3:3,9309:4:4^
 6211^1^0^0^0^0^0.0000^0.0000^0^^1803:1:1,4306:1:2,9308:1:1^
@@ -594,6 +598,7 @@ GoldScout-export 9^6pobn07dot0n^48
 @i^4058^Glyphed Breastplate
 @i^4084^Blackforge Leggings
 @i^4092^Prismatic Basilisk Scale
+@i^4093^Large Basilisk Tail
 @i^4096^Coarse Gorilla Hair
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
@@ -637,6 +642,7 @@ GoldScout-export 9^6pobn07dot0n^48
 @i^4787^Burning Pitch
 @i^5069^Fire Wand
 @i^5116^Long Tail Feather
+@i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5213^Scorching Wand
@@ -714,9 +720,12 @@ GoldScout-export 9^6pobn07dot0n^48
 @i^8116^Heraldic Belt
 @i^8150^Deeprock Salt
 @i^8151^Flask of Mojo
+@i^8168^Jet Black Feather
 @i^8194^Goblin Nutcracker of Stamina
 @i^8365^Raw Mithril Head Trout
+@i^8394^Basilisk Brain
 @i^8395^Pattern: Tough Scorpid Breastplate
+@i^8396^Vulture Gizzard
 @i^8428^Laden Dew Gland
 @i^8429^Punctured Dew Gland
 @i^8430^Empty Dew Gland
@@ -819,6 +828,7 @@ GoldScout-export 9^6pobn07dot0n^48
 @i^15234^Greater Scythe of Magic
 @i^15260^Stone Hammer of the Monkey
 @i^15382^Rageclaw Cloak of Power
+@i^15727^Pattern: Heavy Scorpid Vest
 @i^15798^Chipped Ogre Teeth
 @i^15980^Darkmist Orb of the Wolf
 @i^16051^Schematic: Thorium Shells
@@ -1110,6 +1120,7 @@ GoldScout-export 9^6pobn07dot0n^48
 @q^4058^2:4:0
 @q^4084^2:4:0
 @q^4092^0:15:0
+@q^4093^0:15:0
 @q^4096^1:15:0
 @q^4306^1:7:1
 @q^4337^1:7:1
@@ -1153,6 +1164,7 @@ GoldScout-export 9^6pobn07dot0n^48
 @q^4787^0:15:0
 @q^5069^2:2:0
 @q^5116^1:7:1
+@q^5117^1:12:0
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5213^2:2:0
@@ -1230,9 +1242,12 @@ GoldScout-export 9^6pobn07dot0n^48
 @q^8116^2:4:0
 @q^8150^1:7:1
 @q^8151^1:7:1
+@q^8168^1:7:1
 @q^8194^2:2:0
 @q^8365^1:7:1
+@q^8394^1:12:0
 @q^8395^2:9:0
+@q^8396^1:12:0
 @q^8428^1:12:0
 @q^8429^0:15:0
 @q^8430^0:15:0
@@ -1335,6 +1350,7 @@ GoldScout-export 9^6pobn07dot0n^48
 @q^15234^2:2:0
 @q^15260^2:2:0
 @q^15382^2:4:0
+@q^15727^2:9:0
 @q^15798^0:15:0
 @q^15980^2:4:0
 @q^16051^2:9:0
@@ -1479,6 +1495,7 @@ GoldScout-export 9^6pobn07dot0n^48
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
 @m^1418^Badlands
+@m^1419^Blasted Lands
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
@@ -3221,6 +3238,10 @@ GoldScout-export 9^6pobn07dot0n^48
 @a^5856^133:1,153:3,173:3,193:1,213:4,272:7,273:1,291:1,292:2
 @a^5858^205:2,225:2,226:1,245:1,246:1,265:2,266:1,285:1,286:1,305:1,306:1
 @a^5861^145:2
+@a^5981^150:1
+@a^5982^69:1,150:1,151:2,170:1
+@a^5990^111:1
+@a^5991^129:1
 @a^6221^208:4
 @a^6231^208:1
 @a^7153^349:3,369:14
@@ -3363,6 +3384,9 @@ GoldScout-export 9^6pobn07dot0n^48
 @t^5856^21:1498
 @t^5858^14:843
 @t^5861^2:448
+@t^5981^1:66
+@t^5982^4:709
+@t^5991^1:163
 @t^8283^1:48
 @t^8337^2:134
 @t^8566^17:1193
