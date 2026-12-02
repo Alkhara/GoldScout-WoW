@@ -1,4 +1,4 @@
-GoldScout-export 9^32zh7sdn4bqt^82
+GoldScout-export 9^32zh7sdn4bqt^83
 6^20^0^1^2^1429^0.4869^0.3618^20^Kobold Vermin^755:7:7,1364:1:1,1366:1:1,1372:1:1,1376:1:1,1378:1:1,2210:1:1,2589:7:7,4536:1:1,247834:2:2,247839:4:4^
 30^2^0^5^6^1429^0.4227^0.7662^2^Forest Spider^2590:1:1,5465:1:1^
 36^35^0^11^12^1436^0.4723^0.5482^35^Harvest Golem^732:12:12,814:7:7,816:1:1,1274:12:12,1510:1:1,1511:1:1,2957:1:1,4359:3:3,4363:1:1,6510:1:1,6518:1:1,9744:1:1,255007:10:10^
@@ -237,6 +237,8 @@ GoldScout-export 9^32zh7sdn4bqt^82
 5238^4^0^45^46^1444^0.5974^0.6766^4^Gordunni Battlemaster^4338:1:1,4599:2:2^
 5239^2^0^45^46^1444^0.5971^0.6697^2^Gordunni Mage-Lord^4306:1:1,213545:1:1^
 5240^6^0^43^44^1444^0.6075^0.6139^6^Gordunni Warlock^4306:1:1,213544:1:1,213545:1:1^
+5245^2^0^44^45^1444^0.7288^0.6245^2^Zukk'ash Wasp^6302:1:1,7990:1:1,221361:1:1^
+5246^2^0^45^45^1444^0.7295^0.6193^2^Zukk'ash Worker^6300:1:1,221361:1:1^
 5292^7^0^43^44^1444^0.5459^0.5626^7^Feral Scar Yeti^4021:1:1,8146:1:1^
 5293^2^0^46^46^1444^0.5248^0.6041^2^Hulking Feral Scar^^
 5295^3^0^44^45^1444^0.5216^0.5923^3^Enraged Feral Scar^3928:1:1,4025:1:1,248690:1:1^
@@ -715,6 +717,8 @@ GoldScout-export 9^32zh7sdn4bqt^82
 @i^6250^Felhound Brain
 @i^6267^Disciple's Pants of the Whale
 @i^6289^Raw Longjaw Mud Snapper
+@i^6300^Husk Fragment
+@i^6302^Delicate Insect Wing
 @i^6303^Raw Slitherskin Mackerel
 @i^6337^Infantry Leggings of Agility
 @i^6348^Formula: Enchant Weapon - Minor Beastslayer
@@ -769,6 +773,7 @@ GoldScout-export 9^32zh7sdn4bqt^82
 @i^7910^Star Ruby
 @i^7912^Solid Stone
 @i^7973^Big-mouth Clam
+@i^7990^Plans: Heavy Mithril Helm
 @i^7997^Red Defias Mask
 @i^8009^Dentrium Power Stone
 @i^8053^Obsidian Power Source
@@ -892,6 +897,7 @@ GoldScout-export 9^32zh7sdn4bqt^82
 @i^215373^Silver Hand Training Hammer
 @i^216483^Witherbark Mallet
 @i^221359^Pristine Owlbeast Quill
+@i^221361^Zukk'ash Resin
 @i^247826^Croaky's Head
 @i^247834^Nibbled-On Book
 @i^247839^Stolen Book
@@ -1252,6 +1258,8 @@ GoldScout-export 9^32zh7sdn4bqt^82
 @q^6250^1:12:0
 @q^6267^2:4:0
 @q^6289^1:7:1
+@q^6300^0:15:0
+@q^6302^0:15:0
 @q^6303^1:7:1
 @q^6337^2:4:0
 @q^6348^2:9:0
@@ -1306,6 +1314,7 @@ GoldScout-export 9^32zh7sdn4bqt^82
 @q^7910^2:7:1
 @q^7912^1:7:1
 @q^7973^1:7:0
+@q^7990^2:9:0
 @q^7997^0:4:0
 @q^8009^1:12:0
 @q^8053^1:12:0
@@ -1429,6 +1438,7 @@ GoldScout-export 9^32zh7sdn4bqt^82
 @q^215373^1:2:0
 @q^216483^1:0:0
 @q^221359^1:12:0
+@q^221361^1:12:0
 @q^247826^1:12:0
 @q^247834^1:15:0
 @q^247839^1:12:0
@@ -3143,6 +3153,8 @@ GoldScout-export 9^32zh7sdn4bqt^82
 @a^5238^271:3,272:1
 @a^5239^271:2
 @a^5240^232:3,271:1,272:2
+@a^5245^254:2
+@a^5246^254:2
 @a^5292^211:2,230:2,231:3
 @a^5293^250:2
 @a^5295^230:2,250:1
@@ -3331,6 +3343,8 @@ GoldScout-export 9^32zh7sdn4bqt^82
 @t^5234^3:314
 @t^5238^1:87
 @t^5240^1:42
+@t^5245^2:54
+@t^5246^1:114
 @t^5292^7:616
 @t^5293^2:113
 @t^5295^3:99
