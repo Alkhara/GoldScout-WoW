@@ -1,4 +1,4 @@
-GoldScout-export 9^0wxpxbk6i11f^5
+GoldScout-export 9^0wxpxbk6i11f^6
 742^2^0^41^42^1435^0.6212^0.5998^2^Green Wyrmkin^^
 743^1^0^42^42^1435^0.6264^0.6026^1^Wyrmkin Dreamwalker^^
 745^1^0^44^44^1435^0.7789^0.4886^1^Scalebane Captain^^
@@ -17,6 +17,11 @@ GoldScout-export 9^0wxpxbk6i11f^5
 2686^1^0^44^45^1425^0.3768^0.6787^1^Witherbark Broodguard^12205:1:1^
 2926^1^0^47^47^1425^0.5728^0.5340^1^Silvermane Stalker^12208:1:1^
 4468^1^0^47^48^1425^0.6284^0.7608^1^Jade Sludge^3671:1:1,20763:1:1,20767:1:1^
+5981^1^0^52^52^1419^0.4605^0.3622^1^Portal Seeker^14047:1:1^
+5993^1^0^52^52^1419^0.5210^0.3774^1^Helboar^8392:1:1^
+6004^7^0^51^52^1419^0.6495^0.3251^7^Shadowsworn Cultist^14047:3:6^
+6005^4^0^52^53^1419^0.6515^0.3687^4^Shadowsworn Thug^8952:1:1^
+6006^7^0^52^53^1419^0.6550^0.3404^7^Shadowsworn Adept^13443:1:1,13446:1:1,14047:3:4,252931:1:1^
 6509^2^0^48^49^1449^0.6878^0.2252^2^Bloodpetal Lasher^4606:1:1,10286:1:1,11018:1:1^
 6510^3^0^51^52^1449^0.5728^0.2576^3^Bloodpetal Flayer^4606:2:2,4608:1:1^
 6511^2^0^49^50^1449^0.6926^0.2388^2^Bloodpetal Thresher^4606:1:1,10286:1:1,11018:1:1^
@@ -45,6 +50,8 @@ GoldScout-export 9^0wxpxbk6i11f^5
 @i^8118^Heraldic Bracers
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
+@i^8392^Blasted Boar Lung
+@i^8952^Roasted Quail
 @i^9259^Troll Tribal Necklace
 @i^9939^Abjurer's Gloves of the Physician
 @i^9951^Chieftain's Cloak of Spirit
@@ -53,6 +60,9 @@ GoldScout-export 9^0wxpxbk6i11f^5
 @i^11116^A Mangled Journal
 @i^12205^White Spider Meat
 @i^12208^Tender Wolf Meat
+@i^13443^Superior Mana Potion
+@i^13446^Major Healing Potion
+@i^14047^Runecloth
 @i^14466^Pattern: Frostweave Tunic
 @i^15252^Tusker Sword of the Monkey
 @i^15263^Royal Mallet of the Champion
@@ -63,6 +73,7 @@ GoldScout-export 9^0wxpxbk6i11f^5
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^250992^Recipe: Superior Mender's Potion
+@i^252931^Pattern: Supple Scorpid Helm
 @i^280459^Crystal Infused Scale
 @i^281016^Scroll: FORGOT HOOF THUD
 @q^1520^0:15:0
@@ -82,6 +93,8 @@ GoldScout-export 9^0wxpxbk6i11f^5
 @q^8118^2:4:0
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8392^1:12:0
+@q^8952^1:0:0
 @q^9259^1:15:0
 @q^9939^2:4:0
 @q^9951^2:4:0
@@ -90,6 +103,9 @@ GoldScout-export 9^0wxpxbk6i11f^5
 @q^11116^2:15:0
 @q^12205^1:7:1
 @q^12208^1:7:1
+@q^13443^1:0:0
+@q^13446^1:0:0
+@q^14047^1:7:1
 @q^14466^2:9:0
 @q^15252^2:2:0
 @q^15263^2:2:0
@@ -100,8 +116,10 @@ GoldScout-export 9^0wxpxbk6i11f^5
 @q^248697^1:0:1
 @q^248712^2:0:1
 @q^250992^1:9:0
+@q^252931^2:9:0
 @q^280459^1:12:0
 @q^281016^1:0:0
+@m^1419^Blasted Lands
 @m^1425^The Hinterlands
 @m^1435^Swamp of Sorrows
 @m^1449^Un'Goro Crater
@@ -811,6 +829,11 @@ GoldScout-export 9^0wxpxbk6i11f^5
 @a^2686^267:1
 @a^2926^211:1
 @a^4468^312:1
+@a^5981^149:1
+@a^5993^150:1
+@a^6004^132:2,133:4,152:1
+@a^6005^133:2,172:1,192:1
+@a^6006^132:3,133:3,192:1
 @a^6509^93:2
 @a^6510^91:1,111:2
 @a^6511^93:2
@@ -828,6 +851,7 @@ GoldScout-export 9^0wxpxbk6i11f^5
 @t^769^2:63
 @t^2686^1:1
 @t^2926^1:259
+@t^5993^1:42
 @t^6509^1:1
 @t^6510^3:558
 @t^6511^2:334

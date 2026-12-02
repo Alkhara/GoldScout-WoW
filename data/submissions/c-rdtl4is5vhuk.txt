@@ -1,4 +1,4 @@
-GoldScout-export 9^rdtl4is5vhuk^38
+GoldScout-export 9^rdtl4is5vhuk^39
 6^9^0^1^2^1429^0.4792^0.3581^9^Kobold Vermin^159:1:1,755:1:1,1364:1:1,2589:4:4,3365:1:1,4536:2:2,247839:2:2^
 30^2^0^5^6^1429^0.3863^0.7011^2^Forest Spider^1476:1:1,2590:1:1,5465:1:1^
 36^3^0^11^12^1436^0.5609^0.3536^3^Harvest Golem^732:2:2,1274:2:2,255007:2:2^
@@ -50,6 +50,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 1195^5^0^10^11^1432^0.3326^0.3534^5^Forest Lurker^1081:2:2,1475:1:1,3167:2:2,3174:2:2,5465:3:4^
 1201^1^0^8^8^1426^0.7952^0.3628^1^Snow Leopard^4814:1:1^
 1259^1^0^22^22^1437^0.1757^0.4072^1^Gobbler^1468:1:1,3618:1:1,5524:1:1^
+1388^1^0^11^11^1426^0.6250^0.4614^1^Vagash^2778:1:1,3627:1:1,4566:1:1^
 1417^8^0^21^22^1437^0.3940^0.3739^8^Young Wetlands Crocolisk^770:2:2,3397:6:6,3667:1:1^
 1418^2^0^28^29^1437^0.2363^0.1774^2^Bluegill Raider^730:1:1,5524:1:1,17057:1:1^
 1501^2^0^1^1^1420^0.3252^0.6357^2^Mindless Zombie^^
@@ -289,7 +290,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 5822^1^0^11^11^1411^0.5378^0.0896^1^Felweaver Scornn^828:1:1,8180:1:1^
 5836^1^0^19^19^1413^0.5629^0.0876^1^Engineer Whirleygig^2589:1:2,285366:1:1^
 5932^1^0^22^22^1442^0.6112^0.5082^1^Taskmaster Whipfang^15511:1:1^
-6123^10^0^10^11^1426^0.7722^0.6095^10^Dark Iron Spy^1412:1:1,1430:1:1,2138:1:1,2589:4:8,2643:1:1,3375:1:1,4540:1:1,274268:1:1^
+6123^17^0^10^11^1426^0.7748^0.6150^17^Dark Iron Spy^1412:1:1,1430:1:1,1507:1:1,2138:1:1,2589:7:13,2643:1:1,3375:1:1,4540:2:2,274268:2:2^
 6128^1^0^10^10^1438^0.4728^0.6358^1^Vorlus Vilehoof^6805:1:1^
 6606^1^0^16^16^1413^0.5606^0.0764^1^Overseer Glibby^^
 6911^1^0^10^10^1438^0.3898^0.2596^1^Minion of Sethir^2589:1:2^
@@ -464,6 +465,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 @i^1501^Calico Tunic
 @i^1502^Warped Leather Belt
 @i^1506^Warped Leather Gloves
+@i^1507^Warped Leather Pants
 @i^1509^Warped Leather Vest
 @i^1510^Heavy Hammer
 @i^1514^Rusty Warhammer
@@ -627,6 +629,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 @i^3613^Valdred's Hands
 @i^3618^Gobbler's Head
 @i^3621^Ivar's Head
+@i^3627^Fang of Vagash
 @i^3634^Head of Grimson
 @i^3635^Maggot Eye's Paw
 @i^3642^Ancestral Bracers
@@ -649,7 +652,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 @i^4555^Thick Scaly Tail
 @i^4562^Severing Axe of the Boar
 @i^4565^Simple Dagger
-@i^4566^Sturdy Quarterstaff of Healing
+@i^4566^Sturdy Quarterstaff of Stamina
 @i^4567^Merc Sword of Healing
 @i^4570^Birchwood Maul of the Eagle
 @i^4571^War Knife of Magic
@@ -1030,6 +1033,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 @q^1501^0:4:0
 @q^1502^0:4:0
 @q^1506^0:4:0
+@q^1507^0:4:0
 @q^1509^0:4:0
 @q^1510^0:2:0
 @q^1514^0:2:0
@@ -1193,6 +1197,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 @q^3613^1:12:0
 @q^3618^1:12:0
 @q^3621^1:12:0
+@q^3627^1:12:0
 @q^3634^1:12:0
 @q^3635^1:12:0
 @q^3642^1:4:0
@@ -3564,6 +3569,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 @a^1195^126:3,146:1,166:1
 @a^1201^155:1
 @a^1259^163:1
+@a^1388^192:1
 @a^1417^130:2,146:2,147:1,148:1,150:1,182:1
 @a^1418^64:2
 @a^1501^246:2
@@ -3774,7 +3780,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 @a^5822^30:1
 @a^5836^31:1
 @a^5932^212:1
-@a^6123^235:1,255:9
+@a^6123^235:1,255:16
 @a^6128^249:1
 @a^6606^31:1
 @a^6911^107:1
@@ -3906,7 +3912,7 @@ GoldScout-export 9^rdtl4is5vhuk^38
 @t^2231^8:218
 @t^2234^2:45
 @t^2324^4:555
-@t^6123^10:301
+@t^6123^17:918
 @t^6128^1:58
 @t^6911^1:83
 @t^7234^2:58

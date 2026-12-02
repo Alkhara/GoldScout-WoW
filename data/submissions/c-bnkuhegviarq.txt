@@ -1,4 +1,4 @@
-GoldScout-export 9^bnkuhegviarq^50
+GoldScout-export 9^bnkuhegviarq^51
 669^4^0^41^42^1434^0.4613^0.4197^4^Skullsplitter Hunter^4306:1:2,4599:1:1,8151:1:1,248690:1:1^
 670^2^0^41^42^1434^0.4532^0.4231^2^Skullsplitter Witch Doctor^3916:1:1,8151:1:1^
 696^1^0^39^39^1434^0.4333^0.3927^1^Skullsplitter Axe Thrower^3916:1:1,4306:1:2,9892:1:1^
@@ -296,6 +296,8 @@ GoldScout-export 9^bnkuhegviarq^50
 6553^3^0^51^53^1449^0.5143^0.8025^3^Gorishi Reaver^6302:1:1,11018:1:1,11837:1:1^
 6555^2^0^52^53^1449^0.4913^0.8376^2^Gorishi Tunneler^6302:1:1,11018:1:1^
 6559^2^0^52^53^1449^0.4017^0.5963^2^Glutinous Ooze^3671:1:1,11018:1:1^
+7032^2^0^57^57^1428^0.5707^0.3239^2^Greater Obsidian Elemental^4784:1:1,8150:2:2^
+7039^15^0^53^55^1428^0.6239^0.3749^15^War Reaver^4552:5:5,7912:6:7,8150:1:1,11266:10:10^
 7092^1^0^52^52^1448^0.4027^0.5652^1^Tainted Ooze^^
 7097^1^0^48^48^1448^0.4900^0.8298^1^Ironbeak Owl^12207:1:1^
 7098^1^0^53^53^1448^0.5545^0.2304^1^Ironbeak Screecher^5117:1:1^
@@ -387,6 +389,7 @@ GoldScout-export 9^bnkuhegviarq^50
 9164^15^0^54^55^1449^0.3336^0.6292^15^Elder Diemetradon^5128:3:3,5133:6:6,11018:3:3,11114:4:4,11830:6:6^
 9166^8^0^50^52^1449^0.5828^0.6382^8^Pterrordax^5128:1:1,5133:5:5,11831:3:3,248695:1:1^
 9167^13^0^52^54^1449^0.2893^0.5690^13^Frenzied Pterrordax^5128:4:4,5133:5:5,8146:1:1,11018:3:3,11831:6:6^
+9461^1^0^54^54^1428^0.9429^0.3183^1^Frenzied Black Drake^10575:1:1^
 9464^1^0^51^51^1448^0.4826^0.9345^1^Overlord Ror^14047:1:1,15879:1:1^
 9524^1^0^17^17^1413^0.4464^0.2625^1^Kolkar Invader^^
 9622^1^0^55^55^1449^0.6864^0.1397^1^U'cha^4099:1:1,11476:1:1^
@@ -1018,6 +1021,7 @@ GoldScout-export 9^bnkuhegviarq^50
 @i^10450^Undamaged Hippogryph Feather
 @i^10454^Essence of Eranikus
 @i^10460^Hakkari Blood
+@i^10575^Black Dragonflight Molt
 @i^10597^Head of Magus Rimtori
 @i^10660^First Mosh'aru Tablet
 @i^10661^Second Mosh'aru Tablet
@@ -1033,6 +1037,7 @@ GoldScout-export 9^bnkuhegviarq^50
 @i^11018^Un'Goro Soil
 @i^11114^Dinosaur Bone
 @i^11116^A Mangled Journal
+@i^11266^Fractured Elemental Shard
 @i^11318^Atal'ai Haze
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
@@ -1737,6 +1742,7 @@ GoldScout-export 9^bnkuhegviarq^50
 @q^10450^1:12:0
 @q^10454^2:12:0
 @q^10460^1:13:0
+@q^10575^1:15:0
 @q^10597^1:12:0
 @q^10660^1:12:0
 @q^10661^1:12:0
@@ -1752,6 +1758,7 @@ GoldScout-export 9^bnkuhegviarq^50
 @q^11018^1:12:0
 @q^11114^1:12:0
 @q^11116^2:15:0
+@q^11266^1:12:0
 @q^11318^1:12:0
 @q^11386^0:15:0
 @q^11387^0:15:0
@@ -2029,6 +2036,7 @@ GoldScout-export 9^bnkuhegviarq^50
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1425^The Hinterlands
+@m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1443^Desolace
@@ -3873,6 +3881,8 @@ GoldScout-export 9^bnkuhegviarq^50
 @a^6553^310:2,330:1
 @a^6555^329:1,349:1
 @a^6559^208:1,267:1
+@a^7032^112:1,150:1
+@a^7039^131:2,132:3,150:1,151:1,153:4,172:3,173:1
 @a^7092^228:1
 @a^7097^329:1
 @a^7098^91:1
@@ -3940,6 +3950,7 @@ GoldScout-export 9^bnkuhegviarq^50
 @a^9164^166:1,185:1,186:1,225:1,244:1,246:2,247:1,265:2,266:1,267:1,287:1,288:1,308:1
 @a^9166^51:2,153:1,351:2,371:3
 @a^9167^166:2,185:1,186:1,205:1,224:2,225:1,244:2,247:1,266:1,308:1
+@a^9461^138:1
 @a^9464^369:1
 @a^9524^108:1
 @a^9622^53:1
@@ -4151,6 +4162,8 @@ GoldScout-export 9^bnkuhegviarq^50
 @t^6553^3:230
 @t^6555^2:102
 @t^6559^2:215
+@t^7032^1:11
+@t^7039^15:717
 @t^7092^1:550
 @t^7097^1:97
 @t^7099^1:75
@@ -4199,6 +4212,7 @@ GoldScout-export 9^bnkuhegviarq^50
 @t^9164^15:655
 @t^9166^8:783
 @t^9167^13:971
+@t^9461^1:211
 @t^9464^1:57
 @t^9524^1:35
 @t^9622^1:365
