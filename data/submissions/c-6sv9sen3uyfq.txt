@@ -1,4 +1,4 @@
-GoldScout-export 9^6sv9sen3uyfq^67
+GoldScout-export 9^6sv9sen3uyfq^69
 6^32^0^1^2^1429^0.4908^0.3635^32^Kobold Vermin^159:4:4,755:8:8,1364:1:1,1369:1:1,2589:7:7,2650:1:1,2652:1:1,2653:1:1,3363:1:1,3365:1:1,4536:7:7,247834:2:2,247839:2:2^
 30^5^0^5^6^1429^0.4048^0.7242^5^Forest Spider^1476:4:4,2590:2:2,5465:2:3^
 36^5^0^11^12^1436^0.4924^0.3396^5^Harvest Golem^732:3:3,814:1:1,1274:1:1,255007:1:1^
@@ -13,6 +13,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 114^8^0^14^15^1436^0.3848^0.5281^8^Harvest Watcher^732:4:4,814:3:3,1274:4:4,4363:1:1,211786:1:1,255007:5:5^
 199^1^0^10^10^1436^0.4813^0.3580^1^Young Fleshripper^729:1:1^
 257^24^0^3^3^1429^0.4779^0.3387^24^Kobold Worker^159:2:2,755:5:5,1366:1:1,1368:1:1,1374:1:1,1378:1:1,1380:2:2,2589:5:5,2649:1:1,2650:1:1,2653:2:2,2654:1:1,4536:3:3,247839:6:6^
+285^15^0^6^7^1429^0.5481^0.6589^15^Murloc^779:3:3,1181:1:1,1256:4:4,1415:1:1,3013:1:1,6303:1:1,8177:1:1,8179:1:1^
 299^5^0^1^1^1429^0.4587^0.5085^5^Young Wolf^750:1:1,1364:2:2,1366:1:1,2672:3:3,4865:3:3,7073:2:2,7074:1:1^
 327^2^0^8^8^1429^0.4129^0.7868^2^Goldtooth^766:1:1,773:1:1,981:1:1,2589:1:1^
 475^29^0^5^6^1429^0.3902^0.8077^29^Kobold Tunneler^118:4:4,159:2:2,772:7:7,773:6:6,774:1:1,1195:2:2,1370:2:2,1374:2:2,2211:1:1,2589:9:15,2649:1:1,4536:2:2,248001:4:4^
@@ -42,6 +43,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 728^1^0^40^40^1434^0.4732^0.2912^1^Bhag'thera^3876:1:1^
 730^1^0^43^43^1434^0.2937^0.4407^1^Tethis^3877:1:1^
 731^1^0^43^43^1434^0.3826^0.3553^1^King Bangalash^3880:1:1,4581:1:1^
+735^4^0^6^7^1429^0.5188^0.6385^4^Murloc Streamrunner^159:1:1,779:1:1,2773:1:1^
 736^1^0^32^43^1434^0.3019^0.1566^1^Panther^1686:1:1^
 741^3^0^35^36^1435^0.1390^0.5681^3^Dreaming Whelp^^
 742^1^0^41^41^1435^0.6206^0.6152^1^Green Wyrmkin^^
@@ -884,6 +886,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @i^772^Large Candle
 @i^773^Gold Dust
 @i^774^Malachite
+@i^779^Shiny Seashell
 @i^814^Flask of Oil
 @i^818^Tigerseye
 @i^878^Fist-sized Spinneret
@@ -892,6 +895,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @i^1081^Crisp Spider Meat
 @i^1181^Scroll of Spirit
 @i^1195^Kobold Mining Shovel
+@i^1256^Crystal Kelp Frond
 @i^1274^Hops
 @i^1288^Large Venom Sac
 @i^1364^Ragged Leather Vest
@@ -905,6 +909,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @i^1380^Frayed Robe
 @i^1389^Kobold Mining Mallet
 @i^1411^Withered Staff
+@i^1415^Carpenter's Mallet
 @i^1416^Rusty Hatchet
 @i^1418^Worn Leather Belt
 @i^1425^Worn Leather Vest
@@ -971,6 +976,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @i^2749^Green Hills of Stranglethorn - Page 25
 @i^2750^Green Hills of Stranglethorn - Page 26
 @i^2751^Green Hills of Stranglethorn - Page 27
+@i^2773^Cracked Shortbow
 @i^2777^Feeble Shortbow
 @i^2778^Cheap Blunderbuss
 @i^2797^Heart of Mokk
@@ -1262,6 +1268,8 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
 @i^8168^Jet Black Feather
+@i^8177^Practice Sword
+@i^8179^Cadet's Bow
 @i^8269^Ebonhold Boots
 @i^8281^Valorous Pauldrons
 @i^8295^Traveler's Bracers
@@ -1759,6 +1767,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @q^772^1:12:0
 @q^773^1:12:0
 @q^774^2:7:1
+@q^779^0:15:0
 @q^814^1:7:1
 @q^818^2:7:1
 @q^878^0:7:0
@@ -1767,6 +1776,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @q^1081^1:7:1
 @q^1181^1:0:0
 @q^1195^1:2:0
+@q^1256^1:12:0
 @q^1274^1:12:0
 @q^1288^1:7:1
 @q^1364^0:4:0
@@ -1780,6 +1790,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @q^1380^0:4:0
 @q^1389^1:2:0
 @q^1411^0:2:0
+@q^1415^0:2:0
 @q^1416^0:2:0
 @q^1418^0:4:0
 @q^1425^0:4:0
@@ -1846,6 +1857,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @q^2749^1:12:0
 @q^2750^1:12:0
 @q^2751^1:12:0
+@q^2773^0:2:0
 @q^2777^0:2:0
 @q^2778^0:2:0
 @q^2797^1:12:0
@@ -2137,6 +2149,8 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @q^8152^1:7:1
 @q^8153^1:7:1
 @q^8168^1:7:1
+@q^8177^1:2:0
+@q^8179^1:2:0
 @q^8269^2:4:0
 @q^8281^2:4:0
 @q^8295^2:4:0
@@ -4235,6 +4249,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @a^114^207:8
 @a^199^149:1
 @a^257^129:17,149:7
+@a^285^270:10,271:5
 @a^299^149:2,228:1,248:2
 @a^327^308:2
 @a^475^307:3,308:3,327:20,328:3
@@ -4264,6 +4279,7 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @a^728^109:1
 @a^730^165:1
 @a^731^147:1
+@a^735^250:4
 @a^736^66:1
 @a^741^222:2,223:1
 @a^742^252:1
@@ -4907,10 +4923,12 @@ GoldScout-export 9^6sv9sen3uyfq^67
 @t^103^1:28
 @t^113^6:341
 @t^257^24:370
+@t^285^14:360
 @t^299^5:101
 @t^327^2:33
 @t^475^29:1027
 @t^525^2:11
+@t^735^3:159
 @t^6520^15:1318
 @t^6521^18:1814
 @t^7032^1:158
