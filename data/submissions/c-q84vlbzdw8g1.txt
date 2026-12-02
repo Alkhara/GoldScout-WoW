@@ -1,4 +1,4 @@
-GoldScout-export 9^q84vlbzdw8g1^11
+GoldScout-export 9^q84vlbzdw8g1^13
 3^2^0^24^25^1431^0.2535^0.3609^2^Flesh Eater^887:1:1,1749:1:1,2592:1:1,6530:1:1,9802:1:1,248705:1:1^
 206^8^0^29^30^1431^0.5775^0.7796^8^Nightbane Vile Fang^1717:1:1,248707:1:1^
 210^7^0^26^27^1431^0.2481^0.3345^7^Bone Chewer^884:1:1,2221:1:1,2592:1:2,4306:1:1,5529:1:1^
@@ -156,8 +156,11 @@ GoldScout-export 9^q84vlbzdw8g1^11
 @i^5741^Rock Chip
 @i^6289^Raw Longjaw Mud Snapper
 @i^6291^Raw Brilliant Smallfish
+@i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
 @i^6309^17 Pound Catfish
+@i^6358^Oily Blackmouth
+@i^6361^Raw Rainbow Fin Albacore
 @i^6394^Silver-thread Boots
 @i^6398^Emblazoned Belt
 @i^6530^Nightcrawlers
@@ -195,10 +198,12 @@ GoldScout-export 9^q84vlbzdw8g1^11
 @i^11385^Basilisk Scale
 @i^11407^Torn Bear Pelt
 @i^11995^Ivory Band of the Boar
+@i^12238^Darkshore Grouper
 @i^15212^Fighter Broadsword of the Boar
 @i^15230^Ridge Cleaver of the Tiger
 @i^15231^Splitting Hatchet of the Physician
 @i^15241^Battle Knife of Healing
+@i^20708^Tightly Sealed Trunk
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248705^Waylaid Crate: Journeyman Fabrics
@@ -299,8 +304,11 @@ GoldScout-export 9^q84vlbzdw8g1^11
 @q^5741^0:15:0
 @q^6289^1:7:1
 @q^6291^1:7:1
+@q^6303^1:7:1
 @q^6308^1:7:1
 @q^6309^1:15:0
+@q^6358^1:7:1
+@q^6361^1:7:1
 @q^6394^2:4:0
 @q^6398^2:4:0
 @q^6530^1:0:0
@@ -338,10 +346,12 @@ GoldScout-export 9^q84vlbzdw8g1^11
 @q^11385^0:15:0
 @q^11407^1:12:0
 @q^11995^2:4:0
+@q^12238^1:0:0
 @q^15212^2:2:0
 @q^15230^2:2:0
 @q^15231^2:2:0
 @q^15241^2:2:0
+@q^20708^1:15:0
 @q^248689^1:0:1
 @q^248694^1:0:1
 @q^248705^2:0:1
@@ -374,7 +384,9 @@ GoldScout-export 9^q84vlbzdw8g1^11
 @m^1415^Eastern Kingdoms
 @m^1426^Dun Morogh
 @m^1431^Duskwood
+@m^1436^Westfall
 @m^1437^Wetlands
+@m^1439^Darkshore
 @m^1453^Stormwind City
 @m^1457^Darnassus
 @c^118^
@@ -814,5 +826,7 @@ GoldScout-export 9^q84vlbzdw8g1^11
 @t^1756^4:62
 @t^2462^20:43
 @t^271334^13:1404
+@f^1436^0^62^137^6303:15:15,6358:22:22,6361:23:23,20708:2:2^125:10,165:12,224:19,285:2,326:19
+@f^1439^0^32^126^6303:4:4,6358:11:11,6361:8:8,12238:9:9^167:18,187:3,247:3,326:8
 @f^1457^0^173^1^6289:105:105,6291:27:27,6308:40:40,6309:1:1^209:172,229:1
 @l^0^enUS

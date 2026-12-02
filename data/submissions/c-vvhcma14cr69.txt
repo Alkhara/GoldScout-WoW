@@ -1,4 +1,4 @@
-GoldScout-export 9^vvhcma14cr69^19
+GoldScout-export 9^vvhcma14cr69^20
 36^1^0^11^12^1436^0.4834^0.3190^1^Harvest Golem^732:1:1,4361:1:1,255007:1:1^
 46^4^0^9^10^1429^0.7933^0.6312^4^Murloc Forager^779:2:2,2648:1:1^
 95^21^0^11^12^1436^0.4777^0.4372^21^Defias Smuggler^414:2:2,829:8:8,1179:2:2,1733:1:1,2589:7:9,2957:1:1,7997:1:1^
@@ -129,7 +129,7 @@ GoldScout-export 9^vvhcma14cr69^19
 2619^1^0^34^34^1417^0.6399^0.5432^1^Hammerfall Grunt^4306:1:1^
 2760^47^0^38^39^1417^0.2556^0.3037^47^Burning Exile^3857:7:7,4059:1:1,4479:24:24,4787:22:22,7068:10:10,8389:1:1,262889:1:1^
 2761^13^0^38^39^1417^0.6641^0.2985^13^Cresting Exile^4481:8:8,4791:7:23,7070:2:2^
-2762^15^0^38^39^1417^0.5194^0.5072^15^Thundering Exile^4480:13:13,7069:3:3^
+2762^76^0^38^39^1417^0.5180^0.5081^76^Thundering Exile^4480:64:64,5215:1:1,7069:18:18,9877:1:1,213546:1:1^
 2775^3^0^40^41^1417^0.3181^0.8216^3^Daggerspine Marauder^^
 2793^1^0^39^39^1417^0.5462^0.8124^1^Kor'gresh Coldrage^4306:1:2,4424:1:1,4525:1:1^
 2992^1^0^38^38^1435^0.5919^0.2459^1^Healing Ward V^^
@@ -582,6 +582,7 @@ GoldScout-export 9^vvhcma14cr69^19
 @i^5124^Small Raptor Tooth
 @i^5133^Seeping Gizzard
 @i^5213^Scorching Wand
+@i^5215^Ember Wand of the Channeler
 @i^5334^99-Year-Old Port
 @i^5446^Broken Elemental Bracer
 @i^5465^Small Spider Leg
@@ -686,6 +687,7 @@ GoldScout-export 9^vvhcma14cr69^19
 @i^9854^Archer's Jerkin of the Bandit
 @i^9859^Archer's Cap of the Physician
 @i^9865^Renegade Bracers of the Gorilla
+@i^9877^Sorcerer Cloak of Agility
 @i^9886^Huntsman's Bands of the Eagle
 @i^9890^Huntsman's Cape of the Gorilla
 @i^9902^Jazeraint Helm of the Bandit
@@ -724,6 +726,7 @@ GoldScout-export 9^vvhcma14cr69^19
 @i^213421^Singed Note
 @i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
+@i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
 @i^215375^Tactician's Staff
 @i^215376^Crusader's Mace
@@ -1072,6 +1075,7 @@ GoldScout-export 9^vvhcma14cr69^19
 @q^5124^0:15:0
 @q^5133^0:15:0
 @q^5213^2:2:0
+@q^5215^2:2:0
 @q^5334^1:12:0
 @q^5446^0:15:0
 @q^5465^1:7:1
@@ -1176,6 +1180,7 @@ GoldScout-export 9^vvhcma14cr69^19
 @q^9854^2:4:0
 @q^9859^2:4:0
 @q^9865^2:4:0
+@q^9877^2:4:0
 @q^9886^2:4:0
 @q^9890^2:4:0
 @q^9902^2:4:0
@@ -1214,6 +1219,7 @@ GoldScout-export 9^vvhcma14cr69^19
 @q^213421^1:15:0
 @q^213543^1:0:0
 @q^213544^1:0:0
+@q^213546^1:0:0
 @q^213547^1:0:0
 @q^215375^1:2:0
 @q^215376^1:2:0
@@ -2194,7 +2200,7 @@ GoldScout-export 9^vvhcma14cr69^19
 @a^2619^212:1
 @a^2760^104:9,105:10,124:8,125:20
 @a^2761^113:8,133:5
-@a^2762^190:5,210:10
+@a^2762^190:20,210:56
 @a^2775^326:3
 @a^2793^330:1
 @a^2992^91:1
@@ -2320,7 +2326,7 @@ GoldScout-export 9^vvhcma14cr69^19
 @t^2619^1:352
 @t^2760^47:3366
 @t^2761^12:648
-@t^2762^14:1908
+@t^2762^68:6573
 @t^2775^2:35
 @t^2793^1:34
 @t^2992^1:22

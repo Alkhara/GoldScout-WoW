@@ -1,4 +1,4 @@
-GoldScout-export 9^b6k7u7rxvbh5^60
+GoldScout-export 9^b6k7u7rxvbh5^61
 30^1^0^5^6^1429^0.3668^0.5630^1^Forest Spider^5465:1:1^
 36^1^0^11^11^1436^0.5650^0.3720^1^Harvest Golem^1274:1:1,255007:1:1^
 46^5^0^9^10^1429^0.7960^0.6159^5^Murloc Forager^779:2:2,1431:1:1,2213:1:1^
@@ -342,7 +342,10 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 14267^1^0^19^19^1432^0.7072^0.2053^1^Emogg the Crusher^2589:1:3,6553:1:1^
 248278^1^0^11^11^1429^0.7741^0.8478^1^Croaky^247826:1:1^
 248299^1^0^12^12^1429^0.8273^0.8310^1^Elmpaw^3170:1:1,3173:1:1,247862:1:1^
-256952^7^0^39^40^2548^0.5129^0.5642^7^Twilight Raider^4306:2:2,4338:1:1,6438:1:1^
+254560^16^0^39^40^2548^0.4744^0.4921^16^Twilight Shadowmancer^3785:1:1,4306:7:16,5429:1:1,266425:5:11,267073:2:4^
+256798^19^0^37^38^2548^0.4857^0.4782^19^Twilight Neophyte^864:1:1,4306:6:11,4338:1:1,5429:1:1,6438:2:2,266425:7:14,266427:1:1,267073:5:13^
+256952^21^0^39^40^2548^0.4905^0.5041^21^Twilight Raider^4306:4:4,4338:1:1,6438:1:1,262889:1:1,266148:5:5,267073:2:4^
+257017^1^0^37^38^2548^0.4956^0.4947^1^Twilight Worg^4582:1:1^
 260157^2^0^9^10^1426^0.7425^0.5543^2^Elder Snow Leopard^4814:1:1,267414:1:1^
 262037^2^0^37^38^2548^0.6039^0.8466^2^Roosting Duskbat^11393:1:1,11394:1:1^
 269075^2^0^6^6^1426^0.2745^0.6316^2^Snow Leopard Prowler^4814:2:2^
@@ -371,6 +374,7 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @i^779^Shiny Seashell
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
+@i^864^Knightly Longsword of the Physician
 @i^878^Fist-sized Spinneret
 @i^893^Dire Wolf Fang
 @i^915^Red Silk Bandana
@@ -612,6 +616,7 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @i^4542^Moist Cornbread
 @i^4569^Staunch Hammer of Strength
 @i^4571^War Knife of the Bear
+@i^4582^Soft Bushy Tail
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
 @i^4607^Delicious Cave Mold
@@ -643,6 +648,7 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @i^5386^Fine Moonstalker Pelt
 @i^5412^Thresher Eye
 @i^5427^Crude Pocket Watch
+@i^5429^A Pretty Rock
 @i^5445^Ring of Zoram
 @i^5446^Broken Elemental Bracer
 @i^5447^Damaged Elemental Bracer
@@ -800,6 +806,11 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @i^255007^Golem Isospring
 @i^260347^Tattered Journal
 @i^262888^Sealed Journeyman's Writ
+@i^262889^Sealed Expert's Writ
+@i^266148^Farmers' Mementos
+@i^266425^Twilight Charm
+@i^266427^Field Marshal's Log
+@i^267073^Twilight Finger Bone
 @i^267414^Pristine Leopard Pelt
 @i^267415^Stolen Blasting Powder
 @i^268548^Empty Powder Keg
@@ -831,6 +842,7 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @q^779^0:15:0
 @q^818^2:7:1
 @q^858^1:0:0
+@q^864^2:2:0
 @q^878^0:7:0
 @q^893^0:15:0
 @q^915^1:12:0
@@ -1072,6 +1084,7 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @q^4542^1:0:0
 @q^4569^2:2:0
 @q^4571^2:2:0
+@q^4582^1:12:0
 @q^4605^1:0:0
 @q^4606^1:0:0
 @q^4607^1:0:0
@@ -1103,6 +1116,7 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @q^5386^1:12:0
 @q^5412^1:12:0
 @q^5427^0:15:0
+@q^5429^0:15:0
 @q^5445^1:12:0
 @q^5446^0:15:0
 @q^5447^0:15:0
@@ -1260,6 +1274,11 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @q^255007^1:7:1
 @q^260347^1:15:0
 @q^262888^3:0:0
+@q^262889^3:0:0
+@q^266148^1:12:0
+@q^266425^1:12:0
+@q^266427^1:12:0
+@q^267073^1:12:0
 @q^267414^1:12:0
 @q^267415^1:12:0
 @q^268548^1:12:0
@@ -1772,7 +1791,10 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @a^14267^94:1
 @a^248278^335:1
 @a^248299^336:1
-@a^256952^210:2,230:5
+@a^254560^169:1,188:1,189:8,209:6
+@a^256798^170:3,188:1,189:11,190:1,209:3
+@a^256952^169:1,170:2,188:3,189:6,209:1,210:3,230:5
+@a^257017^189:1
 @a^260157^214:1,235:1
 @a^262037^332:1,352:1
 @a^269075^245:2
@@ -1816,7 +1838,10 @@ GoldScout-export 9^b6k7u7rxvbh5^60
 @t^11561^4:502
 @t^11697^6:359
 @t^12922^7:320
-@t^256952^7:392
+@t^254560^12:695
+@t^256798^15:809
+@t^256952^15:669
+@t^257017^1:78
 @t^262037^1:41
 @t^269075^1:256
 @t^272228^2:561

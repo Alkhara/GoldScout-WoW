@@ -1,4 +1,4 @@
-GoldScout-export 9^96fb4gi0zszk^68
+GoldScout-export 9^96fb4gi0zszk^69
 92^4^0^39^40^1418^0.3309^0.6508^4^Rock Elemental^3864:1:1,4553:2:2,4627:3:3,4784:2:2,7067:1:1,7912:2:3,8150:3:3^
 232^1^0^23^23^1424^0.3280^0.3575^1^Farmer Ray^1485:1:1,2219:1:1^
 587^4^0^33^34^1434^0.2919^0.2039^4^Bloodscalp Warrior^1519:2:2,1529:1:1,2750:1:1,3915:2:2,4306:1:1^
@@ -353,6 +353,8 @@ GoldScout-export 9^96fb4gi0zszk^68
 6125^4^5^45^46^1447^0.1975^0.6307^4^Haldarr Satyr^4338:2:2^4599:1:1,5430:2:2
 6126^6^4^45^47^1447^0.2017^0.6159^6^Haldarr Trickster^4338:2:3^4599:1:1
 6127^7^4^46^47^1447^0.1988^0.6198^7^Haldarr Felsworn^4338:3:7,4599:1:1^
+6198^14^4^51^52^1447^0.5782^0.2890^14^Blood Elf Surveyor^13823:1:1,14047:2:4,248698:1:1^8932:1:1,8950:1:1
+6199^7^5^52^53^1447^0.5779^0.2766^7^Blood Elf Reclaimer^8766:1:1,14047:2:2^
 6231^1^0^26^26^1415^0.4320^0.5282^1^Techbot^9444:1:1^
 6668^1^0^23^23^1413^0.4687^0.8587^1^Lord Cyrik Blackforge^6044:1:1^
 6906^1^0^0^0^0^0.0000^0.0000^0^^9399:1:162,9400:1:1^
@@ -976,7 +978,10 @@ GoldScout-export 9^96fb4gi0zszk^68
 @i^8746^Interlaced Cowl
 @i^8748^Double Mail Coif
 @i^8749^Crochet Hat
+@i^8766^Morning Glory Dew
 @i^8836^Arthas' Tears
+@i^8932^Alterac Swiss
+@i^8950^Homemade Cherry Pie
 @i^9234^Tiara of the Deep
 @i^9238^Uncracked Scarab Shell
 @i^9241^Sacred Mallet
@@ -1047,6 +1052,8 @@ GoldScout-export 9^96fb4gi0zszk^68
 @i^13025^Deadwood Sledge
 @i^13117^Ogron's Sash
 @i^13422^Stonescale Eel
+@i^13823^Stout War Staff
+@i^14047^Runecloth
 @i^14164^Pagan Belt of the Whale
 @i^14246^Darkmist Wizard Hat of the Whale
 @i^14253^Lunar Handwraps of the Whale
@@ -1156,6 +1163,7 @@ GoldScout-export 9^96fb4gi0zszk^68
 @i^248692^Waylaid Crate: Expert Ore
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
+@i^248698^Waylaid Crate: Artisan Textiles
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248703^Waylaid Crate: Apprentice Ingots
 @i^248705^Waylaid Crate: Journeyman Fabrics
@@ -1663,7 +1671,10 @@ GoldScout-export 9^96fb4gi0zszk^68
 @q^8746^0:4:0
 @q^8748^0:4:0
 @q^8749^0:4:0
+@q^8766^1:0:0
 @q^8836^1:7:1
+@q^8932^1:0:0
+@q^8950^1:0:0
 @q^9234^1:12:0
 @q^9238^1:12:0
 @q^9241^1:12:0
@@ -1734,6 +1745,8 @@ GoldScout-export 9^96fb4gi0zszk^68
 @q^13025^3:2:0
 @q^13117^3:4:0
 @q^13422^1:7:1
+@q^13823^0:2:0
+@q^14047^1:7:1
 @q^14164^2:4:0
 @q^14246^2:4:0
 @q^14253^2:4:0
@@ -1843,6 +1856,7 @@ GoldScout-export 9^96fb4gi0zszk^68
 @q^248692^1:0:1
 @q^248694^1:0:1
 @q^248695^1:0:1
+@q^248698^1:0:1
 @q^248699^1:0:1
 @q^248703^2:0:1
 @q^248705^2:0:1
@@ -3055,6 +3069,8 @@ GoldScout-export 9^96fb4gi0zszk^68
 @a^6125^243:3,244:1
 @a^6126^243:3,244:3
 @a^6127^243:5,244:2
+@a^6198^111:8,131:6
+@a^6199^111:6,131:1
 @a^6231^208:1
 @a^6668^349:1
 @a^7360^226:2
@@ -3236,6 +3252,8 @@ GoldScout-export 9^96fb4gi0zszk^68
 @t^6125^4:154
 @t^6126^6:213
 @t^6127^7:292
+@t^6198^13:402
+@t^6199^7:278
 @t^7768^32:1486
 @t^7847^1:36
 @t^7855^9:435

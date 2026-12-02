@@ -1,4 +1,11 @@
-GoldScout-export 9^kb0i1n11eq15^5
+GoldScout-export 9^kb0i1n11eq15^6
+1769^1^0^11^11^1421^0.5212^0.4676^1^Poil-blanc Ragelune^^
+1772^3^0^11^12^1421^0.4608^0.2254^3^Coureur des champs Poil-Putride^2589:1:2,2777:1:1^
+1773^1^0^12^12^1421^0.4565^0.2079^1^Mystique Poil-Putride^^
+1797^2^0^12^13^1421^0.5142^0.5405^2^Vieil ours géant^3169:1:1,3170:1:1,3173:1:1,3253:1:1^
+1866^1^0^12^12^1421^0.5337^0.1346^1^Esclave Ravenclaw^^
+1867^6^0^13^14^1421^0.5040^0.5978^6^Apprentie de Dalaran^1501:1:1,2589:2:3,5110:1:1^
+1983^1^0^14^14^1421^0.4560^0.2134^1^Cinglenuit^3622:1:1^
 2554^9^0^32^33^1417^0.6267^0.7153^9^Lanceur de haches Witherbark^1710:1:1,4306:3:4,10406:1:1,216483:1:1,248689:1:1^
 2555^8^0^33^34^1417^0.6645^0.6837^8^Sorcier-docteur Witherbark^3803:1:1,4306:1:2^
 2556^10^0^34^35^1417^0.6793^0.7233^10^Chasseur de têtes Witherbark^2290:1:1,4306:3:3,216483:1:1^
@@ -47,6 +54,7 @@ GoldScout-export 9^kb0i1n11eq15^5
 @i^1081^Chair croustillante d'araignée
 @i^1421^Cape usée en peau
 @i^1464^Serre de busard
+@i^1501^Tunique en calicot
 @i^1640^Monstrueuse hache de guerre de brigandage
 @i^1696^Griffe de raptor
 @i^1708^Nectar sucré
@@ -59,7 +67,13 @@ GoldScout-export 9^kb0i1n11eq15^5
 @i^2592^Etoffe de laine
 @i^2643^Brassards en anneaux distendus
 @i^2773^Arc court craquelé
+@i^2777^Arc court médiocre
+@i^3169^Dent d'ours abîmée
+@i^3170^Grand croc d'ours
+@i^3173^Viande d'ours
 @i^3182^Soie d'araignée
+@i^3253^Coeur de vieil ours
+@i^3622^Essence de Cinglenuit
 @i^3671^Crâne pourrissant
 @i^3685^Oeuf de raptor
 @i^3771^Jarret de cochon sauvage
@@ -81,6 +95,7 @@ GoldScout-export 9^kb0i1n11eq15^5
 @i^4775^Bec craquelé
 @i^4776^Plume ébouriffée
 @i^4791^Eau enchantée
+@i^5110^Robe de sorcier de Dalaran
 @i^5429^Un joli caillou
 @i^5637^Grand croc
 @i^5830^Tête de Kenata
@@ -118,6 +133,7 @@ GoldScout-export 9^kb0i1n11eq15^5
 @q^1081^1:7:1
 @q^1421^0:4:0
 @q^1464^0:15:0
+@q^1501^0:4:0
 @q^1640^2:2:0
 @q^1696^0:15:0
 @q^1708^1:0:0
@@ -130,7 +146,13 @@ GoldScout-export 9^kb0i1n11eq15^5
 @q^2592^1:7:1
 @q^2643^0:4:0
 @q^2773^0:2:0
+@q^2777^0:2:0
+@q^3169^0:15:0
+@q^3170^0:15:0
+@q^3173^1:7:1
 @q^3182^1:7:1
+@q^3253^1:12:0
+@q^3622^1:12:0
 @q^3671^0:15:0
 @q^3685^1:7:1
 @q^3771^1:0:0
@@ -152,6 +174,7 @@ GoldScout-export 9^kb0i1n11eq15^5
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4791^1:0:0
+@q^5110^1:4:0
 @q^5429^0:15:0
 @q^5637^1:7:1
 @q^5830^1:12:0
@@ -185,6 +208,7 @@ GoldScout-export 9^kb0i1n11eq15^5
 @m^1411^Durotar
 @m^1417^Hautes-terres d'Arathi
 @m^1420^Clairières de Tirisfal
+@m^1421^Forêt des Pins argentés
 @m^2548^Rives Claires
 @c^118^
 @c^724^
@@ -353,6 +377,13 @@ GoldScout-export 9^kb0i1n11eq15^5
 @c^279981^
 @c^279982^
 @c^286152^
+@a^1769^190:1
+@a^1772^89:3
+@a^1773^89:1
+@a^1797^210:2
+@a^1866^50:1
+@a^1867^229:2,230:3,250:1
+@a^1983^89:1
 @a^2554^272:2,292:6,293:1
 @a^2555^272:2,273:3,274:2,292:1
 @a^2556^272:2,274:1,293:5,313:2
@@ -394,6 +425,11 @@ GoldScout-export 9^kb0i1n11eq15^5
 @a^262169^189:5,209:4
 @a^267006^253:5,273:4,274:1
 @a^275437^253:3,273:4,274:1
+@t^1769^1:55
+@t^1772^2:466
+@t^1773^1:68
+@t^1797^1:110
+@t^1867^6:493
 @t^2554^9:346
 @t^2555^8:470
 @t^2556^10:369
