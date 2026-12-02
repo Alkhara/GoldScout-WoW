@@ -1,4 +1,4 @@
-GoldScout-export 9^r2ulpeec7gk4^40
+GoldScout-export 9^r2ulpeec7gk4^41
 587^3^0^33^34^1434^0.3409^0.1533^3^Bloodscalp Warrior^1519:2:2,4306:1:1^
 681^4^0^30^31^1434^0.3363^0.1075^4^Young Stranglethorn Tiger^1686:3:3,12202:1:1,211853:1:1^
 682^1^0^32^32^1434^0.3517^0.1716^1^Stranglethorn Tiger^1686:1:1,12202:1:1^
@@ -472,6 +472,7 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @i^4571^War Knife of Healing
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
+@i^4603^Raw Spotted Yellowtail
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
@@ -573,6 +574,7 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @i^7100^Sticky Ichor
 @i^8150^Deeprock Salt
 @i^8365^Raw Mithril Head Trout
+@i^8366^Bloated Mithril Head Trout
 @i^8748^Double Mail Coif
 @i^9738^Gem of Cobrahn
 @i^9739^Gem of Anacondra
@@ -596,6 +598,7 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @i^12884^Arnak's Hoof
 @i^12925^Arikara Serpent Skin
 @i^13422^Stonescale Eel
+@i^13757^Lightning Eel
 @i^14097^Native Pants of Arcane Wrath
 @i^14115^Aboriginal Bands
 @i^14117^Aboriginal Gloves of the Whale
@@ -630,6 +633,10 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @i^16655^Shredder Operating Manual - Page 11
 @i^16656^Shredder Operating Manual - Page 12
 @i^16743^Logging Rope
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris Striker
+@i^16969^Savage Coast Blue Sailfin
+@i^16970^Misty Reed Mahi Mahi
 @i^17056^Light Feather
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
@@ -881,6 +888,7 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @q^4571^2:2:0
 @q^4585^0:15:0
 @q^4586^0:15:0
+@q^4603^1:7:1
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
@@ -982,6 +990,7 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @q^7100^0:15:0
 @q^8150^1:7:1
 @q^8365^1:7:1
+@q^8366^2:15:0
 @q^8748^0:4:0
 @q^9738^1:12:0
 @q^9739^1:12:0
@@ -1005,6 +1014,7 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @q^12884^1:0:0
 @q^12925^1:12:0
 @q^13422^1:7:1
+@q^13757^1:7:1
 @q^14097^2:4:0
 @q^14115^1:4:0
 @q^14117^2:4:0
@@ -1039,6 +1049,10 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @q^16655^1:12:0
 @q^16656^1:12:0
 @q^16743^1:12:0
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^17056^1:15:1
 @q^19937^0:15:0
 @q^19938^0:15:0
@@ -1111,11 +1125,13 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
 @m^1434^Stranglethorn Vale
+@m^1435^Swamp of Sorrows
 @m^1437^Wetlands
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1443^Desolace
+@m^1444^Feralas
 @m^2521^Zephras Isle
 @c^118^
 @c^724^
@@ -3208,8 +3224,10 @@ GoldScout-export 9^r2ulpeec7gk4^40
 @t^256996^1:112
 @f^1413^0^3^200^6358:1:1,20708:1:1,20709:1:1^152:3
 @f^1424^0^6^199^21071:5:5,21113:1:1^132:6
-@f^1434^0^279^225^3820:18:31,6358:41:41,6359:112:112,13422:23:47,21150:40:40,21151:13:18,21153:20:20,21164:2:2,21228:12:12,21243:4:4^26:6,27:10,43:13,47:6,63:14,64:54,84:13,85:48,105:11,106:8,126:5,145:10,146:10,165:5,184:11,185:2,204:5,225:6,228:3,248:2,264:9,265:11,267:2,285:2,306:3,325:5,326:5
+@f^1434^0^330^225^3820:25:48,4603:2:2,6358:45:45,6359:123:123,6362:3:3,13422:28:55,16969:1:1,21150:44:44,21151:17:24,21153:20:20,21164:2:2,21228:23:23,21243:4:4^26:6,27:10,43:20,47:6,63:18,64:58,84:13,85:52,105:14,106:8,126:5,145:15,146:11,165:5,184:11,185:3,204:9,224:2,225:6,228:3,248:2,264:9,265:11,267:7,285:5,306:3,325:13,326:5
+@f^1435^0^19^225^4603:1:1,6308:6:6,6358:1:1,6362:3:3,8365:8:8,8366:1:1,16970:1:1^232:14,238:5
 @f^1440^0^4^225^21071:3:3,21113:1:1^195:4
 @f^1442^0^24^196^3820:2:5,6308:1:1,6359:13:13,6457:1:1,21113:5:5,21114:2:3^173:7,213:6,214:10,249:1
-@f^1443^0^166^200^3827:1:1,6308:54:54,6309:1:1,6358:4:4,6359:3:3,8365:101:101,21150:1:1,21151:1:2^284:166
+@f^1443^0^198^200^3827:1:1,4603:4:4,6308:54:54,6309:1:1,6358:9:9,6359:9:9,6362:17:17,8365:101:101,16968:1:1,21150:1:1,21151:1:2^284:166,304:31,305:1
+@f^1444^0^1^225^13757:1:1,16967:1:1^212:1
 @l^0^enUS
