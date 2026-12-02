@@ -1,4 +1,6 @@
-GoldScout-export 9^qegcwmobjqgo^2
+GoldScout-export 9^qegcwmobjqgo^4
+7032^1^0^56^56^1428^0.6491^0.2836^1^Greater Obsidian Elemental^4784:1:1^
+7132^47^0^53^54^1448^0.4953^0.2414^47^Toxic Horror^4791:26:77,7070:9:9,7079:15:15,7080:8:8,12822:3:3,262890:1:1,281015:1:1^
 8529^19^0^59^60^1423^0.3174^0.4655^19^Scourge Champion^7972:3:3,8310:1:1,14047:5:11^
 8532^12^0^58^59^1423^0.3177^0.4659^12^Diseased Flayer^6530:1:1,7972:1:1,10305:1:1,13446:2:2,14047:2:4^
 8539^9^0^57^58^1423^0.3245^0.4564^9^Eyeless Watcher^7972:1:1,13446:1:1^
@@ -7,15 +9,29 @@ GoldScout-export 9^qegcwmobjqgo^2
 8546^51^0^58^59^1423^0.3426^0.4266^51^Dark Adept^3951:1:1,8766:2:2,8932:2:2,13444:1:1,13824:1:1,14047:15:29,281018:2:2^
 8550^40^0^59^60^1423^0.3440^0.4262^40^Shadowmage^8932:1:1,10249:1:1,10306:2:2,13446:1:1,14047:12:25,262890:1:1^
 8558^22^0^58^59^1423^0.3411^0.4288^22^Crypt Slayer^1074:3:3,4337:2:2,4585:16:16,10285:4:4,19441:1:1^
+11744^1^0^55^57^1451^0.2860^0.1505^1^Dust Stormer^248698:1:1^
+11746^103^0^56^58^1451^0.2347^0.1362^103^Desert Rumbler^4784:93:93,7067:14:14,7075:5:5,7076:6:6,7909:2:2,7910:1:1,7912:33:49,8150:18:18,14489:1:1,15219:1:1,281015:1:1,281017:1:1,281018:1:1^
 @i^1074^Hard Spider Leg Tip
 @i^3951^Twill Vest
 @i^3997^Laminated Scale Pants
 @i^4337^Thick Spider's Silk
 @i^4585^Dripping Spider Mandible
+@i^4784^Lifeless Stone
+@i^4791^Enchanted Water
 @i^5759^Thorium Lockbox
 @i^6358^Oily Blackmouth
 @i^6530^Nightcrawlers
+@i^7067^Elemental Earth
+@i^7070^Elemental Water
+@i^7075^Core of Earth
+@i^7076^Essence of Earth
+@i^7079^Globe of Water
+@i^7080^Essence of Water
+@i^7909^Aquamarine
+@i^7910^Star Ruby
+@i^7912^Solid Stone
 @i^7972^Ichor of Undeath
+@i^8150^Deeprock Salt
 @i^8310^Hero's Pauldrons
 @i^8766^Morning Glory Dew
 @i^8932^Alterac Swiss
@@ -25,26 +41,43 @@ GoldScout-export 9^qegcwmobjqgo^2
 @i^10305^Scroll of Protection IV
 @i^10306^Scroll of Spirit IV
 @i^10308^Scroll of Intellect IV
+@i^12822^Toxic Horror Droplet
 @i^13422^Stonescale Eel
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
 @i^13824^Recurve Long Bow
 @i^14047^Runecloth
+@i^14489^Pattern: Frostweave Pants
+@i^15219^Dimensional Blade of Holy Wrath
 @i^19441^Huge Venom Sac
 @i^21228^Mithril Bound Trunk
+@i^248698^Waylaid Crate: Artisan Textiles
 @i^262890^Sealed Artisan's Writ
 @i^281015^Scroll: DOST OREM
 @i^281016^Scroll: FORGOT HOOF THUD
+@i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
 @q^1074^0:15:0
 @q^3951^0:4:0
 @q^3997^0:4:0
 @q^4337^1:7:1
 @q^4585^0:15:0
+@q^4784^0:15:0
+@q^4791^1:0:0
 @q^5759^2:15:0
 @q^6358^1:7:1
 @q^6530^1:0:0
+@q^7067^1:7:1
+@q^7070^1:7:1
+@q^7075^1:7:1
+@q^7076^2:7:1
+@q^7079^1:7:1
+@q^7080^2:7:1
+@q^7909^2:7:1
+@q^7910^2:7:1
+@q^7912^1:7:1
 @q^7972^1:7:1
+@q^8150^1:7:1
 @q^8310^2:4:0
 @q^8766^1:0:0
 @q^8932^1:0:0
@@ -54,18 +87,26 @@ GoldScout-export 9^qegcwmobjqgo^2
 @q^10305^1:0:0
 @q^10306^1:0:0
 @q^10308^1:0:0
+@q^12822^1:12:0
 @q^13422^1:7:1
 @q^13444^1:0:0
 @q^13446^1:0:0
 @q^13824^0:2:0
 @q^14047^1:7:1
+@q^14489^2:9:0
+@q^15219^2:2:0
 @q^19441^1:7:1
 @q^21228^1:15:0
+@q^248698^1:0:1
 @q^262890^3:0:0
 @q^281015^1:0:0
 @q^281016^1:0:0
+@q^281017^1:0:0
 @q^281018^1:0:0
 @m^1423^Eastern Plaguelands
+@m^1428^Burning Steppes
+@m^1448^Felwood
+@m^1451^Silithus
 @m^2548^Riverglades
 @c^118^
 @c^858^
@@ -654,6 +695,8 @@ GoldScout-export 9^qegcwmobjqgo^2
 @c^279976^
 @c^279985^
 @c^279987^
+@a^7032^112:1
+@a^7132^89:26,90:13,109:3,110:5
 @a^8529^166:8,185:1,186:6,205:3,206:1
 @a^8532^166:3,185:1,186:8
 @a^8539^166:4,167:1,185:1,186:2,205:1
@@ -662,6 +705,9 @@ GoldScout-export 9^qegcwmobjqgo^2
 @a^8546^166:39,167:8,186:4
 @a^8550^166:30,167:8,186:2
 @a^8558^166:16,167:2,186:4
+@a^11744^65:1
+@a^11746^24:4,44:40,45:33,63:3,64:23
+@t^7132^45:9641
 @t^8529^18:999
 @t^8532^12:651
 @t^8539^9:276
@@ -670,5 +716,7 @@ GoldScout-export 9^qegcwmobjqgo^2
 @t^8546^51:2110
 @t^8550^40:1333
 @t^8558^22:1094
+@t^11744^1:122
+@t^11746^99:4415
 @f^2548^0^9^226^6358:5:5,13422:3:3,21228:1:1^274:5,275:4
 @l^0^enUS
