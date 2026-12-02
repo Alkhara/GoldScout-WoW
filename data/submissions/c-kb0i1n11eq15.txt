@@ -1,4 +1,4 @@
-GoldScout-export 9^kb0i1n11eq15^4
+GoldScout-export 9^kb0i1n11eq15^5
 2554^9^0^32^33^1417^0.6267^0.7153^9^Lanceur de haches Witherbark^1710:1:1,4306:3:4,10406:1:1,216483:1:1,248689:1:1^
 2555^8^0^33^34^1417^0.6645^0.6837^8^Sorcier-docteur Witherbark^3803:1:1,4306:1:2^
 2556^10^0^34^35^1417^0.6793^0.7233^10^Chasseur de têtes Witherbark^2290:1:1,4306:3:3,216483:1:1^
@@ -38,7 +38,10 @@ GoldScout-export 9^kb0i1n11eq15^4
 261710^4^0^39^40^2548^0.4991^0.4768^4^Brute du Crépuscule^4306:3:7,6438:1:1^
 261711^12^0^38^39^2548^0.4724^0.5053^12^Brute surpuissante^4306:4:7,5429:1:1^
 262169^9^0^39^41^2548^0.4776^0.4991^9^Ritualiste du Crépuscule^4306:3:5,4338:1:2^
+267006^10^0^11^12^1420^0.6868^0.6516^10^Néophyte sombre^117:1:1,159:1:1,2214:1:1,2589:3:7,9752:1:1,275851:5:5^
+275437^8^0^10^12^1420^0.6902^0.6528^8^Massacreuse sombre^2589:2:5,2643:1:1,6513:1:1,275851:3:3^
 @i^117^Viande séchée coriace
+@i^159^Eau de source
 @i^878^Petite filière
 @i^1074^Patte d'araignée
 @i^1081^Chair croustillante d'araignée
@@ -49,10 +52,12 @@ GoldScout-export 9^kb0i1n11eq15^4
 @i^1708^Nectar sucré
 @i^1710^Potion de soins supérieure
 @i^1993^Anneau de concentration
+@i^2214^Targe en bois
 @i^2251^Patte d'araignée fondante
 @i^2290^Parchemin d'Intelligence II
 @i^2589^Etoffe de lin
 @i^2592^Etoffe de laine
+@i^2643^Brassards en anneaux distendus
 @i^2773^Arc court craquelé
 @i^3182^Soie d'araignée
 @i^3671^Crâne pourrissant
@@ -86,8 +91,10 @@ GoldScout-export 9^kb0i1n11eq15^4
 @i^6297^Vieux crâne
 @i^6299^Poisson maladif
 @i^6438^Bracelet élémentaire terne
+@i^6513^Echarpe de disciple
 @i^7526^Ceinture de tulle d'intelligence
 @i^8748^Camail doublentin
+@i^9752^Poignets de nomade
 @i^10406^Bandeau en cuir écaillé du loup
 @i^11416^Cage thoracique délicate
 @i^12184^Chair de raptor
@@ -101,9 +108,11 @@ GoldScout-export 9^kb0i1n11eq15^4
 @i^265751^Tête de Zac
 @i^265821^Clé du Crépuscule
 @i^269257^Éclate-crâne
+@i^275851^Fragment de cristal nécrotique
 @i^277661^Orbe de tempête émoussé
 @i^278225^Soie d'araignée chirurgicale
 @q^117^1:0:0
+@q^159^1:0:0
 @q^878^0:7:0
 @q^1074^0:15:0
 @q^1081^1:7:1
@@ -114,10 +123,12 @@ GoldScout-export 9^kb0i1n11eq15^4
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^1993^2:4:0
+@q^2214^0:4:0
 @q^2251^1:7:1
 @q^2290^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2643^0:4:0
 @q^2773^0:2:0
 @q^3182^1:7:1
 @q^3671^0:15:0
@@ -151,8 +162,10 @@ GoldScout-export 9^kb0i1n11eq15^4
 @q^6297^0:15:0
 @q^6299^1:0:0
 @q^6438^0:15:0
+@q^6513^1:4:0
 @q^7526^2:4:0
 @q^8748^0:4:0
+@q^9752^1:4:0
 @q^10406^2:4:0
 @q^11416^0:15:0
 @q^12184^1:7:1
@@ -166,6 +179,7 @@ GoldScout-export 9^kb0i1n11eq15^4
 @q^265751^1:12:0
 @q^265821^1:12:0
 @q^269257^1:12:0
+@q^275851^1:12:0
 @q^277661^1:12:0
 @q^278225^1:12:0
 @m^1411^Durotar
@@ -378,6 +392,8 @@ GoldScout-export 9^kb0i1n11eq15^4
 @a^261710^189:4
 @a^261711^189:3,208:2,209:7
 @a^262169^189:5,209:4
+@a^267006^253:5,273:4,274:1
+@a^275437^253:3,273:4,274:1
 @t^2554^9:346
 @t^2555^8:470
 @t^2556^10:369
@@ -394,5 +410,7 @@ GoldScout-export 9^kb0i1n11eq15^4
 @t^3115^3:288
 @t^3118^2:104
 @t^3560^3:103
+@t^267006^9:237
+@t^275437^8:241
 @f^1420^0^49^1^6289:13:13,6291:20:20,6297:5:5,6299:11:11^213:49
 @l^0^frFR
