@@ -1,4 +1,4 @@
-GoldScout-export 9^whvywm6wyg05^3
+GoldScout-export 9^whvywm6wyg05^5
 1529^6^0^9^10^1420^0.7571^0.6045^6^Bleeding Horror^2589:1:2,4663:1:1^
 1532^9^0^10^11^1420^0.7560^0.6044^9^Wandering Spirit^2589:4:6,2966:1:1,4604:1:1,9752:1:1,211780:1:1^
 1535^7^0^6^7^1420^0.3222^0.4865^7^Scarlet Warrior^159:1:1,2070:1:1,2589:3:6,211786:1:1^
@@ -10,6 +10,11 @@ GoldScout-export 9^whvywm6wyg05^3
 1553^1^0^6^7^1420^0.6643^0.6243^1^Greater Duskbat^7073:1:1^
 1554^2^0^8^9^1420^0.8371^0.4315^2^Vampiric Duskbat^6293:1:1,7073:1:1,7074:1:1,12223:1:1^
 1910^1^0^10^10^1420^0.3683^0.4060^1^Muad^4302:1:1,6511:1:1^
+3197^18^0^9^10^1411^0.5260^0.0855^18^Burning Blade Fanatic^117:1:1,1420:1:1,2589:4:6,2644:1:1,3013:1:1,15005:1:1^
+3198^10^0^10^11^1411^0.5294^0.0861^10^Burning Blade Apprentice^117:1:1,159:1:1,2589:3:5,4669:1:1^
+3204^1^0^14^14^1411^0.5146^0.0962^1^Gazz'uz^4903:1:1^
+6466^1^0^12^12^1454^0.5404^0.7142^1^Gamon^^
+8996^16^0^10^14^1411^0.5298^0.0865^16^Voidwalker Minion^^
 259433^9^0^10^11^1420^0.1152^0.6323^9^Tarnished Zealot^159:1:1,2070:1:1,2589:3:4,211785:1:1,211786:1:1^
 259434^3^0^10^11^1420^0.1284^0.6335^3^Tarnished Drudge^2589:2:3^
 267006^5^0^11^12^1420^0.6680^0.6325^5^Dark Neophyte^118:1:1,159:1:1,1731:1:1,2589:2:4,275851:2:2^
@@ -20,18 +25,23 @@ GoldScout-export 9^whvywm6wyg05^3
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^779^Shiny Seashell
+@i^1420^Worn Leather Bracers
 @i^1497^Calico Cloak
 @i^1731^Worn Mail Boots
 @i^2070^Darnassian Bleu
 @i^2589^Linen Cloth
+@i^2644^Loose Chain Cloak
 @i^2672^Stringy Wolf Meat
 @i^2859^Vile Fin Scale
 @i^2966^Warrior's Pants
+@i^3013^Scroll of Protection
 @i^3300^Rabbit's Foot
 @i^3325^Vile Fin Battle Axe
 @i^4302^Small Green Dagger
 @i^4604^Forest Mushroom Cap
 @i^4663^Journeyman's Belt
+@i^4669^Battle Chain Girdle
+@i^4903^Eye of Burning Shadow
 @i^5523^Small Barnacled Clam
 @i^6293^Dried Bat Blood
 @i^6303^Raw Slitherskin Mackerel
@@ -40,6 +50,7 @@ GoldScout-export 9^whvywm6wyg05^3
 @i^7074^Chipped Claw
 @i^9752^Nomad Bands
 @i^12223^Meaty Bat Wing
+@i^15005^Primal Bands
 @i^211780^Scroll: KWYJIBO
 @i^211785^Scroll: CWAL
 @i^211786^Scroll: CHAP BALK WELLES
@@ -51,18 +62,23 @@ GoldScout-export 9^whvywm6wyg05^3
 @q^118^1:0:0
 @q^159^1:0:0
 @q^779^0:15:0
+@q^1420^0:4:0
 @q^1497^0:4:0
 @q^1731^0:4:0
 @q^2070^1:0:0
 @q^2589^1:7:1
+@q^2644^0:4:0
 @q^2672^1:7:1
 @q^2859^1:12:0
 @q^2966^2:4:0
+@q^3013^1:0:0
 @q^3300^0:15:0
 @q^3325^1:2:0
 @q^4302^2:2:0
 @q^4604^1:0:0
 @q^4663^1:4:0
+@q^4669^1:4:0
+@q^4903^1:12:0
 @q^5523^1:7:0
 @q^6293^0:15:0
 @q^6303^1:7:1
@@ -71,6 +87,7 @@ GoldScout-export 9^whvywm6wyg05^3
 @q^7074^0:15:0
 @q^9752^1:4:0
 @q^12223^1:7:1
+@q^15005^1:4:0
 @q^211780^1:0:0
 @q^211785^1:0:0
 @q^211786^1:0:0
@@ -78,7 +95,9 @@ GoldScout-export 9^whvywm6wyg05^3
 @q^278244^1:12:0
 @q^283460^2:4:0
 @q^286326^1:12:0
+@m^1411^Durotar
 @m^1420^Tirisfal Glades
+@m^1454^Orgrimmar
 @c^724^
 @c^733^
 @c^787^
@@ -774,6 +793,11 @@ GoldScout-export 9^whvywm6wyg05^3
 @a^1553^253:1
 @a^1554^176:2
 @a^1910^167:1
+@a^3197^30:18
+@a^3198^30:10
+@a^3204^30:1
+@a^6466^290:1
+@a^8996^30:16
 @a^259433^242:8,262:1
 @a^259434^242:3
 @a^267006^253:5
@@ -790,6 +814,10 @@ GoldScout-export 9^whvywm6wyg05^3
 @t^1553^1:61
 @t^1554^2:608
 @t^1910^1:19
+@t^3197^16:871
+@t^3198^10:202
+@t^3204^1:15
+@t^8996^16:655
 @t^259433^9:492
 @t^259434^2:138
 @t^267006^4:238
