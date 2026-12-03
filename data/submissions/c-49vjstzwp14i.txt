@@ -1,4 +1,4 @@
-GoldScout-export 9^49vjstzwp14i^36
+GoldScout-export 9^49vjstzwp14i^37
 232^1^0^23^23^1424^0.3289^0.3468^1^Farmer Ray^4538:1:1^
 1501^8^0^1^1^1420^0.3156^0.6329^8^Mindless Zombie^159:1:1,1370:1:1,1380:1:1,2589:1:1,2649:1:1^
 1502^9^0^1^2^1420^0.3206^0.6296^9^Wretched Zombie^1366:1:1,1374:1:1,1380:1:1,2589:1:1,2651:1:1,4604:2:2^
@@ -54,11 +54,19 @@ GoldScout-export 9^49vjstzwp14i^36
 2450^1^0^29^29^1424^0.3053^0.5555^1^Miner Hackett^^
 2451^1^0^25^25^1424^0.3610^0.4804^1^Farmer Kalaba^2592:1:1^
 2503^4^0^27^28^1424^0.2978^0.5346^4^Hillsbrad Foreman^2592:3:3,2786:1:1^
+2959^1^0^7^7^1412^0.3546^0.3516^1^Prairie Stalker^2672:1:1^
+2960^14^0^9^10^1412^0.4494^0.2439^13^Prairie Wolf Alpha^2672:12:12,3299:4:4,3300:4:4,4803:5:5^
+2964^1^0^10^10^1412^0.3282^0.3462^1^Windfury Sorceress^2644:1:1^
+2971^3^0^8^10^1412^0.4713^0.2726^3^Taloned Swoop^6889:3:3^
+2978^9^0^8^9^1412^0.4103^0.2597^9^Venture Co. Worker^1416:1:1,2589:3:4,8177:1:1^
+2979^3^0^9^10^1412^0.4188^0.2510^3^Venture Co. Supervisor^^
+3232^2^0^9^9^1412^0.5831^0.3081^2^Bristleback Interloper^^
 3238^1^0^23^23^1413^0.4435^0.7704^1^Stormhide^^
 3242^2^0^13^14^1413^0.5280^0.1846^2^Zhevra Runner^5118:1:1^
 3282^3^0^15^16^1413^0.5622^0.0854^3^Venture Co. Mercenary^2287:1:1^
 3284^2^0^14^15^1413^0.5650^0.0852^2^Venture Co. Drudger^2589:1:2^
 3461^1^0^15^16^1413^0.4802^0.4058^1^Oasis Snapjaw^5523:1:1^
+3566^3^0^9^9^1412^0.4876^0.2591^3^Flatland Prowler^4813:1:1,4814:2:2^
 3631^1^0^17^17^1414^0.5240^0.5515^1^Deviate Stinglash^1206:1:1^
 3636^7^0^0^0^0^0.0000^0.0000^0^^3180:1:1,5124:4:4,6348:1:1,14364:1:1,15493:1:1^
 3637^2^0^0^0^0^0.0000^0.0000^0^^6443:1:1,15305:1:1^
@@ -153,6 +161,7 @@ GoldScout-export 9^49vjstzwp14i^36
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
 @i^1412^Crude Bastard Sword
+@i^1416^Rusty Hatchet
 @i^1417^Beaten Battle Axe
 @i^1419^Worn Leather Boots
 @i^1420^Worn Leather Bracers
@@ -181,6 +190,7 @@ GoldScout-export 9^49vjstzwp14i^36
 @i^2447^Peacebloom
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2644^Loose Chain Cloak
 @i^2649^Flimsy Chain Belt
 @i^2651^Flimsy Chain Bracers
 @i^2672^Stringy Wolf Meat
@@ -209,6 +219,7 @@ GoldScout-export 9^49vjstzwp14i^36
 @i^3199^Battle Slayer of the Whale
 @i^3264^Duskbat Wing
 @i^3265^Scavenger Paw
+@i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3325^Vile Fin Battle Axe
 @i^3327^Vile Fin Oracle Staff
@@ -240,6 +251,9 @@ GoldScout-export 9^49vjstzwp14i^36
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
 @i^4663^Journeyman's Belt
+@i^4803^Prairie Alpha Tooth
+@i^4813^Small Leather Collar
+@i^4814^Discolored Fang
 @i^4865^Ruined Pelt
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
@@ -278,12 +292,14 @@ GoldScout-export 9^49vjstzwp14i^36
 @i^6586^Scouting Gloves of Arcane Wrath
 @i^6627^Mutant Scale Breastplate
 @i^6629^Sporid Cape
+@i^6889^Small Egg
 @i^7068^Elemental Fire
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
 @i^7812^Corrupt Manifestation's Bracers
+@i^8177^Practice Sword
 @i^9768^Greenweave Bracers of Intellect
 @i^9774^Greenweave Vest of the Whale
 @i^9795^Ivycloth Gloves of the Whale
@@ -356,6 +372,7 @@ GoldScout-export 9^49vjstzwp14i^36
 @q^1378^0:4:0
 @q^1380^0:4:0
 @q^1412^0:2:0
+@q^1416^0:2:0
 @q^1417^0:2:0
 @q^1419^0:4:0
 @q^1420^0:4:0
@@ -384,6 +401,7 @@ GoldScout-export 9^49vjstzwp14i^36
 @q^2447^1:7:1
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2644^0:4:0
 @q^2649^0:4:0
 @q^2651^0:4:0
 @q^2672^1:7:1
@@ -412,6 +430,7 @@ GoldScout-export 9^49vjstzwp14i^36
 @q^3199^2:2:0
 @q^3264^1:12:0
 @q^3265^1:12:0
+@q^3299^0:15:0
 @q^3300^0:15:0
 @q^3325^1:2:0
 @q^3327^1:2:0
@@ -443,6 +462,9 @@ GoldScout-export 9^49vjstzwp14i^36
 @q^4605^1:0:0
 @q^4606^1:0:0
 @q^4663^1:4:0
+@q^4803^1:12:0
+@q^4813^0:15:0
+@q^4814^0:15:0
 @q^4865^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
@@ -481,12 +503,14 @@ GoldScout-export 9^49vjstzwp14i^36
 @q^6586^2:4:0
 @q^6627^3:4:0
 @q^6629^3:4:0
+@q^6889^1:7:1
 @q^7068^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
 @q^7812^1:12:0
+@q^8177^1:2:0
 @q^9768^2:4:0
 @q^9774^2:4:0
 @q^9795^2:4:0
@@ -538,6 +562,7 @@ GoldScout-export 9^49vjstzwp14i^36
 @q^277936^1:12:0
 @q^278242^1:12:0
 @q^284400^3:4:0
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1420^Tirisfal Glades
@@ -2106,11 +2131,19 @@ GoldScout-export 9^49vjstzwp14i^36
 @a^2450^226:1
 @a^2451^187:1
 @a^2503^205:3,206:1
+@a^2959^147:1
+@a^2960^88:5,89:3,107:1,109:3,110:1
+@a^2964^126:1
+@a^2971^107:1,109:1,110:1
+@a^2978^88:2,107:2,108:5
+@a^2979^88:1,108:2
+@a^3232^131:2
 @a^3238^308:1
 @a^3242^70:1,90:1
 @a^3282^31:3
 @a^3284^31:2
 @a^3461^169:1
+@a^3566^88:1,110:2
 @a^3631^230:1
 @a^3712^102:2
 @a^3713^63:1,82:2,102:3
@@ -2176,6 +2209,13 @@ GoldScout-export 9^49vjstzwp14i^36
 @t^2404^5:209
 @t^2408^7:809
 @t^2449^1:22
+@t^2960^14:891
+@t^2964^1:63
+@t^2971^3:226
+@t^2978^2:35
+@t^2979^1:79
+@t^3232^2:88
+@t^3566^3:163
 @t^3765^3:147
 @t^3767^4:205
 @t^3770^1:22
