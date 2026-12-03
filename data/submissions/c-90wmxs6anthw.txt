@@ -1,4 +1,4 @@
-GoldScout-export 9^90wmxs6anthw^79
+GoldScout-export 9^90wmxs6anthw^80
 92^11^0^39^40^1418^0.1409^0.3509^11^Rock Elemental^4552:1:1,4553:3:3,4627:1:1,4784:7:7,7912:1:1,8150:3:3^
 587^16^0^33^34^1434^0.3066^0.1858^16^Bloodscalp Warrior^1519:4:4,1520:1:1,2750:1:1,2751:1:1,3771:1:1,3901:2:2,3915:4:4,4306:3:4,248688:1:1^
 588^6^0^34^35^1434^0.2359^0.1214^6^Bloodscalp Scout^2592:1:2^
@@ -415,6 +415,13 @@ GoldScout-export 9^90wmxs6anthw^79
 5650^15^0^0^0^0^0.0000^0.0000^0^^1520:3:3,4306:3:9,4338:3:6,9523:4:4,15215:1:1^
 5797^1^0^25^25^1413^0.4615^0.6889^1^Aean Swiftriver^2592:1:3,3379:1:1,5575:1:1,10621:1:1^
 5800^1^0^24^24^1413^0.4616^0.6890^1^Marcus Bel^^
+5981^1^0^53^53^1419^0.5390^0.3887^1^Portal Seeker^8952:1:1,15727:1:1^
+5982^7^0^46^48^1419^0.5624^0.3616^7^Black Slayer^1464:3:3,3404:4:4,5829:1:1,8168:6:6,8396:3:3,11418:1:1,12037:4:4,12207:2:2^
+5988^4^0^50^51^1419^0.6023^0.4204^4^Scorpok Stinger^8393:2:2,12037:2:2,19934:2:2,19936:2:2^
+5990^1^0^47^48^1419^0.5700^0.3463^1^Redstone Basilisk^11386:1:1^
+5991^1^0^52^52^1419^0.5249^0.3560^1^Redstone Crystalhide^8394:1:1^
+5992^1^0^48^49^1419^0.5945^0.3507^1^Ashmane Boar^3403:1:1^
+5993^7^0^52^53^1419^0.5288^0.4054^7^Helboar^2295:2:2,3403:4:4,8392:3:3,248695:1:1,248713:1:1^
 6035^2^0^0^0^0^0.0000^0.0000^0^^^
 6168^2^0^0^0^0^0.0000^0.0000^0^^274149:1:1^
 6426^12^0^0^0^0^0.0000^0.0000^0^^3827:1:1,4306:2:3,6530:1:1,248694:1:1^
@@ -505,6 +512,7 @@ GoldScout-export 9^90wmxs6anthw^79
 8120^1^0^0^0^0^0.0000^0.0000^0^^4092:1:1,11386:1:1^
 8127^3^0^0^0^0^0.0000^0.0000^0^^9641:3:3^
 8567^3^0^0^0^0^0.0000^0.0000^0^^10774:1:1,274385:1:1^
+8675^2^0^50^51^1419^0.5637^0.3735^2^Felbeast^4583:2:2^
 8996^13^0^42^43^1446^0.6034^0.3592^13^Voidwalker Minion^^
 10928^9^0^42^43^1434^0.2848^0.8218^9^Succubus Minion^^
 11521^2^0^37^38^1443^0.5440^0.6132^2^Kodo Apparition^^
@@ -1070,9 +1078,14 @@ GoldScout-export 9^90wmxs6anthw^79
 @i^8151^Flask of Mojo
 @i^8153^Wildvine
 @i^8161^Jouster's Visor
+@i^8168^Jet Black Feather
 @i^8188^Explosive Shotgun
 @i^8194^Goblin Nutcracker of Frost Protection
 @i^8365^Raw Mithril Head Trout
+@i^8392^Blasted Boar Lung
+@i^8393^Scorpok Pincer
+@i^8394^Basilisk Brain
+@i^8396^Vulture Gizzard
 @i^8401^Pattern: Tough Scorpid Leggings
 @i^8428^Laden Dew Gland
 @i^8429^Punctured Dew Gland
@@ -1092,6 +1105,7 @@ GoldScout-export 9^90wmxs6anthw^79
 @i^8748^Double Mail Coif
 @i^8750^Thick Leather Hat
 @i^8845^Ghost Mushroom
+@i^8952^Roasted Quail
 @i^8973^Thick Yeti Hide
 @i^9234^Tiara of the Deep
 @i^9237^Woodpaw Gnoll Mane
@@ -1236,6 +1250,7 @@ GoldScout-export 9^90wmxs6anthw^79
 @i^15549^Thick Scale Belt of the Eagle
 @i^15563^Pillager's Shield of the Hierophant
 @i^15576^Sparkleshell Sabatons of the Eagle
+@i^15727^Pattern: Heavy Scorpid Vest
 @i^15798^Chipped Ogre Teeth
 @i^15803^Book of the Ancients
 @i^15878^Rackmore's Silver Key
@@ -1256,6 +1271,7 @@ GoldScout-export 9^90wmxs6anthw^79
 @i^19023^Katoom's Best Lure
 @i^19025^Skylord Plume
 @i^19507^Inquisitor's Shawl
+@i^19934^Large Scorpid Claw
 @i^19935^Empty Venom Sac
 @i^19936^Dried Scorpid Carapace
 @i^19937^Small Scorpid Claw
@@ -1290,10 +1306,12 @@ GoldScout-export 9^90wmxs6anthw^79
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
+@i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
 @i^248710^Waylaid Crate: Expert Parts
+@i^248713^Waylaid Crate: Artisan Parts
 @i^249882^Recipe: Triage Tea
 @i^251403^Plans: Officer's Gloves
 @i^251464^Plans: Charged Mithril Battleaxe
@@ -1807,9 +1825,14 @@ GoldScout-export 9^90wmxs6anthw^79
 @q^8151^1:7:1
 @q^8153^1:7:1
 @q^8161^2:4:0
+@q^8168^1:7:1
 @q^8188^2:2:0
 @q^8194^2:2:0
 @q^8365^1:7:1
+@q^8392^1:12:0
+@q^8393^1:12:0
+@q^8394^1:12:0
+@q^8396^1:12:0
 @q^8401^2:9:0
 @q^8428^1:12:0
 @q^8429^0:15:0
@@ -1829,6 +1852,7 @@ GoldScout-export 9^90wmxs6anthw^79
 @q^8748^0:4:0
 @q^8750^0:4:0
 @q^8845^1:7:1
+@q^8952^1:0:0
 @q^8973^1:12:0
 @q^9234^1:12:0
 @q^9237^1:12:0
@@ -1973,6 +1997,7 @@ GoldScout-export 9^90wmxs6anthw^79
 @q^15549^2:4:0
 @q^15563^2:4:0
 @q^15576^2:4:0
+@q^15727^2:9:0
 @q^15798^0:15:0
 @q^15803^1:12:0
 @q^15878^1:12:0
@@ -1993,6 +2018,7 @@ GoldScout-export 9^90wmxs6anthw^79
 @q^19023^1:12:0
 @q^19025^1:12:0
 @q^19507^3:4:0
+@q^19934^0:15:0
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
@@ -2027,10 +2053,12 @@ GoldScout-export 9^90wmxs6anthw^79
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^248695^1:0:1
 @q^248699^1:0:1
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^248710^2:0:1
+@q^248713^2:0:1
 @q^249882^1:9:0
 @q^251403^3:9:0
 @q^251464^2:9:0
@@ -2134,6 +2162,7 @@ GoldScout-export 9^90wmxs6anthw^79
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
 @m^1418^Badlands
+@m^1419^Blasted Lands
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
@@ -2950,6 +2979,13 @@ GoldScout-export 9^90wmxs6anthw^79
 @a^5623^132:3,151:3,153:1
 @a^5797^269:1
 @a^5800^269:1
+@a^5981^150:1
+@a^5982^131:1,150:1,151:4,152:1
+@a^5988^151:1,172:1,192:2
+@a^5990^131:1
+@a^5991^150:1
+@a^5992^151:1
+@a^5993^150:5,170:1,230:1
 @a^7327^290:2
 @a^7332^290:1
 @a^7725^193:5
@@ -2970,6 +3006,7 @@ GoldScout-export 9^90wmxs6anthw^79
 @a^7977^216:1
 @a^7996^269:1
 @a^7997^193:2
+@a^8675^150:1,152:1
 @a^8996^132:6,151:5,152:2
 @a^10928^306:1,325:8
 @a^11521^250:2
@@ -3064,7 +3101,15 @@ GoldScout-export 9^90wmxs6anthw^79
 @t^5300^34:2606
 @t^5304^16:1871
 @t^5305^3:215
+@t^5981^1:38
+@t^5982^7:569
+@t^5988^3:533
+@t^5990^1:233
+@t^5991^1:104
+@t^5992^1:2
+@t^5993^7:770
 @t^7997^1:20
+@t^8675^2:91
 @f^1425^0^189^225^4603:77:77,6359:16:16,6362:17:17,7973:7:7,13422:22:46,13754:43:43,13755:3:3,13874:1:1,13875:1:1,13877:1:1,13878:1:1^336:189
 @f^1434^0^19^225^3820:4:7,4603:2:2,6358:2:2,6359:1:1,6362:4:4,16969:1:1,21151:1:1,21228:5:5^64:2,126:9,248:4,285:4
 @f^1435^0^5^225^4603:1:1,6358:2:2,6362:2:2,16970:1:1^298:5
