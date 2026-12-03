@@ -1,9 +1,14 @@
-GoldScout-export 9^ob2ipmz6waci^6
+GoldScout-export 9^ob2ipmz6waci^7
 1131^1^0^7^7^1426^0.5143^0.4689^1^Winter Wolf^3299:1:1^
+2560^1^0^34^34^1417^0.3172^0.5471^1^Highland Thrasher^1696:1:1^
 2563^1^0^33^33^1417^0.6400^0.2965^1^Plains Creeper^1081:1:1^
+2592^4^0^38^39^1417^0.3413^0.5760^4^Rumbling Exile^4553:3:3,4784:3:3,7912:1:2,8150:1:1^
+2595^8^0^38^39^1417^0.2301^0.8543^8^Daggerspine Raider^3810:1:1,6362:1:1,7072:8:8,17057:3:3,17058:6:6^
+2596^3^0^39^40^1417^0.2250^0.8481^3^Daggerspine Sorceress^17058:1:1^
 2760^1^0^38^38^1417^0.2363^0.3030^1^Burning Exile^7465:1:1^
 2761^5^0^38^39^1417^0.6553^0.2876^5^Cresting Exile^4481:3:3,4791:4:10^
 2762^41^0^38^39^1417^0.5152^0.5018^41^Thundering Exile^4480:31:31,5215:1:1,7069:9:9,7084:1:1,213543:3:3,213545:1:1^
+2776^3^0^40^40^1417^0.3305^0.8144^3^Vengeful Surge^^
 4678^1^0^37^37^1443^0.5236^0.6742^1^Mana Eater^5637:1:1^
 4692^2^0^32^33^1443^0.4308^0.4002^2^Dread Swoop^12037:1:1,213544:1:1^
 4693^72^0^36^37^1443^0.4339^0.5058^72^Dread Flyer^1464:37:37,3404:32:32,5116:10:10,5636:3:3,5829:6:6,11416:6:6,11418:9:9,12037:27:27,213546:1:1,213547:1:1,248693:1:1,262889:1:1^
@@ -13,14 +18,18 @@ GoldScout-export 9^ob2ipmz6waci^6
 11577^6^0^35^37^1443^0.4198^0.4621^6^Whirlwind Stormwalker^4634:1:1,7069:5:5,213545:1:1^
 @i^1081^Crisp Spider Meat
 @i^1464^Buzzard Talon
+@i^1696^Curved Raptor Talon
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^3299^Fractured Canine
 @i^3404^Buzzard Wing
+@i^3810^Double Mail Bracers
 @i^4093^Large Basilisk Tail
 @i^4480^Thundering Charm
 @i^4481^Cresting Charm
+@i^4553^Jagged Piece of Stone
 @i^4634^Iron Lockbox
+@i^4784^Lifeless Stone
 @i^4791^Enchanted Water
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
@@ -28,13 +37,19 @@ GoldScout-export 9^ob2ipmz6waci^6
 @i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5829^Razor-sharp Beak
+@i^6362^Raw Rockscale Cod
 @i^7069^Elemental Air
+@i^7072^Naga Scale
 @i^7084^Pattern: Crimson Silk Shoulders
 @i^7465^Knight's Crest of the Bear
+@i^7912^Solid Stone
+@i^8150^Deeprock Salt
 @i^11386^Squishy Basilisk Eye
 @i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
 @i^12037^Mystery Meat
+@i^17057^Shiny Fish Scales
+@i^17058^Fish Oil
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
 @i^213543^Scroll: UPDOG
@@ -46,14 +61,18 @@ GoldScout-export 9^ob2ipmz6waci^6
 @i^262889^Sealed Expert's Writ
 @q^1081^1:7:1
 @q^1464^0:15:0
+@q^1696^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^3299^0:15:0
 @q^3404^1:7:1
+@q^3810^0:4:0
 @q^4093^0:15:0
 @q^4480^1:0:0
 @q^4481^1:0:0
+@q^4553^0:15:0
 @q^4634^2:15:0
+@q^4784^0:15:0
 @q^4791^1:0:0
 @q^5115^0:15:0
 @q^5116^1:7:1
@@ -61,13 +80,19 @@ GoldScout-export 9^ob2ipmz6waci^6
 @q^5636^0:15:0
 @q^5637^1:7:1
 @q^5829^0:15:0
+@q^6362^1:7:1
 @q^7069^1:7:1
+@q^7072^1:7:1
 @q^7084^2:9:0
 @q^7465^2:4:0
+@q^7912^1:7:1
+@q^8150^1:7:1
 @q^11386^0:15:0
 @q^11416^0:15:0
 @q^11418^0:15:0
 @q^12037^1:7:1
+@q^17057^1:15:0
+@q^17058^1:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^213543^1:0:0
@@ -81,10 +106,15 @@ GoldScout-export 9^ob2ipmz6waci^6
 @m^1426^Dun Morogh
 @m^1443^Desolace
 @a^1131^190:1
+@a^2560^206:1
 @a^2563^112:1
+@a^2592^226:4
+@a^2595^324:3,344:5
+@a^2596^324:3
 @a^2760^124:1
 @a^2761^112:1,113:3,132:1
 @a^2762^190:20,210:21
+@a^2776^326:2,327:1
 @a^4678^270:1
 @a^4692^148:1,169:1
 @a^4693^147:2,148:6,168:8,188:11,189:3,190:2,208:14,209:1,211:1,228:17,229:2,248:4,249:1
@@ -93,8 +123,12 @@ GoldScout-export 9^ob2ipmz6waci^6
 @a^4729^147:1,167:1,168:5,169:1,188:11,189:4,190:2,208:5,210:2,228:8,248:2,249:1
 @a^11577^167:1,168:3,208:1,228:1
 @t^2563^1:115
+@t^2592^4:371
+@t^2595^1:241
+@t^2596^1:75
 @t^2761^4:474
 @t^2762^30:4177
+@t^2776^2:124
 @t^4678^1:315
 @t^4692^2:154
 @t^4693^71:6619
