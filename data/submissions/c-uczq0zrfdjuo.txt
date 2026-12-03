@@ -1,4 +1,4 @@
-GoldScout-export 9^uczq0zrfdjuo^68
+GoldScout-export 9^uczq0zrfdjuo^69
 1511^2^0^41^42^1434^0.3485^0.6119^2^Enraged Silverback Gorilla^2799:2:2^
 1529^7^0^9^10^1420^0.7676^0.6114^7^Bleeding Horror^2589:4:6,2957:1:1,211780:1:1^
 1532^5^0^10^11^1420^0.7728^0.6051^5^Wandering Spirit^2589:1:1,2646:1:1,2648:1:1^
@@ -36,6 +36,8 @@ GoldScout-export 9^uczq0zrfdjuo^68
 1866^6^0^11^12^1421^0.5258^0.1332^6^Ravenclaw Slave^1179:1:1,1505:1:1,1514:1:1,2589:2:3^
 1867^2^0^13^14^1421^0.5029^0.5998^2^Dalaran Apprentice^^
 1884^1^0^54^56^1422^0.4856^0.3204^1^Scarlet Lumberjack^^
+1888^3^0^18^19^1421^0.5888^0.7587^3^Dalaran Watcher^2589:1:2,2592:2:4,3012:1:1^
+1889^1^0^20^20^1421^0.5611^0.7653^1^Dalaran Wizard^^
 1891^2^0^13^14^1421^0.4862^0.7141^2^Pyrewood Watcher^1498:1:1^
 1894^3^0^14^15^1421^0.4337^0.7315^3^Pyrewood Sentry^1505:1:1,2589:3:5^
 1895^1^0^15^15^1421^0.4365^0.7333^1^Pyrewood Elder^1509:1:1^
@@ -50,6 +52,8 @@ GoldScout-export 9^uczq0zrfdjuo^68
 1958^8^0^17^18^1421^0.7640^0.3188^8^Vile Fin Tidecaller^730:1:1,1811:1:1,3258:1:1,5523:3:3,5784:1:1^
 1971^1^0^13^13^1421^0.5174^0.1384^1^Ivar the Foul^3621:1:1^
 1972^1^0^15^15^1421^0.5844^0.4492^1^Grimson the Pale^3634:1:1^
+1973^6^0^20^21^1421^0.5812^0.7115^6^Ravenclaw Guardian^2589:1:2,2592:3:4,2764:1:1,14167:1:1,271343:1:1^
+1974^3^0^19^20^1421^0.5752^0.7040^3^Ravenclaw Drudger^2589:1:3,2592:1:2,3198:1:1,271350:1:1^
 1983^1^0^14^14^1421^0.4505^0.2181^1^Nightlash^1179:1:1,3622:1:1^
 2106^1^0^16^16^1421^0.4282^0.7336^1^Apothecary Berard^^
 2505^15^0^49^50^1425^0.8154^0.5179^15^Saltwater Snapjaw^3712:6:6,4555:10:10,4556:7:7,4603:2:2,7973:13:13^
@@ -747,6 +751,7 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @i^3192^Short Bastard Sword of Agility
 @i^3195^Barbaric Battle Axe of the Bear
 @i^3196^Edged Bastard Sword of Intellect
+@i^3198^Battering Hammer of Strength
 @i^3236^Rot Hide Ichor
 @i^3253^Grizzled Bear Heart
 @i^3254^Skittering Blood
@@ -1148,6 +1153,7 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @i^14160^Pagan Bands of the Eagle
 @i^14162^Pagan Mitts of the Whale
 @i^14166^Buccaneer's Bracers of Nature Protection
+@i^14167^Buccaneer's Cape of the Eagle
 @i^14227^Ironweb Spider Silk
 @i^14301^Bonecaster's Bindings of Stamina
 @i^14302^Bonecaster's Gloves of Spirit
@@ -1324,6 +1330,8 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @i^271216^Scepter of the Abandoned
 @i^271218^Vileblood Scimitar
 @i^271220^Ephemeral Essence
+@i^271343^Note Scrap
+@i^271350^Tortured Soul
 @i^272026^Ysera's Tear
 @i^272027^Mark of Xavius
 @i^272973^Drop of Stolen Life
@@ -1488,6 +1496,7 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @q^3192^2:2:0
 @q^3195^2:2:0
 @q^3196^2:2:0
+@q^3198^2:2:0
 @q^3236^1:12:0
 @q^3253^1:12:0
 @q^3254^1:12:0
@@ -1889,6 +1898,7 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @q^14160^2:4:0
 @q^14162^2:4:0
 @q^14166^2:4:0
+@q^14167^2:4:0
 @q^14227^1:7:1
 @q^14301^2:4:0
 @q^14302^2:4:0
@@ -2065,6 +2075,8 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @q^271216^3:2:0
 @q^271218^3:2:0
 @q^271220^1:12:0
+@q^271343^1:15:0
+@q^271350^1:12:0
 @q^272026^3:12:0
 @q^272027^3:12:0
 @q^272973^1:12:0
@@ -3316,6 +3328,8 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @a^1866^50:6
 @a^1867^230:1,249:1
 @a^1884^129:1
+@a^1888^292:1,311:2
+@a^1889^311:1
 @a^1891^289:2
 @a^1894^288:3
 @a^1895^288:1
@@ -3330,6 +3344,8 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @a^1958^115:2,135:6
 @a^1971^50:1
 @a^1972^171:1
+@a^1973^291:6
+@a^1974^271:1,291:2
 @a^1983^89:1
 @a^2106^288:1
 @a^2505^176:5,196:2,216:3,236:2,255:2,295:1
@@ -3696,6 +3712,7 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @t^1797^6:297
 @t^1866^3:339
 @t^1867^2:134
+@t^1888^3:56
 @t^1891^1:83
 @t^1894^3:111
 @t^1895^1:64
@@ -3708,6 +3725,8 @@ GoldScout-export 9^uczq0zrfdjuo^68
 @t^1956^20:647
 @t^1957^6:140
 @t^1958^8:301
+@t^1973^5:126
+@t^1974^1:1
 @t^2106^1:127
 @t^3197^1:18
 @t^3198^3:69
