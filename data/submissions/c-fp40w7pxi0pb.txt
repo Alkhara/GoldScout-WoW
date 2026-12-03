@@ -1,4 +1,4 @@
-GoldScout-export 9^fp40w7pxi0pb^34
+GoldScout-export 9^fp40w7pxi0pb^35
 40^2^0^6^6^1429^0.6468^0.6027^2^Kobold Miner^^
 114^1^0^14^14^1436^0.3829^0.5047^1^Harvest Watcher^732:1:1^
 116^30^0^8^9^1429^0.8954^0.7910^30^Defias Bandit^159:1:1,1420:1:1,1422:1:1,1423:1:1,2589:12:18,2646:1:1,3189:1:1,4658:1:1,211787:1:1^
@@ -247,6 +247,11 @@ GoldScout-export 9^fp40w7pxi0pb^34
 7361^1^0^0^0^0^0.0000^0.0000^0^^929:1:1,274043:1:1^
 7603^18^0^0^0^0^0.0000^0.0000^0^^1206:1:1,2592:1:1,4306:3:5,4542:1:1,9309:4:4,9838:1:1^
 7800^1^0^0^0^0^0.0000^0.0000^0^^4417:1:1,8748:1:1,9458:1:1,9857:1:1,252817:1:1^
+7855^14^0^44^45^1446^0.7225^0.4436^14^Southsea Pirate^4306:1:2,4338:3:4,4424:1:1,7993:1:1,9260:1:1,20519:5:5^
+7856^12^0^44^45^1446^0.7306^0.4481^12^Southsea Freebooter^4306:1:1,4338:1:2,9276:2:2,15378:1:1,20519:5:5^
+7857^8^0^44^45^1446^0.7399^0.4747^8^Southsea Dock Worker^4306:2:3,4338:1:2,14782:1:1,20519:4:4^
+7858^5^0^44^45^1446^0.7437^0.4549^5^Southsea Swashbuckler^4338:2:4,20519:2:2^
+7883^2^0^45^45^1446^0.7344^0.4723^2^Andre Firebeard^3928:1:1,4338:1:1,9246:1:1,20519:1:1^
 8996^1^0^36^36^1417^0.2616^0.5881^1^Voidwalker Minion^^
 11559^16^0^39^40^2652^0.3237^0.4765^16^Outcast Necromancer^1708:1:1,3864:1:1,4306:4:7,260347:1:1^
 11560^8^0^38^39^2652^0.3526^0.2873^8^Centaur Spectre^15849:8:8^
@@ -626,6 +631,7 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @i^7412^Infiltrator Gloves of the Boar
 @i^7457^Knight's Gauntlets of the Beast
 @i^7912^Solid Stone
+@i^7993^Plans: Dazzling Mithril Rapier
 @i^8029^Plans: Wicked Mithril Blade
 @i^8146^Wicked Claw
 @i^8186^Dire Wand
@@ -634,6 +640,9 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
+@i^9246^Firebeard's Head
+@i^9260^Volatile Rum
+@i^9276^Pirate's Footlocker
 @i^9308^Grime-Encrusted Object
 @i^9309^Robo-mechanical Guts
 @i^9326^Grime-Encrusted Ring
@@ -674,12 +683,14 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @i^14399^Resilient Boots
 @i^14754^Slayer's Gloves
 @i^14772^Ravager's Handwraps
+@i^14782^Khan's Gloves
 @i^15117^Rigid Leggings of the Eagle
 @i^15212^Fighter Broadsword of the Whale
 @i^15231^Splitting Hatchet of the Falcon
 @i^15249^Polished Zweihander of Frost Protection
 @i^15285^Archer's Longbow
 @i^15364^Trickster's Cloak of the Owl
+@i^15378^Rageclaw Belt of Strength
 @i^15550^Thick Scale Crown of the Monkey
 @i^15750^Sceptre of Light
 @i^15803^Book of the Ancients
@@ -696,6 +707,7 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @i^17058^Fish Oil
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
+@i^20519^Southsea Pirate Hat
 @i^20576^Pattern: Black Whelp Tunic
 @i^20763^Broken Weapon
 @i^21150^Iron Bound Trunk
@@ -1082,6 +1094,7 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @q^7412^2:4:0
 @q^7457^2:4:0
 @q^7912^1:7:1
+@q^7993^2:9:0
 @q^8029^2:9:0
 @q^8146^1:7:1
 @q^8186^2:2:0
@@ -1090,6 +1103,9 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @q^8746^0:4:0
 @q^8747^0:4:0
 @q^8748^0:4:0
+@q^9246^1:12:0
+@q^9260^1:0:0
+@q^9276^1:15:0
 @q^9308^1:12:0
 @q^9309^1:12:0
 @q^9326^1:12:0
@@ -1130,12 +1146,14 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @q^14399^2:4:0
 @q^14754^2:4:0
 @q^14772^2:4:0
+@q^14782^2:4:0
 @q^15117^2:4:0
 @q^15212^2:2:0
 @q^15231^2:2:0
 @q^15249^2:2:0
 @q^15285^2:2:0
 @q^15364^2:4:0
+@q^15378^2:4:0
 @q^15550^2:4:0
 @q^15750^1:12:0
 @q^15803^1:12:0
@@ -1152,6 +1170,7 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @q^17058^1:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
+@q^20519^1:12:0
 @q^20576^1:9:0
 @q^20763^0:15:0
 @q^21150^1:15:0
@@ -1243,6 +1262,7 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^1450^Moonglade
 @m^1455^Ironforge
 @m^2521^Zephras Isle
@@ -2961,6 +2981,11 @@ GoldScout-export 9^fp40w7pxi0pb^34
 @a^6208^208:2
 @a^6221^208:3
 @a^6523^69:1
+@a^7855^174:10,194:3,195:1
+@a^7856^174:5,194:5,195:2
+@a^7857^194:8
+@a^7858^174:1,194:2,195:2
+@a^7883^194:2
 @a^8996^225:1
 @a^11559^66:2,86:1,104:1,105:1,106:2,126:1,247:1,266:1,286:4,287:2
 @a^11560^106:1,107:7
