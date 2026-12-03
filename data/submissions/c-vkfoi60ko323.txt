@@ -1,4 +1,4 @@
-GoldScout-export 9^vkfoi60ko323^23
+GoldScout-export 9^vkfoi60ko323^24
 588^1^0^34^34^1434^0.2297^0.1235^1^Bloodscalp Scout^^
 595^1^0^35^35^1434^0.2292^0.1228^1^Bloodscalp Hunter^2749:1:1^
 597^3^0^36^37^1434^0.2324^0.1020^3^Bloodscalp Berserker^2730:1:1,2734:1:1,4306:1:3^
@@ -22,9 +22,13 @@ GoldScout-export 9^vkfoi60ko323^23
 1512^4^0^1^2^1420^0.2942^0.6783^4^Duskbat^1366:1:1,3365:1:1,4865:1:1,7073:1:1,7074:2:2^
 1529^8^0^9^10^1420^0.7610^0.6139^8^Bleeding Horror^159:1:1,2589:5:9,2968:1:1,4604:1:1^
 1532^8^0^10^11^1420^0.7535^0.6098^8^Wandering Spirit^1412:1:1,2589:5:6,2635:1:1,4604:1:1,211780:1:1^
+1537^6^0^8^9^1420^0.7805^0.5541^6^Scarlet Zealot^2070:1:1,2589:1:1,2642:1:1,2648:1:1,3013:1:1,211786:1:1^
+1538^4^0^9^10^1420^0.7864^0.5523^4^Scarlet Friar^2589:3:6,211785:1:1^
 1547^1^0^5^6^1420^0.6635^0.6453^1^Decrepit Darkhound^2672:1:1^
 1548^1^0^7^8^1420^0.5108^0.7114^1^Cursed Darkhound^2672:1:1,211780:1:1^
+1549^1^0^10^10^1420^0.8720^0.4947^1^Ravenous Darkhound^2672:1:1^
 1554^1^0^8^9^1420^0.7448^0.5845^1^Vampiric Duskbat^7073:1:1^
+1555^11^0^9^10^1420^0.8728^0.5037^11^Vicious Night Web Spider^1476:6:6,2872:4:4,3200:1:1,3328:1:1,5465:3:3,6514:1:1^
 2246^2^0^38^39^1416^0.3890^0.1531^2^Syndicate Assassin^4306:1:1,6986:1:1^
 2247^1^0^39^39^1416^0.3889^0.1532^1^Syndicate Enforcer^4306:1:2^
 2423^1^0^41^41^1416^0.3950^0.1510^1^Lord Aliden Perenolde^4306:1:2^
@@ -86,6 +90,7 @@ GoldScout-export 9^vkfoi60ko323^23
 @i^1366^Ragged Leather Pants
 @i^1412^Crude Bastard Sword
 @i^1464^Buzzard Talon
+@i^1476^Snapped Spider Limb
 @i^1512^Crude Battle Axe
 @i^1515^Rough Wooden Staff
 @i^1520^Troll Sweat
@@ -96,8 +101,11 @@ GoldScout-export 9^vkfoi60ko323^23
 @i^1688^Long Soft Tail
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
+@i^2070^Darnassian Bleu
 @i^2589^Linen Cloth
 @i^2635^Loose Chain Belt
+@i^2642^Loose Chain Boots
+@i^2648^Loose Chain Vest
 @i^2672^Stringy Wolf Meat
 @i^2730^Green Hills of Stranglethorn - Page 6
 @i^2734^Green Hills of Stranglethorn - Page 10
@@ -108,7 +116,11 @@ GoldScout-export 9^vkfoi60ko323^23
 @i^2749^Green Hills of Stranglethorn - Page 25
 @i^2751^Green Hills of Stranglethorn - Page 27
 @i^2772^Iron Ore
+@i^2872^Vicious Night Web Spider Venom
 @i^2968^Warrior's Gloves
+@i^3013^Scroll of Protection
+@i^3200^Burnt Leather Bracers
+@i^3328^Spider Web Robe
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3402^Soft Patch of Fur
@@ -162,6 +174,7 @@ GoldScout-export 9^vkfoi60ko323^23
 @i^5128^Shed Lizard Skin
 @i^5213^Scorching Wand
 @i^5429^A Pretty Rock
+@i^5465^Small Spider Leg
 @i^5524^Thick-shelled Clam
 @i^5569^Seaweed
 @i^5636^Delicate Feather
@@ -170,6 +183,7 @@ GoldScout-export 9^vkfoi60ko323^23
 @i^6433^Imperial Leather Helm
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
+@i^6514^Disciple's Cloak
 @i^6826^Brilliant Scale
 @i^6986^Crimson Lotus
 @i^7069^Elemental Air
@@ -200,6 +214,7 @@ GoldScout-export 9^vkfoi60ko323^23
 @i^20763^Broken Weapon
 @i^211780^Scroll: KWYJIBO
 @i^211785^Scroll: CWAL
+@i^211786^Scroll: CHAP BALK WELLES
 @i^213127^Partial Mystical Notes
 @i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
@@ -232,6 +247,7 @@ GoldScout-export 9^vkfoi60ko323^23
 @q^1366^0:4:0
 @q^1412^0:2:0
 @q^1464^0:15:0
+@q^1476^0:15:0
 @q^1512^0:2:0
 @q^1515^0:2:0
 @q^1520^0:15:0
@@ -242,8 +258,11 @@ GoldScout-export 9^vkfoi60ko323^23
 @q^1688^0:15:0
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^2070^1:0:0
 @q^2589^1:7:1
 @q^2635^0:4:0
+@q^2642^0:4:0
+@q^2648^0:4:0
 @q^2672^1:7:1
 @q^2730^1:12:0
 @q^2734^1:12:0
@@ -254,7 +273,11 @@ GoldScout-export 9^vkfoi60ko323^23
 @q^2749^1:12:0
 @q^2751^1:12:0
 @q^2772^1:7:1
+@q^2872^1:12:0
 @q^2968^1:4:0
+@q^3013^1:0:0
+@q^3200^1:4:0
+@q^3328^1:4:0
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3402^0:15:0
@@ -308,6 +331,7 @@ GoldScout-export 9^vkfoi60ko323^23
 @q^5128^0:15:0
 @q^5213^2:2:0
 @q^5429^0:15:0
+@q^5465^1:7:1
 @q^5524^1:7:0
 @q^5569^0:15:0
 @q^5636^0:15:0
@@ -316,6 +340,7 @@ GoldScout-export 9^vkfoi60ko323^23
 @q^6433^2:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
+@q^6514^1:4:0
 @q^6826^0:15:0
 @q^6986^0:15:0
 @q^7069^1:7:1
@@ -346,6 +371,7 @@ GoldScout-export 9^vkfoi60ko323^23
 @q^20763^0:15:0
 @q^211780^1:0:0
 @q^211785^1:0:0
+@q^211786^1:0:0
 @q^213127^1:15:0
 @q^213546^1:0:0
 @q^213547^1:0:0
@@ -1333,9 +1359,13 @@ GoldScout-export 9^vkfoi60ko323^23
 @a^1512^265:4
 @a^1529^235:1,254:1,255:6
 @a^1532^234:1,254:1,255:6
+@a^1537^215:2,235:4
+@a^1538^235:4
 @a^1547^253:1
 @a^1548^290:1
+@a^1549^197:1
 @a^1554^234:1
+@a^1555^196:1,197:4,216:1,217:5
 @a^2246^67:2
 @a^2247^67:1
 @a^2423^67:1
@@ -1413,7 +1443,11 @@ GoldScout-export 9^vkfoi60ko323^23
 @t^1512^3:51
 @t^1529^8:204
 @t^1532^7:159
+@t^1537^4:140
+@t^1538^3:54
 @t^1547^1:19
+@t^1549^1:12
+@t^1555^11:572
 @t^2246^1:1
 @t^2247^1:48
 @t^2423^1:21

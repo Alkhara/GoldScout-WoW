@@ -1,4 +1,4 @@
-GoldScout-export 9^wnv4t5tdicnh^30
+GoldScout-export 9^wnv4t5tdicnh^31
 587^7^0^33^34^1434^0.3150^0.1780^7^Guerrier Bloodscalp^1519:1:1,1520:1:1,3771:1:1,4306:3:5^
 588^11^0^34^35^1434^0.2439^0.1219^11^Eclaireur Bloodscalp^1519:3:3,3771:1:1,4306:3:4,8748:1:1^
 595^8^0^34^35^1434^0.2399^0.1210^8^Chasseur Bloodscalp^1519:2:2,1708:1:1,2749:1:1,4306:2:4,277957:1:1^
@@ -174,6 +174,12 @@ GoldScout-export 9^wnv4t5tdicnh^30
 12369^1^0^38^38^1443^0.2798^0.0613^1^Seigneur Kragaru^3827:1:1,15803:1:1,17058:1:1^
 12922^2^0^38^38^1435^0.6395^0.2312^2^Diablotin serviteur^^
 13019^1^0^33^33^1443^0.5521^0.3011^1^Prophète de la Lame ardente^4306:1:1,15750:1:1^
+250873^8^0^1^1^2521^0.4440^0.2700^8^Jeune vuldrène^1366:2:2,1368:1:1,2672:2:2,4865:3:3,7073:4:4,7074:3:3^
+251143^11^0^2^3^2521^0.4701^0.2042^11^Vents tourbillonnants^1372:1:1,1380:1:1,2210:1:1,251930:4:4,251931:7:7^
+251160^9^0^2^3^2521^0.4755^0.2021^9^Convertie al'aketh^2589:3:3,4540:1:1^
+251169^8^0^1^1^2521^0.4498^0.2809^8^Mouche-cirrus agaçante^1370:1:1,3363:1:1,251927:5:5,251928:3:3^
+251402^2^0^2^2^2521^0.4772^0.2687^2^Soldat mouche-cirrus^251927:1:1,251928:1:1^
+251404^1^0^3^3^2521^0.4789^0.2700^1^Reine mouche-cirrus^251928:1:1^
 254560^4^0^39^40^2548^0.4755^0.4944^4^Ténébromancienne du Crépuscule^5429:1:1,267073:1:2^
 256798^8^0^37^38^2548^0.5057^0.4584^8^Néophyte du Crépuscule^4306:3:6,267073:5:11^
 256952^5^0^39^40^2548^0.5269^0.4482^5^Ecumeuse du Crépuscule^266148:5:5,267073:5:7^
@@ -198,7 +204,9 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @i^1288^Grande glande à venin
 @i^1364^Gilet rapiécé en cuir
 @i^1366^Pantalon rapiécé en cuir
+@i^1368^Gants rapiécés en cuir
 @i^1370^Brassards rapiécés en cuir
+@i^1372^Cape déchirée
 @i^1374^Chaussures râpées
 @i^1377^Gants râpés
 @i^1378^Pantalon râpé
@@ -249,6 +257,7 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @i^2653^Gants en anneaux fins
 @i^2654^Pantalon en anneaux fins
 @i^2671^Peau de wendigo
+@i^2672^Viande de loup maigre
 @i^2676^Chatoyante
 @i^2728^Les vertes collines de Strangleronce - Page 4
 @i^2730^Les vertes collines de Strangleronce - Page 6
@@ -320,6 +329,7 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @i^4496^Petite sacoche marron
 @i^4503^Défense de Witherbark
 @i^4522^Bourse-médecine Witherbark
+@i^4540^Morceau de pain rassis
 @i^4552^Fragment de pierre lisse
 @i^4553^Morceau de pierre délabré
 @i^4555^Epaisse queue écailleuse
@@ -431,6 +441,10 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @i^248708^Caisse détournée : étoffes d'expert
 @i^248709^Caisse détournée : lingots d'expert
 @i^249879^Recette : thé de sérénité
+@i^251927^Dard de mouche-cirrus ébréché
+@i^251928^Aile d'insecte déchirée
+@i^251930^Essence mineure des Quatre vents
+@i^251931^Pierre de vent déchargée
 @i^255723^Manuel : potion de soins supérieure
 @i^255728^Manuel : anti-venin efficace
 @i^258530^Appât porte-bonheur
@@ -457,7 +471,9 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @q^1288^1:7:1
 @q^1364^0:4:0
 @q^1366^0:4:0
+@q^1368^0:4:0
 @q^1370^0:4:0
+@q^1372^0:4:0
 @q^1374^0:4:0
 @q^1377^0:4:0
 @q^1378^0:4:0
@@ -508,6 +524,7 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @q^2653^0:4:0
 @q^2654^0:4:0
 @q^2671^1:12:0
+@q^2672^1:7:1
 @q^2676^1:12:0
 @q^2728^1:12:0
 @q^2730^1:12:0
@@ -579,6 +596,7 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @q^4496^1:1:0
 @q^4503^1:12:0
 @q^4522^1:12:0
+@q^4540^1:0:0
 @q^4552^0:15:0
 @q^4553^0:15:0
 @q^4555^0:15:0
@@ -690,6 +708,10 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^249879^1:9:0
+@q^251927^0:15:0
+@q^251928^0:15:0
+@q^251930^0:15:0
+@q^251931^0:15:0
 @q^255723^2:9:0
 @q^255728^2:9:0
 @q^258530^1:12:0
@@ -713,6 +735,7 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @m^1443^Désolace
 @m^1445^Marécage d'Âprefange
 @m^1453^Hurlevent
+@m^2521^Île de Zéphras
 @m^2548^Rives Claires
 @m^2652^Shen'dralas
 @c^118^
@@ -1806,6 +1829,12 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @a^12369^25:1
 @a^12922^92:2
 @a^13019^131:1
+@a^250873^108:8
+@a^251143^69:3,88:1,89:7
+@a^251160^69:5,89:4
+@a^251169^108:4,109:4
+@a^251402^109:2
+@a^251404^109:1
 @a^254560^169:1,209:3
 @a^256798^170:4,188:1,190:2,209:1
 @a^256952^170:4,190:1
@@ -1895,6 +1924,12 @@ GoldScout-export 9^wnv4t5tdicnh^30
 @t^12369^1:31
 @t^12922^2:8
 @t^13019^1:26
+@t^250873^7:82
+@t^251143^11:466
+@t^251160^9:162
+@t^251169^8:124
+@t^251402^2:99
+@t^251404^1:33
 @t^254560^4:608
 @t^256798^7:586
 @t^256952^5:259
