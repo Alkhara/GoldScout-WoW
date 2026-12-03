@@ -1,4 +1,4 @@
-GoldScout-export 9^qhi9boztub7l^45
+GoldScout-export 9^qhi9boztub7l^46
 3^3^0^24^25^1431^0.2372^0.3706^3^Flesh Eater^884:2:2,887:1:1,4606:1:1,5529:2:2,6530:1:1^
 30^13^0^5^6^1429^0.3638^0.5574^13^Forest Spider^5465:1:1^
 94^2^0^5^6^1429^0.3751^0.5742^2^Defias Cutpurse^1412:1:1,2589:1:2^
@@ -92,8 +92,11 @@ GoldScout-export 9^qhi9boztub7l^45
 2241^9^0^33^34^1416^0.4796^0.8237^9^Syndicate Thief^1708:1:1,2592:1:3,4306:1:2,5113:1:1^
 2248^5^0^30^31^1424^0.4341^0.3125^5^Cave Yeti^3795:1:1^
 2249^9^0^31^32^1424^0.4327^0.3069^9^Ferocious Yeti^5637:1:1^
-2251^1^0^33^33^1416^0.3750^0.6715^1^Giant Yeti^^
-2287^1^0^39^40^1416^0.3997^0.5841^1^Crushridge Warmonger^2843:1:1^
+2251^1^0^33^34^1416^0.3750^0.6715^1^Giant Yeti^^
+2252^16^0^34^35^1416^0.4933^0.5802^16^Crushridge Ogre^2843:3:3,3658:3:3,3783:1:1,4306:5:8,8747:1:1^
+2253^7^0^35^36^1416^0.4942^0.5642^7^Crushridge Brute^2290:1:1,2843:4:4,3658:1:1,4306:3:6^
+2256^6^0^38^39^1416^0.3948^0.5632^6^Crushridge Enforcer^2843:1:1,3658:1:1,213545:1:1^
+2287^2^0^39^40^1416^0.3967^0.5724^2^Crushridge Warmonger^2843:1:1,3786:1:1,4306:1:4^
 2348^1^0^26^27^1424^0.5653^0.5365^1^Elder Moss Creeper^2251:1:1^
 2368^3^0^28^29^1424^0.6124^0.7585^3^Daggerspine Shorestalker^17057:1:1^
 2369^10^0^30^31^1424^0.5824^0.7287^10^Daggerspine Shorehunter^5524:8:8,6308:1:1,9837:1:1,17057:4:4,17058:1:1^
@@ -416,6 +419,7 @@ GoldScout-export 9^qhi9boztub7l^45
 @i^3514^Mor'Ladim's Skull
 @i^3625^Nek'rosh's Head
 @i^3629^Mistmantle Family Ring
+@i^3658^Recovered Tome
 @i^3667^Tender Crocolisk Meat
 @i^3670^Large Slimy Bone
 @i^3671^Lifeless Skull
@@ -430,6 +434,7 @@ GoldScout-export 9^qhi9boztub7l^45
 @i^3780^Long-barreled Musket
 @i^3782^Large War Club
 @i^3783^Light Scimitar
+@i^3786^Shiny Dirk
 @i^3793^Interlaced Boots
 @i^3795^Interlaced Cloak
 @i^3796^Interlaced Gloves
@@ -553,6 +558,7 @@ GoldScout-export 9^qhi9boztub7l^45
 @i^8177^Practice Sword
 @i^8181^Hunting Rifle
 @i^8365^Raw Mithril Head Trout
+@i^8747^Hardened Leather Helm
 @i^9277^Techbot's Memory Core
 @i^9279^White Punch Card
 @i^9308^Grime-Encrusted Object
@@ -808,6 +814,7 @@ GoldScout-export 9^qhi9boztub7l^45
 @q^3514^1:12:0
 @q^3625^1:12:0
 @q^3629^1:12:0
+@q^3658^1:12:0
 @q^3667^1:7:1
 @q^3670^0:15:0
 @q^3671^0:15:0
@@ -822,6 +829,7 @@ GoldScout-export 9^qhi9boztub7l^45
 @q^3780^0:2:0
 @q^3782^0:2:0
 @q^3783^0:2:0
+@q^3786^0:2:0
 @q^3793^0:4:0
 @q^3795^0:4:0
 @q^3796^0:4:0
@@ -945,6 +953,7 @@ GoldScout-export 9^qhi9boztub7l^45
 @q^8177^1:2:0
 @q^8181^1:2:0
 @q^8365^1:7:1
+@q^8747^0:4:0
 @q^9277^1:12:0
 @q^9279^1:12:0
 @q^9308^1:12:0
@@ -1954,7 +1963,10 @@ GoldScout-export 9^qhi9boztub7l^45
 @a^2248^108:1,128:3,129:1
 @a^2249^108:2,128:7
 @a^2251^267:1
-@a^2287^227:1
+@a^2252^209:1,210:5,229:1,230:2,249:7
+@a^2253^209:1,210:2,229:3,249:1
+@a^2256^227:5,228:1
+@a^2287^227:2
 @a^2348^211:1
 @a^2368^312:3
 @a^2369^271:1,291:7,292:1,311:1
@@ -2130,6 +2142,8 @@ GoldScout-export 9^qhi9boztub7l^45
 @t^1151^3:225
 @t^1557^1:43
 @t^1561^1:31
+@t^2252^15:605
+@t^2253^7:328
 @t^2287^1:119
 @t^2554^15:758
 @t^2555^10:654
