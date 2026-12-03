@@ -1,4 +1,4 @@
-GoldScout-export 9^s9r7ooqna9x5^50
+GoldScout-export 9^s9r7ooqna9x5^51
 92^5^0^39^40^1418^0.4163^0.7987^5^Felselementar^3864:1:1,4552:1:1,4553:2:2,4627:4:4,4784:2:2,7912:1:2^
 587^4^0^33^34^1434^0.3047^0.1952^4^Krieger der Bloodscalp^1520:1:1,2730:1:1,3779:1:1,3915:1:1,4306:2:3^
 588^8^0^34^35^1434^0.2494^0.1301^8^Späher der Bloodscalp^1519:2:2,1710:1:1,2725:1:1,3771:1:1,3901:2:2,3915:5:5,4306:6:9^
@@ -116,6 +116,7 @@ GoldScout-export 9^s9r7ooqna9x5^50
 2944^1^0^41^41^1418^0.1562^0.6539^1^Boss Tho'grun^4640:1:1^
 2959^2^0^8^8^1456^0.2558^0.4337^2^Präriepirscher^2672:1:1,3300:1:1^
 2960^2^0^9^10^1412^0.3931^0.2542^2^Präriewolfalpha^2672:1:1,3299:1:1,15475:1:1^
+3098^8^0^1^2^1411^0.4317^0.6496^8^Scheckiger Eber^117:2:2,1366:1:1,1380:1:1,2211:1:1,4865:4:4,7098:4:4^
 3560^6^0^35^41^1434^0.2365^0.1054^4^Heilungszauberschutz^^
 4116^1^0^30^30^1441^0.5887^0.5444^1^Feldmesser der Bruchschnauzen^^
 4120^2^0^28^29^1441^0.6440^0.6136^2^Donnernder Felsklopper^2838:1:1,4784:1:1,5741:1:1^
@@ -225,12 +226,15 @@ GoldScout-export 9^s9r7ooqna9x5^50
 264083^5^0^28^29^1412^0.3390^0.1025^5^Soldat der Düsteranhöhe^1081:1:1,3167:2:2,3174:3:3,5465:3:3^
 264096^3^0^28^29^1412^0.3339^0.0910^3^Angenagter Leichnam^6530:1:1,273001:2:2^
 270094^1^0^30^30^1441^0.5553^0.5513^1^Sturmherz^279186:1:1^
+@i^117^Zähes Stockfleisch
 @i^729^Sehniges Geierfleisch
 @i^770^Spitzer Krokiliskenzahn
 @i^878^Faustgroße Spinndrüse
 @i^1074^Harte Spinnenbeinspitze
 @i^1081^Knuspriges Spinnenfleisch
 @i^1288^Großer Giftbeutel
+@i^1366^Struppige Lederhose
+@i^1380^Ausgefranste Robe
 @i^1464^Bussardkralle
 @i^1465^Tigerbann
 @i^1477^Rolle der Beweglichkeit II
@@ -251,6 +255,7 @@ GoldScout-export 9^s9r7ooqna9x5^50
 @i^1708^Süßer Nektar
 @i^1710^Großer Heiltrank
 @i^1725^Große Reisetasche
+@i^2211^Gebogener großer Schild
 @i^2251^Klebriges Spinnenbein
 @i^2289^Rolle der Stärke II
 @i^2290^Rolle der Intelligenz II
@@ -426,6 +431,7 @@ GoldScout-export 9^s9r7ooqna9x5^50
 @i^7072^Nagaschuppe
 @i^7073^Zerbrochener Fangzahn
 @i^7074^Gesplitterte Klaue
+@i^7098^Abgesplitterter Hauer
 @i^7331^Phalanxschild der Willenskraft
 @i^7439^Schildwachen-Brustplatte der Bestie
 @i^7444^Schildwachenstiefel des Frostschutzes
@@ -516,12 +522,15 @@ GoldScout-export 9^s9r7ooqna9x5^50
 @i^277957^Primitiver Schlüssel
 @i^278515^Mus'hales gestohlene Vorräte
 @i^279186^Das noch schlagende Herz von Sturmherz
+@q^117^1:0:0
 @q^729^1:7:1
 @q^770^0:15:0
 @q^878^0:7:0
 @q^1074^0:15:0
 @q^1081^1:7:1
 @q^1288^1:7:1
+@q^1366^0:4:0
+@q^1380^0:4:0
 @q^1464^0:15:0
 @q^1465^2:2:0
 @q^1477^1:0:0
@@ -542,6 +551,7 @@ GoldScout-export 9^s9r7ooqna9x5^50
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^1725^1:1:0
+@q^2211^0:4:0
 @q^2251^1:7:1
 @q^2289^1:0:0
 @q^2290^1:0:0
@@ -717,6 +727,7 @@ GoldScout-export 9^s9r7ooqna9x5^50
 @q^7072^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7098^0:15:0
 @q^7331^2:4:0
 @q^7439^2:4:0
 @q^7444^2:4:0
@@ -807,6 +818,7 @@ GoldScout-export 9^s9r7ooqna9x5^50
 @q^277957^1:12:0
 @q^278515^1:12:0
 @q^279186^1:12:0
+@m^1411^Durotar
 @m^1412^Mulgore
 @m^1413^Das Brachland
 @m^1416^Alteracgebirge
@@ -1739,6 +1751,7 @@ GoldScout-export 9^s9r7ooqna9x5^50
 @a^2944^263:1
 @a^2959^165:1,184:1
 @a^2960^87:1,107:1
+@a^3098^248:4,268:4
 @a^3560^24:1,44:3
 @a^4116^211:1
 @a^4120^252:1,253:1
@@ -1894,6 +1907,7 @@ GoldScout-export 9^s9r7ooqna9x5^50
 @t^2831^10:1335
 @t^2893^22:834
 @t^2894^9:427
+@t^3098^7:160
 @t^4644^1:25
 @t^4655^2:86
 @t^4656^1:458

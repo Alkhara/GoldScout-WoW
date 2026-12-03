@@ -1,4 +1,4 @@
-GoldScout-export 9^vkfoi60ko323^24
+GoldScout-export 9^vkfoi60ko323^25
 588^1^0^34^34^1434^0.2297^0.1235^1^Bloodscalp Scout^^
 595^1^0^35^35^1434^0.2292^0.1228^1^Bloodscalp Hunter^2749:1:1^
 597^3^0^36^37^1434^0.2324^0.1020^3^Bloodscalp Berserker^2730:1:1,2734:1:1,4306:1:3^
@@ -26,7 +26,7 @@ GoldScout-export 9^vkfoi60ko323^24
 1538^4^0^9^10^1420^0.7864^0.5523^4^Scarlet Friar^2589:3:6,211785:1:1^
 1547^1^0^5^6^1420^0.6635^0.6453^1^Decrepit Darkhound^2672:1:1^
 1548^1^0^7^8^1420^0.5108^0.7114^1^Cursed Darkhound^2672:1:1,211780:1:1^
-1549^1^0^10^10^1420^0.8720^0.4947^1^Ravenous Darkhound^2672:1:1^
+1549^4^0^9^10^1420^0.8720^0.4683^4^Ravenous Darkhound^774:1:1,2672:2:2,2960:1:1,3300:1:1^
 1554^1^0^8^9^1420^0.7448^0.5845^1^Vampiric Duskbat^7073:1:1^
 1555^11^0^9^10^1420^0.8728^0.5037^11^Vicious Night Web Spider^1476:6:6,2872:4:4,3200:1:1,3328:1:1,5465:3:3,6514:1:1^
 2246^2^0^38^39^1416^0.3890^0.1531^2^Syndicate Assassin^4306:1:1,6986:1:1^
@@ -84,9 +84,11 @@ GoldScout-export 9^vkfoi60ko323^24
 267006^8^0^11^12^1420^0.6733^0.6436^8^Dark Neophyte^1512:1:1,2589:4:4^
 270667^6^0^38^39^2548^0.4675^0.6511^6^Farholde Priest^4338:1:1^
 275437^9^0^10^12^1420^0.6693^0.6469^9^Dark Enforcer^118:1:1,1515:1:1,2589:1:3,5069:1:1,211785:1:1,275851:5:5^
+276020^1^0^13^13^1420^0.8337^0.4301^1^Riptear^286326:1:1^
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^770^Pointy Crocolisk Tooth
+@i^774^Malachite
 @i^1366^Ragged Leather Pants
 @i^1412^Crude Bastard Sword
 @i^1464^Buzzard Talon
@@ -117,9 +119,11 @@ GoldScout-export 9^vkfoi60ko323^24
 @i^2751^Green Hills of Stranglethorn - Page 27
 @i^2772^Iron Ore
 @i^2872^Vicious Night Web Spider Venom
+@i^2960^Journeyman's Gloves
 @i^2968^Warrior's Gloves
 @i^3013^Scroll of Protection
 @i^3200^Burnt Leather Bracers
+@i^3300^Rabbit's Foot
 @i^3328^Spider Web Robe
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
@@ -241,9 +245,11 @@ GoldScout-export 9^vkfoi60ko323^24
 @i^271828^Ghostmaw's Fang
 @i^275851^Necrotic Crystal Fragment
 @i^281052^Ombassa's Hide
+@i^286326^Riptear's Heart
 @q^118^1:0:0
 @q^159^1:0:0
 @q^770^0:15:0
+@q^774^2:7:1
 @q^1366^0:4:0
 @q^1412^0:2:0
 @q^1464^0:15:0
@@ -274,9 +280,11 @@ GoldScout-export 9^vkfoi60ko323^24
 @q^2751^1:12:0
 @q^2772^1:7:1
 @q^2872^1:12:0
+@q^2960^1:4:0
 @q^2968^1:4:0
 @q^3013^1:0:0
 @q^3200^1:4:0
+@q^3300^0:15:0
 @q^3328^1:4:0
 @q^3363^0:4:0
 @q^3365^0:4:0
@@ -398,6 +406,7 @@ GoldScout-export 9^vkfoi60ko323^24
 @q^271828^1:12:0
 @q^275851^1:12:0
 @q^281052^1:12:0
+@q^286326^1:12:0
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
 @m^1420^Tirisfal Glades
@@ -1363,7 +1372,7 @@ GoldScout-export 9^vkfoi60ko323^24
 @a^1538^235:4
 @a^1547^253:1
 @a^1548^290:1
-@a^1549^197:1
+@a^1549^196:1,197:3
 @a^1554^234:1
 @a^1555^196:1,197:4,216:1,217:5
 @a^2246^67:2
@@ -1421,6 +1430,7 @@ GoldScout-export 9^vkfoi60ko323^24
 @a^267006^253:5,273:2,274:1
 @a^270667^248:2,249:1,269:3
 @a^275437^253:6,273:3
+@a^276020^176:1
 @t^588^1:178
 @t^595^1:2
 @t^597^2:94
@@ -1446,7 +1456,7 @@ GoldScout-export 9^vkfoi60ko323^24
 @t^1537^4:140
 @t^1538^3:54
 @t^1547^1:19
-@t^1549^1:12
+@t^1549^2:61
 @t^1555^11:572
 @t^2246^1:1
 @t^2247^1:48
