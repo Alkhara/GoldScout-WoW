@@ -1,4 +1,4 @@
-GoldScout-export 9^1p345r0sgw5v^47
+GoldScout-export 9^1p345r0sgw5v^48
 92^10^0^39^40^1418^0.1540^0.3451^10^Rock Elemental^4553:5:5,4627:3:3,4784:4:4,7067:1:1,7912:2:2,8150:2:2^
 587^6^0^33^34^1434^0.3270^0.1613^6^Bloodscalp Warrior^1519:3:3,3901:2:2,3915:2:2,4306:3:4^
 588^13^0^34^35^1434^0.2564^0.1191^13^Bloodscalp Scout^1519:1:1,2592:1:2,2732:1:1,3771:1:1,3797:1:1,3915:3:3,4306:3:4^
@@ -411,7 +411,9 @@ GoldScout-export 9^1p345r0sgw5v^47
 247013^2^0^53^53^1447^0.7065^0.3045^2^Ranger Lydrea^246722:1:1^
 247033^2^0^53^53^1447^0.7065^0.3045^2^Bloodshrike^^
 247470^3^0^50^51^1447^0.4862^0.4799^3^Makrinni Burrower^8959:1:2,246684:1:1^
-248041^1^0^56^57^2482^0.7772^0.7635^1^Hyjal Stag^5119:1:1,5471:1:1^
+248041^4^0^56^57^2482^0.7609^0.7619^4^Hyjal Stag^5119:2:2,5471:3:3,5566:1:1,251641:2:2^
+248395^3^0^55^56^2482^0.6970^0.7024^3^Tainted Shrubbery^10286:1:1,13446:1:1,13466:1:1,247892:1:1^
+249051^1^0^57^57^2482^0.6558^0.7458^1^Celastrus the Bitter^282028:1:1^
 250483^1^0^0^0^0^0.0000^0.0000^0^^271202:1:1^
 250484^5^0^0^0^0^0.0000^0.0000^0^^1512:1:1,1732:1:1,3167:3:3,3931:1:1^
 250622^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -893,6 +895,7 @@ GoldScout-export 9^1p345r0sgw5v^47
 @i^12840^Minion's Scourgestone
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
+@i^13466^Plaguebloom
 @i^13542^Demon Box
 @i^13758^Raw Redgill
 @i^13759^Raw Nightfin Snapper
@@ -969,6 +972,7 @@ GoldScout-export 9^1p345r0sgw5v^47
 @i^246721^Seal of the Warrior
 @i^246722^Seal of the Ranger
 @i^246725^Seal of the Warden
+@i^247892^Verdant Leaves
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
@@ -987,6 +991,7 @@ GoldScout-export 9^1p345r0sgw5v^47
 @i^251461^Plans: Mithril Claws
 @i^251462^Plans: Mithril Claymore
 @i^251464^Plans: Charged Mithril Battleaxe
+@i^251641^Hyjal Venison Cut
 @i^252843^Pattern: Prowler's Leather Shoes
 @i^252929^Pattern: Supple Scorpid Belt
 @i^254018^Pattern: Earthen Silk Gloves
@@ -1039,6 +1044,7 @@ GoldScout-export 9^1p345r0sgw5v^47
 @i^280459^Crystal Infused Scale
 @i^281016^Scroll: FORGOT HOOF THUD
 @i^281017^Scroll: KEEP CLEF FOCI
+@i^282028^Broken Frond of Celastrus
 @i^286430^Toofbreaker
 @q^769^1:7:1
 @q^770^0:15:0
@@ -1426,6 +1432,7 @@ GoldScout-export 9^1p345r0sgw5v^47
 @q^12840^1:12:0
 @q^13443^1:0:0
 @q^13446^1:0:0
+@q^13466^1:7:1
 @q^13542^1:12:0
 @q^13758^1:7:1
 @q^13759^1:7:1
@@ -1502,6 +1509,7 @@ GoldScout-export 9^1p345r0sgw5v^47
 @q^246721^1:12:0
 @q^246722^1:12:0
 @q^246725^1:12:0
+@q^247892^1:12:0
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248692^1:0:1
@@ -1520,6 +1528,7 @@ GoldScout-export 9^1p345r0sgw5v^47
 @q^251461^2:9:0
 @q^251462^2:9:0
 @q^251464^2:9:0
+@q^251641^1:12:0
 @q^252843^3:9:0
 @q^252929^2:9:0
 @q^254018^2:9:0
@@ -1572,6 +1581,7 @@ GoldScout-export 9^1p345r0sgw5v^47
 @q^280459^1:12:0
 @q^281016^1:0:0
 @q^281017^1:0:0
+@q^282028^1:12:0
 @q^286430^3:2:0
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
@@ -2160,7 +2170,9 @@ GoldScout-export 9^1p345r0sgw5v^47
 @a^247013^114:1,134:1
 @a^247033^114:1,134:1
 @a^247470^169:1,189:1,209:1
-@a^248041^315:1
+@a^248041^314:1,315:3
+@a^248395^273:2,294:1
+@a^249051^293:1
 @a^254560^189:2,209:4
 @a^255769^225:3,226:3,245:1,246:3,266:5
 @a^255770^225:4,226:5,245:1,246:5,265:2,266:4
@@ -2409,7 +2421,8 @@ GoldScout-export 9^1p345r0sgw5v^47
 @t^247013^2:131
 @t^247033^2:1
 @t^247470^3:141
-@t^248041^1:358
+@t^248041^3:440
+@t^248395^3:228
 @t^261914^1:196
 @t^269254^1:161
 @t^270772^1:16
