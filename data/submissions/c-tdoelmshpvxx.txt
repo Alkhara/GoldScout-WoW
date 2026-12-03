@@ -1,4 +1,4 @@
-GoldScout-export 9^tdoelmshpvxx^13
+GoldScout-export 9^tdoelmshpvxx^14
 92^2^0^39^40^1418^0.1671^0.3861^2^Rock Elemental^4552:1:1,4784:2:2,7848:1:1^
 587^8^0^33^34^1434^0.2946^0.2043^8^Bloodscalp Warrior^2734:1:1,2740:1:1,2742:1:1,3385:1:1,3793:1:1,3901:3:3,3915:2:2,4306:1:1^
 588^10^0^34^35^1434^0.2546^0.1115^10^Bloodscalp Scout^3915:3:3,4306:3:3,277957:1:1^
@@ -95,6 +95,8 @@ GoldScout-export 9^tdoelmshpvxx^13
 260202^1^0^0^0^0^0.0000^0.0000^0^^274607:1:1^
 260353^2^0^0^0^0^0.0000^0.0000^0^^270333:1:1^
 263196^2^0^0^0^0^0.0000^0.0000^0^^3807:1:1,7462:1:1^
+263343^11^0^37^38^2548^0.6208^0.5487^11^Low Plains Buzzard^1464:5:5,3404:6:6,5829:1:1,11418:3:3,12037:7:7,271793:6:6^
+263348^6^0^37^38^2548^0.6606^0.5241^6^Roving Tallstrider^5829:1:1,11416:5:5,11418:3:3,271778:1:1^
 263886^1^0^0^0^0^0.0000^0.0000^0^^274615:1:1^
 263899^2^0^0^0^0^0.0000^0.0000^0^^4306:1:4^
 @i^117^Tough Jerky
@@ -174,6 +176,7 @@ GoldScout-export 9^tdoelmshpvxx^13
 @i^4865^Ruined Pelt
 @i^5116^Long Tail Feather
 @i^5466^Scorpid Stinger
+@i^5829^Razor-sharp Beak
 @i^6166^Coyote Jawbone
 @i^6289^Raw Longjaw Mud Snapper
 @i^6308^Raw Bristle Whisker Catfish
@@ -228,6 +231,8 @@ GoldScout-export 9^tdoelmshpvxx^13
 @i^252899^Pattern: Mender's Mail Boots
 @i^262889^Sealed Expert's Writ
 @i^270333^Voodoo-Infused Artifact
+@i^271778^Intact Tallstrider Beak
+@i^271793^Plains Buzzard Feather
 @i^274042^Skullduggery Belt
 @i^274605^Briny Sash
 @i^274607^Viscera Spaulders
@@ -310,6 +315,7 @@ GoldScout-export 9^tdoelmshpvxx^13
 @q^4865^0:15:0
 @q^5116^1:7:1
 @q^5466^1:7:1
+@q^5829^0:15:0
 @q^6166^1:12:0
 @q^6289^1:7:1
 @q^6308^1:7:1
@@ -364,6 +370,8 @@ GoldScout-export 9^tdoelmshpvxx^13
 @q^252899^3:9:0
 @q^262889^3:0:0
 @q^270333^1:12:0
+@q^271778^1:12:0
+@q^271793^1:12:0
 @q^274042^3:4:0
 @q^274605^3:4:0
 @q^274607^3:4:0
@@ -376,6 +384,7 @@ GoldScout-export 9^tdoelmshpvxx^13
 @m^1434^Stranglethorn Vale
 @m^1443^Desolace
 @m^1454^Orgrimmar
+@m^2548^Riverglades
 @c^724^
 @c^733^
 @c^787^
@@ -843,9 +852,13 @@ GoldScout-export 9^tdoelmshpvxx^13
 @a^12369^25:1
 @a^12865^369:1
 @a^13019^131:1
+@a^263343^193:2,212:3,213:1,231:4,232:1
+@a^263348^192:1,212:1,213:3,233:1
 @t^92^2:207
 @t^2729^3:246
 @t^2735^28:1750
 @t^2831^4:407
+@t^263343^10:844
+@t^263348^6:729
 @f^1454^0^3^3^6289:2:2,6308:1:1^133:3
 @l^0^enUS

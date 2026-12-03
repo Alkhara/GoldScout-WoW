@@ -1,4 +1,8 @@
-GoldScout-export 9^3f4hudqjup94^2
+GoldScout-export 9^3f4hudqjup94^3
+1888^9^0^18^19^1421^0.5983^0.7629^9^Dalaran Watcher^1769:1:1,2589:1:2,2592:4:5^
+1889^1^0^19^19^1421^0.5916^0.7788^1^Dalaran Wizard^2592:1:1^
+1973^15^0^20^21^1421^0.5865^0.7124^15^Ravenclaw Guardian^858:1:1,1179:2:2,2589:1:1,2592:5:6,271350:1:1^
+1974^13^0^19^20^1421^0.5945^0.7211^13^Ravenclaw Drudger^2589:2:4,2592:3:4,6530:2:2,271343:1:1^
 3239^4^0^20^21^1413^0.4308^0.6047^4^Thunderhead^5125:1:1,5128:1:1,5143:3:3,5470:1:1^
 3240^2^0^18^19^1413^0.5076^0.5239^2^Stormsnout^4895:1:1,5125:1:1,5128:1:1,5470:1:1^
 3245^1^0^16^17^1413^0.5477^0.4764^1^Ornery Plainstrider^4775:1:1,5115:1:1,5469:1:1^
@@ -24,9 +28,11 @@ GoldScout-export 9^3f4hudqjup94^2
 4074^1^0^23^23^1442^0.7031^0.5646^1^XT 9^2592:1:1^
 5838^1^0^17^17^1413^0.5458^0.4685^1^Brokespear^2592:1:1,9779:1:1^
 268624^10^0^16^19^1413^0.4997^0.5115^10^Razormane Raider^1812:1:1,2589:1:3,2592:1:2,3385:1:1,4306:1:1,277277:4:4^
+@i^858^Lesser Healing Potion
 @i^929^Healing Potion
 @i^1179^Ice Cold Milk
 @i^1180^Scroll of Stamina
+@i^1769^Canvas Shoulderpads
 @i^1793^Patched Leather Shoulderpads
 @i^1812^Short-handled Battle Axe
 @i^2217^Rectangular Shield
@@ -60,6 +66,7 @@ GoldScout-export 9^3f4hudqjup94^2
 @i^5523^Small Barnacled Clam
 @i^5734^Super Reaper 6000 Blueprints
 @i^6361^Raw Rainbow Fin Albacore
+@i^6530^Nightcrawlers
 @i^9779^Bandit Cloak of the Owl
 @i^10338^Fresh Zhevra Carcass
 @i^14564^Prospector's Mitts
@@ -69,10 +76,14 @@ GoldScout-export 9^3f4hudqjup94^2
 @i^16654^Shredder Operating Manual - Page 10
 @i^17056^Light Feather
 @i^211854^Scroll: OMIT KESA
+@i^271343^Note Scrap
+@i^271350^Tortured Soul
 @i^277277^Olgra's Adornments
+@q^858^1:0:0
 @q^929^1:0:0
 @q^1179^1:0:0
 @q^1180^1:0:0
+@q^1769^0:4:0
 @q^1793^0:4:0
 @q^1812^0:2:0
 @q^2217^0:4:0
@@ -106,6 +117,7 @@ GoldScout-export 9^3f4hudqjup94^2
 @q^5523^1:7:0
 @q^5734^1:12:0
 @q^6361^1:7:1
+@q^6530^1:0:0
 @q^9779^2:4:0
 @q^10338^1:12:0
 @q^14564^2:4:0
@@ -115,8 +127,11 @@ GoldScout-export 9^3f4hudqjup94^2
 @q^16654^1:12:0
 @q^17056^1:15:1
 @q^211854^1:0:0
+@q^271343^1:15:0
+@q^271350^1:12:0
 @q^277277^1:12:0
 @m^1413^The Barrens
+@m^1421^Silverpine Forest
 @m^1440^Ashenvale
 @m^1442^Stonetalon Mountains
 @c^724^
@@ -1350,6 +1365,10 @@ GoldScout-export 9^3f4hudqjup94^2
 @c^285280^
 @c^285281^
 @c^286152^
+@a^1888^292:2,311:5,312:2
+@a^1889^311:1
+@a^1973^271:3,291:11,292:1
+@a^1974^271:2,291:4,292:7
 @a^3239^248:4
 @a^3240^209:1,210:1
 @a^3245^190:1
@@ -1375,6 +1394,10 @@ GoldScout-export 9^3f4hudqjup94^2
 @a^4074^234:1
 @a^5838^190:1
 @a^268624^209:4,210:6
+@t^1888^8:539
+@t^1889^1:1
+@t^1973^15:322
+@t^1974^13:479
 @t^3239^3:43
 @t^3240^2:42
 @t^3245^1:96
