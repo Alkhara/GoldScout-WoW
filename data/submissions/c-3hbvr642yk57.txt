@@ -1,4 +1,4 @@
-GoldScout-export 9^3hbvr642yk57^32
+GoldScout-export 9^3hbvr642yk57^33
 682^3^0^32^33^1434^0.4614^0.1576^3^Stranglethorn Tiger^1686:2:2,12202:1:1^
 683^2^0^30^31^1434^0.4191^0.1239^2^Young Panther^1686:1:1,1687:1:1^
 686^6^0^35^36^1434^0.3056^0.2356^6^Lashtail Raptor^1696:1:1,3685:4:4,4461:2:2,12184:3:3^
@@ -427,6 +427,7 @@ GoldScout-export 9^3hbvr642yk57^32
 @i^4096^Coarse Gorilla Hair
 @i^4097^Chipped Gorilla Tooth
 @i^4099^Tuft of Gorilla Hair
+@i^4235^Heavy Hide
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
@@ -557,6 +558,9 @@ GoldScout-export 9^3hbvr642yk57^32
 @i^6359^Firefin Snapper
 @i^6362^Raw Rockscale Cod
 @i^6527^Ancestral Robe
+@i^6643^Bloated Brilliant Smallfish
+@i^6645^Bloated Mud Snapper
+@i^6647^Bloated Bristle Whisker Catfish
 @i^6889^Small Egg
 @i^7067^Elemental Earth
 @i^7073^Broken Fang
@@ -604,6 +608,7 @@ GoldScout-export 9^3hbvr642yk57^32
 @i^10286^Heart of the Wild
 @i^10459^Chief Sharptusk Thornmantle's Head
 @i^10597^Head of Magus Rimtori
+@i^10620^Thorium Ore
 @i^10660^First Mosh'aru Tablet
 @i^10661^Second Mosh'aru Tablet
 @i^11018^Un'Goro Soil
@@ -650,9 +655,16 @@ GoldScout-export 9^3hbvr642yk57^32
 @i^13422^Stonescale Eel
 @i^13446^Major Healing Potion
 @i^13464^Golden Sansam
+@i^13467^Icecap
+@i^13755^Raw Winter Squid
 @i^13819^Balanced War Axe
 @i^13824^Recurve Long Bow
 @i^13825^Primed Musket
+@i^13874^Heavy Crate
+@i^13888^Darkclaw Lobster
+@i^13893^Large Raw Mightfish
+@i^13911^19 Pound Lobster
+@i^13918^Reinforced Locked Chest
 @i^14047^Runecloth
 @i^14088^Beaded Cloak
 @i^14091^Beaded Robe of the Falcon
@@ -929,6 +941,7 @@ GoldScout-export 9^3hbvr642yk57^32
 @q^4096^1:15:0
 @q^4097^0:15:0
 @q^4099^0:15:0
+@q^4235^1:7:1
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
@@ -1059,6 +1072,9 @@ GoldScout-export 9^3hbvr642yk57^32
 @q^6359^1:7:1
 @q^6362^1:7:1
 @q^6527^2:4:0
+@q^6643^2:15:0
+@q^6645^2:15:0
+@q^6647^2:15:0
 @q^6889^1:7:1
 @q^7067^1:7:1
 @q^7073^0:15:0
@@ -1106,6 +1122,7 @@ GoldScout-export 9^3hbvr642yk57^32
 @q^10286^1:7:1
 @q^10459^1:12:0
 @q^10597^1:12:0
+@q^10620^1:7:1
 @q^10660^1:12:0
 @q^10661^1:12:0
 @q^11018^1:12:0
@@ -1152,9 +1169,16 @@ GoldScout-export 9^3hbvr642yk57^32
 @q^13422^1:7:1
 @q^13446^1:0:0
 @q^13464^1:7:1
+@q^13467^1:7:1
+@q^13755^1:0:1
 @q^13819^0:2:0
 @q^13824^0:2:0
 @q^13825^0:2:0
+@q^13874^1:15:0
+@q^13888^1:7:1
+@q^13893^1:0:1
+@q^13911^1:15:0
+@q^13918^1:15:0
 @q^14047^1:7:1
 @q^14088^1:4:0
 @q^14091^2:4:0
@@ -4037,5 +4061,5 @@ GoldScout-export 9^3hbvr642yk57^32
 @t^275767^1:18
 @f^1434^0^26^300^3820:6:12,6358:2:4,6359:11:14,6362:1:1,13422:5:12,21151:3:4,21228:4:4^146:2,165:5,184:7,224:4,244:6,265:2
 @f^1446^0^22^300^3820:6:18,4603:1:1,13422:1:2,21151:2:3,21228:15:16^113:4,153:4,214:3,233:7,253:4
-@f^1447^0^12^300^3820:5:11,7079:2:6,7080:1:1,13422:3:7,21151:2:4,21228:8:8^151:2,169:3,170:7
+@f^1447^0^119^300^3820:6:14,4235:1:1,4603:8:8,6643:1:1,6645:1:1,6647:1:1,7079:2:6,7080:1:1,7973:9:9,10620:1:1,13422:38:82,13467:1:1,13755:15:16,13874:1:1,13888:48:56,13893:19:20,13911:1:1,13918:1:1,21151:2:4,21228:10:10^151:2,169:6,170:13,189:3,230:11,254:84
 @l^0^enUS

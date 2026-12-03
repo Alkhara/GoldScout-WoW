@@ -1,4 +1,4 @@
-GoldScout-export 9^eek7a2bzlevj^55
+GoldScout-export 9^eek7a2bzlevj^56
 124^1^0^15^15^1436^0.2978^0.6874^1^Riverpaw Brute^^
 157^1^0^14^15^1436^0.4134^0.5664^1^Goretusk^723:1:1,3171:1:1^
 501^1^0^15^15^1436^0.2962^0.6861^1^Riverpaw Herbalist^^
@@ -93,6 +93,8 @@ GoldScout-export 9^eek7a2bzlevj^55
 3268^8^0^10^11^1413^0.5540^0.2670^8^Razormane Thornweaver^1179:1:1,2589:3:5^
 3269^5^0^12^13^1413^0.5760^0.2519^5^Razormane Geomancer^2589:1:1^
 3271^1^0^14^14^1413^0.5830^0.2591^1^Razormane Mystic^1497:1:1,2589:1:3^
+3276^7^0^14^15^1413^0.4085^0.1553^7^Witchwing Harpy^2287:1:1,2589:2:5,3374:1:1,4776:1:1,5064:4:4,5114:2:2,17056:2:2^
+3277^8^0^15^16^1413^0.4094^0.1535^8^Witchwing Roguefeather^1179:1:1,1180:1:1,1206:1:1,2589:2:3,4776:1:1,5064:4:4,5114:5:5,5635:1:1,17056:2:2^
 3283^1^0^17^17^1413^0.6112^0.0405^1^Venture Co. Enforcer^^
 3284^4^0^14^15^1413^0.5255^0.1126^4^Venture Co. Drudger^2589:1:1^
 3285^3^0^13^14^1413^0.5225^0.1148^3^Venture Co. Peon^2589:1:1^
@@ -100,6 +102,7 @@ GoldScout-export 9^eek7a2bzlevj^55
 3426^1^0^18^18^1413^0.5764^0.0629^1^Zhevra Charger^5086:1:1,5120:1:1^
 3471^1^0^16^16^1413^0.5286^0.1074^1^Tinkerer Sniggles^2592:1:1,5089:1:1^
 3560^2^0^56^57^2482^0.3427^0.7108^2^Healing Ward^^
+4127^1^0^16^16^1413^0.4293^0.1942^1^Hecklefang Hyena^3301:1:1^
 5840^1^0^47^47^1427^0.3827^0.5075^1^Dark Iron Steamsmith^4601:1:1^
 5843^16^0^45^47^1427^0.3760^0.4358^16^Slave Worker^1645:1:1,4306:3:6,4338:2:3,8115:1:1,10551:7:7^
 5844^4^0^45^46^1427^0.4111^0.5027^4^Dark Iron Slaver^4338:1:1,4601:1:1^
@@ -378,7 +381,9 @@ GoldScout-export 9^eek7a2bzlevj^55
 @i^858^Lesser Healing Potion
 @i^1074^Hard Spider Leg Tip
 @i^1179^Ice Cold Milk
+@i^1180^Scroll of Stamina
 @i^1181^Scroll of Spirit
+@i^1206^Moss Agate
 @i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
 @i^1369^Ragged Leather Belt
@@ -489,12 +494,14 @@ GoldScout-export 9^eek7a2bzlevj^55
 @i^3292^Ancestral Tunic
 @i^3297^Fel Moss
 @i^3300^Rabbit's Foot
+@i^3301^Sharp Canine
 @i^3311^Ceremonial Leather Ankleguards
 @i^3313^Ceremonial Leather Harness
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3370^Patchwork Belt
 @i^3373^Patchwork Bracers
+@i^3374^Calico Belt
 @i^3375^Calico Bracers
 @i^3635^Maggot Eye's Paw
 @i^3669^Gelatinous Goo
@@ -548,6 +555,7 @@ GoldScout-export 9^eek7a2bzlevj^55
 @i^4903^Eye of Burning Shadow
 @i^5055^Intact Raptor Horn
 @i^5062^Raptor Head
+@i^5064^Witchwing Talon
 @i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
 @i^5089^Console Key
@@ -565,6 +573,7 @@ GoldScout-export 9^eek7a2bzlevj^55
 @i^5469^Strider Meat
 @i^5471^Stag Meat
 @i^5571^Small Black Pouch
+@i^5635^Sharp Claw
 @i^5636^Delicate Feather
 @i^5741^Rock Chip
 @i^5758^Mithril Lockbox
@@ -917,7 +926,9 @@ GoldScout-export 9^eek7a2bzlevj^55
 @q^858^1:0:0
 @q^1074^0:15:0
 @q^1179^1:0:0
+@q^1180^1:0:0
 @q^1181^1:0:0
+@q^1206^2:7:1
 @q^1364^0:4:0
 @q^1366^0:4:0
 @q^1369^0:4:0
@@ -1028,12 +1039,14 @@ GoldScout-export 9^eek7a2bzlevj^55
 @q^3292^2:4:0
 @q^3297^1:12:0
 @q^3300^0:15:0
+@q^3301^0:15:0
 @q^3311^1:4:0
 @q^3313^2:4:0
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3370^0:4:0
 @q^3373^0:4:0
+@q^3374^0:4:0
 @q^3375^0:4:0
 @q^3635^1:12:0
 @q^3669^0:15:0
@@ -1087,6 +1100,7 @@ GoldScout-export 9^eek7a2bzlevj^55
 @q^4903^1:12:0
 @q^5055^1:12:0
 @q^5062^1:12:0
+@q^5064^1:12:0
 @q^5086^1:12:0
 @q^5087^1:12:0
 @q^5089^1:13:0
@@ -1104,6 +1118,7 @@ GoldScout-export 9^eek7a2bzlevj^55
 @q^5469^1:7:1
 @q^5471^1:7:1
 @q^5571^1:1:0
+@q^5635^1:7:1
 @q^5636^0:15:0
 @q^5741^0:15:0
 @q^5758^2:15:0
@@ -3343,6 +3358,8 @@ GoldScout-export 9^eek7a2bzlevj^55
 @a^3268^110:2,111:6
 @a^3269^91:1,111:4
 @a^3271^111:1
+@a^3276^48:3,68:4
+@a^3277^48:4,68:4
 @a^3283^12:1
 @a^3284^50:4
 @a^3285^50:3
@@ -3350,6 +3367,7 @@ GoldScout-export 9^eek7a2bzlevj^55
 @a^3426^31:1
 @a^3471^50:1
 @a^3560^267:1,286:1
+@a^4127^68:1
 @a^5840^207:1
 @a^5843^147:3,167:8,168:2,187:1,207:2
 @a^5844^167:1,187:1,228:2
@@ -3519,11 +3537,14 @@ GoldScout-export 9^eek7a2bzlevj^55
 @t^3268^8:167
 @t^3269^5:187
 @t^3271^1:42
+@t^3276^7:117
+@t^3277^7:224
 @t^3284^4:544
 @t^3285^3:168
 @t^3426^1:233
 @t^3471^1:18
 @t^3560^2:92
+@t^4127^1:93
 @t^7132^2:451
 @t^7157^2:60
 @t^7158^1:43
