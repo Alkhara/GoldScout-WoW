@@ -1,9 +1,12 @@
-GoldScout-export 9^2aqv45c8fcv5^9
+GoldScout-export 9^2aqv45c8fcv5^10
 1888^14^0^18^19^1421^0.6170^0.7612^14^Dalaran Watcher^414:1:1,2589:2:4,2592:1:1,211853:1:1^
 1889^7^0^19^20^1421^0.6224^0.7562^7^Dalaran Wizard^1179:1:1,1745:1:1,2589:1:1,2592:1:2,211784:1:1^
 1973^16^0^20^21^1421^0.5857^0.7085^16^Ravenclaw Guardian^1179:1:1,2217:1:1,2589:2:5,2592:3:3,211853:1:1,271350:1:1^
 1974^17^0^19^20^1421^0.6033^0.7312^17^Ravenclaw Drudger^1770:1:1,2589:4:10,2592:3:6,3184:1:1,3376:1:1,4605:2:2,271343:1:1^
 2529^1^0^0^0^0^0.0000^0.0000^0^^1823:1:1^
+2955^9^0^1^2^1412^0.4794^0.7893^9^Plainstrider^1380:1:1,2211:1:1,2650:1:1,4739:7:7,4740:7:7,4757:5:5,7096:4:4^
+2961^19^0^3^3^1412^0.4467^0.8761^19^Mountain Cougar^1366:1:1,1370:1:1,1372:1:1,1380:1:1,2211:1:1,2653:1:1,2656:1:1,4742:10:10,4865:5:5,7073:10:10,7074:8:8^
+2966^1^0^3^3^1412^0.5503^0.8670^1^Battleboar^4848:1:1,7098:1:1^
 3851^2^0^0^0^0^0.0000^0.0000^0^^1206:1:1,1739:1:1^
 3855^1^0^0^0^0^0.0000^0.0000^0^^6576:1:1^
 3857^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -72,14 +75,22 @@ GoldScout-export 9^2aqv45c8fcv5^9
 @i^1205^Melon Juice
 @i^1206^Moss Agate
 @i^1292^Butcher's Cleaver
+@i^1366^Ragged Leather Pants
+@i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
+@i^1380^Frayed Robe
 @i^1739^Laced Mail Boots
 @i^1745^Laced Mail Vest
 @i^1770^Canvas Vest
 @i^1823^Bludgeoning Cudgel
 @i^2072^Dwarven Magestaff of the Bear
+@i^2211^Bent Large Shield
 @i^2217^Rectangular Shield
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2650^Flimsy Chain Boots
+@i^2653^Flimsy Chain Gloves
+@i^2656^Flimsy Chain Vest
 @i^3184^Hook Dagger of the Wolf
 @i^3230^Black Wolf Bracers
 @i^3376^Canvas Belt
@@ -91,6 +102,12 @@ GoldScout-export 9^2aqv45c8fcv5^9
 @i^3997^Laminated Scale Pants
 @i^4583^Thick Furry Mane
 @i^4605^Red-speckled Mushroom
+@i^4739^Plainstrider Meat
+@i^4740^Plainstrider Feather
+@i^4742^Mountain Cougar Pelt
+@i^4757^Cracked Egg Shells
+@i^4848^Battleboar Snout
+@i^4865^Ruined Pelt
 @i^5442^Head of Arugal
 @i^5635^Sharp Claw
 @i^5759^Thorium Lockbox
@@ -100,6 +117,10 @@ GoldScout-export 9^2aqv45c8fcv5^9
 @i^6438^Dull Elemental Bracer
 @i^6576^Defender Girdle of the Monkey
 @i^6579^Defender Spaulders
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
+@i^7096^Plucked Feather
+@i^7098^Splintered Tusk
 @i^7909^Aquamarine
 @i^8146^Wicked Claw
 @i^8291^Arcane Sash
@@ -172,14 +193,22 @@ GoldScout-export 9^2aqv45c8fcv5^9
 @q^1205^1:0:0
 @q^1206^2:7:1
 @q^1292^3:2:0
+@q^1366^0:4:0
+@q^1370^0:4:0
+@q^1372^0:4:0
+@q^1380^0:4:0
 @q^1739^0:4:0
 @q^1745^0:4:0
 @q^1770^0:4:0
 @q^1823^0:2:0
 @q^2072^2:2:0
+@q^2211^0:4:0
 @q^2217^0:4:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2650^0:4:0
+@q^2653^0:4:0
+@q^2656^0:4:0
 @q^3184^2:2:0
 @q^3230^3:4:0
 @q^3376^0:4:0
@@ -191,6 +220,12 @@ GoldScout-export 9^2aqv45c8fcv5^9
 @q^3997^0:4:0
 @q^4583^0:15:0
 @q^4605^1:0:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4742^1:12:0
+@q^4757^0:15:0
+@q^4848^1:12:0
+@q^4865^0:15:0
 @q^5442^1:12:0
 @q^5635^1:7:1
 @q^5759^2:15:0
@@ -200,6 +235,10 @@ GoldScout-export 9^2aqv45c8fcv5^9
 @q^6438^0:15:0
 @q^6576^2:4:0
 @q^6579^1:4:0
+@q^7073^0:15:0
+@q^7074^0:15:0
+@q^7096^0:15:0
+@q^7098^0:15:0
 @q^7909^2:7:1
 @q^8146^1:7:1
 @q^8291^2:4:0
@@ -266,6 +305,7 @@ GoldScout-export 9^2aqv45c8fcv5^9
 @q^273456^3:2:0
 @q^273643^3:4:0
 @q^274964^1:15:0
+@m^1412^Mulgore
 @m^1421^Silverpine Forest
 @m^2482^Mount Hyjal
 @c^118^
@@ -1585,9 +1625,15 @@ GoldScout-export 9^2aqv45c8fcv5^9
 @a^1889^292:2,311:1,312:4
 @a^1973^271:3,291:12,292:1
 @a^1974^271:1,291:2,292:14
+@a^2955^309:8,329:1
+@a^2961^328:1,348:10,349:7,369:1
+@a^2966^351:1
 @a^244530^328:1,348:1,349:2
 @t^1888^13:598
 @t^1889^7:273
 @t^1974^8:371
+@t^2955^8:240
+@t^2961^19:704
+@t^2966^1:227
 @t^244530^1:31
 @l^0^enUS
