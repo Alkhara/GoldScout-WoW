@@ -1,9 +1,10 @@
-GoldScout-export 9^r89n9islex2r^7
+GoldScout-export 9^r89n9islex2r^8
 92^20^0^39^40^1418^0.4030^0.7921^20^Rock Elemental^4553:1:1,7067:1:1^
 2727^1^0^35^35^1418^0.5483^0.2456^1^Crag Coyote^^
 2748^1^0^0^0^0^0.0000^0.0000^0^^^
-3098^18^0^1^2^1411^0.4311^0.6850^18^Mottled Boar^117:3:3,1376:1:1,1377:1:1,1378:1:1,1380:2:2,2210:1:1,2652:1:1,2654:1:1,4865:8:8,7098:9:9^
-3124^1^0^3^3^1411^0.4113^0.6474^1^Scorpid Worker^4867:1:1^
+3098^27^0^1^2^1411^0.4360^0.6718^27^Mottled Boar^117:4:4,1374:1:1,1376:1:1,1377:2:2,1378:1:1,1380:2:2,2210:1:1,2652:1:1,2654:1:1,4865:13:13,7098:13:13^
+3101^7^0^3^4^1411^0.4478^0.5693^7^Vile Familiar^117:2:2,1370:1:1,1372:1:1,1380:1:1,2589:3:3,2652:1:1^
+3124^15^0^3^3^1411^0.4141^0.6112^15^Scorpid Worker^2210:1:1,2654:1:1,4862:10:10,4867:6:6,7099:4:4,7100:3:3,7101:2:2^
 3281^1^0^4^4^1411^0.4074^0.6666^1^Sarkoth^4905:1:1,7099:1:1^
 4328^4^0^43^44^1445^0.4730^0.7489^4^Firemane Scalebane^6149:1:1^
 4329^3^0^41^42^1445^0.3837^0.6623^3^Firemane Scout^^
@@ -100,6 +101,9 @@ GoldScout-export 9^r89n9islex2r^7
 10081^1^0^0^0^0^0.0000^0.0000^0^^^
 14661^1^0^47^47^1444^0.7521^0.6182^1^Stinglasher^6300:1:1,18961:1:1,18962:1:1^
 @i^117^Tough Jerky
+@i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
+@i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
@@ -110,6 +114,7 @@ GoldScout-export 9^r89n9islex2r^7
 @i^1702^Intact Basilisk Spine
 @i^1710^Greater Healing Potion
 @i^2210^Battered Buckler
+@i^2589^Linen Cloth
 @i^2652^Flimsy Chain Cloak
 @i^2654^Flimsy Chain Pants
 @i^3798^Interlaced Shoulderpads
@@ -135,6 +140,7 @@ GoldScout-export 9^r89n9islex2r^7
 @i^4599^Cured Ham Steak
 @i^4601^Soft Banana Bread
 @i^4784^Lifeless Stone
+@i^4862^Scorpid Worker Tail
 @i^4865^Ruined Pelt
 @i^4867^Broken Scorpid Leg
 @i^4905^Sarkoth's Mangled Claw
@@ -148,6 +154,8 @@ GoldScout-export 9^r89n9islex2r^7
 @i^7067^Elemental Earth
 @i^7098^Splintered Tusk
 @i^7099^Severed Pincer
+@i^7100^Sticky Ichor
+@i^7101^Bug Eye
 @i^7666^Shattered Necklace
 @i^7912^Solid Stone
 @i^8150^Deeprock Salt
@@ -191,6 +199,9 @@ GoldScout-export 9^r89n9islex2r^7
 @i^277112^Zum'rah's Head
 @i^278186^Brilliantly Polished Bangle
 @q^117^1:0:0
+@q^1370^0:4:0
+@q^1372^0:4:0
+@q^1374^0:4:0
 @q^1376^0:4:0
 @q^1377^0:4:0
 @q^1378^0:4:0
@@ -201,6 +212,7 @@ GoldScout-export 9^r89n9islex2r^7
 @q^1702^0:15:0
 @q^1710^1:0:0
 @q^2210^0:4:0
+@q^2589^1:7:1
 @q^2652^0:4:0
 @q^2654^0:4:0
 @q^3798^0:4:0
@@ -226,6 +238,7 @@ GoldScout-export 9^r89n9islex2r^7
 @q^4599^1:0:0
 @q^4601^1:0:0
 @q^4784^0:15:0
+@q^4862^1:12:0
 @q^4865^0:15:0
 @q^4867^0:15:0
 @q^4905^1:12:0
@@ -239,6 +252,8 @@ GoldScout-export 9^r89n9islex2r^7
 @q^7067^1:7:1
 @q^7098^0:15:0
 @q^7099^0:15:0
+@q^7100^0:15:0
+@q^7101^0:15:0
 @q^7666^2:12:0
 @q^7912^1:7:1
 @q^8150^1:7:1
@@ -372,8 +387,9 @@ GoldScout-export 9^r89n9islex2r^7
 @c^279987^
 @a^92^287:2,307:8,308:3,328:2,329:2,348:3
 @a^2727^90:1
-@a^3098^248:3,268:6,288:9
-@a^3124^248:1
+@a^3098^248:8,249:1,268:6,269:3,288:9
+@a^3101^228:3,229:4
+@a^3124^228:4,229:1,247:2,248:8
 @a^3281^268:1
 @a^4328^267:1,309:1,310:2
 @a^4329^267:3
@@ -425,7 +441,8 @@ GoldScout-export 9^r89n9islex2r^7
 @a^7727^153:1
 @a^9396^109:1
 @a^14661^255:1
-@t^3098^17:370
-@t^3124^1:19
+@t^3098^25:623
+@t^3101^6:192
+@t^3124^15:875
 @t^3281^1:32
 @l^0^enUS
