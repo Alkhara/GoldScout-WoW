@@ -1,4 +1,6 @@
-GoldScout-export 9^2a8aa5i6pv19^2
+GoldScout-export 9^2a8aa5i6pv19^3
+2595^8^0^38^39^1417^0.2196^0.8901^8^Daggerspine Raider^6362:2:5,7072:8:8,17057:2:2,17058:2:2^
+2596^2^0^39^40^1417^0.1984^0.8708^2^Daggerspine Sorceress^6362:1:1,213544:1:1^
 4150^4^0^34^35^1441^0.7686^0.8923^4^Saltstone Gazer^1701:3:3,11386:1:1^
 4151^3^0^32^33^1441^0.7661^0.8898^3^Saltstone Crystalhide^1701:1:1,4093:1:1,11386:2:2^
 7327^2^0^0^0^0^0.0000^0.0000^0^^15575:1:1^
@@ -39,6 +41,8 @@ GoldScout-export 9^2a8aa5i6pv19^2
 @i^4585^Dripping Spider Mandible
 @i^4607^Delicious Cave Mold
 @i^4634^Iron Lockbox
+@i^6362^Raw Rockscale Cod
+@i^7072^Naga Scale
 @i^10420^Skull of the Coldbringer
 @i^10769^Glowing Eye of Mordresh
 @i^10776^Silky Spider Cape
@@ -48,6 +52,9 @@ GoldScout-export 9^2a8aa5i6pv19^2
 @i^14606^Warden's Gloves
 @i^15552^Thick Scale Shield of the Falcon
 @i^15575^Sparkleshell Belt of the Monkey
+@i^17057^Shiny Fish Scales
+@i^17058^Fish Oil
+@i^213544^Scroll: TOPAZ YORAK
 @i^252843^Pattern: Prowler's Leather Shoes
 @i^252899^Pattern: Mender's Mail Boots
 @i^262889^Sealed Expert's Writ
@@ -67,6 +74,8 @@ GoldScout-export 9^2a8aa5i6pv19^2
 @q^4585^0:15:0
 @q^4607^1:0:0
 @q^4634^2:15:0
+@q^6362^1:7:1
+@q^7072^1:7:1
 @q^10420^1:12:0
 @q^10769^3:4:0
 @q^10776^3:4:0
@@ -76,12 +85,16 @@ GoldScout-export 9^2a8aa5i6pv19^2
 @q^14606^2:4:0
 @q^15552^2:4:0
 @q^15575^2:4:0
+@q^17057^1:15:0
+@q^17058^1:15:0
+@q^213544^1:0:0
 @q^252843^3:9:0
 @q^252899^3:9:0
 @q^262889^3:0:0
 @q^274380^3:4:0
 @m^1413^The Barrens
 @m^1414^Kalimdor
+@m^1417^Arathi Highlands
 @m^1441^Thousand Needles
 @c^2300^
 @c^2302^
@@ -1651,11 +1664,15 @@ GoldScout-export 9^2a8aa5i6pv19^2
 @c^285279^
 @c^285280^
 @c^285281^
+@a^2595^323:1,343:1,344:3,364:3
+@a^2596^324:1,343:1
 @a^4150^355:3,375:1
 @a^4151^355:3
 @a^7332^290:1
 @a^7873^369:1
 @a^7874^369:2,389:1
+@t^2595^7:599
+@t^2596^2:116
 @t^4150^4:123
 @t^4151^2:73
 @l^0^enUS
