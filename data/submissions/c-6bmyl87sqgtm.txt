@@ -1,4 +1,4 @@
-GoldScout-export 9^6bmyl87sqgtm^13
+GoldScout-export 9^6bmyl87sqgtm^14
 215^1^0^24^24^1431^0.2279^0.6590^1^Defias Night Runner^^
 684^3^0^37^38^1434^0.4197^0.3450^3^Shadowmaw Panther^1688:2:2,5637:1:1^
 686^1^0^35^36^1434^0.3900^0.2222^1^Lashtail Raptor^4586:1:1^
@@ -35,7 +35,10 @@ GoldScout-export 9^6bmyl87sqgtm^13
 255066^1^0^0^0^1416^0.0000^0.0000^0^^3201:1:1^
 255068^2^0^0^0^1416^0.0000^0.0000^0^^2072:1:1,2766:1:1^
 255071^1^0^0^0^1416^0.0000^0.0000^0^^2592:1:2^
+258573^11^0^36^37^2548^0.5051^0.7987^11^Mudfin Oracle^4603:1:3,5524:3:3,17058:5:5^
+258574^8^0^37^38^2548^0.5092^0.7984^8^Mudfin Warrior^3806:1:1,3928:1:1,5524:3:3,17058:1:1^
 269134^2^0^0^0^1416^0.0000^0.0000^0^^^
+272228^5^0^36^37^2548^0.5514^0.7507^5^Harvest Sentry^4306:1:2,4338:1:1,5567:3:3^
 @i^422^Dwarven Mild
 @i^729^Stringy Vulture Meat
 @i^770^Pointy Crocolisk Tooth
@@ -65,8 +68,10 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @i^3783^Light Scimitar
 @i^3796^Interlaced Gloves
 @i^3805^Hardened Leather Pants
+@i^3806^Hardened Leather Shoulderpads
 @i^3876^Fang of Bhag'thera
 @i^3879^Paw of Sin'Dall
+@i^3928^Superior Healing Potion
 @i^4064^Emblazoned Buckler
 @i^4093^Large Basilisk Tail
 @i^4104^Snapjaw Crocolisk Skin
@@ -75,9 +80,12 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
 @i^4586^Smooth Raptor Skin
+@i^4603^Raw Spotted Yellowtail
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
+@i^5524^Thick-shelled Clam
+@i^5567^Silver Hook
 @i^5637^Large Fang
 @i^5794^Salty Scorpid Venom
 @i^5795^Hardened Tortoise Shell
@@ -95,6 +103,7 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @i^15538^Wicked Chain Gauntlets of the Monkey
 @i^15548^Thick Scale Gauntlets of the Monkey
 @i^17056^Light Feather
+@i^17058^Fish Oil
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
 @i^248693^Waylaid Crate: Expert Textiles
@@ -135,8 +144,10 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @q^3783^0:2:0
 @q^3796^0:4:0
 @q^3805^0:4:0
+@q^3806^0:4:0
 @q^3876^1:12:0
 @q^3879^1:12:0
+@q^3928^1:0:0
 @q^4064^2:4:0
 @q^4093^0:15:0
 @q^4104^1:12:0
@@ -145,9 +156,12 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^4586^0:15:0
+@q^4603^1:7:1
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
+@q^5524^1:7:0
+@q^5567^0:15:0
 @q^5637^1:7:1
 @q^5794^1:12:0
 @q^5795^1:12:0
@@ -165,6 +179,7 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @q^15538^2:4:0
 @q^15548^2:4:0
 @q^17056^1:15:1
+@q^17058^1:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^248693^1:0:1
@@ -180,6 +195,7 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @m^1431^Duskwood
 @m^1434^Stranglethorn Vale
 @m^1441^Thousand Needles
+@m^2548^Riverglades
 @c^724^
 @c^733^
 @c^787^
@@ -807,6 +823,9 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @a^4151^257:1,275:1,276:1,277:2,296:1,297:3,355:1
 @a^4154^255:1,257:3,277:5,295:1
 @a^4158^297:1
+@a^258573^309:1,310:6,330:4
+@a^258574^310:5,330:3
+@a^272228^291:4,311:1
 @t^215^1:207
 @t^684^2:222
 @t^772^3:135
@@ -827,4 +846,7 @@ GoldScout-export 9^6bmyl87sqgtm^13
 @t^4151^10:693
 @t^4154^10:484
 @t^4158^1:32
+@t^258573^11:319
+@t^258574^8:297
+@t^272228^4:130
 @l^0^enUS
