@@ -1,4 +1,4 @@
-GoldScout-export 9^sh62cb50lsjg^10
+GoldScout-export 9^sh62cb50lsjg^11
 3245^2^0^17^17^1413^0.4841^0.4868^2^Ornery Plainstrider^5469:2:2^
 3247^1^0^20^20^1413^0.4543^0.5628^1^Thunderhawk Hatchling^17056:1:1^
 3256^7^0^16^18^1413^0.4933^0.4692^7^Sunscale Scytheclaw^5055:2:2,5124:3:3,5165:2:2,6454:1:1^
@@ -29,6 +29,8 @@ GoldScout-export 9^sh62cb50lsjg^10
 9449^0^2^54^55^0^0.0000^0.0000^0^Scarlet Cleric^^5432:1:1
 9450^0^1^55^55^0^0.0000^0.0000^0^Scarlet Curate^^
 9451^0^2^56^56^0^0.0000^0.0000^0^Scarlet Archmage^^
+11516^0^9^53^54^0^0.0000^0.0000^0^Timbermaw Warder^^3928:1:1,5430:1:1
+11552^0^3^52^54^0^0.0000^0.0000^0^Timbermaw Mystic^^5430:1:1,8952:1:1
 11910^1^0^15^15^1442^0.8029^0.9037^1^Grimtotem Ruffian^2589:1:2^
 11921^1^0^21^21^1442^0.5195^0.7406^1^Besseleth^1081:1:1,3174:1:1,16192:1:1^
 12856^1^0^23^23^1440^0.7614^0.6764^1^Ashenvale Outrunner^4306:1:1^
@@ -40,11 +42,20 @@ GoldScout-export 9^sh62cb50lsjg^10
 248395^16^0^55^56^2482^0.6404^0.7059^16^Tainted Shrubbery^8948:1:1,12803:2:2,247892:12:12,248713:1:1^
 249051^1^0^57^57^2482^0.6573^0.7368^1^Celastrus the Bitter^282028:1:1^
 249053^9^0^56^57^2482^0.6766^0.7921^9^Hyjal Owl^8146:1:1,11420:3:3,12207:4:4,15420:6:12,253341:5:5^
-252063^4^8^56^57^2482^0.2657^0.6200^4^Deadwood Den Guardian^10306:1:1,14047:2:5,263439:2:2^3928:1:1
-252096^4^6^56^57^2482^0.3081^0.6581^4^Deadwood Fel-Tender^13825:1:1,263439:2:2^5430:1:1,8952:1:1
-252116^2^8^56^57^2482^0.2790^0.5918^2^Deadwood Totemic^8081:1:1,14047:1:1,263439:2:2^5430:1:1,16885:1:1
+249220^1^0^58^58^2482^0.5200^0.5975^1^Wormwing Harpy^13446:1:1,263028:1:1^
+249228^3^3^57^58^2482^0.2305^0.5036^3^Fleshflay Ravener^272973:1:1^3419:1:1,8948:1:1
+249229^1^0^59^59^2482^0.6204^0.4087^1^Felguard Sentinel^^
+249230^2^0^58^58^2482^0.5956^0.3458^2^Defiling Hound^271220:2:2^
+249237^12^0^57^58^2482^0.2464^0.5242^12^Eternal Sentry^7972:1:1,12808:1:1,273322:6:9^
+249247^5^4^57^58^2482^0.2417^0.5475^5^Forgotten Soldier^6530:2:2,7972:1:1,13446:1:1,14047:1:1^3419:1:1
+251199^1^0^60^60^2482^0.3719^0.7038^1^Head Scratcher^251781:1:1^
+252063^8^15^56^57^2482^0.2576^0.6341^8^Deadwood Den Guardian^8754:1:1,10306:1:1,14047:5:14,263439:4:4^3928:1:1,16885:1:1
+252096^6^12^56^57^2482^0.3103^0.6611^6^Deadwood Fel-Tender^13825:1:1,14047:1:3,263439:2:2^5430:2:2,8952:1:1,16885:1:1
+252116^3^15^56^57^2482^0.2883^0.5856^3^Deadwood Totemic^8081:1:1,14047:2:2,263439:3:3^5430:1:1,8952:1:1,16885:1:1
+256809^2^0^57^58^2482^0.3241^0.4291^2^Predatory Hyjal Stag^5120:2:2,5471:1:1,5566:1:1^
+259874^1^1^58^58^2482^0.3119^0.5725^1^Deadwood Warden^263439:1:1,272936:1:1^
 259875^0^1^58^58^0^0.0000^0.0000^0^Chieftain Deeproar^^
-259876^0^2^58^58^0^0.0000^0.0000^0^Deadwood Death Mystic^^8952:1:1
+259876^0^3^58^58^0^0.0000^0.0000^0^Deadwood Death Mystic^^8952:1:1
 260422^29^57^56^57^2482^0.4633^0.7044^29^Ashen Acolyte^8952:1:1,11903:1:1,14047:9:14,274396:11:11^3928:2:2,5432:6:6,8950:2:2,16885:5:5
 260440^0^1^58^58^0^0.0000^0.0000^0^Brashann Grimdark^^
 260443^1^2^58^58^2482^0.4486^0.6762^1^Dazka Shadowsleep^273292:1:1^
@@ -64,9 +75,11 @@ GoldScout-export 9^sh62cb50lsjg^10
 @i^3174^Spider Ichor
 @i^3182^Spider's Silk
 @i^3301^Sharp Canine
+@i^3419^Red Rose
 @i^3670^Large Slimy Bone
 @i^3671^Lifeless Skull
 @i^3770^Mutton Chop
+@i^3820^Stranglekelp
 @i^3857^Coal
 @i^3928^Superior Healing Potion
 @i^4306^Silk Cloth
@@ -95,8 +108,11 @@ GoldScout-export 9^sh62cb50lsjg^10
 @i^5566^Broken Antler
 @i^5751^Webwing Cloak
 @i^6454^Manual: Strong Anti-Venom
+@i^6530^Nightcrawlers
+@i^7972^Ichor of Undeath
 @i^8081^Light Plate Belt
 @i^8146^Wicked Claw
+@i^8754^Twill Cover
 @i^8948^Dried King Bolete
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
@@ -110,6 +126,8 @@ GoldScout-export 9^sh62cb50lsjg^10
 @i^11903^Cat Carrier (Corrupted Kitten)
 @i^12207^Giant Egg
 @i^12803^Living Essence
+@i^12808^Essence of Undeath
+@i^13446^Major Healing Potion
 @i^13823^Stout War Staff
 @i^13825^Primed Musket
 @i^14047^Runecloth
@@ -122,18 +140,25 @@ GoldScout-export 9^sh62cb50lsjg^10
 @i^20763^Broken Weapon
 @i^20768^Oozing Bag
 @i^20770^Bubbling Green Ichor
+@i^21150^Iron Bound Trunk
 @i^247892^Verdant Leaves
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248713^Waylaid Crate: Artisan Parts
 @i^251641^Hyjal Venison Cut
+@i^251781^Head Scratcher's Scratchers
 @i^253341^Hyjal Owl Feather
 @i^253710^Bruuz's Dorsal Fin
+@i^263028^Enchanted Harpy Amulet
 @i^263439^Deadwood Tribal Beads
+@i^271220^Ephemeral Essence
+@i^272936^Deadwood Key
+@i^272973^Drop of Stolen Life
 @i^273008^Fel-Slime Ooze
 @i^273290^Bones of Frezzlie Popwhiz
 @i^273291^Bones of Tyaeha Darkoath
 @i^273292^Bones of Dazka Shadowsleep
+@i^273322^Watcher's Eye
 @i^274396^Fel Ash Experimentation Notes
 @i^276070^Chol'aruk's Head
 @i^277936^Glittering Sunstone
@@ -147,9 +172,11 @@ GoldScout-export 9^sh62cb50lsjg^10
 @q^3174^1:7:1
 @q^3182^1:7:1
 @q^3301^0:15:0
+@q^3419^1:4:0
 @q^3670^0:15:0
 @q^3671^0:15:0
 @q^3770^1:0:0
+@q^3820^1:7:1
 @q^3857^1:7:1
 @q^3928^1:0:0
 @q^4306^1:7:1
@@ -178,8 +205,11 @@ GoldScout-export 9^sh62cb50lsjg^10
 @q^5566^0:15:0
 @q^5751^2:4:0
 @q^6454^2:9:0
+@q^6530^1:0:0
+@q^7972^1:7:1
 @q^8081^0:4:0
 @q^8146^1:7:1
+@q^8754^0:4:0
 @q^8948^1:0:0
 @q^8950^1:0:0
 @q^8952^1:0:0
@@ -193,6 +223,8 @@ GoldScout-export 9^sh62cb50lsjg^10
 @q^11903^1:15:0
 @q^12207^1:7:1
 @q^12803^2:7:1
+@q^12808^2:7:1
+@q^13446^1:0:0
 @q^13823^0:2:0
 @q^13825^0:2:0
 @q^14047^1:7:1
@@ -205,18 +237,25 @@ GoldScout-export 9^sh62cb50lsjg^10
 @q^20763^0:15:0
 @q^20768^1:15:0
 @q^20770^0:15:0
+@q^21150^1:15:0
 @q^247892^1:12:0
 @q^248689^1:0:1
 @q^248697^1:0:1
 @q^248713^2:0:1
 @q^251641^1:12:0
+@q^251781^1:12:0
 @q^253341^1:12:0
 @q^253710^1:12:0
+@q^263028^1:12:0
 @q^263439^1:12:0
+@q^271220^1:12:0
+@q^272936^1:12:0
+@q^272973^1:12:0
 @q^273008^1:12:0
 @q^273290^1:12:0
 @q^273291^1:12:0
 @q^273292^1:12:0
+@q^273322^1:12:0
 @q^274396^1:12:0
 @q^276070^1:12:0
 @q^277936^1:12:0
@@ -224,6 +263,7 @@ GoldScout-export 9^sh62cb50lsjg^10
 @m^1413^The Barrens
 @m^1440^Ashenvale
 @m^1442^Stonetalon Mountains
+@m^1443^Desolace
 @m^2482^Mount Hyjal
 @c^724^
 @c^733^
@@ -1487,9 +1527,18 @@ GoldScout-export 9^sh62cb50lsjg^10
 @a^248395^272:5,273:3,291:3,293:2,294:2,311:1
 @a^249051^293:1
 @a^249053^275:1,296:1,315:2,326:1,332:2,333:2
-@a^252063^225:1,226:1,244:1,264:1
-@a^252096^225:1,226:1,285:1,287:1
-@a^252116^225:2
+@a^249220^230:1
+@a^249228^184:1,204:2
+@a^249229^172:1
+@a^249230^131:2
+@a^249237^204:7,205:4,225:1
+@a^249247^204:2,205:1,224:1,245:1
+@a^251199^287:1
+@a^252063^225:1,226:1,244:3,245:1,264:1,284:1
+@a^252096^225:1,226:1,245:1,285:1,287:2
+@a^252116^225:2,226:1
+@a^256809^166:2
+@a^259874^226:1
 @a^260422^268:4,269:9,288:7,289:6,290:2,310:1
 @a^260443^268:1
 @a^260444^269:1
@@ -1527,4 +1576,5 @@ GoldScout-export 9^sh62cb50lsjg^10
 @t^267308^2:90
 @t^267314^1:391
 @t^268624^1:273
+@f^1443^0^3^300^3820:2:6,21150:2:2^305:3
 @l^0^enUS

@@ -1,4 +1,4 @@
-GoldScout-export 9^vh10gzsr3vux^26
+GoldScout-export 9^vh10gzsr3vux^27
 1783^2^0^50^51^1422^0.3822^0.5467^2^Skeletal Flayer^14047:1:1^
 1784^2^0^51^52^1422^0.3830^0.5473^2^Skeletal Sorcerer^8948:1:1^
 1791^4^0^50^52^1422^0.4111^0.6031^4^Slavering Ghoul^6530:1:1,8766:1:1^
@@ -53,8 +53,8 @@ GoldScout-export 9^vh10gzsr3vux^26
 7033^14^0^50^51^1428^0.7855^0.4579^14^Firegut Ogre^14047:3:4^
 7034^14^0^51^52^1428^0.7910^0.4444^14^Firegut Ogre Mage^14047:5:9^
 7035^14^0^52^53^1428^0.8021^0.4387^14^Firegut Brute^3993:1:1,10166:1:1,14047:3:4^
-7132^85^0^53^54^1448^0.5027^0.2534^85^Toxic Horror^4791:49:157,7070:18:18,7079:23:23,7080:21:21,14926:1:1,281018:1:1^
-7139^19^0^52^53^1448^0.5105^0.2343^19^Irontree Stomper^2449:1:1,3975:1:1,8766:1:1,10286:5:5,12803:1:1,13824:1:1,14672:1:1^
+7132^313^0^53^54^1448^0.4997^0.2582^313^Toxic Horror^4791:188:566,5758:1:1,7070:64:64,7079:86:86,7080:60:60,12002:1:1,14926:1:1,15275:1:1,248696:2:2,248698:1:1,248711:1:1,281018:1:1^
+7139^30^0^52^53^1448^0.5072^0.2376^30^Irontree Stomper^2449:1:1,3945:1:1,3972:1:1,3975:1:1,8766:4:4,8831:1:1,8948:1:1,10286:9:9,12803:2:2,13824:1:1,14672:1:1^
 7246^3^0^0^0^0^0.0000^0.0000^0^^4338:2:5^
 7269^2^0^0^0^0^0.0000^0.0000^0^^6302:2:2^
 7272^1^0^0^0^0^0.0000^0.0000^0^^4306:1:4,274638:1:1^
@@ -273,6 +273,7 @@ GoldScout-export 9^vh10gzsr3vux^26
 @i^3950^Twill Shoulderpads
 @i^3951^Twill Vest
 @i^3968^Thick Leather Tunic
+@i^3972^Smooth Cloak
 @i^3975^Smooth Leather Shoulderpads
 @i^3993^Laminated Scale Boots
 @i^3994^Laminated Scale Bracers
@@ -346,6 +347,7 @@ GoldScout-export 9^vh10gzsr3vux^26
 @i^8151^Flask of Mojo
 @i^8316^Alabaster Plate Greaves
 @i^8766^Morning Glory Dew
+@i^8831^Purple Lotus
 @i^8838^Sungrass
 @i^8845^Ghost Mushroom
 @i^8948^Dried King Bolete
@@ -377,6 +379,7 @@ GoldScout-export 9^vh10gzsr3vux^26
 @i^11417^Feathery Wing
 @i^11419^Mysterious Unhatched Egg
 @i^11420^Elegant Writing Tool
+@i^12002^Marble Circle of the Eagle
 @i^12025^Selenium Chain of Power
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
@@ -436,6 +439,7 @@ GoldScout-export 9^vh10gzsr3vux^26
 @i^14926^Lofty Gauntlets of the Beast
 @i^15009^Primal Leggings of the Falcon
 @i^15237^Corpse Harvester of Healing
+@i^15275^Thaumaturgist Staff of the Tiger
 @i^15276^Magus Long Staff of Intellect
 @i^15308^Feral Cord of the Bear
 @i^15420^Ironfeather
@@ -566,6 +570,7 @@ GoldScout-export 9^vh10gzsr3vux^26
 @q^3950^0:4:0
 @q^3951^0:4:0
 @q^3968^0:4:0
+@q^3972^0:4:0
 @q^3975^0:4:0
 @q^3993^0:4:0
 @q^3994^0:4:0
@@ -639,6 +644,7 @@ GoldScout-export 9^vh10gzsr3vux^26
 @q^8151^1:7:1
 @q^8316^2:4:0
 @q^8766^1:0:0
+@q^8831^1:7:1
 @q^8838^1:7:1
 @q^8845^1:7:1
 @q^8948^1:0:0
@@ -670,6 +676,7 @@ GoldScout-export 9^vh10gzsr3vux^26
 @q^11417^0:15:0
 @q^11419^0:15:0
 @q^11420^0:15:0
+@q^12002^2:4:0
 @q^12025^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
@@ -729,6 +736,7 @@ GoldScout-export 9^vh10gzsr3vux^26
 @q^14926^2:4:0
 @q^15009^2:4:0
 @q^15237^2:2:0
+@q^15275^2:2:0
 @q^15276^2:2:0
 @q^15308^2:4:0
 @q^15420^1:7:1
@@ -2640,8 +2648,8 @@ GoldScout-export 9^vh10gzsr3vux^26
 @a^7033^175:2,176:2,195:8,196:2
 @a^7034^155:1,156:1,175:4,176:1,195:6,196:1
 @a^7035^155:1,156:1,175:2,176:5,195:1,196:4
-@a^7132^89:12,90:28,109:16,110:29
-@a^7139^90:17,110:2
+@a^7132^89:36,90:60,109:123,110:94
+@a^7139^69:2,90:18,109:2,110:8
 @a^7369^271:1,311:1
 @a^7371^292:21,293:5,312:19,313:2
 @a^7372^252:1,292:29,293:1,312:15,313:2
@@ -2737,8 +2745,8 @@ GoldScout-export 9^vh10gzsr3vux^26
 @t^7033^13:1454
 @t^7034^13:922
 @t^7035^14:811
-@t^7132^79:13562
-@t^7139^19:2318
+@t^7132^303:50358
+@t^7139^29:3246
 @t^7369^2:58
 @t^7371^46:2323
 @t^7372^48:2404
