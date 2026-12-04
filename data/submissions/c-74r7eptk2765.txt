@@ -1,4 +1,4 @@
-GoldScout-export 9^74r7eptk2765^23
+GoldScout-export 9^74r7eptk2765^24
 232^1^0^23^23^1424^0.3329^0.3470^1^Farmer Ray^^
 832^1^0^19^19^1436^0.3393^0.6849^1^Dust Devil^7069:1:1^
 2244^0^2^21^22^0^0.0000^0.0000^0^Syndicate Shadow Mage^^16882:1:1,17124:1:1
@@ -34,6 +34,7 @@ GoldScout-export 9^74r7eptk2765^23
 2450^1^1^29^29^1424^0.3129^0.5909^1^Miner Hackett^^5374:1:1
 2451^1^0^25^25^1424^0.3569^0.4665^1^Farmer Kalaba^4538:1:1^
 2503^2^2^27^28^1424^0.3128^0.5646^2^Hillsbrad Foreman^^4538:1:1,4542:1:1,5374:1:1
+2559^21^0^30^31^1417^0.6465^0.4121^21^Highland Strider^1696:2:2,3685:12:12,4461:7:7,4512:10:10,5637:3:3,12184:5:5^
 3235^3^0^24^25^1413^0.4604^0.7243^3^Greater Barrens Kodo^5082:1:1,5121:1:1,5122:1:1,5467:1:1^
 3236^1^0^20^20^1413^0.4576^0.7260^1^Barrens Kodo^5121:1:1^
 3237^3^0^25^26^1413^0.4711^0.7380^3^Wooly Kodo^4896:1:1,5121:1:1,5122:2:2,5467:3:3^
@@ -185,6 +186,7 @@ GoldScout-export 9^74r7eptk2765^23
 @i^1485^Pitchfork
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
+@i^1696^Curved Raptor Talon
 @i^1701^Curved Basilisk Claw
 @i^1705^Lesser Moonstone
 @i^1708^Sweet Nectar
@@ -242,6 +244,7 @@ GoldScout-export 9^74r7eptk2765^23
 @i^3671^Lifeless Skull
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
+@i^3685^Raptor Egg
 @i^3702^Bear Gall Bladder
 @i^3708^Helcular's Rod
 @i^3712^Turtle Meat
@@ -257,6 +260,8 @@ GoldScout-export 9^74r7eptk2765^23
 @i^4306^Silk Cloth
 @i^4364^Coarse Blasting Powder
 @i^4428^Spider Palp
+@i^4461^Raptor Hide
+@i^4512^Highland Raptor Eye
 @i^4538^Snapvine Watermelon
 @i^4541^Freshly Baked Bread
 @i^4542^Moist Cornbread
@@ -355,6 +360,7 @@ GoldScout-export 9^74r7eptk2765^23
 @i^11384^Broken Basilisk Teeth
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
+@i^12184^Raptor Flesh
 @i^12884^Arnak's Hoof
 @i^12925^Arikara Serpent Skin
 @i^12946^Hypercapacitor Gizmo
@@ -427,6 +433,7 @@ GoldScout-export 9^74r7eptk2765^23
 @q^1485^0:2:0
 @q^1686^0:15:0
 @q^1687^0:15:0
+@q^1696^0:15:0
 @q^1701^0:15:0
 @q^1705^2:7:1
 @q^1708^1:0:0
@@ -484,6 +491,7 @@ GoldScout-export 9^74r7eptk2765^23
 @q^3671^0:15:0
 @q^3674^0:15:0
 @q^3676^0:15:0
+@q^3685^1:7:1
 @q^3702^0:15:0
 @q^3708^1:12:0
 @q^3712^1:7:1
@@ -499,6 +507,8 @@ GoldScout-export 9^74r7eptk2765^23
 @q^4306^1:7:1
 @q^4364^1:7:1
 @q^4428^0:15:0
+@q^4461^1:7:1
+@q^4512^1:12:0
 @q^4538^1:0:0
 @q^4541^1:0:0
 @q^4542^1:0:0
@@ -597,6 +607,7 @@ GoldScout-export 9^74r7eptk2765^23
 @q^11384^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
+@q^12184^1:7:1
 @q^12884^1:0:0
 @q^12925^1:12:0
 @q^12946^1:12:0
@@ -656,6 +667,7 @@ GoldScout-export 9^74r7eptk2765^23
 @q^277936^1:12:0
 @m^1413^The Barrens
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1422^Western Plaguelands
 @m^1424^Hillsbrad Foothills
 @m^1434^Stranglethorn Vale
@@ -1956,6 +1968,7 @@ GoldScout-export 9^74r7eptk2765^23
 @a^2450^226:1
 @a^2451^187:1
 @a^2503^206:1,226:1
+@a^2559^134:1,153:5,171:1,172:4,173:6,192:3,193:1
 @a^3235^289:3
 @a^3236^289:1
 @a^3237^289:2,309:1
@@ -2120,6 +2133,7 @@ GoldScout-export 9^74r7eptk2765^23
 @t^2450^1:2
 @t^2451^1:32
 @t^2503^2:186
+@t^2559^20:867
 @t^3235^3:280
 @t^3236^1:2
 @t^3237^3:114
