@@ -1,4 +1,4 @@
-GoldScout-export 9^rdpahm3kbep1^25
+GoldScout-export 9^rdpahm3kbep1^26
 95^1^0^11^12^1436^0.5133^0.4662^1^Defias Smuggler^^
 119^1^0^10^10^1429^0.2427^0.8362^1^Longsnout^769:1:1,3171:1:1,6520:1:1^
 202^8^0^23^24^1431^0.8065^0.5782^8^Skeletal Horror^^
@@ -31,6 +31,7 @@ GoldScout-export 9^rdpahm3kbep1^25
 822^1^0^8^9^1429^0.2753^0.8110^1^Young Forest Bear^7073:1:1^
 834^1^0^10^11^1436^0.5922^0.3741^1^Coyote^2673:1:1^
 930^1^0^25^25^1431^0.8150^0.5318^1^Black Widow Hatchling^2251:1:1,3174:1:1^
+1112^1^0^24^24^1437^0.4683^0.6160^1^Leech Widow^9806:1:1^
 1179^1^0^19^19^1432^0.6495^0.1942^1^Mo'grosh Enforcer^2781:1:1^
 1189^2^0^17^17^1432^0.5961^0.2630^2^Black Bear Patriarch^3170:1:1,3173:1:1,9775:1:1^
 1191^2^0^14^15^1432^0.5001^0.5433^2^Mangy Mountain Boar^769:2:2,2677:2:2^
@@ -164,7 +165,10 @@ GoldScout-export 9^rdpahm3kbep1^25
 259269^3^0^38^39^2548^0.2677^0.5767^3^High Plains Buzzard^3786:1:1,5829:1:1^
 260235^1^0^42^42^2548^0.8460^0.5021^1^Trapclaw^12206:1:1,262889:1:1,268586:1:1^
 260244^1^0^42^42^2548^0.7435^0.7239^1^Monstrous Threshadon^268633:1:1^
+260322^1^0^0^0^0^0.0000^0.0000^0^^273022:1:1^
+260326^1^0^0^0^0^0.0000^0.0000^0^^270865:1:1,273029:1:1^
 260419^1^0^38^38^1446^0.6742^0.2390^1^Slugjaw^4338:1:1^
+260800^1^0^0^0^0^0.0000^0.0000^0^^3685:1:1^
 260968^6^0^41^42^2548^0.7607^0.2672^6^Twilight Mauler^4306:3:5,4338:1:2,248693:1:1^
 260969^4^0^39^40^2548^0.7441^0.2602^4^Twilight Instigator^4306:1:3^
 260995^3^2^42^43^2548^0.2677^0.3242^3^Ogre Miner^4306:1:2^
@@ -246,6 +250,7 @@ GoldScout-export 9^rdpahm3kbep1^25
 @i^3403^Ivory Boar Tusk
 @i^3667^Tender Crocolisk Meat
 @i^3671^Lifeless Skull
+@i^3685^Raptor Egg
 @i^3730^Big Bear Meat
 @i^3731^Lion Meat
 @i^3771^Wild Hog Shank
@@ -347,6 +352,7 @@ GoldScout-export 9^rdpahm3kbep1^25
 @i^9355^Hoop Earring
 @i^9775^Bandit Cinch of Shadow Protection
 @i^9794^Ivycloth Cloak of the Eagle
+@i^9806^Superior Gloves of Strength
 @i^9861^Archer's Gloves of the Whale
 @i^9891^Huntsman's Belt of Nature Protection
 @i^11167^Formula: Enchant Boots - Lesser Spirit
@@ -397,9 +403,12 @@ GoldScout-export 9^rdpahm3kbep1^25
 @i^268632^Beast Entrails
 @i^268633^Sea Monster's Head
 @i^268796^Smuggled Goods
+@i^270865^Titan Relic
 @i^271425^Blademaster's Banner
 @i^271650^Crawler Spittle
 @i^272190^Gronok's Key
+@i^273022^Supple Bellyskin Leggings
+@i^273029^Golemsight Long Gun
 @i^274291^Polished Skullcap
 @i^274292^Houndmaster Boomerang
 @i^281142^Merrick's Bow
@@ -472,6 +481,7 @@ GoldScout-export 9^rdpahm3kbep1^25
 @q^3403^0:15:0
 @q^3667^1:7:1
 @q^3671^0:15:0
+@q^3685^1:7:1
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3771^1:0:0
@@ -573,6 +583,7 @@ GoldScout-export 9^rdpahm3kbep1^25
 @q^9355^0:15:0
 @q^9775^2:4:0
 @q^9794^2:4:0
+@q^9806^2:4:0
 @q^9861^2:4:0
 @q^9891^2:4:0
 @q^11167^2:9:0
@@ -623,9 +634,12 @@ GoldScout-export 9^rdpahm3kbep1^25
 @q^268632^1:12:0
 @q^268633^1:12:0
 @q^268796^1:15:0
+@q^270865^1:12:0
 @q^271425^1:12:0
 @q^271650^1:12:0
 @q^272190^1:12:0
+@q^273022^3:4:0
+@q^273029^3:2:0
 @q^274291^3:4:0
 @q^274292^3:2:0
 @q^281142^1:15:0
@@ -890,6 +904,7 @@ GoldScout-export 9^rdpahm3kbep1^25
 @a^822^325:1
 @a^834^151:1
 @a^930^216:1
+@a^1112^249:1
 @a^1179^72:1
 @a^1189^111:1,112:1
 @a^1191^188:1,231:1
