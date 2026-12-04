@@ -1,4 +1,4 @@
-GoldScout-export 9^9qi6pwvjp78j^12
+GoldScout-export 9^9qi6pwvjp78j^13
 667^15^0^39^40^1434^0.4418^0.3648^15^Skullsplitter Warrior^1520:2:2,1524:3:3,2749:1:1,4306:3:6,4338:1:1,8151:3:3,12011:1:1,213545:1:1^
 669^3^0^41^42^1434^0.4623^0.3972^3^Skullsplitter Hunter^1524:2:2^
 670^1^0^41^42^1434^0.4581^0.4257^1^Skullsplitter Witch Doctor^^
@@ -42,6 +42,8 @@ GoldScout-export 9^9qi6pwvjp78j^12
 2536^2^0^43^44^1434^0.3433^0.5197^2^Jon-Jon the Crow^3925:1:1,4016:1:1^
 2537^1^0^43^44^1434^0.4018^0.5723^1^Chucky Ten Thumbs^3926:1:1^
 2635^1^0^38^38^1434^0.2193^0.1648^1^Elder Saltwater Crocolisk^4105:1:1^
+4344^1^0^39^39^1445^0.4925^0.5227^1^Mottled Drywallow Crocolisk^3667:1:1^
+4392^3^0^38^40^1445^0.4947^0.5485^3^Corrosive Swamp Ooze^3671:1:1,20766:1:1,280203:1:1^
 4723^1^0^38^38^1434^0.4268^0.1842^1^Foreman Cozzle^5851:1:1^
 6206^16^0^0^0^0^0.0000^0.0000^0^^929:1:1,1206:1:1,1712:1:1,1822:1:1,1823:1:1,2592:1:2,4306:5:7,9308:3:3,9309:2:2,211853:1:1,211854:1:1^
 6207^29^0^0^0^0^0.0000^0.0000^0^^929:1:1,1205:1:1,1712:1:1,1757:1:1,1777:1:1,1784:1:1,1800:1:1,1806:1:1,2592:5:8,3380:1:1,3381:1:1,3770:1:1,4306:5:9,6608:1:1,9308:13:13,9309:9:9,9808:1:1^
@@ -96,6 +98,7 @@ GoldScout-export 9^9qi6pwvjp78j^12
 @i^3380^Cross-stitched Belt
 @i^3381^Cross-stitched Bracers
 @i^3667^Tender Crocolisk Meat
+@i^3671^Lifeless Skull
 @i^3770^Mutton Chop
 @i^3771^Wild Hog Shank
 @i^3779^Hefty War Axe
@@ -174,6 +177,7 @@ GoldScout-export 9^9qi6pwvjp78j^12
 @i^15261^Sequoia Branch of the Beast
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^20766^Slimy Bag
 @i^21150^Iron Bound Trunk
 @i^21151^Rumsey Rum Black Label
 @i^211853^Scroll: VOCE WELL
@@ -188,6 +192,7 @@ GoldScout-export 9^9qi6pwvjp78j^12
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248709^Waylaid Crate: Expert Ingots
 @i^277986^Drum of Crude Oil
+@i^280203^Jameson's Training Sword
 @q^770^0:15:0
 @q^929^1:0:0
 @q^1205^1:0:0
@@ -231,6 +236,7 @@ GoldScout-export 9^9qi6pwvjp78j^12
 @q^3380^0:4:0
 @q^3381^0:4:0
 @q^3667^1:7:1
+@q^3671^0:15:0
 @q^3770^1:0:0
 @q^3771^1:0:0
 @q^3779^0:2:0
@@ -309,6 +315,7 @@ GoldScout-export 9^9qi6pwvjp78j^12
 @q^15261^2:2:0
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^20766^1:15:0
 @q^21150^1:15:0
 @q^21151^1:0:0
 @q^211853^1:0:0
@@ -323,9 +330,11 @@ GoldScout-export 9^9qi6pwvjp78j^12
 @q^248693^1:0:1
 @q^248709^2:0:1
 @q^277986^1:12:0
+@q^280203^1:12:0
 @m^1415^Eastern Kingdoms
 @m^1434^Stranglethorn Vale
 @m^1437^Wetlands
+@m^1445^Dustwallow Marsh
 @c^118^
 @c^724^
 @c^733^
@@ -1088,12 +1097,16 @@ GoldScout-export 9^9qi6pwvjp78j^12
 @a^2536^206:2
 @a^2537^228:1
 @a^2635^64:1
+@a^4344^209:1
+@a^4392^209:1,229:1,230:1
 @a^4723^68:1
 @a^6208^208:2
 @a^6210^208:1
 @a^6213^208:1
 @a^6221^208:8
 @a^6231^208:1
+@t^4344^1:43
+@t^4392^2:98
 @f^1434^0^34^161^3820:1:2,4603:9:9,6358:3:3,6359:5:5,6362:14:14,21150:1:1,21151:1:2^46:1,85:2,147:4,305:27
 @f^1437^0^22^163^6358:7:7,6359:1:1,6361:14:14^220:22
 @l^0^enUS
