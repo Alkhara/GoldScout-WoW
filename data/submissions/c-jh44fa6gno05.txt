@@ -1,4 +1,4 @@
-GoldScout-export 9^jh44fa6gno05^5
+GoldScout-export 9^jh44fa6gno05^6
 588^16^0^34^35^1434^0.2534^0.1105^16^Bloodscalp Scout^2734:1:1,3385:1:1,3771:1:1,3915:1:1,4306:3:5^
 595^8^0^34^35^1434^0.2572^0.1134^8^Bloodscalp Hunter^2740:1:1,2742:2:2,3801:1:1,3915:1:1,4306:3:5^
 597^4^0^36^37^1434^0.2466^0.1127^4^Bloodscalp Berserker^2730:1:1,4306:1:2^
@@ -34,6 +34,9 @@ GoldScout-export 9^jh44fa6gno05^5
 2359^10^0^32^33^1416^0.2367^0.5574^10^Elemental Slave^2838:3:5,3715:4:4,4553:3:3,4784:6:6,5741:2:7,7067:1:1,8150:5:5,262889:1:1^
 2423^1^0^41^41^1416^0.3936^0.1456^1^Lord Aliden Perenolde^^
 2431^1^0^37^37^1416^0.6271^0.4062^1^Jailor Borhuin^3704:1:1,4306:1:3^
+2572^39^0^35^36^1417^0.7795^0.3950^39^Drywhisker Kobold^1708:1:1,2592:4:8,3778:1:1,3792:1:1,4306:11:18,4435:12:12,4539:1:1,7909:1:1^
+2573^2^0^38^38^1417^0.8422^0.3282^2^Drywhisker Surveyor^1708:1:1,4306:1:3^
+2574^3^0^36^37^1417^0.8337^0.3361^3^Drywhisker Digger^4306:2:6^
 4260^1^0^37^37^1434^0.4361^0.2296^1^Venture Co. Shredder^4338:1:1^
 4341^1^0^35^36^1445^0.4848^0.2169^1^Drywallow Crocolisk^3667:1:1,12037:1:1^
 4342^1^0^36^37^1445^0.4940^0.2240^1^Drywallow Vicejaw^770:1:1^
@@ -84,8 +87,10 @@ GoldScout-export 9^jh44fa6gno05^5
 @i^3715^Bracers of Earth Binding
 @i^3745^Rune of Opening
 @i^3771^Wild Hog Shank
+@i^3778^Taut Compound Bow
 @i^3786^Shiny Dirk
 @i^3787^Stone Club
+@i^3792^Interlaced Belt
 @i^3801^Hardened Leather Boots
 @i^3806^Hardened Leather Shoulderpads
 @i^3810^Double Mail Bracers
@@ -99,6 +104,8 @@ GoldScout-export 9^jh44fa6gno05^5
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
+@i^4435^Mote of Myzrael
+@i^4539^Goldenbark Apple
 @i^4553^Jagged Piece of Stone
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
@@ -119,6 +126,7 @@ GoldScout-export 9^jh44fa6gno05^5
 @i^7067^Elemental Earth
 @i^7331^Phalanx Shield of the Channeler
 @i^7350^Disciple's Bracers
+@i^7909^Aquamarine
 @i^8150^Deeprock Salt
 @i^9760^Cadet Bracers
 @i^10285^Shadow Silk
@@ -175,8 +183,10 @@ GoldScout-export 9^jh44fa6gno05^5
 @q^3715^1:12:0
 @q^3745^1:12:0
 @q^3771^1:0:0
+@q^3778^0:2:0
 @q^3786^0:2:0
 @q^3787^0:2:0
+@q^3792^0:4:0
 @q^3801^0:4:0
 @q^3806^0:4:0
 @q^3810^0:4:0
@@ -190,6 +200,8 @@ GoldScout-export 9^jh44fa6gno05^5
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
+@q^4435^1:12:0
+@q^4539^1:0:0
 @q^4553^0:15:0
 @q^4585^0:15:0
 @q^4586^0:15:0
@@ -210,6 +222,7 @@ GoldScout-export 9^jh44fa6gno05^5
 @q^7067^1:7:1
 @q^7331^2:4:0
 @q^7350^1:4:0
+@q^7909^2:7:1
 @q^8150^1:7:1
 @q^9760^1:4:0
 @q^10285^1:7:1
@@ -233,6 +246,7 @@ GoldScout-export 9^jh44fa6gno05^5
 @q^262889^3:0:0
 @q^277957^1:12:0
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1434^Stranglethorn Vale
 @m^1436^Westfall
 @m^1445^Dustwallow Marsh
@@ -271,6 +285,9 @@ GoldScout-export 9^jh44fa6gno05^5
 @a^2359^204:3,205:1,224:4,225:1,245:1
 @a^2423^47:1
 @a^2431^172:1
+@a^2572^135:5,155:13,174:1,175:20
+@a^2573^136:1,137:1
+@a^2574^136:3
 @a^4260^88:1
 @a^4341^89:1
 @a^4342^89:1
@@ -317,6 +334,9 @@ GoldScout-export 9^jh44fa6gno05^5
 @t^2359^10:358
 @t^2423^1:68
 @t^2431^1:34
+@t^2572^34:2141
+@t^2573^2:219
+@t^2574^3:280
 @t^4260^1:30
 @t^4341^1:184
 @t^4342^1:66
