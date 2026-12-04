@@ -1,4 +1,4 @@
-GoldScout-export 9^7azxlxbo1gid^55
+GoldScout-export 9^7azxlxbo1gid^56
 30^3^0^5^6^1429^0.3509^0.6297^3^Forest Spider^2590:1:1,5465:3:4^
 94^2^0^5^6^1429^0.3580^0.6620^2^Defias Cutpurse^159:1:1,1378:1:1,2589:1:2^
 113^32^0^5^6^1429^0.4158^0.8353^32^Stonetusk Boar^769:14:14,771:2:2,3171:4:4^
@@ -68,7 +68,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 1557^14^0^40^41^1434^0.3340^0.6388^14^Elder Mistvale Gorilla^2799:5:5,3919:4:4,4096:6:6,4097:1:1,4735:1:1^
 1561^4^0^40^41^1434^0.2804^0.6989^4^Bloodsail Raider^3806:1:1,3864:1:1,4306:1:3,4338:1:1,9260:1:1^
 1562^4^0^40^41^1434^0.2767^0.6975^4^Bloodsail Mage^9260:1:1^
-1693^64^0^14^15^1432^0.5545^0.3767^64^Loch Crocolisk^818:1:1,2079:1:1,2924:25:25,2972:1:1,2974:1:1,2975:1:1,2978:1:1,3181:13:13,3401:20:20,4577:1:1,5212:1:1,6558:1:1,211787:1:1^
+1693^90^0^14^15^1432^0.5543^0.3796^90^Loch Crocolisk^818:1:1,2079:1:1,2924:39:39,2972:2:2,2974:1:1,2975:1:1,2976:1:1,2978:1:1,3181:19:19,3401:27:27,4569:1:1,4577:1:1,4683:1:1,5212:1:1,6378:1:1,6558:1:1,211780:1:1,211787:1:1^
 1718^4^0^3^4^1426^0.3517^0.6652^4^Rockjaw Raider^1364:1:1,1377:1:1,2589:1:1,2654:1:1^
 1729^2^0^0^0^0^0.0000^0.0000^0^^14166:1:1^
 1731^3^0^0^0^0^0.0000^0.0000^0^^1944:1:1,2589:1:3,2592:1:4,248702:1:1^
@@ -795,6 +795,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @i^2972^Spellbinder Gloves
 @i^2974^Hunting Pants
 @i^2975^Hunting Boots
+@i^2976^Hunting Gloves
 @i^2978^Veteran Leggings
 @i^2990^Burnished Leggings
 @i^3010^Fine Sand
@@ -913,7 +914,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
 @i^4561^Scalping Tomahawk of Healing
-@i^4569^Staunch Hammer of Healing
+@i^4569^Staunch Hammer of the Bear
 @i^4570^Birchwood Maul of Holy Wrath
 @i^4577^Compact Shotgun
 @i^4583^Thick Furry Mane
@@ -927,6 +928,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @i^4608^Raw Black Truffle
 @i^4633^Heavy Bronze Lockbox
 @i^4637^Steel Lockbox
+@i^4683^Spellbinder Cloak
 @i^4697^Burnished Girdle
 @i^4700^Inscribed Leather Spaulders
 @i^4735^Mistscape Cloak
@@ -983,6 +985,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @i^6320^Commander's Crest
 @i^6361^Raw Rainbow Fin Albacore
 @i^6375^Formula: Enchant Bracer - Lesser Spirit
+@i^6378^Seer's Cape
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
@@ -1606,6 +1609,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @q^2972^1:4:0
 @q^2974^2:4:0
 @q^2975^1:4:0
+@q^2976^2:4:0
 @q^2978^2:4:0
 @q^2990^2:4:0
 @q^3010^0:15:0
@@ -1738,6 +1742,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @q^4608^1:0:0
 @q^4633^2:15:0
 @q^4637^2:15:0
+@q^4683^1:4:0
 @q^4697^2:4:0
 @q^4700^1:4:0
 @q^4735^2:4:0
@@ -1794,6 +1799,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @q^6320^3:4:0
 @q^6361^1:7:1
 @q^6375^2:9:0
+@q^6378^2:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
 @q^6530^1:0:0
@@ -3700,7 +3706,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @a^1557^226:1,246:10,266:3
 @a^1561^265:2,285:2
 @a^1562^265:3,285:1
-@a^1693^91:4,131:1,150:20,151:26,170:10,172:1,212:1,231:1
+@a^1693^91:4,131:1,150:25,151:47,170:10,172:1,212:1,231:1
 @a^1718^247:1,267:2,286:1
 @a^1756^155:2,156:2,175:2
 @a^1783^227:3,309:4,310:3,329:8,330:1
@@ -3998,7 +4004,7 @@ GoldScout-export 9^7azxlxbo1gid^55
 @t^1201^1:124
 @t^1211^23:844
 @t^1397^3:161
-@t^1693^26:1535
+@t^1693^51:2530
 @t^1718^3:278
 @t^1783^2:40
 @t^1791^1:21

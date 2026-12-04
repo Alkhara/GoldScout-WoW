@@ -1,4 +1,4 @@
-GoldScout-export 9^t3355kyq7lep^14
+GoldScout-export 9^t3355kyq7lep^15
 1520^4^0^6^7^1420^0.4905^0.4283^4^Rattlecage Soldier^774:1:1,2212:1:1,2589:2:2^
 1522^2^0^7^8^1420^0.4869^0.4124^2^Darkeye Bonecaster^1417:1:1,2589:1:1^
 1525^5^0^5^6^1420^0.5445^0.5597^5^Rotting Dead^2589:2:2,2855:2:2,4604:1:1^
@@ -58,7 +58,9 @@ GoldScout-export 9^t3355kyq7lep^14
 3269^4^0^12^13^1413^0.5737^0.2468^4^Razormane Geomancer^^
 3271^2^0^14^14^1413^0.5865^0.2592^2^Razormane Mystic^^
 3276^9^0^14^15^1413^0.4074^0.1859^9^Witchwing Harpy^1497:1:1,2287:1:1,2589:2:6,4776:1:1,5064:1:1,5071:1:1,17056:1:1^
-3277^10^0^15^16^1413^0.4080^0.1820^10^Witchwing Roguefeather^2589:3:7,4776:1:1,5064:1:1,5114:1:1,17056:2:2^
+3277^12^0^15^16^1413^0.4081^0.1786^12^Witchwing Roguefeather^1737:1:1,2589:4:9,4776:1:1,5064:1:1,5114:2:2,17056:2:2^
+3278^17^0^16^17^1413^0.3925^0.1497^17^Witchwing Slayer^858:1:1,2079:1:1,2589:5:10,2592:4:6,2657:1:1,5065:6:6,5114:2:2,5115:1:1,5635:1:1,17056:6:6^
+3280^4^0^17^18^1413^0.3894^0.1344^4^Witchwing Windcaller^1788:1:1,2589:1:1,5115:1:1,17056:2:2^
 3281^3^0^4^4^1411^0.4034^0.6619^3^Sarkoth^1377:1:1,4862:1:1,4867:1:1,4905:2:2,7099:1:1,7100:1:1,7101:1:1^
 3284^8^0^14^15^1413^0.5261^0.1142^8^Venture Co. Drudger^1179:1:1,1497:1:1,2589:2:2^
 3285^16^0^13^14^1413^0.5262^0.1145^16^Venture Co. Peon^1735:1:1,2287:1:1,2589:4:9,4566:1:1^
@@ -113,6 +115,7 @@ GoldScout-export 9^t3355kyq7lep^14
 @i^779^Shiny Seashell
 @i^818^Tigerseye
 @i^828^Small Blue Pouch
+@i^858^Lesser Healing Potion
 @i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
 @i^1210^Shadowgem
@@ -142,8 +145,10 @@ GoldScout-export 9^t3355kyq7lep^14
 @i^1516^Worn Hatchet
 @i^1731^Worn Mail Boots
 @i^1735^Worn Mail Pants
+@i^1737^Worn Mail Vest
+@i^1788^Patched Leather Boots
 @i^2070^Darnassian Bleu
-@i^2079^Sergeant's Warhammer of Fire Protection
+@i^2079^Sergeant's Warhammer of Strength
 @i^2138^Sharpened Letter Opener
 @i^2210^Battered Buckler
 @i^2212^Cracked Buckler
@@ -161,6 +166,7 @@ GoldScout-export 9^t3355kyq7lep^14
 @i^2650^Flimsy Chain Boots
 @i^2652^Flimsy Chain Cloak
 @i^2656^Flimsy Chain Vest
+@i^2657^Red Leather Bag
 @i^2672^Stringy Wolf Meat
 @i^2763^Fisherman Knife
 @i^2773^Cracked Shortbow
@@ -221,6 +227,7 @@ GoldScout-export 9^t3355kyq7lep^14
 @i^5055^Intact Raptor Horn
 @i^5063^Kreenig Snarlsnout's Tusk
 @i^5064^Witchwing Talon
+@i^5065^Harpy Lieutenant Ring
 @i^5071^Shadow Wand
 @i^5084^Baron Longshore's Head
 @i^5086^Zhevra Hooves
@@ -228,6 +235,7 @@ GoldScout-export 9^t3355kyq7lep^14
 @i^5089^Console Key
 @i^5096^Prowler Claws
 @i^5114^Severed Talon
+@i^5115^Broken Wishbone
 @i^5118^Large Flat Tooth
 @i^5120^Long Tail Hair
 @i^5124^Small Raptor Tooth
@@ -287,6 +295,7 @@ GoldScout-export 9^t3355kyq7lep^14
 @q^779^0:15:0
 @q^818^2:7:1
 @q^828^1:1:0
+@q^858^1:0:0
 @q^1179^1:0:0
 @q^1181^1:0:0
 @q^1210^2:7:1
@@ -316,6 +325,8 @@ GoldScout-export 9^t3355kyq7lep^14
 @q^1516^0:2:0
 @q^1731^0:4:0
 @q^1735^0:4:0
+@q^1737^0:4:0
+@q^1788^0:4:0
 @q^2070^1:0:0
 @q^2079^2:2:0
 @q^2138^0:2:0
@@ -335,6 +346,7 @@ GoldScout-export 9^t3355kyq7lep^14
 @q^2650^0:4:0
 @q^2652^0:4:0
 @q^2656^0:4:0
+@q^2657^1:1:0
 @q^2672^1:7:1
 @q^2763^0:2:0
 @q^2773^0:2:0
@@ -395,6 +407,7 @@ GoldScout-export 9^t3355kyq7lep^14
 @q^5055^1:12:0
 @q^5063^1:12:0
 @q^5064^1:12:0
+@q^5065^1:12:0
 @q^5071^2:2:0
 @q^5084^1:12:0
 @q^5086^1:12:0
@@ -402,6 +415,7 @@ GoldScout-export 9^t3355kyq7lep^14
 @q^5089^1:13:0
 @q^5096^1:12:0
 @q^5114^0:15:0
+@q^5115^0:15:0
 @q^5118^0:15:0
 @q^5120^0:15:0
 @q^5124^0:15:0
@@ -1111,7 +1125,9 @@ GoldScout-export 9^t3355kyq7lep^14
 @a^3269^91:2,111:2
 @a^3271^111:2
 @a^3276^68:9
-@a^3277^68:10
+@a^3277^68:12
+@a^3278^47:9,67:7,68:1
+@a^3280^47:4
 @a^3281^268:3
 @a^3284^50:8
 @a^3285^50:16
@@ -1175,7 +1191,9 @@ GoldScout-export 9^t3355kyq7lep^14
 @t^3269^2:60
 @t^3271^1:30
 @t^3276^9:520
-@t^3277^10:353
+@t^3277^11:379
+@t^3278^17:530
+@t^3280^4:76
 @t^3281^1:196
 @t^3284^8:230
 @t^3285^16:472

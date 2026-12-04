@@ -1,4 +1,4 @@
-GoldScout-export 9^ou9u1l3dz0p0^26
+GoldScout-export 9^ou9u1l3dz0p0^28
 705^10^0^1^1^1426^0.2940^0.7386^10^Ragged Young Wolf^750:8:8,1366:1:1,2211:1:1,4865:5:5,7073:3:3,7074:2:2^
 706^17^0^3^4^1426^0.2530^0.7953^17^Frostmane Troll Whelp^117:8:8,1366:1:1,1368:1:1,1369:1:1,2589:6:6^
 708^12^0^3^3^1426^0.2118^0.7090^12^Small Crag Boar^117:1:1,1367:1:1,1374:1:1,1378:1:1,4865:8:8,7098:6:6^
@@ -13,6 +13,7 @@ GoldScout-export 9^ou9u1l3dz0p0^26
 1201^3^0^7^8^1426^0.3324^0.3729^3^Snow Leopard^4813:1:1,4814:2:2^
 1718^1^0^3^3^1426^0.3575^0.6447^1^Rockjaw Raider^^
 2529^2^0^0^0^0^0.0000^0.0000^0^^1752:1:1,3198:1:1,3770:1:1^
+2648^1^0^50^51^1425^0.5557^0.8467^1^Vilebranch Aman'zasi Guard^^
 3859^5^0^0^0^0^0.0000^0.0000^0^^1777:1:1,3770:1:1^
 3927^1^0^0^0^0^0.0000^0.0000^0^^1800:1:1,3748:1:1,3770:1:1^
 4274^1^0^0^0^0^0.0000^0.0000^0^^1015:1:1,3402:1:1,273646:1:1^
@@ -27,6 +28,7 @@ GoldScout-export 9^ou9u1l3dz0p0^26
 7439^2^0^56^57^1452^0.6723^0.3571^2^Winterfall Shaman^14047:1:3^
 7440^3^0^55^56^1452^0.6671^0.3567^3^Winterfall Den Watcher^20742:1:1^
 7800^1^0^0^0^0^0.0000^0.0000^0^^7368:1:1,9461:1:1,9835:1:1^
+7995^1^0^51^51^1425^0.5910^0.7821^1^Vile Priestess Hexx^4338:1:3,8152:1:1,9259:1:1^
 8560^5^0^57^58^1423^0.6163^0.1086^5^Mossflayer Scout^8952:2:2,14047:2:3^
 8561^8^0^58^59^1423^0.6308^0.0900^8^Mossflayer Shadowhunter^3971:1:1,10305:1:1,14047:3:4^
 8562^4^0^57^59^1423^0.6168^0.1331^4^Mossflayer Cannibal^14047:1:2,248696:1:1^
@@ -323,6 +325,7 @@ GoldScout-export 9^ou9u1l3dz0p0^26
 @i^8113^Hibernal Robe
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
+@i^8152^Flask of Big Mojo
 @i^8269^Ebonhold Boots
 @i^8298^Traveler's Gloves
 @i^8305^Hero's Gauntlets
@@ -331,6 +334,7 @@ GoldScout-export 9^ou9u1l3dz0p0^26
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
+@i^9259^Troll Tribal Necklace
 @i^9461^Charged Gear of the Sorcerer
 @i^9835^Scaled Leather Tunic of the Bandit
 @i^9840^Banded Girdle of the Defender
@@ -678,6 +682,7 @@ GoldScout-export 9^ou9u1l3dz0p0^26
 @q^8113^2:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
+@q^8152^1:7:1
 @q^8269^2:4:0
 @q^8298^2:4:0
 @q^8305^2:4:0
@@ -686,6 +691,7 @@ GoldScout-export 9^ou9u1l3dz0p0^26
 @q^8950^1:0:0
 @q^8952^1:0:0
 @q^8953^1:0:0
+@q^9259^1:15:0
 @q^9461^3:4:0
 @q^9835^2:4:0
 @q^9840^2:4:0
@@ -934,6 +940,7 @@ GoldScout-export 9^ou9u1l3dz0p0^26
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
 @m^1423^Eastern Plaguelands
+@m^1425^The Hinterlands
 @m^1426^Dun Morogh
 @m^1427^Searing Gorge
 @m^1434^Stranglethorn Vale
@@ -1730,9 +1737,11 @@ GoldScout-export 9^ou9u1l3dz0p0^26
 @a^1196^146:1,166:1,167:1
 @a^1201^146:1,147:1,166:1
 @a^1718^247:1
+@a^2648^331:1
 @a^7438^153:5
 @a^7439^153:2
 @a^7440^153:3
+@a^7995^311:1
 @a^8560^32:3,52:2
 @a^8561^32:7,52:1
 @a^8562^52:4
