@@ -1,4 +1,4 @@
-GoldScout-export 9^1p345r0sgw5v^48
+GoldScout-export 9^1p345r0sgw5v^49
 92^10^0^39^40^1418^0.1540^0.3451^10^Rock Elemental^4553:5:5,4627:3:3,4784:4:4,7067:1:1,7912:2:2,8150:2:2^
 587^6^0^33^34^1434^0.3270^0.1613^6^Bloodscalp Warrior^1519:3:3,3901:2:2,3915:2:2,4306:3:4^
 588^13^0^34^35^1434^0.2564^0.1191^13^Bloodscalp Scout^1519:1:1,2592:1:2,2732:1:1,3771:1:1,3797:1:1,3915:3:3,4306:3:4^
@@ -412,7 +412,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 247033^2^0^53^53^1447^0.7065^0.3045^2^Bloodshrike^^
 247470^3^0^50^51^1447^0.4862^0.4799^3^Makrinni Burrower^8959:1:2,246684:1:1^
 248041^4^0^56^57^2482^0.7609^0.7619^4^Hyjal Stag^5119:2:2,5471:3:3,5566:1:1,251641:2:2^
-248395^3^0^55^56^2482^0.6970^0.7024^3^Tainted Shrubbery^10286:1:1,13446:1:1,13466:1:1,247892:1:1^
+248395^21^0^55^56^2482^0.6725^0.7018^21^Tainted Shrubbery^8766:1:1,8839:1:1,10286:8:8,13444:1:1,13446:1:1,13466:1:1,13821:1:1,247892:11:11,248696:1:1,248711:1:1^
 249051^1^0^57^57^2482^0.6558^0.7458^1^Celastrus the Bitter^282028:1:1^
 250483^1^0^0^0^0^0.0000^0.0000^0^^271202:1:1^
 250484^5^0^0^0^0^0.0000^0.0000^0^^1512:1:1,1732:1:1,3167:3:3,3931:1:1^
@@ -800,6 +800,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @i^8831^Purple Lotus
 @i^8836^Arthas' Tears
 @i^8838^Sungrass
+@i^8839^Blindweed
 @i^8948^Dried King Bolete
 @i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
@@ -894,6 +895,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @i^12829^Winterfall Crate
 @i^12840^Minion's Scourgestone
 @i^13443^Superior Mana Potion
+@i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
 @i^13466^Plaguebloom
 @i^13542^Demon Box
@@ -902,6 +904,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @i^13760^Raw Sunscale Salmon
 @i^13815^Some Rune
 @i^13819^Balanced War Axe
+@i^13821^Bulky Maul
 @i^13886^37 Pound Redgill
 @i^14047^Runecloth
 @i^14246^Darkmist Wizard Hat of the Sorcerer
@@ -984,6 +987,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
 @i^248710^Waylaid Crate: Expert Parts
+@i^248711^Waylaid Crate: Artisan Fabrics
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^250181^Recipe: Raging Raptor Ribs
 @i^251396^Plans: Shining Mithril Pants
@@ -1337,6 +1341,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @q^8831^1:7:1
 @q^8836^1:7:1
 @q^8838^1:7:1
+@q^8839^1:7:1
 @q^8948^1:0:0
 @q^8952^1:0:0
 @q^8953^1:0:0
@@ -1431,6 +1436,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @q^12829^1:12:0
 @q^12840^1:12:0
 @q^13443^1:0:0
+@q^13444^1:0:0
 @q^13446^1:0:0
 @q^13466^1:7:1
 @q^13542^1:12:0
@@ -1439,6 +1445,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @q^13760^1:7:1
 @q^13815^1:12:0
 @q^13819^0:2:0
+@q^13821^0:2:0
 @q^13886^1:15:0
 @q^14047^1:7:1
 @q^14246^2:4:0
@@ -1521,6 +1528,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^248710^2:0:1
+@q^248711^2:0:1
 @q^248712^2:0:1
 @q^250181^1:9:0
 @q^251396^2:9:0
@@ -2171,7 +2179,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @a^247033^114:1,134:1
 @a^247470^169:1,189:1,209:1
 @a^248041^314:1,315:3
-@a^248395^273:2,294:1
+@a^248395^272:4,273:5,292:1,293:5,294:6
 @a^249051^293:1
 @a^254560^189:2,209:4
 @a^255769^225:3,226:3,245:1,246:3,266:5
@@ -2422,7 +2430,7 @@ GoldScout-export 9^1p345r0sgw5v^48
 @t^247033^2:1
 @t^247470^3:141
 @t^248041^3:440
-@t^248395^3:228
+@t^248395^19:1153
 @t^261914^1:196
 @t^269254^1:161
 @t^270772^1:16
