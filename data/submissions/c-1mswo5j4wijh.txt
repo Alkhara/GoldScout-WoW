@@ -1,4 +1,4 @@
-GoldScout-export 9^1mswo5j4wijh^30
+GoldScout-export 9^1mswo5j4wijh^31
 232^1^0^23^23^1424^0.3468^0.3551^1^Farmer Ray^2592:1:2^
 1501^8^0^1^1^1420^0.3137^0.6281^8^Mindless Zombie^159:3:3,1372:1:1,1374:1:1,1377:2:2,2589:2:2,3363:1:1^
 1502^9^0^1^2^1420^0.3201^0.6225^9^Wretched Zombie^159:1:1,1374:1:1,2589:2:2,4604:2:2^
@@ -225,8 +225,9 @@ GoldScout-export 9^1mswo5j4wijh^30
 4196^3^0^22^22^1413^0.4292^0.6944^3^Silithid Swarm^^
 4249^2^0^28^29^1441^0.6058^0.5932^2^Pesterhide Snarler^5637:1:1^
 4263^6^0^14^14^1442^0.4865^0.4449^6^Deepmoss Hatchling^^
-4281^3^0^29^30^1420^0.8344^0.3542^3^Scarlet Scout^4306:2:8,5805:2:2,6611:1:1^
-4282^1^0^30^30^1420^0.8451^0.3608^1^Scarlet Magician^5805:1:1^
+4280^5^0^29^29^1420^0.8257^0.3358^5^Scarlet Preserver^4306:2:7,5805:3:3^
+4281^12^0^29^30^1420^0.8344^0.3551^12^Scarlet Scout^1707:1:1,3380:1:1,4306:3:10,4338:1:1,5805:5:5,6611:1:1,215374:1:1,248705:1:1^
+4282^10^0^29^30^1420^0.8312^0.3440^10^Scarlet Magician^1784:1:1,2221:1:1,3210:1:1,4306:3:9,5805:6:6,6617:1:1,248686:1:1^
 4283^2^0^30^31^1420^0.8501^0.3101^1^Scarlet Sentry^1710:1:1,5805:1:1^
 4285^1^0^30^30^1420^0.8503^0.3121^1^Scarlet Disciple^4306:1:1,5805:1:1^
 4306^4^0^0^0^0^0.0000^0.0000^0^^1708:1:1,4306:1:2,5805:4:4^
@@ -479,6 +480,7 @@ GoldScout-export 9^1mswo5j4wijh^30
 @i^2214^Wooden Buckler
 @i^2215^Wooden Shield
 @i^2220^Box Shield
+@i^2221^Targe Shield
 @i^2222^Tower Shield
 @i^2251^Gooey Spider Leg
 @i^2287^Haunch of Meat
@@ -543,6 +545,7 @@ GoldScout-export 9^1mswo5j4wijh^30
 @i^3174^Spider Ichor
 @i^3182^Spider's Silk
 @i^3205^Inscribed Leather Bracers
+@i^3210^Brutal War Axe of the Bandit
 @i^3218^Pyrewood Shackle
 @i^3236^Rot Hide Ichor
 @i^3253^Grizzled Bear Heart
@@ -716,6 +719,7 @@ GoldScout-export 9^1mswo5j4wijh^30
 @i^6578^Defender Leggings of the Bear
 @i^6598^Dervish Buckler of the Champion
 @i^6611^Sage's Sash of the Sorcerer
+@i^6617^Sage's Mantle of the Physician
 @i^6679^Armor Piercer
 @i^6681^Thornspike
 @i^6693^Agamaggan's Clutch
@@ -802,12 +806,14 @@ GoldScout-export 9^1mswo5j4wijh^30
 @i^213422^Illegible Recipe
 @i^213544^Scroll: TOPAZ YORAK
 @i^213546^Scroll: SHOOBEEDOOP
+@i^215374^Ancestral Sword
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248684^Waylaid Crate: Apprentice Textiles
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248689^Waylaid Crate: Journeyman Curiosities
+@i^248705^Waylaid Crate: Journeyman Fabrics
 @i^251335^Plans: Sterling Silver Boots
 @i^251961^Arcane Mote
 @i^252818^Pattern: Stormrider's Leather Helm
@@ -955,6 +961,7 @@ GoldScout-export 9^1mswo5j4wijh^30
 @q^2214^0:4:0
 @q^2215^0:4:0
 @q^2220^0:4:0
+@q^2221^0:4:0
 @q^2222^0:4:0
 @q^2251^1:7:1
 @q^2287^1:0:0
@@ -1019,6 +1026,7 @@ GoldScout-export 9^1mswo5j4wijh^30
 @q^3174^1:7:1
 @q^3182^1:7:1
 @q^3205^2:4:0
+@q^3210^2:2:0
 @q^3218^1:12:0
 @q^3236^1:12:0
 @q^3253^1:12:0
@@ -1192,6 +1200,7 @@ GoldScout-export 9^1mswo5j4wijh^30
 @q^6578^2:4:0
 @q^6598^2:4:0
 @q^6611^2:4:0
+@q^6617^2:4:0
 @q^6679^2:2:0
 @q^6681^3:2:0
 @q^6693^3:4:0
@@ -1278,12 +1287,14 @@ GoldScout-export 9^1mswo5j4wijh^30
 @q^213422^1:12:0
 @q^213544^1:0:0
 @q^213546^1:0:0
+@q^215374^1:2:0
 @q^248683^1:0:1
 @q^248684^1:0:1
 @q^248686^1:0:1
 @q^248687^1:0:1
 @q^248688^1:0:1
 @q^248689^1:0:1
+@q^248705^2:0:1
 @q^251335^2:9:0
 @q^251961^1:12:0
 @q^252818^3:9:0
@@ -3586,8 +3597,9 @@ GoldScout-export 9^1mswo5j4wijh^30
 @a^4196^268:3
 @a^4249^232:2
 @a^4263^169:3,170:1,189:2
-@a^4281^136:1,156:2
-@a^4282^156:1
+@a^4280^116:1,136:3,156:1
+@a^4281^116:1,136:2,156:9
+@a^4282^116:1,136:3,156:6
 @a^4283^137:1
 @a^4285^137:1
 @a^4479^150:1
@@ -3656,6 +3668,9 @@ GoldScout-export 9^1mswo5j4wijh^30
 @t^3198^9:138
 @t^3240^2:62
 @t^4129^1:65
+@t^4280^5:917
+@t^4281^8:1561
+@t^4282^9:1332
 @t^8996^8:164
 @t^203139^1:19
 @f^1413^0^8^166^6358:4:4,20708:1:1,20709:3:6^152:4,192:4
