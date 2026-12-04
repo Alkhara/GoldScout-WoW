@@ -1,8 +1,10 @@
-GoldScout-export 9^l1xerr7c9o2u^8
+GoldScout-export 9^l1xerr7c9o2u^9
 428^1^0^18^18^1433^0.4746^0.3321^1^Dire Condor^1080:1:1,1464:1:1,4776:1:1,6889:1:1^
-431^1^0^26^26^1433^0.8115^0.5601^1^Shadowhide Slayer^^
+431^4^0^25^26^1433^0.7811^0.4944^4^Shadowhide Slayer^2589:1:3^
+432^2^0^24^24^1433^0.7658^0.4035^2^Shadowhide Brute^2592:1:1,4306:1:1^
 440^1^0^19^19^1433^0.3537^0.4066^1^Blackrock Grunt^2592:1:1^
 550^1^0^15^15^1436^0.4397^0.6086^1^Defias Messenger^1381:1:1,1497:1:1^
+568^4^0^24^25^1433^0.7460^0.4412^4^Shadowhide Warrior^2175:1:1,2589:2:5,2592:1:2^
 589^2^0^14^15^1436^0.4390^0.6927^2^Defias Pillager^^
 594^2^0^15^15^1415^0.4122^0.7919^2^Defias Henchman^915:1:1,1734:1:1^
 598^15^0^0^0^0^0.0000^0.0000^0^^414:1:1,915:2:2,1813:1:1,2589:2:3,2592:1:2,6548:1:1,6564:1:1,211853:1:1^
@@ -74,6 +76,7 @@ GoldScout-export 9^l1xerr7c9o2u^8
 @i^1875^Thistlenettle's Badge
 @i^1894^Miners' Union Card
 @i^2079^Sergeant's Warhammer of Defense
+@i^2175^Shadowhide Battle Axe
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
 @i^2455^Minor Mana Potion
@@ -93,6 +96,7 @@ GoldScout-export 9^l1xerr7c9o2u^8
 @i^3365^Frayed Bracers
 @i^3637^Head of VanCleef
 @i^3644^Barbaric Cloth Bracers
+@i^4306^Silk Cloth
 @i^4566^Sturdy Quarterstaff of the Gorilla
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
@@ -165,6 +169,7 @@ GoldScout-export 9^l1xerr7c9o2u^8
 @q^1875^1:12:0
 @q^1894^1:12:0
 @q^2079^2:2:0
+@q^2175^2:2:0
 @q^2210^0:4:0
 @q^2211^0:4:0
 @q^2455^1:0:0
@@ -184,6 +189,7 @@ GoldScout-export 9^l1xerr7c9o2u^8
 @q^3365^0:4:0
 @q^3637^1:12:0
 @q^3644^1:4:0
+@q^4306^1:7:1
 @q^4566^2:2:0
 @q^4775^0:15:0
 @q^4776^0:15:0
@@ -1469,9 +1475,11 @@ GoldScout-export 9^l1xerr7c9o2u^8
 @c^279982^
 @c^286152^
 @a^428^129:1
-@a^431^236:1
+@a^431^175:1,194:1,216:1,236:1
+@a^432^175:2
 @a^440^167:1
 @a^550^248:1
+@a^568^174:1,175:2,214:1
 @a^589^268:2
 @a^594^308:2
 @a^619^308:1
@@ -1501,6 +1509,9 @@ GoldScout-export 9^l1xerr7c9o2u^8
 @a^10160^189:1
 @a^14272^129:1
 @t^428^1:124
+@t^431^3:374
+@t^432^1:68
+@t^568^4:322
 @t^589^1:111
 @t^619^1:81
 @t^824^9:464
