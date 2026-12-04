@@ -1,4 +1,4 @@
-GoldScout-export 9^qe145q2ufm30^49
+GoldScout-export 9^qe145q2ufm30^50
 772^1^0^37^37^1434^0.3868^0.3731^1^Tigresa de Tuercespina^^
 1488^11^3^43^44^1434^0.3880^0.5758^11^Zombi Zanzil^2751:1:1,4016:2:2,4306:1:2,4338:1:2,4608:1:1,6530:2:2,7972:1:1^
 1489^14^0^43^44^1434^0.3920^0.5780^14^Cazador Zanzil^2728:1:1,4016:4:4,4306:2:3,4338:3:5,6530:2:2,7972:1:1,9908:1:1^
@@ -384,7 +384,7 @@ GoldScout-export 9^qe145q2ufm30^49
 237736^6^1^50^51^1447^0.4730^0.2981^6^Chamán Faucenegra^3928:1:1,4338:2:5^19775:1:1
 237738^1^0^51^52^1447^0.4798^0.3195^1^Ursa Faucenegra^14047:1:1^
 239942^1^1^52^52^1447^0.3816^0.4889^1^Lady Sesspira^^
-243509^8^0^56^57^2482^0.4586^0.7941^8^Babosa tóxica^20768:1:1^
+243509^24^0^56^57^2482^0.4588^0.8173^24^Babosa tóxica^3671:2:2,8081:1:1,20763:4:4,20768:1:1,20770:2:2,273008:8:8^
 244530^1^0^56^56^2482^0.4265^0.8664^1^Oso de Hyjal corrupto^11408:1:1^
 246920^2^1^52^53^1447^0.6686^0.2821^2^Arcanista elfo de sangre^14047:1:1,246680:1:1^16885:1:1
 246991^1^0^53^53^1447^0.5678^0.2717^1^Magistrix Yelmalcón^246721:1:1^
@@ -801,6 +801,7 @@ GoldScout-export 9^qe145q2ufm30^49
 @i^7972^Icor de no-muerto
 @i^7973^Almeja de boca grande
 @i^7990^Diseño: yelmo de mitril pesado
+@i^8081^Cinturón de placas ligeras
 @i^8125^Brazales de mirmidón
 @i^8146^Garra maligna
 @i^8150^Sal de roca
@@ -994,6 +995,7 @@ GoldScout-export 9^qe145q2ufm30^49
 @i^20763^Arma rota
 @i^20767^Bolsa cubierta de suciedad
 @i^20768^Bolsa de mocos
+@i^20770^Icor verde burbujeante
 @i^21151^Ron Rumsey etiqueta negra
 @i^21153^Sabiola cruda superior
 @i^21228^Baúl de mitril abollado
@@ -1066,6 +1068,7 @@ GoldScout-export 9^qe145q2ufm30^49
 @i^271776^Veneno de víbora del claro
 @i^271793^Pluma de águila ratonera de las llanuras
 @i^271828^Colmillo de faucespectral
+@i^273008^Moco de baba vil
 @i^273137^Cubo de Skum
 @i^273290^Huesos de Frezzlie Pompazumbido
 @i^273291^Huesos de Tyaeha Pactoscuro
@@ -1408,6 +1411,7 @@ GoldScout-export 9^qe145q2ufm30^49
 @q^7972^1:7:1
 @q^7973^1:7:0
 @q^7990^2:9:0
+@q^8081^0:4:0
 @q^8125^2:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
@@ -1601,6 +1605,7 @@ GoldScout-export 9^qe145q2ufm30^49
 @q^20763^0:15:0
 @q^20767^1:15:0
 @q^20768^1:15:0
+@q^20770^0:15:0
 @q^21151^1:0:0
 @q^21153^1:7:1
 @q^21228^1:15:0
@@ -1673,6 +1678,7 @@ GoldScout-export 9^qe145q2ufm30^49
 @q^271776^1:12:0
 @q^271793^1:12:0
 @q^271828^1:12:0
+@q^273008^1:12:0
 @q^273137^3:4:0
 @q^273290^1:12:0
 @q^273291^1:12:0
@@ -3002,7 +3008,7 @@ GoldScout-export 9^qe145q2ufm30^49
 @a^237736^88:1,129:5
 @a^237738^129:1
 @a^239942^187:1
-@a^243509^289:1,309:2,328:2,329:3
+@a^243509^289:1,309:2,328:6,329:10,348:4,349:1
 @a^244530^348:1
 @a^246920^113:2
 @a^246991^111:1
@@ -3155,7 +3161,7 @@ GoldScout-export 9^qe145q2ufm30^49
 @t^237736^6:464
 @t^237738^1:33
 @t^239942^1:1
-@t^243509^7:329
+@t^243509^14:516
 @t^244530^1:310
 @t^246920^2:147
 @t^247006^1:2
