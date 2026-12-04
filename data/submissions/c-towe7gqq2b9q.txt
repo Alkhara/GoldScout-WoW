@@ -1,4 +1,4 @@
-GoldScout-export 9^towe7gqq2b9q^78
+GoldScout-export 9^towe7gqq2b9q^81
 92^22^0^39^40^1418^0.1448^0.3432^22^Rock Elemental^4552:5:5,4553:8:8,4627:3:3,4784:13:13,7067:3:3,7848:3:3,7912:3:4,8150:3:3^
 594^1^0^16^16^1415^0.4103^0.7965^1^Defias Henchman^2589:1:3^
 598^24^0^0^0^0^0.0000^0.0000^0^^414:1:1,858:2:2,1815:2:2,2589:7:14,2592:5:6,2836:1:5,2838:1:1,248685:1:1^
@@ -493,6 +493,12 @@ GoldScout-export 9^towe7gqq2b9q^78
 7273^1^0^0^0^0^0.0000^0.0000^0^^8707:1:1,9467:1:1^
 7275^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,9470:1:1^
 7286^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4599:1:1^
+7438^6^0^57^58^1452^0.6591^0.3813^6^Winterfall Ursa^12771:1:1,12820:1:1,14047:3:8^
+7439^5^0^56^57^1452^0.6736^0.3713^5^Winterfall Shaman^12820:2:2,13821:1:1,14047:1:3^
+7440^6^0^55^56^1452^0.6714^0.3599^6^Winterfall Den Watcher^12820:2:2,14047:1:1^
+7458^32^0^55^56^1452^0.6615^0.4247^32^Ice Thistle Yeti^8146:1:1,10305:1:1,12366:9:9,15229:1:1,15681:1:1,248699:1:1^
+7459^2^0^56^57^1452^0.6692^0.4520^2^Ice Thistle Matriarch^^
+7460^3^0^57^58^1452^0.6572^0.4247^3^Ice Thistle Patriarch^^
 7584^2^0^44^46^1444^0.5794^0.7418^2^Wandering Forest Walker^9590:2:2,9592:1:1^
 7604^1^0^0^0^0^0.0000^0.0000^0^^3927:1:1,8548:1:1,9242:1:1,254048:1:1,274646:1:1^
 7725^6^0^42^43^1444^0.6738^0.4649^6^Grimtotem Raider^1645:1:1,9460:4:6^
@@ -1225,9 +1231,12 @@ GoldScout-export 9^towe7gqq2b9q^78
 @i^12230^Felwood Slime Sample
 @i^12235^Un'Goro Slime Sample
 @i^12243^Smoldering Claw
+@i^12366^Thick Yeti Fur
 @i^12465^Nightfall Drape
 @i^12662^Demonic Rune
 @i^12684^Plans: Thorium Bracers
+@i^12771^Empty Firewater Flask
+@i^12820^Winterfall Firewater
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
 @i^13463^Dreamfoil
@@ -1236,6 +1245,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @i^13815^Some Rune
 @i^13816^Fine Longsword
 @i^13818^Jagged Axe
+@i^13821^Bulky Maul
 @i^13822^Spiked Dagger
 @i^14047^Runecloth
 @i^14124^Ritual Gloves of Intellect
@@ -1267,6 +1277,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @i^15211^Militant Shortsword of the Wolf
 @i^15215^Furious Falchion of the Monkey
 @i^15226^Giant Club of the Bear
+@i^15229^Blesswind Hammer of Intellect
 @i^15270^Gigantic War Axe of Intellect
 @i^15279^Ivory Wand of Intellect
 @i^15287^Crusader Bow of Nature Protection
@@ -1278,6 +1289,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @i^15615^Bonelink Helmet of Intellect
 @i^15616^Bonelink Legplates of the Gorilla
 @i^15617^Bonelink Epaulets of the Channeler
+@i^15681^Triumphant Cloak of the Bandit
 @i^15732^Pattern: Volcanic Leggings
 @i^15849^Ghost-o-plasm
 @i^15918^Conjurer's Sphere of the Channeler
@@ -1343,6 +1355,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248698^Waylaid Crate: Artisan Textiles
+@i^248699^Waylaid Crate: Artisan Curiosities
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248705^Waylaid Crate: Journeyman Fabrics
 @i^248706^Waylaid Crate: Journeyman Ingots
@@ -1996,9 +2009,12 @@ GoldScout-export 9^towe7gqq2b9q^78
 @q^12230^1:12:0
 @q^12235^1:12:0
 @q^12243^3:2:0
+@q^12366^1:12:0
 @q^12465^3:4:0
 @q^12662^2:7:1
 @q^12684^2:9:0
+@q^12771^1:12:0
+@q^12820^1:0:0
 @q^13443^1:0:0
 @q^13446^1:0:0
 @q^13463^1:7:1
@@ -2007,6 +2023,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @q^13815^1:12:0
 @q^13816^0:2:0
 @q^13818^0:2:0
+@q^13821^0:2:0
 @q^13822^0:2:0
 @q^14047^1:7:1
 @q^14124^2:4:0
@@ -2038,6 +2055,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @q^15211^2:2:0
 @q^15215^2:2:0
 @q^15226^2:2:0
+@q^15229^2:2:0
 @q^15270^2:2:0
 @q^15279^2:2:0
 @q^15287^2:2:0
@@ -2049,6 +2067,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @q^15615^2:4:0
 @q^15616^2:4:0
 @q^15617^2:4:0
+@q^15681^2:4:0
 @q^15732^2:9:0
 @q^15849^1:12:0
 @q^15918^2:4:0
@@ -2114,6 +2133,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @q^248694^1:0:1
 @q^248696^1:0:1
 @q^248698^1:0:1
+@q^248699^1:0:1
 @q^248702^2:0:1
 @q^248705^2:0:1
 @q^248706^2:0:1
@@ -2207,6 +2227,7 @@ GoldScout-export 9^towe7gqq2b9q^78
 @m^1447^Azshara
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
+@m^1452^Winterspring
 @m^2548^Riverglades
 @m^2652^Shen'dralas
 @c^118^
@@ -3254,6 +3275,12 @@ GoldScout-export 9^towe7gqq2b9q^78
 @a^7156^32:8,52:1
 @a^7157^32:9,52:6
 @a^7158^32:9,52:2
+@a^7438^153:6
+@a^7439^153:5
+@a^7440^133:1,153:5
+@a^7458^152:2,153:2,172:1,173:22,193:5
+@a^7459^173:1,193:1
+@a^7460^172:1,173:2
 @a^7584^291:2
 @a^7725^193:6
 @a^7726^193:6
@@ -3498,6 +3525,11 @@ GoldScout-export 9^towe7gqq2b9q^78
 @t^7156^9:773
 @t^7157^15:777
 @t^7158^11:609
+@t^7438^4:224
+@t^7440^2:145
+@t^7458^30:1932
+@t^7459^1:21
+@t^7460^3:133
 @t^7767^1:78
 @t^7768^4:570
 @t^7769^3:22

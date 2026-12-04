@@ -1,4 +1,4 @@
-GoldScout-export 9^p694210jgtps^27
+GoldScout-export 9^p694210jgtps^28
 697^1^0^33^33^1434^0.3054^0.2084^1^Bloodscalp Shaman^4306:1:2^
 736^1^0^32^32^1434^0.3108^0.1598^1^Panther^2912:1:1^
 905^1^0^31^32^1434^0.3103^0.0706^1^Sharptooth Frenzy^4860:1:1,6308:1:1,17057:1:1^
@@ -49,6 +49,9 @@ GoldScout-export 9^p694210jgtps^27
 5649^10^0^0^0^0^0.0000^0.0000^0^^1520:2:2,4306:1:2,4338:2:5,9523:6:6^
 5650^5^0^0^0^0^0.0000^0.0000^0^^1520:1:1,9523:3:3^
 6549^1^0^40^40^1445^0.4588^0.5674^1^Demon of the Orb^^
+7033^11^0^50^51^1428^0.7577^0.4815^11^Firegut Ogre^14047:3:5^
+7034^15^0^51^52^1428^0.7661^0.4364^15^Firegut Ogre Mage^8766:1:1,13443:1:1,14047:2:3^
+7035^8^0^52^53^1428^0.8000^0.4308^8^Firegut Brute^8952:1:1,14047:2:3^
 7246^7^0^0^0^0^0.0000^0.0000^0^^4306:1:3,4338:1:4,4637:1:1,9523:3:3^
 7267^1^0^0^0^0^0.0000^0.0000^0^^11086:1:1^
 7268^1^0^0^0^0^0.0000^0.0000^0^^6444:1:1^
@@ -93,6 +96,7 @@ GoldScout-export 9^p694210jgtps^27
 8095^3^0^0^0^0^0.0000^0.0000^0^^1702:2:2,4092:1:1,15270:1:1^
 8120^1^0^0^0^0^0.0000^0.0000^0^^4093:1:1^
 8996^11^0^0^0^1446^0.6248^0.3498^10^Voidwalker Minion^^
+9691^1^0^53^53^1428^0.8179^0.5655^1^Venomtip Scorpid^19933:1:1^
 11777^2^0^40^41^1414^0.3830^0.5719^2^Shadowshard Rumbler^4784:1:1,17756:1:1^
 11778^6^0^41^42^1414^0.3835^0.5722^6^Shadowshard Smasher^4552:2:2,4554:1:1,4784:5:5,7912:3:6,17756:3:3^
 11781^1^0^40^41^1414^0.3853^0.5828^1^Ambershard Crusher^4553:1:1,4784:1:1,8150:1:1^
@@ -369,6 +373,8 @@ GoldScout-export 9^p694210jgtps^27
 @i^8623^OOX-17 TN Distress Beacon
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
+@i^8766^Morning Glory Dew
+@i^8952^Roasted Quail
 @i^9234^Tiara of the Deep
 @i^9238^Uncracked Scarab Shell
 @i^9259^Troll Tribal Necklace
@@ -403,6 +409,8 @@ GoldScout-export 9^p694210jgtps^27
 @i^12208^Tender Wolf Meat
 @i^13020^Skystriker Bow
 @i^13199^Crushridge Bindings
+@i^13443^Superior Mana Potion
+@i^14047^Runecloth
 @i^14272^Gaea's Handwraps of the Eagle
 @i^14279^Opulent Bracers of Intellect
 @i^14751^Slayer's Surcoat
@@ -435,6 +443,7 @@ GoldScout-export 9^p694210jgtps^27
 @i^17764^Gem of the Fourth Khan
 @i^17765^Gem of the Fifth Khan
 @i^18082^Zum'rah's Vexing Cane
+@i^19933^Glowing Scorpid Blood
 @i^19935^Empty Venom Sac
 @i^19936^Dried Scorpid Carapace
 @i^19937^Small Scorpid Claw
@@ -648,6 +657,8 @@ GoldScout-export 9^p694210jgtps^27
 @q^8623^2:12:0
 @q^8746^0:4:0
 @q^8747^0:4:0
+@q^8766^1:0:0
+@q^8952^1:0:0
 @q^9234^1:12:0
 @q^9238^1:12:0
 @q^9259^1:15:0
@@ -682,6 +693,8 @@ GoldScout-export 9^p694210jgtps^27
 @q^12208^1:7:1
 @q^13020^3:2:0
 @q^13199^3:4:0
+@q^13443^1:0:0
+@q^14047^1:7:1
 @q^14272^2:4:0
 @q^14279^2:4:0
 @q^14751^2:4:0
@@ -714,6 +727,7 @@ GoldScout-export 9^p694210jgtps^27
 @q^17764^1:12:0
 @q^17765^1:12:0
 @q^18082^3:2:0
+@q^19933^1:15:0
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
@@ -793,6 +807,7 @@ GoldScout-export 9^p694210jgtps^27
 @m^1415^Eastern Kingdoms
 @m^1417^Arathi Highlands
 @m^1425^The Hinterlands
+@m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
 @m^1439^Darkshore
 @m^1443^Desolace
@@ -1792,6 +1807,9 @@ GoldScout-export 9^p694210jgtps^27
 @a^5646^87:1
 @a^5647^87:3,88:1
 @a^6549^229:1
+@a^7033^154:1,174:1,195:6,214:2,216:1
+@a^7034^135:2,154:1,155:3,174:2,176:1,195:2,214:3,216:1
+@a^7035^155:2,156:1,175:2,195:1,196:2
 @a^7327^290:1
 @a^7335^290:1
 @a^7784^212:1
@@ -1804,6 +1822,7 @@ GoldScout-export 9^p694210jgtps^27
 @a^7874^349:1,369:1
 @a^7995^311:1
 @a^8996^91:1,132:5,152:4
+@a^9691^236:1
 @a^11777^227:2
 @a^11778^227:6
 @a^11781^227:1
@@ -1898,6 +1917,9 @@ GoldScout-export 9^p694210jgtps^27
 @t^5617^6:162
 @t^5618^10:760
 @t^5623^6:253
+@t^7033^11:855
+@t^7034^15:914
+@t^7035^8:517
 @t^7784^1:50
 @t^7803^2:74
 @t^7847^1:192
