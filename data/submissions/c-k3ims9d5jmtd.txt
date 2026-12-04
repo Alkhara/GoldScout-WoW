@@ -1,4 +1,4 @@
-GoldScout-export 9^k3ims9d5jmtd^34
+GoldScout-export 9^k3ims9d5jmtd^35
 1501^8^0^1^1^1420^0.3195^0.6360^8^Zombi descerebrado^159:2:2,1377:1:1,1380:1:1,2589:2:2^
 1502^8^0^1^2^1420^0.3233^0.6220^8^Zombi espantoso^1369:1:1,2589:2:2,2652:1:1,2654:1:1^
 1512^1^0^1^1^1420^0.2951^0.6337^1^Murciumbrío^1370:1:1,7073:1:1,7074:1:1^
@@ -27,8 +27,10 @@ GoldScout-export 9^k3ims9d5jmtd^34
 3121^1^0^8^8^1411^0.6012^0.8063^1^Tigre de Durotar^4814:1:1^
 3124^13^0^3^3^1411^0.4659^0.6153^13^Escórpido obrero^1364:1:1,1372:1:1,2650:2:2,4862:9:9,4867:6:6,7099:4:4,7100:2:2,7101:2:2^
 3125^2^0^5^6^1411^0.5418^0.7815^2^Escórpido castañeteante^4867:1:1,4872:1:1,5466:1:1^
-3128^5^0^5^6^1411^0.5636^0.5770^5^Navegante Kul Tiras^159:1:1,1414:1:1,2589:1:1^
+3128^22^0^5^6^1411^0.5767^0.5691^22^Navegante Kul Tiras^159:3:3,1369:1:1,1376:1:1,1414:1:1,2589:2:2,2773:1:1^
+3129^11^0^6^7^1411^0.5881^0.5702^11^Marinera Kul Tiras^2070:2:2,2589:3:3^
 3183^1^0^5^5^1411^0.4282^0.5330^1^Yarrog Sombrarruina^4859:1:1^
+3192^1^0^8^8^1411^0.5941^0.5817^1^Teniente Benedict^2589:1:1,4882:1:1^
 3234^5^0^14^15^1413^0.5367^0.4297^5^Kodo de Los Baldíos perdido^4780:2:2,4896:1:1,5082:3:3,5467:2:2^
 3235^1^0^24^25^1413^0.4697^0.6595^1^Kodo de Los Baldíos superior^5122:1:1^
 3236^5^0^19^20^1413^0.4519^0.7821^5^Kodo de Los Baldíos^5082:2:2,5121:2:2,5467:3:3^
@@ -308,6 +310,7 @@ GoldScout-export 9^k3ims9d5jmtd^34
 @i^1820^Gran maza de madera
 @i^1821^Espada combada
 @i^1823^Cayada de cachiporrazo
+@i^2070^Queso azul de Darnassus
 @i^2073^Hachuela enana del búho
 @i^2079^Martillo de guerra de Sargento del falcón
 @i^2210^Rodela maltrecha
@@ -329,6 +332,7 @@ GoldScout-export 9^k3ims9d5jmtd^34
 @i^2763^Cuchillo de pescador
 @i^2764^Daga pequeña
 @i^2765^Cuchillo de caza
+@i^2773^Arco corto rajado
 @i^2777^Arco corto débil
 @i^2783^Trabuco de pésima calidad
 @i^2940^Pata de oso sangrienta
@@ -396,6 +400,7 @@ GoldScout-export 9^k3ims9d5jmtd^34
 @i^4873^Percebe seco y duro
 @i^4875^Hueso baboso
 @i^4878^Arco roto manchado de sangre
+@i^4882^Llave de Benedict
 @i^4887^Ojo de makrura intacto
 @i^4888^Mucosidad de reptador
 @i^4893^Colmillo de león de sabana
@@ -667,6 +672,7 @@ GoldScout-export 9^k3ims9d5jmtd^34
 @q^1820^0:2:0
 @q^1821^0:2:0
 @q^1823^0:2:0
+@q^2070^1:0:0
 @q^2073^2:2:0
 @q^2079^2:2:0
 @q^2210^0:4:0
@@ -688,6 +694,7 @@ GoldScout-export 9^k3ims9d5jmtd^34
 @q^2763^0:2:0
 @q^2764^0:2:0
 @q^2765^0:2:0
+@q^2773^0:2:0
 @q^2777^0:2:0
 @q^2783^0:2:0
 @q^2940^0:15:0
@@ -755,6 +762,7 @@ GoldScout-export 9^k3ims9d5jmtd^34
 @q^4873^0:15:0
 @q^4875^0:15:0
 @q^4878^0:15:0
+@q^4882^1:13:0
 @q^4887^1:12:0
 @q^4888^1:12:0
 @q^4893^1:12:0
@@ -1826,8 +1834,10 @@ GoldScout-export 9^k3ims9d5jmtd^34
 @a^3121^332:1
 @a^3124^229:3,249:10
 @a^3125^310:1,330:1
-@a^3128^231:5
+@a^3128^211:3,231:19
+@a^3129^211:1,231:10
 @a^3183^208:1
+@a^3192^231:1
 @a^3234^169:2,170:1,172:2
 @a^3235^269:1
 @a^3236^308:2,309:3
@@ -2022,7 +2032,9 @@ GoldScout-export 9^k3ims9d5jmtd^34
 @t^3121^1:32
 @t^3124^13:719
 @t^3125^1:284
-@t^3128^5:249
+@t^3128^21:975
+@t^3129^11:463
+@t^3192^1:208
 @t^3234^1:67
 @t^3236^2:106
 @t^3237^1:109
