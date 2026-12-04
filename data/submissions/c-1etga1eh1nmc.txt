@@ -1,4 +1,4 @@
-GoldScout-export 9^1etga1eh1nmc^34
+GoldScout-export 9^1etga1eh1nmc^35
 6^8^0^1^2^1429^0.5114^0.3703^8^Kobold Vermin^755:3:3,1380:1:1,2589:1:1,2652:1:1,2653:1:1,4536:1:1^
 38^9^0^3^4^1429^0.5412^0.4934^9^Defias Thug^159:1:1,1364:2:2,1370:1:1,2070:2:2,2589:1:1,2653:1:1^
 40^13^0^6^7^1429^0.6128^0.5029^13^Kobold Miner^1389:1:1,1416:1:1,2589:2:3,4536:1:1^
@@ -203,9 +203,17 @@ GoldScout-export 9^1etga1eh1nmc^34
 250656^1^0^0^0^0^0.0000^0.0000^0^^1179:1:1,268540:1:1^
 250660^1^0^0^0^0^0.0000^0.0000^0^^268518:1:1,271206:1:1^
 250735^1^0^0^0^0^0.0000^0.0000^0^^2977:1:1^
+254560^7^0^39^40^2548^0.4946^0.4735^7^Twilight Shadowmancer^3778:1:1,4306:1:2,266425:6:11^
 256035^1^0^0^0^0^0.0000^0.0000^0^^271218:1:1^
 256040^1^0^0^0^0^0.0000^0.0000^0^^3167:1:1^
 256097^1^0^0^0^0^0.0000^0.0000^0^^271209:1:1^
+256795^5^0^42^43^2548^0.2852^0.4427^5^Twilight Fanatic^4306:1:1,4338:2:3^
+256797^9^0^42^43^2548^0.2660^0.4375^9^Twilight Corrupter^4306:1:1,4338:2:4,6438:1:1,7479:1:1^
+256798^7^0^37^38^2548^0.4964^0.4924^7^Twilight Neophyte^266425:6:15^
+256799^17^0^43^44^2548^0.2734^0.4389^17^Twilight Champion^3671:1:1,4306:2:3,4338:6:10,9967:1:1,265821:6:6^
+256881^1^0^46^46^2548^0.2669^0.4484^1^Overlord Kilgar^265837:1:1^
+256952^10^0^39^40^2548^0.5037^0.5400^10^Twilight Raider^4047:1:1,4338:1:1,6438:1:1^
+257017^2^0^37^38^2548^0.4999^0.5205^2^Twilight Worg^4582:2:2^
 257885^2^0^0^0^1415^0.0000^0.0000^0^^3968:1:1^
 257888^4^0^0^0^1415^0.0000^0.0000^0^^15798:1:1^
 257900^2^0^0^0^1415^0.0000^0.0000^0^^4338:1:1^
@@ -416,6 +424,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @i^3667^Tender Crocolisk Meat
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
+@i^3671^Lifeless Skull
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
 @i^3685^Raptor Egg
@@ -441,6 +450,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @i^3931^Poisoned Spider Fang
 @i^3968^Thick Leather Tunic
 @i^4044^Aurora Pants
+@i^4047^Mistscape Boots
 @i^4058^Glyphed Breastplate
 @i^4078^Chief Brigadier Coif
 @i^4306^Silk Cloth
@@ -508,6 +518,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @i^6379^Inscribed Leather Belt
 @i^6400^Glimmering Shield
 @i^6405^Nightsky Trousers
+@i^6438^Dull Elemental Bracer
 @i^6443^Deviate Hide
 @i^6444^Forked Tongue
 @i^6445^Brittle Molting
@@ -541,6 +552,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @i^7445^Sentinel Shoulders of the Gorilla
 @i^7455^Knight's Legguards of the Physician
 @i^7476^Regal Sash of the Hierophant
+@i^7479^Ranger Helm of the Bandit
 @i^7846^Crag Coyote Fang
 @i^7847^Buzzard Gizzard
 @i^7848^Rock Elemental Shard
@@ -560,6 +572,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @i^9878^Sorcerer Hat of the Channeler
 @i^9896^Jazeraint Bracers of Healing
 @i^9898^Jazeraint Cloak of the Physician
+@i^9967^Embossed Plate Gauntlets of the Hierophant
 @i^10285^Shadow Silk
 @i^10410^Leggings of the Fang
 @i^10411^Footpads of the Fang
@@ -623,6 +636,9 @@ GoldScout-export 9^1etga1eh1nmc^34
 @i^255155^Precessive Autocognition Assembly
 @i^255723^Manual: Greater Healing Potion
 @i^255728^Manual: Potent Anti-Venom
+@i^265821^Twilight Key
+@i^265837^Kilgar's Head
+@i^266425^Twilight Charm
 @i^268518^Head of the Baron
 @i^268535^Bloodied Insignia
 @i^268540^Bloodied Insignia
@@ -819,6 +835,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @q^3667^1:7:1
 @q^3669^0:15:0
 @q^3670^0:15:0
+@q^3671^0:15:0
 @q^3674^0:15:0
 @q^3676^0:15:0
 @q^3685^1:7:1
@@ -844,6 +861,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @q^3931^0:15:0
 @q^3968^0:4:0
 @q^4044^2:4:0
+@q^4047^2:4:0
 @q^4058^2:4:0
 @q^4078^2:4:0
 @q^4306^1:7:1
@@ -911,6 +929,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @q^6379^2:4:0
 @q^6400^2:4:0
 @q^6405^2:4:0
+@q^6438^0:15:0
 @q^6443^1:12:0
 @q^6444^0:15:0
 @q^6445^0:15:0
@@ -944,6 +963,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @q^7445^2:4:0
 @q^7455^2:4:0
 @q^7476^2:4:0
+@q^7479^2:4:0
 @q^7846^1:12:0
 @q^7847^1:12:0
 @q^7848^1:12:0
@@ -963,6 +983,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @q^9878^2:4:0
 @q^9896^2:4:0
 @q^9898^2:4:0
+@q^9967^2:4:0
 @q^10285^1:7:1
 @q^10410^3:4:0
 @q^10411^3:4:0
@@ -1026,6 +1047,9 @@ GoldScout-export 9^1etga1eh1nmc^34
 @q^255155^1:12:0
 @q^255723^2:9:0
 @q^255728^2:9:0
+@q^265821^1:12:0
+@q^265837^1:12:0
+@q^266425^1:12:0
 @q^268518^1:12:0
 @q^268535^1:12:0
 @q^268540^1:12:0
@@ -1083,6 +1107,7 @@ GoldScout-export 9^1etga1eh1nmc^34
 @m^1441^Thousand Needles
 @m^1443^Desolace
 @m^1446^Tanaris
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -2794,6 +2819,14 @@ GoldScout-export 9^1etga1eh1nmc^34
 @a^12922^92:1
 @a^248463^192:5,212:1
 @a^248474^192:2
+@a^254560^189:6,190:1
+@a^256795^165:4,185:1
+@a^256797^165:7,185:2
+@a^256798^189:3,190:1,209:3
+@a^256799^165:13,185:4
+@a^256881^165:1
+@a^256952^189:3,210:1,230:6
+@a^257017^189:1,210:1
 @a^260157^235:1
 @a^270892^206:1
 @a^271460^70:1
