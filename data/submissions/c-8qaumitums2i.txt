@@ -1,4 +1,4 @@
-GoldScout-export 9^8qaumitums2i^83
+GoldScout-export 9^8qaumitums2i^84
 92^3^0^39^40^1418^0.1311^0.3415^3^Rock Elemental^4552:1:1,4553:2:2,4784:2:2,7912:2:3^
 232^1^0^23^23^1424^0.3312^0.3459^1^Farmer Ray^^
 587^3^0^33^34^1434^0.3228^0.1744^3^Bloodscalp Warrior^1519:1:1,1520:1:1,3901:1:1,3915:1:1,4306:2:4^
@@ -239,7 +239,8 @@ GoldScout-export 9^8qaumitums2i^83
 2773^1^0^40^40^1417^0.1994^0.6912^1^Or'Kalar^4551:1:1^
 2776^2^0^40^40^1417^0.3570^0.7979^2^Vengeful Surge^^
 2783^1^0^40^40^1417^0.2963^0.6153^1^Marez Cowl^4510:1:1^
-2831^4^0^39^41^1418^0.1532^0.6049^4^Giant Buzzard^1464:2:2,3404:1:1,11416:1:1,11418:1:1,12037:1:1^
+2830^4^0^37^39^1418^0.5313^0.6936^4^Buzzard^1464:3:3,5636:1:1,7847:3:3,9862:1:1,11416:2:2,11418:1:1,12037:1:1^
+2831^6^0^39^41^1418^0.2039^0.6080^6^Giant Buzzard^1464:3:3,3404:1:1,5116:1:1,11416:1:1,11418:1:1,12037:3:3^
 2956^3^0^6^7^1412^0.4756^0.5797^3^Adult Plainstrider^4775:1:1^
 2957^1^0^8^9^1412^0.5336^0.6122^1^Elder Plainstrider^^
 2958^2^0^5^6^1412^0.5112^0.6499^2^Prairie Wolf^2672:1:1^
@@ -1046,6 +1047,7 @@ GoldScout-export 9^8qaumitums2i^83
 @i^5569^Seaweed
 @i^5620^Vial of Innocent Blood
 @i^5635^Sharp Claw
+@i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5741^Rock Chip
 @i^5785^Thick Murloc Scale
@@ -1126,6 +1128,7 @@ GoldScout-export 9^8qaumitums2i^83
 @i^7476^Regal Sash of Shadow Protection
 @i^7482^Ranger Shoulders of the Bear
 @i^7846^Crag Coyote Fang
+@i^7847^Buzzard Gizzard
 @i^7848^Rock Elemental Shard
 @i^7912^Solid Stone
 @i^8146^Wicked Claw
@@ -1147,6 +1150,7 @@ GoldScout-export 9^8qaumitums2i^83
 @i^9815^Fortified Leggings of the Monkey
 @i^9817^Fortified Spaulders of the Eagle
 @i^9821^Durable Bracers of the Sorcerer
+@i^9862^Archer's Trousers of the Bandit
 @i^9873^Renegade Shield of Nature's Wrath
 @i^9886^Huntsman's Bands of the Physician
 @i^10285^Shadow Silk
@@ -1756,6 +1760,7 @@ GoldScout-export 9^8qaumitums2i^83
 @q^5569^0:15:0
 @q^5620^1:12:0
 @q^5635^1:7:1
+@q^5636^0:15:0
 @q^5637^1:7:1
 @q^5741^0:15:0
 @q^5785^1:7:1
@@ -1836,6 +1841,7 @@ GoldScout-export 9^8qaumitums2i^83
 @q^7476^2:4:0
 @q^7482^2:4:0
 @q^7846^1:12:0
+@q^7847^1:12:0
 @q^7848^1:12:0
 @q^7912^1:7:1
 @q^8146^1:7:1
@@ -1857,6 +1863,7 @@ GoldScout-export 9^8qaumitums2i^83
 @q^9815^2:4:0
 @q^9817^2:4:0
 @q^9821^2:4:0
+@q^9862^2:4:0
 @q^9873^2:4:0
 @q^9886^2:4:0
 @q^10285^1:7:1
@@ -3801,7 +3808,8 @@ GoldScout-export 9^8qaumitums2i^83
 @a^2773^263:1
 @a^2776^307:2
 @a^2783^245:1
-@a^2831^183:1,204:1,281:1,282:1
+@a^2830^250:1,270:1,290:2
+@a^2831^183:1,204:1,245:1,246:1,281:1,282:1
 @a^2956^167:1,250:1,270:1
 @a^2957^250:1
 @a^2958^250:1,269:1
@@ -4155,7 +4163,8 @@ GoldScout-export 9^8qaumitums2i^83
 @t^2736^2:121
 @t^2762^3:500
 @t^2776^2:534
-@t^2831^4:495
+@t^2830^3:356
+@t^2831^5:536
 @t^3238^5:609
 @t^3242^5:772
 @t^3244^16:505
