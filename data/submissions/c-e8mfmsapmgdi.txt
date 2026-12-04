@@ -1,4 +1,4 @@
-GoldScout-export 9^e8mfmsapmgdi^29
+GoldScout-export 9^e8mfmsapmgdi^30
 6^17^0^1^2^1429^0.4818^0.3694^17^Kobold Vermin^159:1:1,755:4:4,1364:1:1,1366:1:1,1367:1:1,1378:1:1,2210:1:1,2589:4:4,3363:1:1,3365:1:1,4536:3:3,247839:2:2^
 69^2^0^2^2^1429^0.4930^0.3810^2^Timber Wolf^750:2:2,7073:1:1,7074:1:1^
 257^3^0^3^3^1429^0.4811^0.3693^3^Kobold Worker^755:1:1,1369:1:1,4536:1:1,247834:1:1^
@@ -128,6 +128,14 @@ GoldScout-export 9^e8mfmsapmgdi^29
 4298^2^0^0^0^0^0.0000^0.0000^0^^4338:1:3^
 4306^1^0^0^0^0^0.0000^0.0000^0^^^
 4308^4^0^0^0^0^0.0000^0.0000^0^^3802:1:1,4306:2:2^
+4342^1^0^36^36^1445^0.4854^0.2179^1^Drywallow Vicejaw^770:1:2,3667:1:1^
+4352^5^0^36^37^1445^0.4732^0.1908^5^Bloodfen Screecher^4461:3:3,4586:1:1,8146:1:1,12184:4:4^
+4362^1^0^36^37^1445^0.5444^0.1302^1^Mirefin Coastrunner^^
+4376^9^0^35^36^1445^0.3460^0.2189^9^Darkmist Spider^1074:3:3,4585:2:2,5884:9:19,10285:1:1,12205:4:4,248710:1:1^
+4378^12^0^36^37^1445^0.3449^0.2232^12^Darkmist Recluse^1074:3:3,4337:1:1,4585:6:6,5884:12:21,10285:1:1,12205:3:3^
+4386^1^0^36^36^1445^0.4965^0.2238^1^Withervine Bark Ripper^^
+4396^15^0^36^37^1445^0.6081^0.2598^15^Mudrock Tortoise^1725:1:1,3712:5:5,4555:8:8,4556:2:2,5883:4:4,6362:3:5,15365:1:1,15558:1:1,213547:1:1^
+4397^15^0^37^38^1445^0.6206^0.3032^15^Mudrock Spikeshell^3712:8:8,4555:11:11,4556:6:6,5883:4:4,6362:1:1,248708:1:1^
 4457^1^0^35^35^1434^0.3324^0.2229^1^Murkgill Forager^^
 4540^4^0^0^0^0^0.0000^0.0000^0^^1707:1:1,3827:1:1,4306:1:1^
 4543^1^0^0^0^0^0.0000^0.0000^0^^274291:1:1^
@@ -332,6 +340,7 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
 @i^1711^Scroll of Stamina II
+@i^1725^Large Knapsack
 @i^1755^Reinforced Chain Boots
 @i^1802^Rawhide Tunic
 @i^1803^Tough Leather Belt
@@ -491,6 +500,8 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @i^5829^Razor-sharp Beak
 @i^5848^Hollow Vulture Bone
 @i^5851^Cozzle's Key
+@i^5883^Forked Mudrock Tongue
+@i^5884^Unpopped Darkmist Eye
 @i^6067^Centaur Ear
 @i^6079^Crude Charm
 @i^6196^Noboru's Cudgel
@@ -609,7 +620,9 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @i^15250^Glimmering Flamberge of Holy Wrath
 @i^15260^Stone Hammer of Intellect
 @i^15358^Headhunter's Woolies of Power
+@i^15365^Trickster's Handwraps of the Bandit
 @i^15536^Wicked Chain Chestpiece of Nature Protection
+@i^15558^Pillager's Crown of the Knight
 @i^15750^Sceptre of Light
 @i^15803^Book of the Ancients
 @i^15878^Rackmore's Silver Key
@@ -743,6 +756,7 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^1711^1:0:0
+@q^1725^1:1:0
 @q^1755^0:4:0
 @q^1802^0:4:0
 @q^1803^0:4:0
@@ -902,6 +916,8 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @q^5829^0:15:0
 @q^5848^1:12:0
 @q^5851^1:13:0
+@q^5883^1:12:0
+@q^5884^1:12:0
 @q^6067^1:12:0
 @q^6079^1:12:0
 @q^6196^0:2:0
@@ -1020,7 +1036,9 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @q^15250^2:2:0
 @q^15260^2:2:0
 @q^15358^2:4:0
+@q^15365^2:4:0
 @q^15536^2:4:0
+@q^15558^2:4:0
 @q^15750^1:12:0
 @q^15803^1:12:0
 @q^15878^1:12:0
@@ -1127,6 +1145,7 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @m^1441^Thousand Needles
 @m^1443^Desolace
 @m^1444^Feralas
+@m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^2521^Zephras Isle
 @m^2548^Riverglades
@@ -1938,6 +1957,14 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @a^4248^229:2
 @a^4249^252:1
 @a^4282^136:1
+@a^4342^89:1
+@a^4352^69:4,89:1
+@a^4362^50:1
+@a^4376^86:7,87:2
+@a^4378^86:9,87:2,106:1
+@a^4386^89:1
+@a^4396^50:3,92:3,112:5,132:1,152:3
+@a^4397^51:2,72:2,112:1,132:4,152:2,172:3,173:1
 @a^4457^86:1
 @a^4632^194:1,213:1
 @a^4633^193:1,214:1
@@ -2076,6 +2103,14 @@ GoldScout-export 9^e8mfmsapmgdi^29
 @t^2776^1:13
 @t^2793^1:1
 @t^3560^7:771
+@t^4342^1:81
+@t^4352^5:354
+@t^4362^1:100
+@t^4376^9:248
+@t^4378^12:615
+@t^4386^1:133
+@t^4396^15:1342
+@t^4397^14:1029
 @t^250873^8:156
 @t^250926^13:517
 @t^250937^15:497
