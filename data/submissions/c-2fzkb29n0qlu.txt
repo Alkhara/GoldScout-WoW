@@ -1,4 +1,4 @@
-GoldScout-export 9^2fzkb29n0qlu^55
+GoldScout-export 9^2fzkb29n0qlu^56
 589^3^0^14^15^1436^0.3459^0.5369^3^Defias Pillager^^
 590^4^0^13^14^1436^0.4014^0.6124^4^Defias Looter^^
 594^1^0^16^16^1415^0.4111^0.7934^1^Defias Henchman^2589:1:4^
@@ -149,9 +149,15 @@ GoldScout-export 9^2fzkb29n0qlu^55
 7432^13^0^59^60^1452^0.5353^0.1364^13^Frostsaber Stalker^1688:4:4,4580:7:7,4581:2:2,12202:3:3,14489:1:1,21928:2:2^
 7433^27^0^58^59^1452^0.5176^0.1002^27^Frostsaber Huntress^1688:11:11,4580:11:11,4581:2:2,8146:3:3,12202:13:13,21928:7:7^
 7434^7^0^59^60^1452^0.5032^0.0828^7^Frostsaber Pride Watcher^1688:3:3,4580:3:3,4581:1:1,12202:4:4,21928:2:2^
+7443^3^0^55^56^1452^0.5626^0.3846^3^Shardtooth Mauler^3730:2:2,8146:1:1,11408:1:1,11410:2:2,11411:1:1^
+7444^2^0^54^54^1452^0.5155^0.3898^2^Shardtooth Bear^3730:1:1,11409:1:1,12622:1:1^
+7447^1^0^54^54^1452^0.5155^0.3898^1^Fledgling Chillwind^6444:1:1,12444:1:1^
+7448^5^0^55^57^1452^0.5842^0.4045^5^Chillwind Chimaera^6826:2:2,12444:2:2,12623:5:5,15275:1:1^
+7450^1^0^54^54^1452^0.5155^0.3898^1^Ragged Owlbeast^12207:1:1,15420:1:1^
 7458^3^0^55^56^1452^0.6813^0.4021^3^Ice Thistle Yeti^^
 7459^4^0^56^57^1452^0.7041^0.3964^4^Ice Thistle Matriarch^^
 7460^3^0^57^58^1452^0.6988^0.4169^3^Ice Thistle Patriarch^8952:1:1^
+7524^1^0^55^55^1452^0.5213^0.3957^1^Anguished Highborne^^
 8257^225^0^40^40^1422^0.6183^0.3673^225^Oozeling^^
 8519^1^0^55^55^1423^0.5777^0.6877^1^Blighted Surge^4791:1:4^
 8520^2^0^55^56^1423^0.5664^0.6786^2^Plague Ravager^4791:2:5^
@@ -565,6 +571,7 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
 @i^3712^Turtle Meat
+@i^3730^Big Bear Meat
 @i^3770^Mutton Chop
 @i^3778^Taut Compound Bow
 @i^3779^Hefty War Axe
@@ -694,6 +701,7 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @i^6586^Scouting Gloves of the Monkey
 @i^6600^Dervish Belt of the Bear
 @i^6633^Butcher's Slicer
+@i^6826^Brilliant Scale
 @i^6889^Small Egg
 @i^7067^Elemental Earth
 @i^7069^Elemental Air
@@ -808,10 +816,13 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12223^Meaty Bat Wing
+@i^12444^Uncracked Chillwind Horn
 @i^12602^Draconian Deflector
 @i^12603^Nightbrace Tunic
 @i^12605^Serpentine Skuller
 @i^12607^Brilliant Chromatic Scale
+@i^12622^Shardtooth Meat
+@i^12623^Chillwind Meat
 @i^12713^Plans: Radiant Leggings
 @i^12753^Skin of Shadow
 @i^12803^Living Essence
@@ -888,8 +899,10 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @i^15268^Twin-bladed Axe of Agility
 @i^15269^Massive Battle Axe of Magic
 @i^15271^Colossal Great Axe of Power
+@i^15275^Thaumaturgist Staff of Intellect
 @i^15281^Glowstar Rod of the Channeler
 @i^15288^Blasthorn Bow of the Bandit
+@i^15420^Ironfeather
 @i^15432^Peerless Shoulders of the Boar
 @i^15668^Magnificent Bracers of Strength
 @i^15743^Pattern: Heavy Scorpid Belt
@@ -1254,6 +1267,7 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @q^3669^0:15:0
 @q^3676^0:15:0
 @q^3712^1:7:1
+@q^3730^1:7:1
 @q^3770^1:0:0
 @q^3778^0:2:0
 @q^3779^0:2:0
@@ -1383,6 +1397,7 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @q^6586^2:4:0
 @q^6600^2:4:0
 @q^6633^3:2:0
+@q^6826^0:15:0
 @q^6889^1:7:1
 @q^7067^1:7:1
 @q^7069^1:7:1
@@ -1497,10 +1512,13 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12223^1:7:1
+@q^12444^1:12:0
 @q^12602^3:4:0
 @q^12603^3:4:0
 @q^12605^3:2:0
 @q^12607^3:7:1
+@q^12622^1:12:0
+@q^12623^1:12:0
 @q^12713^2:9:0
 @q^12753^2:12:0
 @q^12803^2:7:1
@@ -1577,8 +1595,10 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @q^15268^2:2:0
 @q^15269^2:2:0
 @q^15271^2:2:0
+@q^15275^2:2:0
 @q^15281^2:2:0
 @q^15288^2:2:0
+@q^15420^1:7:1
 @q^15432^2:4:0
 @q^15668^2:4:0
 @q^15743^2:9:0
@@ -2004,9 +2024,15 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @a^7432^30:1,50:5,51:4,70:3
 @a^7433^29:4,30:13,50:9,70:1
 @a^7434^29:4,30:3
+@a^7443^151:2,171:1
+@a^7444^150:2
+@a^7447^150:1
+@a^7448^151:1,171:3,172:1
+@a^7450^150:1
 @a^7458^152:1,154:1,173:1
 @a^7459^154:3,173:1
 @a^7460^173:2,174:1
+@a^7524^150:1
 @a^8257^152:225
 @a^8519^271:1
 @a^8520^271:2
@@ -2133,6 +2159,12 @@ GoldScout-export 9^2fzkb29n0qlu^55
 @t^7432^13:614
 @t^7433^24:669
 @t^7434^5:196
+@t^7443^3:33
+@t^7444^2:229
+@t^7447^1:1
+@t^7448^4:392
+@t^7450^1:2
+@t^7524^1:57
 @t^8257^225:2254
 @t^8519^1:21
 @t^8520^2:402

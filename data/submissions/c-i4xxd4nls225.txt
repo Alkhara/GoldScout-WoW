@@ -1,4 +1,4 @@
-GoldScout-export 9^i4xxd4nls225^6
+GoldScout-export 9^i4xxd4nls225^7
 1853^3^0^0^0^0^0.0000^0.0000^0^^12843:3:3,13938:1:1,13944:1:1,13964:1:1,16693:2:2,16707:1:1^
 8926^1^0^0^0^0^0.0000^0.0000^0^^12037:1:1,19934:1:1^
 8928^1^0^0^0^0^0.0000^0.0000^0^^5133:1:1^
@@ -102,6 +102,12 @@ GoldScout-export 9^i4xxd4nls225^6
 14516^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,18761:1:1^
 14521^1^0^0^0^0^0.0000^0.0000^0^^12841:1:1^
 16059^1^0^0^0^0^0.0000^0.0000^0^^22047:1:1^
+244530^3^0^56^57^2482^0.4360^0.8622^3^Tainted Hyjal Bear^8146:1:1,11408:1:1,11410:1:1^
+248041^6^0^56^57^2482^0.5693^0.8589^6^Hyjal Stag^5119:1:1,5120:3:3,5471:2:2,5566:2:2,15188:1:1^
+248042^3^0^56^57^2482^0.6264^0.7532^3^Tainted Hyjal Stag^5120:2:2,5471:1:1,5566:1:1^
+249053^1^0^56^57^2482^0.6055^0.8723^1^Hyjal Owl^12207:1:1,15420:1:2^
+249474^2^0^56^57^2482^0.2718^0.7914^2^Rustleaf Fox^4583:1:1,4584:1:1^
+249490^1^0^59^59^2482^0.2153^0.6144^1^Wildbreath Chimaerok^19934:1:1^
 270451^1^0^62^62^1428^0.7253^0.6883^1^Executor Asharell^279415:1:1^
 @i^1074^Hard Spider Leg Tip
 @i^3946^Twill Bracers
@@ -122,8 +128,14 @@ GoldScout-export 9^i4xxd4nls225^6
 @i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4557^Fiery Gland
+@i^4583^Thick Furry Mane
+@i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
+@i^5119^Fine Loose Hair
+@i^5120^Long Tail Hair
 @i^5133^Seeping Gizzard
+@i^5471^Stag Meat
+@i^5566^Broken Antler
 @i^5759^Thorium Lockbox
 @i^6302^Delicate Insect Wing
 @i^6530^Nightcrawlers
@@ -179,11 +191,14 @@ GoldScout-export 9^i4xxd4nls225^6
 @i^10380^Commander's Gauntlets of Spirit
 @i^10386^Hyperion Gauntlets of Agility
 @i^10388^Hyperion Helm of Shadow Protection
+@i^11408^Bear Jaw
+@i^11410^Savage Bear Claw
 @i^11610^Plans: Dark Iron Pulverizer
 @i^11702^Grizzle's Skinner
 @i^11765^Pyremail Wristguards of Intellect
 @i^12037^Mystery Meat
 @i^12045^Swamp Pendant of the Whale
+@i^12207^Giant Egg
 @i^12382^Key to the City
 @i^12630^Head of Rend Blackhand
 @i^12713^Plans: Radiant Leggings
@@ -247,6 +262,7 @@ GoldScout-export 9^i4xxd4nls225^6
 @i^14614^Bloodmail Belt
 @i^14621^Deathbone Sabatons
 @i^14980^Exalted Legplates of the Defender
+@i^15188^Grand Armguards of Spirit
 @i^15219^Dimensional Blade of the Hierophant
 @i^15238^Warlord's Axe of the Champion
 @i^15256^Massacre Sword of the Bandit
@@ -255,6 +271,7 @@ GoldScout-export 9^i4xxd4nls225^6
 @i^15282^Dragon Finger of the Elder
 @i^15296^Hawkeye Bow of the Tiger
 @i^15325^Sharpshooter Harquebus of the Bandit
+@i^15420^Ironfeather
 @i^15683^Triumphant Girdle of Strength
 @i^15765^Pattern: Runic Leather Pants
 @i^15773^Pattern: Wicked Leather Armor
@@ -356,8 +373,14 @@ GoldScout-export 9^i4xxd4nls225^6
 @q^4552^0:15:0
 @q^4554^0:15:0
 @q^4557^0:15:0
+@q^4583^0:15:0
+@q^4584^0:15:0
 @q^4585^0:15:0
+@q^5119^0:15:0
+@q^5120^0:15:0
 @q^5133^0:15:0
+@q^5471^1:7:1
+@q^5566^0:15:0
 @q^5759^2:15:0
 @q^6302^0:15:0
 @q^6530^1:0:0
@@ -413,11 +436,14 @@ GoldScout-export 9^i4xxd4nls225^6
 @q^10380^2:4:0
 @q^10386^2:4:0
 @q^10388^2:4:0
+@q^11408^0:15:0
+@q^11410^0:15:0
 @q^11610^3:9:0
 @q^11702^3:2:0
 @q^11765^3:4:0
 @q^12037^1:7:1
 @q^12045^2:4:0
+@q^12207^1:7:1
 @q^12382^2:13:0
 @q^12630^1:12:0
 @q^12713^2:9:0
@@ -481,6 +507,7 @@ GoldScout-export 9^i4xxd4nls225^6
 @q^14614^3:4:0
 @q^14621^3:4:0
 @q^14980^2:4:0
+@q^15188^2:4:0
 @q^15219^2:2:0
 @q^15238^2:2:0
 @q^15256^2:2:0
@@ -489,6 +516,7 @@ GoldScout-export 9^i4xxd4nls225^6
 @q^15282^2:2:0
 @q^15296^2:2:0
 @q^15325^2:2:0
+@q^15420^1:7:1
 @q^15683^2:4:0
 @q^15765^2:9:0
 @q^15773^2:9:0
@@ -573,6 +601,7 @@ GoldScout-export 9^i4xxd4nls225^6
 @q^281017^1:0:0
 @m^1428^Burning Steppes
 @m^1444^Feralas
+@m^2482^Mount Hyjal
 @c^2300^
 @c^2302^
 @c^2303^
@@ -1167,5 +1196,17 @@ GoldScout-export 9^i4xxd4nls225^6
 @c^279945^
 @c^279978^
 @a^11442^112:1
+@a^244530^328:1,348:1,349:1
+@a^248041^332:2,349:1,350:1,351:2
+@a^248042^292:1,312:2
+@a^249053^352:1
+@a^249474^305:1,325:1
+@a^249490^244:1
 @a^270451^274:1
+@t^244530^3:163
+@t^248041^5:467
+@t^248042^3:327
+@t^249053^1:103
+@t^249474^2:236
+@t^249490^1:123
 @l^0^enUS
