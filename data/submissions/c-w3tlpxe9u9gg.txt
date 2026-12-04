@@ -1,5 +1,7 @@
-GoldScout-export 9^w3tlpxe9u9gg^68
-1201^1^0^8^8^1426^0.2771^0.4108^1^Snow Leopard^4814:1:1^
+GoldScout-export 9^w3tlpxe9u9gg^69
+1127^1^0^7^8^1426^0.2919^0.3929^1^Elder Crag Boar^769:1:1,2886:1:1,211780:1:1^
+1196^1^0^8^8^1426^0.3047^0.4245^1^Ice Claw Bear^3170:1:1^
+1201^3^0^7^8^1426^0.2940^0.4014^3^Snow Leopard^3189:1:1,4814:3:3^
 1788^1^0^56^56^1422^0.4645^0.6946^1^Skeletal Warlord^3995:1:1,8948:1:1^
 1853^9^0^0^0^0^0.0000^0.0000^0^^12843:5:5,13951:2:2,13964:4:4,16667:1:1,16686:2:2,16693:3:3,16698:1:1,16720:1:1,22433:2:2^
 3560^6^0^56^57^2482^0.3219^0.6956^6^Healing Ward^^
@@ -432,6 +434,7 @@ GoldScout-export 9^w3tlpxe9u9gg^68
 280424^3^0^56^57^1447^0.3738^0.3010^3^Blackmaw Headhunter^8752:1:1,14967:1:1,281015:1:1^
 280427^1^0^55^55^1447^0.3584^0.2685^1^Legashi Satyr^8146:1:1^
 @i^118^Minor Healing Potion
+@i^769^Chunk of Boar Meat
 @i^810^Hammer of the Northern Wind
 @i^811^Axe of the Deep Woods
 @i^942^Freezing Band
@@ -451,6 +454,9 @@ GoldScout-export 9^w3tlpxe9u9gg^68
 @i^2650^Flimsy Chain Boots
 @i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
+@i^2886^Crag Boar Rib
+@i^3170^Large Bear Tooth
+@i^3189^Wood Chopper
 @i^3365^Frayed Bracers
 @i^3385^Lesser Mana Potion
 @i^3669^Gelatinous Goo
@@ -1145,6 +1151,7 @@ GoldScout-export 9^w3tlpxe9u9gg^68
 @i^23198^Idol of Brutality
 @i^23200^Totem of Sustaining
 @i^23201^Libram of Divinity
+@i^211780^Scroll: KWYJIBO
 @i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
 @i^213545^Scroll: PEATCHY ATTAX
@@ -1249,6 +1256,7 @@ GoldScout-export 9^w3tlpxe9u9gg^68
 @i^281242^Winterspring Owl Feather
 @i^282028^Broken Frond of Celastrus
 @q^118^1:0:0
+@q^769^1:7:1
 @q^810^4:2:0
 @q^811^4:2:0
 @q^942^4:4:0
@@ -1268,6 +1276,9 @@ GoldScout-export 9^w3tlpxe9u9gg^68
 @q^2650^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
+@q^2886^1:7:1
+@q^3170^0:15:0
+@q^3189^1:2:0
 @q^3365^0:4:0
 @q^3385^1:0:0
 @q^3669^0:15:0
@@ -1962,6 +1973,7 @@ GoldScout-export 9^w3tlpxe9u9gg^68
 @q^23198^3:4:0
 @q^23200^3:4:0
 @q^23201^3:4:0
+@q^211780^1:0:0
 @q^213543^1:0:0
 @q^213544^1:0:0
 @q^213545^1:0:0
@@ -2691,7 +2703,9 @@ GoldScout-export 9^w3tlpxe9u9gg^68
 @c^279981^
 @c^279982^
 @c^286152^
-@a^1201^165:1
+@a^1127^145:1
+@a^1196^166:1
+@a^1201^146:1,165:2
 @a^1788^269:1
 @a^3560^264:1,266:1,267:3,285:1
 @a^4374^74:1
@@ -2819,6 +2833,8 @@ GoldScout-export 9^w3tlpxe9u9gg^68
 @a^280423^127:1
 @a^280424^107:1,127:2
 @a^280427^107:1
+@t^1196^1:77
+@t^1201^2:402
 @t^7040^3:230
 @t^7041^20:1996
 @t^7044^5:514
