@@ -1,4 +1,4 @@
-GoldScout-export 9^r89n9islex2r^9
+GoldScout-export 9^r89n9islex2r^10
 92^20^0^39^40^1418^0.4030^0.7921^20^Rock Elemental^4553:1:1,7067:1:1^
 2727^1^0^35^35^1418^0.5483^0.2456^1^Crag Coyote^^
 2748^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -100,6 +100,8 @@ GoldScout-export 9^r89n9islex2r^9
 9396^1^0^41^43^1446^0.4861^0.2814^1^Ground Pounder^4554:1:1,7912:1:1^
 10081^1^0^0^0^0^0.0000^0.0000^0^^^
 14661^1^0^47^47^1444^0.7521^0.6182^1^Stinglasher^6300:1:1,18961:1:1,18962:1:1^
+250873^19^0^1^1^2521^0.4468^0.2630^19^Juvenile Vuldren^1374:1:1,1376:1:1,1377:1:1,2649:1:1,2652:1:1,2653:1:1,2654:1:1,2672:6:6,4865:9:9,7073:7:7,7074:7:7^
+251169^10^0^1^1^2521^0.4587^0.2753^10^Pesky Cirrusfly^1370:1:1,2653:1:1,251927:4:4,251928:6:6^
 @i^117^Tough Jerky
 @i^1370^Ragged Leather Bracers
 @i^1372^Ragged Cloak
@@ -117,7 +119,9 @@ GoldScout-export 9^r89n9islex2r^9
 @i^2589^Linen Cloth
 @i^2649^Flimsy Chain Belt
 @i^2652^Flimsy Chain Cloak
+@i^2653^Flimsy Chain Gloves
 @i^2654^Flimsy Chain Pants
+@i^2672^Stringy Wolf Meat
 @i^3798^Interlaced Shoulderpads
 @i^3827^Mana Potion
 @i^3864^Citrine
@@ -153,6 +157,8 @@ GoldScout-export 9^r89n9islex2r^9
 @i^6444^Forked Tongue
 @i^6826^Brilliant Scale
 @i^7067^Elemental Earth
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7098^Splintered Tusk
 @i^7099^Severed Pincer
 @i^7100^Sticky Ichor
@@ -197,6 +203,8 @@ GoldScout-export 9^r89n9islex2r^9
 @i^213544^Scroll: TOPAZ YORAK
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
 @i^277112^Zum'rah's Head
 @i^278186^Brilliantly Polished Bangle
 @q^117^1:0:0
@@ -216,7 +224,9 @@ GoldScout-export 9^r89n9islex2r^9
 @q^2589^1:7:1
 @q^2649^0:4:0
 @q^2652^0:4:0
+@q^2653^0:4:0
 @q^2654^0:4:0
+@q^2672^1:7:1
 @q^3798^0:4:0
 @q^3827^1:0:0
 @q^3864^2:7:1
@@ -252,6 +262,8 @@ GoldScout-export 9^r89n9islex2r^9
 @q^6444^0:15:0
 @q^6826^0:15:0
 @q^7067^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7098^0:15:0
 @q^7099^0:15:0
 @q^7100^0:15:0
@@ -296,6 +308,8 @@ GoldScout-export 9^r89n9islex2r^9
 @q^213544^1:0:0
 @q^248691^1:0:1
 @q^248692^1:0:1
+@q^251927^0:15:0
+@q^251928^0:15:0
 @q^277112^1:12:0
 @q^278186^1:12:0
 @m^1411^Durotar
@@ -303,6 +317,7 @@ GoldScout-export 9^r89n9islex2r^9
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
+@m^2521^Zephras Isle
 @c^6218^
 @c^6339^
 @c^11130^
@@ -443,8 +458,12 @@ GoldScout-export 9^r89n9islex2r^9
 @a^7727^153:1
 @a^9396^109:1
 @a^14661^255:1
+@a^250873^108:14,109:5
+@a^251169^108:3,109:7
 @t^3098^25:623
 @t^3101^9:335
 @t^3124^15:875
 @t^3281^1:32
+@t^250873^18:453
+@t^251169^10:447
 @l^0^enUS

@@ -1,4 +1,4 @@
-GoldScout-export 9^fnv4vwrgnxfd^53
+GoldScout-export 9^fnv4vwrgnxfd^54
 92^3^0^39^40^1418^0.4282^0.7819^3^Rock Elemental^4552:1:1,4553:2:2,4627:3:3,4784:2:2^
 587^9^0^33^34^1434^0.3069^0.1864^9^Bloodscalp Warrior^1519:3:3,2732:1:1,3901:2:2,3915:4:4,4306:2:2^
 588^1^0^34^35^1434^0.2323^0.1122^1^Bloodscalp Scout^4306:1:1^
@@ -279,7 +279,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 5255^5^0^42^43^1444^0.7122^0.5555^5^Woodpaw Reaver^4338:2:4^
 5258^6^0^43^44^1444^0.7196^0.5588^6^Woodpaw Alpha^4306:1:1,4338:2:2,4421:1:1^
 5278^14^0^43^45^1444^0.6954^0.4736^14^Sprite Darter^4402:2:2,4460:1:1,6444:2:2,9369:8:10,14838:1:1,248694:1:1^
-5300^2^0^43^44^1444^0.5654^0.6313^2^Frayfeather Hippogryph^5117:1:1,5829:1:1^
+5300^12^0^43^44^1444^0.5636^0.6241^12^Frayfeather Hippogryph^4589:3:3,4590:3:3,5117:1:1,5829:2:2,11417:2:2,11418:4:4,15251:1:1,213545:1:1^
 5307^1^0^41^43^1444^0.5934^0.6221^1^Vale Screecher^6826:1:1^
 5419^23^0^42^43^1446^0.4518^0.3516^23^Glasshide Basilisk^4093:6:6,9437:23:23,11386:5:5^
 5422^9^0^40^41^1446^0.4898^0.2970^9^Scorpid Hunter^9442:9:9,12037:4:4,19935:3:3,19936:2:2,19937:1:1,213546:1:1^
@@ -641,6 +641,8 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
 @i^4587^Tribal Raptor Feathers
+@i^4589^Long Elegant Feather
+@i^4590^Curved Yellow Bill
 @i^4599^Cured Ham Steak
 @i^4601^Soft Banana Bread
 @i^4602^Moon Harvest Pumpkin
@@ -840,6 +842,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
 @i^11416^Delicate Ribcage
+@i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
 @i^11970^Spinel Ring of the Owl
 @i^11972^Carnelian Loop of the Elder
@@ -868,6 +871,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @i^15234^Greater Scythe of Agility
 @i^15248^Gleaming Claymore of Shadow Protection
 @i^15249^Polished Zweihander of the Knight
+@i^15251^Headstriker Sword of the Whale
 @i^15286^Long Redwood Bow
 @i^15330^Wrangler's Boots of Intellect
 @i^15370^Wolf Rider's Boots of the Bandit
@@ -901,6 +905,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @i^213127^Partial Mystical Notes
 @i^213422^Illegible Recipe
 @i^213544^Scroll: TOPAZ YORAK
+@i^213545^Scroll: PEATCHY ATTAX
 @i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
 @i^216483^Witherbark Mallet
@@ -1193,6 +1198,8 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4587^0:15:0
+@q^4589^1:7:1
+@q^4590^0:15:0
 @q^4599^1:0:0
 @q^4601^1:0:0
 @q^4602^1:0:0
@@ -1392,6 +1399,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @q^11386^0:15:0
 @q^11387^0:15:0
 @q^11416^0:15:0
+@q^11417^0:15:0
 @q^11418^0:15:0
 @q^11970^2:4:0
 @q^11972^2:4:0
@@ -1420,6 +1428,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @q^15234^2:2:0
 @q^15248^2:2:0
 @q^15249^2:2:0
+@q^15251^2:2:0
 @q^15286^2:2:0
 @q^15330^2:4:0
 @q^15370^2:4:0
@@ -1453,6 +1462,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @q^213127^1:15:0
 @q^213422^1:12:0
 @q^213544^1:0:0
+@q^213545^1:0:0
 @q^213546^1:0:0
 @q^213547^1:0:0
 @q^216483^1:0:0
@@ -2653,7 +2663,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @a^5255^213:1,233:1,234:2,235:1
 @a^5258^213:1,233:2,234:1,235:2
 @a^5278^193:10,194:4
-@a^5300^251:2
+@a^5300^251:12
 @a^5307^251:1
 @a^5419^109:1,128:3,129:5,130:2,148:8,149:3,150:1
 @a^5422^109:7,129:1,130:1
@@ -2785,7 +2795,7 @@ GoldScout-export 9^fnv4vwrgnxfd^53
 @t^5255^1:52
 @t^5258^2:210
 @t^5278^12:420
-@t^5300^2:729
+@t^5300^11:1331
 @t^5307^1:40
 @t^5419^23:1186
 @t^5422^9:480
