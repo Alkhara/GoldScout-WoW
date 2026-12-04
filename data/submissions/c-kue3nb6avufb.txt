@@ -1,4 +1,5 @@
-GoldScout-export 9^kue3nb6avufb^26
+GoldScout-export 9^kue3nb6avufb^29
+92^4^0^39^40^1418^0.1499^0.3388^4^Rock Elemental^4553:4:4,4784:3:3,7912:1:2^
 597^1^0^37^37^1434^0.2460^0.1021^1^Bloodscalp Berserker^^
 660^3^0^37^37^1434^0.2337^0.0898^3^Bloodscalp Witch Doctor^3385:1:1,4306:1:3^
 667^3^0^39^40^1434^0.4620^0.3620^3^Skullsplitter Warrior^1520:2:2,1524:1:1,3916:1:1,4306:1:2,8151:1:1^
@@ -22,6 +23,9 @@ GoldScout-export 9^kue3nb6avufb^26
 2374^2^0^28^29^1424^0.2913^0.7312^2^Torn Fin Muckdweller^5524:1:1,17058:2:2^
 2569^1^0^37^37^1417^0.2173^0.6548^1^Boulderfist Mauler^^
 2611^1^0^42^42^1417^0.6178^0.4224^1^Fozruk^4469:1:1^
+2701^3^0^38^39^1418^0.2945^0.5700^3^Dustbelcher Ogre^4306:1:3^
+2729^1^0^40^40^1418^0.3426^0.6483^1^Elder Crag Coyote^4582:1:1^
+2735^2^0^37^39^1418^0.1433^0.3718^2^Lesser Rock Elemental^4553:1:1,4784:2:2,7848:1:1^
 2762^1^0^38^39^1417^0.5020^0.5092^1^Thundering Exile^7069:1:1^
 2765^1^0^39^39^1417^0.6180^0.4225^1^Znort^3817:1:1^
 2791^7^0^42^43^1418^0.5387^0.8421^7^Enraged Rock Elemental^4518:1:1,4552:2:2,4784:5:5,7912:4:6,8150:2:2^
@@ -162,6 +166,7 @@ GoldScout-export 9^kue3nb6avufb^26
 @i^4469^Rod of Order
 @i^4518^Torn Scroll Fragment
 @i^4552^Smooth Stone Chip
+@i^4553^Jagged Piece of Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
 @i^4582^Soft Bushy Tail
@@ -188,6 +193,7 @@ GoldScout-export 9^kue3nb6avufb^26
 @i^6602^Dervish Bracers of the Sorcerer
 @i^6604^Dervish Cape of Fire Protection
 @i^7069^Elemental Air
+@i^7848^Rock Elemental Shard
 @i^7909^Aquamarine
 @i^7912^Solid Stone
 @i^8150^Deeprock Salt
@@ -291,6 +297,7 @@ GoldScout-export 9^kue3nb6avufb^26
 @q^4469^1:12:0
 @q^4518^1:12:0
 @q^4552^0:15:0
+@q^4553^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^4582^1:12:0
@@ -317,6 +324,7 @@ GoldScout-export 9^kue3nb6avufb^26
 @q^6602^2:4:0
 @q^6604^2:4:0
 @q^7069^1:7:1
+@q^7848^1:12:0
 @q^7909^2:7:1
 @q^7912^1:7:1
 @q^8150^1:7:1
@@ -1068,6 +1076,7 @@ GoldScout-export 9^kue3nb6avufb^26
 @c^285280^
 @c^285281^
 @c^286152^
+@a^92^122:2,123:1,143:1
 @a^597^44:1
 @a^660^24:3
 @a^667^129:1,149:2
@@ -1091,6 +1100,9 @@ GoldScout-export 9^kue3nb6avufb^26
 @a^2374^285:1,286:1
 @a^2569^264:1
 @a^2611^172:1
+@a^2701^225:2,226:1
+@a^2729^246:1
+@a^2735^142:2
 @a^2762^210:1
 @a^2765^172:1
 @a^2791^330:3,331:1,350:3
@@ -1138,6 +1150,7 @@ GoldScout-export 9^kue3nb6avufb^26
 @a^261711^209:2
 @a^262169^189:6,190:1,209:1
 @a^268831^154:1,155:1,174:1
+@t^92^3:192
 @t^597^1:61
 @t^660^3:41
 @t^667^2:648
@@ -1153,6 +1166,8 @@ GoldScout-export 9^kue3nb6avufb^26
 @t^2252^1:88
 @t^2253^2:202
 @t^2319^1:488
+@t^2701^3:892
+@t^2729^1:192
 @t^2762^1:479
 @t^2765^1:2
 @t^2791^6:1138
