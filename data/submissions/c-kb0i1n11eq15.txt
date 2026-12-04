@@ -1,4 +1,4 @@
-GoldScout-export 9^kb0i1n11eq15^11
+GoldScout-export 9^kb0i1n11eq15^12
 1766^6^0^11^12^1421^0.5600^0.1194^6^Worg chamarré^818:1:1,2672:5:5,3164:3:3,5635:1:1^
 1767^7^0^12^13^1421^0.5771^0.1911^7^Déchiqueteur Aileron noir^730:3:3,1510:1:1,5523:2:2^
 1768^2^0^14^14^1421^0.5795^0.2092^2^Chasse-marée Aileron noir^5523:1:1^
@@ -37,8 +37,14 @@ GoldScout-export 9^kb0i1n11eq15^11
 3115^4^0^7^8^1411^0.5030^0.2646^4^Harpie Terrevent^117:2:2,1421:1:1,2589:1:2^
 3117^7^0^9^10^1411^0.5343^0.2288^7^Terrevent sauvage^2589:1:2,2773:1:1,4776:1:1^
 3118^5^0^10^11^1411^0.5188^0.2181^5^Sorcière des tempêtes Terrevent^2589:1:2,4775:1:1,17056:2:2,277661:1:1^
+3197^10^0^9^10^1411^0.5300^0.1008^10^Fanatique de la Lame ardente^117:1:1,818:1:1,1411:1:1,1417:1:1,2589:2:3,4561:1:1^
+3198^5^0^10^11^1411^0.5244^0.1012^5^Apprenti de la Lame ardente^117:1:1,1420:1:1,3370:1:1,14544:1:1^
+3204^1^0^14^14^1411^0.5180^0.1015^1^Gazz'uz^4569:1:1,4903:1:1^
 3234^5^0^14^15^1413^0.5382^0.4340^5^Kodo égaré des Tarides^4779:1:1,4780:3:3,5082:3:3,5467:1:1,15852:5:5^
+3245^2^0^16^17^1413^0.5901^0.0803^2^Trotteur des plaines hargneux^4571:1:1,4775:1:1,5087:1:1,5114:1:1^
 3246^4^0^12^13^1413^0.5109^0.2911^4^Trotteur des plaines fugitif^4775:1:1,5087:1:1,5469:2:2^
+3282^1^0^16^16^1413^0.5742^0.0817^1^Mercenaire de la KapitalRisk^^
+3284^1^0^14^14^1413^0.5795^0.0801^1^Manouvrier de la KapitalRisk^^
 3380^2^0^12^12^1413^0.4812^0.1926^2^Acolyte de la Lame ardente^^
 3560^3^0^33^34^1417^0.6779^0.7164^3^Gardien Guérisseur^^
 4127^1^0^15^16^1413^0.5459^0.4078^1^Hyène Jappecroc^3301:1:1^
@@ -47,6 +53,8 @@ GoldScout-export 9^kb0i1n11eq15^11
 4481^1^0^34^34^1417^0.5401^0.3755^1^Marcel Dabyrie^5832:1:1^
 5766^3^0^13^13^1413^0.4933^0.2677^3^Jeune lion des savanes^^
 5865^1^0^13^13^1413^0.4933^0.2677^1^Dishu^4692:1:1,5134:1:1,286533:1:1^
+8996^1^0^10^10^1411^0.5473^0.0884^1^Sbire marcheur du Vide^^
+16093^6^0^60^60^1454^0.3344^0.3758^6^Traqueuse spectrale^^
 254560^2^0^40^40^2548^0.4975^0.4604^2^Ténébromancienne du Crépuscule^3797:1:1^
 255851^1^0^39^39^2548^0.4024^0.4153^1^Brochepâle adulte^3403:1:1^
 255898^7^0^38^39^2548^0.7383^0.6662^7^Oracle murloc^4603:2:5,5524:1:1,268344:3:5^
@@ -85,6 +93,9 @@ GoldScout-export 9^kb0i1n11eq15^11
 @i^1074^Patte d'araignée
 @i^1081^Chair croustillante d'araignée
 @i^1179^Lait glacé
+@i^1411^Vieux bâton usé
+@i^1417^Hache de guerre oxydée
+@i^1420^Brassards usés en cuir
 @i^1421^Cape usée en peau
 @i^1422^Gants usés en cuir
 @i^1464^Serre de busard
@@ -124,6 +135,7 @@ GoldScout-export 9^kb0i1n11eq15^11
 @i^3253^Coeur de vieil ours
 @i^3254^Sang du Grouillement
 @i^3301^Canine pointue
+@i^3370^Ceinture en patchwork
 @i^3403^Défense de sanglier en ivoire
 @i^3621^Tête d'Ivar
 @i^3622^Essence de Cinglenuit
@@ -143,6 +155,9 @@ GoldScout-export 9^kb0i1n11eq15^11
 @i^4512^Oeil de raptor des hautes-terres
 @i^4513^Coeur de raptor
 @i^4539^Pomme dorette
+@i^4561^Tomahawk de scalp du gorille
+@i^4569^Marteau fidèle de magie
+@i^4571^Couteau de guerre d'agilité
 @i^4582^Queue fournie soyeuse
 @i^4585^Mandibule d'araignée visqueuse
 @i^4586^Peau lisse de raptor
@@ -156,9 +171,11 @@ GoldScout-export 9^kb0i1n11eq15^11
 @i^4779^Dent de kodo terne
 @i^4780^Fragment de corne de kodo
 @i^4791^Eau enchantée
+@i^4903^Oeil de l'ombre ardente
 @i^5082^Cuir fin de kodo
 @i^5087^Bec de trotteur des plaines
 @i^5110^Robe de sorcier de Dalaran
+@i^5114^Griffe abîmée
 @i^5134^Petite patte en fourrure
 @i^5429^Un joli caillou
 @i^5431^Flasque vide
@@ -190,6 +207,7 @@ GoldScout-export 9^kb0i1n11eq15^11
 @i^11416^Cage thoracique délicate
 @i^12184^Chair de raptor
 @i^12206^Viande de crabe tendre
+@i^14544^Insigne de lieutenant
 @i^15261^Branche de séquoia de sorcellerie
 @i^15852^Corne de kodo
 @i^17056^Plume légère
@@ -223,6 +241,9 @@ GoldScout-export 9^kb0i1n11eq15^11
 @q^1074^0:15:0
 @q^1081^1:7:1
 @q^1179^1:0:0
+@q^1411^0:2:0
+@q^1417^0:2:0
+@q^1420^0:4:0
 @q^1421^0:4:0
 @q^1422^0:4:0
 @q^1464^0:15:0
@@ -262,6 +283,7 @@ GoldScout-export 9^kb0i1n11eq15^11
 @q^3253^1:12:0
 @q^3254^1:12:0
 @q^3301^0:15:0
+@q^3370^0:4:0
 @q^3403^0:15:0
 @q^3621^1:12:0
 @q^3622^1:12:0
@@ -281,6 +303,9 @@ GoldScout-export 9^kb0i1n11eq15^11
 @q^4512^1:12:0
 @q^4513^1:12:0
 @q^4539^1:0:0
+@q^4561^2:2:0
+@q^4569^2:2:0
+@q^4571^2:2:0
 @q^4582^1:12:0
 @q^4585^0:15:0
 @q^4586^0:15:0
@@ -294,9 +319,11 @@ GoldScout-export 9^kb0i1n11eq15^11
 @q^4779^0:15:0
 @q^4780^0:15:0
 @q^4791^1:0:0
+@q^4903^1:12:0
 @q^5082^1:7:1
 @q^5087^1:12:0
 @q^5110^1:4:0
+@q^5114^0:15:0
 @q^5134^1:12:0
 @q^5429^0:15:0
 @q^5431^0:15:0
@@ -328,6 +355,7 @@ GoldScout-export 9^kb0i1n11eq15^11
 @q^11416^0:15:0
 @q^12184^1:7:1
 @q^12206^1:7:1
+@q^14544^1:12:0
 @q^15261^2:2:0
 @q^15852^1:12:0
 @q^17056^1:15:1
@@ -358,6 +386,7 @@ GoldScout-export 9^kb0i1n11eq15^11
 @m^1417^Hautes-terres d'Arathi
 @m^1420^Clairières de Tirisfal
 @m^1421^Forêt des Pins argentés
+@m^1454^Orgrimmar
 @m^2548^Rives Claires
 @c^118^
 @c^724^
@@ -1160,8 +1189,14 @@ GoldScout-export 9^kb0i1n11eq15^11
 @a^3115^89:1,110:3
 @a^3117^90:6,110:1
 @a^3118^90:5
+@a^3197^30:4,50:6
+@a^3198^30:2,50:3
+@a^3204^50:1
 @a^3234^150:1,170:3,190:1
+@a^3245^31:2
 @a^3246^69:2,150:2
+@a^3282^31:1
+@a^3284^31:1
 @a^3380^69:2
 @a^3560^274:1,292:1,293:1
 @a^4127^170:1
@@ -1170,6 +1205,8 @@ GoldScout-export 9^kb0i1n11eq15^11
 @a^4481^150:1
 @a^5766^109:3
 @a^5865^109:1
+@a^8996^30:1
+@a^16093^146:6
 @a^254560^189:2
 @a^255851^168:1
 @a^255898^254:4,294:1,295:2
@@ -1230,12 +1267,19 @@ GoldScout-export 9^kb0i1n11eq15^11
 @t^2761^2:96
 @t^3115^3:288
 @t^3118^2:104
+@t^3197^3:140
+@t^3198^1:33
 @t^3234^5:311
+@t^3245^1:35
 @t^3246^3:118
+@t^3282^1:75
+@t^3284^1:33
 @t^3380^1:14
 @t^3560^3:103
 @t^4127^1:46
 @t^5766^3:63
+@t^8996^1:17
+@t^16093^4:2
 @t^267006^9:237
 @t^275437^8:241
 @f^1420^0^49^1^6289:13:13,6291:20:20,6297:5:5,6299:11:11^213:49

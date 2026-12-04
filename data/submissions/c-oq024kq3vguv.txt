@@ -1,4 +1,4 @@
-GoldScout-export 9^oq024kq3vguv^82
+GoldScout-export 9^oq024kq3vguv^83
 3^3^0^24^25^1431^0.2345^0.3580^3^Flesh Eater^1129:1:1,2589:1:3,4306:1:1,4606:1:1,5529:1:1^
 6^10^0^1^2^1429^0.4873^0.3690^10^Kobold Vermin^755:3:3,1374:1:1,2589:4:4,3363:1:1,247834:1:1^
 38^31^0^3^4^1429^0.5371^0.4885^31^Defias Thug^159:2:2,752:12:12,828:1:1,1364:1:1,1367:2:2,1369:1:1,1372:1:1,1374:2:2,1376:1:1,1380:1:1,2070:3:3,2589:16:16,2649:1:1,3365:2:2^
@@ -238,6 +238,7 @@ GoldScout-export 9^oq024kq3vguv^82
 3947^2^0^0^0^0^0.0000^0.0000^0^^1770:1:1,2592:1:1^
 3987^1^0^25^25^1440^0.3894^0.3667^1^Dal Bloodclaw^5544:1:1^
 4007^2^0^17^18^1442^0.6221^0.6289^2^Deepmoss Venomspitter^1081:2:2,3931:1:1^
+4030^1^0^29^29^1442^0.3346^0.6330^1^Vengeful Ancient^9838:1:1^
 4062^2^0^30^30^1417^0.4822^0.8805^2^Dark Iron Bombardier^1477:1:1,2592:1:3^
 4093^1^0^25^25^1441^0.4777^0.4253^1^Galak Wrangler^4306:1:2^
 4095^1^0^28^28^1441^0.1866^0.2393^1^Galak Mauler^^
@@ -352,6 +353,8 @@ GoldScout-export 9^oq024kq3vguv^82
 8886^3^0^0^0^0^0.0000^0.0000^0^^6444:2:2,14025:1:1^
 8996^5^0^17^19^1440^0.3130^0.3037^5^Voidwalker Minion^^
 10928^1^0^24^29^1440^0.2544^0.6082^1^Succubus Minion^^
+11559^1^0^39^40^2652^0.3406^0.1669^1^Outcast Necromancer^260347:1:1^
+11561^4^0^37^40^2652^0.3380^0.1221^4^Undead Ravager^4306:2:6^
 12759^1^0^27^27^1440^0.4674^0.7080^1^Tideress^9451:1:3,12220:1:1^
 12922^13^0^19^23^1433^0.2722^0.1233^12^Imp Minion^^
 14427^1^0^28^28^1441^0.5579^0.4950^1^Gibblesnik^9837:1:1^
@@ -800,7 +803,7 @@ GoldScout-export 9^oq024kq3vguv^82
 @i^9829^Scaled Leather Bracers of the Bandit
 @i^9831^Scaled Cloak of the Wolf
 @i^9837^Banded Bracers of the Wolf
-@i^9838^Banded Cloak of Agility
+@i^9838^Banded Cloak of the Hierophant
 @i^10289^Durable Hat of Magic
 @i^10400^Blackened Defias Leggings
 @i^10403^Blackened Defias Belt
@@ -872,6 +875,7 @@ GoldScout-export 9^oq024kq3vguv^82
 @i^252818^Pattern: Stormrider's Leather Helm
 @i^253980^Pattern: Filigreed Flame Circlet
 @i^254548^Longshore Murloc Gill
+@i^260347^Tattered Journal
 @i^262888^Sealed Journeyman's Writ
 @i^270180^Horrible Rootcore
 @i^270865^Titan Relic
@@ -1393,6 +1397,7 @@ GoldScout-export 9^oq024kq3vguv^82
 @q^252818^3:9:0
 @q^253980^3:9:0
 @q^254548^1:12:0
+@q^260347^1:15:0
 @q^262888^3:0:0
 @q^270180^1:12:0
 @q^270865^1:12:0
@@ -1461,6 +1466,7 @@ GoldScout-export 9^oq024kq3vguv^82
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1453^Stormwind City
+@m^2652^Shen'dralas
 @c^118^
 @c^724^
 @c^733^
@@ -2894,6 +2900,7 @@ GoldScout-export 9^oq024kq3vguv^82
 @a^3944^41:2
 @a^3987^147:1
 @a^4007^252:2
+@a^4030^246:1
 @a^4062^349:2
 @a^4093^169:1
 @a^4095^83:1
@@ -2927,6 +2934,8 @@ GoldScout-export 9^oq024kq3vguv^82
 @a^6412^189:4,190:2,210:3
 @a^8996^106:1,126:4
 @a^10928^245:1
+@a^11559^66:1
+@a^11561^26:2,46:1,66:1
 @a^12759^289:1
 @a^12922^25:4,44:2,45:1,46:3,64:2
 @a^14427^191:1
@@ -3031,6 +3040,8 @@ GoldScout-export 9^oq024kq3vguv^82
 @t^4158^3:236
 @t^4619^1:41
 @t^6412^9:265
+@t^11559^1:15
+@t^11561^3:98
 @t^12759^1:139
 @t^14427^1:91
 @t^271334^1:20

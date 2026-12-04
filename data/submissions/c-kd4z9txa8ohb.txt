@@ -1,4 +1,4 @@
-GoldScout-export 9^kd4z9txa8ohb^12
+GoldScout-export 9^kd4z9txa8ohb^13
 6^10^0^1^2^1429^0.4841^0.3653^10^Kobold Vermin^755:5:5,1364:1:1,1380:1:1,2589:2:2,2654:1:1,4536:2:2,247834:1:1^
 30^6^0^5^6^1429^0.4285^0.7164^6^Forest Spider^1476:4:4,2590:1:1,5465:4:4^
 38^29^0^3^4^1429^0.5537^0.4409^29^Defias Thug^159:4:4,752:12:12,1364:1:1,1368:1:1,1369:1:1,1376:1:1,2070:4:4,2589:6:6,2650:1:1,2653:1:1,2656:1:1,3363:1:1^
@@ -94,6 +94,9 @@ GoldScout-export 9^kd4z9txa8ohb^12
 1561^1^0^40^41^1434^0.2677^0.6745^1^Bloodsail Raider^4306:1:1^
 1562^3^0^40^40^1434^0.2810^0.6871^3^Bloodsail Mage^3910:1:1,4306:1:3,9260:1:1^
 1907^33^0^43^44^1434^0.2653^0.6222^33^Naga Explorer^2734:1:1,2745:1:1,2749:1:1,4029:9:9,4637:1:1,7496:1:1,7973:12:12,17058:9:9,213544:1:1,213547:1:1,248692:1:1^
+1995^4^0^5^6^1438^0.5146^0.5755^4^Strigid Owl^3411:3:3,4757:1:1,4775:1:1,6889:1:2,7097:1:1^
+1998^5^0^5^6^1438^0.5328^0.6187^5^Webwood Lurker^1476:1:1,3412:2:2,5465:4:5^
+2042^6^0^5^6^1438^0.5284^0.6098^6^Nightsaber^3409:3:3,4813:1:1,4814:1:1,280087:3:3^
 2535^1^0^44^44^1434^0.3520^0.5118^1^Maury Club Foot Wilkins^3924:1:1^
 2536^1^0^43^44^1434^0.3419^0.5198^1^Jon-Jon the Crow^3925:1:1^
 2537^1^0^43^43^1434^0.4033^0.5863^1^Chucky Ten Thumbs^3926:1:1^
@@ -270,6 +273,9 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @i^3385^Lesser Mana Potion
 @i^3401^Rough Crocolisk Scale
 @i^3404^Buzzard Wing
+@i^3409^Nightsaber Fang
+@i^3411^Strigid Owl Feather
+@i^3412^Webwood Spider Silk
 @i^3615^Kurzen's Head
 @i^3667^Tender Crocolisk Meat
 @i^3671^Lifeless Skull
@@ -329,6 +335,10 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @i^4605^Red-speckled Mushroom
 @i^4636^Strong Iron Lockbox
 @i^4637^Steel Lockbox
+@i^4757^Cracked Egg Shells
+@i^4775^Cracked Bill
+@i^4813^Small Leather Collar
+@i^4814^Discolored Fang
 @i^4865^Ruined Pelt
 @i^5116^Long Tail Feather
 @i^5124^Small Raptor Tooth
@@ -363,8 +373,10 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @i^6530^Nightcrawlers
 @i^6569^Shimmering Robe of the Gorilla
 @i^6826^Brilliant Scale
+@i^6889^Small Egg
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7097^Leg Meat
 @i^7407^Infiltrator Armor of Defense
 @i^7408^Infiltrator Shoulders of Intellect
 @i^7416^Phalanx Bracers of the Knight
@@ -474,6 +486,7 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @i^271828^Ghostmaw's Fang
 @i^272190^Gronok's Key
 @i^273089^Slither Cord
+@i^280087^Soft Nightsaber Pelt
 @i^281052^Ombassa's Hide
 @i^286215^Vial of Animal Blood
 @q^159^1:0:0
@@ -580,6 +593,9 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @q^3385^1:0:0
 @q^3401^0:15:0
 @q^3404^1:7:1
+@q^3409^1:12:0
+@q^3411^1:12:0
+@q^3412^1:12:0
 @q^3615^1:12:0
 @q^3667^1:7:1
 @q^3671^0:15:0
@@ -639,6 +655,10 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @q^4605^1:0:0
 @q^4636^2:15:0
 @q^4637^2:15:0
+@q^4757^0:15:0
+@q^4775^0:15:0
+@q^4813^0:15:0
+@q^4814^0:15:0
 @q^4865^0:15:0
 @q^5116^1:7:1
 @q^5124^0:15:0
@@ -673,8 +693,10 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @q^6530^1:0:0
 @q^6569^2:4:0
 @q^6826^0:15:0
+@q^6889^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7097^1:0:0
 @q^7407^2:4:0
 @q^7408^2:4:0
 @q^7416^2:4:0
@@ -784,6 +806,7 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @q^271828^1:12:0
 @q^272190^1:12:0
 @q^273089^3:4:0
+@q^280087^1:12:0
 @q^281052^1:12:0
 @q^286215^1:12:0
 @m^1413^The Barrens
@@ -791,6 +814,7 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1437^Wetlands
+@m^1438^Teldrassil
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
@@ -1695,6 +1719,9 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @a^1561^265:1
 @a^1562^265:2,286:1
 @a^1907^225:3,244:8,245:22
+@a^1995^229:1,230:3
+@a^1998^230:1,250:4
+@a^2042^230:3,250:3
 @a^2535^207:1
 @a^2536^206:1
 @a^2537^228:1
@@ -1778,6 +1805,9 @@ GoldScout-export 9^kd4z9txa8ohb^12
 @t^1027^28:1105
 @t^1028^17:804
 @t^1029^3:24
+@t^1995^4:118
+@t^1998^4:122
+@t^2042^6:501
 @t^3844^2:95
 @t^248362^1:23
 @t^248463^1:11

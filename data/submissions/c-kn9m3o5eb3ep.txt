@@ -1,4 +1,4 @@
-GoldScout-export 9^kn9m3o5eb3ep^74
+GoldScout-export 9^kn9m3o5eb3ep^75
 587^1^0^33^34^1434^0.3274^0.1716^1^Bloodscalp Warrior^^
 588^22^0^34^35^1434^0.2514^0.1153^22^Bloodscalp Scout^1708:1:1,1710:2:2,2745:1:1,3385:1:1,3771:3:3,3786:1:1,3915:5:5,4306:3:3,248693:1:1,248694:1:1^
 595^12^0^34^35^1434^0.2538^0.1159^12^Bloodscalp Hunter^2725:1:1,2745:1:1,2749:1:1,2750:1:1,3809:1:1,3915:1:1,4306:2:3^
@@ -283,6 +283,11 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 5056^2^0^0^0^0^0.0000^0.0000^0^^6444:2:2,6470:1:1,17056:1:1^
 5425^1^0^41^41^1446^0.5433^0.2552^1^Starving Blisterpaw^12037:1:1^
 5477^1^0^39^39^1435^0.4535^0.3319^1^Noboru the Cudgel^6196:1:1^
+5615^4^0^43^44^1446^0.6332^0.3645^4^Wastewander Rogue^4022:1:1,4338:1:1,8401:1:1,8483:3:3^
+5616^9^0^40^41^1446^0.6366^0.3105^9^Wastewander Thief^3927:1:1,4306:1:1,4338:2:2,8483:1:1^
+5617^2^0^42^43^1446^0.6286^0.3711^2^Wastewander Shadow Mage^4338:1:1,248708:1:1^
+5618^9^0^41^42^1446^0.6320^0.3197^9^Wastewander Bandit^3927:2:2,3928:1:1,4306:3:4,4338:2:3,8483:7:7^
+5623^3^0^44^45^1446^0.6230^0.3626^3^Wastewander Assassin^3927:1:1,4338:2:3,8483:3:3^
 5755^3^0^0^0^0^0.0000^0.0000^0^^6444:1:1,6445:1:1^
 5756^1^0^0^0^0^0.0000^0.0000^0^^6444:1:1^
 5761^10^0^0^0^0^0.0000^0.0000^0^^1743:1:1,1767:1:1,2447:1:1,2450:1:1,2452:1:1,4605:1:1^
@@ -292,6 +297,7 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 6426^3^0^0^0^0^0.0000^0.0000^0^^6530:1:1^
 6494^1^0^13^13^1413^0.6377^0.4471^1^Tazan^^
 6575^14^0^0^0^0^0.0000^0.0000^0^^1711:1:1,4048:1:1,4306:2:2,255730:2:2,262888:1:1^
+7847^1^0^46^46^1446^0.6364^0.3254^1^Caliph Scorpidsting^8723:1:1^
 8886^4^0^0^0^0^0.0000^0.0000^0^^6444:4:4^
 11318^4^0^0^0^0^0.0000^0.0000^0^^1503:1:1,2589:2:7,14109:1:1^
 11319^2^0^0^0^0^0.0000^0.0000^0^^1733:1:1,2589:1:2,14119:1:1^
@@ -611,9 +617,12 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 @i^3915^Bloody Bone Necklace
 @i^3916^Split Bone Necklace
 @i^3918^Singing Crystal Shard
+@i^3927^Fine Aged Cheddar
+@i^3928^Superior Healing Potion
 @i^3931^Poisoned Spider Fang
 @i^3963^Thick Leather Bracers
 @i^3986^Protective Pavise
+@i^4022^Crushing Maul
 @i^4026^Sentinel Musket
 @i^4044^Aurora Pants
 @i^4048^Emblazoned Hat
@@ -792,6 +801,9 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 @i^8181^Hunting Rifle
 @i^8188^Explosive Shotgun
 @i^8196^Ebon Scimitar of Nature Protection
+@i^8401^Pattern: Tough Scorpid Leggings
+@i^8483^Wastewander Water Pouch
+@i^8723^Caliph Scorpidsting's Head
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
 @i^9355^Hoop Earring
@@ -873,6 +885,7 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248703^Waylaid Crate: Apprentice Ingots
 @i^248704^Waylaid Crate: Apprentice Parts
+@i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
 @i^252772^Pattern: Trapper's Leather Armor
 @i^252844^Pattern: Skulker's Leather Shoes
@@ -1142,9 +1155,12 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 @q^3915^1:12:0
 @q^3916^1:12:0
 @q^3918^1:12:0
+@q^3927^1:0:0
+@q^3928^1:0:0
 @q^3931^0:15:0
 @q^3963^0:4:0
 @q^3986^0:4:0
+@q^4022^0:2:0
 @q^4026^0:2:0
 @q^4044^2:4:0
 @q^4048^2:4:0
@@ -1323,6 +1339,9 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 @q^8181^1:2:0
 @q^8188^2:2:0
 @q^8196^2:2:0
+@q^8401^2:9:0
+@q^8483^1:12:0
+@q^8723^1:12:0
 @q^8747^0:4:0
 @q^8748^0:4:0
 @q^9355^0:15:0
@@ -1404,6 +1423,7 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 @q^248694^1:0:1
 @q^248703^2:0:1
 @q^248704^2:0:1
+@q^248708^2:0:1
 @q^248709^2:0:1
 @q^252772^3:9:0
 @q^252844^3:9:0
@@ -3761,7 +3781,13 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 @a^4834^87:6,108:3
 @a^5425^110:1
 @a^5477^129:1
+@a^5615^132:2,152:2
+@a^5616^112:4,132:5
+@a^5617^152:2
+@a^5618^132:9
+@a^5623^132:1,152:2
 @a^6494^172:1
+@a^7847^132:1
 @a^14356^194:1,233:4,234:1,254:2
 @a^250873^108:4
 @a^254560^189:8,190:1,209:1
@@ -3863,6 +3889,8 @@ GoldScout-export 9^kn9m3o5eb3ep^74
 @t^4316^2:77
 @t^4404^10:929
 @t^4405^9:374
+@t^5616^6:455
+@t^5618^9:511
 @t^254560^7:402
 @t^255851^8:1584
 @t^255898^6:269
