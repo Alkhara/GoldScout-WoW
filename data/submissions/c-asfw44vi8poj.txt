@@ -1,4 +1,4 @@
-GoldScout-export 9^asfw44vi8poj^46
+GoldScout-export 9^asfw44vi8poj^47
 587^1^2^33^34^1434^0.3397^0.1592^1^Guerrier Bloodscalp^1519:1:1,2734:1:1,3801:1:1^3771:1:1,3864:1:1
 588^4^1^34^35^1434^0.2527^0.1214^4^Eclaireur Bloodscalp^2734:1:1,4306:2:2^1710:1:1
 595^11^5^34^35^1434^0.2488^0.1197^11^Chasseur Bloodscalp^1519:3:3,1711:1:1,2592:1:2,2735:1:1,2748:1:1,4306:5:7,9868:1:1,213546:1:1^
@@ -97,6 +97,10 @@ GoldScout-export 9^asfw44vi8poj^46
 1353^1^0^29^29^1437^0.3337^0.5168^1^Grondecroc^3638:1:1,5635:1:1^
 1400^1^0^23^24^1437^0.3895^0.2755^1^Crocilisque des Paluns^^
 1417^3^0^21^22^1437^0.6280^0.6753^3^Jeune crocilisque des Paluns^770:3:3^
+1488^1^0^44^44^1434^0.3962^0.5779^1^Zombie Zanzil^4338:1:1^
+1489^2^0^43^44^1434^0.3684^0.5430^2^Chasseur Zanzil^4016:1:1,4421:1:1,6530:1:1^
+1490^1^0^44^44^1434^0.4071^0.5988^1^Sorcier-docteur Zanzil^4338:1:2^
+1491^5^0^44^44^1434^0.3868^0.5685^5^Naga Zanzil^4016:3:3,4022:1:1,17058:1:1^
 1492^1^0^47^47^1434^0.3611^0.7060^1^Gorlash^3932:1:1^
 1514^1^0^44^44^1434^0.3518^0.6043^1^Mokk le Sauvage^2797:1:1^
 1550^1^0^41^42^1434^0.3833^0.4458^1^Basilic flagelleur^4093:1:1,8146:1:1^
@@ -145,6 +149,9 @@ GoldScout-export 9^asfw44vi8poj^46
 2421^0^1^40^40^0^0.0000^0.0000^0^Fouilleboue^^
 2427^1^0^24^24^1424^0.7571^0.4219^1^Geôlier Eston^1205:1:1,2592:1:1^
 2428^0^2^24^24^0^0.0000^0.0000^0^Geôlier Marlgen^^16882:1:1
+2534^1^0^46^46^1434^0.3981^0.5869^1^Zanzil le Paria^2732:1:1,3942:1:1,8153:1:2^
+2535^1^0^43^43^1434^0.3525^0.5116^1^Maury Pied bot Wilkins^3924:1:1^
+2536^1^0^43^44^1434^0.3488^0.5193^1^Jon-Jon le Corbeau^3925:1:1,4016:1:1^
 2545^0^1^39^39^0^0.0000^0.0000^0^Duncan le Beau garçon^^1710:1:1
 2547^1^0^43^43^1434^0.3067^0.9041^1^Oeil de fer^^
 2548^1^0^47^47^1434^0.2918^0.8843^1^Capitaine Keelhaul^^
@@ -476,11 +483,15 @@ GoldScout-export 9^asfw44vi8poj^46
 @i^3918^Eclat de cristal chantant
 @i^3919^Abats de Valbrume
 @i^3923^Bracelets d'élémentaire d'eau
+@i^3924^Fléau de Maury
+@i^3925^Longue-vue dorée de Jon-Jon
 @i^3927^Cheddar affiné
 @i^3928^Potion de soins excellente
 @i^3932^Coffre de Smotts
 @i^3941^Pantalon en crochet
+@i^3942^Protège-épaules en crochet
 @i^3966^Pantalon en cuir épais
+@i^4016^Mixture de Zanzil
 @i^4017^Epée courte tranchante
 @i^4020^Hache de guerre brisante
 @i^4022^Maillet fracassant
@@ -583,6 +594,7 @@ GoldScout-export 9^asfw44vi8poj^46
 @i^6420^Bottes glyphées
 @i^6438^Bracelet élémentaire terne
 @i^6444^Langue fourchue
+@i^6530^Asticots
 @i^6562^Bottes chatoyantes de sorcellerie
 @i^6826^Ecaille brillante
 @i^6986^Lotus cramoisi
@@ -892,11 +904,15 @@ GoldScout-export 9^asfw44vi8poj^46
 @q^3918^1:12:0
 @q^3919^1:12:0
 @q^3923^1:12:0
+@q^3924^1:12:0
+@q^3925^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
 @q^3932^1:12:0
 @q^3941^0:4:0
+@q^3942^0:4:0
 @q^3966^0:4:0
+@q^4016^1:12:0
 @q^4017^0:2:0
 @q^4020^0:2:0
 @q^4022^0:2:0
@@ -999,6 +1015,7 @@ GoldScout-export 9^asfw44vi8poj^46
 @q^6420^2:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
+@q^6530^1:0:0
 @q^6562^2:4:0
 @q^6826^0:15:0
 @q^6986^0:15:0
@@ -1474,6 +1491,10 @@ GoldScout-export 9^asfw44vi8poj^46
 @a^1353^206:1
 @a^1400^107:1
 @a^1417^252:1,272:1,292:1
+@a^1488^227:1
+@a^1489^206:1,227:1
+@a^1490^228:1
+@a^1491^206:1,227:4
 @a^1492^287:1
 @a^1514^247:1
 @a^1550^167:1
@@ -1520,6 +1541,9 @@ GoldScout-export 9^asfw44vi8poj^46
 @a^2408^191:2
 @a^2417^207:1
 @a^2427^175:1
+@a^2534^227:1
+@a^2535^207:1
+@a^2536^206:1
 @a^2547^366:1
 @a^2548^345:1
 @a^2549^345:1
@@ -1694,12 +1718,16 @@ GoldScout-export 9^asfw44vi8poj^46
 @t^1096^3:28
 @t^1097^5:374
 @t^1114^1:16
+@t^1488^1:32
+@t^1490^1:143
+@t^1491^4:269
 @t^1557^12:1381
 @t^1561^1:131
 @t^1563^3:77
 @t^1564^5:308
 @t^1653^1:145
 @t^1907^22:1924
+@t^2534^1:6
 @t^2624^1:570
 @t^2676^2:446
 @t^2725^50:2435
