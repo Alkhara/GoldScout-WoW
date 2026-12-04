@@ -1,4 +1,6 @@
-GoldScout-export 9^1etga1eh1nmc^33
+GoldScout-export 9^1etga1eh1nmc^34
+6^8^0^1^2^1429^0.5114^0.3703^8^Kobold Vermin^755:3:3,1380:1:1,2589:1:1,2652:1:1,2653:1:1,4536:1:1^
+38^9^0^3^4^1429^0.5412^0.4934^9^Defias Thug^159:1:1,1364:2:2,1370:1:1,2070:2:2,2589:1:1,2653:1:1^
 40^13^0^6^7^1429^0.6128^0.5029^13^Kobold Miner^1389:1:1,1416:1:1,2589:2:3,4536:1:1^
 46^3^0^9^10^1429^0.7960^0.5417^3^Murloc Forager^159:1:1,779:1:1^
 92^14^0^39^40^1418^0.4323^0.8103^14^Rock Elemental^4552:4:4,4553:7:7,4784:9:9,7067:2:2,7848:5:5,8150:1:1^
@@ -13,6 +15,7 @@ GoldScout-export 9^1etga1eh1nmc^33
 127^8^0^18^19^1436^0.3343^0.8286^8^Murloc Tidehunter^730:2:2,858:1:1,1179:1:1,5523:3:3,5784:1:1^
 171^4^0^15^16^1436^0.2587^0.4916^4^Murloc Warrior^730:1:1,5523:2:2^
 199^1^0^10^11^1436^0.4249^0.3361^1^Young Fleshripper^6889:1:1^
+257^12^0^3^3^1429^0.5136^0.3707^12^Kobold Worker^159:1:1,755:2:2,1367:1:1,1369:1:1,2589:3:3,4536:4:4^
 391^1^0^20^20^1436^0.3325^0.8387^1^Old Murk-Eye^3636:1:1,5523:1:1,5784:1:1^
 448^2^0^11^11^1429^0.2592^0.9164^2^Hogger^1931:1:1^
 449^4^0^16^16^1436^0.4951^0.7892^4^Defias Knuckleduster^2589:1:2^
@@ -260,6 +263,7 @@ GoldScout-export 9^1etga1eh1nmc^33
 @i^725^Gnoll Paw
 @i^730^Murloc Eye
 @i^732^Okra
+@i^755^Melted Candle
 @i^765^Silverleaf
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
@@ -278,6 +282,11 @@ GoldScout-export 9^1etga1eh1nmc^33
 @i^1206^Moss Agate
 @i^1274^Hops
 @i^1307^Gold Pickup Schedule
+@i^1364^Ragged Leather Vest
+@i^1367^Ragged Leather Boots
+@i^1369^Ragged Leather Belt
+@i^1370^Ragged Leather Bracers
+@i^1380^Frayed Robe
 @i^1381^A Mysterious Message
 @i^1389^Kobold Mining Mallet
 @i^1399^Magic Candle
@@ -354,6 +363,8 @@ GoldScout-export 9^1etga1eh1nmc^33
 @i^2592^Wool Cloth
 @i^2608^Threshadon Ambergris
 @i^2646^Loose Chain Pants
+@i^2652^Flimsy Chain Cloak
+@i^2653^Flimsy Chain Gloves
 @i^2672^Stringy Wolf Meat
 @i^2677^Boar Ribs
 @i^2763^Fisherman Knife
@@ -655,6 +666,7 @@ GoldScout-export 9^1etga1eh1nmc^33
 @q^725^1:12:0
 @q^730^1:7:1
 @q^732^1:12:0
+@q^755^0:15:0
 @q^765^1:7:1
 @q^769^1:7:1
 @q^770^0:15:0
@@ -673,6 +685,11 @@ GoldScout-export 9^1etga1eh1nmc^33
 @q^1206^2:7:1
 @q^1274^1:12:0
 @q^1307^1:12:0
+@q^1364^0:4:0
+@q^1367^0:4:0
+@q^1369^0:4:0
+@q^1370^0:4:0
+@q^1380^0:4:0
 @q^1381^1:12:0
 @q^1389^1:2:0
 @q^1399^1:0:0
@@ -749,6 +766,8 @@ GoldScout-export 9^1etga1eh1nmc^33
 @q^2592^1:7:1
 @q^2608^0:15:0
 @q^2646^0:4:0
+@q^2652^0:4:0
+@q^2653^0:4:0
 @q^2672^1:7:1
 @q^2677^1:7:1
 @q^2763^0:2:0
@@ -2622,6 +2641,8 @@ GoldScout-export 9^1etga1eh1nmc^33
 @c^285280^
 @c^285281^
 @c^286152^
+@a^6^150:8
+@a^38^190:7,210:2
 @a^40^192:6,212:7
 @a^46^215:3
 @a^92^307:1,308:1,309:2,328:9,348:1
@@ -2636,6 +2657,7 @@ GoldScout-export 9^1etga1eh1nmc^33
 @a^127^285:1,326:4,327:1,346:2
 @a^171^185:3,205:1
 @a^199^128:1
+@a^257^150:12
 @a^391^326:1
 @a^448^345:1,365:1
 @a^449^309:1,310:2,329:1
