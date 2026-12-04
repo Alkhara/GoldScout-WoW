@@ -1,4 +1,4 @@
-GoldScout-export 9^qysowzupszre^8
+GoldScout-export 9^qysowzupszre^9
 667^1^0^39^40^1434^0.4249^0.3644^1^Skullsplitter Warrior^1520:1:1,1524:1:1,4306:1:2^
 696^2^0^39^40^1434^0.4302^0.3626^2^Skullsplitter Axe Thrower^1520:2:2,2740:1:1,4306:1:2^
 697^4^0^33^34^1434^0.3414^0.1655^4^Bloodscalp Shaman^1519:2:2,1520:1:1,2751:1:1,3771:1:1,4306:2:2^
@@ -84,12 +84,14 @@ GoldScout-export 9^qysowzupszre^8
 260353^1^0^0^0^0^0.0000^0.0000^0^^^
 262397^8^0^36^38^1434^0.2465^0.2697^8^Brinescale Skirmisher^1990:1:1,2744:1:1,5524:2:2,17058:5:5,248690:1:1,270305:6:6^
 263196^2^0^0^0^0^0.0000^0.0000^0^^3785:1:1^
+263343^14^0^37^38^2548^0.6655^0.5618^14^Low Plains Buzzard^1464:7:7,3404:5:5,5636:1:1,5829:2:2,11418:1:1,12037:2:2,271793:6:6^
 263886^1^0^0^0^0^0.0000^0.0000^0^^274612:1:1^
 263899^4^0^0^0^0^0.0000^0.0000^0^^1465:1:1,4306:2:4^
 268300^2^0^0^0^0^0.0000^0.0000^0^^9856:1:1,9895:1:1^
 @i^537^Dull Frenzy Scale
 @i^770^Pointy Crocolisk Tooth
 @i^1074^Hard Spider Leg Tip
+@i^1464^Buzzard Talon
 @i^1465^Tigerbane
 @i^1519^Bloodscalp Ear
 @i^1520^Troll Sweat
@@ -113,6 +115,7 @@ GoldScout-export 9^qysowzupszre^8
 @i^2799^Gorilla Fang
 @i^3172^Boar Intestines
 @i^3403^Ivory Boar Tusk
+@i^3404^Buzzard Wing
 @i^3667^Tender Crocolisk Meat
 @i^3685^Raptor Egg
 @i^3771^Wild Hog Shank
@@ -149,7 +152,9 @@ GoldScout-export 9^qysowzupszre^8
 @i^5524^Thick-shelled Clam
 @i^5567^Silver Hook
 @i^5569^Seaweed
+@i^5636^Delicate Feather
 @i^5637^Large Fang
+@i^5829^Razor-sharp Beak
 @i^6530^Nightcrawlers
 @i^7410^Infiltrator Bracers of the Eagle
 @i^7458^Knight's Boots of the Knight
@@ -170,6 +175,7 @@ GoldScout-export 9^qysowzupszre^8
 @i^10766^Plaguerot Sprig
 @i^10774^Fleshhide Shoulders
 @i^10775^Carapace of Tuten'kash
+@i^11418^Hollow Wing Bone
 @i^12037^Mystery Meat
 @i^12040^Forest Pendant of the Bear
 @i^12184^Raptor Flesh
@@ -195,6 +201,7 @@ GoldScout-export 9^qysowzupszre^8
 @i^262889^Sealed Expert's Writ
 @i^270305^Brinescale Trident
 @i^270333^Voodoo-Infused Artifact
+@i^271793^Plains Buzzard Feather
 @i^274598^Bloodslash Axe
 @i^274599^Oathbound Bracers
 @i^274602^Brinebelly Leggings
@@ -207,6 +214,7 @@ GoldScout-export 9^qysowzupszre^8
 @q^537^0:15:0
 @q^770^0:15:0
 @q^1074^0:15:0
+@q^1464^0:15:0
 @q^1465^2:2:0
 @q^1519^1:12:0
 @q^1520^0:15:0
@@ -230,6 +238,7 @@ GoldScout-export 9^qysowzupszre^8
 @q^2799^1:12:0
 @q^3172^1:7:1
 @q^3403^0:15:0
+@q^3404^1:7:1
 @q^3667^1:7:1
 @q^3685^1:7:1
 @q^3771^1:0:0
@@ -266,7 +275,9 @@ GoldScout-export 9^qysowzupszre^8
 @q^5524^1:7:0
 @q^5567^0:15:0
 @q^5569^0:15:0
+@q^5636^0:15:0
 @q^5637^1:7:1
+@q^5829^0:15:0
 @q^6530^1:0:0
 @q^7410^2:4:0
 @q^7458^2:4:0
@@ -287,6 +298,7 @@ GoldScout-export 9^qysowzupszre^8
 @q^10766^3:2:0
 @q^10774^3:4:0
 @q^10775^3:4:0
+@q^11418^0:15:0
 @q^12037^1:7:1
 @q^12040^2:4:0
 @q^12184^1:7:1
@@ -312,6 +324,7 @@ GoldScout-export 9^qysowzupszre^8
 @q^262889^3:0:0
 @q^270305^1:12:0
 @q^270333^1:12:0
+@q^271793^1:12:0
 @q^274598^3:2:0
 @q^274599^3:4:0
 @q^274602^3:4:0
@@ -325,6 +338,7 @@ GoldScout-export 9^qysowzupszre^8
 @m^1414^Kalimdor
 @m^1417^Arathi Highlands
 @m^1434^Stranglethorn Vale
+@m^2548^Riverglades
 @c^2568^
 @c^2569^
 @c^2570^
@@ -913,6 +927,7 @@ GoldScout-export 9^qysowzupszre^8
 @a^12865^369:1
 @a^218029^333:2
 @a^262397^104:4,105:4
+@a^263343^193:3,213:4,232:1,233:1,253:4,273:1
 @t^696^2:148
 @t^697^3:96
 @t^736^5:457
@@ -935,4 +950,5 @@ GoldScout-export 9^qysowzupszre^8
 @t^2635^1:21
 @t^3560^1:51
 @t^262397^5:341
+@t^263343^13:761
 @l^0^enUS
