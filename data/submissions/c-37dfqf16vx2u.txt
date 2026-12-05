@@ -1,4 +1,4 @@
-GoldScout-export 9^37dfqf16vx2u^103
+GoldScout-export 9^37dfqf16vx2u^104
 46^5^0^9^10^1429^0.7889^0.6705^5^Murlocfutterwühler^779:1:1,1425:1:1^
 48^1^0^21^21^1431^0.8199^0.6861^1^Skelettkrieger^^
 92^7^0^39^40^1418^0.4261^0.8165^7^Felselementar^4552:1:1,4553:4:4,4784:5:5,7067:1:1,7848:1:1,7912:1:2,8150:2:2^
@@ -333,7 +333,7 @@ GoldScout-export 9^37dfqf16vx2u^103
 5452^1^0^48^48^1446^0.5682^0.7135^1^Arbeiter der Hazzali^6302:1:1^
 5453^6^0^48^49^1446^0.5559^0.7288^6^Tunnelgräber der Hazzali^6300:3:3,6302:3:3^
 5455^6^0^47^48^1446^0.3442^0.4891^6^Wespe der Centipaar^6300:3:3,6302:2:2,8587:3:3^
-5456^2^0^48^48^1446^0.3407^0.4805^2^Stecher der Centipaar^6300:1:1,6302:1:1^
+5456^2^0^48^49^1446^0.3407^0.4805^2^Stecher der Centipaar^6300:1:1,6302:1:1^
 5459^2^0^48^48^1446^0.3285^0.4680^2^Tunnelgräber der Centipaar^6302:1:1,8587:2:2^
 5460^1^0^49^49^1446^0.3351^0.4731^1^Sandhäscher der Centipaar^6302:1:1^
 5466^2^0^48^49^1446^0.6847^0.5713^2^Küstenschreiter^4338:1:3,7973:2:2^
@@ -352,6 +352,11 @@ GoldScout-export 9^37dfqf16vx2u^103
 5649^25^0^0^0^0^0.0000^0.0000^0^^1520:5:5,3928:1:1,3966:1:1,4001:1:1,4306:1:3,4338:1:1,4599:1:1,8151:1:1,9242:1:1,9523:6:6,14768:1:1^
 5650^10^0^0^0^0^0.0000^0.0000^0^^1520:1:1,3928:1:1,4338:3:7,8151:1:1,9523:1:1,15163:1:1,15178:1:1,15262:1:1^
 5893^1^0^12^12^1432^0.3199^0.6446^1^Schwache Feuermanifestation^6655:1:1^
+5979^1^0^45^45^1419^0.4454^0.2806^1^Elender Verirrter^^
+5982^1^0^47^47^1419^0.5602^0.3658^1^Schwarzer Töter^8168:1:1^
+5984^3^0^45^46^1419^0.4483^0.2472^3^Verhungernder Kicherfang^8391:1:1,12037:2:2,12203:3:3,12208:2:2^
+5988^2^0^50^51^1419^0.4711^0.2064^2^Skorpokstecher^12037:2:2,19936:1:1^
+5991^1^0^51^52^1419^0.4605^0.3416^1^Rotsteinkristallhaut^8394:1:1^
 6123^10^0^10^11^1426^0.7752^0.6029^10^Spion der Dunkeleisenzwerge^159:1:1,2138:1:1,2589:6:9,3013:1:1,274268:1:1^
 6250^1^0^11^11^1436^0.3018^0.3443^1^Kriecher^^
 6487^1^0^0^0^0^0.0000^0.0000^0^^4306:1:1,7714:1:1,274294:1:1^
@@ -1002,6 +1007,7 @@ GoldScout-export 9^37dfqf16vx2u^103
 @i^8150^Tiefsteinsalz
 @i^8151^Fläschchen Mojo
 @i^8153^Wildranke
+@i^8168^Pechschwarze Feder
 @i^8180^Jagdbogen
 @i^8188^Explosive Schrotflinte
 @i^8194^Goblin-Nussknacker des Tigers
@@ -1009,6 +1015,8 @@ GoldScout-export 9^37dfqf16vx2u^103
 @i^8344^Silbrige Spinndrüsen
 @i^8365^Rohe Mithrilkopfforelle
 @i^8387^Muster: Große Voodoomaske
+@i^8391^Kicherfangunterkiefer
+@i^8394^Basiliskengehirn
 @i^8397^Muster: Feste Skorpidarmschienen
 @i^8401^Muster: Feste Skorpidgamaschen
 @i^8428^Gefüllte Taudrüse
@@ -1727,6 +1735,7 @@ GoldScout-export 9^37dfqf16vx2u^103
 @q^8150^1:7:1
 @q^8151^1:7:1
 @q^8153^1:7:1
+@q^8168^1:7:1
 @q^8180^2:2:0
 @q^8188^2:2:0
 @q^8194^2:2:0
@@ -1734,6 +1743,8 @@ GoldScout-export 9^37dfqf16vx2u^103
 @q^8344^1:12:0
 @q^8365^1:7:1
 @q^8387^2:9:0
+@q^8391^1:12:0
+@q^8394^1:12:0
 @q^8397^2:9:0
 @q^8401^2:9:0
 @q^8428^1:12:0
@@ -2006,6 +2017,7 @@ GoldScout-export 9^37dfqf16vx2u^103
 @m^1416^Alteracgebirge
 @m^1417^Arathihochland
 @m^1418^Ödland
+@m^1419^Verwüstete Lande
 @m^1420^Tirisfal
 @m^1424^Vorgebirge von Hillsbrad
 @m^1425^Hinterland
@@ -4354,6 +4366,11 @@ GoldScout-export 9^37dfqf16vx2u^103
 @a^5618^112:3,132:7
 @a^5623^132:2,152:3,153:2
 @a^5893^246:1
+@a^5979^108:1
+@a^5982^151:1
+@a^5984^89:1,108:2
+@a^5988^69:1,88:1
+@a^5991^129:1
 @a^6123^235:4,255:6
 @a^6250^126:1
 @a^6669^51:1
@@ -4530,6 +4547,11 @@ GoldScout-export 9^37dfqf16vx2u^103
 @t^5617^5:237
 @t^5618^9:316
 @t^5623^1:15
+@t^5979^1:37
+@t^5982^1:88
+@t^5984^3:148
+@t^5988^1:48
+@t^5991^1:65
 @t^7725^15:1040
 @t^7726^15:547
 @t^7727^8:494

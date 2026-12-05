@@ -1,4 +1,4 @@
-GoldScout-export 9^lkfl1ae5rdbe^100
+GoldScout-export 9^lkfl1ae5rdbe^101
 36^5^0^11^12^1436^0.4985^0.3273^5^Harvest Golem^732:3:3,814:1:1,1274:3:3,255007:3:3,255155:1:1^
 95^24^2^11^12^1436^0.4855^0.4398^24^Defias Smuggler^829:10:10,858:1:1,1514:1:1,2589:9:22,3374:1:1,7997:2:2,15932:1:1^
 114^34^0^14^15^1436^0.4622^0.3500^34^Harvest Watcher^732:9:9,814:11:11,1274:10:10,1501:1:1,1506:1:1,2763:1:1,2778:1:1,4359:3:3,4361:1:1,6336:1:1,248685:1:1,255007:9:9,255010:5:5^
@@ -11,6 +11,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 480^11^0^9^10^1436^0.5702^0.2048^11^Rusty Harvest Golem^732:7:7,814:4:4,1274:3:3,1421:1:1,2327:1:1,6520:1:1,255007:3:3,255154:1:1^
 500^6^0^12^13^1436^0.5650^0.1332^6^Riverpaw Scout^725:2:2,1179:1:1,2589:3:5^
 504^30^0^12^13^1436^0.4810^0.4389^30^Defias Trapper^829:5:5,1179:1:1,1510:1:1,1512:1:1,2075:1:1,2589:8:20,7997:2:2,9786:1:1^
+505^15^0^19^20^1433^0.4687^0.4552^15^Greater Tarantula^1081:7:7,1475:3:3,3174:4:4,3931:10:10,248684:1:1,251526:1:1^
 517^12^0^17^18^1436^0.2699^0.6563^12^Murloc Oracle^730:6:6,1766:1:1,5523:3:3,5784:3:3,6289:2:4,254548:5:5^
 550^1^0^15^15^1436^0.4655^0.7199^1^Defias Messenger^1381:1:1^
 589^2^1^14^15^1436^0.4304^0.6738^2^Defias Pillager^1180:1:1^
@@ -753,6 +754,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @i^929^Healing Potion
 @i^1074^Hard Spider Leg Tip
 @i^1076^Defias Renegade Ring
+@i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1180^Scroll of Stamina
 @i^1181^Scroll of Spirit
@@ -787,6 +789,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @i^1430^Patchwork Gloves
 @i^1433^Patchwork Armor
 @i^1464^Buzzard Talon
+@i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1498^Calico Gloves
 @i^1499^Calico Pants
@@ -896,6 +899,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @i^3171^Broken Boar Tusk
 @i^3172^Boar Intestines
 @i^3173^Bear Meat
+@i^3174^Spider Ichor
 @i^3189^Wood Chopper
 @i^3192^Short Bastard Sword of Fire Protection
 @i^3201^Barbarian War Axe of Power
@@ -1666,6 +1670,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @i^238503^Wild Honey
 @i^243203^Humongous Crystal
 @i^247892^Verdant Leaves
+@i^248684^Waylaid Crate: Apprentice Textiles
 @i^248685^Waylaid Crate: Apprentice Curiosities
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^248693^Waylaid Crate: Expert Textiles
@@ -1685,6 +1690,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @i^249879^Recipe: Peace Tea
 @i^250982^Recipe: Minor Frenzy Potion
 @i^251444^Plans: Blessed Plate Belt
+@i^251526^Recipe: Savory Whimsyfin Delight
 @i^251641^Hyjal Venison Cut
 @i^252819^Pattern: Wisdom's Leather Helm
 @i^252932^Pattern: Charged Scorpid Vest
@@ -1794,6 +1800,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @q^929^1:0:0
 @q^1074^0:15:0
 @q^1076^3:4:0
+@q^1081^1:7:1
 @q^1179^1:0:0
 @q^1180^1:0:0
 @q^1181^1:0:0
@@ -1828,6 +1835,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @q^1430^0:4:0
 @q^1433^0:4:0
 @q^1464^0:15:0
+@q^1475^1:7:1
 @q^1476^0:15:0
 @q^1498^0:4:0
 @q^1499^0:4:0
@@ -1937,6 +1945,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @q^3171^0:15:0
 @q^3172^1:7:1
 @q^3173^1:7:1
+@q^3174^1:7:1
 @q^3189^1:2:0
 @q^3192^2:2:0
 @q^3201^2:2:0
@@ -2707,6 +2716,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @q^238503^1:12:0
 @q^243203^1:15:0
 @q^247892^1:12:0
+@q^248684^1:0:1
 @q^248685^1:0:1
 @q^248687^1:0:1
 @q^248693^1:0:1
@@ -2726,6 +2736,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @q^249879^1:9:0
 @q^250982^1:9:0
 @q^251444^2:9:0
+@q^251526^2:9:0
 @q^251641^1:12:0
 @q^252819^3:9:0
 @q^252932^2:9:0
@@ -2819,6 +2830,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @m^1426^Dun Morogh
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@m^1433^Redridge Mountains
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
 @m^1437^Wetlands
@@ -5148,6 +5160,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @a^480^71:4,91:7
 @a^500^51:6
 @a^504^69:2,88:1,189:26,190:1
+@a^505^169:2,189:13
 @a^517^205:4,225:1,285:6,305:1
 @a^550^289:1
 @a^589^268:2
@@ -5560,6 +5573,7 @@ GoldScout-export 9^lkfl1ae5rdbe^100
 @t^480^11:518
 @t^500^6:79
 @t^504^3:81
+@t^505^14:1562
 @t^517^5:125
 @t^589^1:407
 @t^590^1:323
