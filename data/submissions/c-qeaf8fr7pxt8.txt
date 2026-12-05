@@ -1,4 +1,4 @@
-GoldScout-export 9^qeaf8fr7pxt8^29
+GoldScout-export 9^qeaf8fr7pxt8^32
 587^18^0^33^34^1434^0.3052^0.1879^18^Bloodscalp Warrior^1519:3:3,1520:2:2,2738:1:1,2742:2:2,2749:1:1,3771:2:2,3901:1:1,3915:7:7,4306:4:7^
 588^19^0^34^35^1434^0.2508^0.1065^19^Bloodscalp Scout^1708:1:1,2748:2:2,3385:1:1,3771:2:2,3915:2:2,4306:5:8,4338:2:2^
 595^15^0^34^35^1434^0.2475^0.1099^15^Bloodscalp Hunter^2735:1:1,2745:1:1,3784:1:1,3915:1:1,4306:5:7,262889:1:1,277957:1:1^
@@ -31,6 +31,8 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 1150^5^0^30^31^1434^0.3622^0.1048^5^River Crocolisk^770:4:4,3667:2:2,4053:2:2,12037:2:2^
 1151^16^0^35^36^1434^0.2654^0.2061^16^Saltwater Crocolisk^770:8:8,3667:5:5,12037:8:8^
 1152^14^0^35^36^1434^0.3978^0.2808^14^Snapjaw Crocolisk^770:11:11,3667:6:6,4104:5:5,12037:4:4^
+1501^8^0^1^1^1420^0.3270^0.6362^8^Mindless Zombie^159:1:1,2589:1:1,2656:1:1,3365:1:1,4604:4:4^
+1502^10^0^1^2^1420^0.3289^0.6389^10^Wretched Zombie^1376:1:1,2210:1:1,2589:1:1,3363:1:1^
 2635^2^0^38^38^1434^0.2631^0.1968^2^Elder Saltwater Crocolisk^770:2:2,3667:2:2^
 2667^7^0^37^37^1434^0.3756^0.3051^7^Ward of Laze^^
 3098^3^0^1^2^1411^0.4411^0.6375^3^Mottled Boar^4865:2:2,7098:2:2^
@@ -146,6 +148,7 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @i^1369^Ragged Leather Belt
 @i^1370^Ragged Leather Bracers
 @i^1374^Frayed Shoes
+@i^1376^Frayed Cloak
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
@@ -172,6 +175,7 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
 @i^2652^Flimsy Chain Cloak
+@i^2656^Flimsy Chain Vest
 @i^2677^Boar Ribs
 @i^2728^Green Hills of Stranglethorn - Page 4
 @i^2735^Green Hills of Stranglethorn - Page 11
@@ -187,6 +191,8 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @i^3172^Boar Intestines
 @i^3210^Brutal War Axe of Intellect
 @i^3301^Sharp Canine
+@i^3363^Frayed Belt
+@i^3365^Frayed Bracers
 @i^3385^Lesser Mana Potion
 @i^3399^Vulture Talon
 @i^3402^Soft Patch of Fur
@@ -226,6 +232,7 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @i^4582^Soft Bushy Tail
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
+@i^4604^Forest Mushroom Cap
 @i^4784^Lifeless Stone
 @i^4859^Burning Blade Medallion
 @i^4862^Scorpid Worker Tail
@@ -337,6 +344,7 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @q^1369^0:4:0
 @q^1370^0:4:0
 @q^1374^0:4:0
+@q^1376^0:4:0
 @q^1377^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
@@ -363,6 +371,7 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @q^2649^0:4:0
 @q^2650^0:4:0
 @q^2652^0:4:0
+@q^2656^0:4:0
 @q^2677^1:7:1
 @q^2728^1:12:0
 @q^2735^1:12:0
@@ -378,6 +387,8 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @q^3172^1:7:1
 @q^3210^2:2:0
 @q^3301^0:15:0
+@q^3363^0:4:0
+@q^3365^0:4:0
 @q^3385^1:0:0
 @q^3399^0:15:0
 @q^3402^0:15:0
@@ -417,6 +428,7 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @q^4582^1:12:0
 @q^4585^0:15:0
 @q^4586^0:15:0
+@q^4604^1:0:0
 @q^4784^0:15:0
 @q^4859^1:12:0
 @q^4862^1:12:0
@@ -519,6 +531,7 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @q^279186^1:12:0
 @m^1411^Durotar
 @m^1413^The Barrens
+@m^1420^Tirisfal Glades
 @m^1431^Duskwood
 @m^1434^Stranglethorn Vale
 @m^1441^Thousand Needles
@@ -689,6 +702,8 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @a^1150^26:2,46:1,47:1,48:1
 @a^1151^64:4,65:4,85:5,105:2,106:1
 @a^1152^68:1,87:1,107:3,108:5,127:4
+@a^1501^246:8
+@a^1502^246:8,266:2
 @a^2635^65:1,85:1
 @a^2667^107:2,127:5
 @a^3098^248:2,268:1
@@ -780,4 +795,6 @@ GoldScout-export 9^qeaf8fr7pxt8^29
 @a^12347^126:1
 @a^13019^131:1
 @a^270094^210:1,232:2
+@t^1501^7:174
+@t^1502^8:268
 @l^0^enUS

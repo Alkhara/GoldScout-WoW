@@ -1,4 +1,4 @@
-GoldScout-export 9^2kk5dqew2x81^45
+GoldScout-export 9^2kk5dqew2x81^46
 157^1^0^14^14^1436^0.5679^0.5802^1^Goretusk^769:1:2,3172:1:1^
 206^4^0^29^30^1431^0.7406^0.6897^4^Nightbane Vile Fang^^
 212^8^0^29^30^1431^0.3320^0.7190^8^Splinter Fist Warrior^1205:2:2,1826:1:1,3770:1:1,4306:2:3^
@@ -145,6 +145,9 @@ GoldScout-export 9^2kk5dqew2x81^45
 4316^2^0^13^13^1413^0.4638^0.3936^2^Kolkar Packhound^3299:1:1,3300:1:1^
 4389^1^0^41^43^1445^0.5869^0.6066^1^Murk Thresher^7973:1:1^
 4392^1^0^40^40^1445^0.4706^0.4870^1^Corrosive Swamp Ooze^3676:1:1^
+4399^3^0^42^42^1445^0.5988^0.6166^3^Mudrock Borer^3712:2:2,4555:2:2,4556:2:2,5883:1:1,7973:1:1^
+4400^2^0^41^42^1445^0.5990^0.5799^2^Mudrock Snapjaw^4556:2:2,5883:1:1,14432:1:1^
+4403^2^0^41^41^1445^0.5898^0.6741^2^Muckshell Pincer^^
 4457^1^0^36^36^1434^0.3689^0.2124^1^Murkgill Forager^17057:1:1,17058:1:1^
 5229^3^0^40^41^1444^0.7467^0.2627^3^Gordunni Ogre^4306:1:2^
 5232^10^0^42^43^1444^0.7498^0.2919^10^Gordunni Brute^4306:2:4,4338:2:3,4599:1:1,14829:1:1^
@@ -390,6 +393,7 @@ GoldScout-export 9^2kk5dqew2x81^45
 @i^3676^Slimy Ichor
 @i^3685^Raptor Egg
 @i^3702^Bear Gall Bladder
+@i^3712^Turtle Meat
 @i^3730^Big Bear Meat
 @i^3731^Lion Meat
 @i^3770^Mutton Chop
@@ -426,6 +430,8 @@ GoldScout-export 9^2kk5dqew2x81^45
 @i^4517^Falconcrest's Head
 @i^4525^Trelane's Wand of Invocation
 @i^4536^Shiny Red Apple
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^4566^Sturdy Quarterstaff of Power
 @i^4567^Merc Sword of the Eagle
 @i^4577^Compact Shotgun
@@ -480,6 +486,7 @@ GoldScout-export 9^2kk5dqew2x81^45
 @i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5741^Rock Chip
+@i^5883^Forked Mudrock Tongue
 @i^6149^Greater Mana Potion
 @i^6308^Raw Bristle Whisker Catfish
 @i^6315^Steelarrow Crossbow
@@ -542,6 +549,7 @@ GoldScout-export 9^2kk5dqew2x81^45
 @i^14380^Sanguine Robe
 @i^14395^Spells of Shadow
 @i^14396^Incantations from the Nether
+@i^14432^Windchaser Amice
 @i^14540^Taragaman the Hungerer's Heart
 @i^14829^Symbolic Legplates
 @i^15226^Giant Club of Arcane Protection
@@ -750,6 +758,7 @@ GoldScout-export 9^2kk5dqew2x81^45
 @q^3676^0:15:0
 @q^3685^1:7:1
 @q^3702^0:15:0
+@q^3712^1:7:1
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3770^1:0:0
@@ -786,6 +795,8 @@ GoldScout-export 9^2kk5dqew2x81^45
 @q^4517^1:12:0
 @q^4525^1:12:0
 @q^4536^1:0:0
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4566^2:2:0
 @q^4567^2:2:0
 @q^4577^2:2:0
@@ -840,6 +851,7 @@ GoldScout-export 9^2kk5dqew2x81^45
 @q^5636^0:15:0
 @q^5637^1:7:1
 @q^5741^0:15:0
+@q^5883^1:12:0
 @q^6149^1:0:0
 @q^6308^1:7:1
 @q^6315^2:2:0
@@ -902,6 +914,7 @@ GoldScout-export 9^2kk5dqew2x81^45
 @q^14380^2:4:0
 @q^14395^1:12:0
 @q^14396^1:12:0
+@q^14432^2:4:0
 @q^14540^1:12:0
 @q^14829^2:4:0
 @q^15226^2:2:0
@@ -2460,6 +2473,9 @@ GoldScout-export 9^2kk5dqew2x81^45
 @a^4316^148:1,149:1
 @a^4389^251:1
 @a^4392^189:1
+@a^4399^231:1,252:1,271:1
+@a^4400^212:1,251:1
+@a^4403^271:2
 @a^4457^87:1
 @a^5229^114:3
 @a^5232^114:7,134:1,135:2
@@ -2572,6 +2588,9 @@ GoldScout-export 9^2kk5dqew2x81^45
 @t^4124^1:2
 @t^4248^4:387
 @t^4249^5:722
+@t^4399^3:119
+@t^4400^1:105
+@t^4403^2:76
 @t^5229^3:211
 @t^5232^10:574
 @t^5237^2:147
