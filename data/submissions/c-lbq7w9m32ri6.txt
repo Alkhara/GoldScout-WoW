@@ -1,4 +1,12 @@
-GoldScout-export 9^lbq7w9m32ri6^4
+GoldScout-export 9^lbq7w9m32ri6^5
+4120^2^0^28^29^1441^0.6163^0.5613^2^Thundering Boulderkin^2838:1:1,5741:1:1,7067:1:1^
+4150^1^0^34^35^1441^0.8222^0.8406^1^Saltstone Gazer^1702:1:1^
+4392^3^0^38^40^1445^0.5342^0.5371^3^Corrosive Swamp Ooze^3671:1:1,3676:2:2,20766:1:1,280203:1:1^
+5615^1^0^43^43^1446^0.6089^0.3981^1^Wastewander Rogue^^
+5616^10^0^40^41^1446^0.6356^0.3113^10^Wastewander Thief^1645:1:1,4306:1:1,8483:5:5^
+5617^1^0^42^43^1446^0.6376^0.2971^1^Wastewander Shadow Mage^^
+5618^10^0^41^42^1446^0.6340^0.3159^10^Wastewander Bandit^3927:2:2,4306:1:1,4338:2:4,8483:3:3^
+8996^1^0^42^43^1446^0.6342^0.2976^1^Voidwalker Minion^^
 255849^6^0^40^41^2548^0.6714^0.1760^6^Bolder'ok Magus^4338:4:7,4599:1:1^
 255850^16^0^42^44^2548^0.6687^0.1972^16^Bolder'ok Brute^1645:1:1,4004:1:1,4306:2:3,4338:5:10^
 257057^1^0^43^43^2548^0.6716^0.2000^1^Glop^^
@@ -22,7 +30,12 @@ GoldScout-export 9^lbq7w9m32ri6^4
 264773^1^0^0^0^1415^0.0000^0.0000^0^^286429:1:1^
 268423^1^0^0^0^1415^0.0000^0.0000^0^^9295:1:1^
 @i^1645^Moonberry Juice
+@i^1702^Intact Basilisk Spine
+@i^2838^Heavy Stone
+@i^3671^Lifeless Skull
+@i^3676^Slimy Ichor
 @i^3808^Double Mail Belt
+@i^3927^Fine Aged Cheddar
 @i^3961^Thick Leather Belt
 @i^3967^Thick Leather Shoulderpads
 @i^3986^Protective Pavise
@@ -35,11 +48,15 @@ GoldScout-export 9^lbq7w9m32ri6^4
 @i^4599^Cured Ham Steak
 @i^4602^Moon Harvest Pumpkin
 @i^4636^Strong Iron Lockbox
+@i^5741^Rock Chip
 @i^6149^Greater Mana Potion
 @i^6432^Imperial Cloak
+@i^7067^Elemental Earth
+@i^8483^Wastewander Water Pouch
 @i^9295^Recipe: Invisibility Potion
 @i^12203^Red Wolf Meat
 @i^15798^Chipped Ogre Teeth
+@i^20766^Slimy Bag
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^267086^Eye of Mugg
 @i^267104^Tome of Twilight
@@ -47,10 +64,16 @@ GoldScout-export 9^lbq7w9m32ri6^4
 @i^272190^Gronok's Key
 @i^274998^Shadowlight Athame
 @i^275009^Emblem of Slamming
+@i^280203^Jameson's Training Sword
 @i^286429^Big-Belly Belt
 @i^287007^Stretched Footpads
 @q^1645^1:0:0
+@q^1702^0:15:0
+@q^2838^1:7:1
+@q^3671^0:15:0
+@q^3676^0:15:0
 @q^3808^0:4:0
+@q^3927^1:0:0
 @q^3961^0:4:0
 @q^3967^0:4:0
 @q^3986^0:4:0
@@ -63,11 +86,15 @@ GoldScout-export 9^lbq7w9m32ri6^4
 @q^4599^1:0:0
 @q^4602^1:0:0
 @q^4636^2:15:0
+@q^5741^0:15:0
 @q^6149^1:0:0
 @q^6432^2:4:0
+@q^7067^1:7:1
+@q^8483^1:12:0
 @q^9295^2:9:0
 @q^12203^1:7:1
 @q^15798^0:15:0
+@q^20766^1:15:0
 @q^248690^1:0:1
 @q^267086^1:12:0
 @q^267104^1:12:0
@@ -75,9 +102,13 @@ GoldScout-export 9^lbq7w9m32ri6^4
 @q^272190^1:12:0
 @q^274998^3:2:0
 @q^275009^3:4:0
+@q^280203^1:12:0
 @q^286429^3:4:0
 @q^287007^3:4:0
 @m^1415^Eastern Kingdoms
+@m^1441^Thousand Needles
+@m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^2548^Riverglades
 @c^118^
 @c^858^
@@ -111,12 +142,27 @@ GoldScout-export 9^lbq7w9m32ri6^4
 @c^279940^
 @c^279951^
 @c^279968^
+@a^4120^231:1,232:1
+@a^4150^336:1
+@a^4392^210:2,230:1
+@a^5615^152:1
+@a^5616^112:2,132:8
+@a^5617^112:1
+@a^5618^112:1,132:9
+@a^8996^112:1
 @a^255849^53:2,73:2,93:2
 @a^255850^53:4,73:3,93:7,113:2
 @a^257057^73:1
 @a^257059^93:2
 @a^258595^73:1
 @a^263749^73:1
+@t^4120^1:102
+@t^4150^1:530
+@t^4392^2:163
+@t^5615^1:474
+@t^5616^10:342
+@t^5617^1:18
+@t^5618^10:557
 @t^255849^6:369
 @t^255850^15:587
 @t^257057^1:81
