@@ -1,4 +1,4 @@
-GoldScout-export 7^iznlndjargrk^34
+GoldScout-export 7^iznlndjargrk^35
 36^15^0^11^12^1436^0.5186^0.3380^15^Harvest Golem^732:4:4,814:3:3,816:1:1,1274:3:3,1516:1:1,3192:1:1,255007:3:3,255010:2:2^
 94^3^0^5^6^1429^0.4293^0.5428^3^Defias Cutpurse^159:1:1,2645:1:1^
 95^19^0^11^12^1436^0.4825^0.4401^19^Defias Smuggler^829:9:9,1179:1:1,1498:1:1,1732:1:1,2589:10:19,7997:1:1,9746:1:1,9753:1:1^
@@ -83,6 +83,7 @@ GoldScout-export 7^iznlndjargrk^34
 1054^1^0^30^31^1437^0.6065^0.2798^1^Dark Iron Demolitionist^3817:1:1^
 1069^2^0^25^26^1437^0.6817^0.4737^2^Crimson Whelp^9811:1:1^
 1085^8^0^34^35^1434^0.3342^0.1817^8^Elder Stranglethorn Tiger^1686:3:3,12202:2:2,213544:1:1^
+1096^8^0^35^36^1434^0.4498^0.1806^8^Venture Co. Geologist^1630:1:1,2751:1:1,3799:1:1,4106:3:3,4306:3:5,213543:1:1^
 1109^1^0^13^13^1436^0.5569^0.6074^1^Fleshripper^729:1:1,6889:1:1^
 1111^38^0^21^22^1437^0.4842^0.6126^38^Leech Stalker^878:6:6,1081:16:16,1288:3:3,2251:19:19,3174:15:15,3182:3:3,4428:6:6,4694:1:1,248684:1:1,280319:1:1^
 1112^1^0^24^24^1437^0.4570^0.6399^1^Leech Widow^878:1:1,4444:1:1^
@@ -355,6 +356,7 @@ GoldScout-export 7^iznlndjargrk^34
 @i^1514^Rusty Warhammer
 @i^1515^Rough Wooden Staff
 @i^1516^Worn Hatchet
+@i^1630^Broken Electro-lantern
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
 @i^1696^Curved Raptor Talon
@@ -428,6 +430,7 @@ GoldScout-export 7^iznlndjargrk^34
 @i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
 @i^2677^Boar Ribs
+@i^2751^Green Hills of Stranglethorn - Page 27
 @i^2763^Fisherman Knife
 @i^2764^Small Dagger
 @i^2765^Hunting Knife
@@ -495,11 +498,13 @@ GoldScout-export 7^iznlndjargrk^34
 @i^3685^Raptor Egg
 @i^3731^Lion Meat
 @i^3740^Decapitating Sword of Spirit
+@i^3799^Interlaced Vest
 @i^3817^Reinforced Buckler
 @i^3818^Fadeleaf
 @i^3873^Plans: Golden Scale Cuirass
 @i^3879^Paw of Sin'Dall
 @i^3931^Poisoned Spider Fang
+@i^4106^Tumbled Crystal
 @i^4292^Pattern: Green Woolen Bag
 @i^4306^Silk Cloth
 @i^4359^Handful of Copper Bolts
@@ -670,6 +675,7 @@ GoldScout-export 7^iznlndjargrk^34
 @i^211780^Scroll: KWYJIBO
 @i^211784^Scroll: WUBBA WUBBA
 @i^211854^Scroll: OMIT KESA
+@i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
 @i^248684^Waylaid Crate: Apprentice Textiles
 @i^248685^Waylaid Crate: Apprentice Curiosities
@@ -804,6 +810,7 @@ GoldScout-export 7^iznlndjargrk^34
 @q^1514^0:2:0
 @q^1515^0:2:0
 @q^1516^0:2:0
+@q^1630^0:15:0
 @q^1686^0:15:0
 @q^1687^0:15:0
 @q^1696^0:15:0
@@ -877,6 +884,7 @@ GoldScout-export 7^iznlndjargrk^34
 @q^2656^0:4:0
 @q^2672^1:7:1
 @q^2677^1:7:1
+@q^2751^1:12:0
 @q^2763^0:2:0
 @q^2764^0:2:0
 @q^2765^0:2:0
@@ -944,11 +952,13 @@ GoldScout-export 7^iznlndjargrk^34
 @q^3685^1:7:1
 @q^3731^1:7:1
 @q^3740^2:2:0
+@q^3799^0:4:0
 @q^3817^0:4:0
 @q^3818^1:7:1
 @q^3873^2:9:0
 @q^3879^1:12:0
 @q^3931^0:15:0
+@q^4106^1:12:0
 @q^4292^2:9:0
 @q^4306^1:7:1
 @q^4359^1:7:1
@@ -1119,6 +1129,7 @@ GoldScout-export 7^iznlndjargrk^34
 @q^211780^1:0:0
 @q^211784^1:0:0
 @q^211854^1:0:0
+@q^213543^1:0:0
 @q^213544^1:0:0
 @q^248684^1:0:1
 @q^248685^1:0:1
@@ -2751,6 +2762,7 @@ GoldScout-export 7^iznlndjargrk^34
 @a^1054^112:1
 @a^1069^173:1,193:1
 @a^1085^66:8
+@a^1096^68:4,69:2,89:2
 @a^1109^251:1
 @a^1111^229:8,249:24,250:2,251:3,270:1
 @a^1112^249:1
@@ -2861,6 +2873,7 @@ GoldScout-export 7^iznlndjargrk^34
 @t^1034^5:150
 @t^1040^1:118
 @t^1085^7:404
+@t^1096^4:82
 @t^1111^7:269
 @t^1112^1:47
 @t^1150^1:138
