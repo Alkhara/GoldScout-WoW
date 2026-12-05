@@ -1,4 +1,4 @@
-GoldScout-export 9^r89n9islex2r^10
+GoldScout-export 9^r89n9islex2r^11
 92^20^0^39^40^1418^0.4030^0.7921^20^Rock Elemental^4553:1:1,7067:1:1^
 2727^1^0^35^35^1418^0.5483^0.2456^1^Crag Coyote^^
 2748^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -101,8 +101,18 @@ GoldScout-export 9^r89n9islex2r^10
 10081^1^0^0^0^0^0.0000^0.0000^0^^^
 14661^1^0^47^47^1444^0.7521^0.6182^1^Stinglasher^6300:1:1,18961:1:1,18962:1:1^
 250873^19^0^1^1^2521^0.4468^0.2630^19^Juvenile Vuldren^1374:1:1,1376:1:1,1377:1:1,2649:1:1,2652:1:1,2653:1:1,2654:1:1,2672:6:6,4865:9:9,7073:7:7,7074:7:7^
+250926^13^0^3^4^2521^0.3914^0.2747^13^Scrawny Ursera^1364:1:1,1368:1:1,1369:1:1,1372:1:1,2650:1:1,2656:1:1,3365:1:1,7073:6:6,7074:3:3,251918:6:6,251925:8:8^
+250937^7^0^4^4^2521^0.3718^0.2484^7^Ursera Scavenger^1380:1:1,2210:1:1,7073:2:2,7074:3:3,251925:3:3^
+251115^1^0^5^5^2521^0.3553^0.2634^1^Urs'anah^7073:1:1,252665:1:1^
+251143^5^0^2^3^2521^0.4679^0.1994^5^Roiling Winds^1380:2:2,251930:1:1,251931:4:4^
+251160^8^0^2^3^2521^0.4804^0.1985^8^Al'Aketh Convert^2589:4:4,2652:1:1,2654:1:1^
 251169^10^0^1^1^2521^0.4587^0.2753^10^Pesky Cirrusfly^1370:1:1,2653:1:1,251927:4:4,251928:6:6^
+251402^1^0^2^2^2521^0.4815^0.2926^1^Cirrusfly Soldier^251928:1:1^
+251404^1^0^3^3^2521^0.4795^0.2944^1^Cirrusfly Queen^251927:1:1^
 @i^117^Tough Jerky
+@i^1364^Ragged Leather Vest
+@i^1368^Ragged Leather Gloves
+@i^1369^Ragged Leather Belt
 @i^1370^Ragged Leather Bracers
 @i^1372^Ragged Cloak
 @i^1374^Frayed Shoes
@@ -118,10 +128,13 @@ GoldScout-export 9^r89n9islex2r^10
 @i^2210^Battered Buckler
 @i^2589^Linen Cloth
 @i^2649^Flimsy Chain Belt
+@i^2650^Flimsy Chain Boots
 @i^2652^Flimsy Chain Cloak
 @i^2653^Flimsy Chain Gloves
 @i^2654^Flimsy Chain Pants
+@i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
+@i^3365^Frayed Bracers
 @i^3798^Interlaced Shoulderpads
 @i^3827^Mana Potion
 @i^3864^Citrine
@@ -203,11 +216,19 @@ GoldScout-export 9^r89n9islex2r^10
 @i^213544^Scroll: TOPAZ YORAK
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
+@i^251918^Scrawny Ursera Claw
+@i^251925^Tattered Ursera Feather
 @i^251927^Chipped Cirrusfly Stinger
 @i^251928^Torn Insect Wing
+@i^251930^Minor Essence of the Four Winds
+@i^251931^Depleted Windstone
+@i^252665^Head of Urs'anah
 @i^277112^Zum'rah's Head
 @i^278186^Brilliantly Polished Bangle
 @q^117^1:0:0
+@q^1364^0:4:0
+@q^1368^0:4:0
+@q^1369^0:4:0
 @q^1370^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
@@ -223,10 +244,13 @@ GoldScout-export 9^r89n9islex2r^10
 @q^2210^0:4:0
 @q^2589^1:7:1
 @q^2649^0:4:0
+@q^2650^0:4:0
 @q^2652^0:4:0
 @q^2653^0:4:0
 @q^2654^0:4:0
+@q^2656^0:4:0
 @q^2672^1:7:1
+@q^3365^0:4:0
 @q^3798^0:4:0
 @q^3827^1:0:0
 @q^3864^2:7:1
@@ -308,8 +332,13 @@ GoldScout-export 9^r89n9islex2r^10
 @q^213544^1:0:0
 @q^248691^1:0:1
 @q^248692^1:0:1
+@q^251918^1:12:0
+@q^251925^0:15:0
 @q^251927^0:15:0
 @q^251928^0:15:0
+@q^251930^0:15:0
+@q^251931^0:15:0
+@q^252665^1:12:0
 @q^277112^1:12:0
 @q^278186^1:12:0
 @m^1411^Durotar
@@ -459,11 +488,24 @@ GoldScout-export 9^r89n9islex2r^10
 @a^9396^109:1
 @a^14661^255:1
 @a^250873^108:14,109:5
+@a^250926^107:8,108:5
+@a^250937^87:4,107:3
+@a^251115^107:1
+@a^251143^69:3,89:2
+@a^251160^69:6,89:2
 @a^251169^108:3,109:7
+@a^251402^109:1
+@a^251404^109:1
 @t^3098^25:623
 @t^3101^9:335
 @t^3124^15:875
 @t^3281^1:32
 @t^250873^18:453
+@t^250926^13:593
+@t^250937^7:281
+@t^251115^1:50
+@t^251143^5:90
+@t^251160^8:478
 @t^251169^10:447
+@t^251404^1:33
 @l^0^enUS
