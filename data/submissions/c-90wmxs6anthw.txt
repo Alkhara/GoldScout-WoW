@@ -1,4 +1,4 @@
-GoldScout-export 9^90wmxs6anthw^82
+GoldScout-export 9^90wmxs6anthw^83
 92^11^0^39^40^1418^0.1409^0.3509^11^Rock Elemental^4552:1:1,4553:3:3,4627:1:1,4784:7:7,7912:1:1,8150:3:3^
 587^16^0^33^34^1434^0.3066^0.1858^16^Bloodscalp Warrior^1519:4:4,1520:1:1,2750:1:1,2751:1:1,3771:1:1,3901:2:2,3915:4:4,4306:3:4,248688:1:1^
 588^6^0^34^35^1434^0.2359^0.1214^6^Bloodscalp Scout^2592:1:2^
@@ -421,6 +421,8 @@ GoldScout-export 9^90wmxs6anthw^82
 5650^15^0^0^0^0^0.0000^0.0000^0^^1520:3:3,4306:3:9,4338:3:6,9523:4:4,15215:1:1^
 5797^1^0^25^25^1413^0.4615^0.6889^1^Aean Swiftriver^2592:1:3,3379:1:1,5575:1:1,10621:1:1^
 5800^1^0^24^24^1413^0.4616^0.6890^1^Marcus Bel^^
+5839^29^0^43^44^1427^0.6313^0.6108^29^Dark Iron Geologist^3936:1:1,4046:1:1,4338:6:8,4419:1:1,4422:1:1,4601:1:1^
+5853^3^0^45^47^1427^0.6246^0.6133^3^Tempered War Golem^7912:1:1,8150:1:1,9915:1:1^
 5981^1^0^53^53^1419^0.5390^0.3887^1^Portal Seeker^8952:1:1,15727:1:1^
 5982^7^0^46^48^1419^0.5624^0.3616^7^Black Slayer^1464:3:3,3404:4:4,5829:1:1,8168:6:6,8396:3:3,11418:1:1,12037:4:4,12207:2:2^
 5988^4^0^50^51^1419^0.6023^0.4204^4^Scorpok Stinger^8393:2:2,12037:2:2,19934:2:2,19936:2:2^
@@ -518,6 +520,7 @@ GoldScout-export 9^90wmxs6anthw^82
 8120^1^0^0^0^0^0.0000^0.0000^0^^4092:1:1,11386:1:1^
 8127^3^0^0^0^0^0.0000^0.0000^0^^9641:3:3^
 8567^3^0^0^0^0^0.0000^0.0000^0^^10774:1:1,274385:1:1^
+8637^22^0^44^45^1427^0.6287^0.6045^22^Dark Iron Watchman^3928:1:1,4306:2:3,4338:7:11,4421:1:1,4601:1:1,21547:1:1^
 8675^2^0^50^51^1419^0.5637^0.3735^2^Felbeast^4583:2:2^
 8996^13^0^42^47^1446^0.6034^0.3592^13^Voidwalker Minion^^
 10928^9^0^42^43^1434^0.2848^0.8218^9^Succubus Minion^^
@@ -912,6 +915,7 @@ GoldScout-export 9^90wmxs6anthw^82
 @i^4042^Aurora Gloves
 @i^4043^Aurora Bracers
 @i^4044^Aurora Pants
+@i^4046^Mistscape Pants
 @i^4053^Large River Crocolisk Skin
 @i^4059^Glyphed Bracers
 @i^4065^Combat Shield
@@ -1162,7 +1166,7 @@ GoldScout-export 9^90wmxs6anthw^82
 @i^9904^Jazeraint Pauldrons of the Bandit
 @i^9907^Royal Boots of the Owl
 @i^9909^Royal Bands of the Whale
-@i^9915^Royal Headband of the Sorcerer
+@i^9915^Royal Headband of the Whale
 @i^9928^Brigade Breastplate of the Tiger
 @i^10071^Righteous Cloak of Stamina
 @i^10083^Lord's Crown of Strength
@@ -1294,6 +1298,7 @@ GoldScout-export 9^90wmxs6anthw^82
 @i^21151^Rumsey Rum Black Label
 @i^21153^Raw Greater Sagefish
 @i^21228^Mithril Bound Trunk
+@i^21547^Recipe: Elixir of Holy Power
 @i^211780^Scroll: KWYJIBO
 @i^211784^Scroll: WUBBA WUBBA
 @i^211785^Scroll: CWAL
@@ -1664,6 +1669,7 @@ GoldScout-export 9^90wmxs6anthw^82
 @q^4042^2:4:0
 @q^4043^2:4:0
 @q^4044^2:4:0
+@q^4046^2:4:0
 @q^4053^1:12:0
 @q^4059^2:4:0
 @q^4065^2:4:0
@@ -2046,6 +2052,7 @@ GoldScout-export 9^90wmxs6anthw^82
 @q^21151^1:0:0
 @q^21153^1:7:1
 @q^21228^1:15:0
+@q^21547^2:9:0
 @q^211780^1:0:0
 @q^211784^1:0:0
 @q^211785^1:0:0
@@ -2185,6 +2192,7 @@ GoldScout-export 9^90wmxs6anthw^82
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
+@m^1427^Searing Gorge
 @m^1432^Loch Modan
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
@@ -3003,6 +3011,8 @@ GoldScout-export 9^90wmxs6anthw^82
 @a^5623^132:3,151:3,153:1
 @a^5797^269:1
 @a^5800^269:1
+@a^5839^232:3,252:26
+@a^5853^252:3
 @a^5981^150:1
 @a^5982^131:1,150:1,151:4,152:1
 @a^5988^151:1,172:1,192:2
@@ -3030,6 +3040,7 @@ GoldScout-export 9^90wmxs6anthw^82
 @a^7977^216:1
 @a^7996^269:1
 @a^7997^193:2
+@a^8637^232:12,252:10
 @a^8675^150:1,152:1
 @a^8996^132:6,151:5,152:2
 @a^10928^306:1,325:8
@@ -3127,6 +3138,8 @@ GoldScout-export 9^90wmxs6anthw^82
 @t^5300^34:2606
 @t^5304^16:1871
 @t^5305^3:215
+@t^5839^28:1689
+@t^5853^3:254
 @t^5981^1:38
 @t^5982^7:569
 @t^5988^3:533
@@ -3135,6 +3148,7 @@ GoldScout-export 9^90wmxs6anthw^82
 @t^5992^1:2
 @t^5993^7:770
 @t^7997^1:20
+@t^8637^22:1465
 @t^8675^2:91
 @t^270772^1:23
 @t^270807^5:206
