@@ -1,5 +1,8 @@
-GoldScout-export 9^8lmqaaieca4p^5
+GoldScout-export 9^8lmqaaieca4p^6
 4328^1^0^43^43^1445^0.5308^0.8338^1^Firemane Scalebane^^
+7107^29^0^52^53^1448^0.4264^0.1693^29^Jadefire Trickster^4426:1:1,8952:1:1,12662:3:3,13446:1:1,14047:8:16^
+7108^26^0^52^53^1448^0.4302^0.1648^26^Jadefire Betrayer^3946:1:1,8766:1:1,8952:3:3,10305:1:1,12662:4:4,14047:6:7,14256:1:2,15236:1:1,251442:1:1^
+7111^18^0^53^54^1448^0.4280^0.1563^18^Jadefire Hellcaller^3992:1:1,8952:1:1,14047:6:10^
 7435^1^0^55^55^1452^0.5474^0.4993^1^Cobalt Wyrmkin^11990:1:1^
 8197^1^0^61^61^1446^0.6435^0.5060^1^Chronalis^7909:1:1,16871:1:1^
 9096^8^0^0^0^0^0.0000^0.0000^0^^10169:1:1,10236:1:1,10237:1:1^
@@ -26,22 +29,28 @@ GoldScout-export 9^8lmqaaieca4p^5
 11744^2^0^56^57^1451^0.3042^0.2188^2^Dust Stormer^7069:1:1,7081:1:1^
 12899^1^0^62^62^1437^0.8258^0.4662^1^Axtroz^16872:1:1^
 12900^1^0^62^62^1435^0.7895^0.4847^1^Somnus^16870:1:1^
+@i^3946^Twill Bracers
+@i^3992^Laminated Scale Belt
 @i^3996^Laminated Scale Gloves
+@i^4426^Scroll of Strength III
 @i^4460^Ripped Wing Webbing
 @i^7069^Elemental Air
 @i^7081^Breath of Wind
 @i^7909^Aquamarine
 @i^8766^Morning Glory Dew
+@i^8952^Roasted Quail
 @i^10169^Templar Legplates of the Champion
 @i^10236^Engraved Leggings of the Bandit
 @i^10237^Engraved Pauldrons of the Sorcerer
 @i^10250^Master's Hat of the Owl
 @i^10257^Adventurer's Boots of the Boar
+@i^10305^Scroll of Protection IV
 @i^10382^Commander's Leggings of Stamina
 @i^11990^Selenium Loop of the Boar
 @i^11991^Quicksilver Ring of Nature Protection
 @i^12026^Quicksilver Pendant of the Bandit
 @i^12607^Brilliant Chromatic Scale
+@i^12662^Demonic Rune
 @i^12905^Wildfire Cape
 @i^12927^Truestrike Shoulders
 @i^12935^Warmaster Legguards
@@ -55,6 +64,8 @@ GoldScout-export 9^8lmqaaieca4p^5
 @i^13502^Handcrafted Mastersmith Girdle
 @i^13519^Recipe: Flask of the Titans
 @i^14047^Runecloth
+@i^14256^Felcloth
+@i^15236^Moon Cleaver of Holy Wrath
 @i^15272^Razor Axe of the Gorilla
 @i^16663^Blood of the Black Dragon Champion
 @i^16669^Pauldrons of Elements
@@ -71,22 +82,29 @@ GoldScout-export 9^8lmqaaieca4p^5
 @i^22267^Spellweaver's Turban
 @i^22269^Shadow Prowler's Cloak
 @i^248699^Waylaid Crate: Artisan Curiosities
+@i^251442^Plans: Blessed Plate Bracers
+@q^3946^0:4:0
+@q^3992^0:4:0
 @q^3996^0:4:0
+@q^4426^1:0:0
 @q^4460^0:15:0
 @q^7069^1:7:1
 @q^7081^1:7:1
 @q^7909^2:7:1
 @q^8766^1:0:0
+@q^8952^1:0:0
 @q^10169^2:4:0
 @q^10236^2:4:0
 @q^10237^2:4:0
 @q^10250^2:4:0
 @q^10257^2:4:0
+@q^10305^1:0:0
 @q^10382^2:4:0
 @q^11990^2:4:0
 @q^11991^2:4:0
 @q^12026^2:4:0
 @q^12607^3:7:1
+@q^12662^2:7:1
 @q^12905^3:4:0
 @q^12927^3:4:0
 @q^12935^3:4:0
@@ -100,6 +118,8 @@ GoldScout-export 9^8lmqaaieca4p^5
 @q^13502^3:4:0
 @q^13519^2:9:0
 @q^14047^1:7:1
+@q^14256^1:7:1
+@q^15236^2:2:0
 @q^15272^2:2:0
 @q^16663^1:12:0
 @q^16669^3:4:0
@@ -116,10 +136,12 @@ GoldScout-export 9^8lmqaaieca4p^5
 @q^22267^3:4:0
 @q^22269^3:4:0
 @q^248699^1:0:1
+@q^251442^2:9:0
 @m^1435^Swamp of Sorrows
 @m^1437^Wetlands
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
+@m^1448^Felwood
 @m^1451^Silithus
 @m^1452^Winterspring
 @c^724^
@@ -726,6 +748,9 @@ GoldScout-export 9^8lmqaaieca4p^5
 @c^279982^
 @c^286152^
 @a^4328^330:1
+@a^7107^48:4,68:25
+@a^7108^48:4,49:2,68:19,88:1
+@a^7111^48:6,68:11,88:1
 @a^7435^190:1
 @a^8197^212:1
 @a^10664^210:1
@@ -733,4 +758,7 @@ GoldScout-export 9^8lmqaaieca4p^5
 @a^11744^86:2
 @a^12899^196:1
 @a^12900^195:1
+@t^7107^28:1999
+@t^7108^25:1103
+@t^7111^18:531
 @l^0^enUS
