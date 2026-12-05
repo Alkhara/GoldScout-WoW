@@ -1,4 +1,4 @@
-GoldScout-export 9^pwsidb6h13vc^16
+GoldScout-export 9^pwsidb6h13vc^17
 48^5^0^21^22^1431^0.7999^0.7142^5^Guerrero esquelético^2378:2:2,2765:1:1,3385:1:1,4306:1:1^
 92^3^0^39^40^1418^0.1489^0.3643^3^Elemental de piedra^4552:3:3,4784:1:1,7067:1:1,7912:1:2^
 202^10^0^23^24^1431^0.5771^0.5351^10^Horror esquelético^2378:3:3,2592:3:6,9799:1:1,248689:1:1^
@@ -10,6 +10,8 @@ GoldScout-export 9^pwsidb6h13vc^16
 533^1^0^27^27^1431^0.6743^0.7126^1^Tejesombras Nocturno^^
 539^1^0^19^19^1431^0.1262^0.2836^1^Telarácnida pigmeovenenosa^1081:1:1,2251:1:1^
 565^5^0^20^21^1431^0.1741^0.2736^5^Lobo feroz rabioso^893:3:3,1015:3:3,3301:1:1,3402:3:3^
+589^2^0^15^15^1436^0.4371^0.6791^2^Saqueadora Defias^414:1:1,858:1:1^
+590^3^0^13^14^1436^0.4372^0.6813^3^Despojador Defias^858:1:1,1506:1:1,2589:3:5^
 930^12^0^24^25^1431^0.3717^0.5226^12^Viuda negra reproductora^878:2:2,1081:4:4,1130:5:5,1288:1:1,2251:5:5,3174:10:10,3182:1:1,4428:4:4^
 1797^1^0^12^12^1421^0.5032^0.6680^1^Grisoso gigante^3170:1:1^
 2000^1^0^9^9^1438^0.3616^0.3319^1^Virasedal Tejemadera^1476:1:1^
@@ -20,6 +22,7 @@ GoldScout-export 9^pwsidb6h13vc^16
 2020^4^0^9^10^1438^0.3248^0.3221^4^Bruja del viento Sangrepluma^2589:1:1,4668:1:1,5204:2:2^
 2021^3^0^11^11^1438^0.3189^0.3195^3^Matriarca Sangrepluma^1495:1:1,2589:2:2,4776:1:1,17056:1:1^
 2033^1^0^9^9^1438^0.3537^0.2930^1^Sable de la Noche mayor^4814:1:1^
+2044^1^0^25^25^1436^0.4143^0.6712^1^Espíritu abandonado^2592:1:2^
 2177^2^0^11^12^1439^0.4235^0.5963^2^Altonato en pena^2589:1:1,5360:1:1^
 2178^1^0^12^13^1439^0.4262^0.6079^1^Altonato de los Lamentos^5360:1:1^
 2189^3^0^10^11^1439^0.4465^0.3719^3^Duende vil^1411:1:1,2287:1:1,2589:1:1,15483:1:1^
@@ -99,6 +102,7 @@ GoldScout-export 9^pwsidb6h13vc^16
 @i^117^Cecina dura
 @i^118^Poción de curación menor
 @i^159^Agua de manantial refrescante
+@i^414^Pincho Dalaran
 @i^789^Martillo de batalla recio de magia
 @i^818^Ojo de tigre
 @i^858^Poción de Curación inferior
@@ -117,6 +121,7 @@ GoldScout-export 9^pwsidb6h13vc^16
 @i^1412^Espada bastarda rudimentaria
 @i^1476^Miembro de araña partido
 @i^1495^Zapatos percal
+@i^1506^Guantes de cuero combados
 @i^1529^Jade
 @i^1688^Cola blanda larga
 @i^1708^Néctar dulce
@@ -268,6 +273,7 @@ GoldScout-export 9^pwsidb6h13vc^16
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^414^1:0:0
 @q^789^2:2:0
 @q^818^2:7:1
 @q^858^1:0:0
@@ -286,6 +292,7 @@ GoldScout-export 9^pwsidb6h13vc^16
 @q^1412^0:2:0
 @q^1476^0:15:0
 @q^1495^0:4:0
+@q^1506^0:4:0
 @q^1529^2:7:1
 @q^1688^0:15:0
 @q^1708^1:0:0
@@ -440,6 +447,7 @@ GoldScout-export 9^pwsidb6h13vc^16
 @m^1421^Bosque de Argénteos
 @m^1424^Laderas de Trabalomas
 @m^1431^Bosque del Ocaso
+@m^1436^Páramos de Poniente
 @m^1438^Teldrassil
 @m^1439^Costa Oscura
 @c^118^
@@ -1410,6 +1418,8 @@ GoldScout-export 9^pwsidb6h13vc^16
 @a^533^293:1
 @a^539^102:1
 @a^565^83:2,104:1,122:1,124:1
+@a^589^268:2
+@a^590^268:3
 @a^930^166:1,186:2,206:5,216:1,226:1,227:2
 @a^1797^270:1
 @a^2000^127:1
@@ -1420,6 +1430,7 @@ GoldScout-export 9^pwsidb6h13vc^16
 @a^2020^126:4
 @a^2021^126:3
 @a^2033^107:1
+@a^2044^268:1
 @a^2177^228:1,248:1
 @a^2178^248:1
 @a^2189^148:3
@@ -1462,6 +1473,8 @@ GoldScout-export 9^pwsidb6h13vc^16
 @t^533^1:1
 @t^539^1:42
 @t^565^4:202
+@t^589^2:7
+@t^590^3:125
 @t^930^11:527
 @t^2015^4:144
 @t^2017^4:96

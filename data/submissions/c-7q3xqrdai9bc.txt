@@ -1,4 +1,4 @@
-GoldScout-export 9^7q3xqrdai9bc^17
+GoldScout-export 9^7q3xqrdai9bc^18
 1501^9^4^1^1^1420^0.3124^0.6242^9^Zombi descerebrado^159:1:1,1377:1:1,1380:1:1,2589:2:2,2656:1:1^
 1502^9^5^1^2^1420^0.3222^0.6116^9^Zombi espantoso^159:1:1,2589:6:6,2649:1:1,3365:1:1,4604:3:3^4604:1:1,5362:1:1
 1504^10^0^2^3^1420^0.2898^0.5823^10^Nocturácnida joven^1367:1:1,1476:3:3,2651:1:1,3365:1:1,7100:3:3,7101:5:5^
@@ -56,8 +56,12 @@ GoldScout-export 9^7q3xqrdai9bc^17
 2067^1^0^13^13^1421^0.4641^0.7410^1^Consejero Mechanegra^2589:1:1^
 2106^1^0^16^16^1421^0.4330^0.7319^1^Boticario Berard^^
 2540^7^0^14^15^1421^0.5904^0.6165^7^Serpiente de Dalaran^^
+3100^1^0^9^9^1411^0.5314^0.1061^1^Jabalí jaspeado mayor^769:1:1^
 3122^3^0^6^6^1411^0.4255^0.3415^3^Colazote Garrasangre^4877:2:2,4878:1:1^
 3123^2^0^9^10^1411^0.3601^0.4895^2^Rojomorro Garrasangre^4877:2:2^
+3197^6^0^9^10^1411^0.5398^0.0933^6^Fanático Filo Ardiente^14544:1:1^
+3198^5^0^10^11^1411^0.5289^0.0808^5^Aprendiz Filo Ardiente^2589:1:1^
+3204^2^0^14^14^1411^0.5262^0.0884^2^Gazz'uz^117:1:1,118:1:1,2589:1:2,4903:1:1^
 3242^8^0^13^14^1413^0.5673^0.2043^8^Galopador zhebra^5086:4:4,5118:4:4,5119:1:1,15491:1:1^
 3243^1^0^12^12^1413^0.5175^0.2630^1^Crinalta de la sabana^4893:1:1^
 3244^19^0^11^12^1413^0.5342^0.2604^19^Zancudo de llanura superior^4775:3:3,4776:1:1,4894:2:2,5087:7:7,5469:11:11,14099:1:1,17056:9:9^
@@ -101,16 +105,18 @@ GoldScout-export 9^7q3xqrdai9bc^17
 5838^1^0^17^17^1413^0.5312^0.4424^1^Lanzarrota^7559:1:1^
 6033^2^0^15^16^1421^0.6103^0.2819^2^Furia de lago^537:1:1,4874:1:1,5468:1:1^
 6570^2^0^16^16^1421^0.5977^0.3435^2^Fenwick Thatros^2589:1:1^
-8996^1^0^18^18^1421^0.6332^0.6362^1^Esbirro abisario^^
+8996^1^0^10^18^1421^0.6332^0.6362^1^Esbirro abisario^^
 267308^2^0^18^19^1413^0.5813^0.2527^2^Comecarnes Crines de Acero^1813:1:1,2589:1:3^
 267314^1^0^18^18^1413^0.5803^0.2552^1^Rabioso Crines de Acero^^
 268624^1^0^17^17^1413^0.5272^0.5061^1^Asaltante Crines de Acero^^
 277882^1^0^12^13^1421^0.3398^0.1726^1^Murciumbrío de las laderas^6296:1:1^
+@i^117^Cecina dura
 @i^118^Poción de sanación menor
 @i^159^Agua de manantial refrescante
 @i^414^Pincho de Dalaran
 @i^537^Escama frenesí mate
 @i^730^Ojo de múrloc
+@i^769^Trozo de carne de jabalí
 @i^805^Faltriquera roja pequeña
 @i^818^Ojo de tigre
 @i^858^Poción de sanación inferior
@@ -222,6 +228,7 @@ GoldScout-export 9^7q3xqrdai9bc^17
 @i^4878^Arco roto manchado de sangre
 @i^4893^Colmillo de león de sabana
 @i^4894^Riñón de zancudo de llanura
+@i^4903^Ojo de la Sombra ardiente
 @i^5062^Cabeza de raptor
 @i^5063^Colmillo de Kreenig Gruñucico
 @i^5064^Garra de Alabruja
@@ -275,6 +282,7 @@ GoldScout-export 9^7q3xqrdai9bc^17
 @i^14095^Braciles nativos
 @i^14099^Fajín nativo
 @i^14102^Manijas nativas
+@i^14544^Insignia de Teniente
 @i^15308^Cordón feral del mono
 @i^15489^Escarpes salpicados de sangre de agilidad
 @i^15491^Guantes salpicados de sangre de magia
@@ -289,11 +297,13 @@ GoldScout-export 9^7q3xqrdai9bc^17
 @i^211853^Pergamino: VOCE WELL
 @i^271343^Trozo de nota
 @i^284320^Braciles de escórpido despellejado
+@q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
 @q^414^1:0:0
 @q^537^0:15:0
 @q^730^1:7:1
+@q^769^1:7:1
 @q^805^1:1:0
 @q^818^2:7:1
 @q^858^1:0:0
@@ -405,6 +415,7 @@ GoldScout-export 9^7q3xqrdai9bc^17
 @q^4878^0:15:0
 @q^4893^1:12:0
 @q^4894^1:12:0
+@q^4903^1:12:0
 @q^5062^1:12:0
 @q^5063^1:12:0
 @q^5064^1:12:0
@@ -458,6 +469,7 @@ GoldScout-export 9^7q3xqrdai9bc^17
 @q^14095^1:4:0
 @q^14099^1:4:0
 @q^14102^1:4:0
+@q^14544^1:12:0
 @q^15308^2:4:0
 @q^15489^2:4:0
 @q^15491^2:4:0
@@ -1225,8 +1237,12 @@ GoldScout-export 9^7q3xqrdai9bc^17
 @a^2067^289:1
 @a^2106^288:1
 @a^2540^231:1,251:3,252:3
+@a^3100^50:1
 @a^3122^128:3
 @a^3123^187:2
+@a^3197^30:4,50:2
+@a^3198^30:5
+@a^3204^30:2
 @a^3242^70:1,91:7
 @a^3243^110:1
 @a^3244^90:7,110:11,130:1
