@@ -1,4 +1,4 @@
-GoldScout-export 9^mi6gf0ce9cab^54
+GoldScout-export 9^mi6gf0ce9cab^56
 232^2^0^23^23^1424^0.3304^0.3630^2^Farmer Ray^1485:1:1,2592:1:2^
 1111^1^0^21^21^1437^0.5281^0.6573^1^Leech Stalker^878:1:1^
 1529^5^0^9^10^1420^0.7556^0.6022^5^Bleeding Horror^1418:1:1,2589:2:3,3319:1:1^
@@ -252,9 +252,15 @@ GoldScout-export 9^mi6gf0ce9cab^54
 4124^2^0^27^28^1441^0.3985^0.5226^2^Needles Cougar^5136:1:1,5137:1:1,211784:1:1^
 4126^1^0^25^26^1441^0.4030^0.5003^1^Crag Stalker^5137:1:1^
 4128^4^0^22^23^1413^0.4491^0.7900^4^Hecklefang Stalker^3301:1:1,3402:1:1,248707:1:1^
+4130^2^0^32^33^1441^0.6970^0.8559^2^Silithid Searcher^5855:1:1,6302:1:1^
+4131^2^0^34^35^1441^0.6618^0.8604^2^Silithid Invader^6302:1:1,15149:1:1,248690:1:1^
+4133^10^0^33^34^1441^0.6942^0.8757^10^Silithid Hive Drone^5853:3:3,5854:5:5,5877:1:1,6300:1:1,6302:5:5^
 4140^1^0^31^32^1441^0.7067^0.6568^1^Scorpid Reaver^1288:1:1,19937:1:1^
+4144^3^0^33^33^1441^0.7336^0.8921^3^Sparkleshell Borer^4555:2:2,4556:1:1,5795:1:1,213543:1:1^
 4147^1^0^30^31^1441^0.7119^0.6783^1^Saltstone Basilisk^11385:1:1^
-4151^2^0^32^33^1441^0.7799^0.8372^2^Saltstone Crystalhide^1701:1:1,4093:2:2^
+4150^4^0^34^35^1441^0.7415^0.9008^4^Saltstone Gazer^1701:2:2,1702:2:2^
+4151^7^0^32^33^1441^0.7797^0.8793^7^Saltstone Crystalhide^1701:3:3,1702:3:3,4093:2:2,11386:3:3^
+4158^1^0^32^32^1441^0.7979^0.8875^1^Salt Flats Vulture^5636:1:1,5848:1:1,12037:1:1,14206:1:1^
 4196^11^0^21^22^1413^0.4302^0.7019^11^Silithid Swarm^^
 4249^2^0^28^29^1441^0.5501^0.5056^2^Pesterhide Snarler^3402:1:1,7450:1:1^
 4274^1^0^0^0^0^0.0000^0.0000^0^^273646:1:1^
@@ -851,6 +857,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
 @i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^1705^Lesser Moonstone
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
@@ -1228,6 +1235,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @i^5758^Mithril Lockbox
 @i^5784^Slimy Murloc Scale
 @i^5793^Razorflank's Heart
+@i^5795^Hardened Tortoise Shell
 @i^5801^Kraul Guano
 @i^5810^Fresh Carcass
 @i^5811^Frostmaw's Mane
@@ -1238,8 +1246,13 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @i^5842^Unrefined Ore Sample
 @i^5843^Grenka's Claw
 @i^5844^Fragments of Rok'Alim
+@i^5848^Hollow Vulture Bone
+@i^5853^Intact Silithid Carapace
+@i^5854^Silithid Talon
+@i^5855^Silithid Heart
 @i^5867^Etched Phial
 @i^5871^Large Hoof
+@i^5877^Cracked Silithid Carapace
 @i^6149^Greater Mana Potion
 @i^6181^Fetish of Hakkar
 @i^6212^Head of Jammal'an
@@ -1426,6 +1439,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @i^11313^Ribbly's Head
 @i^11318^Atal'ai Haze
 @i^11385^Basilisk Scale
+@i^11386^Squishy Basilisk Eye
 @i^11392^Severed Bat Claw
 @i^11393^Small Bat Skull
 @i^11394^Bat Heart
@@ -1584,6 +1598,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @i^14172^Buccaneer's Robes of the Bear
 @i^14173^Buccaneer's Cord of Intellect
 @i^14205^Thistlefur Belt of Stamina
+@i^14206^Vital Bracelets of the Channeler
 @i^14227^Ironweb Spider Silk
 @i^14256^Felcloth
 @i^14292^Arachnidian Cape of the Monkey
@@ -1635,6 +1650,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @i^14958^High Chief's Armor of the Wolf
 @i^14971^Glorious Shoulder Pads of Strength
 @i^14974^Glorious Bindings of the Champion
+@i^15149^Ghostwalker Gloves of Agility
 @i^15210^Raider Shortsword of Stamina
 @i^15211^Militant Shortsword of the Bear
 @i^15216^Rune Sword of the Bear
@@ -1782,6 +1798,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @i^211854^Scroll: OMIT KESA
 @i^211855^Scroll: STHENIC LUNATE
 @i^213422^Illegible Recipe
+@i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
 @i^213547^Scroll: THAW WORDS
 @i^216483^Witherbark Mallet
@@ -1801,6 +1818,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248689^Waylaid Crate: Journeyman Curiosities
+@i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
@@ -1977,6 +1995,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @q^1696^0:15:0
 @q^1697^0:15:0
 @q^1701^0:15:0
+@q^1702^0:15:0
 @q^1705^2:7:1
 @q^1707^1:0:0
 @q^1708^1:0:0
@@ -2354,6 +2373,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @q^5758^2:15:0
 @q^5784^1:7:1
 @q^5793^1:12:0
+@q^5795^1:12:0
 @q^5801^1:12:0
 @q^5810^1:12:0
 @q^5811^1:12:0
@@ -2364,8 +2384,13 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @q^5842^1:12:0
 @q^5843^1:12:0
 @q^5844^1:12:0
+@q^5848^1:12:0
+@q^5853^1:12:0
+@q^5854^1:12:0
+@q^5855^1:12:0
 @q^5867^1:12:0
 @q^5871^0:15:0
+@q^5877^1:12:0
 @q^6149^1:0:0
 @q^6181^1:12:0
 @q^6212^1:12:0
@@ -2552,6 +2577,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @q^11313^1:12:0
 @q^11318^1:12:0
 @q^11385^0:15:0
+@q^11386^0:15:0
 @q^11392^0:15:0
 @q^11393^0:15:0
 @q^11394^0:15:0
@@ -2710,6 +2736,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @q^14172^2:4:0
 @q^14173^2:4:0
 @q^14205^2:4:0
+@q^14206^2:4:0
 @q^14227^1:7:1
 @q^14256^1:7:1
 @q^14292^2:4:0
@@ -2761,6 +2788,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @q^14958^2:4:0
 @q^14971^2:4:0
 @q^14974^2:4:0
+@q^15149^2:4:0
 @q^15210^2:2:0
 @q^15211^2:2:0
 @q^15216^2:2:0
@@ -2908,6 +2936,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @q^211854^1:0:0
 @q^211855^1:0:0
 @q^213422^1:12:0
+@q^213543^1:0:0
 @q^213544^1:0:0
 @q^213547^1:0:0
 @q^216483^1:0:0
@@ -2927,6 +2956,7 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @q^248687^1:0:1
 @q^248688^1:0:1
 @q^248689^1:0:1
+@q^248690^1:0:1
 @q^248695^1:0:1
 @q^248696^1:0:1
 @q^248697^1:0:1
@@ -4448,9 +4478,15 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @a^4124^206:1,209:1
 @a^4126^208:1
 @a^4128^308:2,309:1,328:1
+@a^4130^333:1,354:1
+@a^4131^353:2
+@a^4133^353:6,354:4
 @a^4140^274:1
+@a^4144^354:2,374:1
 @a^4147^274:1
-@a^4151^335:2
+@a^4150^354:1,374:2,375:1
+@a^4151^335:2,355:3,375:2
+@a^4158^355:1
 @a^4196^268:4,288:7
 @a^4249^170:1,231:1
 @a^4479^151:1
@@ -4690,8 +4726,15 @@ GoldScout-export 9^mi6gf0ce9cab^54
 @t^3476^1:287
 @t^3560^3:36
 @t^3632^2:147
+@t^4130^2:127
+@t^4131^1:107
+@t^4133^10:374
 @t^4140^1:148
+@t^4144^3:195
 @t^4147^1:24
+@t^4150^3:95
+@t^4151^5:423
+@t^4158^1:6
 @t^7433^2:102
 @t^7523^6:171
 @t^7524^5:170
