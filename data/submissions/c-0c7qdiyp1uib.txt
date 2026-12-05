@@ -1,4 +1,4 @@
-GoldScout-export 9^0c7qdiyp1uib^12
+GoldScout-export 9^0c7qdiyp1uib^13
 522^1^0^35^35^1431^0.1869^0.4225^1^Mor'Ladim^3514:1:1^
 570^3^0^28^29^1431^0.1780^0.3362^3^Devora-Cérebros^887:1:1,2592:1:1,5529:1:1,6530:1:1^
 587^4^0^33^34^1434^0.3081^0.1857^4^Guerreiro Sanguescalpo^1519:2:2,1520:1:1,4306:1:1^
@@ -93,6 +93,9 @@ GoldScout-export 9^0c7qdiyp1uib^12
 2089^5^0^26^26^1437^0.1714^0.2812^5^Crocolisco do Pantanal Gigante^770:2:2,3348:5:5,3667:3:3^
 2091^1^0^32^32^1437^0.5171^0.5263^1^Chefe Nek'rosh^3625:1:1^
 2108^1^0^29^29^1437^0.3903^0.4662^1^Garneg Carbocrânio^6200:1:1^
+2376^6^0^30^31^1424^0.4432^0.6722^6^Oráculo Rancapina^5524:3:3,6308:1:2,17057:5:5,17058:1:1^
+2377^7^0^31^32^1424^0.4425^0.6708^7^Caçamaré Rancapina^5524:3:3,6308:1:1,17057:2:2,17058:2:2^
+2407^5^0^33^34^1416^0.3949^0.8911^5^Leão da Montanha Imponente^1686:1:1,3731:3:3^
 2552^1^0^30^30^1417^0.3577^0.4923^1^Troll Cascasseca^1708:1:1,216483:1:1^
 2553^1^0^32^32^1417^0.3517^0.4628^1^Lança-sombras Cascasseca^4503:1:1^
 2554^5^0^32^33^1417^0.7285^0.6453^5^Arremessador Cascasseca^1708:1:1,4306:1:2,4503:4:4^
@@ -226,6 +229,7 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @i^3702^Vesícula Biliar de Urso
 @i^3712^Carne de Tartaruga
 @i^3730^Carne de Ursão
+@i^3731^Carne de Leão
 @i^3770^Costela de Carneiro
 @i^3771^Pernil de Porco do Mato
 @i^3782^Grande Clava de Guerra
@@ -260,6 +264,7 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @i^5040^Faca de Caçador Sombrio
 @i^5108^Couro Ferro Negro
 @i^5113^Marca da Camarilha
+@i^5524^Marisco de Casca Grossa
 @i^5529^Poeira de Tumba
 @i^5635^Garra Afiada
 @i^5637^Presa Grande
@@ -267,6 +272,7 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @i^5784^Escama Viscosa de Murloc
 @i^6198^Munhequeiras Jurássicas
 @i^6200^Cinto de Guerra do Garbeg
+@i^6308^Bagre de Bigode Cerdoso Cru
 @i^6387^Braçadeiras de Malha Luzentes
 @i^6530^Reptantes
 @i^6565^Luvas Cintilantes da Coruja
@@ -304,6 +310,7 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @i^15285^Arco Longo do Arqueiro
 @i^15286^Arco Longo de Sequoia
 @i^17057^Escamas Brilhantes de Peixe
+@i^17058^Óleo de Peixe
 @i^211853^Pergaminho: POÇO VOCE
 @i^211854^Pergaminho: OMITIR KESA
 @i^213422^Receita Ilegível
@@ -427,6 +434,7 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @q^3702^0:15:0
 @q^3712^1:7:1
 @q^3730^1:7:1
+@q^3731^1:7:1
 @q^3770^1:0:0
 @q^3771^1:0:0
 @q^3782^0:2:0
@@ -461,6 +469,7 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @q^5040^1:2:0
 @q^5108^1:4:0
 @q^5113^0:15:0
+@q^5524^1:7:0
 @q^5529^0:15:0
 @q^5635^1:7:1
 @q^5637^1:7:1
@@ -468,6 +477,7 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @q^5784^1:7:1
 @q^6198^2:4:0
 @q^6200^2:4:0
+@q^6308^1:7:1
 @q^6387^2:4:0
 @q^6530^1:0:0
 @q^6565^2:4:0
@@ -505,6 +515,7 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @q^15285^2:2:0
 @q^15286^2:2:0
 @q^17057^1:15:0
+@q^17058^1:15:0
 @q^211853^1:0:0
 @q^211854^1:0:0
 @q^213422^1:12:0
@@ -537,7 +548,9 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @q^280396^1:12:0
 @q^280397^1:12:0
 @q^280398^1:12:0
+@m^1416^Montanhas de Alterac
 @m^1417^Planalto Arathi
+@m^1424^Contraforte de Eira dos Montes
 @m^1431^Floresta do Crepúsculo
 @m^1434^Selva do Espinhaço
 @m^1436^Cerro Oeste
@@ -1357,6 +1370,9 @@ GoldScout-export 9^0c7qdiyp1uib^12
 @a^2089^103:5
 @a^2091^210:1
 @a^2108^187:1
+@a^2376^268:5,269:1
+@a^2377^268:6,269:1
+@a^2407^347:3,367:2
 @a^2552^187:1
 @a^2553^187:1
 @a^2554^254:2,274:3
