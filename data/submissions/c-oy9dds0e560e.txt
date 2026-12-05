@@ -1,4 +1,6 @@
-GoldScout-export 9^oy9dds0e560e^17
+GoldScout-export 9^oy9dds0e560e^18
+92^15^0^39^40^1418^0.1426^0.3420^15^Rock Elemental^4552:2:2,4553:5:5,4784:8:8,7067:1:1,7848:3:3,7912:3:4,8150:2:2,248694:1:1^
+2735^26^0^37^39^1418^0.1756^0.4144^26^Lesser Rock Elemental^1529:1:1,4552:4:4,4553:6:6,4626:10:10,4784:12:12,7067:1:1,7848:2:2,7912:9:14,8150:9:9^
 3098^10^0^1^2^1411^0.4497^0.6364^10^Mottled Boar^117:1:1,1374:1:1,1377:1:1,2652:1:1,4865:5:5,7098:5:5^
 3099^4^0^6^7^1411^0.4930^0.5110^4^Dire Mottled Boar^769:4:4^
 3101^14^0^3^4^1411^0.4528^0.5614^14^Vile Familiar^117:3:3,1367:1:1,1369:1:1,1370:1:1,1372:1:1,1378:1:1,2210:1:1,2589:4:4,2650:1:1,2656:1:1^
@@ -226,6 +228,7 @@ GoldScout-export 9^oy9dds0e560e^17
 @i^1464^Buzzard Talon
 @i^1465^Tigerbane
 @i^1476^Snapped Spider Limb
+@i^1529^Jade
 @i^1645^Moonberry Juice
 @i^1686^Bristly Whisker
 @i^1688^Long Soft Tail
@@ -294,14 +297,18 @@ GoldScout-export 9^oy9dds0e560e^17
 @i^4460^Ripped Wing Webbing
 @i^4536^Shiny Red Apple
 @i^4539^Goldenbark Apple
+@i^4552^Smooth Stone Chip
+@i^4553^Jagged Piece of Stone
 @i^4565^Simple Dagger
 @i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
 @i^4599^Cured Ham Steak
 @i^4603^Raw Spotted Yellowtail
 @i^4607^Delicious Cave Mold
+@i^4626^Small Stone Shard
 @i^4634^Iron Lockbox
 @i^4636^Strong Iron Lockbox
+@i^4784^Lifeless Stone
 @i^4814^Discolored Fang
 @i^4859^Burning Blade Medallion
 @i^4862^Scorpid Worker Tail
@@ -337,6 +344,7 @@ GoldScout-export 9^oy9dds0e560e^17
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
+@i^7067^Elemental Earth
 @i^7070^Elemental Water
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
@@ -349,9 +357,12 @@ GoldScout-export 9^oy9dds0e560e^17
 @i^7433^Twilight Gloves of Fire Protection
 @i^7439^Sentinel Breastplate of the Bandit
 @i^7445^Sentinel Shoulders of Defense
+@i^7848^Rock Elemental Shard
 @i^7910^Star Ruby
+@i^7912^Solid Stone
 @i^7990^Plans: Heavy Mithril Helm
 @i^8140^Chromite Girdle
+@i^8150^Deeprock Salt
 @i^8160^Jouster's Greaves
 @i^8196^Ebon Scimitar of the Prophet
 @i^8398^Pattern: Tough Scorpid Gloves
@@ -481,6 +492,7 @@ GoldScout-export 9^oy9dds0e560e^17
 @q^1464^0:15:0
 @q^1465^2:2:0
 @q^1476^0:15:0
+@q^1529^2:7:1
 @q^1645^1:0:0
 @q^1686^0:15:0
 @q^1688^0:15:0
@@ -549,14 +561,18 @@ GoldScout-export 9^oy9dds0e560e^17
 @q^4460^0:15:0
 @q^4536^1:0:0
 @q^4539^1:0:0
+@q^4552^0:15:0
+@q^4553^0:15:0
 @q^4565^1:2:0
 @q^4583^0:15:0
 @q^4585^0:15:0
 @q^4599^1:0:0
 @q^4603^1:7:1
 @q^4607^1:0:0
+@q^4626^1:12:0
 @q^4634^2:15:0
 @q^4636^2:15:0
+@q^4784^0:15:0
 @q^4814^0:15:0
 @q^4859^1:12:0
 @q^4862^1:12:0
@@ -592,6 +608,7 @@ GoldScout-export 9^oy9dds0e560e^17
 @q^6444^0:15:0
 @q^6530^1:0:0
 @q^6826^0:15:0
+@q^7067^1:7:1
 @q^7070^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
@@ -604,9 +621,12 @@ GoldScout-export 9^oy9dds0e560e^17
 @q^7433^2:4:0
 @q^7439^2:4:0
 @q^7445^2:4:0
+@q^7848^1:12:0
 @q^7910^2:7:1
+@q^7912^1:7:1
 @q^7990^2:9:0
 @q^8140^2:4:0
+@q^8150^1:7:1
 @q^8160^2:4:0
 @q^8196^2:2:0
 @q^8398^2:9:0
@@ -716,6 +736,7 @@ GoldScout-export 9^oy9dds0e560e^17
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
+@m^1418^Badlands
 @m^1434^Stranglethorn Vale
 @m^1443^Desolace
 @m^1444^Feralas
@@ -2318,6 +2339,8 @@ GoldScout-export 9^oy9dds0e560e^17
 @c^285277^
 @c^285278^
 @c^286152^
+@a^92^122:8,123:2,142:3,143:2
+@a^2735^142:7,143:1,162:1,163:10,164:3,183:1,184:3
 @a^3098^248:3,249:6,268:1
 @a^3099^169:1,189:2,270:1
 @a^3101^208:2,228:2,229:10
@@ -2470,6 +2493,8 @@ GoldScout-export 9^oy9dds0e560e^17
 @a^266850^210:2,230:2,250:2
 @a^270664^247:1
 @a^270667^249:4,269:3,290:2
+@t^92^15:637
+@t^2735^25:1440
 @t^5232^1:74
 @t^5234^6:367
 @t^5236^3:204

@@ -1,8 +1,9 @@
-GoldScout-export 9^0lslr6rtn1j0^45
+GoldScout-export 9^0lslr6rtn1j0^46
 6^11^0^1^2^1429^0.4781^0.3642^11^Koboldgezücht^755:2:2,1372:1:1,1378:1:1,2210:1:1,2589:2:2,2649:2:2,4536:2:2,247834:1:1,247839:5:5^
+38^19^0^3^4^1429^0.5398^0.4645^19^Rohling der Defias^159:1:1,752:12:12,805:1:1,1369:1:1,1374:2:2,2057:1:1,2070:3:3,2589:2:2,2652:2:2,2653:1:1,3365:1:1^
 69^2^0^2^2^1429^0.4653^0.3994^2^Wilder Waldwolf^750:1:1,2672:1:1,7073:1:1,7074:1:1^
 257^12^0^3^3^1429^0.4909^0.3520^12^Koboldtagelöhner^159:1:1,755:4:4,1377:1:1,2589:2:2,2649:1:1,4536:3:3,247839:3:3^
-299^11^0^1^1^1429^0.4684^0.3996^11^Junger Wolf^750:7:7,1370:1:1,1374:1:1,2650:1:1,2654:1:1,2672:2:2,3365:1:1,4865:3:3,7073:6:6,7074:4:4^
+299^15^0^1^1^1429^0.4699^0.3995^15^Junger Wolf^750:7:7,1370:2:2,1374:1:1,2650:1:1,2654:1:1,2672:5:5,3365:1:1,4865:3:3,7073:10:10,7074:5:5^
 1783^8^0^50^51^1422^0.5041^0.7683^8^Skelettschinder^8766:1:1,8948:2:2,12840:1:1,14047:3:6^
 1791^2^0^51^52^1422^0.5042^0.7685^2^Sabbernder Ghul^6530:1:1,14047:1:1^
 1853^2^0^0^0^0^0.0000^0.0000^0^^12843:2:2,13398:1:1,16707:1:1,16727:1:1,22433:1:1^
@@ -352,7 +353,9 @@ GoldScout-export 9^0lslr6rtn1j0^45
 276138^2^0^56^57^2482^0.5014^0.7162^2^Unterworfener Assistent^^
 @i^159^Erfrischendes Quellwasser
 @i^750^Zähes Wolfsfleisch
+@i^752^Rotes Sackleinenkopftuch
 @i^755^Geschmolzene Kerze
+@i^805^Kleiner roter Beutel
 @i^833^Lebensstein
 @i^1074^Harte Spinnenbeinspitze
 @i^1203^Aegis von Stormwind
@@ -368,6 +371,8 @@ GoldScout-export 9^0lslr6rtn1j0^45
 @i^1721^Wikingerkriegshammer
 @i^1738^Geschnürter Panzergürtel
 @i^1815^Ornamentstreitkolben
+@i^2057^Eingedelltes Kurzschwert der Defias
+@i^2070^Darnassischer Blauschimmelkäse
 @i^2210^Ramponierter Rundschild
 @i^2211^Gebogener großer Schild
 @i^2216^Einfacher Rundschild
@@ -380,6 +385,7 @@ GoldScout-export 9^0lslr6rtn1j0^45
 @i^2650^Sehr leichte Kettenstiefel
 @i^2651^Sehr leichte Kettenarmschienen
 @i^2652^Sehr leichter Kettenumhang
+@i^2653^Sehr leichte Kettenhandschuhe
 @i^2654^Sehr leichte Kettenhose
 @i^2672^Sehniges Wolfsfleisch
 @i^3177^Winziger Fangzahn
@@ -972,7 +978,9 @@ GoldScout-export 9^0lslr6rtn1j0^45
 @i^281018^Schriftrolle: ENTEN RAGE GRIFFE TORE
 @q^159^1:0:0
 @q^750^1:12:0
+@q^752^1:12:0
 @q^755^0:15:0
+@q^805^1:1:0
 @q^833^4:4:0
 @q^1074^0:15:0
 @q^1203^3:4:0
@@ -988,6 +996,8 @@ GoldScout-export 9^0lslr6rtn1j0^45
 @q^1721^3:2:0
 @q^1738^0:4:0
 @q^1815^0:2:0
+@q^2057^1:2:0
+@q^2070^1:0:0
 @q^2210^0:4:0
 @q^2211^0:4:0
 @q^2216^0:4:0
@@ -1000,6 +1010,7 @@ GoldScout-export 9^0lslr6rtn1j0^45
 @q^2650^0:4:0
 @q^2651^0:4:0
 @q^2652^0:4:0
+@q^2653^0:4:0
 @q^2654^0:4:0
 @q^2672^1:7:1
 @q^3177^0:15:0
@@ -2323,9 +2334,10 @@ GoldScout-export 9^0lslr6rtn1j0^45
 @c^279987^
 @c^286152^
 @a^6^149:11
+@a^38^170:2,171:1,190:11,191:5
 @a^69^149:1,169:1
 @a^257^129:2,130:4,149:6
-@a^299^149:8,169:3
+@a^299^149:11,169:4
 @a^1783^310:8
 @a^1791^310:2
 @a^3560^225:1
@@ -2422,9 +2434,10 @@ GoldScout-export 9^0lslr6rtn1j0^45
 @a^275174^115:1
 @a^276138^269:1,290:1
 @t^6^11:250
+@t^38^18:208
 @t^69^2:20
 @t^257^11:279
-@t^299^10:125
+@t^299^14:288
 @t^1783^7:10
 @t^1791^2:2
 @t^7025^4:129

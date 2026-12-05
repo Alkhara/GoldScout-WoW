@@ -1,4 +1,4 @@
-GoldScout-export 9^odz24nqriba4^17
+GoldScout-export 9^odz24nqriba4^18
 6^1^0^1^1^1429^0.4711^0.3741^1^Kobold Vermin^755:1:1,2589:1:1,247834:1:1^
 69^2^0^2^2^1429^0.4710^0.3966^2^Timber Wolf^750:1:1,2210:2:2,4865:1:1,7073:1:1^
 205^24^0^28^29^1431^0.6423^0.5783^24^Nightbane Dark Runner^1205:1:1,5635:1:1,6387:1:1,262888:1:1^
@@ -18,7 +18,10 @@ GoldScout-export 9^odz24nqriba4^17
 681^7^0^30^31^1434^0.3494^0.1190^7^Young Stranglethorn Tiger^1686:2:2,1687:1:1,12202:3:3,248686:1:1^
 682^4^0^32^33^1434^0.4585^0.1456^4^Stranglethorn Tiger^1686:1:1,1687:1:1,4634:1:1,12202:2:2^
 683^3^0^30^31^1434^0.4166^0.1067^3^Young Panther^1686:1:1,1687:2:2^
+685^9^0^33^34^1434^0.2673^0.1613^9^Stranglethorn Raptor^1696:1:1,3685:4:4,4461:4:4,5637:2:2,12184:2:2^
 688^2^0^31^32^1434^0.3602^0.0763^2^Stone Maw Basilisk^1702:1:1,3918:2:2,11386:1:1^
+689^20^0^34^35^1434^0.2576^0.1786^20^Crystal Spine Basilisk^1701:4:4,1702:8:8,3918:8:8,4093:2:2,5637:1:1,8146:1:1,11386:2:2,248691:1:1^
+736^5^0^32^33^1434^0.2986^0.1483^5^Panther^1686:4:4,1687:1:1^
 785^1^0^29^29^1431^0.1728^0.3336^1^Skeletal Warder^1786:1:1^
 898^4^0^26^27^1431^0.6203^0.6183^4^Nightbane Worgen^9796:1:1^
 909^6^0^25^26^1431^0.2348^0.7176^6^Defias Night Blade^1478:1:1,248686:1:1,262888:1:1^
@@ -102,6 +105,7 @@ GoldScout-export 9^odz24nqriba4^17
 @i^1529^Jade
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
+@i^1696^Curved Raptor Talon
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1707^Stormwind Brie
@@ -136,6 +140,7 @@ GoldScout-export 9^odz24nqriba4^17
 @i^3514^Mor'Ladim's Skull
 @i^3629^Mistmantle Family Ring
 @i^3667^Tender Crocolisk Meat
+@i^3685^Raptor Egg
 @i^3712^Turtle Meat
 @i^3716^Murloc Head
 @i^3720^Yeti Fur
@@ -151,10 +156,12 @@ GoldScout-export 9^odz24nqriba4^17
 @i^3815^Double Mail Vest
 @i^3918^Singing Crystal Shard
 @i^4053^Large River Crocolisk Skin
+@i^4093^Large Basilisk Tail
 @i^4106^Tumbled Crystal
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4382^Bronze Framework
+@i^4461^Raptor Hide
 @i^4482^Sealed Folder
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
@@ -187,6 +194,7 @@ GoldScout-export 9^odz24nqriba4^17
 @i^7074^Chipped Claw
 @i^7098^Splintered Tusk
 @i^7370^Elder's Sash of the Sorcerer
+@i^8146^Wicked Claw
 @i^9796^Ivycloth Mantle of the Sorcerer
 @i^9800^Ivy Orb of Nature Protection
 @i^9813^Fortified Gauntlets of Power
@@ -195,6 +203,7 @@ GoldScout-export 9^odz24nqriba4^17
 @i^11386^Squishy Basilisk Eye
 @i^11416^Delicate Ribcage
 @i^12037^Mystery Meat
+@i^12184^Raptor Flesh
 @i^12202^Tiger Meat
 @i^14405^Resilient Robe
 @i^15127^Robust Shoulders of Frost Protection
@@ -210,6 +219,7 @@ GoldScout-export 9^odz24nqriba4^17
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248689^Waylaid Crate: Journeyman Curiosities
+@i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
 @i^248706^Waylaid Crate: Journeyman Ingots
 @i^248710^Waylaid Crate: Expert Parts
@@ -242,6 +252,7 @@ GoldScout-export 9^odz24nqriba4^17
 @q^1529^2:7:1
 @q^1686^0:15:0
 @q^1687^0:15:0
+@q^1696^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1707^1:0:0
@@ -276,6 +287,7 @@ GoldScout-export 9^odz24nqriba4^17
 @q^3514^1:12:0
 @q^3629^1:12:0
 @q^3667^1:7:1
+@q^3685^1:7:1
 @q^3712^1:7:1
 @q^3716^1:12:0
 @q^3720^1:12:0
@@ -291,10 +303,12 @@ GoldScout-export 9^odz24nqriba4^17
 @q^3815^0:4:0
 @q^3918^1:12:0
 @q^4053^1:12:0
+@q^4093^0:15:0
 @q^4106^1:12:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4382^1:7:1
+@q^4461^1:7:1
 @q^4482^1:12:0
 @q^4555^0:15:0
 @q^4556^0:15:0
@@ -327,6 +341,7 @@ GoldScout-export 9^odz24nqriba4^17
 @q^7074^0:15:0
 @q^7098^0:15:0
 @q^7370^2:4:0
+@q^8146^1:7:1
 @q^9796^2:4:0
 @q^9800^2:4:0
 @q^9813^2:4:0
@@ -335,6 +350,7 @@ GoldScout-export 9^odz24nqriba4^17
 @q^11386^0:15:0
 @q^11416^0:15:0
 @q^12037^1:7:1
+@q^12184^1:7:1
 @q^12202^1:7:1
 @q^14405^2:4:0
 @q^15127^2:4:0
@@ -350,6 +366,7 @@ GoldScout-export 9^odz24nqriba4^17
 @q^248686^1:0:1
 @q^248688^1:0:1
 @q^248689^1:0:1
+@q^248691^1:0:1
 @q^248692^1:0:1
 @q^248706^2:0:1
 @q^248710^2:0:1
@@ -1103,7 +1120,10 @@ GoldScout-export 9^odz24nqriba4^17
 @a^681^46:4,47:3
 @a^682^48:1,49:2,69:1
 @a^683^28:1,48:2
+@a^685^45:1,65:8
 @a^688^27:2
+@a^689^64:6,65:14
+@a^736^46:2,65:2,66:1
 @a^785^123:1
 @a^898^172:1,272:3
 @a^909^284:6
@@ -1164,7 +1184,10 @@ GoldScout-export 9^odz24nqriba4^17
 @a^272284^264:1,309:1
 @a^272291^123:1
 @t^682^3:209
+@t^685^7:453
 @t^688^2:70
+@t^689^19:1020
+@t^736^4:261
 @t^937^15:851
 @t^940^3:155
 @t^1085^8:503

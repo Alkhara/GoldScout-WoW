@@ -1,4 +1,4 @@
-GoldScout-export 9^3ou5tjleiz0a^23
+GoldScout-export 9^3ou5tjleiz0a^24
 730^1^0^43^43^1434^0.2906^0.4454^1^Tethis^3877:1:1,8146:1:1^
 731^1^0^43^43^1434^0.3797^0.3552^1^König Bangalash^3880:1:1,12202:1:1^
 747^7^0^41^42^1435^0.8488^0.8704^7^Marschenmurloc^4603:1:2,7973:1:1,17058:3:3,248709:1:1^
@@ -54,6 +54,7 @@ GoldScout-export 9^3ou5tjleiz0a^23
 2927^1^0^43^43^1425^0.3362^0.5330^1^Heimtückische Eulenbestie^5636:1:1^
 2928^5^0^44^45^1425^0.4383^0.4838^5^Primitive Eulenbestie^^
 2929^17^0^46^47^1425^0.5688^0.4952^17^Wilde Eulenbestie^1645:2:2,5117:2:2,5636:2:2,11417:3:3,12207:7:7^
+3226^1^0^11^11^1411^0.5075^0.1316^1^Verderbter Skorpid^^
 4196^10^0^49^50^1446^0.3512^0.4362^10^Silithidschwarm^^
 4357^3^0^40^41^1445^0.3140^0.6583^3^Blutsumpfschmetterschwanz^4461:1:1,12184:1:1^
 4465^2^0^45^46^1425^0.6688^0.6452^2^Krieger der Vilebranch^11974:1:1^
@@ -355,6 +356,8 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @i^6300^Hüllenfragment
 @i^6302^Zierlicher Insektenflügel
 @i^6308^Roher Stoppelfühlerwels
+@i^6355^Stabile verschlossene Truhe
+@i^6357^Versiegelte Kiste
 @i^6358^Öliges Schwarzmaul
 @i^6359^Feuerflossenschnapper
 @i^6362^Roher Steinschuppenkabeljau
@@ -381,6 +384,7 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @i^8287^Arkane Handschuhe
 @i^8288^Arkane Polster
 @i^8295^Armschienen des Reisenden
+@i^8365^Rohe Mithrilkopfforelle
 @i^8428^Gefüllte Taudrüse
 @i^8429^Durchstochene Taudrüse
 @i^8430^Leere Taudrüse
@@ -480,6 +484,9 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @i^13443^Überragender Manatrank
 @i^13444^Erheblicher Manatrank
 @i^13446^Erheblicher Heiltrank
+@i^13758^Roher Rotkiemen
+@i^13759^Roher Nachtflossenschnapper
+@i^13760^Roher Sonnenschuppenlachs
 @i^13815^Beliebige Rune
 @i^13823^Plumper Kriegsstab
 @i^14047^Runenstoff
@@ -498,6 +505,10 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @i^15879^Klaue von Oberanführer Ror
 @i^16713^Gürtel der Schattenkunst
 @i^16715^Stiefel des Wildherzens
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris-Barsch
+@i^16969^Blauwimpel von der ungezähmten Küste
+@i^16970^Nebelschilf-Mahi-Mahi
 @i^17058^Fischöl
 @i^17414^Kodex: Gebet der Seelenstärke II
 @i^18947^Wutschrammyetibalg
@@ -665,6 +676,8 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6308^1:7:1
+@q^6355^1:15:0
+@q^6357^1:15:0
 @q^6358^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
@@ -691,6 +704,7 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @q^8287^2:4:0
 @q^8288^2:4:0
 @q^8295^2:4:0
+@q^8365^1:7:1
 @q^8428^1:12:0
 @q^8429^0:15:0
 @q^8430^0:15:0
@@ -790,6 +804,9 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @q^13443^1:0:0
 @q^13444^1:0:0
 @q^13446^1:0:0
+@q^13758^1:7:1
+@q^13759^1:7:1
+@q^13760^1:7:1
 @q^13815^1:12:0
 @q^13823^0:2:0
 @q^14047^1:7:1
@@ -808,6 +825,10 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @q^15879^1:12:0
 @q^16713^3:4:0
 @q^16715^3:4:0
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^17058^1:15:0
 @q^17414^3:9:0
 @q^18947^1:12:0
@@ -864,11 +885,13 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @q^277959^1:12:0
 @q^278186^1:12:0
 @q^280459^1:12:0
+@m^1411^Durotar
 @m^1423^Östliche Pestländer
 @m^1425^Hinterland
 @m^1428^Brennende Steppe
 @m^1434^Schlingendorntal
 @m^1435^Sümpfe des Elends
+@m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Marschen von Dustwallow
 @m^1446^Tanaris
@@ -1656,6 +1679,7 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @a^2927^206:1
 @a^2928^188:4,230:1
 @a^2929^170:1,172:1,190:6,192:3,210:2,211:3,232:1
+@a^3226^50:1
 @a^4196^166:5,167:5
 @a^4357^266:3
 @a^4465^253:2
@@ -1772,6 +1796,9 @@ GoldScout-export 9^3ou5tjleiz0a^23
 @t^7049^1:81
 @t^9697^1:32
 @t^9698^33:2330
-@f^1434^0^174^150^3820:17:33,4603:8:8,6308:1:1,6358:33:40,6359:53:65,6362:29:32,13422:14:30,21150:18:19,21151:11:16,21228:11:11^43:22,64:33,84:4,85:10,145:9,146:5,165:13,184:5,204:8,225:8,228:4,244:4,305:26,325:18,326:5
+@f^1434^0^451^150^3820:17:33,4603:52:54,6308:28:28,6357:1:1,6358:63:70,6359:81:93,6362:144:156,8365:41:41,13422:19:39,16969:1:1,21150:18:19,21151:12:18,21228:13:14^43:22,64:33,84:4,85:10,126:75,145:9,146:5,165:13,184:5,204:8,225:8,228:4,244:4,286:58,305:26,306:142,325:18,326:7
+@f^1435^0^16^225^4603:3:3,6359:2:2,6362:11:11,16970:1:1^376:16
+@f^1443^0^14^225^4603:1:1,6355:1:1,6359:5:5,6362:6:6,16968:1:1,21150:1:1^305:14
+@f^1444^0^22^225^6358:5:5,8365:3:3,13758:12:16,13759:3:3,13760:2:2,16967:1:1^212:22
 @f^1454^0^31^140^6289:17:17,6291:2:2,6308:12:12^347:31
 @l^0^deDE
