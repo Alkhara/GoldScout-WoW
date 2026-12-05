@@ -1,4 +1,4 @@
-GoldScout-export 9^p0xc5aapmsev^28
+GoldScout-export 9^p0xc5aapmsev^29
 92^3^0^40^40^1418^0.1385^0.3566^3^Rock Elemental^4553:1:1,4627:3:3,4784:1:1^
 587^18^0^33^34^1434^0.3033^0.1898^18^Bloodscalp Warrior^1519:9:9,1520:2:2,2735:1:1,2738:1:1,3771:2:2,3901:2:2,3915:5:5,4306:4:4,4338:1:1^
 588^24^0^34^35^1434^0.2493^0.1146^24^Bloodscalp Scout^1708:1:1,2592:1:1,2744:1:1,3780:1:1,3786:1:1,3864:1:1,3915:6:6,4306:8:14,11997:1:1^
@@ -150,6 +150,8 @@ GoldScout-export 9^p0xc5aapmsev^28
 2928^1^0^44^45^1425^0.5213^0.4056^1^Primitive Owlbeast^^
 2929^11^0^46^47^1425^0.5919^0.5025^11^Savage Owlbeast^4599:1:1,5117:2:2,12207:3:3,213544:1:1^
 2932^1^0^38^38^1418^0.3883^0.1716^1^Magregan Deepshadow^^
+2955^9^0^1^2^1412^0.4662^0.8207^9^Plainstrider^1366:1:1,1367:1:1,1372:1:1,2211:1:1,4739:7:7,4740:7:7,4757:5:5,7096:2:2,7097:1:1^
+2961^9^0^3^3^1412^0.4386^0.8784^9^Mountain Cougar^1369:1:1,1372:1:1,1376:1:1,2649:2:2,4742:6:6,4865:4:4,7073:1:1,7074:4:4^
 3226^1^0^10^10^1411^0.5042^0.1336^1^Corrupted Scorpid^^
 3560^8^0^37^41^1418^0.5056^0.6912^8^Healing Ward^^
 3975^1^0^0^0^0^0.0000^0.0000^0^^3794:1:1,4306:1:4,7717:1:1,254042:1:1^
@@ -620,7 +622,10 @@ GoldScout-export 9^p0xc5aapmsev^28
 @i^1205^Melon Juice
 @i^1206^Moss Agate
 @i^1364^Ragged Leather Vest
+@i^1366^Ragged Leather Pants
+@i^1367^Ragged Leather Boots
 @i^1369^Ragged Leather Belt
+@i^1372^Ragged Cloak
 @i^1376^Frayed Cloak
 @i^1377^Frayed Gloves
 @i^1464^Buzzard Talon
@@ -837,8 +842,13 @@ GoldScout-export 9^p0xc5aapmsev^28
 @i^4734^Mistscape Mantle
 @i^4736^Mistscape Sash
 @i^4737^Imperial Leather Spaulders
+@i^4739^Plainstrider Meat
+@i^4740^Plainstrider Feather
+@i^4742^Mountain Cougar Pelt
+@i^4757^Cracked Egg Shells
 @i^4784^Lifeless Stone
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5113^Mark of the Syndicate
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
@@ -889,8 +899,12 @@ GoldScout-export 9^p0xc5aapmsev^28
 @i^6910^Leech Pants
 @i^7067^Elemental Earth
 @i^7072^Naga Scale
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7075^Core of Earth
 @i^7086^Pattern: Earthen Silk Belt
+@i^7096^Plucked Feather
+@i^7097^Leg Meat
 @i^7367^Elder's Mantle of the Whale
 @i^7411^Infiltrator Cloak of Strength
 @i^7441^Sentinel Cap of Shadow Protection
@@ -1305,7 +1319,10 @@ GoldScout-export 9^p0xc5aapmsev^28
 @q^1205^1:0:0
 @q^1206^2:7:1
 @q^1364^0:4:0
+@q^1366^0:4:0
+@q^1367^0:4:0
 @q^1369^0:4:0
+@q^1372^0:4:0
 @q^1376^0:4:0
 @q^1377^0:4:0
 @q^1464^0:15:0
@@ -1522,8 +1539,13 @@ GoldScout-export 9^p0xc5aapmsev^28
 @q^4734^2:4:0
 @q^4736^2:4:0
 @q^4737^2:4:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4742^1:12:0
+@q^4757^0:15:0
 @q^4784^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5113^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
@@ -1574,8 +1596,12 @@ GoldScout-export 9^p0xc5aapmsev^28
 @q^6910^3:4:0
 @q^7067^1:7:1
 @q^7072^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7075^1:7:1
 @q^7086^2:9:0
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7367^2:4:0
 @q^7411^2:4:0
 @q^7441^2:4:0
@@ -1976,6 +2002,7 @@ GoldScout-export 9^p0xc5aapmsev^28
 @q^286997^3:4:0
 @q^287025^3:2:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
@@ -2729,6 +2756,8 @@ GoldScout-export 9^p0xc5aapmsev^28
 @a^2928^170:1
 @a^2929^172:1,191:1,192:1,210:3,212:4,232:1
 @a^2932^67:1
+@a^2955^329:9
+@a^2961^328:3,348:3,368:2,369:1
 @a^3226^50:1
 @a^3560^270:5,289:2,290:1
 @a^4323^269:2,288:6,289:2,308:15,328:7
@@ -3002,6 +3031,8 @@ GoldScout-export 9^p0xc5aapmsev^28
 @t^2925^8:955
 @t^2926^1:69
 @t^2932^1:497
+@t^2955^1:9
+@t^2961^9:496
 @t^4323^32:2614
 @t^4324^27:2151
 @t^4328^5:788
