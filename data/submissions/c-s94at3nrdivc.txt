@@ -1,4 +1,4 @@
-GoldScout-export 9^s94at3nrdivc^2
+GoldScout-export 9^s94at3nrdivc^3
 95^1^0^12^12^1436^0.4602^0.3854^1^Contrabandista Defias^2589:1:1^
 199^3^0^10^11^1436^0.5054^0.3857^3^Desgarrador joven^729:1:1,4757:1:1,6889:1:1,7096:1:1,17056:1:1^
 504^1^0^12^12^1436^0.4601^0.3851^1^Trampero Defias^^
@@ -19,6 +19,9 @@ GoldScout-export 9^s94at3nrdivc^2
 1731^2^0^0^0^0^0.0000^0.0000^0^^814:1:1,4364:1:2^
 1732^2^0^0^0^0^0.0000^0.0000^0^^2592:1:2,7997:1:1^
 1763^1^0^0^0^0^0.0000^0.0000^0^^5199:1:1,251340:1:1^
+1974^2^0^19^20^1421^0.6085^0.7361^2^Bracero Corvozarpa^2592:2:3^
+2349^2^0^24^25^1424^0.3985^0.5600^2^Trepamusgo gigante^1081:2:2,2251:2:2,4428:1:1^
+2356^1^0^26^26^1424^0.3663^0.5713^1^Oso gris viejo^4661:1:1,11406:1:1^
 3947^1^0^0^0^0^0.0000^0.0000^0^^2455:1:1^
 4416^5^0^0^0^0^0.0000^0.0000^0^^858:2:2,2589:1:1,14167:1:1^
 4417^2^0^0^0^0^0.0000^0.0000^0^^1814:1:1,6379:1:1^
@@ -28,11 +31,13 @@ GoldScout-export 9^s94at3nrdivc^2
 @i^729^Carne fibrosa de buitre
 @i^814^Frasco de aceite
 @i^858^Poción de sanación inferior
+@i^1081^Carne de araña crujiente
 @i^1515^Bastón de madera férrea
 @i^1794^Chaleco de cuero con remiendos
 @i^1814^Marra maltrecha
 @i^1816^Hacha mal equilibrada
 @i^1945^Guantes para trabajar la madera
+@i^2251^Pata pegajosa de araña
 @i^2455^Poción de maná menor
 @i^2589^Paño de lino
 @i^2592^Paño de lana
@@ -42,8 +47,10 @@ GoldScout-export 9^s94at3nrdivc^2
 @i^3399^Garfa de buitre
 @i^4293^Patrón: jubón de cuero de montañero
 @i^4364^Pólvora burda
+@i^4428^Pulpa de araña
 @i^4537^Banana Tel'Abim
 @i^4564^Garrote con pinchos de protección de Escarcha
+@i^4661^Manto brillante
 @i^4757^Cáscaras de huevo rotas
 @i^4776^Pluma erizada
 @i^5114^Garfa cortada
@@ -51,6 +58,9 @@ GoldScout-export 9^s94at3nrdivc^2
 @i^5199^Pantalones de fundición
 @i^6289^Pargo de lodo boquilargo crudo
 @i^6308^Siluro mostacherizo crudo
+@i^6358^Bocanegra graso
+@i^6359^Pargo de fuego
+@i^6361^Atún blanco arco iris crudo
 @i^6362^Bacalao piedrescama crudo
 @i^6379^Cinturón de cuero grabado
 @i^6889^Huevo pequeño
@@ -58,6 +68,7 @@ GoldScout-export 9^s94at3nrdivc^2
 @i^7812^Brazales de manifestación corrupta
 @i^7997^Máscara de Defias roja
 @i^10399^Armadura ennegrecida Defias
+@i^11406^Cadáver de oso en descomposición
 @i^14167^Manteo de bucanero de cólera de la Naturaleza
 @i^17056^Pluma ligera
 @i^251340^Diseño: camisa de anillas de veterano
@@ -68,11 +79,13 @@ GoldScout-export 9^s94at3nrdivc^2
 @q^729^1:7:1
 @q^814^1:7:1
 @q^858^1:0:0
+@q^1081^1:7:1
 @q^1515^0:2:0
 @q^1794^0:4:0
 @q^1814^0:2:0
 @q^1816^0:2:0
 @q^1945^2:4:0
+@q^2251^1:7:1
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
@@ -82,8 +95,10 @@ GoldScout-export 9^s94at3nrdivc^2
 @q^3399^0:15:0
 @q^4293^2:9:0
 @q^4364^1:7:1
+@q^4428^0:15:0
 @q^4537^1:0:0
 @q^4564^2:2:0
+@q^4661^2:4:0
 @q^4757^0:15:0
 @q^4776^0:15:0
 @q^5114^0:15:0
@@ -91,6 +106,9 @@ GoldScout-export 9^s94at3nrdivc^2
 @q^5199^3:4:0
 @q^6289^1:7:1
 @q^6308^1:7:1
+@q^6358^1:7:1
+@q^6359^1:7:1
+@q^6361^1:7:1
 @q^6362^1:7:1
 @q^6379^2:4:0
 @q^6889^1:7:1
@@ -98,14 +116,18 @@ GoldScout-export 9^s94at3nrdivc^2
 @q^7812^1:12:0
 @q^7997^0:4:0
 @q^10399^3:4:0
+@q^11406^0:15:0
 @q^14167^2:4:0
 @q^17056^1:15:1
 @q^251340^3:9:0
 @q^253902^3:9:0
 @q^273289^3:4:0
+@m^1421^Bosque de Argénteos
+@m^1424^Laderas de Trabalomas
 @m^1432^Loch Modan
 @m^1434^Vega de Tuercespina
 @m^1436^Páramos de Poniente
+@m^1437^Los Humedales
 @m^1440^Vallefresno
 @c^118^
 @c^724^
@@ -571,6 +593,9 @@ GoldScout-export 9^s94at3nrdivc^2
 @a^1109^147:1,148:1,167:3,168:1,188:1,189:1,208:1,209:1
 @a^1172^87:1
 @a^1202^87:4
+@a^1974^292:2
+@a^2349^208:1,227:1
+@a^2356^227:1
 @a^5894^229:1
 @t^95^1:248
 @t^199^2:217
@@ -579,7 +604,12 @@ GoldScout-export 9^s94at3nrdivc^2
 @t^1109^4:312
 @t^1172^1:4
 @t^1202^3:31
+@t^1974^1:68
+@t^2349^1:155
+@t^2356^1:333
 @t^5894^1:299
+@f^1424^0^2^174^6289:1:1,6308:1:1^208:2
 @f^1434^0^1^151^6362:1:1^305:1
+@f^1437^0^14^170^6358:1:1,6359:2:2,6361:11:11^220:14
 @f^1440^0^6^152^6289:2:2,6308:4:4^186:6
 @l^0^esMX
