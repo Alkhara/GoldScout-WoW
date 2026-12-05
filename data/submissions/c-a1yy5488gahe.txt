@@ -1,7 +1,11 @@
-GoldScout-export 9^a1yy5488gahe^4
+GoldScout-export 9^a1yy5488gahe^5
 428^67^0^18^19^1433^0.5303^0.7584^67^Dire Condor^556:8:8,1080:29:29,1464:8:8,4347:1:1,4775:27:27,4776:7:7,5114:7:7,5115:3:3,6574:1:1,6889:47:47,17056:21:21,211784:2:2,211854:2:2,211855:2:2,248684:1:1,250188:3:3^
 441^8^0^17^18^1433^0.5224^0.7614^8^Black Dragon Whelp^3176:1:1^
+681^1^0^30^31^1434^0.3592^0.0728^1^Young Stranglethorn Tiger^1686:1:1^
+683^1^0^30^31^1434^0.3559^0.0709^1^Young Panther^1686:1:1^
+688^12^0^31^32^1434^0.3471^0.0671^12^Stone Maw Basilisk^1701:5:5,1702:3:3,3918:5:5,4093:1:1,5637:1:1^
 1096^23^0^35^36^1434^0.4514^0.2065^23^Venture Co. Geologist^1630:3:3,2592:3:5,2728:1:1,2735:1:1,2742:1:1,2750:2:2,3784:1:1,3809:1:1,4106:7:7,4306:8:11^
+1150^1^0^30^30^1434^0.3559^0.0851^1^River Crocolisk^3667:1:1,12037:1:1^
 3424^1^0^21^21^1413^0.4871^0.6203^1^Thunderhawk Cloudscraper^17056:1:1^
 4126^1^0^25^26^1441^0.5104^0.4829^1^Crag Stalker^5137:1:1^
 4139^2^0^33^34^1441^0.8133^0.8504^2^Scorpid Terror^12037:2:2,19938:1:1^
@@ -21,6 +25,7 @@ GoldScout-export 9^a1yy5488gahe^4
 @i^1288^Large Venom Sac
 @i^1464^Buzzard Talon
 @i^1630^Broken Electro-lantern
+@i^1686^Bristly Whisker
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^2592^Wool Cloth
@@ -30,9 +35,11 @@ GoldScout-export 9^a1yy5488gahe^4
 @i^2750^Green Hills of Stranglethorn - Page 26
 @i^3176^Small Claw
 @i^3399^Vulture Talon
+@i^3667^Tender Crocolisk Meat
 @i^3712^Turtle Meat
 @i^3784^Metal Stave
 @i^3809^Double Mail Boots
+@i^3918^Singing Crystal Shard
 @i^4093^Large Basilisk Tail
 @i^4106^Tumbled Crystal
 @i^4306^Silk Cloth
@@ -46,6 +53,7 @@ GoldScout-export 9^a1yy5488gahe^4
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
 @i^5137^Bright Eyeball
+@i^5637^Large Fang
 @i^5794^Salty Scorpid Venom
 @i^5795^Hardened Tortoise Shell
 @i^5848^Hollow Vulture Bone
@@ -78,6 +86,7 @@ GoldScout-export 9^a1yy5488gahe^4
 @q^1288^1:7:1
 @q^1464^0:15:0
 @q^1630^0:15:0
+@q^1686^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^2592^1:7:1
@@ -87,9 +96,11 @@ GoldScout-export 9^a1yy5488gahe^4
 @q^2750^1:12:0
 @q^3176^0:15:0
 @q^3399^0:15:0
+@q^3667^1:7:1
 @q^3712^1:7:1
 @q^3784^0:2:0
 @q^3809^0:4:0
+@q^3918^1:12:0
 @q^4093^0:15:0
 @q^4106^1:12:0
 @q^4306^1:7:1
@@ -103,6 +114,7 @@ GoldScout-export 9^a1yy5488gahe^4
 @q^5115^0:15:0
 @q^5116^1:7:1
 @q^5137^0:15:0
+@q^5637^1:7:1
 @q^5794^1:12:0
 @q^5795^1:12:0
 @q^5848^1:12:0
@@ -308,7 +320,11 @@ GoldScout-export 9^a1yy5488gahe^4
 @c^286152^
 @a^428^289:5,290:8,309:1,310:30,311:23
 @a^441^289:3,310:3,311:2
+@a^681^27:1
+@a^683^27:1
+@a^688^26:6,27:6
 @a^1096^68:1,69:6,88:10,89:6
+@a^1150^27:1
 @a^3424^249:1
 @a^4126^190:1
 @a^4139^336:1,356:1
@@ -324,6 +340,9 @@ GoldScout-export 9^a1yy5488gahe^4
 @a^10756^126:2
 @t^428^64:3297
 @t^441^8:397
+@t^681^1:26
+@t^683^1:86
+@t^688^11:702
 @t^1096^22:1965
 @t^4126^1:390
 @t^4139^2:192

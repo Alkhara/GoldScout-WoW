@@ -1,4 +1,4 @@
-GoldScout-export 9^ob2ipmz6waci^25
+GoldScout-export 9^ob2ipmz6waci^26
 3^11^0^24^25^1431^0.2265^0.3666^11^Flesh Eater^887:2:2,2589:1:2,2592:3:6,3385:1:1,4306:1:1,4606:1:1,5529:1:1,6530:3:3^
 92^19^0^39^40^1418^0.4391^0.7935^19^Rock Elemental^4552:1:1,4553:9:9,4627:3:3,4784:8:8,7067:1:1,7848:5:5,7912:1:2,8150:4:4,9875:1:1^
 202^2^0^24^24^1431^0.1862^0.4077^2^Skeletal Horror^2592:1:2,4606:1:1^
@@ -54,6 +54,12 @@ GoldScout-export 9^ob2ipmz6waci^25
 2907^1^0^36^36^1418^0.6497^0.2636^1^Dustbelcher Mystic^1710:1:1,4306:1:1^
 2945^1^0^42^42^1418^0.5038^0.6753^1^Murdaloc^4306:1:1,4599:1:1,213544:1:1^
 4062^1^0^31^31^1417^0.4881^0.8786^1^Dark Iron Bombardier^^
+4360^2^0^37^37^1445^0.6364^0.2795^2^Mirefin Warrior^17057:1:1,213546:1:1^
+4361^2^0^36^37^1445^0.6464^0.2849^2^Mirefin Muckdweller^17057:1:1,17058:2:2^
+4362^3^0^36^37^1445^0.6396^0.2805^3^Mirefin Coastrunner^15575:1:1,17057:1:1,17058:2:2^
+4363^4^0^37^37^1445^0.6388^0.2746^4^Mirefin Oracle^17058:2:2^
+4396^1^0^37^37^1445^0.6442^0.2595^1^Mudrock Tortoise^5883:1:1^
+4397^3^0^37^38^1445^0.6278^0.2981^3^Mudrock Spikeshell^3712:2:2,4555:1:1,4556:1:1,5883:1:1^
 4401^1^0^40^40^1445^0.5796^0.4949^1^Muckshell Clacker^6362:1:1^
 4415^1^0^41^41^1445^0.5467^0.5160^1^Giant Darkfang Spider^4585:1:1,12205:1:1^
 4654^5^0^37^38^1443^0.3530^0.5824^5^Maraudine Scout^4306:1:3^
@@ -113,6 +119,7 @@ GoldScout-export 9^ob2ipmz6waci^25
 @i^3385^Lesser Mana Potion
 @i^3404^Buzzard Wing
 @i^3505^Alterac Signet Ring
+@i^3712^Turtle Meat
 @i^3731^Lion Meat
 @i^3771^Wild Hog Shank
 @i^3779^Hefty War Axe
@@ -132,6 +139,8 @@ GoldScout-export 9^ob2ipmz6waci^25
 @i^4525^Trelane's Wand of Invocation
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
@@ -156,6 +165,7 @@ GoldScout-export 9^ob2ipmz6waci^25
 @i^5637^Large Fang
 @i^5797^Indurium Flake
 @i^5829^Razor-sharp Beak
+@i^5883^Forked Mudrock Tongue
 @i^6245^Karnitol's Satchel
 @i^6250^Felhound Brain
 @i^6251^Nether Wing
@@ -187,6 +197,7 @@ GoldScout-export 9^ob2ipmz6waci^25
 @i^12208^Tender Wolf Meat
 @i^14426^Silksand Girdle
 @i^15322^Smoothbore Gun
+@i^15575^Sparkleshell Belt of the Tiger
 @i^15803^Book of the Ancients
 @i^15849^Ghost-o-plasm
 @i^17057^Shiny Fish Scales
@@ -235,6 +246,7 @@ GoldScout-export 9^ob2ipmz6waci^25
 @q^3385^1:0:0
 @q^3404^1:7:1
 @q^3505^1:12:0
+@q^3712^1:7:1
 @q^3731^1:7:1
 @q^3771^1:0:0
 @q^3779^0:2:0
@@ -254,6 +266,8 @@ GoldScout-export 9^ob2ipmz6waci^25
 @q^4525^1:12:0
 @q^4552^0:15:0
 @q^4553^0:15:0
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4582^1:12:0
 @q^4583^0:15:0
 @q^4584^0:15:0
@@ -278,6 +292,7 @@ GoldScout-export 9^ob2ipmz6waci^25
 @q^5637^1:7:1
 @q^5797^1:12:0
 @q^5829^0:15:0
+@q^5883^1:12:0
 @q^6245^1:12:0
 @q^6250^1:12:0
 @q^6251^1:12:0
@@ -309,6 +324,7 @@ GoldScout-export 9^ob2ipmz6waci^25
 @q^12208^1:7:1
 @q^14426^2:4:0
 @q^15322^2:2:0
+@q^15575^2:4:0
 @q^15803^1:12:0
 @q^15849^1:12:0
 @q^17057^1:15:0
@@ -431,6 +447,12 @@ GoldScout-export 9^ob2ipmz6waci^25
 @a^2907^112:1
 @a^2945^270:1
 @a^4062^349:1
+@a^4360^112:2
+@a^4361^112:2
+@a^4362^112:3
+@a^4363^112:4
+@a^4396^112:1
+@a^4397^112:1,132:2
 @a^4401^191:1
 @a^4415^210:1
 @a^4654^206:1,226:1,227:1,247:2
@@ -514,6 +536,12 @@ GoldScout-export 9^ob2ipmz6waci^25
 @t^2894^1:30
 @t^2906^2:96
 @t^2907^1:122
+@t^4360^2:139
+@t^4361^2:84
+@t^4362^3:112
+@t^4363^4:227
+@t^4396^1:59
+@t^4397^2:64
 @t^4415^1:53
 @t^4654^3:253
 @t^4655^2:117
