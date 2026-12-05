@@ -1,4 +1,4 @@
-GoldScout-export 9^cu63e0lfti1t^41
+GoldScout-export 9^cu63e0lfti1t^42
 587^1^0^33^33^1434^0.2921^0.1997^1^Bloodscalp Warrior^2592:1:2^
 588^1^0^35^35^1434^0.2603^0.1145^1^Bloodscalp Scout^2734:1:1,3771:1:1,4306:1:2^
 597^5^0^36^37^1434^0.2137^0.1153^5^Bloodscalp Berserker^3771:1:1,4306:2:2^
@@ -54,6 +54,14 @@ GoldScout-export 9^cu63e0lfti1t^41
 1890^12^0^2^3^1420^0.3344^0.6144^12^Rattlecage Skeleton^159:1:1,1366:1:1,1367:1:1,1370:1:1,2210:1:1,2589:3:3,4604:2:2^
 1919^1^0^5^5^1420^0.3661^0.6160^1^Samuel Fipps^2589:1:1,16333:1:1^
 1941^15^0^6^7^1420^0.5567^0.4307^15^Rot Hide Graverobber^159:1:1,1421:1:1,2589:3:6,2635:1:1,2646:1:1,2834:8:8,4496:1:1,4604:3:3^
+1984^10^0^1^2^1438^0.5917^0.4526^10^Young Thistle Boar^117:3:3,1367:1:1,1368:1:1,4865:5:5,7098:5:5^
+1985^7^0^2^3^1438^0.6204^0.3666^7^Thistle Boar^117:2:2,1374:1:1,4865:4:4,7098:2:2^
+1986^16^0^3^4^1438^0.5648^0.2695^16^Webwood Spider^1364:1:1,1369:1:1,1370:1:1,1372:1:1,1476:7:7,2210:1:1,2650:1:1,2653:1:1,2656:1:1,5166:10:10,7100:7:7,7101:3:3,10640:1:1^
+1988^7^0^2^3^1438^0.5596^0.4535^7^Grell^117:2:2,1377:1:1,2589:3:3,2651:1:1,3297:6:6^
+1989^5^0^3^4^1438^0.5781^0.4078^5^Grellkin^159:1:1,2589:3:3,3297:2:2^
+1994^1^0^5^5^1438^0.5672^0.2564^1^Githyiss the Vile^1476:1:1,277190:1:1^
+2031^7^0^1^1^1438^0.5994^0.4546^7^Young Nightsaber^3363:1:1,4865:5:5,7073:1:1,7074:2:2^
+2032^6^0^2^2^1438^0.6195^0.3887^6^Mangy Nightsaber^1374:1:1,2651:1:1,4865:2:2,7073:2:2,7074:3:3^
 2242^4^0^35^36^1416^0.6114^0.4255^4^Syndicate Spy^4306:1:2^
 2243^2^0^36^37^1416^0.5874^0.3062^2^Syndicate Sentry^^
 2245^1^0^37^37^1416^0.5376^0.2007^1^Syndicate Saboteur^^
@@ -426,6 +434,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @i^1366^Ragged Leather Pants
 @i^1367^Ragged Leather Boots
 @i^1368^Ragged Leather Gloves
+@i^1369^Ragged Leather Belt
 @i^1370^Ragged Leather Bracers
 @i^1372^Ragged Cloak
 @i^1374^Frayed Shoes
@@ -548,10 +557,12 @@ GoldScout-export 9^cu63e0lfti1t^41
 @i^3265^Scavenger Paw
 @i^3286^Tribal Gloves
 @i^3288^Tribal Vest
+@i^3297^Fel Moss
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3301^Sharp Canine
 @i^3309^Barbaric Loincloth
+@i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3370^Patchwork Belt
 @i^3373^Patchwork Bracers
@@ -694,6 +705,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @i^5113^Mark of the Syndicate
 @i^5116^Long Tail Feather
 @i^5128^Shed Lizard Skin
+@i^5166^Webwood Venom Sac
 @i^5180^Necklace of Harmony
 @i^5191^Cruel Barb
 @i^5197^Cookie's Tenderizer
@@ -822,6 +834,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @i^10459^Chief Sharptusk Thornmantle's Head
 @i^10571^Ebony Boneclub
 @i^10573^Boneslasher
+@i^10640^Webwood Ichor
 @i^10760^Swine Fists
 @i^10762^Robes of the Lich
 @i^10770^Mordresh's Lifeless Skull
@@ -986,6 +999,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @i^276158^Crystallized Shard
 @i^276160^Mana Fragment
 @i^276894^Ancient Gurubashi Idol
+@i^277190^Fang of Githyiss
 @i^278225^Surgical Spidersilk
 @i^278242^Duskbat Wing Membrane
 @i^278243^Darkhound Hide
@@ -1023,6 +1037,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @q^1366^0:4:0
 @q^1367^0:4:0
 @q^1368^0:4:0
+@q^1369^0:4:0
 @q^1370^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
@@ -1145,10 +1160,12 @@ GoldScout-export 9^cu63e0lfti1t^41
 @q^3265^1:12:0
 @q^3286^1:4:0
 @q^3288^2:4:0
+@q^3297^1:12:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3301^0:15:0
 @q^3309^2:4:0
+@q^3363^0:4:0
 @q^3365^0:4:0
 @q^3370^0:4:0
 @q^3373^0:4:0
@@ -1291,6 +1308,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @q^5113^0:15:0
 @q^5116^1:7:1
 @q^5128^0:15:0
+@q^5166^1:12:0
 @q^5180^2:4:0
 @q^5191^3:2:0
 @q^5197^3:2:0
@@ -1419,6 +1437,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @q^10459^1:12:0
 @q^10571^3:2:0
 @q^10573^3:2:0
+@q^10640^1:12:0
 @q^10760^3:4:0
 @q^10762^3:4:0
 @q^10770^3:4:0
@@ -1583,6 +1602,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @q^276158^0:15:0
 @q^276160^0:15:0
 @q^276894^1:12:0
+@q^277190^1:12:0
 @q^278225^1:12:0
 @q^278242^1:12:0
 @q^278243^1:12:0
@@ -1600,6 +1620,7 @@ GoldScout-export 9^cu63e0lfti1t^41
 @m^1420^Tirisfal Glades
 @m^1425^The Hinterlands
 @m^1434^Stranglethorn Vale
+@m^1438^Teldrassil
 @m^1446^Tanaris
 @m^1458^Undercity
 @m^2548^Riverglades
@@ -3673,6 +3694,14 @@ GoldScout-export 9^cu63e0lfti1t^41
 @a^1890^226:2,246:10
 @a^1919^247:1
 @a^1941^170:3,171:12
+@a^1984^171:4,191:5,192:1
+@a^1985^132:1,152:6
+@a^1986^91:6,111:9,131:1
+@a^1988^171:3,191:4
+@a^1989^132:1,152:1,170:3
+@a^1994^111:1
+@a^2031^172:1,191:2,192:4
+@a^2032^152:6
 @a^2242^172:4
 @a^2243^131:2
 @a^2245^90:1
@@ -3865,6 +3894,14 @@ GoldScout-export 9^cu63e0lfti1t^41
 @t^1688^1:19
 @t^1890^12:346
 @t^1919^1:294
+@t^1984^9:345
+@t^1985^7:160
+@t^1986^16:1036
+@t^1988^6:109
+@t^1989^5:186
+@t^1994^1:34
+@t^2031^7:151
+@t^2032^6:613
 @t^2242^4:222
 @t^2243^2:4
 @t^2245^1:414

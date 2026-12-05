@@ -1,4 +1,4 @@
-GoldScout-export 6^4oyrrhvsjfzh^18
+GoldScout-export 9^4oyrrhvsjfzh^19
 30^2^0^5^5^1429^0.3809^0.6993^2^Forest Spider^1476:2:2^
 36^9^0^11^12^1436^0.5599^0.3485^9^Harvest Golem^732:1:1,814:1:1,1274:5:5,1501:2:2,211780:1:1,255007:3:3,255010:1:1^
 40^10^0^6^7^1429^0.4122^0.7962^10^Kobold Miner^773:4:4,1431:1:1,2589:6:10,2770:1:1,211785:1:1^
@@ -23,6 +23,9 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 735^4^0^6^6^1429^0.5205^0.6525^4^Murloc Streamrunner^779:1:1^
 833^2^0^11^12^1436^0.5079^0.3541^2^Coyote Packleader^2673:1:1,3299:1:1^
 834^6^0^10^11^1436^0.5703^0.2489^6^Coyote^2673:3:3,3299:3:3,3300:1:1,5069:1:1^
+1023^2^0^26^27^1437^0.3402^0.4956^2^Mottled Razormaw^1697:1:1,3685:2:2^
+1024^1^0^20^20^1437^0.1328^0.4220^1^Bluegill Murloc^1468:1:1,9775:1:1^
+1032^3^0^23^24^1437^0.2360^0.4882^3^Black Ooze^3349:1:1,3674:1:1^
 1109^6^0^13^14^1436^0.4618^0.4408^6^Fleshripper^555:3:3,729:3:3,3399:1:1,4775:1:1,4776:1:1,6889:2:2,17056:2:2^
 1236^1^0^13^13^1436^0.4468^0.2359^1^Kobold Digger^^
 2354^2^0^23^23^1424^0.4190^0.3659^2^Vicious Gray Bear^3730:1:1,11406:1:1^
@@ -97,11 +100,13 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @i^1425^Worn Leather Vest
 @i^1427^Patchwork Shoes
 @i^1431^Patchwork Pants
+@i^1468^Murloc Fin
 @i^1476^Snapped Spider Limb
 @i^1497^Calico Cloak
 @i^1501^Calico Tunic
 @i^1514^Rusty Warhammer
 @i^1515^Rough Wooden Staff
+@i^1697^Keen Raptor Tooth
 @i^2073^Dwarven Hatchet of Healing
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
@@ -133,11 +138,14 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @i^3300^Rabbit's Foot
 @i^3301^Sharp Canine
 @i^3302^Brackwater Boots
+@i^3349^Sida's Bag
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3375^Calico Bracers
 @i^3399^Vulture Talon
 @i^3642^Ancestral Bracers
+@i^3674^Decomposed Boot
+@i^3685^Raptor Egg
 @i^3730^Big Bear Meat
 @i^4536^Shiny Red Apple
 @i^4540^Tough Hunk of Bread
@@ -166,6 +174,7 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @i^7350^Disciple's Bracers
 @i^7997^Red Defias Mask
 @i^9752^Nomad Bands
+@i^9775^Bandit Cinch of Agility
 @i^11406^Rotting Bear Carcass
 @i^15009^Primal Leggings of Intellect
 @i^17056^Light Feather
@@ -236,11 +245,13 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @q^1425^0:4:0
 @q^1427^0:4:0
 @q^1431^0:4:0
+@q^1468^1:7:1
 @q^1476^0:15:0
 @q^1497^0:4:0
 @q^1501^0:4:0
 @q^1514^0:2:0
 @q^1515^0:2:0
+@q^1697^0:15:0
 @q^2073^2:2:0
 @q^2210^0:4:0
 @q^2211^0:4:0
@@ -272,11 +283,14 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @q^3300^0:15:0
 @q^3301^0:15:0
 @q^3302^2:4:0
+@q^3349^1:12:0
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3375^0:4:0
 @q^3399^0:15:0
 @q^3642^1:4:0
+@q^3674^0:15:0
+@q^3685^1:7:1
 @q^3730^1:7:1
 @q^4536^1:0:0
 @q^4540^1:0:0
@@ -305,6 +319,7 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @q^7350^1:4:0
 @q^7997^0:4:0
 @q^9752^1:4:0
+@q^9775^2:4:0
 @q^11406^0:15:0
 @q^15009^2:4:0
 @q^17056^1:15:1
@@ -342,6 +357,7 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @m^1424^Hillsbrad Foothills
 @m^1429^Elwynn Forest
 @m^1436^Westfall
+@m^1437^Wetlands
 @m^2521^Zephras Isle
 @c^118^
 @c^724^
@@ -750,6 +766,9 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @a^735^270:4
 @a^833^128:1,151:1
 @a^834^70:1,71:3,151:1,172:1
+@a^1023^186:1,206:1
+@a^1024^162:1
+@a^1032^184:1,185:1,204:1
 @a^1109^147:1,167:1,168:1,171:1,191:1,208:1
 @a^1236^88:1
 @a^2354^148:2
@@ -787,4 +806,6 @@ GoldScout-export 6^4oyrrhvsjfzh^18
 @a^256935^127:1
 @a^256966^248:2
 @a^257532^187:6
+@t^1023^2:283
+@t^1032^3:276
 @l^0^enUS
