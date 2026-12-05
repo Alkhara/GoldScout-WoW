@@ -1,4 +1,4 @@
-GoldScout-export 9^aydcsum7h3hu^5
+GoldScout-export 9^aydcsum7h3hu^6
 92^13^0^39^40^1418^0.3397^0.6877^13^Rock Elemental^4552:2:2,4553:6:6,4784:5:5,7067:2:2,7912:3:6,8150:4:4^
 2716^2^0^40^40^1418^0.1154^0.7527^2^Dustbelcher Wyrmhunter^4306:1:2,211269:1:1^
 2725^8^0^41^43^1418^0.7883^0.4134^8^Scalding Whelp^4460:4:4,4612:1:1,6444:2:2^
@@ -38,7 +38,9 @@ GoldScout-export 9^aydcsum7h3hu^5
 5336^6^0^43^44^1444^0.2660^0.6863^6^Hatecrest Sorceress^3964:1:1,7973:1:1,17058:1:1^
 5337^17^0^42^43^1444^0.2976^0.5515^17^Hatecrest Siren^3928:1:1,4603:2:5,7973:4:4,9247:3:3,17058:6:6^
 5360^1^0^47^49^1444^0.4508^0.5282^1^Deep Strider^4338:1:2,7973:1:1^
-5462^1^0^47^47^1444^0.4496^0.5205^1^Sea Spray^4791:1:1^
+5361^1^0^48^48^1444^0.4137^0.3748^1^Wave Strider^4338:1:1^
+5461^7^0^48^49^1444^0.4174^0.3761^7^Sea Elemental^4791:3:9,7079:2:2,18958:4:4^
+5462^4^0^47^48^1444^0.4244^0.4094^4^Sea Spray^4791:3:8,18958:1:1^
 6733^4^0^39^40^1418^0.6535^0.4422^4^Stonevault Basher^^
 7725^6^0^42^43^1444^0.6660^0.4677^6^Grimtotem Raider^3928:1:1,4424:1:1^
 7726^5^0^41^42^1444^0.6726^0.4665^5^Grimtotem Naturalist^1645:1:1,4601:1:1^
@@ -77,6 +79,7 @@ GoldScout-export 9^aydcsum7h3hu^5
 @i^6362^Raw Rockscale Cod
 @i^6444^Forked Tongue
 @i^7067^Elemental Earth
+@i^7079^Globe of Water
 @i^7445^Sentinel Shoulders of Nature's Wrath
 @i^7909^Aquamarine
 @i^7912^Solid Stone
@@ -100,6 +103,7 @@ GoldScout-export 9^aydcsum7h3hu^5
 @i^15226^Giant Club of Arcane Protection
 @i^15617^Bonelink Epaulets of the Falcon
 @i^17058^Fish Oil
+@i^18958^Water Elemental Core
 @i^211269^Primitive Drawing
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
@@ -139,6 +143,7 @@ GoldScout-export 9^aydcsum7h3hu^5
 @q^6362^1:7:1
 @q^6444^0:15:0
 @q^7067^1:7:1
+@q^7079^1:7:1
 @q^7445^2:4:0
 @q^7909^2:7:1
 @q^7912^1:7:1
@@ -162,6 +167,7 @@ GoldScout-export 9^aydcsum7h3hu^5
 @q^15226^2:2:0
 @q^15617^2:4:0
 @q^17058^1:15:0
+@q^18958^1:12:0
 @q^211269^1:12:0
 @q^248690^1:0:1
 @q^248691^1:0:1
@@ -893,7 +899,9 @@ GoldScout-export 9^aydcsum7h3hu^5
 @a^5336^265:6
 @a^5337^205:3,206:2,225:6,226:6
 @a^5360^209:1
-@a^5462^208:1
+@a^5361^148:1
+@a^5461^127:1,147:1,148:5
+@a^5462^127:1,148:2,208:1
 @a^6733^172:1,173:2,192:1
 @a^7725^193:6
 @a^7726^193:5
@@ -915,6 +923,9 @@ GoldScout-export 9^aydcsum7h3hu^5
 @t^2830^1:92
 @t^2892^6:729
 @t^5360^1:102
+@t^5361^1:120
+@t^5461^7:456
+@t^5462^2:64
 @t^6733^4:497
 @t^269756^1:202
 @f^1445^0^4^163^4603:1:1,6358:1:1,6362:2:2^234:4

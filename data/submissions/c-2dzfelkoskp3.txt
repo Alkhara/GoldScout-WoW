@@ -1,4 +1,4 @@
-GoldScout-export 9^2dzfelkoskp3^46
+GoldScout-export 9^2dzfelkoskp3^47
 1783^26^0^50^51^1422^0.3694^0.5834^26^Skeletal Flayer^4019:1:1,7972:2:2,8766:1:1,8948:1:1,9296:1:1,12840:6:6,13446:1:1,14047:5:6,14619:7:7^
 1784^19^0^51^52^1422^0.3676^0.5769^19^Skeletal Sorcerer^4425:1:1,7972:3:3,8766:1:1,12840:3:3,13446:1:1,14047:1:2,14619:8:8^
 1787^7^0^54^55^1422^0.4049^0.6648^7^Skeletal Executioner^14047:2:2,248699:1:1^
@@ -43,7 +43,16 @@ GoldScout-export 9^2dzfelkoskp3^46
 8521^2^0^56^57^1423^0.5356^0.3268^2^Blighted Horror^4791:2:6^
 8522^2^0^57^58^1423^0.4383^0.4187^2^Plague Monstrosity^7079:1:1,7080:1:1^
 8524^1^0^55^55^1423^0.2714^0.1769^1^Cursed Mage^12840:1:1^
+8525^4^0^55^56^1423^0.5160^0.5873^4^Scourge Warder^8948:2:2,11990:1:1,13446:1:1^
+8526^1^0^57^57^1423^0.5168^0.5865^1^Dark Caster^^
+8528^3^0^58^59^1423^0.7017^0.3698^3^Dread Weaver^14047:1:1^
+8531^2^0^56^57^1423^0.5053^0.5725^2^Gibbering Ghoul^10106:1:1,14047:1:2^
+8532^2^0^58^59^1423^0.7081^0.3558^2^Diseased Flayer^14047:1:1^
 8534^2^0^55^56^1423^0.1869^0.5991^2^Putrid Gargoyle^4552:1:1,4554:1:1^
+8538^3^0^55^56^1423^0.5118^0.5824^3^Unseen Servant^14047:1:2,21935:3:3^
+8541^9^0^55^57^1423^0.5079^0.5774^9^Hate Shrieker^3944:1:1,7972:1:1,10125:1:1,14047:3:4,21935:9:9,281018:2:2^
+8543^1^0^58^58^1423^0.5170^0.5866^1^Stitched Horror^14047:1:2^
+8548^1^0^56^56^1423^0.5037^0.5731^1^Vile Tutor^14047:1:1^
 8553^1^0^55^55^1423^0.2668^0.1524^1^Necromancer^^
 8561^1^0^58^58^1423^0.6366^0.1033^1^Mossflayer Shadowhunter^^
 8562^1^0^59^59^1423^0.6325^0.0923^1^Mossflayer Cannibal^^
@@ -333,8 +342,9 @@ GoldScout-export 9^2dzfelkoskp3^46
 @i^9964^Warmonger's Leggings of Magic
 @i^10080^Lord's Gauntlets of the Monkey
 @i^10096^Councillor's Cuffs of the Eagle
-@i^10106^Wanderer's Boots of the Sorcerer
+@i^10106^Wanderer's Boots of the Prophet
 @i^10110^Wanderer's Gloves of the Boar
+@i^10125^Ornate Pauldrons of the Bandit
 @i^10133^Revenant Leggings of Holy Wrath
 @i^10137^High Councillor's Boots of Arcane Wrath
 @i^10139^High Councillor's Circlet of the Sorcerer
@@ -394,6 +404,7 @@ GoldScout-export 9^2dzfelkoskp3^46
 @i^11839^Chief Architect's Monocle
 @i^11885^Shadowforge Torch
 @i^11928^Thaurissan's Royal Scepter
+@i^11990^Selenium Loop of Spirit
 @i^12027^Vermilion Necklace of Arcane Protection
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
@@ -514,6 +525,7 @@ GoldScout-export 9^2dzfelkoskp3^46
 @i^20373^Stonelash Scorpid Stinger
 @i^20376^Sand Skitterer Fang
 @i^20770^Bubbling Green Ichor
+@i^21935^Stable Ectoplasm
 @i^21936^Frozen Ectoplasm
 @i^21937^Scorched Ectoplasm
 @i^22212^Golem Fitted Pauldrons
@@ -629,6 +641,7 @@ GoldScout-export 9^2dzfelkoskp3^46
 @q^10096^2:4:0
 @q^10106^2:4:0
 @q^10110^2:4:0
+@q^10125^2:4:0
 @q^10133^2:4:0
 @q^10137^2:4:0
 @q^10139^2:4:0
@@ -688,6 +701,7 @@ GoldScout-export 9^2dzfelkoskp3^46
 @q^11839^3:4:0
 @q^11885^1:12:0
 @q^11928^3:4:0
+@q^11990^2:4:0
 @q^12027^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
@@ -808,6 +822,7 @@ GoldScout-export 9^2dzfelkoskp3^46
 @q^20373^1:12:0
 @q^20376^1:12:0
 @q^20770^0:15:0
+@q^21935^1:12:0
 @q^21936^1:12:0
 @q^21937^1:12:0
 @q^22212^3:4:0
@@ -1055,7 +1070,16 @@ GoldScout-export 9^2dzfelkoskp3^46
 @a^8521^112:1,148:1
 @a^8522^168:2
 @a^8524^65:1
+@a^8525^230:4
+@a^8526^230:1
+@a^8528^134:1,154:1,173:1
+@a^8531^230:2
+@a^8532^154:2
 @a^8534^223:1,244:1
+@a^8538^230:3
+@a^8541^230:9
+@a^8543^230:1
+@a^8548^230:1
 @a^8553^65:1
 @a^8561^52:1
 @a^8562^32:1
@@ -1139,7 +1163,16 @@ GoldScout-export 9^2dzfelkoskp3^46
 @t^7524^4:88
 @t^8521^2:581
 @t^8522^2:285
+@t^8525^4:214
+@t^8526^1:1
+@t^8528^3:216
+@t^8531^2:198
+@t^8532^1:166
 @t^8534^2:729
+@t^8538^3:50
+@t^8541^9:708
+@t^8543^1:89
+@t^8548^1:37
 @t^8561^1:107
 @t^8596^14:1539
 @t^8597^2:93
