@@ -1,4 +1,4 @@
-GoldScout-export 9^ennhcjjgsgvn^75
+GoldScout-export 9^ennhcjjgsgvn^76
 123^2^0^14^14^1436^0.3636^0.3521^2^Riverpaw Mongrel^2589:1:3,3652:1:1^
 157^11^0^14^15^1436^0.3689^0.3482^11^Goretusk^723:3:3,731:6:6,769:10:13,771:2:2,2677:5:5,3171:4:4,3172:3:3^
 199^2^0^10^11^1436^0.4769^0.1635^2^Young Fleshripper^555:1:1^
@@ -356,6 +356,7 @@ GoldScout-export 9^ennhcjjgsgvn^75
 10882^1^0^28^28^1441^0.3815^0.3552^1^Arikara^12925:1:1^
 10896^2^0^29^29^1441^0.3812^0.2687^2^Arnak Grimtotem^12884:1:1^
 10992^1^0^30^30^1441^0.2297^0.2415^1^Enraged Panther^12946:1:1^
+11562^1^0^34^34^1443^0.2618^0.7483^1^Drysnap Crawler^^
 11858^1^0^18^18^1442^0.7354^0.8645^1^Grundig Darkcloud^2589:1:1^
 11910^9^0^14^15^1442^0.8061^0.9016^9^Grimtotem Ruffian^2287:1:1,2589:3:3^
 11911^11^0^14^15^1442^0.8109^0.9041^11^Grimtotem Mercenary^1737:1:1,2589:4:5^
@@ -839,6 +840,8 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @i^12925^Arikara Serpent Skin
 @i^12946^Hypercapacitor Gizmo
 @i^12983^Rakzur Club
+@i^13758^Raw Redgill
+@i^13760^Raw Sunscale Salmon
 @i^13881^Bloated Redgill
 @i^14025^Mystic's Belt
 @i^14099^Native Sash
@@ -889,6 +892,10 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @i^16655^Shredder Operating Manual - Page 11
 @i^16656^Shredder Operating Manual - Page 12
 @i^16743^Logging Rope
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris Striker
+@i^16969^Savage Coast Blue Sailfin
+@i^16970^Misty Reed Mahi Mahi
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
@@ -897,6 +904,7 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @i^21071^Raw Sagefish
 @i^21113^Watertight Trunk
 @i^21114^Rumsey Rum Dark
+@i^21150^Iron Bound Trunk
 @i^211780^Scroll: KWYJIBO
 @i^211784^Scroll: WUBBA WUBBA
 @i^211785^Scroll: CWAL
@@ -1381,6 +1389,8 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @q^12925^1:12:0
 @q^12946^1:12:0
 @q^12983^3:2:0
+@q^13758^1:7:1
+@q^13760^1:7:1
 @q^13881^2:15:0
 @q^14025^2:4:0
 @q^14099^1:4:0
@@ -1431,6 +1441,10 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @q^16655^1:12:0
 @q^16656^1:12:0
 @q^16743^1:12:0
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
@@ -1439,6 +1453,7 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @q^21071^1:7:1
 @q^21113^1:15:0
 @q^21114^1:0:0
+@q^21150^1:15:0
 @q^211780^1:0:0
 @q^211784^1:0:0
 @q^211785^1:0:0
@@ -1480,10 +1495,13 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
 @m^1434^Stranglethorn Vale
+@m^1435^Swamp of Sorrows
 @m^1436^Westfall
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
+@m^1443^Desolace
+@m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1454^Orgrimmar
 @c^118^
@@ -2585,6 +2603,7 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @a^10882^147:1
 @a^10896^107:2
 @a^10992^84:1
+@a^11562^285:1
 @a^11858^354:1
 @a^11910^356:4,375:1,376:4
 @a^11911^356:4,376:6,396:1
@@ -2783,6 +2802,10 @@ GoldScout-export 9^ennhcjjgsgvn^75
 @f^1416^0^54^190^6308:14:14,8365:40:40^198:54
 @f^1421^0^27^127^6303:9:9,6358:4:4,6361:14:14^66:27
 @f^1424^0^54^179^3820:3:3,6289:1:1,13881:1:1,21071:43:43,21113:4:4,21114:2:3^34:7,53:8,113:7,152:5,153:7,172:11,211:9
+@f^1434^0^5^225^4603:3:3,6358:1:1,6359:1:1,16969:1:1^126:5
+@f^1435^0^2^225^6358:1:1,6362:1:1,16970:1:1^77:1,118:1
+@f^1443^0^9^225^6358:2:2,6359:2:2,6362:4:4,16968:1:1,21150:1:1^305:9
+@f^1444^0^8^225^8365:1:1,13758:4:4,13760:3:3,16967:1:1^212:8
 @f^1445^0^148^201^4603:28:28,6355:1:1,6357:1:1,6358:20:20,6359:17:17,6362:81:81^231:57,251:91
 @f^1454^0^78^137^3385:1:1,6289:46:46,6291:11:11,6308:20:20^133:78
 @l^0^enUS
