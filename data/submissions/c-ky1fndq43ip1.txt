@@ -1,4 +1,4 @@
-GoldScout-export 9^ky1fndq43ip1^1
+GoldScout-export 9^ky1fndq43ip1^2
 69^16^0^2^2^1429^0.5069^0.4174^16^Timber Wolf^1374:1:1,1377:1:1,2210:1:1,2652:1:1,2656:1:1,2672:5:5,4865:5:5,7073:4:4,7074:8:8^
 154^1^0^16^16^1436^0.6015^0.5246^1^Greater Fleshripper^4775:1:1,6889:1:1^
 257^1^0^3^3^1429^0.5105^0.3558^1^Kobold Worker^^
@@ -16,10 +16,14 @@ GoldScout-export 9^ky1fndq43ip1^1
 2354^14^0^22^23^1424^0.4702^0.4382^14^Vicious Gray Bear^2940:8:8,3702:1:1,3730:3:3,11406:4:4,11407:2:2^
 2356^1^0^25^25^1424^0.4212^0.4682^1^Elder Gray Bear^211854:1:1^
 2384^7^0^23^24^1424^0.5116^0.4221^7^Starving Mountain Lion^3731:4:4,5136:3:3,5635:1:1,15269:1:1^
+4139^1^0^33^33^1441^0.8003^0.8926^1^Scorpid Terror^12037:1:1,19938:1:1^
+4151^9^0^32^33^1441^0.7855^0.8968^9^Saltstone Crystalhide^1701:2:2,1702:4:4,4093:1:1,11386:2:2,213543:1:1^
+4158^2^0^34^34^1441^0.7874^0.8970^2^Salt Flats Vulture^729:2:2,5116:2:2,5848:2:2,12037:1:1^
 4413^1^0^35^35^1445^0.5717^0.2933^1^Darkfang Spider^12205:1:1^
 5184^1^0^35^36^1445^0.4531^0.2437^1^Theramore Sentry^^
 16093^1^0^60^60^1455^0.4538^0.4755^1^Spectral Stalker^^
 @i^723^Goretusk Liver
+@i^729^Stringy Vulture Meat
 @i^769^Chunk of Boar Meat
 @i^771^Chipped Boar Tusk
 @i^818^Tigerseye
@@ -27,6 +31,8 @@ GoldScout-export 9^ky1fndq43ip1^1
 @i^1367^Ragged Leather Boots
 @i^1374^Frayed Shoes
 @i^1377^Frayed Gloves
+@i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^2210^Battered Buckler
 @i^2409^Pattern: Dark Leather Tunic
 @i^2651^Flimsy Chain Bracers
@@ -47,28 +53,36 @@ GoldScout-export 9^ky1fndq43ip1^1
 @i^3730^Big Bear Meat
 @i^3731^Lion Meat
 @i^3771^Wild Hog Shank
+@i^4093^Large Basilisk Tail
 @i^4571^War Knife of Stamina
 @i^4775^Cracked Bill
 @i^4865^Ruined Pelt
+@i^5116^Long Tail Feather
 @i^5136^Torn Furry Ear
 @i^5572^Small Green Pouch
 @i^5635^Sharp Claw
 @i^5637^Large Fang
+@i^5848^Hollow Vulture Bone
 @i^6889^Small Egg
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7460^Knight's Cloak of the Channeler
 @i^9830^Scaled Shield of the Wolf
+@i^11386^Squishy Basilisk Eye
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
+@i^12037^Mystery Meat
 @i^12205^White Spider Meat
 @i^15269^Massive Battle Axe of the Tiger
+@i^19938^Heavy Scorpid Leg
 @i^211780^Scroll: KWYJIBO
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^211853^Scroll: VOCE WELL
 @i^211854^Scroll: OMIT KESA
+@i^213543^Scroll: UPDOG
 @i^248685^Waylaid Crate: Apprentice Curiosities
 @q^723^1:7:1
+@q^729^1:7:1
 @q^769^1:7:1
 @q^771^0:15:0
 @q^818^2:7:1
@@ -76,6 +90,8 @@ GoldScout-export 9^ky1fndq43ip1^1
 @q^1367^0:4:0
 @q^1374^0:4:0
 @q^1377^0:4:0
+@q^1701^0:15:0
+@q^1702^0:15:0
 @q^2210^0:4:0
 @q^2409^2:9:0
 @q^2651^0:4:0
@@ -96,32 +112,40 @@ GoldScout-export 9^ky1fndq43ip1^1
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3771^1:0:0
+@q^4093^0:15:0
 @q^4571^2:2:0
 @q^4775^0:15:0
 @q^4865^0:15:0
+@q^5116^1:7:1
 @q^5136^0:15:0
 @q^5572^1:1:0
 @q^5635^1:7:1
 @q^5637^1:7:1
+@q^5848^1:12:0
 @q^6889^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7460^2:4:0
 @q^9830^2:4:0
+@q^11386^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
+@q^12037^1:7:1
 @q^12205^1:7:1
 @q^15269^2:2:0
+@q^19938^0:15:0
 @q^211780^1:0:0
 @q^211787^1:0:0
 @q^211853^1:0:0
 @q^211854^1:0:0
+@q^213543^1:0:0
 @q^248685^1:0:1
 @m^1424^Hillsbrad Foothills
 @m^1429^Elwynn Forest
 @m^1432^Loch Modan
 @m^1433^Redridge Mountains
 @m^1436^Westfall
+@m^1441^Thousand Needles
 @m^1445^Dustwallow Marsh
 @m^1455^Ironforge
 @c^2568^
@@ -615,6 +639,9 @@ GoldScout-export 9^ky1fndq43ip1^1
 @a^2354^148:2,167:2,169:3,171:1,189:5,190:1
 @a^2356^188:1
 @a^2384^129:1,170:2,171:2,188:1,189:1
+@a^4139^356:1
+@a^4151^355:6,375:3
+@a^4158^355:2
 @a^4413^111:1
 @a^5184^89:1
 @a^16093^189:1
@@ -634,4 +661,7 @@ GoldScout-export 9^ky1fndq43ip1^1
 @t^2354^13:1409
 @t^2356^1:57
 @t^2384^7:552
+@t^4139^1:19
+@t^4151^8:322
+@t^4158^2:102
 @l^0^enUS

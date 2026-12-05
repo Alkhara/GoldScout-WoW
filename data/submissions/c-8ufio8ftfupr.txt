@@ -1,4 +1,4 @@
-GoldScout-export 9^8ufio8ftfupr^4
+GoldScout-export 9^8ufio8ftfupr^5
 40^14^0^6^7^1429^0.6207^0.5218^14^Kobold Miner^118:1:1,159:1:1,1389:1:1,1415:1:1,2589:3:5,4536:1:1^
 43^2^0^7^7^1429^0.6173^0.4795^2^Mine Spider^1476:2:2,2407:1:1,5465:1:2^
 46^4^0^9^10^1429^0.7761^0.8429^4^Murloc Forager^159:1:1,1422:1:1,8181:1:1^
@@ -13,9 +13,14 @@ GoldScout-export 9^8ufio8ftfupr^4
 476^6^0^7^8^1429^0.6308^0.5592^6^Kobold Geomancer^118:1:1,1181:1:1,1399:2:2,1414:1:1,2138:1:1,2213:1:1,2589:1:1^
 732^8^0^9^10^1429^0.7752^0.8374^8^Murloc Lurker^779:3:3,1416:1:1^
 822^5^0^8^9^1429^0.8073^0.7371^5^Young Forest Bear^4865:2:2,7073:2:2,7074:1:1^
+1115^11^0^8^9^1426^0.7140^0.5241^11^Rockjaw Skullthumper^117:1:1,818:1:1,1414:1:1,1418:1:1,2589:2:2,2591:2:2^
+1116^3^0^9^10^1426^0.7355^0.5201^3^Rockjaw Ambusher^2065:1:1,2589:1:2,267415:3:6^
+1117^10^0^9^10^1426^0.7203^0.5291^10^Rockjaw Bonesnapper^117:1:1,118:1:1,1181:1:1,1418:1:1,2067:1:1,2589:2:4,2591:2:2,2960:1:1,4690:1:1,268548:1:1^
+1388^1^0^11^11^1426^0.6313^0.5006^1^Vagash^1503:1:1,3627:1:1^
 1922^6^0^7^8^1429^0.6466^0.6484^6^Gray Forest Wolf^2672:2:2,3299:1:1,3300:4:4^
 248463^5^0^7^7^1429^0.6146^0.4884^5^Rumbler^^
 248474^1^0^7^7^1429^0.6146^0.4884^1^Geosculptor Yip^2589:1:2,2770:1:1,3370:1:1,248003:1:1^
+@i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^768^Lumberjack Axe
@@ -24,6 +29,7 @@ GoldScout-export 9^8ufio8ftfupr^4
 @i^774^Malachite
 @i^777^Prowler Teeth
 @i^779^Shiny Seashell
+@i^818^Tigerseye
 @i^1006^Brass Collar
 @i^1019^Red Linen Bandana
 @i^1181^Scroll of Spirit
@@ -34,22 +40,30 @@ GoldScout-export 9^8ufio8ftfupr^4
 @i^1415^Carpenter's Mallet
 @i^1416^Rusty Hatchet
 @i^1417^Beaten Battle Axe
+@i^1418^Worn Leather Belt
 @i^1422^Worn Leather Gloves
 @i^1476^Snapped Spider Limb
+@i^1503^Warped Leather Boots
 @i^1972^Westfall Deed
+@i^2065^Rockjaw Blade
+@i^2067^Frostbit Staff
 @i^2070^Darnassian Bleu
 @i^2138^Sharpened Letter Opener
 @i^2213^Worn Large Shield
 @i^2407^Pattern: White Leather Jerkin
 @i^2589^Linen Cloth
+@i^2591^Dirty Trogg Cloth
 @i^2672^Stringy Wolf Meat
 @i^2770^Copper Ore
+@i^2960^Journeyman's Gloves
 @i^3171^Broken Boar Tusk
 @i^3174^Spider Ichor
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3370^Patchwork Belt
+@i^3627^Fang of Vagash
 @i^4536^Shiny Red Apple
+@i^4690^Hunting Belt
 @i^4865^Ruined Pelt
 @i^5465^Small Spider Leg
 @i^6148^Web-covered Boots
@@ -59,6 +73,9 @@ GoldScout-export 9^8ufio8ftfupr^4
 @i^8181^Hunting Rifle
 @i^248003^Geomancy for Curious Young Wizards
 @i^248004^Arcane Explainer: Magical Stuff in Simple Words
+@i^267415^Stolen Blasting Powder
+@i^268548^Empty Powder Keg
+@q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
 @q^768^1:2:0
@@ -67,6 +84,7 @@ GoldScout-export 9^8ufio8ftfupr^4
 @q^774^2:7:1
 @q^777^0:15:0
 @q^779^0:15:0
+@q^818^2:7:1
 @q^1006^1:12:0
 @q^1019^1:12:0
 @q^1181^1:0:0
@@ -77,22 +95,30 @@ GoldScout-export 9^8ufio8ftfupr^4
 @q^1415^0:2:0
 @q^1416^0:2:0
 @q^1417^0:2:0
+@q^1418^0:4:0
 @q^1422^0:4:0
 @q^1476^0:15:0
+@q^1503^0:4:0
 @q^1972^1:12:0
+@q^2065^1:2:0
+@q^2067^1:2:0
 @q^2070^1:0:0
 @q^2138^0:2:0
 @q^2213^0:4:0
 @q^2407^2:9:0
 @q^2589^1:7:1
+@q^2591^0:15:0
 @q^2672^1:7:1
 @q^2770^1:7:1
+@q^2960^1:4:0
 @q^3171^0:15:0
 @q^3174^1:7:1
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3370^0:4:0
+@q^3627^1:12:0
 @q^4536^1:0:0
+@q^4690^1:4:0
 @q^4865^0:15:0
 @q^5465^1:7:1
 @q^6148^1:4:0
@@ -102,6 +128,9 @@ GoldScout-export 9^8ufio8ftfupr^4
 @q^8181^1:2:0
 @q^248003^1:12:0
 @q^248004^1:12:0
+@q^267415^1:12:0
+@q^268548^1:12:0
+@m^1426^Dun Morogh
 @m^1429^Elwynn Forest
 @c^118^
 @c^724^
@@ -808,6 +837,10 @@ GoldScout-export 9^8ufio8ftfupr^4
 @a^476^192:1,232:5
 @a^732^335:6,355:2
 @a^822^236:1,277:1,315:2,335:1
+@a^1115^194:1,214:10
+@a^1116^214:3
+@a^1117^214:9,234:1
+@a^1388^212:1
 @a^1922^252:3,254:1,272:1,274:1
 @a^248463^192:5
 @a^248474^192:1
@@ -825,6 +858,9 @@ GoldScout-export 9^8ufio8ftfupr^4
 @t^476^6:266
 @t^732^8:324
 @t^822^5:249
+@t^1115^11:300
+@t^1116^3:426
+@t^1117^10:515
 @t^1922^5:417
 @t^248463^5:105
 @t^248474^1:36
