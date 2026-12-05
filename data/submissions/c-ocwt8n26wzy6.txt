@@ -1,4 +1,4 @@
-GoldScout-export 9^ocwt8n26wzy6^81
+GoldScout-export 9^ocwt8n26wzy6^82
 46^1^0^9^10^1429^0.7592^0.8683^1^Murloc Forager^^
 48^19^0^21^22^1431^0.7908^0.7078^19^Skeletal Warrior^1772:1:1,1799:1:1,1802:1:1,2378:7:7,2592:5:7,2794:1:1,3198:1:1,4698:1:1^
 202^2^0^23^24^1431^0.4917^0.5446^2^Skeletal Horror^^
@@ -257,6 +257,10 @@ GoldScout-export 9^ocwt8n26wzy6^81
 5293^3^0^45^46^1444^0.5272^0.5948^3^Hulking Feral Scar^8973:1:1^
 5295^8^0^44^45^1444^0.5289^0.5690^8^Enraged Feral Scar^1645:2:2,4599:1:1,8146:1:1,8973:2:2^
 5304^1^0^44^44^1444^0.5673^0.6519^1^Frayfeather Stagwing^5829:1:1^
+5331^10^0^42^43^1444^0.2614^0.5163^10^Hatecrest Warrior^7973:4:4,9247:4:4,17058:2:2^
+5332^2^0^41^42^1444^0.2628^0.5302^2^Hatecrest Wave Rider^7973:1:1,9247:1:1^
+5335^15^0^41^42^1444^0.2609^0.5246^15^Hatecrest Screamer^3928:1:1,6149:1:1,7973:3:3,9247:3:3,15611:1:1,17058:5:5^
+5337^3^0^42^43^1444^0.2707^0.5417^3^Hatecrest Siren^9247:2:2^
 5616^8^0^40^41^1446^0.6425^0.3295^8^Wastewander Thief^4306:1:2,4338:1:2,4419:1:1,8483:4:4^
 5617^2^0^42^43^1446^0.6325^0.3326^2^Wastewander Shadow Mage^4306:1:2^
 5618^7^0^41^42^1446^0.6348^0.3315^7^Wastewander Bandit^3927:1:1,3939:1:1,4338:2:4,8483:1:1^
@@ -650,6 +654,7 @@ GoldScout-export 9^ocwt8n26wzy6^81
 @i^5952^Corrupted Brain Stem
 @i^6067^Centaur Ear
 @i^6079^Crude Charm
+@i^6149^Greater Mana Potion
 @i^6190^Draenethyst Shard
 @i^6226^Bloody Apron
 @i^6289^Raw Longjaw Mud Snapper
@@ -686,12 +691,14 @@ GoldScout-export 9^ocwt8n26wzy6^81
 @i^7454^Knight's Breastplate of the Defender
 @i^7556^Twilight Orb of the Sorcerer
 @i^7909^Aquamarine
+@i^7973^Big-mouth Clam
 @i^7976^Plans: Mithril Shield Spike
 @i^7997^Red Defias Mask
 @i^8146^Wicked Claw
 @i^8153^Wildvine
 @i^8483^Wastewander Water Pouch
 @i^8973^Thick Yeti Hide
+@i^9247^Hatecrest Naga Scale
 @i^9260^Volatile Rum
 @i^9451^Bubbling Water
 @i^9772^Greenweave Leggings of Magic
@@ -737,6 +744,7 @@ GoldScout-export 9^ocwt8n26wzy6^81
 @i^15497^Outrunner's Cord of the Bear
 @i^15509^Grunt's Handwraps of the Bear
 @i^15517^Spiked Chain Wristbands of the Falcon
+@i^15611^Bonelink Cape of the Prophet
 @i^15929^Nightsky Orb
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
@@ -1104,6 +1112,7 @@ GoldScout-export 9^ocwt8n26wzy6^81
 @q^5952^1:12:0
 @q^6067^1:12:0
 @q^6079^1:12:0
+@q^6149^1:0:0
 @q^6190^1:12:0
 @q^6226^3:4:0
 @q^6289^1:7:1
@@ -1140,12 +1149,14 @@ GoldScout-export 9^ocwt8n26wzy6^81
 @q^7454^2:4:0
 @q^7556^2:4:0
 @q^7909^2:7:1
+@q^7973^1:7:0
 @q^7976^3:9:0
 @q^7997^0:4:0
 @q^8146^1:7:1
 @q^8153^1:7:1
 @q^8483^1:12:0
 @q^8973^1:12:0
+@q^9247^1:12:0
 @q^9260^1:0:0
 @q^9451^1:0:0
 @q^9772^2:4:0
@@ -1191,6 +1202,7 @@ GoldScout-export 9^ocwt8n26wzy6^81
 @q^15497^2:4:0
 @q^15509^2:4:0
 @q^15517^2:4:0
+@q^15611^2:4:0
 @q^15929^2:4:0
 @q^17056^1:15:1
 @q^17057^1:15:0
@@ -2225,6 +2237,10 @@ GoldScout-export 9^ocwt8n26wzy6^81
 @a^5293^230:3
 @a^5295^230:8
 @a^5304^271:1
+@a^5331^185:4,205:5,225:1
+@a^5332^205:2
+@a^5335^185:1,205:13,225:1
+@a^5337^205:3
 @a^5616^132:4,133:4
 @a^5617^132:2
 @a^5618^132:6,133:1

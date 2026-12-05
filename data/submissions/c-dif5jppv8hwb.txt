@@ -1,4 +1,4 @@
-GoldScout-export 9^dif5jppv8hwb^43
+GoldScout-export 9^dif5jppv8hwb^44
 1501^11^0^1^1^1420^0.3124^0.6359^11^Mindless Zombie^1377:1:1,2211:1:1,2589:2:2,4604:1:1^
 1502^13^0^1^2^1420^0.3168^0.6231^13^Wretched Zombie^159:1:1,1367:1:1,1372:1:1,2210:1:1,2589:6:6,2650:1:1,3363:1:1,3365:1:1^
 1504^10^0^2^3^1420^0.2950^0.5790^10^Young Night Web Spider^1368:1:1,1476:6:6,2210:1:1,7100:4:4,7101:1:1^
@@ -8,6 +8,11 @@ GoldScout-export 9^dif5jppv8hwb^43
 1508^6^0^1^1^1420^0.3083^0.6168^6^Young Scavenger^1374:1:1,1378:1:1,3265:4:4,4865:1:1,7073:3:3,7074:2:2^
 1509^2^0^2^3^1420^0.3582^0.5968^2^Ragged Scavenger^1370:1:1,3265:2:2,3365:1:1^
 1512^11^0^1^2^1420^0.3037^0.6258^11^Duskbat^1364:1:1,1367:1:1,2210:1:1,3264:6:6,3365:1:1,4865:5:5,7073:5:5,7074:3:3^
+1525^2^0^5^5^1420^0.5542^0.5270^2^Rotting Dead^159:1:1^
+1526^1^0^6^6^1420^0.5447^0.5178^1^Ravaged Corpse^2589:1:1,2855:1:1^
+1547^2^0^6^6^1420^0.5896^0.5450^2^Decrepit Darkhound^2672:2:2,2858:1:1^
+1548^2^0^7^8^1420^0.5777^0.5932^2^Cursed Darkhound^2672:1:1,2858:2:2,3300:1:1^
+1553^4^0^6^7^1420^0.5681^0.5618^4^Greater Duskbat^4865:1:1,6293:1:1,7073:1:1,7074:1:1,12223:1:1^
 1667^7^0^5^5^1420^0.3590^0.6840^7^Meven Korgal^2210:1:1,2589:2:2,2650:1:1,2885:1:1,3266:4:4^
 1787^1^0^54^55^1422^0.3986^0.6756^1^Skeletal Executioner^^
 1789^1^0^56^56^1422^0.4107^0.6925^1^Skeletal Acolyte^^
@@ -471,7 +476,10 @@ GoldScout-export 9^dif5jppv8hwb^43
 @i^2652^Flimsy Chain Cloak
 @i^2653^Flimsy Chain Gloves
 @i^2656^Flimsy Chain Vest
+@i^2672^Stringy Wolf Meat
 @i^2774^Rust-covered Blunderbuss
+@i^2855^Putrid Claw
+@i^2858^Darkhound Blood
 @i^2885^Scarlet Crusade Documents
 @i^3013^Scroll of Protection
 @i^3208^Conk Hammer of the Sorcerer
@@ -479,6 +487,7 @@ GoldScout-export 9^dif5jppv8hwb^43
 @i^3265^Scavenger Paw
 @i^3266^Scarlet Armband
 @i^3282^Battle Chain Pants
+@i^3300^Rabbit's Foot
 @i^3301^Sharp Canine
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
@@ -550,6 +559,7 @@ GoldScout-export 9^dif5jppv8hwb^43
 @i^5758^Mithril Lockbox
 @i^5759^Thorium Lockbox
 @i^6281^Rattlecage Skull
+@i^6293^Dried Bat Blood
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6444^Forked Tongue
@@ -682,6 +692,7 @@ GoldScout-export 9^dif5jppv8hwb^43
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12219^Unadorned Seal of Ascension
+@i^12223^Meaty Bat Wing
 @i^12243^Smoldering Claw
 @i^12335^Gemstone of Smolderthorn
 @i^12336^Gemstone of Spirestone
@@ -993,7 +1004,10 @@ GoldScout-export 9^dif5jppv8hwb^43
 @q^2652^0:4:0
 @q^2653^0:4:0
 @q^2656^0:4:0
+@q^2672^1:7:1
 @q^2774^0:2:0
+@q^2855^1:12:0
+@q^2858^1:12:0
 @q^2885^1:12:0
 @q^3013^1:0:0
 @q^3208^2:2:0
@@ -1001,6 +1015,7 @@ GoldScout-export 9^dif5jppv8hwb^43
 @q^3265^1:12:0
 @q^3266^1:12:0
 @q^3282^2:4:0
+@q^3300^0:15:0
 @q^3301^0:15:0
 @q^3363^0:4:0
 @q^3365^0:4:0
@@ -1072,6 +1087,7 @@ GoldScout-export 9^dif5jppv8hwb^43
 @q^5758^2:15:0
 @q^5759^2:15:0
 @q^6281^1:12:0
+@q^6293^0:15:0
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6444^0:15:0
@@ -1204,6 +1220,7 @@ GoldScout-export 9^dif5jppv8hwb^43
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12219^1:12:0
+@q^12223^1:7:1
 @q^12243^3:2:0
 @q^12335^2:12:0
 @q^12336^2:12:0
@@ -1699,6 +1716,11 @@ GoldScout-export 9^dif5jppv8hwb^43
 @a^1508^226:2,246:2,265:2
 @a^1509^227:1,247:1
 @a^1512^226:3,245:3,265:3,266:2
+@a^1525^211:2
+@a^1526^210:1
+@a^1547^211:2
+@a^1548^231:2
+@a^1553^211:2,231:2
 @a^1667^267:7
 @a^1787^267:1
 @a^1789^268:1
@@ -1861,6 +1883,11 @@ GoldScout-export 9^dif5jppv8hwb^43
 @t^1508^6:79
 @t^1509^2:65
 @t^1512^10:237
+@t^1525^1:25
+@t^1526^1:22
+@t^1547^2:203
+@t^1548^2:42
+@t^1553^4:177
 @t^1667^6:90
 @t^1890^16:413
 @t^1919^1:62
