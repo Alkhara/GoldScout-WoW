@@ -1,4 +1,4 @@
-GoldScout-export 9^xu9uwl775ic0^10
+GoldScout-export 9^xu9uwl775ic0^13
 589^2^0^14^15^1436^0.4345^0.6750^2^Saqueadora Defias^774:1:1,2589:1:2^
 590^3^0^14^14^1436^0.4353^0.6768^3^Despojador Defias^2589:1:1^
 6499^2^0^55^56^1449^0.3208^0.4530^2^Devilsaurio Pielférrea^4587:1:2,11018:2:2,20016:1:1^
@@ -53,9 +53,11 @@ GoldScout-export 9^xu9uwl775ic0^10
 228609^2^0^57^58^1428^0.5268^0.2610^2^Contrabandista de Sulfuron^^
 228610^1^0^58^58^1428^0.5278^0.2605^1^Traficante de Roca Negra^8932:1:1^
 243509^1^0^56^56^2482^0.7041^0.7745^1^Babosa tóxica^^
-244525^1^0^55^56^2482^0.8393^0.7201^1^Oso de Hyjal^11408:1:1^
+244525^2^0^55^56^2482^0.7718^0.7163^2^Oso de Hyjal^11408:1:1,11411:1:1^
 248041^2^0^56^57^2482^0.5882^0.7362^2^Venado de Hyjal^5119:1:1,5471:2:2,251641:2:2^
 248042^1^0^55^56^2482^0.7042^0.7754^1^Venado de Hyjal corrupto^248698:1:1^
+248395^6^0^55^56^2482^0.6822^0.7019^6^Arbusto corrupto^10286:2:2,10310:1:1,247892:3:3,256037:1:1^
+249051^1^0^57^57^2482^0.6573^0.7312^1^Celastrus el Amargado^282028:1:1^
 253092^1^0^24^24^1436^0.5233^0.5351^1^Alba Lunajusta^^
 261914^1^0^55^55^2482^0.6901^0.8203^1^Búho de Hyjal corrupto^12207:1:1,15420:1:1^
 272391^1^0^56^56^1450^0.3765^0.6586^1^Zancalunas^11417:1:1,17056:1:1^
@@ -83,8 +85,10 @@ GoldScout-export 9^xu9uwl775ic0^10
 @i^10100^Hombreras de concejal de aguante
 @i^10285^Seda de las Sombras
 @i^10286^Corazón del Salvaje
+@i^10310^Pergamino de Fuerza IV
 @i^11018^Tierra de Un'Goro
 @i^11408^Mandíbula de oso
+@i^11411^Hueso de oso grande
 @i^11417^Ala emplumada
 @i^11419^Huevo sin abrir misterioso
 @i^12035^Colgante obsidiano del bandido
@@ -121,10 +125,13 @@ GoldScout-export 9^xu9uwl775ic0^10
 @i^20404^Texto crepuscular codificado
 @i^20424^Carne de gusano de arena
 @i^22309^Patrón: bolsa de encantamiento grande
+@i^247892^Hojas verdes
 @i^248698^Cajón saqueado: textiles de artesano
 @i^248699^Cajón saqueado: curiosidades de artesano
 @i^251641^Corte de venado de Hyjal
+@i^256037^Recortes de hierba
 @i^262890^Libranza del artesano sellada
+@i^282028^Fronda rota de Celastrus
 @q^774^2:7:1
 @q^1074^0:15:0
 @q^1688^0:15:0
@@ -149,8 +156,10 @@ GoldScout-export 9^xu9uwl775ic0^10
 @q^10100^2:4:0
 @q^10285^1:7:1
 @q^10286^1:7:1
+@q^10310^1:0:0
 @q^11018^1:12:0
 @q^11408^0:15:0
+@q^11411^0:2:0
 @q^11417^0:15:0
 @q^11419^0:15:0
 @q^12035^2:4:0
@@ -187,10 +196,13 @@ GoldScout-export 9^xu9uwl775ic0^10
 @q^20404^1:12:0
 @q^20424^1:7:1
 @q^22309^2:9:0
+@q^247892^1:12:0
 @q^248698^1:0:1
 @q^248699^1:0:1
 @q^251641^1:12:0
+@q^256037^0:15:0
 @q^262890^3:0:0
+@q^282028^1:12:0
 @m^1428^Las Estepas Ardientes
 @m^1436^Páramos de Poniente
 @m^1444^Feralas
@@ -987,9 +999,11 @@ GoldScout-export 9^xu9uwl775ic0^10
 @a^228609^110:2
 @a^228610^110:1
 @a^243509^314:1
-@a^244525^296:1
+@a^244525^294:1,296:1
 @a^248041^252:1,351:1
 @a^248042^314:1
+@a^248395^273:2,292:1,293:1,294:2
+@a^249051^293:1
 @a^253092^210:1
 @a^261914^333:1
 @a^272391^267:1
@@ -1020,6 +1034,7 @@ GoldScout-export 9^xu9uwl775ic0^10
 @t^228610^1:17
 @t^243509^1:2
 @t^248042^1:290
+@t^248395^4:224
 @t^253092^1:187
 @t^261914^1:123
 @l^0^esES

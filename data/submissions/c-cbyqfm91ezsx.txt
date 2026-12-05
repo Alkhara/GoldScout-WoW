@@ -1,4 +1,4 @@
-GoldScout-export 9^cbyqfm91ezsx^40
+GoldScout-export 9^cbyqfm91ezsx^41
 3^23^0^24^25^1431^0.2370^0.3849^23^Flesh Eater^884:1:1,887:4:4,1129:8:8,1205:2:2,1777:1:1,2589:1:1,2592:5:8,3065:1:1,4306:1:1,4606:1:1,5529:2:2,6530:5:5^
 48^20^0^21^22^1431^0.7983^0.7008^20^Skeletal Warrior^929:1:1,2378:5:5,2592:9:12,3379:1:1,3385:1:1,4568:1:1,4606:1:1^
 154^1^0^17^17^1436^0.6139^0.5477^1^Greater Fleshripper^729:1:1,4775:1:1,6889:1:1^
@@ -44,6 +44,8 @@ GoldScout-export 9^cbyqfm91ezsx^40
 645^1^0^0^0^0^0.0000^0.0000^0^^273102:1:1^
 647^1^0^0^0^0^0.0000^0.0000^0^^^
 657^9^0^0^0^0^0.0000^0.0000^0^^2589:4:14,6577:1:1^
+681^4^0^30^31^1434^0.3662^0.1334^4^Young Stranglethorn Tiger^1686:1:1,12202:2:2,15928:1:1^
+682^1^0^33^33^1434^0.3492^0.1419^1^Stranglethorn Tiger^1686:1:1,8146:1:1^
 785^2^0^28^29^1431^0.1640^0.3230^2^Skeletal Warder^4306:1:2^
 787^4^0^26^27^1431^0.1563^0.3852^4^Skeletal Healer^2592:1:1,11969:1:1^
 824^6^0^15^16^1415^0.4112^0.7924^6^Defias Digger^414:2:2,2589:1:2,2592:1:1,2772:1:1,6379:1:1^
@@ -294,6 +296,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @i^1512^Crude Battle Axe
 @i^1515^Rough Wooden Staff
 @i^1598^Rot Blossom
+@i^1686^Bristly Whisker
 @i^1697^Keen Raptor Tooth
 @i^1702^Intact Basilisk Spine
 @i^1705^Lesser Moonstone
@@ -491,6 +494,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @i^7092^Pattern: Hands of Darkness
 @i^7365^Gnoam Sprecklesprocket
 @i^7419^Phalanx Cloak of the Eagle
+@i^8146^Wicked Claw
 @i^8183^Precision Bow
 @i^8184^Firestarter
 @i^8186^Dire Wand
@@ -512,6 +516,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @i^12006^Meadow Ring of Regeneration
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
+@i^12202^Tiger Meat
 @i^14127^Ritual Shroud of the Owl
 @i^14168^Buccaneer's Gloves of the Sorcerer
 @i^14174^Buccaneer's Boots of Spirit
@@ -519,6 +524,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @i^15223^Jagged Star of Healing
 @i^15230^Ridge Cleaver of the Tiger
 @i^15249^Polished Zweihander of the Beast
+@i^15928^Silver-thread Rod
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
@@ -619,6 +625,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @q^1512^0:2:0
 @q^1515^0:2:0
 @q^1598^1:12:0
+@q^1686^0:15:0
 @q^1697^0:15:0
 @q^1702^0:15:0
 @q^1705^2:7:1
@@ -816,6 +823,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @q^7092^2:9:0
 @q^7365^1:12:0
 @q^7419^2:4:0
+@q^8146^1:7:1
 @q^8183^2:2:0
 @q^8184^2:2:0
 @q^8186^2:2:0
@@ -837,6 +845,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @q^12006^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
+@q^12202^1:7:1
 @q^14127^2:4:0
 @q^14168^2:4:0
 @q^14174^2:4:0
@@ -844,6 +853,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @q^15223^2:2:0
 @q^15230^2:2:0
 @q^15249^2:2:0
+@q^15928^2:4:0
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
@@ -912,6 +922,7 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
 @m^1433^Redridge Mountains
+@m^1434^Stranglethorn Vale
 @m^1436^Westfall
 @m^1437^Wetlands
 @m^1440^Ashenvale
@@ -1139,6 +1150,8 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @a^625^308:4,328:1
 @a^626^328:1
 @a^628^112:1,113:1,133:4,230:2,250:2
+@a^681^47:4
+@a^682^46:1
 @a^785^103:1,143:1
 @a^787^122:1,143:1,162:1,163:1
 @a^824^308:6
@@ -1264,6 +1277,8 @@ GoldScout-export 9^cbyqfm91ezsx^40
 @a^271462^293:2
 @a^272260^126:1,142:1
 @a^272273^272:1
+@t^681^3:629
+@t^682^1:85
 @t^1010^8:463
 @t^1040^10:1186
 @t^1043^1:73
