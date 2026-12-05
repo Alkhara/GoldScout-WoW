@@ -1,8 +1,12 @@
-GoldScout-export 9^z62t6r7n6jpm^58
+GoldScout-export 9^z62t6r7n6jpm^59
+6^12^0^1^2^1429^0.4885^0.3672^12^Kobold Vermin^755:3:3,1364:1:1,1378:1:1,1380:1:1,2589:3:3,2651:1:1,4536:4:4^
 30^3^0^6^6^1429^0.3856^0.7143^3^Forest Spider^1476:1:1,2590:2:2,5465:1:1^
+69^2^0^2^2^1429^0.4984^0.3784^2^Timber Wolf^750:1:1,1380:1:1,3363:1:1,4865:1:1,7074:1:1^
 97^1^0^8^8^1429^0.3157^0.8039^1^Riverpaw Runt^2589:1:2^
 113^1^0^5^5^1429^0.3365^0.8040^1^Stonetusk Boar^769:1:1^
 114^2^0^14^15^1436^0.4074^0.5108^2^Harvest Watcher^732:1:1,814:2:2,4569:1:1,255007:1:1^
+257^1^0^3^3^1429^0.4765^0.3577^1^Kobold Worker^2589:1:1,247834:1:1^
+299^8^0^1^1^1429^0.4819^0.3915^8^Young Wolf^750:7:7,2211:1:1,2672:2:2,4865:2:2,7073:4:4,7074:2:2^
 454^4^0^12^13^1436^0.5088^0.2175^4^Young Goretusk^723:2:2,769:3:3,2677:3:3,3172:1:1,15268:1:1^
 500^1^0^12^12^1436^0.5148^0.1594^1^Riverpaw Scout^2589:1:2^
 504^1^0^13^13^1436^0.4999^0.1738^1^Defias Trapper^^
@@ -182,6 +186,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @i^730^Murloc Eye
 @i^732^Okra
 @i^750^Tough Wolf Meat
+@i^755^Melted Candle
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
 @i^771^Chipped Boar Tusk
@@ -204,6 +209,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
 @i^1377^Frayed Gloves
+@i^1378^Frayed Pants
 @i^1380^Frayed Robe
 @i^1468^Murloc Fin
 @i^1475^Small Venom Sac
@@ -243,6 +249,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @i^2632^Curved Dagger of Power
 @i^2651^Flimsy Chain Bracers
 @i^2653^Flimsy Chain Gloves
+@i^2672^Stringy Wolf Meat
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
 @i^2677^Boar Ribs
@@ -299,6 +306,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
 @i^4428^Spider Palp
+@i^4536^Shiny Red Apple
 @i^4537^Tel'Abim Banana
 @i^4542^Moist Cornbread
 @i^4555^Thick Scaly Tail
@@ -431,6 +439,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^211853^Scroll: VOCE WELL
 @i^211854^Scroll: OMIT KESA
+@i^247834^Nibbled-On Book
 @i^248682^Waylaid Crate: Apprentice Herbs
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248684^Waylaid Crate: Apprentice Textiles
@@ -448,6 +457,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @q^730^1:7:1
 @q^732^1:12:0
 @q^750^1:12:0
+@q^755^0:15:0
 @q^769^1:7:1
 @q^770^0:15:0
 @q^771^0:15:0
@@ -470,6 +480,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @q^1374^0:4:0
 @q^1376^0:4:0
 @q^1377^0:4:0
+@q^1378^0:4:0
 @q^1380^0:4:0
 @q^1468^1:7:1
 @q^1475^1:7:1
@@ -509,6 +520,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @q^2632^2:2:0
 @q^2651^0:4:0
 @q^2653^0:4:0
+@q^2672^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
@@ -565,6 +577,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @q^3931^0:15:0
 @q^4306^1:7:1
 @q^4428^0:15:0
+@q^4536^1:0:0
 @q^4537^1:0:0
 @q^4542^1:0:0
 @q^4555^0:15:0
@@ -697,6 +710,7 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @q^211787^1:0:0
 @q^211853^1:0:0
 @q^211854^1:0:0
+@q^247834^1:15:0
 @q^248682^1:0:1
 @q^248683^1:0:1
 @q^248684^1:0:1
@@ -2058,10 +2072,14 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @c^279985^
 @c^279987^
 @c^286152^
+@a^6^149:9,150:3
 @a^30^267:1,287:2
+@a^69^149:1,150:1
 @a^97^326:1
 @a^113^326:1
 @a^114^207:1,208:1
+@a^257^149:1
+@a^299^149:7,169:1
 @a^454^69:1,70:1,89:1,110:1
 @a^500^70:1
 @a^504^69:1
@@ -2233,10 +2251,14 @@ GoldScout-export 9^z62t6r7n6jpm^58
 @a^262119^68:1
 @a^268624^210:1
 @a^270298^228:1
+@t^6^12:689
 @t^30^2:104
+@t^69^2:34
 @t^97^1:57
 @t^113^1:181
 @t^114^1:73
+@t^257^1:13
+@t^299^7:146
 @t^454^3:265
 @t^500^1:120
 @t^504^1:59
