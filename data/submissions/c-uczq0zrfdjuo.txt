@@ -1,4 +1,4 @@
-GoldScout-export 9^uczq0zrfdjuo^77
+GoldScout-export 9^uczq0zrfdjuo^78
 114^1^0^14^15^1436^0.3773^0.5367^1^Harvest Watcher^814:1:1,255007:1:1^
 232^1^0^23^23^1424^0.3394^0.3459^1^Farmer Ray^929:1:1^
 598^6^0^0^0^0^0.0000^0.0000^0^^414:1:1,2589:1:3,2592:3:6,7997:1:1^
@@ -208,6 +208,7 @@ GoldScout-export 9^uczq0zrfdjuo^77
 3886^1^0^0^0^0^0.0000^0.0000^0^^1292:1:1^
 3887^1^0^0^0^0^0.0000^0.0000^0^^2072:1:1,6321:1:1^
 3914^1^0^0^0^0^0.0000^0.0000^0^^11981:1:1,273457:1:1^
+3928^1^0^20^22^1440^0.7239^0.7052^1^Rotting Slime^15018:1:1^
 3939^3^0^7^8^1413^0.5472^0.2588^3^Razormane Wolf^^
 3947^1^0^0^0^0^0.0000^0.0000^0^^2592:1:2^
 4127^1^0^15^16^1413^0.5526^0.0925^1^Hecklefang Hyena^15495:1:1^
@@ -595,6 +596,8 @@ GoldScout-export 9^uczq0zrfdjuo^77
 12261^1^0^57^57^1423^0.6101^0.1112^1^Infected Mossflayer^13446:1:1,14047:1:2^
 12322^1^0^60^60^1423^0.4562^0.1303^1^Quel'Lithien Protector^^
 12433^1^0^15^15^1421^0.3455^0.1013^1^Krethis Shadowspinner^1297:1:1,3167:1:1^
+12676^1^0^31^31^1440^0.7622^0.6842^1^Sharptalon^11416:1:1,12037:1:1,16305:1:1^
+12856^9^0^23^24^1440^0.7445^0.7063^9^Ashenvale Outrunner^2589:1:1,2592:4:5,4538:1:1,16656:1:1^
 14621^1^0^50^50^1427^0.4085^0.3588^1^Overseer Maltorius^18946:1:1^
 14711^1^0^57^57^1423^0.0408^0.3331^1^Plague Eater^^
 14748^1^0^49^49^1425^0.8443^0.4126^1^Vilebranch Kidnapper^19034:1:1^
@@ -1182,6 +1185,7 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @i^11409^Bear Flank
 @i^11410^Savage Bear Claw
 @i^11411^Large Bear Bone
+@i^11416^Delicate Ribcage
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
 @i^11419^Mysterious Unhatched Egg
@@ -1324,6 +1328,7 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @i^14945^Warbringer's Legguards of the Beast
 @i^15011^Lupine Cord of the Wolf
 @i^15014^Lupine Buckler of the Whale
+@i^15018^Lupine Vest of Power
 @i^15113^Rigid Buckler of Spirit
 @i^15114^Rigid Cape of Stamina
 @i^15170^Potent Armor of the Hierophant
@@ -1356,6 +1361,8 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @i^15926^Spellbinder Orb
 @i^15933^Simple Branch of Arcane Protection
 @i^16043^Schematic: Thorium Rifle
+@i^16305^Sharptalon's Claw
+@i^16656^Shredder Operating Manual - Page 12
 @i^16674^Beaststalker's Tunic
 @i^16676^Beaststalker's Gloves
 @i^16685^Magister's Belt
@@ -2018,6 +2025,7 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @q^11409^0:15:0
 @q^11410^0:15:0
 @q^11411^0:2:0
+@q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
 @q^11419^0:15:0
@@ -2160,6 +2168,7 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @q^14945^2:4:0
 @q^15011^2:4:0
 @q^15014^2:4:0
+@q^15018^2:4:0
 @q^15113^2:4:0
 @q^15114^2:4:0
 @q^15170^2:4:0
@@ -2192,6 +2201,8 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @q^15926^2:4:0
 @q^15933^2:4:0
 @q^16043^2:9:0
+@q^16305^2:12:0
+@q^16656^1:12:0
 @q^16674^3:4:0
 @q^16676^3:4:0
 @q^16685^3:4:0
@@ -2412,6 +2423,7 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
 @m^1436^Westfall
+@m^1440^Ashenvale
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
@@ -3718,6 +3730,7 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @a^3655^230:1
 @a^3680^210:1
 @a^3844^328:1
+@a^3928^294:1
 @a^3939^91:1,110:2
 @a^4127^31:1
 @a^4129^209:1
@@ -3925,6 +3938,8 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @a^12261^52:1
 @a^12322^49:1
 @a^12433^46:1
+@a^12676^275:1
+@a^12856^274:1,275:1,294:3,295:4
 @a^14621^148:1
 @a^14711^120:1
 @a^14748^176:1
@@ -4106,6 +4121,8 @@ GoldScout-export 9^uczq0zrfdjuo^77
 @t^8996^3:21
 @t^9523^1:62
 @t^9524^3:643
+@t^12676^1:33
+@t^12856^9:410
 @t^268624^9:423
 @t^276020^1:489
 @f^1413^0^18^100^6303:6:6,6353:1:1,6358:3:3,6361:12:12^152:18
