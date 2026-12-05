@@ -1,6 +1,8 @@
-GoldScout-export 9^odz24nqriba4^18
+GoldScout-export 9^odz24nqriba4^19
 6^1^0^1^1^1429^0.4711^0.3741^1^Kobold Vermin^755:1:1,2589:1:1,247834:1:1^
+46^1^0^10^10^1429^0.8030^0.5602^1^Murloc Forager^779:1:1^
 69^2^0^2^2^1429^0.4710^0.3966^2^Timber Wolf^750:1:1,2210:2:2,4865:1:1,7073:1:1^
+118^2^0^9^10^1429^0.8059^0.6011^2^Prowler^777:1:1,2672:2:2^
 205^24^0^28^29^1431^0.6423^0.5783^24^Nightbane Dark Runner^1205:1:1,5635:1:1,6387:1:1,262888:1:1^
 206^19^0^29^30^1431^0.5773^0.7728^19^Nightbane Vile Fang^929:1:1,3385:1:1,3770:1:1,5635:1:1,5637:1:1,248688:1:1^
 210^3^0^26^27^1431^0.2248^0.2974^3^Bone Chewer^884:1:1,1830:1:1,4306:2:3,6530:1:1^
@@ -21,8 +23,10 @@ GoldScout-export 9^odz24nqriba4^18
 685^9^0^33^34^1434^0.2673^0.1613^9^Stranglethorn Raptor^1696:1:1,3685:4:4,4461:4:4,5637:2:2,12184:2:2^
 688^2^0^31^32^1434^0.3602^0.0763^2^Stone Maw Basilisk^1702:1:1,3918:2:2,11386:1:1^
 689^20^0^34^35^1434^0.2576^0.1786^20^Crystal Spine Basilisk^1701:4:4,1702:8:8,3918:8:8,4093:2:2,5637:1:1,8146:1:1,11386:2:2,248691:1:1^
+732^6^0^9^10^1429^0.8002^0.5642^6^Murloc Lurker^6303:1:3^
 736^5^0^32^33^1434^0.2986^0.1483^5^Panther^1686:4:4,1687:1:1^
 785^1^0^29^29^1431^0.1728^0.3336^1^Skeletal Warder^1786:1:1^
+822^2^0^9^9^1429^0.8018^0.6024^2^Young Forest Bear^3169:1:1,7073:1:1,7074:1:1^
 898^4^0^26^27^1431^0.6203^0.6183^4^Nightbane Worgen^9796:1:1^
 909^6^0^25^26^1431^0.2348^0.7176^6^Defias Night Blade^1478:1:1,248686:1:1,262888:1:1^
 910^5^0^26^27^1431^0.2256^0.7233^5^Defias Enchanter^422:1:1,929:1:1,2592:1:2,4306:3:4,255724:1:1^
@@ -88,6 +92,8 @@ GoldScout-export 9^odz24nqriba4^18
 @i^750^Tough Wolf Meat
 @i^755^Melted Candle
 @i^770^Pointy Crocolisk Tooth
+@i^777^Prowler Teeth
+@i^779^Shiny Seashell
 @i^884^Ghoul Rib
 @i^887^Pound of Flesh
 @i^929^Healing Potion
@@ -129,10 +135,12 @@ GoldScout-export 9^odz24nqriba4^18
 @i^2651^Flimsy Chain Bracers
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
+@i^2672^Stringy Wolf Meat
 @i^2702^Lightforge Ingot
 @i^2735^Green Hills of Stranglethorn - Page 11
 @i^2748^Green Hills of Stranglethorn - Page 24
 @i^2750^Green Hills of Stranglethorn - Page 26
+@i^3169^Chipped Bear Tooth
 @i^3210^Brutal War Axe of Shadow Protection
 @i^3365^Frayed Bracers
 @i^3385^Lesser Mana Potion
@@ -186,6 +194,7 @@ GoldScout-export 9^odz24nqriba4^18
 @i^5809^Highperch Venom Sac
 @i^5848^Hollow Vulture Bone
 @i^5851^Cozzle's Key
+@i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
 @i^6387^Glimmering Mail Bracers
 @i^6416^Aurora Boots
@@ -235,6 +244,8 @@ GoldScout-export 9^odz24nqriba4^18
 @q^750^1:12:0
 @q^755^0:15:0
 @q^770^0:15:0
+@q^777^0:15:0
+@q^779^0:15:0
 @q^884^1:12:0
 @q^887^0:15:0
 @q^929^1:0:0
@@ -276,10 +287,12 @@ GoldScout-export 9^odz24nqriba4^18
 @q^2651^0:4:0
 @q^2654^0:4:0
 @q^2656^0:4:0
+@q^2672^1:7:1
 @q^2702^1:12:0
 @q^2735^1:12:0
 @q^2748^1:12:0
 @q^2750^1:12:0
+@q^3169^0:15:0
 @q^3210^2:2:0
 @q^3365^0:4:0
 @q^3385^1:0:0
@@ -333,6 +346,7 @@ GoldScout-export 9^odz24nqriba4^18
 @q^5809^1:12:0
 @q^5848^1:12:0
 @q^5851^1:13:0
+@q^6303^1:7:1
 @q^6308^1:7:1
 @q^6387^2:4:0
 @q^6416^2:4:0
@@ -1102,7 +1116,9 @@ GoldScout-export 9^odz24nqriba4^18
 @c^279987^
 @c^286152^
 @a^6^149:1
+@a^46^236:1
 @a^69^149:2
+@a^118^235:1,256:1
 @a^205^172:4,192:4,193:5,272:3,292:5,312:2,313:1
 @a^206^291:1,311:18
 @a^210^103:1,104:1,125:1
@@ -1123,8 +1139,10 @@ GoldScout-export 9^odz24nqriba4^18
 @a^685^45:1,65:8
 @a^688^27:2
 @a^689^64:6,65:14
+@a^732^235:2,236:4
 @a^736^46:2,65:2,66:1
 @a^785^123:1
+@a^822^236:1,255:1
 @a^898^172:1,272:3
 @a^909^284:6
 @a^910^284:5
@@ -1183,11 +1201,15 @@ GoldScout-export 9^odz24nqriba4^18
 @a^264850^277:1
 @a^272284^264:1,309:1
 @a^272291^123:1
+@t^46^1:1
+@t^118^2:202
 @t^682^3:209
 @t^685^7:453
 @t^688^2:70
 @t^689^19:1020
+@t^732^6:124
 @t^736^4:261
+@t^822^1:129
 @t^937^15:851
 @t^940^3:155
 @t^1085^8:503
