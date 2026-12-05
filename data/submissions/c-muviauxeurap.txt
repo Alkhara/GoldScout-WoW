@@ -1,6 +1,19 @@
-GoldScout-export 9^muviauxeurap^2
+GoldScout-export 9^muviauxeurap^4
+3117^8^0^9^10^1411^0.5273^0.2361^8^Dustwind Savage^117:2:2,2589:2:2,2642:1:1,4775:4:4^
+3118^8^0^10^11^1411^0.5145^0.2130^8^Dustwind Storm Witch^118:1:1,2589:4:6,3013:1:1,4775:1:1,4776:1:1,17056:1:1^
+276194^1^0^12^12^1411^0.5134^0.2355^1^Dustwind Eggtender^805:1:1,1503:1:1,2589:1:2^
+@i^117^Tough Jerky
+@i^118^Minor Healing Potion
+@i^805^Small Red Pouch
+@i^1503^Warped Leather Boots
+@i^2589^Linen Cloth
+@i^2642^Loose Chain Boots
+@i^3013^Scroll of Protection
 @i^4338^Mageweave Cloth
+@i^4775^Cracked Bill
+@i^4776^Ruffled Feather
 @i^10285^Shadow Silk
+@i^13446^Major Healing Potion
 @i^13464^Golden Sansam
 @i^13758^Raw Redgill
 @i^13759^Raw Nightfin Snapper
@@ -8,8 +21,19 @@ GoldScout-export 9^muviauxeurap^2
 @i^13890^Raw Plated Armorfish
 @i^14047^Runecloth
 @i^16202^Lesser Eternal Essence
+@i^17056^Light Feather
+@q^117^1:0:0
+@q^118^1:0:0
+@q^805^1:1:0
+@q^1503^0:4:0
+@q^2589^1:7:1
+@q^2642^0:4:0
+@q^3013^1:0:0
 @q^4338^1:7:1
+@q^4775^0:15:0
+@q^4776^0:15:0
 @q^10285^1:7:1
+@q^13446^1:0:0
 @q^13464^1:7:1
 @q^13758^1:7:1
 @q^13759^1:7:1
@@ -17,6 +41,8 @@ GoldScout-export 9^muviauxeurap^2
 @q^13890^1:12:1
 @q^14047^1:7:1
 @q^16202^2:7:1
+@q^17056^1:15:1
+@m^1411^Durotar
 @m^2482^Mount Hyjal
 @c^2568^
 @c^2569^
@@ -570,5 +596,11 @@ GoldScout-export 9^muviauxeurap^2
 @c^279976^
 @c^279985^
 @c^279987^
-@f^2482^0^101^300^4338:2:2,10285:1:1,13464:1:1,13758:8:8,13759:39:42,13889:55:63,13890:33:34,14047:1:1,16202:1:1^155:101
+@a^3117^90:6,110:2
+@a^3118^70:2,90:6
+@a^276194^90:1
+@t^3117^7:338
+@t^3118^8:74
+@t^276194^1:32
+@f^2482^0^148^300^4338:2:2,10285:1:1,13446:1:1,13464:1:1,13758:8:8,13759:57:63,13889:70:79,13890:55:59,14047:1:1,16202:1:1^155:148
 @l^0^enUS

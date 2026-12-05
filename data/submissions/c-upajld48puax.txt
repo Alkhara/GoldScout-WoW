@@ -1,4 +1,4 @@
-GoldScout-export 9^upajld48puax^25
+GoldScout-export 9^upajld48puax^26
 597^5^0^36^37^1434^0.2366^0.1039^5^Bloodscalp Berserker^1710:1:1,4306:2:5^
 660^5^0^37^37^1434^0.2365^0.0935^5^Bloodscalp Witch Doctor^3771:1:1,4306:2:6,10300:1:1^
 667^28^0^39^40^1434^0.4450^0.3366^28^Skullsplitter Warrior^1520:8:8,1524:5:5,1708:1:1,2289:1:1,2730:1:1,2734:1:1,2738:1:1,2740:1:1,3771:2:2,3784:1:1,3916:9:9,4306:12:29,8151:2:2,8153:1:2^
@@ -25,7 +25,9 @@ GoldScout-export 9^upajld48puax^25
 1151^1^0^36^36^1434^0.2978^0.2662^1^Saltwater Crocolisk^770:1:1,7111:1:1,12037:1:1^
 1152^20^0^35^36^1434^0.4022^0.2320^20^Snapjaw Crocolisk^770:14:14,3667:5:5,4104:5:5,12037:11:11^
 2635^1^0^38^38^1434^0.2898^0.2191^1^Elder Saltwater Crocolisk^770:1:1,4105:1:1^
-2716^1^0^40^40^1418^0.1245^0.7647^1^Dustbelcher Wyrmhunter^4306:1:2^
+2716^9^0^40^41^1418^0.1239^0.7635^9^Dustbelcher Wyrmhunter^1708:1:1,4306:5:9^
+2717^16^0^41^42^1418^0.1282^0.7620^16^Dustbelcher Mauler^3928:1:1,4007:1:1,4022:1:1,4306:1:2,4338:4:6,4599:1:1,7112:1:1^
+2718^7^0^42^43^1418^0.1300^0.7623^7^Dustbelcher Shaman^4306:1:2,4338:1:2,4599:1:1,213545:1:1^
 2734^1^0^40^40^1418^0.2266^0.6760^1^Ridge Stalker Patriarch^4580:1:1,9288:1:1^
 2831^3^0^39^41^1418^0.1576^0.5910^3^Giant Buzzard^3404:1:1,5116:1:1,7847:1:1,12037:3:3^
 3560^2^0^37^42^1434^0.3434^0.2725^2^Healing Ward^^
@@ -217,8 +219,10 @@ GoldScout-export 9^upajld48puax^25
 @i^3961^Thick Leather Belt
 @i^3966^Thick Leather Pants
 @i^3989^Blocking Targe
+@i^4007^Overlinked Chain Armor
 @i^4018^Whetted Claymore
 @i^4020^Splintering Battle Axe
+@i^4022^Crushing Maul
 @i^4024^Heavy War Staff
 @i^4047^Mistscape Boots
 @i^4070^Jouster's Crest
@@ -258,6 +262,7 @@ GoldScout-export 9^upajld48puax^25
 @i^6444^Forked Tongue
 @i^6826^Brilliant Scale
 @i^7111^Nightsky Armor
+@i^7112^Aurora Armor
 @i^7436^Twilight Cape of the Whale
 @i^7441^Sentinel Cap of Fire Protection
 @i^7444^Sentinel Boots of the Boar
@@ -411,8 +416,10 @@ GoldScout-export 9^upajld48puax^25
 @q^3961^0:4:0
 @q^3966^0:4:0
 @q^3989^0:4:0
+@q^4007^0:4:0
 @q^4018^0:2:0
 @q^4020^0:2:0
+@q^4022^0:2:0
 @q^4024^0:2:0
 @q^4047^2:4:0
 @q^4070^2:4:0
@@ -452,6 +459,7 @@ GoldScout-export 9^upajld48puax^25
 @q^6444^0:15:0
 @q^6826^0:15:0
 @q^7111^2:4:0
+@q^7112^2:4:0
 @q^7436^2:4:0
 @q^7441^2:4:0
 @q^7444^2:4:0
@@ -1249,7 +1257,9 @@ GoldScout-export 9^upajld48puax^25
 @a^1151^105:1
 @a^1152^67:2,68:4,87:1,88:6,107:4,127:3
 @a^2635^85:1
-@a^2716^302:1
+@a^2716^282:1,302:8
+@a^2717^282:1,302:15
+@a^2718^282:1,302:6
 @a^2734^264:1
 @a^2831^223:2,243:1
 @a^3560^44:1,169:1
@@ -1346,7 +1356,9 @@ GoldScout-export 9^upajld48puax^25
 @t^1062^1:22
 @t^1152^19:994
 @t^2635^1:171
-@t^2716^1:506
+@t^2716^8:1576
+@t^2717^16:1105
+@t^2718^7:250
 @t^2734^1:82
 @t^2831^2:65
 @t^3560^2:397
