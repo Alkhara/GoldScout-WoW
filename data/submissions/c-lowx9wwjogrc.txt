@@ -1,7 +1,8 @@
-GoldScout-export 9^lowx9wwjogrc^2
+GoldScout-export 9^lowx9wwjogrc^3
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13398:1:1,14514:1:1,16667:1:1^
 5300^70^0^43^44^1444^0.5629^0.6224^70^Frayfeather Hippogryph^4589:34:34,4590:13:13,5117:14:14,5829:20:20,11417:9:9,11418:20:20^
 5304^1^0^44^45^1444^0.5633^0.6409^1^Frayfeather Stagwing^11417:1:1,248690:1:1^
+6560^16^0^60^61^1449^0.5579^0.4294^16^Stone Guardian^3950:1:1,4552:5:5,7076:2:2,7912:7:12,8150:2:2,11018:1:1,12809:4:4^
 8601^2^0^54^56^1423^0.6756^0.5227^2^Noxious Plaguebat^11395:2:2,12223:1:1^
 8606^2^0^55^56^1423^0.6678^0.4780^2^Living Decay^13822:1:1,20763:1:1^
 10381^4^0^0^0^0^0.0000^0.0000^0^^6530:2:2,13174:2:2,14047:1:3^
@@ -69,8 +70,10 @@ GoldScout-export 9^lowx9wwjogrc^2
 11622^1^0^0^0^0^0.0000^0.0000^0^^14538:1:1^
 16118^1^0^0^0^0^0.0000^0.0000^0^^22332:1:1^
 @i^3947^Twill Cloak
+@i^3950^Twill Shoulderpads
 @i^3973^Smooth Leather Gloves
 @i^3993^Laminated Scale Boots
+@i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4589^Long Elegant Feather
 @i^4590^Curved Yellow Bill
@@ -79,8 +82,11 @@ GoldScout-export 9^lowx9wwjogrc^2
 @i^5829^Razor-sharp Beak
 @i^6530^Nightcrawlers
 @i^6660^Julie's Dagger
+@i^7076^Essence of Earth
+@i^7912^Solid Stone
 @i^7972^Ichor of Undeath
 @i^8080^Light Plate Chestpiece
+@i^8150^Deeprock Salt
 @i^8252^Imperial Red Robe
 @i^8300^Traveler's Leggings
 @i^8304^Hero's Cape
@@ -92,6 +98,7 @@ GoldScout-export 9^lowx9wwjogrc^2
 @i^10306^Scroll of Spirit IV
 @i^10362^Ornate Shield of the Prophet
 @i^10363^Engraved Wall of the Channeler
+@i^11018^Un'Goro Soil
 @i^11395^Bat Ear
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
@@ -101,6 +108,7 @@ GoldScout-export 9^lowx9wwjogrc^2
 @i^12735^Frayed Abomination Stitching
 @i^12753^Skin of Shadow
 @i^12808^Essence of Undeath
+@i^12809^Guardian Stone
 @i^12811^Righteous Orb
 @i^12843^Corruptor's Scourgestone
 @i^13172^Grimm's Premium Tobacco
@@ -151,8 +159,10 @@ GoldScout-export 9^lowx9wwjogrc^2
 @i^276398^Scarlet Malice
 @i^276404^Masterwork Crimson Hammer
 @q^3947^0:4:0
+@q^3950^0:4:0
 @q^3973^0:4:0
 @q^3993^0:4:0
+@q^4552^0:15:0
 @q^4554^0:15:0
 @q^4589^1:7:1
 @q^4590^0:15:0
@@ -161,8 +171,11 @@ GoldScout-export 9^lowx9wwjogrc^2
 @q^5829^0:15:0
 @q^6530^1:0:0
 @q^6660^3:2:0
+@q^7076^2:7:1
+@q^7912^1:7:1
 @q^7972^1:7:1
 @q^8080^0:4:0
+@q^8150^1:7:1
 @q^8252^2:4:0
 @q^8300^2:4:0
 @q^8304^2:4:0
@@ -174,6 +187,7 @@ GoldScout-export 9^lowx9wwjogrc^2
 @q^10306^1:0:0
 @q^10362^2:4:0
 @q^10363^2:4:0
+@q^11018^1:12:0
 @q^11395^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
@@ -183,6 +197,7 @@ GoldScout-export 9^lowx9wwjogrc^2
 @q^12735^2:12:0
 @q^12753^2:12:0
 @q^12808^2:7:1
+@q^12809^2:7:1
 @q^12811^2:7:1
 @q^12843^2:12:0
 @q^13172^1:12:0
@@ -234,6 +249,7 @@ GoldScout-export 9^lowx9wwjogrc^2
 @q^276404^3:2:0
 @m^1423^Eastern Plaguelands
 @m^1444^Feralas
+@m^1449^Un'Goro Crater
 @c^2840^
 @c^2841^
 @c^2842^
@@ -254,10 +270,12 @@ GoldScout-export 9^lowx9wwjogrc^2
 @c^279960^
 @a^5300^250:4,251:65,270:1
 @a^5304^251:1
+@a^6560^87:3,108:2,148:1,151:1,168:1,169:1,171:1,174:1,215:1,254:1,274:2,314:1
 @a^8601^193:1,233:1
 @a^8606^193:2
 @t^5300^68:5261
 @t^5304^1:9
+@t^6560^14:2356
 @t^8601^1:9
 @t^8606^1:24
 @l^0^enUS
