@@ -1,4 +1,4 @@
-GoldScout-export 9^96fb4gi0zszk^74
+GoldScout-export 9^96fb4gi0zszk^75
 92^4^0^39^40^1418^0.3309^0.6508^4^Rock Elemental^3864:1:1,4553:2:2,4627:3:3,4784:2:2,7067:1:1,7912:2:3,8150:3:3^
 232^1^0^23^23^1424^0.3280^0.3575^1^Farmer Ray^1485:1:1,2219:1:1^
 587^4^0^33^34^1434^0.2919^0.2039^4^Bloodscalp Warrior^1519:2:2,1529:1:1,2750:1:1,3915:2:2,4306:1:1^
@@ -402,6 +402,10 @@ GoldScout-export 9^96fb4gi0zszk^74
 7022^1^0^0^0^0^0.0000^0.0000^0^^19937:1:1^
 7023^1^0^0^0^0^0.0000^0.0000^0^^251401:1:1,274430:1:1^
 7030^1^0^0^0^0^0.0000^0.0000^0^^^
+7032^1^0^56^57^1428^0.5108^0.3552^1^Greater Obsidian Elemental^4784:1:1,7912:1:2^
+7039^17^0^53^55^1428^0.5938^0.3674^17^War Reaver^4552:7:7,4554:2:2,7912:3:6,8150:3:3,11266:10:10,15275:1:1^
+7047^1^0^51^52^1428^0.8093^0.6065^1^Black Broodling^4460:1:1^
+7048^2^0^53^54^1428^0.6866^0.6162^2^Scalding Broodling^4460:1:1^
 7076^1^0^0^0^0^0.0000^0.0000^0^^^
 7078^2^0^0^0^0^0.0000^0.0000^0^^19937:1:1,19938:1:1^
 7175^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -456,12 +460,13 @@ GoldScout-export 9^96fb4gi0zszk^74
 8440^1^0^0^0^0^0.0000^0.0000^0^^10663:1:1^
 8580^1^0^0^0^0^0.0000^0.0000^0^^10799:1:1^
 8581^4^4^52^53^1447^0.6677^0.2820^4^Blood Elf Defender^281015:1:1^5432:1:1
-8759^2^0^46^47^1447^0.2065^0.5054^2^Mosshoof Runner^5120:1:1,5471:2:2,238463:2:2^
+8759^2^0^45^47^1447^0.2065^0.5054^2^Mosshoof Runner^5120:1:1,5471:2:2,238463:2:2^
 8761^3^0^52^53^1447^0.5555^0.2130^3^Mosshoof Courser^5119:1:1,5471:2:2,5566:1:1,238463:3:3^
 9377^1^0^33^33^1441^0.8694^0.7820^1^Swirling Vortex^^
 9456^1^0^20^20^1413^0.4460^0.2820^1^Warlord Krom'zar^2287:1:1^
 9523^4^0^15^16^1413^0.4453^0.2818^4^Kolkar Stormseer^^
 9524^2^0^17^17^1413^0.4460^0.2820^2^Kolkar Invader^^
+9695^1^0^54^55^1428^0.6850^0.5923^1^Deathlash Scorpid^12037:1:1,19934:1:1^
 10617^1^0^26^26^1441^0.1892^0.2644^1^Galak Messenger^12564:1:1^
 10756^2^0^29^29^1441^0.3388^0.3295^2^Scalding Elemental^^
 10757^3^0^27^28^1441^0.3514^0.3388^3^Boiling Elemental^9451:2:2^
@@ -1105,6 +1110,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @i^11018^Un'Goro Soil
 @i^11116^A Mangled Journal
 @i^11118^Archaedic Stone of the Monkey
+@i^11266^Fractured Elemental Shard
 @i^11318^Atal'ai Haze
 @i^11384^Broken Basilisk Teeth
 @i^11385^Basilisk Scale
@@ -1174,6 +1180,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @i^15248^Gleaming Claymore of Intellect
 @i^15259^Hefty Battlehammer of Stamina
 @i^15261^Sequoia Branch of the Monkey
+@i^15275^Thaumaturgist Staff of Defense
 @i^15286^Long Redwood Bow
 @i^15330^Wrangler's Boots of the Falcon
 @i^15373^Wolf Rider's Headgear of Power
@@ -1217,6 +1224,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @i^19025^Skylord Plume
 @i^19034^Lard's Lunch
 @i^19064^Shackle Key
+@i^19934^Large Scorpid Claw
 @i^19936^Dried Scorpid Carapace
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
@@ -1846,6 +1854,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @q^11018^1:12:0
 @q^11116^2:15:0
 @q^11118^3:4:0
+@q^11266^1:12:0
 @q^11318^1:12:0
 @q^11384^0:15:0
 @q^11385^0:15:0
@@ -1915,6 +1924,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @q^15248^2:2:0
 @q^15259^2:2:0
 @q^15261^2:2:0
+@q^15275^2:2:0
 @q^15286^2:2:0
 @q^15330^2:4:0
 @q^15373^2:4:0
@@ -1958,6 +1968,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @q^19025^1:12:0
 @q^19034^1:12:0
 @q^19064^1:12:0
+@q^19934^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
@@ -2102,6 +2113,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @m^1420^Tirisfal Glades
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
+@m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1440^Ashenvale
@@ -3241,6 +3253,10 @@ GoldScout-export 9^96fb4gi0zszk^74
 @a^6511^151:2
 @a^6512^88:1,108:1
 @a^6668^349:1
+@a^7032^150:1
+@a^7039^131:3,132:4,150:1,151:4,152:2,171:2,172:1
+@a^7047^256:1
+@a^7048^232:1,254:1
 @a^7360^226:2
 @a^7768^246:2,247:4,266:10,267:6,286:10
 @a^7847^132:1
@@ -3262,6 +3278,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @a^9456^108:1
 @a^9523^108:4
 @a^9524^108:2
+@a^9695^233:1
 @a^10617^103:1
 @a^10756^126:2
 @a^10757^126:1,127:2
@@ -3447,6 +3464,7 @@ GoldScout-export 9^96fb4gi0zszk^74
 @t^6510^1:209
 @t^6511^2:40
 @t^6512^2:518
+@t^7039^4:177
 @t^7768^32:1486
 @t^7847^1:36
 @t^7855^9:435

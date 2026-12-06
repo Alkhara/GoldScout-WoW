@@ -1,4 +1,4 @@
-GoldScout-export 9^os7l3hgmf8ym^59
+GoldScout-export 9^os7l3hgmf8ym^60
 3^7^0^24^25^1431^0.2450^0.3666^7^Fleischfresser^884:2:2,2589:1:3,2592:3:6^
 48^8^0^21^22^1431^0.7842^0.6913^8^Skelettkrieger^1205:1:1,2592:2:3^
 154^1^0^16^16^1436^0.6113^0.4805^1^Großer Fleischreißer^6889:1:1^
@@ -192,6 +192,10 @@ GoldScout-export 9^os7l3hgmf8ym^59
 4462^2^0^23^23^1433^0.6349^0.5693^2^Jäger der Blackrock^1772:1:1,1824:1:1,2589:1:2,2592:1:3^
 4463^9^0^22^23^1433^0.2607^0.1287^9^Beschwörer der Blackrock^1205:1:1,1799:1:1,2592:3:5,3014:1:1^
 4627^3^0^0^0^0^0.0000^0.0000^0^^6438:3:3^
+4692^12^0^32^33^1443^0.5100^0.2953^12^Schreckenssturzflieger^1464:8:8,3404:4:4,5116:3:3,12037:7:7^
+4696^1^0^31^31^1443^0.5973^0.3243^1^Skorpashischnapper^1288:1:1^
+4726^1^0^33^33^1443^0.4662^0.3471^1^Tobende Donnerechse^5128:1:1^
+4728^10^0^31^32^1443^0.6003^0.2188^10^Knirschkieferbasilisk^1701:6:6,1702:2:2,4093:3:3,11386:1:1,15545:1:1^
 4788^4^0^20^21^1414^0.4390^0.3487^4^Satyr der Leidbringer^5952:2:2^
 4789^6^0^21^22^1414^0.4424^0.3490^6^Schurke der Leidbringer^2589:2:8,5952:1:1,248685:1:1^
 4798^1^0^0^0^0^0.0000^0.0000^0^^2589:1:2^
@@ -370,6 +374,8 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @i^1686^Gesträubtes Schnurrbarthaar
 @i^1696^Geschwungene Raptorkralle
 @i^1697^Beißender Raptorzahn
+@i^1701^Geschwungene Basiliskenklaue
+@i^1702^Intaktes Basiliskenrückgrat
 @i^1705^Geringer Mondstein
 @i^1707^Brie aus Stormwind
 @i^1708^Süßer Nektar
@@ -499,6 +505,7 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @i^3397^Haut eines jungen Krokilisken
 @i^3401^Raue Krokiliskenschuppe
 @i^3402^Weicher Fellflicken
+@i^3404^Bussardflügel
 @i^3514^Mor'Ladims Schädel
 @i^3614^Jaulers Tatze
 @i^3619^Snelligs Schnupftabakdose
@@ -539,6 +546,7 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @i^4036^Silberfadenmanschetten
 @i^4064^Geschmückter Rundschild
 @i^4066^Insignien-Rundschild
+@i^4093^Großer Basiliskenschwanz
 @i^4300^Muster: Wächterlederarmschienen
 @i^4306^Seidenstoff
 @i^4352^Muster: Stiefel des Verzauberers
@@ -564,7 +572,9 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @i^4776^Gesträubte Feder
 @i^5002^Leuchtender grüner Talisman
 @i^5113^Mal des Syndikats
+@i^5116^Lange Schwanzfeder
 @i^5124^Kleiner Raptorzahn
+@i^5128^Abgeworfene Echsenhaut
 @i^5207^Undurchsichtiger Zauberstab
 @i^5254^Unverwüstliche Schiftung
 @i^5334^99 Jahre alter Portwein
@@ -671,6 +681,7 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @i^11039^Formel: Umhang - Schwache Beweglichkeit
 @i^11081^Formel: Schild - Geringer Schutz
 @i^11385^Basiliskenschuppe
+@i^11386^Matschiges Basiliskenauge
 @i^11406^Faulendes Bärengerippe
 @i^11407^Zerrissener Bärenpelz
 @i^12037^Eigenartiges Fleisch
@@ -691,7 +702,7 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @i^15322^Glattlauf-Schusswaffe
 @i^15487^Gebrauchte Tunika des heiligen Zorns
 @i^15517^Stachelkettengelenkbänder des Feuerschutzes
-@i^15545^Dickschuppenarmreifen der Stärke
+@i^15545^Dickschuppenarmreifen des Falken
 @i^17056^Leichte Feder
 @i^17057^Glänzende Fischschuppen
 @i^17058^Fischöl
@@ -816,6 +827,8 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @q^1686^0:15:0
 @q^1696^0:15:0
 @q^1697^0:15:0
+@q^1701^0:15:0
+@q^1702^0:15:0
 @q^1705^2:7:1
 @q^1707^1:0:0
 @q^1708^1:0:0
@@ -945,6 +958,7 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @q^3397^1:12:0
 @q^3401^0:15:0
 @q^3402^0:15:0
+@q^3404^1:7:1
 @q^3514^1:12:0
 @q^3614^1:12:0
 @q^3619^1:12:0
@@ -985,6 +999,7 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @q^4036^2:4:0
 @q^4064^2:4:0
 @q^4066^2:4:0
+@q^4093^0:15:0
 @q^4300^2:9:0
 @q^4306^1:7:1
 @q^4352^2:9:0
@@ -1010,7 +1025,9 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @q^4776^0:15:0
 @q^5002^2:4:0
 @q^5113^0:15:0
+@q^5116^1:7:1
 @q^5124^0:15:0
+@q^5128^0:15:0
 @q^5207^2:2:0
 @q^5254^3:4:0
 @q^5334^1:12:0
@@ -1117,6 +1134,7 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @q^11039^2:9:0
 @q^11081^2:9:0
 @q^11385^0:15:0
+@q^11386^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^12037^1:7:1
@@ -1232,6 +1250,7 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @m^1437^Sumpfland
 @m^1440^Ashenvale
 @m^1442^Steinkrallengebirge
+@m^1443^Desolace
 @m^1453^Stormwind
 @m^1455^Ironforge
 @c^118^
@@ -2627,6 +2646,10 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @a^4128^289:1
 @a^4462^232:2
 @a^4463^24:1,26:1,44:3,45:1,46:2,64:1
+@a^4692^71:2,73:1,129:4,130:3,149:2
+@a^4696^131:1
+@a^4726^129:1
+@a^4728^71:3,91:1,92:5,131:1
 @a^4788^128:4
 @a^4789^128:6
 @a^4802^128:6,148:1
@@ -2700,6 +2723,10 @@ GoldScout-export 9^os7l3hgmf8ym^59
 @t^2587^1:26
 @t^2589^6:369
 @t^2946^10:158
+@t^4692^11:419
+@t^4696^1:3
+@t^4726^1:31
+@t^4728^10:689
 @t^6238^1:3
 @t^6240^8:701
 @f^1429^0^76^1^6289:30:30,6291:46:46^246:76
