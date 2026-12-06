@@ -1,4 +1,4 @@
-GoldScout-export 9^idlz7b1be95l^60
+GoldScout-export 9^idlz7b1be95l^61
 232^1^0^23^23^1424^0.3381^0.3484^1^Farmer Ray^^
 587^1^0^33^34^1434^0.3088^0.1920^1^Bloodscalp Warrior^^
 588^5^0^34^35^1434^0.2511^0.1201^5^Bloodscalp Scout^2734:1:1,3915:3:3,4306:2:2,248690:1:1^
@@ -553,6 +553,10 @@ GoldScout-export 9^idlz7b1be95l^60
 254560^15^0^39^40^2548^0.4920^0.4777^15^Twilight Shadowmancer^4306:5:14,6438:1:1,11997:1:1,265745:3:3,267073:4:8^
 255066^2^0^0^0^1416^0.0000^0.0000^0^^^
 255069^1^0^0^0^1416^0.0000^0.0000^0^^^
+255769^7^0^37^38^2548^0.3111^0.5951^7^Redridge Brute^3810:1:1,4306:3:7,4338:1:1,248693:1:1,265358:3:3^
+255770^11^0^36^37^2548^0.3067^0.5881^11^Redridge Mystic^4306:3:5,20763:1:1,265358:8:8^
+255772^9^0^36^37^2548^0.3084^0.5941^9^Redridge Trapper^4306:3:5,4338:1:1,20763:2:2,265358:6:6^
+255774^14^0^35^36^2548^0.3030^0.5852^14^Redridge Scout^2592:1:1,3786:1:1,4306:5:9,8747:1:1,20763:1:1,248690:1:1,265358:6:6^
 255898^4^0^38^39^2548^0.7234^0.6200^4^Murloc Oracle^4419:1:1,4421:1:1,268344:3:5^
 255899^7^0^37^38^2548^0.7370^0.6078^7^Murloc Tideskimmer^268344:3:3^
 255901^11^0^36^37^2548^0.7525^0.6124^11^Sand Crawler^3010:1:1,5524:7:7,5569:4:4,12206:3:3,17057:5:5,268345:6:6^
@@ -861,6 +865,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @i^3804^Hardened Leather Gloves
 @i^3807^Hardened Leather Tunic
 @i^3808^Double Mail Belt
+@i^3810^Double Mail Bracers
 @i^3814^Double Mail Shoulderpads
 @i^3817^Reinforced Buckler
 @i^3827^Mana Potion
@@ -1075,6 +1080,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @i^8150^Deeprock Salt
 @i^8492^Parrot Cage (Green Wing Macaw)
 @i^8746^Interlaced Cowl
+@i^8747^Hardened Leather Helm
 @i^9299^Thermaplugg's Safe Combination
 @i^9308^Grime-Encrusted Object
 @i^9326^Grime-Encrusted Ring
@@ -1191,6 +1197,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @i^17058^Fish Oil
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
+@i^20763^Broken Weapon
 @i^211780^Scroll: KWYJIBO
 @i^211784^Scroll: WUBBA WUBBA
 @i^211786^Scroll: CHAP BALK WELLES
@@ -1212,6 +1219,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
+@i^248693^Waylaid Crate: Expert Textiles
 @i^248706^Waylaid Crate: Journeyman Ingots
 @i^248707^Waylaid Crate: Journeyman Parts
 @i^248710^Waylaid Crate: Expert Parts
@@ -1231,6 +1239,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
 @i^263972^Woodworker's Axe
+@i^265358^Stolen Ore
 @i^265745^Twilight Missive
 @i^266888^Prized Lion Hide
 @i^267073^Twilight Finger Bone
@@ -1533,6 +1542,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @q^3804^0:4:0
 @q^3807^0:4:0
 @q^3808^0:4:0
+@q^3810^0:4:0
 @q^3814^0:4:0
 @q^3817^0:4:0
 @q^3827^1:0:0
@@ -1747,6 +1757,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @q^8150^1:7:1
 @q^8492^1:15:0
 @q^8746^0:4:0
+@q^8747^0:4:0
 @q^9299^1:13:0
 @q^9308^1:12:0
 @q^9326^1:12:0
@@ -1863,6 +1874,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @q^17058^1:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
+@q^20763^0:15:0
 @q^211780^1:0:0
 @q^211784^1:0:0
 @q^211786^1:0:0
@@ -1884,6 +1896,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248692^1:0:1
+@q^248693^1:0:1
 @q^248706^2:0:1
 @q^248707^2:0:1
 @q^248710^2:0:1
@@ -1903,6 +1916,7 @@ GoldScout-export 9^idlz7b1be95l^60
 @q^262888^3:0:0
 @q^262889^3:0:0
 @q^263972^1:12:0
+@q^265358^1:12:0
 @q^265745^1:12:0
 @q^266888^1:12:0
 @q^267073^1:12:0
@@ -3419,6 +3433,10 @@ GoldScout-export 9^idlz7b1be95l^60
 @a^252802^309:2
 @a^252820^310:1
 @a^254560^169:1,189:10,190:2,209:2
+@a^255769^225:1,226:3,246:3
+@a^255770^225:2,226:6,245:1,246:2
+@a^255772^225:3,226:4,246:2
+@a^255774^225:7,226:6,246:1
 @a^255898^254:4
 @a^255899^234:3,254:4
 @a^255901^234:2,254:4,255:5
@@ -3645,6 +3663,10 @@ GoldScout-export 9^idlz7b1be95l^60
 @t^12347^1:107
 @t^14278^1:16
 @t^254560^15:801
+@t^255769^7:369
+@t^255770^11:470
+@t^255772^9:285
+@t^255774^13:1085
 @t^255898^4:80
 @t^255899^7:148
 @t^255901^10:409
