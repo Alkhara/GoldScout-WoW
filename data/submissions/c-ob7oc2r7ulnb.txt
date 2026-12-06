@@ -1,4 +1,4 @@
-GoldScout-export 9^ob7oc2r7ulnb^3
+GoldScout-export 9^ob7oc2r7ulnb^4
 1502^3^0^1^2^1420^0.3249^0.6451^3^Wretched Zombie^^
 1504^10^0^2^3^1420^0.2790^0.5933^10^Young Night Web Spider^1372:1:1,1476:3:3,2649:1:1,7100:3:3,7101:5:5^
 1505^9^0^3^4^1420^0.2484^0.5990^9^Night Web Spider^1369:1:1,1372:1:1,1476:2:2,2211:1:1,2651:1:1,2654:1:1,7100:7:7,7101:1:1^
@@ -13,11 +13,17 @@ GoldScout-export 9^ob7oc2r7ulnb^3
 251727^5^0^7^8^2521^0.6064^0.7612^5^Skyhopper^^
 251966^1^0^8^8^2521^0.5008^0.5669^1^Commander Cyclas^2589:1:1,252031:1:2,252661:1:1^
 252068^8^0^7^8^2521^0.4875^0.5713^8^Al'Aketh Stormcaller^3013:1:1,252028:1:1,252030:2:4,252031:2:2,252032:1:1,252760:4:4,267474:1:1^
+264079^2^0^27^28^1412^0.3222^0.0992^2^Gloomrise Hatchling^3167:2:2^
+264081^5^0^28^28^1412^0.3224^0.0925^5^Gloomrise Spinner^878:2:2,1081:2:2,1475:1:1,15525:1:1,211855:1:1^
+264083^2^0^28^29^1412^0.3439^0.1039^2^Gloomrise Soldier^1081:2:2,1475:1:1,3167:1:1,3174:1:1,5465:1:1^
 271961^6^0^2^3^1420^0.2477^0.5975^6^Webbed Forsaken^^
 @i^159^Refreshing Spring Water
+@i^878^Fist-sized Spinneret
+@i^1081^Crisp Spider Meat
 @i^1369^Ragged Leather Belt
 @i^1372^Ragged Cloak
 @i^1378^Frayed Pants
+@i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1747^Linked Chain Boots
 @i^2211^Bent Large Shield
@@ -28,16 +34,21 @@ GoldScout-export 9^ob7oc2r7ulnb^3
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
 @i^3013^Scroll of Protection
+@i^3167^Thick Spider Hair
+@i^3174^Spider Ichor
 @i^3264^Duskbat Wing
 @i^3265^Scavenger Paw
 @i^3363^Frayed Belt
 @i^3730^Big Bear Meat
 @i^3731^Lion Meat
 @i^4865^Ruined Pelt
+@i^5465^Small Spider Leg
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
+@i^15525^Sentry's Slippers of Arcane Protection
+@i^211855^Scroll: STHENIC LUNATE
 @i^252028^Fresh Gustberry Bread
 @i^252030^Pungent Skycheddar
 @i^252031^Crisp Spring Water
@@ -48,9 +59,12 @@ GoldScout-export 9^ob7oc2r7ulnb^3
 @i^257226^Lesser Essence of the Four Winds
 @i^267474^Galeswept Forestshroom
 @q^159^1:0:0
+@q^878^0:7:0
+@q^1081^1:7:1
 @q^1369^0:4:0
 @q^1372^0:4:0
 @q^1378^0:4:0
+@q^1475^1:7:1
 @q^1476^0:15:0
 @q^1747^0:4:0
 @q^2211^0:4:0
@@ -61,16 +75,21 @@ GoldScout-export 9^ob7oc2r7ulnb^3
 @q^2654^0:4:0
 @q^2656^0:4:0
 @q^3013^1:0:0
+@q^3167^0:15:0
+@q^3174^1:7:1
 @q^3264^1:12:0
 @q^3265^1:12:0
 @q^3363^0:4:0
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^4865^0:15:0
+@q^5465^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
+@q^15525^2:4:0
+@q^211855^1:0:0
 @q^252028^1:0:0
 @q^252030^1:0:0
 @q^252031^1:0:0
@@ -80,6 +99,7 @@ GoldScout-export 9^ob7oc2r7ulnb^3
 @q^257224^0:15:0
 @q^257226^0:15:0
 @q^267474^1:0:0
+@m^1412^Mulgore
 @m^1420^Tirisfal Glades
 @m^1440^Ashenvale
 @m^2521^Zephras Isle
@@ -229,6 +249,9 @@ GoldScout-export 9^ob7oc2r7ulnb^3
 @a^251727^311:2,312:3
 @a^251966^230:1
 @a^252068^229:8
+@a^264079^26:1,46:1
+@a^264081^26:2,46:3
+@a^264083^46:2
 @a^271961^224:3,225:1,244:1,245:1
 @t^1502^3:437
 @t^1504^10:168
