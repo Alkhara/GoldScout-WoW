@@ -1,4 +1,10 @@
-GoldScout-export 9^d6gi4l3qrfd9^2
+GoldScout-export 9^d6gi4l3qrfd9^5
+1501^12^0^1^1^1420^0.3162^0.6339^12^Mindless Zombie^1374:1:1,1378:1:1,2210:1:1,2589:6:6,2651:1:1,4604:1:1^
+1502^14^0^1^2^1420^0.3205^0.6319^14^Wretched Zombie^1370:1:1,1378:1:1,2210:1:1,2589:6:6,2650:1:1,4604:2:2^
+2554^10^0^32^33^1417^0.6388^0.6998^10^Witherbark Axe Thrower^4306:4:7^
+2555^8^0^33^34^1417^0.6936^0.6855^8^Witherbark Witch Doctor^1710:1:1,4306:4:4,216483:1:1^
+2556^7^0^34^35^1417^0.6596^0.7113^7^Witherbark Headhunter^4306:4:8,216483:1:1^
+3560^2^0^33^33^1417^0.6704^0.7341^2^Healing Ward^^
 5988^2^0^50^51^1419^0.4749^0.2231^2^Scorpok Stinger^8393:1:1,19934:1:1^
 6010^1^0^54^55^1419^0.5889^0.4968^1^Felhound^10593:1:1^
 6011^1^0^54^55^1419^0.5883^0.5049^1^Felguard Sentry^8948:1:1,14047:1:2^
@@ -10,8 +16,18 @@ GoldScout-export 9^d6gi4l3qrfd9^2
 9449^3^0^54^55^1423^0.6930^0.6525^3^Scarlet Cleric^8766:1:1,14047:2:6^
 9450^3^0^55^56^1423^0.7553^0.7071^3^Scarlet Curate^3970:1:1,14047:1:2,248697:1:1^
 9451^2^0^56^57^1423^0.7711^0.7130^2^Scarlet Archmage^14047:2:2^
+@i^1370^Ragged Leather Bracers
+@i^1374^Frayed Shoes
+@i^1378^Frayed Pants
+@i^1710^Greater Healing Potion
+@i^2210^Battered Buckler
+@i^2589^Linen Cloth
+@i^2650^Flimsy Chain Boots
+@i^2651^Flimsy Chain Bracers
 @i^3947^Twill Cloak
 @i^3970^Smooth Leather Boots
+@i^4306^Silk Cloth
+@i^4604^Forest Mushroom Cap
 @i^8393^Scorpok Pincer
 @i^8766^Morning Glory Dew
 @i^8932^Alterac Swiss
@@ -30,12 +46,23 @@ GoldScout-export 9^d6gi4l3qrfd9^2
 @i^15747^Pattern: Frostsaber Leggings
 @i^19934^Large Scorpid Claw
 @i^20742^Winterfall Ritual Totem
+@i^216483^Witherbark Mallet
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^252890^Pattern: Blue Suede Hat
+@q^1370^0:4:0
+@q^1374^0:4:0
+@q^1378^0:4:0
+@q^1710^1:0:0
+@q^2210^0:4:0
+@q^2589^1:7:1
+@q^2650^0:4:0
+@q^2651^0:4:0
 @q^3947^0:4:0
 @q^3970^0:4:0
+@q^4306^1:7:1
+@q^4604^1:0:0
 @q^8393^1:12:0
 @q^8766^1:0:0
 @q^8932^1:0:0
@@ -54,11 +81,14 @@ GoldScout-export 9^d6gi4l3qrfd9^2
 @q^15747^2:9:0
 @q^19934^0:15:0
 @q^20742^1:15:0
+@q^216483^1:0:0
 @q^248696^1:0:1
 @q^248697^1:0:1
 @q^248699^1:0:1
 @q^252890^2:9:0
+@m^1417^Arathi Highlands
 @m^1419^Blasted Lands
+@m^1420^Tirisfal Glades
 @m^1423^Eastern Plaguelands
 @m^1452^Winterspring
 @c^2454^
@@ -255,6 +285,12 @@ GoldScout-export 9^d6gi4l3qrfd9^2
 @c^279956^
 @c^279970^
 @c^279990^
+@a^1501^246:12
+@a^1502^246:13,266:1
+@a^2554^253:2,273:1,291:2,292:4,293:1
+@a^2555^254:2,274:2,293:4
+@a^2556^254:1,291:1,292:2,293:3
+@a^3560^293:2
 @a^5988^89:2
 @a^6010^191:1
 @a^6011^211:1
@@ -266,6 +302,12 @@ GoldScout-export 9^d6gi4l3qrfd9^2
 @a^9449^253:2,274:1
 @a^9450^295:3
 @a^9451^295:2
+@t^1501^11:156
+@t^1502^12:223
+@t^2554^7:900
+@t^2555^4:151
+@t^2556^3:178
+@t^3560^2:36
 @t^5988^2:432
 @t^6010^1:20
 @t^7438^33:1945
