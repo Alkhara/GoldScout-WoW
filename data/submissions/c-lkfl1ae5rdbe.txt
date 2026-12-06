@@ -1,4 +1,4 @@
-GoldScout-export 9^lkfl1ae5rdbe^111
+GoldScout-export 9^lkfl1ae5rdbe^112
 36^5^0^11^12^1436^0.4985^0.3273^5^Harvest Golem^732:3:3,814:1:1,1274:3:3,255007:3:3,255155:1:1^
 95^24^2^11^12^1436^0.4855^0.4398^24^Defias Smuggler^829:10:10,858:1:1,1514:1:1,2589:9:22,3374:1:1,7997:2:2,15932:1:1^
 114^34^0^14^15^1436^0.4622^0.3500^34^Harvest Watcher^732:9:9,814:11:11,1274:10:10,1501:1:1,1506:1:1,2763:1:1,2778:1:1,4359:3:3,4361:1:1,6336:1:1,248685:1:1,255007:9:9,255010:5:5^
@@ -162,8 +162,11 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 3749^2^0^24^25^1440^0.5246^0.6168^2^Foulweald Ursa^2592:1:2^
 3750^12^1^23^24^1440^0.5400^0.6331^12^Foulweald Totemic^1205:1:1,2589:1:2,2592:1:1,4306:1:1,4538:2:2^
 3781^1^0^23^23^1440^0.3291^0.6859^1^Shadethicket Wood Shaper^^
+3819^1^0^21^21^1440^0.4075^0.4465^1^Wildthorn Stalker^1081:1:1,3174:1:1,4428:1:1^
+3917^16^0^23^25^1440^0.5095^0.7038^16^Befouled Water Elemental^5446:1:1,5447:2:2,5448:2:2,5451:2:2,9451:10:20,12220:5:5^
 3943^1^0^22^22^1440^0.0691^0.1343^1^Ruuzel^5445:1:1,5523:1:1,14368:1:1^
 3944^1^0^21^21^1440^0.0787^0.1323^1^Wrathtail Priestess^17057:1:1^
+3987^1^0^25^25^1440^0.3846^0.3702^1^Dal Bloodclaw^5544:1:1^
 3988^2^0^19^20^1442^0.6664^0.5208^2^Venture Co. Operator^2592:2:2,5734:1:1^
 3989^3^1^18^19^1442^0.6539^0.5287^3^Venture Co. Logger^858:1:1,2592:1:1^
 3991^5^0^19^20^1442^0.6341^0.5263^5^Venture Co. Deforester^2216:1:1,2287:1:1,2592:2:2,15507:1:1^
@@ -1032,6 +1035,7 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @i^4422^Scroll of Stamina III
 @i^4424^Scroll of Spirit III
 @i^4425^Scroll of Agility III
+@i^4428^Spider Palp
 @i^4460^Ripped Wing Webbing
 @i^4496^Small Brown Pouch
 @i^4536^Shiny Red Apple
@@ -1106,12 +1110,17 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @i^5412^Thresher Eye
 @i^5413^Moonstalker Fang
 @i^5445^Ring of Zoram
+@i^5446^Broken Elemental Bracer
+@i^5447^Damaged Elemental Bracer
+@i^5448^Fractured Elemental Bracer
+@i^5451^Crushed Elemental Bracer
 @i^5463^Glowing Gem
 @i^5465^Small Spider Leg
 @i^5471^Stag Meat
 @i^5490^Wrathtail Head
 @i^5506^Beady Eye Stalk
 @i^5523^Small Barnacled Clam
+@i^5544^Dal Bloodclaw's Skull
 @i^5566^Broken Antler
 @i^5571^Small Black Pouch
 @i^5635^Sharp Claw
@@ -1216,6 +1225,7 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @i^9445^Grubbis Paws
 @i^9446^Electrocutioner Leg
 @i^9449^Manual Crowd Pummeler
+@i^9451^Bubbling Water
 @i^9452^Hydrocane
 @i^9472^Hexx's Key
 @i^9750^Nomad Sash
@@ -1376,6 +1386,7 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12219^Unadorned Seal of Ascension
+@i^12220^Intact Elemental Bracer
 @i^12223^Meaty Bat Wing
 @i^12335^Gemstone of Smolderthorn
 @i^12336^Gemstone of Spirestone
@@ -2109,6 +2120,7 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @q^4422^1:0:0
 @q^4424^1:0:0
 @q^4425^1:0:0
+@q^4428^0:15:0
 @q^4460^0:15:0
 @q^4496^1:1:0
 @q^4536^1:0:0
@@ -2183,12 +2195,17 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @q^5412^1:12:0
 @q^5413^1:12:0
 @q^5445^1:12:0
+@q^5446^0:15:0
+@q^5447^0:15:0
+@q^5448^0:15:0
+@q^5451^0:15:0
 @q^5463^1:12:0
 @q^5465^1:7:1
 @q^5471^1:7:1
 @q^5490^1:12:0
 @q^5506^0:15:0
 @q^5523^1:7:0
+@q^5544^1:12:0
 @q^5566^0:15:0
 @q^5571^1:1:0
 @q^5635^1:7:1
@@ -2293,6 +2310,7 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @q^9445^3:4:0
 @q^9446^3:2:0
 @q^9449^3:2:0
+@q^9451^1:0:0
 @q^9452^3:2:0
 @q^9472^1:12:0
 @q^9750^1:4:0
@@ -2453,6 +2471,7 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12219^1:12:0
+@q^12220^1:12:0
 @q^12223^1:7:1
 @q^12335^2:12:0
 @q^12336^2:12:0
@@ -5424,8 +5443,11 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @a^3749^250:2
 @a^3750^250:8,251:4
 @a^3781^266:1
+@a^3819^168:1
+@a^3917^270:7,290:9
 @a^3943^41:1
 @a^3944^41:1
+@a^3987^147:1
 @a^3988^213:2
 @a^3989^212:1,213:2
 @a^3991^212:3,213:2
@@ -5806,6 +5828,8 @@ GoldScout-export 9^lkfl1ae5rdbe^111
 @t^3746^1:23
 @t^3749^1:37
 @t^3750^12:449
+@t^3819^1:68
+@t^3917^16:1228
 @t^3943^1:48
 @t^3998^2:4
 @t^3999^5:549
