@@ -1,4 +1,4 @@
-GoldScout-export 9^6fuuleqg8dua^10
+GoldScout-export 9^6fuuleqg8dua^11
 2349^1^0^24^25^1424^0.8462^0.4265^1^Giant Moss Creeper^^
 5226^1^0^0^0^0^0.0000^0.0000^0^^11318:1:1^
 5228^3^0^0^0^0^0.0000^0.0000^0^^11318:1:1,20763:1:1,20767:1:1^
@@ -56,6 +56,9 @@ GoldScout-export 9^6fuuleqg8dua^10
 6552^2^0^51^52^1449^0.4641^0.8480^2^Gorishi Worker^6302:2:2,11018:1:1^
 6553^5^0^51^53^1449^0.5062^0.8422^5^Gorishi Reaver^6300:1:1,6302:2:2,11018:1:1,11837:1:1^
 6557^1^0^50^52^1449^0.6050^0.5998^1^Primal Ooze^20763:1:1^
+7132^45^0^53^54^1448^0.4964^0.2568^45^Toxic Horror^4791:31:92,7070:3:3,7079:16:16,7080:3:3,281018:1:1^
+7138^1^0^53^53^1448^0.4951^0.2655^1^Irontree Wanderer^^
+7139^3^0^53^53^1448^0.4983^0.2680^3^Irontree Stomper^^
 7728^1^0^55^55^1419^0.6592^0.3128^1^Kirith the Damned^8948:1:1,14047:1:1^
 8311^11^0^0^0^0^0.0000^0.0000^0^^3669:5:5,3676:8:8,248692:1:1^
 8318^7^0^0^0^0^0.0000^0.0000^0^^3928:1:1,4001:1:1,4338:1:2,248708:1:1^
@@ -103,6 +106,7 @@ GoldScout-export 9^6fuuleqg8dua^10
 @i^4608^Raw Black Truffle
 @i^4638^Reinforced Steel Lockbox
 @i^4787^Burning Pitch
+@i^4791^Enchanted Water
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
@@ -115,6 +119,9 @@ GoldScout-export 9^6fuuleqg8dua^10
 @i^6259^Groddoc Liver
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
+@i^7070^Elemental Water
+@i^7079^Globe of Water
+@i^7080^Essence of Water
 @i^7910^Star Ruby
 @i^8146^Wicked Claw
 @i^8152^Flask of Big Mojo
@@ -176,6 +183,7 @@ GoldScout-export 9^6fuuleqg8dua^10
 @i^252931^Pattern: Supple Scorpid Helm
 @i^280459^Crystal Infused Scale
 @i^281017^Scroll: KEEP CLEF FOCI
+@i^281018^Scroll: RARE SERVICHI RADAR
 @q^1464^0:15:0
 @q^1520^0:15:0
 @q^2295^0:15:0
@@ -207,6 +215,7 @@ GoldScout-export 9^6fuuleqg8dua^10
 @q^4608^1:0:0
 @q^4638^2:15:0
 @q^4787^0:15:0
+@q^4791^1:0:0
 @q^5116^1:7:1
 @q^5117^1:12:0
 @q^5128^0:15:0
@@ -219,6 +228,9 @@ GoldScout-export 9^6fuuleqg8dua^10
 @q^6259^1:12:0
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^7070^1:7:1
+@q^7079^1:7:1
+@q^7080^2:7:1
 @q^7910^2:7:1
 @q^8146^1:7:1
 @q^8152^1:7:1
@@ -280,11 +292,13 @@ GoldScout-export 9^6fuuleqg8dua^10
 @q^252931^2:9:0
 @q^280459^1:12:0
 @q^281017^1:0:0
+@q^281018^1:0:0
 @m^1419^Blasted Lands
 @m^1424^Hillsbrad Foothills
 @m^1435^Swamp of Sorrows
 @m^1444^Feralas
 @m^1446^Tanaris
+@m^1448^Felwood
 @m^1449^Un'Goro Crater
 @c^118^
 @c^724^
@@ -1295,6 +1309,9 @@ GoldScout-export 9^6fuuleqg8dua^10
 @a^6552^329:1,349:1
 @a^6553^329:2,330:1,350:2
 @a^6557^232:1
+@a^7132^89:12,90:5,109:16,110:12
+@a^7138^109:1
+@a^7139^109:2,110:1
 @a^7728^133:1
 @a^9164^87:1,106:2,107:1,125:2,126:1,127:3,128:1,145:3,146:2,148:1,165:3
 @a^9165^133:1
@@ -1303,4 +1320,7 @@ GoldScout-export 9^6fuuleqg8dua^10
 @a^9622^53:1
 @a^9683^253:1,272:1
 @a^9684^195:1
+@t^7132^43:5975
+@t^7138^1:2
+@t^7139^3:302
 @l^0^enUS
