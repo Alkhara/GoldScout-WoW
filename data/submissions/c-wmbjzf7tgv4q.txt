@@ -1,4 +1,4 @@
-GoldScout-export 9^wmbjzf7tgv4q^55
+GoldScout-export 9^wmbjzf7tgv4q^56
 428^51^0^18^19^1433^0.5191^0.7606^51^Dire Condor^556:7:7,1080:18:18,1464:5:5,4775:18:18,4776:7:7,5114:5:5,5115:1:1,6889:34:34,17056:20:20,248685:1:1,250188:2:2^
 440^1^0^20^20^1433^0.7265^0.8630^1^Blackrock Grunt^^
 441^1^0^17^18^1433^0.5196^0.7564^1^Black Dragon Whelp^^
@@ -27,12 +27,13 @@ GoldScout-export 9^wmbjzf7tgv4q^55
 1506^1^0^3^3^1420^0.3846^0.6536^1^Scarlet Convert^2589:1:1^
 1520^1^0^6^7^1420^0.4539^0.3818^1^Rattlecage Soldier^^
 1529^3^0^9^10^1420^0.7600^0.6198^3^Bleeding Horror^2589:1:2,4604:1:1,9755:1:1^
+1530^2^0^10^11^1420^0.5253^0.2661^2^Rotting Ancestor^^
 1532^2^0^10^11^1420^0.7580^0.6184^2^Wandering Spirit^118:1:1,2589:2:4^
 1538^1^0^9^10^1420^0.7848^0.5575^1^Scarlet Friar^^
-1543^4^0^7^8^1420^0.3668^0.4244^4^Vile Fin Puddlejumper^779:1:1^
+1543^5^0^7^8^1420^0.4105^0.3959^5^Vile Fin Puddlejumper^779:1:1,1415:1:1^
 1545^1^0^9^10^1420^0.7033^0.2566^1^Vile Fin Muckdweller^779:1:1^
 1548^1^0^7^8^1420^0.4001^0.4225^1^Cursed Darkhound^2672:1:1^
-1554^1^0^8^9^1420^0.7891^0.6262^1^Vampiric Duskbat^7073:1:1^
+1554^2^0^8^9^1420^0.7634^0.5790^2^Vampiric Duskbat^4865:1:1,7073:1:1^
 1658^1^0^13^13^1420^0.5250^0.2618^1^Captain Dargol^^
 1660^1^0^8^8^1420^0.7946^0.2527^1^Scarlet Bodyguard^^
 1665^1^0^12^12^1420^0.7946^0.2533^1^Captain Melrache^^
@@ -710,6 +711,7 @@ GoldScout-export 9^wmbjzf7tgv4q^55
 @i^1210^Shadowgem
 @i^1265^Scorpion Sting
 @i^1368^Ragged Leather Gloves
+@i^1415^Carpenter's Mallet
 @i^1464^Buzzard Talon
 @i^1497^Calico Cloak
 @i^1498^Calico Gloves
@@ -904,6 +906,7 @@ GoldScout-export 9^wmbjzf7tgv4q^55
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
@@ -1518,6 +1521,7 @@ GoldScout-export 9^wmbjzf7tgv4q^55
 @q^1210^2:7:1
 @q^1265^3:2:0
 @q^1368^0:4:0
+@q^1415^0:2:0
 @q^1464^0:15:0
 @q^1497^0:4:0
 @q^1498^0:4:0
@@ -1712,6 +1716,7 @@ GoldScout-export 9^wmbjzf7tgv4q^55
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
@@ -3125,12 +3130,13 @@ GoldScout-export 9^wmbjzf7tgv4q^55
 @a^1506^267:1
 @a^1520^149:1
 @a^1529^255:3
+@a^1530^110:2
 @a^1532^254:1,255:1
 @a^1538^235:1
-@a^1543^167:4
+@a^1543^111:1,167:4
 @a^1545^114:1
 @a^1548^168:1
-@a^1554^255:1
+@a^1554^214:1,255:1
 @a^1658^110:1
 @a^1660^115:1
 @a^1665^115:1
@@ -3493,7 +3499,8 @@ GoldScout-export 9^wmbjzf7tgv4q^55
 @a^270807^264:3
 @t^590^1:74
 @t^1520^1:391
-@t^1543^3:132
+@t^1530^1:126
+@t^1543^4:971
 @t^1548^1:170
 @t^1783^1:56
 @t^1784^1:307
