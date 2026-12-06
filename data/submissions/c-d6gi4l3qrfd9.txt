@@ -1,4 +1,4 @@
-GoldScout-export 9^d6gi4l3qrfd9^5
+GoldScout-export 9^d6gi4l3qrfd9^6
 1501^12^0^1^1^1420^0.3162^0.6339^12^Mindless Zombie^1374:1:1,1378:1:1,2210:1:1,2589:6:6,2651:1:1,4604:1:1^
 1502^14^0^1^2^1420^0.3205^0.6319^14^Wretched Zombie^1370:1:1,1378:1:1,2210:1:1,2589:6:6,2650:1:1,4604:2:2^
 2554^10^0^32^33^1417^0.6388^0.6998^10^Witherbark Axe Thrower^4306:4:7^
@@ -16,6 +16,13 @@ GoldScout-export 9^d6gi4l3qrfd9^5
 9449^3^0^54^55^1423^0.6930^0.6525^3^Scarlet Cleric^8766:1:1,14047:2:6^
 9450^3^0^55^56^1423^0.7553^0.7071^3^Scarlet Curate^3970:1:1,14047:1:2,248697:1:1^
 9451^2^0^56^57^1423^0.7711^0.7130^2^Scarlet Archmage^14047:2:2^
+11740^1^0^55^56^1451^0.3228^0.2221^1^Dredge Striker^3676:1:1,20424:1:1^
+11741^1^0^57^58^1451^0.3702^0.3966^1^Dredge Crusher^3669:1:1^
+11744^4^0^55^57^1451^0.2091^0.2308^4^Dust Stormer^7069:4:4,7081:1:1,7082:1:1^
+11746^3^0^57^58^1451^0.2489^0.1636^3^Desert Rumbler^4784:3:3,7912:2:3^
+11880^22^0^58^59^1451^0.3239^0.3802^22^Twilight Avenger^10305:1:1,14047:9:18,20404:4:4^
+11881^13^0^59^60^1451^0.3504^0.4090^13^Twilight Geolord^8766:1:1,13446:2:2,13818:1:1,14047:5:10,20404:4:4^
+15200^1^0^60^60^1451^0.2678^0.3623^1^Twilight Keeper Mayna^20394:1:1^
 @i^1370^Ragged Leather Bracers
 @i^1374^Frayed Shoes
 @i^1378^Frayed Pants
@@ -24,10 +31,17 @@ GoldScout-export 9^d6gi4l3qrfd9^5
 @i^2589^Linen Cloth
 @i^2650^Flimsy Chain Boots
 @i^2651^Flimsy Chain Bracers
+@i^3669^Gelatinous Goo
+@i^3676^Slimy Ichor
 @i^3947^Twill Cloak
 @i^3970^Smooth Leather Boots
 @i^4306^Silk Cloth
 @i^4604^Forest Mushroom Cap
+@i^4784^Lifeless Stone
+@i^7069^Elemental Air
+@i^7081^Breath of Wind
+@i^7082^Essence of Air
+@i^7912^Solid Stone
 @i^8393^Scorpok Pincer
 @i^8766^Morning Glory Dew
 @i^8932^Alterac Swiss
@@ -41,10 +55,14 @@ GoldScout-export 9^d6gi4l3qrfd9^5
 @i^12820^Winterfall Firewater
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
+@i^13818^Jagged Axe
 @i^14047^Runecloth
 @i^15179^Praetorian Padded Armor of the Wolf
 @i^15747^Pattern: Frostsaber Leggings
 @i^19934^Large Scorpid Claw
+@i^20394^Twilight Lexicon - Chapter 1
+@i^20404^Encrypted Twilight Text
+@i^20424^Sandworm Meat
 @i^20742^Winterfall Ritual Totem
 @i^216483^Witherbark Mallet
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
@@ -59,10 +77,17 @@ GoldScout-export 9^d6gi4l3qrfd9^5
 @q^2589^1:7:1
 @q^2650^0:4:0
 @q^2651^0:4:0
+@q^3669^0:15:0
+@q^3676^0:15:0
 @q^3947^0:4:0
 @q^3970^0:4:0
 @q^4306^1:7:1
 @q^4604^1:0:0
+@q^4784^0:15:0
+@q^7069^1:7:1
+@q^7081^1:7:1
+@q^7082^2:7:1
+@q^7912^1:7:1
 @q^8393^1:12:0
 @q^8766^1:0:0
 @q^8932^1:0:0
@@ -76,10 +101,14 @@ GoldScout-export 9^d6gi4l3qrfd9^5
 @q^12820^1:0:0
 @q^13444^1:0:0
 @q^13446^1:0:0
+@q^13818^0:2:0
 @q^14047^1:7:1
 @q^15179^2:4:0
 @q^15747^2:9:0
 @q^19934^0:15:0
+@q^20394^1:12:0
+@q^20404^1:12:0
+@q^20424^1:7:1
 @q^20742^1:15:0
 @q^216483^1:0:0
 @q^248696^1:0:1
@@ -90,6 +119,7 @@ GoldScout-export 9^d6gi4l3qrfd9^5
 @m^1419^Blasted Lands
 @m^1420^Tirisfal Glades
 @m^1423^Eastern Plaguelands
+@m^1451^Silithus
 @m^1452^Winterspring
 @c^2454^
 @c^2455^
@@ -302,6 +332,13 @@ GoldScout-export 9^d6gi4l3qrfd9^5
 @a^9449^253:2,274:1
 @a^9450^295:3
 @a^9451^295:2
+@a^11740^86:1
+@a^11741^147:1
+@a^11744^83:2,84:2
+@a^11746^45:1,64:1,65:1
+@a^11880^124:2,125:9,145:1,167:4,187:2,188:4
+@a^11881^125:4,145:1,167:1,168:1,187:4,188:2
+@a^15200^145:1
 @t^1501^11:156
 @t^1502^12:223
 @t^2554^7:900
@@ -318,4 +355,11 @@ GoldScout-export 9^d6gi4l3qrfd9^5
 @t^9449^3:402
 @t^9450^1:132
 @t^9451^2:193
+@t^11740^1:142
+@t^11741^1:261
+@t^11744^3:263
+@t^11746^3:190
+@t^11880^22:818
+@t^11881^12:508
+@t^15200^1:9
 @l^0^enUS
