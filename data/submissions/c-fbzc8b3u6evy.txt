@@ -1,5 +1,5 @@
-GoldScout-export 9^fbzc8b3u6evy^5
-30^2^0^5^5^1429^0.3548^0.6549^2^Forest Spider^1476:1:1^
+GoldScout-export 9^fbzc8b3u6evy^6
+30^3^0^5^5^1429^0.3448^0.6286^3^Forest Spider^1476:2:2,5465:1:1^
 48^5^0^21^22^1431^0.7964^0.6988^5^Skeletal Warrior^1205:1:1,2589:1:2,2794:1:1,4306:1:1,6587:1:1,251336:1:1^
 94^8^0^5^6^1429^0.3234^0.6556^8^Defias Cutpurse^1364:1:1,1372:1:1,2070:2:2,2589:2:2,2773:1:1^
 116^11^0^8^9^1429^0.3099^0.6488^11^Defias Bandit^1427:1:1,2589:2:2,2644:1:1,4663:1:1^
@@ -25,6 +25,7 @@ GoldScout-export 9^fbzc8b3u6evy^5
 1400^1^0^24^24^1437^0.2305^0.4332^1^Wetlands Crocolisk^770:1:1^
 6523^2^0^27^28^1437^0.4970^0.1735^2^Dark Iron Rifleman^4306:1:1^
 272291^4^0^25^25^1431^0.8076^0.6297^4^Lost Knight^2592:1:2,275895:1:1,281147:4:4^
+@i^118^Minor Healing Potion
 @i^555^Rough Vulture Feathers
 @i^723^Goretusk Liver
 @i^729^Stringy Vulture Meat
@@ -76,9 +77,12 @@ GoldScout-export 9^fbzc8b3u6evy^5
 @i^4542^Moist Cornbread
 @i^4663^Journeyman's Belt
 @i^4698^Seer's Mantle
+@i^5465^Small Spider Leg
 @i^5635^Sharp Claw
 @i^6289^Raw Longjaw Mud Snapper
 @i^6291^Raw Brilliant Smallfish
+@i^6292^10 Pound Mud Snapper
+@i^6294^12 Pound Mud Snapper
 @i^6308^Raw Bristle Whisker Catfish
 @i^6587^Scouting Trousers of the Eagle
 @i^6593^Battleforge Cloak of Intellect
@@ -91,6 +95,7 @@ GoldScout-export 9^fbzc8b3u6evy^5
 @i^275895^Fading Echo
 @i^281146^Grant's Mace
 @i^281147^Grant's Shield
+@q^118^1:0:0
 @q^555^0:15:0
 @q^723^1:7:1
 @q^729^1:7:1
@@ -142,9 +147,12 @@ GoldScout-export 9^fbzc8b3u6evy^5
 @q^4542^1:0:0
 @q^4663^1:4:0
 @q^4698^1:4:0
+@q^5465^1:7:1
 @q^5635^1:7:1
 @q^6289^1:7:1
 @q^6291^1:7:1
+@q^6292^1:15:0
+@q^6294^1:15:0
 @q^6308^1:7:1
 @q^6587^2:4:0
 @q^6593^2:4:0
@@ -925,7 +933,7 @@ GoldScout-export 9^fbzc8b3u6evy^5
 @c^279981^
 @c^279982^
 @c^286152^
-@a^30^247:1,266:1
+@a^30^226:1,247:1,266:1
 @a^48^275:2,276:1,295:2
 @a^94^246:2,265:1,266:3,267:2
 @a^116^246:8,266:3
@@ -960,7 +968,7 @@ GoldScout-export 9^fbzc8b3u6evy^5
 @t^452^2:34
 @t^525^4:124
 @t^1109^4:233
-@f^1429^0^41^36^6289:14:14,6291:27:27^246:41
+@f^1429^0^163^36^118:2:2,6289:68:68,6291:91:91,6292:1:1,6294:1:1^246:163
 @f^1436^0^45^75^858:1:1,6289:31:31,6291:9:9,6308:4:4^229:45
 @f^1453^0^35^1^6289:20:20,6291:8:8,6308:7:7^270:15,271:20
 @l^0^enUS
