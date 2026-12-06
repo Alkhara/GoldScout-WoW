@@ -1,4 +1,4 @@
-GoldScout-export 9^xro4rzmjlyk6^58
+GoldScout-export 9^xro4rzmjlyk6^59
 127^1^0^19^19^1436^0.3238^0.8308^1^Murloc Tidehunter^730:1:1^
 391^1^0^20^20^1436^0.3246^0.8407^1^Old Murk-Eye^730:1:1,3636:1:1^
 1492^1^0^47^47^1434^0.3630^0.6965^1^Gorlash^3932:1:1,4338:1:3,7973:1:1^
@@ -647,6 +647,11 @@ GoldScout-export 9^xro4rzmjlyk6^58
 263343^16^0^37^38^2548^0.6597^0.5590^16^Low Plains Buzzard^1464:8:8,3404:7:7,5636:1:1,5829:2:2,11418:3:3,12037:5:5,268632:7:7,271793:6:6^
 263348^11^0^37^38^2548^0.6570^0.5179^11^Roving Tallstrider^5116:4:4,5829:2:2,11416:5:5,11418:2:2,268632:2:2,271778:1:1^
 263380^1^0^42^42^2548^0.5643^0.4556^1^Ghostmaw^271828:1:1^
+264079^1^0^27^28^1412^0.3269^0.0973^1^Gloomrise Hatchling^3167:1:1^
+264081^5^0^28^28^1412^0.3304^0.0930^5^Gloomrise Spinner^878:2:2,1081:2:2,1475:2:2,3931:1:1,273181:3:3^
+264082^1^0^30^30^1412^0.3374^0.0679^1^Broodmother Valraxx^273658:1:1^
+264083^3^0^28^29^1412^0.3194^0.0940^3^Gloomrise Soldier^1081:1:1,3167:1:1,3174:1:1,5465:3:3^
+264096^1^0^28^29^1412^0.3484^0.1045^1^Gnawed Corpse^273001:1:1^
 264773^1^0^0^0^1415^0.0000^0.0000^0^^286429:1:1^
 266849^5^0^6^6^1411^0.5219^0.6139^5^Ridgeshade Lurker^1476:3:3,2590:2:2,5465:2:3^
 266850^6^0^5^6^1411^0.5159^0.6203^6^Ridgeshade Creeper^1476:3:3,2590:3:3,5465:4:8^
@@ -686,8 +691,10 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @i^790^Forester's Axe of the Falcon
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
+@i^878^Fist-sized Spinneret
 @i^1015^Lean Wolf Flank
 @i^1074^Hard Spider Leg Tip
+@i^1081^Crisp Spider Meat
 @i^1177^Oil of Olaf
 @i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
@@ -722,6 +729,7 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
 @i^1464^Buzzard Talon
+@i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1495^Calico Shoes
 @i^1497^Calico Cloak
@@ -1653,6 +1661,7 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @i^271793^Plains Buzzard Feather
 @i^271828^Ghostmaw's Fang
 @i^272996^Trogg Scepter
+@i^273001^Gloomrise Toxin Sample
 @i^273003^Searing Dagger
 @i^273008^Fel-Slime Ooze
 @i^273087^Blueprint: Journeyman Campfire
@@ -1660,10 +1669,12 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @i^273089^Slither Cord
 @i^273115^Blueprint: Iron Oven
 @i^273127^Golem Heart
+@i^273181^Crystalline Silk
 @i^273290^Bones of Frezzlie Popwhiz
 @i^273291^Bones of Tyaeha Darkoath
 @i^273292^Bones of Dazka Shadowsleep
 @i^273457^Sorcerer Collar
+@i^273658^Bloody Parchment
 @i^273883^Ca'zass's Head
 @i^274028^Blood Red Bandana
 @i^274029^Ornate Shackle Key
@@ -1744,8 +1755,10 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @q^790^2:2:0
 @q^818^2:7:1
 @q^858^1:0:0
+@q^878^0:7:0
 @q^1015^1:7:1
 @q^1074^0:15:0
+@q^1081^1:7:1
 @q^1177^1:0:0
 @q^1179^1:0:0
 @q^1181^1:0:0
@@ -1780,6 +1793,7 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @q^1431^0:4:0
 @q^1433^0:4:0
 @q^1464^0:15:0
+@q^1475^1:7:1
 @q^1476^0:15:0
 @q^1495^0:4:0
 @q^1497^0:4:0
@@ -2711,6 +2725,7 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @q^271793^1:12:0
 @q^271828^1:12:0
 @q^272996^3:2:0
+@q^273001^1:12:0
 @q^273003^3:2:0
 @q^273008^1:12:0
 @q^273087^2:9:0
@@ -2718,10 +2733,12 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @q^273089^3:4:0
 @q^273115^2:9:0
 @q^273127^2:15:1
+@q^273181^1:12:0
 @q^273290^1:12:0
 @q^273291^1:12:0
 @q^273292^1:12:0
 @q^273457^3:4:0
+@q^273658^1:15:0
 @q^273883^1:12:0
 @q^274028^1:12:0
 @q^274029^1:12:0
@@ -2787,6 +2804,7 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @q^287020^3:4:0
 @q^287022^3:4:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
@@ -5241,6 +5259,11 @@ GoldScout-export 9^xro4rzmjlyk6^58
 @a^263343^173:1,193:4,212:1,213:1,232:2,233:3,273:4
 @a^263348^173:2,192:2,193:2,213:2,233:1,252:2
 @a^263380^191:1
+@a^264079^26:1
+@a^264081^26:2,46:3
+@a^264082^26:1
+@a^264083^26:1,46:2
+@a^264096^46:1
 @a^266849^230:1,250:4
 @a^266850^250:6
 @a^266851^229:1
