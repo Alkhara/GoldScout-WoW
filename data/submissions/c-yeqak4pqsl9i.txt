@@ -1,4 +1,4 @@
-GoldScout-export 9^yeqak4pqsl9i^77
+GoldScout-export 9^yeqak4pqsl9i^78
 92^32^0^39^40^1418^0.4225^0.8047^32^Elémentaire de roche^4041:1:1,4552:1:1,4553:17:17,4784:21:21,7067:4:4,7848:5:5,7912:6:8,8150:7:7,248710:1:1^
 94^2^0^5^6^1429^0.3681^0.5529^2^Vide-gousset défias^^
 116^2^0^9^9^1429^0.6093^0.7126^2^Bandit défias^^
@@ -564,7 +564,7 @@ GoldScout-export 9^yeqak4pqsl9i^77
 14123^1^0^42^43^1446^0.6584^0.2259^1^Mordeuse mâchoire d'acier^4555:1:1,7973:1:1^
 14339^1^0^49^49^1448^0.5658^0.9036^1^Hurlemort^4583:1:1,9964:1:1^
 239966^1^0^51^51^1447^0.5359^0.3966^1^Mande-flots de la baie des tempêtes^8766:1:1^
-243509^8^0^56^57^2482^0.6691^0.7572^8^Gelée nocive^20763:1:1,20770:1:1^
+243509^54^0^56^57^2482^0.5201^0.7689^54^Gelée nocive^3671:4:4,13819:1:1,20763:7:7,20770:3:3^
 245999^2^0^0^0^0^0.0000^0.0000^0^^273034:1:1,273035:1:1^
 246003^1^0^0^0^0^0.0000^0.0000^0^^273038:1:1^
 246008^3^0^0^0^0^0.0000^0.0000^0^^273041:3:3^
@@ -708,6 +708,7 @@ GoldScout-export 9^yeqak4pqsl9i^77
 260042^1^0^0^0^0^0.0000^0.0000^0^^274603:1:1^
 260202^1^0^0^0^0^0.0000^0.0000^0^^274606:1:1,276894:1:1^
 260235^1^0^42^42^2548^0.8051^0.5234^1^Traquepince^17057:1:1,268586:1:1^
+260422^18^0^56^57^2482^0.4737^0.7670^18^Acolyte des cendres^3949:1:1,8952:1:1,10306:1:1,13444:1:1,14047:7:13,274396:6:6^
 260968^1^0^41^42^2548^0.7543^0.2607^1^Marteleur du Crépuscule^^
 260969^3^0^39^40^2548^0.7443^0.2508^3^Instigateur du Crépuscule^^
 260993^1^0^42^42^2548^0.2773^0.3710^1^Crag'rog^^
@@ -1190,6 +1191,7 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @i^10282^Protège-bras d'émeraude de défense
 @i^10286^Coeur de fauve
 @i^10305^Parchemin de Protection IV
+@i^10306^Parchemin d'Esprit IV
 @i^10441^Eclat luminescent
 @i^10450^Plume d'hippogryphe sans défaut
 @i^10454^Essence d'Eranikus
@@ -1270,12 +1272,14 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @i^13207^Tête du Seigneur des ténèbres Fel'dan
 @i^13422^Anguille pierre-écaille
 @i^13443^Potion de mana excellente
+@i^13444^Potion de mana majeure
 @i^13446^Potion de soins majeure
 @i^13757^Anguille électrique
 @i^13758^Rouget cru
 @i^13760^Saumon solécaille cru
 @i^13816^Epée longue fine
 @i^13817^Grande épée effilée
+@i^13819^Hache de guerre équilibrée
 @i^13822^Dague d'épines
 @i^14047^Etoffe runique
 @i^14121^Gilet aborigène d'intelligence
@@ -1488,6 +1492,7 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @i^273883^Tête de Ca'zass
 @i^274029^Clé de menottes ouvragée
 @i^274385^Chaîne d'abomination
+@i^274396^Notes d'expérience sur les cendres gangrenées
 @i^274425^Baguette en obsidienne blanche
 @i^274598^Hache sanglentaille
 @i^274602^Jambières de pansaumâtre
@@ -1962,6 +1967,7 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @q^10282^2:4:0
 @q^10286^1:7:1
 @q^10305^1:0:0
+@q^10306^1:0:0
 @q^10441^1:12:0
 @q^10450^1:12:0
 @q^10454^2:12:0
@@ -2042,12 +2048,14 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @q^13207^1:12:0
 @q^13422^1:7:1
 @q^13443^1:0:0
+@q^13444^1:0:0
 @q^13446^1:0:0
 @q^13757^1:7:1
 @q^13758^1:7:1
 @q^13760^1:7:1
 @q^13816^0:2:0
 @q^13817^0:2:0
+@q^13819^0:2:0
 @q^13822^0:2:0
 @q^14047^1:7:1
 @q^14121^2:4:0
@@ -2260,6 +2268,7 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @q^273883^1:12:0
 @q^274029^1:12:0
 @q^274385^3:4:0
+@q^274396^1:12:0
 @q^274425^3:2:0
 @q^274598^3:2:0
 @q^274602^3:4:0
@@ -3964,7 +3973,7 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @a^14123^93:1
 @a^14339^371:1
 @a^239966^150:1
-@a^243509^292:2,312:1,313:3,314:2
+@a^243509^288:4,289:3,292:8,308:15,309:3,312:2,313:4,314:4,328:3,329:6,349:2
 @a^248041^313:1,314:1
 @a^248395^294:2
 @a^252711^128:4
@@ -4028,6 +4037,7 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @a^259267^330:1,331:2,350:5
 @a^259269^186:1
 @a^260235^216:1
+@a^260422^289:2,308:2,309:9,310:5
 @a^260968^115:1
 @a^260969^94:2,115:1
 @a^260993^145:1
@@ -4280,13 +4290,14 @@ GoldScout-export 9^yeqak4pqsl9i^77
 @t^13718^2:71
 @t^14339^1:90
 @t^239966^1:30
-@t^243509^7:367
+@t^243509^50:5207
 @t^248041^2:263
 @t^248395^2:691
 @t^253272^1:230
 @t^253394^1:152
 @t^254566^1:85
 @t^254572^6:409
+@t^260422^18:2089
 @t^269185^1:28
 @t^270693^4:259
 @t^272386^2:208

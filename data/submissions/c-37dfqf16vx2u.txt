@@ -1,6 +1,8 @@
-GoldScout-export 9^37dfqf16vx2u^110
+GoldScout-export 9^37dfqf16vx2u^111
+6^10^0^1^2^1429^0.4826^0.3616^10^Koboldgezücht^755:1:1,1370:1:1,2589:4:4,3363:1:1,3365:1:1,4536:1:1,247834:1:1,247839:1:1^
 46^5^0^9^10^1429^0.7889^0.6705^5^Murlocfutterwühler^779:1:1,1425:1:1^
 48^1^0^21^21^1431^0.8199^0.6861^1^Skelettkrieger^^
+69^2^0^2^2^1429^0.4880^0.3749^2^Wilder Waldwolf^750:2:2,7073:1:1,7074:1:1^
 92^7^0^39^40^1418^0.4261^0.8165^7^Felselementar^4552:1:1,4553:4:4,4784:5:5,7067:1:1,7848:1:1,7912:1:2,8150:2:2^
 94^2^0^5^6^1429^0.3473^0.5779^2^Taschendiebin der Defias^2070:1:1^
 114^5^0^14^15^1436^0.4365^0.4309^5^Erntebehüter^814:2:2,1274:3:3,6543:1:1,255007:2:2^
@@ -14,6 +16,8 @@ GoldScout-export 9^37dfqf16vx2u^110
 171^7^0^15^16^1436^0.2882^0.3470^7^Murlockrieger^730:2:2,2980:1:1,5523:3:3,5784:1:1^
 202^2^0^23^23^1431^0.8004^0.6044^2^Skelettschrecken^1210:1:1,2592:1:2^
 215^2^0^24^25^1431^0.2190^0.6971^2^Nachtläuferin der Defias^2592:1:1^
+257^6^0^3^3^1429^0.4692^0.3376^6^Koboldtagelöhner^159:1:1,755:2:2,1368:1:1,2589:2:2,2652:1:1,247839:2:2^
+299^6^0^1^1^1429^0.4848^0.3860^6^Junger Wolf^750:6:6,1380:1:1,2656:1:1,2672:1:1,4865:2:2,7073:2:2,7074:3:3^
 330^1^0^9^9^1429^0.6910^0.7910^1^Prinzessin^771:1:1,1006:1:1^
 390^2^0^7^7^1429^0.6909^0.7908^2^Gefolgsschwein^769:1:1,3171:1:1^
 391^1^0^20^20^1436^0.3390^0.8214^1^Old Murk-Eye^3636:1:1,5784:1:1^
@@ -612,6 +616,7 @@ GoldScout-export 9^37dfqf16vx2u^110
 @i^729^Sehniges Geierfleisch
 @i^730^Murlocauge
 @i^750^Zähes Wolfsfleisch
+@i^755^Geschmolzene Kerze
 @i^768^Holzfälleraxt
 @i^769^Brocken Eberfleisch
 @i^770^Spitzer Krokiliskenzahn
@@ -640,7 +645,9 @@ GoldScout-export 9^37dfqf16vx2u^110
 @i^1366^Struppige Lederhose
 @i^1368^Struppige Lederhandschuhe
 @i^1369^Struppiger Ledergürtel
+@i^1370^Struppige Lederarmschienen
 @i^1374^Ausgefranste Schuhe
+@i^1380^Ausgefranste Robe
 @i^1381^Eine mysteriöse Nachricht
 @i^1413^Schwächliches Schwert
 @i^1414^Gesprungener Vorschlaghammer
@@ -797,6 +804,7 @@ GoldScout-export 9^37dfqf16vx2u^110
 @i^3299^Gerissener Eckzahn
 @i^3300^Hasenpfote
 @i^3363^Ausgefranster Gürtel
+@i^3365^Ausgefranste Armschienen
 @i^3373^Flickwerkarmschienen
 @i^3374^Kattungürtel
 @i^3377^Segeltucharmschienen
@@ -1277,6 +1285,8 @@ GoldScout-export 9^37dfqf16vx2u^110
 @i^215374^Schwert der Ahnen
 @i^216483^Schlaghammer der Witherbark
 @i^247826^Quakis Kopf
+@i^247834^Angeknabbertes Buch
+@i^247839^Gestohlenes Buch
 @i^248683^Abgefangene Kiste: Erz des Lehrlings
 @i^248684^Abgefangene Kiste: Textilien des Lehrlings
 @i^248685^Abgefangene Kiste: Kuriositäten des Lehrlings
@@ -1401,6 +1411,7 @@ GoldScout-export 9^37dfqf16vx2u^110
 @q^729^1:7:1
 @q^730^1:7:1
 @q^750^1:12:0
+@q^755^0:15:0
 @q^768^1:2:0
 @q^769^1:7:1
 @q^770^0:15:0
@@ -1429,7 +1440,9 @@ GoldScout-export 9^37dfqf16vx2u^110
 @q^1366^0:4:0
 @q^1368^0:4:0
 @q^1369^0:4:0
+@q^1370^0:4:0
 @q^1374^0:4:0
+@q^1380^0:4:0
 @q^1381^1:12:0
 @q^1413^0:2:0
 @q^1414^0:2:0
@@ -1586,6 +1599,7 @@ GoldScout-export 9^37dfqf16vx2u^110
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3363^0:4:0
+@q^3365^0:4:0
 @q^3373^0:4:0
 @q^3374^0:4:0
 @q^3377^0:4:0
@@ -2066,6 +2080,8 @@ GoldScout-export 9^37dfqf16vx2u^110
 @q^215374^1:2:0
 @q^216483^1:0:0
 @q^247826^1:12:0
+@q^247834^1:15:0
+@q^247839^1:12:0
 @q^248683^1:0:1
 @q^248684^1:0:1
 @q^248685^1:0:1
@@ -4239,8 +4255,10 @@ GoldScout-export 9^37dfqf16vx2u^110
 @c^285280^
 @c^285281^
 @c^286152^
+@a^6^129:1,149:9
 @a^46^236:3,335:2
 @a^48^276:1
+@a^69^149:2
 @a^92^287:1,328:6
 @a^94^226:1,227:1
 @a^114^130:1,150:1,187:2,207:1
@@ -4254,6 +4272,8 @@ GoldScout-export 9^37dfqf16vx2u^110
 @a^171^125:5,145:2
 @a^202^235:1,256:1
 @a^215^264:2
+@a^257^129:5,149:1
+@a^299^149:6
 @a^330^313:1
 @a^390^313:2
 @a^391^326:1
@@ -4671,6 +4691,10 @@ GoldScout-export 9^37dfqf16vx2u^110
 @a^272046^106:1
 @a^272228^290:1,310:1
 @a^275703^251:3,271:1,272:5,292:3
+@t^6^10:172
+@t^69^2:35
+@t^257^6:80
+@t^299^5:50
 @t^667^17:681
 @t^669^1:42
 @t^672^2:131
