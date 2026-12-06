@@ -1,4 +1,4 @@
-GoldScout-export 9^5bjxfichxycm^3
+GoldScout-export 9^5bjxfichxycm^4
 2244^3^0^21^22^1424^0.6558^0.4856^3^Syndicate Shadow Mage^422:1:1,2589:3:8,5620:1:1^
 2260^4^0^21^22^1424^0.6620^0.4768^4^Syndicate Rogue^2592:2:2,248688:1:1^
 2261^1^0^21^21^1424^0.6666^0.5008^1^Syndicate Watchman^^
@@ -15,8 +15,13 @@ GoldScout-export 9^5bjxfichxycm^3
 3715^4^0^19^20^1440^0.1019^0.2426^4^Wrathtail Sea Witch^5490:4:4,5523:2:2,16652:1:1^
 3717^6^0^18^19^1440^0.1370^0.2489^6^Wrathtail Sorceress^3385:1:1,5490:6:6,5523:4:4,14159:1:1,16646:1:1^
 3721^1^0^20^20^1440^0.1125^0.2705^1^Mystlash Hydra^5523:1:1^
+3781^3^0^23^24^1440^0.3384^0.6767^3^Shadethicket Wood Shaper^1205:1:1^
+3783^2^0^22^23^1440^0.3381^0.6777^2^Shadethicket Raincaller^4606:1:1,16645:1:1^
+3809^5^0^21^22^1440^0.3748^0.6845^5^Ashenvale Bear^2940:1:1,3612:1:1,3702:2:2,3730:1:1,5207:1:1,11406:1:1,11407:1:1^
 3812^4^0^19^20^1440^0.1177^0.3145^4^Clattering Crawler^2674:1:1,2675:1:1,3010:3:3,4874:1:1,5523:1:1^
 3814^5^0^20^21^1440^0.1247^0.2954^5^Spined Crawler^2674:3:3,2675:2:2,3010:1:1,5523:2:2,5569:2:2,17057:1:1^
+3817^4^0^23^23^1440^0.3641^0.6943^4^Shadowhorn Stag^5120:1:1,5471:2:2,5566:4:4^
+12678^1^0^25^25^1440^0.4013^0.6259^1^Ursangous^3702:1:1,16303:1:1^
 @i^414^Dalaran Sharp
 @i^422^Dwarven Mild
 @i^929^Healing Potion
@@ -31,19 +36,32 @@ GoldScout-export 9^5bjxfichxycm^3
 @i^2592^Wool Cloth
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
+@i^2940^Bloody Bear Paw
 @i^3010^Fine Sand
 @i^3376^Canvas Belt
 @i^3385^Lesser Mana Potion
+@i^3612^Plans: Green Iron Gauntlets
+@i^3702^Bear Gall Bladder
+@i^3730^Big Bear Meat
+@i^4606^Spongy Morel
 @i^4874^Clean Fishbones
 @i^5107^Deckhand's Shirt
+@i^5120^Long Tail Hair
+@i^5207^Opaque Wand
+@i^5471^Stag Meat
 @i^5490^Wrathtail Head
 @i^5498^Small Lustrous Pearl
 @i^5523^Small Barnacled Clam
+@i^5566^Broken Antler
 @i^5569^Seaweed
 @i^5620^Vial of Innocent Blood
 @i^5786^Pattern: Murloc Scale Belt
+@i^11406^Rotting Bear Carcass
+@i^11407^Torn Bear Pelt
 @i^14159^Pagan Shoes of Intellect
 @i^15944^Ancestral Orb
+@i^16303^Ursangous's Paw
+@i^16645^Shredder Operating Manual - Page 1
 @i^16646^Shredder Operating Manual - Page 2
 @i^16652^Shredder Operating Manual - Page 8
 @i^17057^Shiny Fish Scales
@@ -63,19 +81,32 @@ GoldScout-export 9^5bjxfichxycm^3
 @q^2592^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
+@q^2940^0:15:0
 @q^3010^0:15:0
 @q^3376^0:4:0
 @q^3385^1:0:0
+@q^3612^2:9:0
+@q^3702^0:15:0
+@q^3730^1:7:1
+@q^4606^1:0:0
 @q^4874^0:15:0
 @q^5107^1:4:0
+@q^5120^0:15:0
+@q^5207^2:2:0
+@q^5471^1:7:1
 @q^5490^1:12:0
 @q^5498^2:7:1
 @q^5523^1:7:0
+@q^5566^0:15:0
 @q^5569^0:15:0
 @q^5620^1:12:0
 @q^5786^1:9:0
+@q^11406^0:15:0
+@q^11407^1:12:0
 @q^14159^2:4:0
 @q^15944^2:4:0
+@q^16303^2:12:0
+@q^16645^1:12:0
 @q^16646^1:12:0
 @q^16652^1:12:0
 @q^17057^1:15:0
@@ -656,8 +687,13 @@ GoldScout-export 9^5bjxfichxycm^3
 @a^3715^81:1,82:3
 @a^3717^82:4,102:2
 @a^3721^102:1
+@a^3781^266:3
+@a^3783^266:2
+@a^3809^267:4,287:1
 @a^3812^102:1,122:3
 @a^3814^102:3,122:2
+@a^3817^267:3,287:1
+@a^12678^248:1
 @t^2244^3:220
 @t^2260^3:167
 @t^2261^1:22
@@ -671,6 +707,10 @@ GoldScout-export 9^5bjxfichxycm^3
 @t^3715^4:208
 @t^3717^6:286
 @t^3721^1:107
+@t^3781^3:177
+@t^3783^2:70
+@t^3809^5:577
 @t^3812^3:124
 @t^3814^4:168
+@t^3817^4:209
 @l^0^enUS
