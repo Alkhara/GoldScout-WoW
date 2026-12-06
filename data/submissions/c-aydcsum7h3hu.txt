@@ -1,4 +1,4 @@
-GoldScout-export 9^aydcsum7h3hu^7
+GoldScout-export 9^aydcsum7h3hu^8
 92^13^0^39^40^1418^0.3397^0.6877^13^Rock Elemental^4552:2:2,4553:6:6,4784:5:5,7067:2:2,7912:3:6,8150:4:4^
 2716^2^0^40^40^1418^0.1154^0.7527^2^Dustbelcher Wyrmhunter^4306:1:2,211269:1:1^
 2725^8^0^41^43^1418^0.7883^0.4134^8^Scalding Whelp^4460:4:4,4612:1:1,6444:2:2^
@@ -56,7 +56,12 @@ GoldScout-export 9^aydcsum7h3hu^7
 7727^5^0^43^44^1444^0.6710^0.4621^5^Grimtotem Shaman^2802:1:1,4421:1:1^
 7848^4^0^46^46^1444^0.5514^0.5366^4^Lurking Feral Scar^4599:1:1^
 8136^1^0^47^47^1444^0.2812^0.7019^1^Lord Shalzaru^9248:1:1^
+251245^2^0^5^6^2521^0.5107^0.6585^2^Prideclaw^1369:1:1,252671:2:2^
+251707^2^0^9^9^2521^0.5090^0.7566^2^Ornery Galestrider^4775:1:1,4776:1:1^
+252820^4^0^8^9^2521^0.5213^0.7426^4^Bandit Highwayman^2589:1:2,3013:1:1,252022:2:3,252031:1:2^
+254588^10^0^8^9^2521^0.5196^0.7074^10^Windsong Crawler^2675:4:4,3373:1:1,4873:6:6,4874:4:4,257941:6:6^
 269756^1^0^42^42^1418^0.6821^0.3638^1^Malevolent Mirage^278744:1:1^
+@i^1369^Ragged Leather Belt
 @i^1464^Buzzard Talon
 @i^1645^Moonberry Juice
 @i^1688^Long Soft Tail
@@ -64,8 +69,12 @@ GoldScout-export 9^aydcsum7h3hu^7
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
 @i^2289^Scroll of Strength II
+@i^2589^Linen Cloth
+@i^2675^Crawler Claw
 @i^2799^Gorilla Fang
 @i^2802^Blazing Emblem
+@i^3013^Scroll of Protection
+@i^3373^Patchwork Bracers
 @i^3404^Buzzard Wing
 @i^3771^Wild Hog Shank
 @i^3782^Large War Club
@@ -89,8 +98,12 @@ GoldScout-export 9^aydcsum7h3hu^7
 @i^4601^Soft Banana Bread
 @i^4603^Raw Spotted Yellowtail
 @i^4612^Black Drake's Heart
+@i^4775^Cracked Bill
+@i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
 @i^4791^Enchanted Water
+@i^4873^Dry Hardened Barnacle
+@i^4874^Clean Fishbones
 @i^5215^Ember Wand of the Eagle
 @i^5637^Large Fang
 @i^6149^Greater Mana Potion
@@ -135,9 +148,14 @@ GoldScout-export 9^aydcsum7h3hu^7
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248708^Waylaid Crate: Expert Fabrics
+@i^252022^Galestrider Jerky
+@i^252031^Crisp Spring Water
+@i^252671^Hoarder's Foot
+@i^257941^Windsong Crawler Meat
 @i^262889^Sealed Expert's Writ
 @i^278402^Unstudied Artifact
 @i^278744^Mirage Mirror
+@q^1369^0:4:0
 @q^1464^0:15:0
 @q^1645^1:0:0
 @q^1688^0:15:0
@@ -145,8 +163,12 @@ GoldScout-export 9^aydcsum7h3hu^7
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^2289^1:0:0
+@q^2589^1:7:1
+@q^2675^1:7:1
 @q^2799^1:12:0
 @q^2802^3:4:0
+@q^3013^1:0:0
+@q^3373^0:4:0
 @q^3404^1:7:1
 @q^3771^1:0:0
 @q^3782^0:2:0
@@ -170,8 +192,12 @@ GoldScout-export 9^aydcsum7h3hu^7
 @q^4601^1:0:0
 @q^4603^1:7:1
 @q^4612^1:12:0
+@q^4775^0:15:0
+@q^4776^0:15:0
 @q^4784^0:15:0
 @q^4791^1:0:0
+@q^4873^0:15:0
+@q^4874^0:15:0
 @q^5215^2:2:0
 @q^5637^1:7:1
 @q^6149^1:0:0
@@ -216,6 +242,10 @@ GoldScout-export 9^aydcsum7h3hu^7
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248708^2:0:1
+@q^252022^1:0:0
+@q^252031^1:0:0
+@q^252671^0:15:0
+@q^257941^1:12:0
 @q^262889^3:0:0
 @q^278402^1:12:0
 @q^278744^2:12:0
@@ -223,6 +253,7 @@ GoldScout-export 9^aydcsum7h3hu^7
 @m^1418^Badlands
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
+@m^2521^Zephras Isle
 @c^724^
 @c^733^
 @c^787^
@@ -959,6 +990,10 @@ GoldScout-export 9^aydcsum7h3hu^7
 @a^7727^193:5
 @a^7848^210:1,211:3
 @a^8136^285:1
+@a^251245^270:2
+@a^251707^290:1,310:1
+@a^252820^290:3,310:1
+@a^254588^250:3,269:1,290:2,310:4
 @a^269756^153:1
 @t^92^13:702
 @t^2716^2:364
@@ -984,6 +1019,10 @@ GoldScout-export 9^aydcsum7h3hu^7
 @t^5462^6:321
 @t^6733^4:497
 @t^7848^3:88
+@t^251245^2:263
+@t^251707^2:133
+@t^252820^3:103
+@t^254588^10:603
 @t^269756^1:202
 @f^1413^0^9^164^6303:4:4,6358:1:1,6361:4:4^152:9
 @f^1445^0^4^163^4603:1:1,6358:1:1,6362:2:2^234:4

@@ -1,4 +1,4 @@
-GoldScout-export 9^4pk9q6yhchld^172
+GoldScout-export 9^4pk9q6yhchld^173
 92^6^0^39^40^1418^0.1490^0.3418^6^Rock Elemental^4552:3:3,4553:1:1,4627:3:3,4784:5:5,7912:2:3,8150:1:1^
 587^17^0^33^34^1434^0.2924^0.1952^17^Bloodscalp Warrior^1520:1:1,1710:1:1,2725:1:1,2734:1:1,2749:1:1,2751:1:1,3771:2:2,3901:4:4,4306:9:13^
 588^18^0^34^35^1434^0.2387^0.1260^18^Bloodscalp Scout^2732:1:1,3385:2:2,3771:1:1,3901:5:5,4306:6:8,4732:1:1^
@@ -399,6 +399,8 @@ GoldScout-export 9^4pk9q6yhchld^172
 6511^5^0^49^50^1449^0.6469^0.3217^5^Bloodpetal Thresher^4606:1:1,4607:1:1,4608:1:1,10286:1:1,11018:1:1^
 6512^4^0^52^53^1449^0.4051^0.5320^4^Bloodpetal Trapper^4606:1:1,4607:1:1,10286:1:1^
 6513^2^0^51^52^1449^0.6443^0.1846^2^Un'Goro Stomper^2799:1:1,4099:2:2^
+6518^16^0^52^54^1449^0.4561^0.1941^16^Tar Lurker^8838:1:1,8948:1:1,10286:4:4,10306:1:1,11018:5:5,11834:7:7,13825:1:1,248699:1:1^
+6519^17^0^53^54^1449^0.4554^0.1841^17^Tar Lord^3357:1:1,10286:3:3,11018:2:2,11834:4:4,15237:1:1^
 6520^2^0^53^53^1449^0.5286^0.4340^2^Scorching Elemental^4787:1:1,248698:1:1^
 6521^1^0^54^54^1449^0.4986^0.4579^1^Living Blaze^281015:1:1^
 6552^1^0^52^52^1449^0.4964^0.7802^1^Gorishi Worker^6302:1:1,11018:1:1^
@@ -745,6 +747,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @i^3185^Acrobatic Staff of the Monkey
 @i^3186^Viking Sword of Power
 @i^3301^Sharp Canine
+@i^3357^Liferoot
 @i^3377^Canvas Bracers
 @i^3379^Brocade Bracers
 @i^3385^Lesser Mana Potion
@@ -1040,6 +1043,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @i^8751^Overlinked Coif
 @i^8755^Light Plate Helmet
 @i^8766^Morning Glory Dew
+@i^8838^Sungrass
 @i^8845^Ghost Mushroom
 @i^8948^Dried King Bolete
 @i^8950^Homemade Cherry Pie
@@ -1084,6 +1088,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @i^10286^Heart of the Wild
 @i^10301^Pattern: White Bandit Mask
 @i^10305^Scroll of Protection IV
+@i^10306^Scroll of Spirit IV
 @i^10312^Pattern: Red Mageweave Gloves
 @i^10420^Skull of the Coldbringer
 @i^10450^Undamaged Hippogryph Feather
@@ -1139,6 +1144,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @i^11818^Grimesilt Outhouse Key
 @i^11830^Webbed Diemetradon Scale
 @i^11831^Webbed Pterrordax Scale
+@i^11834^Super Sticky Tar
 @i^11837^Gorishi Scent Gland
 @i^11975^Topaz Ring of the Beast
 @i^11989^Vanadium Loop of Stamina
@@ -1173,6 +1179,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @i^13820^Clout Mace
 @i^13821^Bulky Maul
 @i^13822^Spiked Dagger
+@i^13825^Primed Musket
 @i^14047^Runecloth
 @i^14165^Pagan Britches of Stamina
 @i^14174^Buccaneer's Boots of Spirit
@@ -1193,6 +1200,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @i^15154^Nocturnal Sash of the Owl
 @i^15226^Giant Club of Defense
 @i^15227^Diamond-Tip Bludgeon of Stamina
+@i^15237^Corpse Harvester of the Boar
 @i^15241^Battle Knife of the Bandit
 @i^15243^Deadly Kris of the Eagle
 @i^15252^Tusker Sword of the Whale
@@ -1450,6 +1458,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @q^3185^2:2:0
 @q^3186^2:2:0
 @q^3301^0:15:0
+@q^3357^1:7:1
 @q^3377^0:4:0
 @q^3379^0:4:0
 @q^3385^1:0:0
@@ -1745,6 +1754,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @q^8751^0:4:0
 @q^8755^0:4:0
 @q^8766^1:0:0
+@q^8838^1:7:1
 @q^8845^1:7:1
 @q^8948^1:0:0
 @q^8950^1:0:0
@@ -1789,6 +1799,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @q^10286^1:7:1
 @q^10301^2:9:0
 @q^10305^1:0:0
+@q^10306^1:0:0
 @q^10312^2:9:0
 @q^10420^1:12:0
 @q^10450^1:12:0
@@ -1844,6 +1855,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @q^11818^1:12:0
 @q^11830^1:12:0
 @q^11831^1:12:0
+@q^11834^1:12:0
 @q^11837^1:12:0
 @q^11975^2:4:0
 @q^11989^2:4:0
@@ -1878,6 +1890,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @q^13820^0:2:0
 @q^13821^0:2:0
 @q^13822^0:2:0
+@q^13825^0:2:0
 @q^14047^1:7:1
 @q^14165^2:4:0
 @q^14174^2:4:0
@@ -1898,6 +1911,7 @@ GoldScout-export 9^4pk9q6yhchld^172
 @q^15154^2:4:0
 @q^15226^2:2:0
 @q^15227^2:2:0
+@q^15237^2:2:0
 @q^15241^2:2:0
 @q^15243^2:2:0
 @q^15252^2:2:0
@@ -3078,6 +3092,8 @@ GoldScout-export 9^4pk9q6yhchld^172
 @a^6511^113:1,132:2,133:1,152:1
 @a^6512^188:1,207:1,227:1,228:1
 @a^6513^72:1,73:1
+@a^6518^68:5,69:4,88:4,89:2,90:1
+@a^6519^68:4,69:10,88:2,90:1
 @a^6520^170:2
 @a^6521^189:1
 @a^6552^309:1
@@ -3388,6 +3404,8 @@ GoldScout-export 9^4pk9q6yhchld^172
 @t^6511^5:395
 @t^6512^4:337
 @t^6513^1:733
+@t^6518^16:825
+@t^6519^16:812
 @t^6520^1:36
 @t^6521^1:384
 @t^6552^1:89
