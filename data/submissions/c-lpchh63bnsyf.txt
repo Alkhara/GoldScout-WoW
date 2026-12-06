@@ -1,4 +1,4 @@
-GoldScout-export 9^lpchh63bnsyf^27
+GoldScout-export 9^lpchh63bnsyf^28
 1529^5^0^9^10^1420^0.7483^0.5975^5^Bleeding Horror^2589:1:2^
 1532^4^0^10^11^1420^0.7507^0.5964^4^Wandering Spirit^159:1:1^
 1767^2^0^13^13^1421^0.5572^0.2786^2^Vile Fin Shredder^730:1:1,1734:1:1,3258:1:1^
@@ -108,6 +108,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 3833^1^0^27^27^1440^0.6213^0.5106^1^Cenarion Vindicator^4306:1:1^
 3840^30^0^0^0^0^0.0000^0.0000^0^^789:1:1,818:1:1,955:1:1,1210:1:1,1740:1:1,1743:1:1,1768:1:1,1770:1:1,1813:2:2,2216:1:1,2589:3:7,2592:5:7,4292:1:1,14124:1:1,14160:1:1,14571:1:1,14746:1:1,15248:1:1,15305:1:1,15499:1:1,15971:1:1,248702:1:1,248704:1:1^
 3844^3^0^23^24^1413^0.4173^0.8144^3^Healing Ward IV^^
+3928^2^0^20^22^1440^0.7284^0.7182^2^Rotting Slime^1776:1:1,3669:1:1,3674:1:1^
 3939^2^0^7^8^1413^0.5445^0.2632^2^Razormane Wolf^^
 4016^1^0^25^25^1442^0.3135^0.0911^1^Fey Dragon^^
 4022^6^0^23^24^1442^0.3224^0.6185^6^Bloodfury Harpy^2219:1:1,2589:1:2,2592:1:2,4306:1:1,17056:1:1,277936:3:4^
@@ -159,6 +160,8 @@ GoldScout-export 9^lpchh63bnsyf^27
 11520^1^0^0^0^0^0.0000^0.0000^0^^14149:1:1,14540:1:1^
 12433^1^0^15^15^1421^0.3463^0.1013^1^Krethis Shadowspinner^^
 12579^1^0^26^26^1442^0.2996^0.6142^1^Bloodfury Ripper^1804:1:1,16190:1:1^
+12676^2^0^31^31^1440^0.7223^0.6983^2^Sharptalon^3404:1:1,12037:1:1^
+12856^7^0^23^24^1440^0.7468^0.7151^7^Ashenvale Outrunner^2592:2:2,4306:1:1,4538:1:1,14568:1:1,16647:1:1,16654:1:1^
 250483^2^0^0^0^0^0.0000^0.0000^0^^271201:1:1,275443:1:1^
 250484^6^0^0^0^0^0.0000^0.0000^0^^3931:1:1^
 250618^11^0^0^0^0^0.0000^0.0000^0^^1502:1:1,4605:1:1,268580:2:3^
@@ -254,6 +257,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @i^1768^Canvas Pants
 @i^1769^Canvas Shoulderpads
 @i^1770^Canvas Vest
+@i^1776^Brocade Pants
 @i^1787^Patched Leather Belt
 @i^1788^Patched Leather Boots
 @i^1791^Patched Leather Gloves
@@ -320,6 +324,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @i^3385^Lesser Mana Potion
 @i^3401^Rough Crocolisk Scale
 @i^3402^Soft Patch of Fur
+@i^3404^Buzzard Wing
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
 @i^3674^Decomposed Boot
@@ -436,6 +441,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @i^10338^Fresh Zhevra Carcass
 @i^10441^Glowing Shard
 @i^11384^Broken Basilisk Teeth
+@i^12037^Mystery Meat
 @i^14095^Native Bands
 @i^14109^Native Robe of Magic
 @i^14116^Aboriginal Cape
@@ -449,6 +455,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @i^14540^Taragaman the Hungerer's Heart
 @i^14559^Prospector's Sash
 @i^14564^Prospector's Mitts
+@i^14568^Bristlebark Boots
 @i^14569^Bristlebark Bindings
 @i^14571^Bristlebark Cape
 @i^14723^War Paint Bindings
@@ -472,8 +479,10 @@ GoldScout-export 9^lpchh63bnsyf^27
 @i^15971^Aboriginal Rod of the Tiger
 @i^16190^Bloodfury Ripper's Remains
 @i^16312^Incendrites
+@i^16647^Shredder Operating Manual - Page 3
 @i^16648^Shredder Operating Manual - Page 4
 @i^16650^Shredder Operating Manual - Page 6
+@i^16654^Shredder Operating Manual - Page 10
 @i^16655^Shredder Operating Manual - Page 11
 @i^16656^Shredder Operating Manual - Page 12
 @i^16743^Logging Rope
@@ -556,6 +565,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @q^1768^0:4:0
 @q^1769^0:4:0
 @q^1770^0:4:0
+@q^1776^0:4:0
 @q^1787^0:4:0
 @q^1788^0:4:0
 @q^1791^0:4:0
@@ -622,6 +632,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @q^3385^1:0:0
 @q^3401^0:15:0
 @q^3402^0:15:0
+@q^3404^1:7:1
 @q^3669^0:15:0
 @q^3670^0:15:0
 @q^3674^0:15:0
@@ -738,6 +749,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @q^10338^1:12:0
 @q^10441^1:12:0
 @q^11384^0:15:0
+@q^12037^1:7:1
 @q^14095^1:4:0
 @q^14109^2:4:0
 @q^14116^1:4:0
@@ -751,6 +763,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @q^14540^1:12:0
 @q^14559^2:4:0
 @q^14564^2:4:0
+@q^14568^2:4:0
 @q^14569^2:4:0
 @q^14571^2:4:0
 @q^14723^2:4:0
@@ -774,8 +787,10 @@ GoldScout-export 9^lpchh63bnsyf^27
 @q^15971^2:4:0
 @q^16190^1:12:0
 @q^16312^1:12:0
+@q^16647^1:12:0
 @q^16648^1:12:0
 @q^16650^1:12:0
+@q^16654^1:12:0
 @q^16655^1:12:0
 @q^16656^1:12:0
 @q^16743^1:12:0
@@ -1688,6 +1703,7 @@ GoldScout-export 9^lpchh63bnsyf^27
 @a^3770^216:1
 @a^3833^212:1
 @a^3844^328:3
+@a^3928^274:1,294:1
 @a^4016^26:1
 @a^4022^245:1,246:4,266:1
 @a^4023^265:4,285:1
@@ -1716,6 +1732,8 @@ GoldScout-export 9^lpchh63bnsyf^27
 @a^9524^108:1,109:1
 @a^12433^46:1
 @a^12579^245:1
+@a^12676^274:1,294:1
+@a^12856^274:1,294:2,295:4
 @a^250873^108:8
 @a^250926^107:2,108:6
 @a^250937^87:4,107:1
@@ -1769,5 +1787,6 @@ GoldScout-export 9^lpchh63bnsyf^27
 @t^4128^6:367
 @t^5806^4:114
 @t^12579^1:120
+@t^12856^1:178
 @t^268624^8:363
 @l^0^enUS

@@ -1,4 +1,4 @@
-GoldScout-export 9^rwexeps5zfx7^2
+GoldScout-export 9^rwexeps5zfx7^3
 36^1^0^12^12^1436^0.4653^0.6906^1^Harvest Golem^814:1:1,1274:1:1^
 154^3^0^16^17^1436^0.6335^0.6169^3^Greater Fleshripper^729:1:1,5114:2:2,6889:2:2,17056:1:1^
 157^1^0^15^15^1436^0.5622^0.5920^1^Goretusk^723:1:1^
@@ -13,14 +13,26 @@ GoldScout-export 9^rwexeps5zfx7^2
 824^4^0^15^16^1415^0.4110^0.7960^4^Defias Digger^414:1:1,858:1:1,2589:1:3,2592:1:1^
 1726^1^0^16^16^1415^0.4115^0.7974^1^Defias Magician^^
 1727^3^0^16^17^1415^0.4106^0.7978^3^Defias Worker^2589:1:2^
+254560^15^0^39^40^2548^0.4732^0.4821^15^Twilight Shadowmancer^4306:4:5,266425:2:3,267073:1:3^
+256798^23^0^37^38^2548^0.4785^0.4894^23^Twilight Neophyte^3671:1:1,3814:1:1,4306:6:12,4338:2:2,5431:1:1,266425:9:22,267073:5:9^
+256899^1^0^41^41^2548^0.4482^0.5122^1^Chogg'Zac^265750:1:1,265751:1:1^
+256952^42^0^39^40^2548^0.4888^0.4935^42^Twilight Raider^864:1:1,3800:1:1,4306:12:31,4338:3:3,5429:2:2,5431:2:2,6438:5:5,11204:1:1,262889:1:1,266148:5:5,266427:1:1,267073:4:8^
+257017^1^0^37^38^2548^0.4917^0.5004^1^Twilight Worg^4583:1:1^
+258588^2^0^38^40^2548^0.4356^0.6527^2^Jumbo Crawfish^1708:1:1,5524:1:1^
+259258^7^0^41^41^2548^0.5362^0.4491^7^Converted Farmer^3671:1:1,4306:3:5,4338:2:3,248692:1:1,266252:1:1^
+261710^3^0^39^40^2548^0.4862^0.4947^3^Twilight Brute^^
+261711^9^0^38^39^2548^0.4752^0.5065^9^Empowered Brute^3671:1:1,4306:3:4^
+262169^28^0^39^41^2548^0.4814^0.4948^28^Twilight Ritualist^3781:1:1,4306:6:9,4338:5:8,4735:1:1,5429:1:1^
 @i^414^Dalaran Sharp
 @i^723^Goretusk Liver
 @i^729^Stringy Vulture Meat
 @i^769^Chunk of Boar Meat
 @i^814^Flask of Oil
 @i^858^Lesser Healing Potion
+@i^864^Knightly Longsword of the Boar
 @i^933^Large Rucksack
 @i^1274^Hops
+@i^1708^Sweet Nectar
 @i^1788^Patched Leather Boots
 @i^1790^Patched Cloak
 @i^1812^Short-handled Battle Axe
@@ -32,23 +44,47 @@ GoldScout-export 9^rwexeps5zfx7^2
 @i^2969^Spellbinder Vest
 @i^3196^Edged Bastard Sword of Healing
 @i^3645^Seer's Cuffs
+@i^3671^Lifeless Skull
+@i^3781^Broad Claymore
+@i^3800^Hardened Leather Belt
+@i^3814^Double Mail Shoulderpads
+@i^4306^Silk Cloth
+@i^4338^Mageweave Cloth
+@i^4583^Thick Furry Mane
 @i^4676^Skeletal Gauntlets
+@i^4735^Mistscape Cloak
 @i^5114^Severed Talon
 @i^5212^Blazing Wand
+@i^5429^A Pretty Rock
+@i^5431^Empty Hip Flask
+@i^5524^Thick-shelled Clam
+@i^6438^Dull Elemental Bracer
 @i^6528^Spellbinder Robe
 @i^6560^Soldier's Shield of the Elder
 @i^6889^Small Egg
 @i^9779^Bandit Cloak of the Eagle
+@i^11204^Formula: Enchant Bracer - Greater Spirit
 @i^17056^Light Feather
 @i^248682^Waylaid Crate: Apprentice Herbs
+@i^248692^Waylaid Crate: Expert Ore
+@i^262889^Sealed Expert's Writ
+@i^265750^Chogg's Head
+@i^265751^Zac's Head
+@i^266148^Farmers' Mementos
+@i^266252^Damaged Locket
+@i^266425^Twilight Charm
+@i^266427^Field Marshal's Log
+@i^267073^Twilight Finger Bone
 @q^414^1:0:0
 @q^723^1:7:1
 @q^729^1:7:1
 @q^769^1:7:1
 @q^814^1:7:1
 @q^858^1:0:0
+@q^864^2:2:0
 @q^933^1:1:0
 @q^1274^1:12:0
+@q^1708^1:0:0
 @q^1788^0:4:0
 @q^1790^0:4:0
 @q^1812^0:2:0
@@ -60,17 +96,40 @@ GoldScout-export 9^rwexeps5zfx7^2
 @q^2969^2:4:0
 @q^3196^2:2:0
 @q^3645^2:4:0
+@q^3671^0:15:0
+@q^3781^0:2:0
+@q^3800^0:4:0
+@q^3814^0:4:0
+@q^4306^1:7:1
+@q^4338^1:7:1
+@q^4583^0:15:0
 @q^4676^2:4:0
+@q^4735^2:4:0
 @q^5114^0:15:0
 @q^5212^2:2:0
+@q^5429^0:15:0
+@q^5431^0:15:0
+@q^5524^1:7:0
+@q^6438^0:15:0
 @q^6528^2:4:0
 @q^6560^2:4:0
 @q^6889^1:7:1
 @q^9779^2:4:0
+@q^11204^2:9:0
 @q^17056^1:15:1
 @q^248682^1:0:1
+@q^248692^1:0:1
+@q^262889^3:0:0
+@q^265750^1:12:0
+@q^265751^1:12:0
+@q^266148^1:12:0
+@q^266252^1:12:0
+@q^266425^1:12:0
+@q^266427^1:12:0
+@q^267073^1:12:0
 @m^1415^Eastern Kingdoms
 @m^1436^Westfall
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -776,6 +835,16 @@ GoldScout-export 9^rwexeps5zfx7^2
 @a^824^308:4
 @a^1726^308:1
 @a^1727^308:3
+@a^254560^169:1,189:12,209:2
+@a^256798^170:2,188:3,189:10,209:7,210:1
+@a^256899^208:1
+@a^256952^170:6,188:4,189:18,190:3,209:4,230:7
+@a^257017^209:1
+@a^258588^248:1,268:1
+@a^259258^170:7
+@a^261710^189:1,209:2
+@a^261711^189:2,209:7
+@a^262169^189:20,190:1,209:7
 @t^36^1:84
 @t^154^3:75
 @t^157^1:94
@@ -789,4 +858,12 @@ GoldScout-export 9^rwexeps5zfx7^2
 @t^824^4:618
 @t^1726^1:98
 @t^1727^3:199
+@t^254560^13:735
+@t^256798^22:953
+@t^256952^40:2268
+@t^257017^1:2
+@t^258588^1:102
+@t^259258^6:681
+@t^261711^3:54
+@t^262169^12:829
 @l^0^enUS
