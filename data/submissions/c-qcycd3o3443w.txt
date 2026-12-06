@@ -1,8 +1,11 @@
-GoldScout-export 9^qcycd3o3443w^4
+GoldScout-export 9^qcycd3o3443w^5
+1827^2^0^55^56^1422^0.4866^0.2050^2^Scarlet Sentinel^13819:1:1^
+1883^8^0^55^57^1422^0.4623^0.1756^8^Scarlet Worker^14047:4:5^
 8525^1^0^55^55^1423^0.3228^0.2278^1^Scourge Warder^12840:1:1^
-9447^17^0^53^54^1423^0.6955^0.7099^17^Scarlet Warder^4425:1:1,8766:1:1,10168:1:1,10188:1:1,13818:1:1,13822:1:1,14047:6:14^
+8607^1^0^55^55^1423^0.6499^0.5658^1^Rotting Sludge^20763:1:1^
+9447^18^0^53^54^1423^0.6947^0.7106^18^Scarlet Warder^4425:1:1,8766:1:1,10168:1:1,10188:1:1,13818:1:1,13822:1:1,14047:7:16,15229:1:1^
 9448^2^0^56^57^1423^0.7394^0.7132^2^Scarlet Praetorian^^
-9449^9^0^54^55^1423^0.6978^0.7077^9^Scarlet Cleric^3947:1:1,3973:1:1,7909:1:1,8932:1:1,14047:2:4,248697:1:1^
+9449^10^0^54^55^1423^0.6970^0.7110^10^Scarlet Cleric^3947:1:1,3973:1:1,7909:1:1,8932:1:1,14047:3:5,248697:1:1^
 9452^10^0^53^55^1423^0.7139^0.7167^10^Scarlet Enchanter^14047:5:8,274964:1:1^
 10382^2^0^0^0^0^0.0000^0.0000^0^^3950:1:1,12841:1:1^
 10390^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -93,12 +96,13 @@ GoldScout-export 9^qcycd3o3443w^4
 @i^13533^Acid-etched Pauldrons
 @i^13817^Tapered Greatsword
 @i^13818^Jagged Axe
+@i^13819^Balanced War Axe
 @i^13822^Spiked Dagger
 @i^14047^Runecloth
 @i^14256^Felcloth
 @i^14320^Resplendent Bracelets of the Sorcerer
 @i^14494^Pattern: Brightcloth Pants
-@i^15229^Blesswind Hammer of Strength
+@i^15229^Blesswind Hammer of the Channeler
 @i^15265^Painbringer of the Beast
 @i^15420^Ironfeather
 @i^16671^Bindings of Elements
@@ -118,6 +122,7 @@ GoldScout-export 9^qcycd3o3443w^4
 @i^18725^Peacemaker
 @i^18728^Anastari Heirloom
 @i^18738^Carapace Spine Crossbow
+@i^20763^Broken Weapon
 @i^22410^Gauntlets of Deftness
 @i^248697^Waylaid Crate: Artisan Ore
 @i^249695^Fel-Tainted Flesh
@@ -175,6 +180,7 @@ GoldScout-export 9^qcycd3o3443w^4
 @q^13533^3:4:0
 @q^13817^0:2:0
 @q^13818^0:2:0
+@q^13819^0:2:0
 @q^13822^0:2:0
 @q^14047^1:7:1
 @q^14256^1:7:1
@@ -200,6 +206,7 @@ GoldScout-export 9^qcycd3o3443w^4
 @q^18725^3:2:0
 @q^18728^3:4:0
 @q^18738^3:2:0
+@q^20763^0:15:0
 @q^22410^3:4:0
 @q^248697^1:0:1
 @q^249695^1:12:0
@@ -216,6 +223,7 @@ GoldScout-export 9^qcycd3o3443w^4
 @q^280076^3:4:0
 @q^280080^3:2:0
 @q^287036^3:2:0
+@m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @c^2844^
 @c^2845^
@@ -723,13 +731,18 @@ GoldScout-export 9^qcycd3o3443w^4
 @c^285279^
 @c^285280^
 @c^285281^
+@a^1827^89:2
+@a^1883^69:8
 @a^8525^86:1
-@a^9447^254:1,273:5,293:8,294:3
+@a^8607^232:1
+@a^9447^254:1,273:5,293:9,294:3
 @a^9448^294:2
-@a^9449^254:1,273:1,274:1,293:5,294:1
+@a^9449^254:1,273:1,274:1,293:6,294:1
 @a^9452^255:1,273:1,274:1,293:3,294:4
+@t^1827^1:1
+@t^1883^8:453
 @t^9447^13:1478
 @t^9448^2:577
-@t^9449^8:1482
+@t^9449^9:1574
 @t^9452^9:2803
 @l^0^enUS
