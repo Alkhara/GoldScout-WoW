@@ -1,4 +1,4 @@
-GoldScout-export 9^fl9gq37cwulk^3
+GoldScout-export 9^fl9gq37cwulk^4
 1806^4^0^54^55^1422^0.6527^0.3879^4^Böser Brühschleimer^3671:1:1,20770:1:1^
 1812^2^0^55^56^1422^0.6524^0.3716^2^Faulendes Ungetüm^^
 1816^1^0^55^55^1422^0.6570^0.4342^1^Kranker Grizzly^11408:1:1^
@@ -17,6 +17,11 @@ GoldScout-export 9^fl9gq37cwulk^3
 5766^3^0^4^5^1413^0.6166^0.3284^3^Savannenjunges^^
 5863^1^0^19^19^1413^0.4350^0.4874^1^Geopriester Gukk'rok^1539:1:1^
 8257^2^0^40^40^1422^0.6405^0.3807^2^Brühschlammling^^
+8560^12^0^57^58^1423^0.6121^0.1342^12^Späherin der Moosschinder^14047:4:6^
+8561^20^0^58^59^1423^0.6178^0.1276^20^Schattenjägerin der Moosschinder^5759:2:2,10112:1:1,10305:1:1,13444:1:1,13446:1:1,13817:1:1,14047:8:18,248699:1:1^
+8562^8^0^57^59^1423^0.6082^0.1386^8^Kannibale der Moosschinder^8952:1:1,12804:2:2,14047:1:1^
+12248^1^0^60^60^1423^0.6191^0.1249^1^Spitzel Hameya^12804:1:1,14047:1:3^
+12261^3^0^57^58^1423^0.6184^0.1248^3^Infizierter Moosschinder^8766:1:1,14047:1:1^
 209797^1^0^20^20^1413^0.6469^0.3890^1^Bruuz^253710:1:1^
 268624^5^0^18^19^1413^0.4860^0.5271^5^Räuber der Grimmhauer^2589:1:1,2592:1:1,4538:1:1,277277:2:2^
 @i^1179^Eiskalte Milch
@@ -45,11 +50,22 @@ GoldScout-export 9^fl9gq37cwulk^3
 @i^5164^Donnerfalkenflügel
 @i^5467^Kodofleisch
 @i^5523^Kleine rankenfüßige Muschel
+@i^5759^Thoriumschließkassette
 @i^6361^Roher Regenbogenflossenthunfisch
+@i^8766^Trichterwindentau
+@i^8952^Geröstete Wachtel
+@i^10112^Wanderergamaschen des Banditen
+@i^10305^Rolle des Schutzes IV
 @i^10338^Frischer Zhevra-Kadaver
 @i^11408^Bärenkiefer
+@i^12804^Mächtiges Mojo
+@i^13444^Erheblicher Manatrank
+@i^13446^Erheblicher Heiltrank
+@i^13817^Schmales Großschwert
+@i^14047^Runenstoff
 @i^17056^Leichte Feder
 @i^20770^Blubberndes grünes Sekret
+@i^248699^Abgefangene Kiste: Kuriositäten des Fachmanns
 @i^253710^Bruuz' Rückenflosse
 @i^269715^Savannenlöwenbalg
 @i^277277^Olgras Schmuckstücke
@@ -79,16 +95,28 @@ GoldScout-export 9^fl9gq37cwulk^3
 @q^5164^1:12:0
 @q^5467^1:7:1
 @q^5523^1:7:0
+@q^5759^2:15:0
 @q^6361^1:7:1
+@q^8766^1:0:0
+@q^8952^1:0:0
+@q^10112^2:4:0
+@q^10305^1:0:0
 @q^10338^1:12:0
 @q^11408^0:15:0
+@q^12804^1:7:1
+@q^13444^1:0:0
+@q^13446^1:0:0
+@q^13817^0:2:0
+@q^14047^1:7:1
 @q^17056^1:15:1
 @q^20770^0:15:0
+@q^248699^1:0:1
 @q^253710^1:12:0
 @q^269715^1:12:0
 @q^277277^1:12:0
 @m^1413^Das Brachland
 @m^1422^Westliche Pestländer
+@m^1423^Östliche Pestländer
 @c^2454^
 @c^2455^
 @c^2456^
@@ -301,6 +329,11 @@ GoldScout-export 9^fl9gq37cwulk^3
 @a^5766^132:3
 @a^5863^188:1
 @a^8257^152:2
+@a^8560^51:1,52:10,71:1
+@a^8561^32:2,51:1,52:14,71:3
+@a^8562^52:6,71:2
+@a^12248^52:1
+@a^12261^52:3
 @a^209797^152:1
 @a^268624^209:5
 @t^1806^3:186
@@ -317,5 +350,10 @@ GoldScout-export 9^fl9gq37cwulk^3
 @t^3474^1:43
 @t^5766^3:246
 @t^8257^2:301
+@t^8560^11:866
+@t^8561^20:912
+@t^8562^7:447
+@t^12248^1:1
+@t^12261^3:154
 @t^268624^5:319
 @l^0^deDE
