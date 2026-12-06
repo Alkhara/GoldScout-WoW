@@ -1,4 +1,4 @@
-GoldScout-export 9^0pjgxbjovwbd^64
+GoldScout-export 9^0pjgxbjovwbd^65
 6^13^0^1^2^1429^0.4788^0.3708^13^Kobold Vermin^755:3:3,1372:1:1,1376:1:1,1380:1:1,2589:5:5,2652:1:1,3365:1:1,4536:5:5,247834:1:1,247839:4:4^
 30^1^0^6^6^1429^0.4014^0.7676^1^Forest Spider^1476:1:1,2590:1:1^
 38^22^0^3^4^1429^0.5297^0.4984^22^Defias Thug^159:2:2,752:12:12,1378:2:2,2070:4:4,2210:1:1,2211:1:1,2589:4:4,3363:2:2^
@@ -28,7 +28,9 @@ GoldScout-export 9^0pjgxbjovwbd^64
 525^1^0^5^6^1429^0.4934^0.5948^1^Mangy Wolf^2672:1:1^
 547^14^0^16^17^1433^0.1735^0.6634^14^Great Goretusk^723:6:6,769:12:16,2296:3:3,2677:5:5,3172:2:2,248703:1:1^
 548^11^0^17^18^1433^0.4412^0.7040^11^Murloc Minor Tidecaller^730:3:3,818:1:1,858:1:1,1467:5:5,1468:4:4,1764:1:1,5523:4:4,5784:5:5^
+550^1^0^14^14^1436^0.4550^0.6653^1^Defias Messenger^1381:1:1,2589:1:2,3375:1:1^
 578^1^0^19^19^1433^0.3479^0.5471^1^Murloc Scout^730:1:1,5523:1:1,6289:1:3^
+590^1^0^13^14^1436^0.4412^0.6919^1^Defias Looter^2589:1:1^
 667^21^0^39^40^1434^0.4568^0.3865^21^Skullsplitter Warrior^1520:12:12,1524:7:7,2744:1:1,3771:1:1,3805:1:1,4306:4:7,4338:1:1,8153:2:3^
 669^1^0^42^42^1434^0.4676^0.4213^1^Skullsplitter Hunter^1520:1:1,1524:1:1,4338:1:1^
 672^1^0^44^44^1434^0.4756^0.4154^1^Skullsplitter Spiritchaser^1520:1:1,1524:1:1^
@@ -616,6 +618,7 @@ GoldScout-export 9^0pjgxbjovwbd^64
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
+@i^1381^A Mysterious Message
 @i^1411^Withered Staff
 @i^1412^Crude Bastard Sword
 @i^1413^Feeble Sword
@@ -749,6 +752,7 @@ GoldScout-export 9^0pjgxbjovwbd^64
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3374^Calico Belt
+@i^3375^Calico Bracers
 @i^3385^Lesser Mana Potion
 @i^3393^Recipe: Minor Magic Resistance Potion
 @i^3404^Buzzard Wing
@@ -1331,6 +1335,7 @@ GoldScout-export 9^0pjgxbjovwbd^64
 @q^1377^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
+@q^1381^1:12:0
 @q^1411^0:2:0
 @q^1412^0:2:0
 @q^1413^0:2:0
@@ -1464,6 +1469,7 @@ GoldScout-export 9^0pjgxbjovwbd^64
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3374^0:4:0
+@q^3375^0:4:0
 @q^3385^1:0:0
 @q^3393^1:9:0
 @q^3404^1:7:1
@@ -2015,6 +2021,7 @@ GoldScout-export 9^0pjgxbjovwbd^64
 @m^1433^Redridge Mountains
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
+@m^1436^Westfall
 @m^1439^Darkshore
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
@@ -4069,7 +4076,9 @@ GoldScout-export 9^0pjgxbjovwbd^64
 @a^525^229:1
 @a^547^162:2,182:2,202:1,263:1,282:1,286:1,301:1,304:2,305:1,306:1,341:1
 @a^548^268:4,269:1,288:5,289:1
+@a^550^269:1
 @a^578^206:1
+@a^590^268:1
 @a^667^129:2,148:9,149:6,169:4
 @a^669^169:1
 @a^672^169:1
@@ -4449,6 +4458,7 @@ GoldScout-export 9^0pjgxbjovwbd^64
 @t^525^1:325
 @t^547^13:942
 @t^548^11:614
+@t^550^1:51
 @t^578^1:28
 @t^712^2:161
 @t^767^1:157

@@ -1,4 +1,4 @@
-GoldScout-export 9^r7s6oa1o5axf^10
+GoldScout-export 9^r7s6oa1o5axf^11
 588^10^14^34^35^1434^0.2442^0.1190^10^Bloodscalp Scout^2735:1:1,2748:1:1,4306:2:3^16883:3:3
 595^15^20^34^35^1434^0.2464^0.1252^15^Bloodscalp Hunter^2751:1:1,3816:1:1,4306:8:15,4338:1:1^1529:1:1,1710:1:1,4544:2:2,5427:1:1,16883:1:1
 597^3^2^36^37^1434^0.2384^0.1062^3^Bloodscalp Berserker^4306:1:2^
@@ -27,6 +27,8 @@ GoldScout-export 9^r7s6oa1o5axf^10
 1152^15^0^35^36^1434^0.4123^0.2003^15^Snapjaw Crocolisk^770:7:7,3667:6:6,4104:5:5,12037:6:6,248693:1:1^
 2242^0^1^36^36^0^0.0000^0.0000^0^Syndicate Spy^^17124:1:1
 2244^4^2^21^22^1424^0.7827^0.4143^4^Syndicate Shadow Mage^2592:2:2^17124:2:2
+2252^12^0^34^35^1416^0.4948^0.5752^12^Crushridge Ogre^2592:1:2,2843:4:4,3658:3:3,4306:1:1,15286:1:1,248691:1:1,251391:1:1^
+2253^7^0^35^36^1416^0.4939^0.5758^7^Crushridge Brute^2843:2:2,3658:2:2,3771:1:1,4306:2:3^
 2258^1^0^37^37^1416^0.6521^0.4424^1^Stone Fury^4784:1:1,7067:1:1,7448:1:1^
 2260^3^0^21^22^1424^0.7802^0.4306^3^Syndicate Rogue^1802:1:1,2592:2:4^
 2261^5^4^20^21^1424^0.7823^0.4230^5^Syndicate Watchman^1752:1:1,2592:1:2,4306:1:1^5374:1:1,16882:1:1,17124:4:4
@@ -165,10 +167,12 @@ GoldScout-export 9^r7s6oa1o5axf^10
 @i^2749^Green Hills of Stranglethorn - Page 25
 @i^2751^Green Hills of Stranglethorn - Page 27
 @i^2799^Gorilla Fang
+@i^2843^Dirty Knucklebones
 @i^3197^Stonecutter Claymore of the Gorilla
 @i^3385^Lesser Mana Potion
 @i^3399^Vulture Talon
 @i^3404^Buzzard Wing
+@i^3658^Recovered Tome
 @i^3667^Tender Crocolisk Meat
 @i^3712^Turtle Meat
 @i^3770^Mutton Chop
@@ -258,6 +262,7 @@ GoldScout-export 9^r7s6oa1o5axf^10
 @i^14406^Resilient Cord
 @i^14416^Stonecloth Bindings
 @i^15242^Honed Stiletto of the Prophet
+@i^15286^Long Redwood Bow
 @i^15750^Sceptre of Light
 @i^15803^Book of the Ancients
 @i^15849^Ghost-o-plasm
@@ -278,6 +283,7 @@ GoldScout-export 9^r7s6oa1o5axf^10
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
+@i^251391^Plans: Hard Gold Pauldrons
 @i^254432^Carved Centaur Totem
 @i^256036^Handful of Dirt
 @i^256037^Grass Clippings
@@ -329,10 +335,12 @@ GoldScout-export 9^r7s6oa1o5axf^10
 @q^2749^1:12:0
 @q^2751^1:12:0
 @q^2799^1:12:0
+@q^2843^1:12:0
 @q^3197^2:2:0
 @q^3385^1:0:0
 @q^3399^0:15:0
 @q^3404^1:7:1
+@q^3658^1:12:0
 @q^3667^1:7:1
 @q^3712^1:7:1
 @q^3770^1:0:0
@@ -422,6 +430,7 @@ GoldScout-export 9^r7s6oa1o5axf^10
 @q^14406^2:4:0
 @q^14416^2:4:0
 @q^15242^2:2:0
+@q^15286^2:2:0
 @q^15750^1:12:0
 @q^15803^1:12:0
 @q^15849^1:12:0
@@ -442,6 +451,7 @@ GoldScout-export 9^r7s6oa1o5axf^10
 @q^248691^1:0:1
 @q^248692^1:0:1
 @q^248693^1:0:1
+@q^251391^2:9:0
 @q^254432^2:15:0
 @q^256036^0:15:0
 @q^256037^0:15:0
@@ -1747,6 +1757,8 @@ GoldScout-export 9^r7s6oa1o5axf^10
 @a^1151^65:2
 @a^1152^68:9,87:1,88:2,108:3
 @a^2244^175:3,176:1
+@a^2252^209:2,210:3,211:1,229:1,249:5
+@a^2253^210:1,229:2,230:3,249:1
 @a^2258^173:1
 @a^2260^175:2,196:1
 @a^2261^175:3,176:1,195:1

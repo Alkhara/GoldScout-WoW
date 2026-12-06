@@ -1,4 +1,8 @@
-GoldScout-export 9^5bjxfichxycm^2
+GoldScout-export 9^5bjxfichxycm^3
+2244^3^0^21^22^1424^0.6558^0.4856^3^Syndicate Shadow Mage^422:1:1,2589:3:8,5620:1:1^
+2260^4^0^21^22^1424^0.6620^0.4768^4^Syndicate Rogue^2592:2:2,248688:1:1^
+2261^1^0^21^21^1424^0.6666^0.5008^1^Syndicate Watchman^^
+2349^1^0^25^25^1424^0.6393^0.4766^1^Giant Moss Creeper^1081:1:1,2251:1:1^
 3381^3^0^12^13^1413^0.6370^0.4669^3^Southsea Brigand^5107:1:1,15944:1:1^
 3382^3^0^13^14^1413^0.6338^0.4817^3^Southsea Cannoneer^1507:1:1,2589:1:1^
 3385^18^0^15^16^1413^0.6165^0.5504^18^Theramore Marine^414:1:1,1745:1:1,2589:5:9,5498:1:1,5786:1:1^
@@ -14,13 +18,17 @@ GoldScout-export 9^5bjxfichxycm^2
 3812^4^0^19^20^1440^0.1177^0.3145^4^Clattering Crawler^2674:1:1,2675:1:1,3010:3:3,4874:1:1,5523:1:1^
 3814^5^0^20^21^1440^0.1247^0.2954^5^Spined Crawler^2674:3:3,2675:2:2,3010:1:1,5523:2:2,5569:2:2,17057:1:1^
 @i^414^Dalaran Sharp
+@i^422^Dwarven Mild
 @i^929^Healing Potion
+@i^1081^Crisp Spider Meat
 @i^1205^Melon Juice
 @i^1507^Warped Leather Pants
 @i^1745^Laced Mail Vest
 @i^1769^Canvas Shoulderpads
 @i^1770^Canvas Vest
+@i^2251^Gooey Spider Leg
 @i^2589^Linen Cloth
+@i^2592^Wool Cloth
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
 @i^3010^Fine Sand
@@ -32,21 +40,27 @@ GoldScout-export 9^5bjxfichxycm^2
 @i^5498^Small Lustrous Pearl
 @i^5523^Small Barnacled Clam
 @i^5569^Seaweed
+@i^5620^Vial of Innocent Blood
 @i^5786^Pattern: Murloc Scale Belt
 @i^14159^Pagan Shoes of Intellect
 @i^15944^Ancestral Orb
 @i^16646^Shredder Operating Manual - Page 2
 @i^16652^Shredder Operating Manual - Page 8
 @i^17057^Shiny Fish Scales
+@i^248688^Waylaid Crate: Journeyman Textiles
 @i^250989^Recipe: Lesser Mender's Potion
 @q^414^1:0:0
+@q^422^1:0:0
 @q^929^1:0:0
+@q^1081^1:7:1
 @q^1205^1:0:0
 @q^1507^0:4:0
 @q^1745^0:4:0
 @q^1769^0:4:0
 @q^1770^0:4:0
+@q^2251^1:7:1
 @q^2589^1:7:1
+@q^2592^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
 @q^3010^0:15:0
@@ -58,14 +72,17 @@ GoldScout-export 9^5bjxfichxycm^2
 @q^5498^2:7:1
 @q^5523^1:7:0
 @q^5569^0:15:0
+@q^5620^1:12:0
 @q^5786^1:9:0
 @q^14159^2:4:0
 @q^15944^2:4:0
 @q^16646^1:12:0
 @q^16652^1:12:0
 @q^17057^1:15:0
+@q^248688^1:0:1
 @q^250989^1:9:0
 @m^1413^The Barrens
+@m^1424^Hillsbrad Foothills
 @m^1440^Ashenvale
 @c^118^
 @c^858^
@@ -623,6 +640,10 @@ GoldScout-export 9^5bjxfichxycm^2
 @c^285279^
 @c^285280^
 @c^285281^
+@a^2244^192:1,193:1,213:1
+@a^2260^173:1,193:2,213:1
+@a^2261^213:1
+@a^2349^192:1
 @a^3381^172:1,192:2
 @a^3382^192:3
 @a^3385^212:11,232:7
@@ -637,6 +658,10 @@ GoldScout-export 9^5bjxfichxycm^2
 @a^3721^102:1
 @a^3812^102:1,122:3
 @a^3814^102:3,122:2
+@t^2244^3:220
+@t^2260^3:167
+@t^2261^1:22
+@t^2349^1:188
 @t^3385^14:1147
 @t^3386^7:394
 @t^3454^1:14
