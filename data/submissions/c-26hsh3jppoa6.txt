@@ -1,4 +1,4 @@
-GoldScout-export 9^26hsh3jppoa6^29
+GoldScout-export 9^26hsh3jppoa6^30
 1674^1^0^6^7^1420^0.5897^0.4057^1^Rot Hide Gnoll^2589:1:1^
 1765^1^0^11^11^1421^0.4629^0.4463^1^Worg^2672:1:1^
 1766^6^0^11^12^1421^0.5585^0.1179^6^Mottled Worg^2672:5:5,3299:1:1,3300:1:1,6518:1:1^
@@ -81,6 +81,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 3467^3^0^16^16^1413^0.6286^0.4965^3^Baron Longshore^5084:1:1,248702:1:1^
 3471^1^0^16^16^1413^0.5284^0.1043^1^Tinkerer Sniggles^4364:1:2,5089:1:1^
 3475^1^0^16^16^1413^0.5578^0.1701^1^Echeyakee^5100:1:1^
+3928^2^0^20^22^1440^0.7212^0.7493^2^Rotting Slime^3669:1:1,3670:1:1,3674:1:1,16655:1:1^
 3939^2^0^7^8^1413^0.5470^0.2550^2^Razormane Wolf^^
 3988^2^0^19^20^1442^0.6890^0.4426^2^Venture Co. Operator^2589:1:2,2592:1:2,5734:1:1^
 3989^15^0^18^19^1442^0.7067^0.5083^15^Venture Co. Logger^1179:1:1,1767:1:1,1811:1:1,2287:2:2,2589:4:10,2592:1:2,4346:1:1,4571:1:1,14364:1:1^
@@ -120,6 +121,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 11913^8^0^15^16^1442^0.7491^0.8594^8^Grimtotem Sorcerer^2589:4:9^
 11921^1^0^21^21^1442^0.5232^0.7389^1^Besseleth^16192:1:1^
 12432^1^0^14^14^1421^0.5163^0.6425^1^Old Vicejaw^3253:1:1,9756:1:1^
+12856^2^0^23^23^1440^0.7202^0.7445^2^Ashenvale Outrunner^1753:1:1,2592:1:1^
 209797^1^0^20^20^1413^0.6461^0.3895^1^Bruuz^253710:1:1^
 261367^1^0^19^19^1413^0.4198^0.1142^1^Terry Longdrink^^
 261368^8^0^16^17^1413^0.4201^0.1352^8^Kul Tiras Marine^1179:1:1,2589:1:1,2592:1:1^
@@ -168,6 +170,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @i^1740^Laced Mail Bracers
 @i^1741^Laced Cloak
 @i^1748^Linked Chain Bracers
+@i^1753^Linked Chain Vest
 @i^1764^Canvas Shoes
 @i^1766^Canvas Cloak
 @i^1767^Canvas Gloves
@@ -230,6 +233,8 @@ GoldScout-export 9^26hsh3jppoa6^29
 @i^3622^Essence of Nightlash
 @i^3644^Barbaric Cloth Bracers
 @i^3669^Gelatinous Goo
+@i^3670^Large Slimy Bone
+@i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
 @i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
@@ -326,6 +331,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @i^15508^Grunt's Cape of Spirit
 @i^15512^Grunt's Shield of Spirit
 @i^16192^Besseleth's Fang
+@i^16655^Shredder Operating Manual - Page 11
 @i^17056^Light Feather
 @i^211784^Scroll: WUBBA WUBBA
 @i^211785^Scroll: CWAL
@@ -379,6 +385,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @q^1740^0:4:0
 @q^1741^0:4:0
 @q^1748^0:4:0
+@q^1753^0:4:0
 @q^1764^0:4:0
 @q^1766^0:4:0
 @q^1767^0:4:0
@@ -441,6 +448,8 @@ GoldScout-export 9^26hsh3jppoa6^29
 @q^3622^1:12:0
 @q^3644^1:4:0
 @q^3669^0:15:0
+@q^3670^0:15:0
+@q^3674^0:15:0
 @q^3676^0:15:0
 @q^3931^0:15:0
 @q^4306^1:7:1
@@ -537,6 +546,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @q^15508^2:4:0
 @q^15512^2:4:0
 @q^16192^1:12:0
+@q^16655^1:12:0
 @q^17056^1:15:1
 @q^211784^1:0:0
 @q^211785^1:0:0
@@ -555,6 +565,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @m^1413^The Barrens
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
+@m^1440^Ashenvale
 @m^1442^Stonetalon Mountains
 @c^118^
 @c^724^
@@ -1326,6 +1337,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @a^3467^192:3
 @a^3471^50:1
 @a^3475^71:1
+@a^3928^294:2
 @a^3939^90:1,110:1
 @a^3988^174:1,193:1
 @a^3989^174:1,192:3,193:1,194:1,214:6,234:3
@@ -1354,6 +1366,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @a^11913^334:1,335:2,354:3,355:1,375:1
 @a^11921^290:1
 @a^12432^250:1
+@a^12856^294:2
 @a^209797^152:1
 @a^261367^48:1
 @a^261368^48:4,68:4
@@ -1417,6 +1430,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @t^3461^8:1061
 @t^3467^3:266
 @t^3471^1:29
+@t^3928^1:4
 @t^3939^2:61
 @t^3988^2:96
 @t^3989^14:851
@@ -1443,6 +1457,7 @@ GoldScout-export 9^26hsh3jppoa6^29
 @t^11911^6:203
 @t^11912^9:387
 @t^11913^8:388
+@t^12856^2:166
 @t^209797^1:420
 @t^261367^1:3
 @t^261368^8:281
