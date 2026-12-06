@@ -1,4 +1,4 @@
-GoldScout-export 9^kab1upedhj3x^42
+GoldScout-export 9^kab1upedhj3x^43
 1765^1^0^10^11^1421^0.5878^0.0820^1^Worg^2672:1:1,3299:1:1^
 1766^12^0^11^12^1421^0.5375^0.1412^12^Mottled Worg^2672:9:9,3164:3:3,3300:1:1,4677:1:1^
 1769^6^0^10^11^1421^0.5107^0.3933^6^Moonrage Whitescalp^2773:1:1,6520:1:1^
@@ -246,8 +246,11 @@ GoldScout-export 9^kab1upedhj3x^42
 6556^1^0^48^50^1449^0.6843^0.3649^1^Muculent Ooze^11018:1:1^
 6559^2^0^52^54^1449^0.3084^0.5302^2^Glutinous Ooze^8753:1:1,11018:1:1,20763:1:1,20770:1:1^
 6606^2^0^16^16^1413^0.5619^0.0761^2^Overseer Glibby^1811:1:1^
-7039^2^0^53^55^1428^0.5573^0.3683^2^War Reaver^4554:1:1,7912:1:2,8150:1:1,8755:1:1^
+7032^1^0^57^57^1428^0.4147^0.4343^1^Greater Obsidian Elemental^4784:1:1,7067:1:1,7912:1:1,8150:1:1^
+7039^4^0^53^55^1428^0.5791^0.3632^4^War Reaver^4554:1:1,7912:1:2,8150:1:1,8755:1:1,11266:1:1^
+7042^1^0^57^57^1428^0.3405^0.5099^1^Flamescale Dragonspawn^^
 7047^8^0^51^52^1428^0.9045^0.4272^8^Black Broodling^4460:2:2^
+7048^1^0^53^53^1428^0.3769^0.4227^1^Scalding Broodling^4557:1:1^
 7100^8^0^52^53^1448^0.5692^0.1984^8^Warpwood Moss Flayer^3970:1:1,10286:1:1,11503:8:8,14675:1:1^
 7101^7^0^53^54^1448^0.5744^0.1991^7^Warpwood Shredder^3820:1:1,8766:1:1,10286:2:2,10305:1:1,11503:7:7,14494:1:1^
 7110^2^0^51^52^1448^0.3835^0.6656^2^Jadefire Shadowstalker^12662:1:1^
@@ -571,6 +574,7 @@ GoldScout-export 9^kab1upedhj3x^42
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4557^Fiery Gland
 @i^4558^Empty Barrel
 @i^4567^Merc Sword of the Monkey
 @i^4577^Compact Shotgun
@@ -675,6 +679,7 @@ GoldScout-export 9^kab1upedhj3x^42
 @i^6539^Willow Belt of Arcane Wrath
 @i^6543^Willow Bracers of Spirit
 @i^6826^Brilliant Scale
+@i^7067^Elemental Earth
 @i^7068^Elemental Fire
 @i^7070^Elemental Water
 @i^7073^Broken Fang
@@ -759,6 +764,7 @@ GoldScout-export 9^kab1upedhj3x^42
 @i^11018^Un'Goro Soil
 @i^11114^Dinosaur Bone
 @i^11116^A Mangled Journal
+@i^11266^Fractured Elemental Shard
 @i^11318^Atal'ai Haze
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
@@ -1097,6 +1103,7 @@ GoldScout-export 9^kab1upedhj3x^42
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4557^0:15:0
 @q^4558^0:15:0
 @q^4567^2:2:0
 @q^4577^2:2:0
@@ -1201,6 +1208,7 @@ GoldScout-export 9^kab1upedhj3x^42
 @q^6539^2:4:0
 @q^6543^2:4:0
 @q^6826^0:15:0
+@q^7067^1:7:1
 @q^7068^1:7:1
 @q^7070^1:7:1
 @q^7073^0:15:0
@@ -1285,6 +1293,7 @@ GoldScout-export 9^kab1upedhj3x^42
 @q^11018^1:12:0
 @q^11114^1:12:0
 @q^11116^2:15:0
+@q^11266^1:12:0
 @q^11318^1:12:0
 @q^11386^0:15:0
 @q^11387^0:15:0
@@ -3293,8 +3302,11 @@ GoldScout-export 9^kab1upedhj3x^42
 @a^6556^153:1
 @a^6559^146:1,265:1
 @a^6606^31:2
-@a^7039^131:1,171:1
+@a^7032^168:1
+@a^7039^131:1,132:1,151:1,171:1
+@a^7042^206:1
 @a^7047^137:1,158:2,177:2,197:2,198:1
+@a^7048^167:1
 @a^7100^71:5,91:3
 @a^7101^71:3,91:4
 @a^7110^267:2
@@ -3499,7 +3511,10 @@ GoldScout-export 9^kab1upedhj3x^42
 @t^6556^1:90
 @t^6559^1:60
 @t^6606^2:104
+@t^7032^1:88
 @t^7039^1:61
+@t^7042^1:54
+@t^7048^1:34
 @t^7100^8:468
 @t^7101^7:143
 @t^7110^2:84
