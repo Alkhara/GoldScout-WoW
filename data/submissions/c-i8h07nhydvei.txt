@@ -1,10 +1,14 @@
-GoldScout-export 9^i8h07nhydvei^23
+GoldScout-export 9^i8h07nhydvei^24
+113^1^0^5^6^1429^0.4097^0.6943^1^Stonetusk Boar^769:1:1,3171:1:1^
+475^1^0^5^5^1429^0.4156^0.7964^1^Kobold Tunneler^^
+525^3^0^5^6^1429^0.3436^0.7328^3^Mangy Wolf^2672:1:1,3299:3:3^
 704^1^0^2^2^1426^0.2696^0.7635^1^Ragged Timber Wolf^1370:1:1,7073:1:1,7074:1:1^
 705^12^0^1^1^1426^0.2893^0.7415^12^Ragged Young Wolf^750:8:8,1364:2:2,1372:1:1,4865:4:4,7073:6:6,7074:2:2^
 706^14^0^3^4^1426^0.2288^0.7699^14^Frostmane Troll Whelp^117:2:2,1372:1:1,2108:1:1,2589:4:4^
 707^7^0^1^2^1426^0.2962^0.7601^7^Rockjaw Trogg^117:1:1,1374:1:1,2589:2:2^
 708^12^0^3^3^1426^0.2068^0.7390^12^Small Crag Boar^117:2:2,1367:1:1,1369:1:1,1376:1:1,1377:1:1,2650:1:1,2651:1:1,4865:5:5,7098:7:7^
 724^6^0^2^2^1426^0.2983^0.7611^6^Burly Rockjaw Trogg^2651:1:1^
+822^3^0^8^9^1429^0.3737^0.8899^3^Young Forest Bear^3169:1:1,3170:1:1,4865:2:2,7074:1:1^
 1783^11^0^50^51^1422^0.4372^0.6484^11^Skeletal Flayer^12840:3:3,14047:4:7^
 1784^4^0^51^52^1422^0.3808^0.5522^4^Skeletal Sorcerer^8948:1:1,12840:1:1^
 1785^3^0^52^54^1422^0.4697^0.5010^3^Skeletal Terror^13443:1:1,14047:2:3^
@@ -231,6 +235,7 @@ GoldScout-export 9^i8h07nhydvei^23
 @i^556^Buzzard Beak
 @i^750^Tough Wolf Meat
 @i^765^Silverleaf
+@i^769^Chunk of Boar Meat
 @i^1074^Hard Spider Leg Tip
 @i^1364^Ragged Leather Vest
 @i^1367^Ragged Leather Boots
@@ -249,6 +254,11 @@ GoldScout-export 9^i8h07nhydvei^23
 @i^2589^Linen Cloth
 @i^2650^Flimsy Chain Boots
 @i^2651^Flimsy Chain Bracers
+@i^2672^Stringy Wolf Meat
+@i^3169^Chipped Bear Tooth
+@i^3170^Large Bear Tooth
+@i^3171^Broken Boar Tusk
+@i^3299^Fractured Canine
 @i^3404^Buzzard Wing
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
@@ -492,6 +502,7 @@ GoldScout-export 9^i8h07nhydvei^23
 @q^556^0:15:0
 @q^750^1:12:0
 @q^765^1:7:1
+@q^769^1:7:1
 @q^1074^0:15:0
 @q^1364^0:4:0
 @q^1367^0:4:0
@@ -510,6 +521,11 @@ GoldScout-export 9^i8h07nhydvei^23
 @q^2589^1:7:1
 @q^2650^0:4:0
 @q^2651^0:4:0
+@q^2672^1:7:1
+@q^3169^0:15:0
+@q^3170^0:15:0
+@q^3171^0:15:0
+@q^3299^0:15:0
 @q^3404^1:7:1
 @q^3669^0:15:0
 @q^3676^0:15:0
@@ -753,6 +769,7 @@ GoldScout-export 9^i8h07nhydvei^23
 @m^1426^Dun Morogh
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@m^1429^Elwynn Forest
 @m^1435^Swamp of Sorrows
 @m^1437^Wetlands
 @m^1445^Dustwallow Marsh
@@ -1690,12 +1707,16 @@ GoldScout-export 9^i8h07nhydvei^23
 @c^279987^
 @c^279990^
 @c^286152^
+@a^113^268:1
+@a^475^308:1
+@a^525^286:1,287:1,306:1
 @a^704^305:1
 @a^705^285:11,286:1
 @a^706^284:3,304:6,305:5
 @a^707^286:1,305:6
 @a^708^284:12
 @a^724^286:1,305:5
+@a^822^347:3
 @a^1783^207:1,227:5,309:1,310:4
 @a^1784^207:1,227:3
 @a^1785^189:1,209:2
@@ -1813,12 +1834,15 @@ GoldScout-export 9^i8h07nhydvei^23
 @a^264306^307:1
 @a^276138^268:1,289:1,290:1
 @a^278137^293:4
+@t^475^1:125
+@t^525^3:306
 @t^704^1:27
 @t^705^10:189
 @t^706^14:386
 @t^707^6:94
 @t^708^12:744
 @t^724^6:252
+@t^822^3:208
 @t^1783^11:567
 @t^1784^4:361
 @t^1785^3:17

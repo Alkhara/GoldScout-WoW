@@ -1,4 +1,4 @@
-GoldScout-export 9^y2l3m73d9z0r^75
+GoldScout-export 9^y2l3m73d9z0r^76
 92^1^0^40^40^1418^0.4262^0.7841^1^Elemental de roca^4553:1:1,4784:1:1,7067:1:1^
 588^1^0^35^35^1434^0.2467^0.1064^1^Explorador Sangrapellejo^^
 597^4^0^36^37^1434^0.2396^0.1020^4^Rabioso Sangrapellejo^^
@@ -210,6 +210,8 @@ GoldScout-export 9^y2l3m73d9z0r^75
 3927^2^0^0^0^0^0.0000^0.0000^0^^253948:1:1,273647:2:2^
 3939^1^0^8^8^1413^0.5763^0.2337^1^Lobo Crines de Acero^^
 3947^1^0^0^0^0^0.0000^0.0000^0^^2991:1:1^
+4005^2^0^16^17^1442^0.5681^0.7644^2^Trepador Musgondo^1081:1:1,3174:1:1,3931:1:1,248704:1:1^
+4007^3^0^17^18^1442^0.5267^0.7371^3^Escupetósigo Musgondo^1081:2:2,3174:1:1,3931:1:1^
 4128^6^0^22^23^1413^0.4577^0.7843^6^Acechador Dentecenado^3301:2:2,3402:2:2,5635:2:2^
 4196^24^0^49^50^1446^0.4109^0.5169^24^Enjambre silítido^^
 4274^2^0^0^0^0^0.0000^0.0000^0^^1015:1:1,3230:1:1,3301:1:1,3402:1:1,6340:1:1^
@@ -397,6 +399,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 11521^4^0^37^38^1443^0.5308^0.5988^4^Aparecido kodo^^
 11560^7^0^38^39^2652^0.3345^0.2572^7^Espectro centauro^15849:7:7^
 11562^2^0^33^34^1443^0.2630^0.8079^2^Reptador Golpeseco^^
+11921^1^0^21^21^1442^0.5262^0.7185^1^Besseleth^1081:1:1,3174:1:1,3182:1:1,16192:1:1^
 11937^5^0^38^38^1443^0.5214^0.7946^5^Guardián del portal de demonios^4306:2:6,4338:1:1,4607:1:1^
 12046^1^0^49^49^1446^0.4144^0.5782^1^Gor'marok el Devastador^^
 12876^1^0^0^0^0^0.0000^0.0000^0^^16782:1:1^
@@ -474,6 +477,8 @@ GoldScout-export 9^y2l3m73d9z0r^75
 263196^3^0^0^0^0^0.0000^0.0000^0^^1708:1:1,9902:1:1,213544:1:1^
 263886^1^0^0^0^0^0.0000^0.0000^0^^274611:1:1^
 263899^1^0^0^0^0^0.0000^0.0000^0^^4306:1:3^
+264081^7^0^28^28^1412^0.3179^0.1087^5^Tejedora del Alto Penumbroso^878:4:4,1081:2:2,1475:1:1,3182:2:2,3931:1:1,273181:3:3^
+264083^6^0^28^29^1412^0.3226^0.1215^2^Soldado del Alto Penumbroso^3167:1:1,3174:5:5,5465:5:5^
 264773^1^0^0^0^1415^0.0000^0.0000^0^^286430:1:1^
 266849^5^0^5^6^1411^0.5144^0.6132^5^Rondador sombrarrisco^1476:3:3,5465:3:4^
 266850^5^0^5^6^1411^0.5135^0.5816^5^Trepador sombrarrisco^828:1:1,1476:1:1,2590:3:3^
@@ -499,11 +504,13 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @i^818^Ojo de tigre
 @i^828^Faltriquera azul pequeña
 @i^858^Poción de sanación inferior
+@i^878^Hilera del tamaño de un puño
 @i^929^Poción de sanación
 @i^935^Espada corta de guardia nocturno
 @i^955^Pergamino de intelecto
 @i^1015^Costillar de lobo magro
 @i^1074^Punta de pata de araña dura
+@i^1081^Carne de araña crujiente
 @i^1155^Vara del Insomne
 @i^1181^Pergamino de espíritu
 @i^1205^Zumo de melón
@@ -636,6 +643,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @i^3173^Carne de oso
 @i^3174^Icor de araña
 @i^3180^Escama de raptor con motas
+@i^3182^Seda de araña
 @i^3187^Kris de sacrificio de aguante
 @i^3195^Hacha de batalla barbárica de sanación
 @i^3199^Destripador de batalla del gorila
@@ -687,6 +695,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @i^3916^Collar de hueso partido
 @i^3927^Queso cheddar curado bueno
 @i^3928^Poción de sanación excelente
+@i^3931^Colmillo de araña envenenado
 @i^3936^Cinturón de ganchillo
 @i^3937^Botas de ganchillo
 @i^3938^Brazales de ganchillo
@@ -1052,6 +1061,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @i^15636^Cinturón formidable del bandido
 @i^15798^Diente de ogro astillado
 @i^15849^Ectoplasma
+@i^16192^Colmillo de Besseleth
 @i^16782^Globo de agua extraño
 @i^16967^Ahi de Feralas
 @i^16968^Artillero Sar'theris
@@ -1102,6 +1112,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @i^248698^Cajón arrebatado: Textiles de artesano
 @i^248699^Cajón arrebatado: Curiosidades de artesano
 @i^248702^Cajón arrebatado: Tejidos de aprendiz
+@i^248704^Cajón arrebatado: Piezas de aprendiz
 @i^248707^Cajón arrebatado: Piezas de oficial
 @i^248710^Cajón arrebatado: Piezas de experto
 @i^248711^Cajón arrebatado: Tejidos de artesano
@@ -1136,6 +1147,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @i^273007^Botos de abismo
 @i^273096^Plano: expositor de curtido
 @i^273101^Plano: hoguera de experto
+@i^273181^Seda cristalina
 @i^273289^Taparrabos de ogro
 @i^273297^Martillo goblin
 @i^273298^Catalejo de Mirón
@@ -1199,11 +1211,13 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @q^818^2:7:1
 @q^828^1:1:0
 @q^858^1:0:0
+@q^878^0:7:0
 @q^929^1:0:0
 @q^935^3:2:0
 @q^955^1:0:0
 @q^1015^1:7:1
 @q^1074^0:15:0
+@q^1081^1:7:1
 @q^1155^3:2:0
 @q^1181^1:0:0
 @q^1205^1:0:0
@@ -1336,6 +1350,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @q^3173^1:7:1
 @q^3174^1:7:1
 @q^3180^0:15:0
+@q^3182^1:7:1
 @q^3187^2:2:0
 @q^3195^2:2:0
 @q^3199^2:2:0
@@ -1387,6 +1402,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @q^3916^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
+@q^3931^0:15:0
 @q^3936^0:4:0
 @q^3937^0:4:0
 @q^3938^0:4:0
@@ -1752,6 +1768,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @q^15636^2:4:0
 @q^15798^0:15:0
 @q^15849^1:12:0
+@q^16192^1:12:0
 @q^16782^2:12:0
 @q^16967^1:15:0
 @q^16968^1:12:0
@@ -1802,6 +1819,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @q^248698^1:0:1
 @q^248699^1:0:1
 @q^248702^2:0:1
+@q^248704^2:0:1
 @q^248707^2:0:1
 @q^248710^2:0:1
 @q^248711^2:0:1
@@ -1836,6 +1854,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @q^273007^3:4:0
 @q^273096^2:9:0
 @q^273101^2:9:0
+@q^273181^1:12:0
 @q^273289^3:4:0
 @q^273297^3:2:0
 @q^273298^3:4:0
@@ -1898,6 +1917,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @m^1434^Vega de Tuercespina
 @m^1435^Pantano de las Penas
 @m^1440^Vallefresno
+@m^1442^Sierra Espolón
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Marjal Revolcafango
@@ -3333,6 +3353,8 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @a^3814^102:1,122:2
 @a^3844^308:1
 @a^3939^91:1
+@a^4005^311:2
+@a^4007^290:3
 @a^4128^308:2,309:2,329:2
 @a^4196^146:1,147:4,166:2,167:3,186:6,271:5,291:2,310:1
 @a^4282^136:1
@@ -3467,6 +3489,7 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @a^11521^230:2,250:2
 @a^11560^106:7
 @a^11562^325:2
+@a^11921^290:1
 @a^11937^290:1,310:1,330:3
 @a^12046^228:1
 @a^12922^90:1,110:2
@@ -3478,6 +3501,8 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @a^256798^188:1
 @a^260429^88:1
 @a^262397^104:1
+@a^264081^26:1,46:4
+@a^264083^46:2
 @a^266849^229:1,250:4
 @a^266850^210:1,230:2,250:2
 @a^266851^230:1
@@ -3571,6 +3596,8 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @t^3812^1:210
 @t^3814^2:77
 @t^3844^1:10
+@t^4005^1:18
+@t^4007^3:110
 @t^4128^6:448
 @t^4196^23:568
 @t^4328^1:16
@@ -3667,10 +3694,13 @@ GoldScout-export 9^y2l3m73d9z0r^75
 @t^8675^2:85
 @t^8996^3:70
 @t^9683^1:87
+@t^11921^1:34
 @t^12046^1:38
 @t^14748^1:290
 @t^16093^2:1
 @t^222233^1:57
+@t^264081^6:205
+@t^264083^6:314
 @t^266849^5:281
 @t^266850^5:277
 @t^266851^1:89
