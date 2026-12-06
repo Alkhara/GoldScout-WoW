@@ -1,4 +1,4 @@
-GoldScout-export 9^yglhihtfpty4^22
+GoldScout-export 9^yglhihtfpty4^23
 660^2^0^37^37^1434^0.2407^0.1070^2^Bloodscalp Witch Doctor^2749:1:1^
 667^9^0^39^40^1434^0.4727^0.4069^9^Skullsplitter Warrior^1520:4:4,1524:3:3,2750:1:1,3916:2:2,4306:5:10,248710:1:1^
 669^7^0^41^42^1434^0.4481^0.4206^7^Skullsplitter Hunter^1520:1:1,2732:1:1,4306:1:1,4338:2:2^
@@ -144,7 +144,10 @@ GoldScout-export 9^yglhihtfpty4^22
 14467^1^0^55^55^1448^0.4530^0.3550^1^Kroshius^18625:1:1^
 16042^1^0^0^0^0^0.0000^0.0000^0^^22335:1:1,22337:1:1^
 213795^1^0^40^40^1418^0.2259^0.6753^1^Gharrik^5116:1:1,211293:1:1^
+252802^1^0^8^9^2521^0.4625^0.7765^1^Hungry Bandit^2589:1:1,252031:1:2^
+252820^12^0^8^9^2521^0.4469^0.7354^12^Bandit Highwayman^1416:1:1,2589:2:3,4674:1:1,252022:3:5,252028:1:1,252030:2:3,252031:3:5,252032:3:4,253596:7:7^
 254560^28^0^39^40^2548^0.4854^0.4813^28^Twilight Shadowmancer^3801:1:1,4306:12:24,4338:1:1,5429:2:2,5431:2:2,6438:1:1,213547:1:1,265745:3:3,267073:1:1^
+254588^1^0^9^9^2521^0.6852^0.6213^1^Windsong Crawler^1412:1:1,4873:1:1,211786:1:1,257941:1:1^
 255769^13^0^37^38^2548^0.3065^0.6000^13^Redridge Brute^3798:1:1,4306:4:10,20763:1:1,265358:7:7^
 255770^16^0^36^37^2548^0.3022^0.6030^16^Redridge Mystic^3402:2:2,4306:4:9,4338:1:1,9355:1:1,265358:10:10^
 255772^9^0^36^37^2548^0.2839^0.6067^9^Redridge Trapper^4306:1:3,9355:1:1,265358:3:3^
@@ -208,6 +211,8 @@ GoldScout-export 9^yglhihtfpty4^22
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
+@i^1412^Crude Bastard Sword
+@i^1416^Rusty Hatchet
 @i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1520^Troll Sweat
@@ -290,9 +295,11 @@ GoldScout-export 9^yglhihtfpty4^22
 @i^4603^Raw Spotted Yellowtail
 @i^4608^Raw Black Truffle
 @i^4636^Strong Iron Lockbox
+@i^4674^Tribal Cloak
 @i^4721^Insignia Mantle
 @i^4791^Enchanted Water
 @i^4865^Ruined Pelt
+@i^4873^Dry Hardened Barnacle
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
@@ -455,6 +462,7 @@ GoldScout-export 9^yglhihtfpty4^22
 @i^22337^Shroud of Domination
 @i^22410^Gauntlets of Deftness
 @i^211293^Crimson Trophy Quill
+@i^211786^Scroll: CHAP BALK WELLES
 @i^213544^Scroll: TOPAZ YORAK
 @i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
@@ -466,6 +474,13 @@ GoldScout-export 9^yglhihtfpty4^22
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248710^Waylaid Crate: Expert Parts
 @i^248713^Waylaid Crate: Artisan Parts
+@i^252022^Galestrider Jerky
+@i^252028^Fresh Gustberry Bread
+@i^252030^Pungent Skycheddar
+@i^252031^Crisp Spring Water
+@i^252032^Red Delicious Stormapple
+@i^253596^Blood-Stained Bandit Mask
+@i^257941^Windsong Crawler Meat
 @i^258323^Missing Mail
 @i^262889^Sealed Expert's Writ
 @i^263972^Woodworker's Axe
@@ -505,6 +520,8 @@ GoldScout-export 9^yglhihtfpty4^22
 @q^1377^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
+@q^1412^0:2:0
+@q^1416^0:2:0
 @q^1464^0:15:0
 @q^1477^1:0:0
 @q^1520^0:15:0
@@ -587,9 +604,11 @@ GoldScout-export 9^yglhihtfpty4^22
 @q^4603^1:7:1
 @q^4608^1:0:0
 @q^4636^2:15:0
+@q^4674^1:4:0
 @q^4721^2:4:0
 @q^4791^1:0:0
 @q^4865^0:15:0
+@q^4873^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
 @q^5128^0:15:0
@@ -752,6 +771,7 @@ GoldScout-export 9^yglhihtfpty4^22
 @q^22337^3:4:0
 @q^22410^3:4:0
 @q^211293^1:12:0
+@q^211786^1:0:0
 @q^213544^1:0:0
 @q^213546^1:0:0
 @q^213547^1:0:0
@@ -763,6 +783,13 @@ GoldScout-export 9^yglhihtfpty4^22
 @q^248697^1:0:1
 @q^248710^2:0:1
 @q^248713^2:0:1
+@q^252022^1:0:0
+@q^252028^1:0:0
+@q^252030^1:0:0
+@q^252031^1:0:0
+@q^252032^1:0:0
+@q^253596^1:12:0
+@q^257941^1:12:0
 @q^258323^1:12:0
 @q^262889^3:0:0
 @q^263972^1:12:0
@@ -805,6 +832,7 @@ GoldScout-export 9^yglhihtfpty4^22
 @m^1448^Felwood
 @m^1452^Winterspring
 @m^1459^Alterac Valley
+@m^2521^Zephras Isle
 @m^2548^Riverglades
 @c^118^
 @c^724^
@@ -1591,7 +1619,10 @@ GoldScout-export 9^yglhihtfpty4^22
 @a^14123^73:4,93:12,113:32
 @a^14467^149:1
 @a^213795^264:1
+@a^252802^309:1
+@a^252820^288:6,289:5,308:1
 @a^254560^169:1,189:19,190:1,208:1,209:6
+@a^254588^253:1
 @a^255769^225:4,226:5,245:1,246:1,266:2
 @a^255770^225:8,226:3,245:1,246:2,266:2
 @a^255772^225:6,226:1,246:1,283:1
@@ -1651,6 +1682,7 @@ GoldScout-export 9^yglhihtfpty4^22
 @t^7460^9:503
 @t^7523^5:268
 @t^7524^5:168
+@t^252820^12:761
 @f^1413^0^7^184^6303:3:3,6358:1:1,6361:3:3^152:7
 @f^1434^0^36^193^3820:6:16,4603:2:2,6358:4:4,6359:2:2,6362:7:9,8365:1:1,13422:2:4,21150:4:4,21151:1:2,21228:11:13^84:2,85:1,105:2,106:2,126:3,146:8,165:3,184:3,225:4,244:4,264:4
 @f^1444^0^36^217^3820:3:6,4603:6:7,6359:2:2,7973:2:2,13422:16:36,13754:2:3,21151:1:2,21228:13:19^126:10,148:7,209:19

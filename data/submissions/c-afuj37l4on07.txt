@@ -1,4 +1,4 @@
-GoldScout-export 9^afuj37l4on07^20
+GoldScout-export 9^afuj37l4on07^21
 587^3^0^33^34^1434^0.2966^0.1934^3^Bloodscalp Warrior^1519:2:2,1520:1:1,2730:1:1,4306:1:2,4338:1:1^
 588^2^0^34^35^1434^0.2306^0.1173^2^Bloodscalp Scout^1519:1:1,3771:1:1,4306:1:1^
 597^1^0^37^37^1434^0.2473^0.0912^1^Bloodscalp Berserker^1519:1:1^
@@ -68,6 +68,14 @@ GoldScout-export 9^afuj37l4on07^20
 4674^8^0^32^33^1443^0.7642^0.2074^8^Hatefury Shadowstalker^1708:1:1,3785:1:1,4306:1:2,4338:1:1,6246:2:2,6247:2:2,14587:1:1^
 4675^7^0^32^33^1443^0.7720^0.2171^7^Hatefury Hellcaller^4306:3:3,6246:2:2,6247:3:3^
 4696^1^0^30^30^1443^0.5748^0.2030^1^Scorpashi Snapper^19938:1:1^
+5234^2^0^43^44^1444^0.5828^0.6628^2^Gordunni Mauler^4599:1:1^
+5236^4^0^44^45^1444^0.6010^0.6812^4^Gordunni Shaman^15626:1:1,255725:1:1^
+5238^2^0^45^46^1444^0.6085^0.6958^2^Gordunni Battlemaster^4306:1:2^
+5239^1^0^45^46^1444^0.6010^0.6718^1^Gordunni Mage-Lord^^
+5240^4^0^43^44^1444^0.5929^0.6526^4^Gordunni Warlock^4338:2:4^
+5292^8^0^43^44^1444^0.5478^0.5646^8^Feral Scar Yeti^4599:1:1,8973:1:1^
+5293^2^0^45^46^1444^0.5238^0.5884^2^Hulking Feral Scar^^
+5295^4^0^44^45^1444^0.5298^0.5719^4^Enraged Feral Scar^248691:1:1^
 5331^5^0^42^43^1444^0.2591^0.5204^5^Hatecrest Warrior^7973:2:2,9247:4:4,17058:1:1^
 5332^3^0^41^42^1444^0.2588^0.5406^3^Hatecrest Wave Rider^7973:1:1,9247:2:2,17058:1:1^
 5333^18^0^44^45^1444^0.2645^0.6767^18^Hatecrest Serpent Guard^6149:1:1,7973:8:8,17058:6:6^
@@ -282,6 +290,7 @@ GoldScout-export 9^afuj37l4on07^20
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
+@i^4599^Cured Ham Steak
 @i^4603^Raw Spotted Yellowtail
 @i^4607^Delicious Cave Mold
 @i^4637^Steel Lockbox
@@ -330,6 +339,7 @@ GoldScout-export 9^afuj37l4on07^20
 @i^8194^Goblin Nutcracker of the Owl
 @i^8395^Pattern: Tough Scorpid Breastplate
 @i^8483^Wastewander Water Pouch
+@i^8973^Thick Yeti Hide
 @i^9247^Hatecrest Naga Scale
 @i^9248^Mysterious Relic
 @i^9355^Hoop Earring
@@ -360,6 +370,7 @@ GoldScout-export 9^afuj37l4on07^20
 @i^15244^Razor Blade of the Eagle
 @i^15260^Stone Hammer of the Beast
 @i^15589^Steadfast Stompers of the Beast
+@i^15626^Gryphon Mail Greaves of the Channeler
 @i^15798^Chipped Ogre Teeth
 @i^15878^Rackmore's Silver Key
 @i^17057^Shiny Fish Scales
@@ -381,6 +392,7 @@ GoldScout-export 9^afuj37l4on07^20
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
 @i^254432^Carved Centaur Totem
+@i^255725^Manual: Superior Healing Potion
 @i^260347^Tattered Journal
 @i^262889^Sealed Expert's Writ
 @i^265357^Snargl's Snout
@@ -522,6 +534,7 @@ GoldScout-export 9^afuj37l4on07^20
 @q^4582^1:12:0
 @q^4583^0:15:0
 @q^4585^0:15:0
+@q^4599^1:0:0
 @q^4603^1:7:1
 @q^4607^1:0:0
 @q^4637^2:15:0
@@ -570,6 +583,7 @@ GoldScout-export 9^afuj37l4on07^20
 @q^8194^2:2:0
 @q^8395^2:9:0
 @q^8483^1:12:0
+@q^8973^1:12:0
 @q^9247^1:12:0
 @q^9248^1:12:0
 @q^9355^0:15:0
@@ -600,6 +614,7 @@ GoldScout-export 9^afuj37l4on07^20
 @q^15244^2:2:0
 @q^15260^2:2:0
 @q^15589^2:4:0
+@q^15626^2:4:0
 @q^15798^0:15:0
 @q^15878^1:12:0
 @q^17057^1:15:0
@@ -621,6 +636,7 @@ GoldScout-export 9^afuj37l4on07^20
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^254432^2:15:0
+@q^255725^2:9:0
 @q^260347^1:15:0
 @q^262889^3:0:0
 @q^265357^1:12:0
@@ -2037,6 +2053,14 @@ GoldScout-export 9^afuj37l4on07^20
 @a^4674^74:2,75:1,95:3,115:2
 @a^4675^74:1,75:1,95:5
 @a^4696^91:1
+@a^5234^271:2
+@a^5236^271:3,292:1
+@a^5238^272:1,292:1
+@a^5239^272:1
+@a^5240^251:2,271:2
+@a^5292^211:1,230:3,231:4
+@a^5293^230:2
+@a^5295^230:4
 @a^5331^185:1,205:4
 @a^5332^205:2,225:1
 @a^5333^244:1,265:17
@@ -2130,6 +2154,9 @@ GoldScout-export 9^afuj37l4on07^20
 @t^783^1:35
 @t^784^1:154
 @t^3560^3:46
+@t^5234^1:35
+@t^5292^4:100
+@t^5295^1:108
 @t^5331^5:217
 @t^5332^3:131
 @t^5333^18:590
