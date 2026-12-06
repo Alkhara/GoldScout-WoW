@@ -1,11 +1,15 @@
-GoldScout-export 9^fubltfte0gjq^6
+GoldScout-export 9^fubltfte0gjq^7
 92^8^0^39^40^1418^0.1729^0.4045^8^Rock Elemental^4552:2:2,4553:2:2,4627:3:3,4784:7:7,7912:3:3^
+687^20^0^40^41^1434^0.3257^0.3926^20^Jungle Stalker^3863:10:10,4461:7:7,4586:4:4,4587:5:5,5637:3:3,8146:1:1,12184:11:11^
+690^1^0^39^39^1434^0.3167^0.3695^1^Cold Eye Basilisk^1701:1:1,11386:1:1^
 742^3^0^41^42^1435^0.6276^0.6091^3^Green Wyrmkin^5803:2:2^
 743^3^0^42^43^1435^0.6401^0.5974^3^Wyrmkin Dreamwalker^^
 744^1^0^42^43^1435^0.6335^0.4345^1^Green Scalebane^^
 745^1^0^44^44^1435^0.7552^0.6527^1^Scalebane Captain^5803:1:1^
 766^1^0^41^41^1435^0.5953^0.5499^1^Tangled Horror^^
 769^1^0^40^40^1435^0.6551^0.6349^1^Deathstrike Tarantula^12205:1:1,213529:1:1^
+854^1^0^36^36^1434^0.3192^0.4163^1^Young Jungle Stalker^3685:1:1,4461:1:1^
+1151^1^0^35^36^1434^0.3432^0.3168^1^Saltwater Crocolisk^770:1:1,3667:1:1^
 2701^7^0^38^39^1418^0.2915^0.5532^7^Dustbelcher Ogre^4306:4:9,211269:2:2,278515:1:1^
 2715^4^0^39^40^1418^0.3103^0.5802^4^Dustbelcher Brute^4306:1:2,4338:1:1,211269:1:1^
 2729^36^0^39^40^1418^0.2567^0.6283^36^Elder Crag Coyote^4582:6:6,4583:5:5,5637:6:6,6166:30:30,7846:8:10,8146:1:1,9902:1:1,12203:15:15,248694:1:1^
@@ -49,23 +53,30 @@ GoldScout-export 9^fubltfte0gjq^6
 @i^1464^Buzzard Talon
 @i^1686^Bristly Whisker
 @i^1688^Long Soft Tail
+@i^1701^Curved Basilisk Claw
 @i^2295^Large Boar Tusk
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
+@i^3667^Tender Crocolisk Meat
+@i^3685^Raptor Egg
 @i^3782^Large War Club
 @i^3785^Keen Axe
 @i^3803^Hardened Cloak
 @i^3804^Hardened Leather Gloves
+@i^3863^Jungle Stalker Feather
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4422^Scroll of Stamina III
 @i^4460^Ripped Wing Webbing
+@i^4461^Raptor Hide
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
 @i^4580^Sabertooth Fang
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
+@i^4586^Smooth Raptor Skin
+@i^4587^Tribal Raptor Feathers
 @i^4603^Raw Spotted Yellowtail
 @i^4626^Small Stone Shard
 @i^4627^Large Stone Slab
@@ -92,9 +103,11 @@ GoldScout-export 9^fubltfte0gjq^6
 @i^8150^Deeprock Salt
 @i^9355^Hoop Earring
 @i^9902^Jazeraint Helm of the Whale
+@i^11386^Squishy Basilisk Eye
 @i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
 @i^12037^Mystery Meat
+@i^12184^Raptor Flesh
 @i^12202^Tiger Meat
 @i^12203^Red Wolf Meat
 @i^12205^White Spider Meat
@@ -121,23 +134,30 @@ GoldScout-export 9^fubltfte0gjq^6
 @q^1464^0:15:0
 @q^1686^0:15:0
 @q^1688^0:15:0
+@q^1701^0:15:0
 @q^2295^0:15:0
 @q^3403^0:15:0
 @q^3404^1:7:1
+@q^3667^1:7:1
+@q^3685^1:7:1
 @q^3782^0:2:0
 @q^3785^0:2:0
 @q^3803^0:4:0
 @q^3804^0:4:0
+@q^3863^1:12:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4422^1:0:0
 @q^4460^0:15:0
+@q^4461^1:7:1
 @q^4552^0:15:0
 @q^4553^0:15:0
 @q^4580^0:15:0
 @q^4582^1:12:0
 @q^4583^0:15:0
 @q^4585^0:15:0
+@q^4586^0:15:0
+@q^4587^0:15:0
 @q^4603^1:7:1
 @q^4626^1:12:0
 @q^4627^1:12:0
@@ -164,9 +184,11 @@ GoldScout-export 9^fubltfte0gjq^6
 @q^8150^1:7:1
 @q^9355^0:15:0
 @q^9902^2:4:0
+@q^11386^0:15:0
 @q^11416^0:15:0
 @q^11418^0:15:0
 @q^12037^1:7:1
+@q^12184^1:7:1
 @q^12202^1:7:1
 @q^12203^1:7:1
 @q^12205^1:7:1
@@ -188,6 +210,7 @@ GoldScout-export 9^fubltfte0gjq^6
 @q^278515^1:12:0
 @q^281052^1:12:0
 @m^1418^Badlands
+@m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^2548^Riverglades
 @c^118^
@@ -376,12 +399,16 @@ GoldScout-export 9^fubltfte0gjq^6
 @c^279982^
 @c^286152^
 @a^92^122:2,142:4,143:1,287:1
+@a^687^146:13,166:7
+@a^690^146:1
 @a^742^231:1,252:1,253:1
 @a^743^211:1,232:1,274:1
 @a^744^172:1
 @a^745^275:1
 @a^766^211:1
 @a^769^253:1
+@a^854^166:1
+@a^1151^126:1
 @a^2701^205:5,225:2
 @a^2715^205:1,226:1,246:2
 @a^2729^205:8,223:2,224:3,241:1,242:5,245:2,246:2,262:1,266:2,285:1,286:6,287:3
@@ -420,11 +447,14 @@ GoldScout-export 9^fubltfte0gjq^6
 @a^268831^153:1,154:1
 @a^270664^247:4,267:1,287:1
 @t^92^7:247
+@t^687^20:1028
+@t^690^1:65
 @t^742^2:52
 @t^743^3:133
 @t^745^1:52
 @t^766^1:61
 @t^769^1:24
+@t^854^1:59
 @t^2701^7:282
 @t^2715^4:158
 @t^2729^36:1818
