@@ -1,4 +1,4 @@
-GoldScout-export 9^yjvffo9ugg8i^52
+GoldScout-export 9^yjvffo9ugg8i^53
 92^13^0^39^40^1418^0.1716^0.3827^13^Rock Elemental^4552:2:2,4553:5:5,4627:3:3,4784:5:5,7848:3:3,8150:2:2^
 587^16^0^33^34^1434^0.3189^0.1755^16^Bloodscalp Warrior^1519:3:3,1520:3:3,1708:1:1,1710:1:1,2592:1:1,2740:1:1,2751:1:1,3771:1:1,3901:2:2,3915:6:6,4306:3:4,8746:1:1,213547:1:1^
 588^4^0^34^35^1434^0.2352^0.1172^4^Bloodscalp Scout^3771:1:1,3901:1:1,4306:3:4^
@@ -136,6 +136,7 @@ GoldScout-export 9^yjvffo9ugg8i^52
 2831^5^0^39^41^1418^0.2187^0.6021^5^Giant Buzzard^1464:2:2,3404:1:1,5116:2:2,5829:1:1,12037:2:2^
 2919^1^0^45^45^1418^0.2567^0.4523^1^Fam'retor Guardian^4784:1:1,4847:1:1^
 2944^1^0^41^42^1418^0.5175^0.5436^1^Boss Tho'grun^4640:1:1^
+2955^7^0^1^2^1412^0.4646^0.7698^7^Plainstrider^1366:1:1,1372:1:1,1377:1:1,2651:1:1,4739:7:7,4740:7:7,4757:4:4,7096:3:3,7097:2:2^
 3226^3^0^10^11^1411^0.5055^0.1274^3^Corrupted Scorpid^^
 3560^10^0^0^0^1434^0.2682^0.1356^7^Healing Ward^^
 3743^1^0^23^23^1440^0.5595^0.6484^1^Foulweald Warrior^^
@@ -437,6 +438,9 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @i^1081^Crisp Spider Meat
 @i^1205^Melon Juice
 @i^1207^Murphstar of the Prophet
+@i^1366^Ragged Leather Pants
+@i^1372^Ragged Cloak
+@i^1377^Frayed Gloves
 @i^1464^Buzzard Talon
 @i^1475^Small Venom Sac
 @i^1519^Bloodscalp Ear
@@ -479,6 +483,7 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2633^Jungle Remedy
+@i^2651^Flimsy Chain Bracers
 @i^2677^Boar Ribs
 @i^2725^Green Hills of Stranglethorn - Page 1
 @i^2730^Green Hills of Stranglethorn - Page 6
@@ -630,6 +635,9 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @i^4707^Lambent Scale Girdle
 @i^4708^Bright Belt
 @i^4719^Nightsky Cloak
+@i^4739^Plainstrider Meat
+@i^4740^Plainstrider Feather
+@i^4757^Cracked Egg Shells
 @i^4784^Lifeless Stone
 @i^4847^Lotwil's Shackles of Elemental Binding
 @i^5113^Mark of the Syndicate
@@ -675,6 +683,8 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @i^7067^Elemental Earth
 @i^7072^Naga Scale
 @i^7075^Core of Earth
+@i^7096^Plucked Feather
+@i^7097^Leg Meat
 @i^7368^Elder's Pants of Fiery Wrath
 @i^7431^Twilight Pants of the Sorcerer
 @i^7459^Knight's Pauldrons of the Boar
@@ -901,6 +911,9 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @q^1081^1:7:1
 @q^1205^1:0:0
 @q^1207^2:2:0
+@q^1366^0:4:0
+@q^1372^0:4:0
+@q^1377^0:4:0
 @q^1464^0:15:0
 @q^1475^1:7:1
 @q^1519^1:12:0
@@ -943,6 +956,7 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2633^1:0:0
+@q^2651^0:4:0
 @q^2677^1:7:1
 @q^2725^1:12:0
 @q^2730^1:12:0
@@ -1094,6 +1108,9 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @q^4707^2:4:0
 @q^4708^2:4:0
 @q^4719^2:4:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4757^0:15:0
 @q^4784^0:15:0
 @q^4847^1:12:0
 @q^5113^0:15:0
@@ -1139,6 +1156,8 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @q^7067^1:7:1
 @q^7072^1:7:1
 @q^7075^1:7:1
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7368^2:4:0
 @q^7431^2:4:0
 @q^7459^2:4:0
@@ -1680,6 +1699,7 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @a^2831^183:2,245:1,282:1,286:1
 @a^2919^185:1
 @a^2944^210:1
+@a^2955^309:7
 @a^3226^50:3
 @a^3560^24:5,44:1,169:1
 @a^3743^251:1
@@ -1869,6 +1889,7 @@ GoldScout-export 9^yjvffo9ugg8i^52
 @t^2830^2:261
 @t^2831^4:566
 @t^2944^1:93
+@t^2955^6:108
 @t^3560^1:302
 @t^4844^16:1867
 @t^4845^1:53
