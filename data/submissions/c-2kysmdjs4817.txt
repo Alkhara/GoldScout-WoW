@@ -1,4 +1,4 @@
-GoldScout-export 9^2kysmdjs4817^23
+GoldScout-export 9^2kysmdjs4817^24
 30^2^0^5^6^1429^0.4183^0.7283^2^Forest Spider^1476:1:1,5465:2:3^
 40^19^0^6^7^1429^0.5213^0.6752^19^Kobold Miner^118:1:1,772:3:3,773:2:2,1389:1:1,1422:1:1,2212:1:1,2589:4:5^
 46^6^0^9^10^1429^0.7945^0.5784^6^Murloc Forager^779:4:4,780:5:5,1415:1:1,2773:1:1,6303:1:1^
@@ -274,6 +274,7 @@ GoldScout-export 9^2kysmdjs4817^23
 @i^3805^Hardened Leather Pants
 @i^3813^Double Mail Pants
 @i^3816^Reflective Heater
+@i^3820^Stranglekelp
 @i^3827^Mana Potion
 @i^3910^Snuff
 @i^3919^Mistvale Giblets
@@ -319,9 +320,14 @@ GoldScout-export 9^2kysmdjs4817^23
 @i^5637^Large Fang
 @i^5829^Razor-sharp Beak
 @i^6149^Greater Mana Potion
+@i^6289^Raw Longjaw Mud Snapper
+@i^6291^Raw Brilliant Smallfish
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6303^Raw Slitherskin Mackerel
+@i^6308^Raw Bristle Whisker Catfish
+@i^6309^17 Pound Catfish
+@i^6317^Raw Loch Frenzy
 @i^6357^Sealed Crate
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
@@ -400,6 +406,9 @@ GoldScout-export 9^2kysmdjs4817^23
 @i^17057^Shiny Fish Scales
 @i^18082^Zum'rah's Vexing Cane
 @i^20763^Broken Weapon
+@i^21071^Raw Sagefish
+@i^21113^Watertight Trunk
+@i^21114^Rumsey Rum Dark
 @i^21150^Iron Bound Trunk
 @i^21153^Raw Greater Sagefish
 @i^211269^Primitive Drawing
@@ -551,6 +560,7 @@ GoldScout-export 9^2kysmdjs4817^23
 @q^3805^0:4:0
 @q^3813^0:4:0
 @q^3816^0:4:0
+@q^3820^1:7:1
 @q^3827^1:0:0
 @q^3910^1:12:0
 @q^3919^1:12:0
@@ -596,9 +606,14 @@ GoldScout-export 9^2kysmdjs4817^23
 @q^5637^1:7:1
 @q^5829^0:15:0
 @q^6149^1:0:0
+@q^6289^1:7:1
+@q^6291^1:7:1
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6303^1:7:1
+@q^6308^1:7:1
+@q^6309^1:15:0
+@q^6317^1:7:1
 @q^6357^1:15:0
 @q^6358^1:7:1
 @q^6359^1:7:1
@@ -677,6 +692,9 @@ GoldScout-export 9^2kysmdjs4817^23
 @q^17057^1:15:0
 @q^18082^3:2:0
 @q^20763^0:15:0
+@q^21071^1:7:1
+@q^21113^1:15:0
+@q^21114^1:0:0
 @q^21150^1:15:0
 @q^21153^1:7:1
 @q^211269^1:12:0
@@ -734,10 +752,12 @@ GoldScout-export 9^2kysmdjs4817^23
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
 @m^1418^Badlands
+@m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
 @m^1430^Deadwind Pass
+@m^1432^Loch Modan
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1441^Thousand Needles
@@ -1637,7 +1657,9 @@ GoldScout-export 9^2kysmdjs4817^23
 @t^263749^1:34
 @t^268831^2:70
 @f^1416^0^7^216^21150:2:2,21153:5:5^26:3,67:4
+@f^1424^0^74^300^3820:4:9,6289:13:13,6308:19:19,21071:32:32,21113:4:4,21114:2:2^53:7,54:5,73:5,113:9,172:6,191:34,231:8
 @f^1430^0^20^300^13757:2:2,13758:2:2,13759:2:2,13760:7:7,13889:4:4,13890:3:3^168:20
+@f^1432^0^26^300^6289:12:12,6291:2:2,6308:4:4,6309:1:1,6317:7:7^148:26
 @f^1434^0^14^225^4603:2:2,6358:1:1,6359:1:1,6362:10:10,16969:1:1^265:14
 @f^1435^0^6^225^4603:2:2,6358:1:1,6359:1:1,6362:2:2,16970:1:1^15:6
 @f^1443^0^3^225^4603:1:1,6362:2:2,16968:1:1^127:3
