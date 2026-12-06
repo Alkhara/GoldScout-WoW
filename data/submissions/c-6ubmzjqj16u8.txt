@@ -1,4 +1,4 @@
-GoldScout-export 9^6ubmzjqj16u8^19
+GoldScout-export 9^6ubmzjqj16u8^20
 94^1^0^6^6^1429^0.2936^0.6497^1^Defias Cutpurse^^
 97^1^0^8^8^1429^0.3079^0.8308^1^Riverpaw Runt^2589:1:1^
 117^18^0^11^12^1436^0.5691^0.1331^18^Riverpaw Gnoll^2287:1:1,2589:5:15,3374:1:1^
@@ -66,6 +66,13 @@ GoldScout-export 9^6ubmzjqj16u8^19
 4248^1^0^27^27^1441^0.2366^0.3740^1^Pesterhide Hyena^3402:1:1^
 4249^1^0^29^29^1441^0.1415^0.2021^1^Pesterhide Snarler^3402:1:1^
 4548^1^0^30^30^1441^0.1417^0.2025^1^Steelsnap^5837:1:1^
+4670^2^0^31^32^1443^0.7741^0.2131^2^Hatefury Rogue^3771:1:1,4306:1:1,6989:1:1^
+4671^2^0^32^32^1443^0.7476^0.2471^2^Hatefury Trickster^4306:2:4,6989:1:1^
+4672^2^0^32^32^1443^0.7790^0.2586^2^Hatefury Felsworn^4306:1:2,6989:2:2^
+4673^2^0^32^32^1443^0.7670^0.2120^2^Hatefury Betrayer^6989:1:1^
+4674^7^0^32^33^1443^0.7784^0.1997^7^Hatefury Shadowstalker^2592:1:3,3771:1:1,4306:1:1,6989:3:3^
+4675^4^0^32^33^1443^0.7701^0.2056^4^Hatefury Hellcaller^2289:1:1,2592:2:4,4306:1:2,6989:2:2,13127:1:1^
+4676^1^0^36^36^1443^0.4843^0.7614^1^Lesser Infernal^6990:1:1^
 6020^1^0^18^18^1413^0.6520^0.4209^1^Slimeshell Makrura^1179:1:1,3010:1:1^
 6268^1^0^30^30^1413^0.6260^0.3528^1^Summoned Felhunter^^
 6412^7^0^24^24^1437^0.4665^0.4606^7^Skeleton^^
@@ -109,6 +116,7 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @i^2213^Worn Large Shield
 @i^2251^Gooey Spider Leg
 @i^2287^Haunch of Meat
+@i^2289^Scroll of Strength II
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
@@ -135,6 +143,7 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @i^3685^Raptor Egg
 @i^3712^Turtle Meat
 @i^3770^Mutton Chop
+@i^3771^Wild Hog Shank
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4359^Handful of Copper Bolts
@@ -174,6 +183,8 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @i^6593^Battleforge Cloak of the Owl
 @i^6826^Brilliant Scale
 @i^6930^Rod of Channeling
+@i^6989^Vial of Hatefury Blood
+@i^6990^Lesser Infernal Stone
 @i^7074^Chipped Claw
 @i^8365^Raw Mithril Head Trout
 @i^11416^Delicate Ribcage
@@ -181,6 +192,7 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @i^12184^Raptor Flesh
 @i^12223^Meaty Bat Wing
 @i^12884^Arnak's Hoof
+@i^13127^Frostreaver Crown
 @i^14182^Watcher's Mantle of the Sorcerer
 @i^14364^Mystic's Slippers
 @i^15248^Gleaming Claymore of Frost Protection
@@ -224,6 +236,7 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @q^2213^0:4:0
 @q^2251^1:7:1
 @q^2287^1:0:0
+@q^2289^1:0:0
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
@@ -250,6 +263,7 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @q^3685^1:7:1
 @q^3712^1:7:1
 @q^3770^1:0:0
+@q^3771^1:0:0
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4359^1:7:1
@@ -289,6 +303,8 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @q^6593^2:4:0
 @q^6826^0:15:0
 @q^6930^1:12:0
+@q^6989^1:12:0
+@q^6990^1:12:0
 @q^7074^0:15:0
 @q^8365^1:7:1
 @q^11416^0:15:0
@@ -296,6 +312,7 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @q^12184^1:7:1
 @q^12223^1:7:1
 @q^12884^1:0:0
+@q^13127^3:4:0
 @q^14182^2:4:0
 @q^14364^2:4:0
 @q^15248^2:2:0
@@ -2223,6 +2240,13 @@ GoldScout-export 9^6ubmzjqj16u8^19
 @a^4248^144:1
 @a^4249^82:1
 @a^4548^82:1
+@a^4670^76:1,114:1
+@a^4671^94:1,114:1
+@a^4672^95:1,115:1
+@a^4673^75:1,95:1
+@a^4674^75:4,94:1,95:2
+@a^4675^75:2,95:2
+@a^4676^309:1
 @a^6020^173:1
 @a^6268^152:1
 @a^6412^168:1,169:3,189:1,209:2
