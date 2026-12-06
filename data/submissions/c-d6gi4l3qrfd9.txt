@@ -1,4 +1,4 @@
-GoldScout-export 9^d6gi4l3qrfd9^9
+GoldScout-export 9^d6gi4l3qrfd9^10
 1501^12^0^1^1^1420^0.3162^0.6339^12^Mindless Zombie^1374:1:1,1378:1:1,2210:1:1,2589:6:6,2651:1:1,4604:1:1^
 1502^14^0^1^2^1420^0.3205^0.6319^14^Wretched Zombie^1370:1:1,1378:1:1,2210:1:1,2589:6:6,2650:1:1,4604:2:2^
 1783^1^0^51^51^1422^0.4951^0.7650^1^Skeletal Flayer^^
@@ -90,16 +90,26 @@ GoldScout-export 9^d6gi4l3qrfd9^9
 11881^13^0^59^60^1451^0.3504^0.4090^13^Twilight Geolord^8766:1:1,13446:2:2,13818:1:1,14047:5:10,20404:4:4^
 15200^1^0^60^60^1451^0.2678^0.3623^1^Twilight Keeper Mayna^20394:1:1^
 250873^8^0^1^1^2521^0.4417^0.2639^8^Juvenile Vuldren^1366:1:1,1368:1:1,1374:1:1,2211:2:2,2672:1:1,4865:4:4,7073:5:5,7074:1:1^
+250926^8^0^3^4^2521^0.4041^0.2695^8^Scrawny Ursera^1370:1:1,1372:1:1,2210:1:1,2211:1:1,7073:2:2,7074:1:1,251918:6:6,251925:5:5^
+250937^9^0^4^4^2521^0.3650^0.2432^9^Ursera Scavenger^1367:1:1,1378:1:1,7073:4:4,7074:3:3,251925:3:3^
+251115^1^0^5^5^2521^0.3561^0.2470^1^Urs'anah^251925:1:1,252665:1:1^
 251143^6^0^2^3^2521^0.4744^0.1976^6^Roiling Winds^1366:1:1,251930:1:1,251931:5:5^
+251145^7^0^4^4^2521^0.3730^0.3312^7^Al'Aketh Brute^159:4:4,1366:1:1,2211:1:1,2589:3:3,2654:1:1,4540:3:3^
 251160^7^0^2^3^2521^0.4765^0.1960^7^Al'Aketh Convert^1370:2:2,2650:1:1,2652:1:1,4540:2:2^
 251169^8^0^1^1^2521^0.4505^0.2760^8^Pesky Cirrusfly^1378:1:1,1380:1:1,2653:2:2,251927:3:3,251928:5:5^
+251402^3^0^2^2^2521^0.4781^0.2726^3^Cirrusfly Soldier^251927:2:2,251928:1:1^
+251404^1^0^3^3^2521^0.4814^0.2745^1^Cirrusfly Queen^251928:1:1^
+251448^4^0^4^4^2521^0.3724^0.3244^4^Al'Aketh Neophyte^159:1:1,1380:1:1,2210:1:1,4540:3:3^
 270094^1^0^30^30^1441^0.6033^0.5657^1^Stormheart^5133:1:1,279186:1:1^
+@i^159^Refreshing Spring Water
 @i^729^Stringy Vulture Meat
 @i^1081^Crisp Spider Meat
 @i^1288^Large Venom Sac
 @i^1366^Ragged Leather Pants
+@i^1367^Ragged Leather Boots
 @i^1368^Ragged Leather Gloves
 @i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
 @i^1374^Frayed Shoes
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
@@ -116,6 +126,7 @@ GoldScout-export 9^d6gi4l3qrfd9^9
 @i^2651^Flimsy Chain Bracers
 @i^2652^Flimsy Chain Cloak
 @i^2653^Flimsy Chain Gloves
+@i^2654^Flimsy Chain Pants
 @i^2672^Stringy Wolf Meat
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
@@ -237,19 +248,25 @@ GoldScout-export 9^d6gi4l3qrfd9^9
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248699^Waylaid Crate: Artisan Curiosities
+@i^251918^Scrawny Ursera Claw
+@i^251925^Tattered Ursera Feather
 @i^251927^Chipped Cirrusfly Stinger
 @i^251928^Torn Insect Wing
 @i^251930^Minor Essence of the Four Winds
 @i^251931^Depleted Windstone
+@i^252665^Head of Urs'anah
 @i^252890^Pattern: Blue Suede Hat
 @i^262888^Sealed Journeyman's Writ
 @i^279186^Stormheart's Still-beating Heart
+@q^159^1:0:0
 @q^729^1:7:1
 @q^1081^1:7:1
 @q^1288^1:7:1
 @q^1366^0:4:0
+@q^1367^0:4:0
 @q^1368^0:4:0
 @q^1370^0:4:0
+@q^1372^0:4:0
 @q^1374^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
@@ -266,6 +283,7 @@ GoldScout-export 9^d6gi4l3qrfd9^9
 @q^2651^0:4:0
 @q^2652^0:4:0
 @q^2653^0:4:0
+@q^2654^0:4:0
 @q^2672^1:7:1
 @q^3669^0:15:0
 @q^3676^0:15:0
@@ -387,10 +405,13 @@ GoldScout-export 9^d6gi4l3qrfd9^9
 @q^248696^1:0:1
 @q^248697^1:0:1
 @q^248699^1:0:1
+@q^251918^1:12:0
+@q^251925^0:15:0
 @q^251927^0:15:0
 @q^251928^0:15:0
 @q^251930^0:15:0
 @q^251931^0:15:0
+@q^252665^1:12:0
 @q^252890^2:9:0
 @q^262888^3:0:0
 @q^279186^1:12:0
@@ -817,9 +838,16 @@ GoldScout-export 9^d6gi4l3qrfd9^9
 @a^11881^125:4,145:1,167:1,168:1,187:4,188:2
 @a^15200^145:1
 @a^250873^108:7,109:1
+@a^250926^107:1,108:7
+@a^250937^87:7,107:2
+@a^251115^87:1
 @a^251143^69:3,89:3
+@a^251145^127:7
 @a^251160^69:5,89:2
 @a^251169^108:5,109:3
+@a^251402^109:3
+@a^251404^109:1
+@a^251448^127:4
 @a^270094^232:1
 @t^1501^11:156
 @t^1502^12:223
@@ -869,6 +897,8 @@ GoldScout-export 9^d6gi4l3qrfd9^9
 @t^15200^1:9
 @t^250873^7:74
 @t^251143^6:208
+@t^251145^5:104
 @t^251160^7:336
 @t^251169^8:210
+@t^251448^4:125
 @l^0^enUS

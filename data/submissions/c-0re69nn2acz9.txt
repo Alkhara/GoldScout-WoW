@@ -1,4 +1,4 @@
-GoldScout-export 9^0re69nn2acz9^190
+GoldScout-export 9^0re69nn2acz9^191
 3^14^0^24^25^1431^0.2433^0.3740^14^Flesh Eater^884:1:1,887:1:1,929:1:1,1129:6:6,1205:1:1,2589:1:3,2592:5:7,3378:1:1,4606:1:1,5529:2:2,248682:1:1^
 30^1^0^6^6^1429^0.3701^0.5619^1^Forest Spider^^
 36^5^0^11^12^1436^0.5041^0.3311^5^Harvest Golem^732:2:2,814:2:2,816:1:1,255007:2:2^
@@ -109,6 +109,8 @@ GoldScout-export 9^0re69nn2acz9^190
 949^3^0^25^26^1431^0.2114^0.4070^3^Carrion Recluse^1288:1:1,2251:1:1,3174:2:2,4428:3:3^
 1000^1^0^20^20^1431^0.4557^0.6660^1^Watcher Blomberg^^
 1001^1^0^20^20^1431^0.4557^0.6660^1^Watcher Hutchins^^
+1022^9^0^25^26^1437^0.3502^0.4844^9^Mottled Scytheclaw^1697:3:3,3180:1:1,3685:5:5,248689:1:1,262888:1:1^
+1023^2^0^26^27^1437^0.3394^0.4777^2^Mottled Razormaw^1696:1:1,1697:1:1,3685:1:1^
 1109^5^0^13^14^1436^0.4395^0.4199^5^Fleshripper^555:2:2,729:2:2,3399:2:2,6537:1:1,6889:5:5,17056:1:1^
 1110^8^0^27^28^1431^0.1574^0.3464^8^Skeletal Raider^929:1:1,1786:1:1,4306:1:1,4606:1:1^
 1116^1^0^9^10^1426^0.7436^0.5299^1^Rockjaw Ambusher^159:1:1,268548:1:1^
@@ -388,6 +390,8 @@ GoldScout-export 9^0re69nn2acz9^190
 @i^1515^Rough Wooden Staff
 @i^1516^Worn Hatchet
 @i^1598^Rot Blossom
+@i^1696^Curved Raptor Talon
+@i^1697^Keen Raptor Tooth
 @i^1705^Lesser Moonstone
 @i^1711^Scroll of Stamina II
 @i^1731^Worn Mail Boots
@@ -532,6 +536,7 @@ GoldScout-export 9^0re69nn2acz9^190
 @i^3174^Spider Ichor
 @i^3176^Small Claw
 @i^3177^Tiny Fang
+@i^3180^Flecked Raptor Scale
 @i^3181^Partially Digested Meat
 @i^3182^Spider's Silk
 @i^3190^Beatstick
@@ -571,6 +576,7 @@ GoldScout-export 9^0re69nn2acz9^190
 @i^3652^Hunting Buckler
 @i^3654^Brackwater Shield
 @i^3667^Tender Crocolisk Meat
+@i^3685^Raptor Egg
 @i^3770^Mutton Chop
 @i^3882^Buzzard Feather
 @i^3931^Poisoned Spider Fang
@@ -733,6 +739,7 @@ GoldScout-export 9^0re69nn2acz9^190
 @i^248684^Waylaid Crate: Apprentice Textiles
 @i^248685^Waylaid Crate: Apprentice Curiosities
 @i^248687^Waylaid Crate: Journeyman Ore
+@i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248706^Waylaid Crate: Journeyman Ingots
 @i^250188^Recipe: Breakfast Omelette
@@ -901,6 +908,8 @@ GoldScout-export 9^0re69nn2acz9^190
 @q^1515^0:2:0
 @q^1516^0:2:0
 @q^1598^1:12:0
+@q^1696^0:15:0
+@q^1697^0:15:0
 @q^1705^2:7:1
 @q^1711^1:0:0
 @q^1731^0:4:0
@@ -1045,6 +1054,7 @@ GoldScout-export 9^0re69nn2acz9^190
 @q^3174^1:7:1
 @q^3176^0:15:0
 @q^3177^0:15:0
+@q^3180^0:15:0
 @q^3181^0:15:0
 @q^3182^1:7:1
 @q^3190^1:2:0
@@ -1084,6 +1094,7 @@ GoldScout-export 9^0re69nn2acz9^190
 @q^3652^2:4:0
 @q^3654^2:4:0
 @q^3667^1:7:1
+@q^3685^1:7:1
 @q^3770^1:0:0
 @q^3882^0:15:0
 @q^3931^0:15:0
@@ -1246,6 +1257,7 @@ GoldScout-export 9^0re69nn2acz9^190
 @q^248684^1:0:1
 @q^248685^1:0:1
 @q^248687^1:0:1
+@q^248689^1:0:1
 @q^248702^2:0:1
 @q^248706^2:0:1
 @q^250188^1:9:0
@@ -1619,6 +1631,8 @@ GoldScout-export 9^0re69nn2acz9^190
 @a^949^144:1,163:1,164:1
 @a^1000^269:1
 @a^1001^269:1
+@a^1022^166:1,167:1,187:3,206:2,207:2
+@a^1023^166:1,206:1
 @a^1109^68:1,167:1,188:2,209:1
 @a^1110^122:1,123:4,142:1,143:2
 @a^1116^214:1
@@ -1876,6 +1890,8 @@ GoldScout-export 9^0re69nn2acz9^190
 @t^949^3:80
 @t^1000^1:150
 @t^1001^1:3
+@t^1022^8:544
+@t^1023^2:43
 @t^1109^4:104
 @t^1110^5:121
 @t^1118^1:955
