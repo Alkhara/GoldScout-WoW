@@ -1,4 +1,4 @@
-GoldScout-export 9^y9t0sif21prf^76
+GoldScout-export 9^y9t0sif21prf^77
 98^1^0^18^18^1436^0.5627^0.6987^1^Sous-chef Rivepatte^^
 124^8^0^15^16^1436^0.5625^0.6978^8^Brute Rivepatte^1179:1:1,1495:1:1,2287:1:1,2589:3:8^
 334^1^0^26^26^1433^0.6362^0.5574^1^Gath'Ilzogg^3633:1:1^
@@ -392,6 +392,9 @@ GoldScout-export 9^y9t0sif21prf^76
 7153^7^0^48^49^1448^0.4884^0.9145^7^Guerrier Mort-bois^1645:1:1,4338:2:4,4638:1:1^
 7154^7^0^48^49^1448^0.4846^0.9142^7^Jardinier Mort-bois^3963:1:1,4338:4:8^
 7155^5^0^49^50^1448^0.4877^0.9010^5^Guide Mort-bois^4338:3:6^
+7156^7^0^53^54^1448^0.6194^0.1056^7^Protecteur Mort-bois^14047:1:2,20741:1:1,21377:1:1^
+7157^6^0^54^55^1448^0.6175^0.0981^6^Vengeur Mort-bois^14047:2:2,21377:1:1^
+7158^6^0^53^54^1448^0.6173^0.0924^6^Chaman Mort-bois^3976:1:1,14448:1:1,21377:4:4,252865:1:1^
 7175^3^0^0^0^0^0.0000^0.0000^0^^1705:1:1,4306:1:1^
 7206^2^0^0^0^0^0.0000^0.0000^0^^3943:1:1,9411:1:1,274431:1:1^
 7228^2^0^0^0^0^0.0000^0.0000^0^^9409:2:2^
@@ -545,6 +548,7 @@ GoldScout-export 9^y9t0sif21prf^76
 10159^1^0^11^12^1439^0.4220^0.4613^1^Jeune sélénien^15298:1:1^
 10160^7^0^12^14^1439^0.4602^0.4883^7^Sélénien enragé^1507:1:1,1733:1:1,1734:1:1,2287:1:1,5114:1:1,6889:4:4,17056:4:4^
 10802^1^0^51^51^1425^0.5775^0.8666^1^Hitah'ya la Gardienne^1520:1:1,4338:1:1^
+10916^1^0^57^57^1448^0.6057^0.0584^1^Messager Tombe-hiver^^
 11685^2^0^41^42^1414^0.3831^0.5810^2^Prêtre maraudine^4306:1:2^
 11686^5^0^40^41^1414^0.3831^0.5809^5^Ecumeur fantomatique^4306:2:4^
 11687^4^0^41^42^1414^0.3839^0.5798^4^Maraudeur fantomatique^4338:1:2^
@@ -905,6 +909,7 @@ GoldScout-export 9^y9t0sif21prf^76
 @i^3965^Gants en cuir épais
 @i^3966^Pantalon en cuir épais
 @i^3967^Protège-épaules en cuir épais
+@i^3976^Armure en cuir lisse
 @i^3992^Ceinture en écailles laminées
 @i^3993^Bottes en écailles laminées
 @i^3997^Pantalon en écailles laminées
@@ -1331,6 +1336,7 @@ GoldScout-export 9^y9t0sif21prf^76
 @i^14367^Gants de mystique
 @i^14432^Amict chasse-vent
 @i^14446^Ceinture du voile vénéneux
+@i^14448^Bracelets de bien-né
 @i^14508^Patron : Epaulières en gangrétoffe
 @i^14559^Echarpe de prospecteur
 @i^14562^Plastron de prospecteur
@@ -1411,12 +1417,14 @@ GoldScout-export 9^y9t0sif21prf^76
 @i^20608^Plume vaudou verte
 @i^20610^Oeil d'araignée injecté de sang
 @i^20611^Griffe noire épaisse
+@i^20741^Totem rituel mort-bois
 @i^20763^Arme brisée
 @i^20767^Sac couvert de crasse
 @i^21150^Malle cerclée de fer
 @i^21151^Rhum de Rumsey label noir
 @i^21153^Grande sagerelle crue
 @i^21228^Malle cerclée de mithril
+@i^21377^Coiffure de plumes mort-bois
 @i^22204^Bracelets de renom
 @i^22208^Marteau en pierre de lave
 @i^22212^Espauliers de golem ajustés
@@ -1461,6 +1469,7 @@ GoldScout-export 9^y9t0sif21prf^76
 @i^252772^Patron : armure de trappeur en cuir
 @i^252796^Patron : pantalon de chevaucheur de tempête en cuir
 @i^252847^Patron : chaussures de soigneur en cuir
+@i^252865^Patron : bottes ouvragées en cuir
 @i^252867^Patron : gantelets de rôdeur en cuir
 @i^252869^Patron : gantelets de garde en cuir
 @i^252920^Patron : gantelets d'escarmouche en mailles
@@ -1786,6 +1795,7 @@ GoldScout-export 9^y9t0sif21prf^76
 @q^3965^0:4:0
 @q^3966^0:4:0
 @q^3967^0:4:0
+@q^3976^0:4:0
 @q^3992^0:4:0
 @q^3993^0:4:0
 @q^3997^0:4:0
@@ -2212,6 +2222,7 @@ GoldScout-export 9^y9t0sif21prf^76
 @q^14367^2:4:0
 @q^14432^2:4:0
 @q^14446^2:4:0
+@q^14448^2:4:0
 @q^14508^2:9:0
 @q^14559^2:4:0
 @q^14562^2:4:0
@@ -2292,12 +2303,14 @@ GoldScout-export 9^y9t0sif21prf^76
 @q^20608^1:15:0
 @q^20610^1:15:0
 @q^20611^1:15:0
+@q^20741^1:15:0
 @q^20763^0:15:0
 @q^20767^1:15:0
 @q^21150^1:15:0
 @q^21151^1:0:0
 @q^21153^1:7:1
 @q^21228^1:15:0
+@q^21377^1:12:0
 @q^22204^3:4:0
 @q^22208^3:2:0
 @q^22212^3:4:0
@@ -2342,6 +2355,7 @@ GoldScout-export 9^y9t0sif21prf^76
 @q^252772^3:9:0
 @q^252796^3:9:0
 @q^252847^3:9:0
+@q^252865^2:9:0
 @q^252867^3:9:0
 @q^252869^3:9:0
 @q^252920^3:9:0
@@ -4295,6 +4309,9 @@ GoldScout-export 9^y9t0sif21prf^76
 @a^7153^349:1,369:6
 @a^7154^349:2,369:5
 @a^7155^349:4,369:1
+@a^7156^32:1,52:6
+@a^7157^32:3,52:3
+@a^7158^32:3,52:3
 @a^7234^213:1
 @a^7235^213:2
 @a^7319^107:1
@@ -4337,6 +4354,7 @@ GoldScout-export 9^y9t0sif21prf^76
 @a^10159^188:1
 @a^10160^188:1,189:6
 @a^10802^351:1
+@a^10916^32:1
 @a^11685^227:2
 @a^11686^227:5
 @a^11687^227:4
@@ -4441,6 +4459,9 @@ GoldScout-export 9^y9t0sif21prf^76
 @t^7153^7:129
 @t^7154^7:515
 @t^7155^3:775
+@t^7156^7:179
+@t^7157^6:254
+@t^7158^5:307
 @t^7768^3:79
 @t^7864^3:86
 @t^8281^1:275
@@ -4458,6 +4479,7 @@ GoldScout-export 9^y9t0sif21prf^76
 @t^9318^1:106
 @t^9454^1:1
 @t^9878^2:288
+@t^10916^1:34
 @t^12922^5:200
 @t^236028^3:310
 @t^236874^1:96

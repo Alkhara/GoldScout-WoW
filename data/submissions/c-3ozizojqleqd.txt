@@ -1,4 +1,6 @@
-GoldScout-export 9^3ozizojqleqd^1
+GoldScout-export 9^3ozizojqleqd^2
+202^7^0^23^24^1431^0.2156^0.4611^7^Skeletal Horror^880:1:1,2378:1:1,4306:2:2,211784:1:1^
+531^3^0^24^25^1431^0.2380^0.4279^3^Skeletal Fiend^^
 598^5^0^0^0^0^0.0000^0.0000^0^^1930:1:1,2589:3:6^
 622^2^0^0^0^0^0.0000^0.0000^0^^4363:1:1,6553:1:1^
 623^4^0^17^18^1415^0.4101^0.8004^4^Skeletal Miner^2592:1:3,2764:1:1,3012:1:1,15222:1:1^
@@ -14,6 +16,7 @@ GoldScout-export 9^3ozizojqleqd^1
 646^1^0^0^0^0^0.0000^0.0000^0^^284715:1:1^
 657^4^0^0^0^0^0.0000^0.0000^0^^1815:1:1,2589:1:1,15248:1:1^
 824^1^0^15^16^1415^0.4108^0.7950^1^Defias Digger^2592:1:2^
+930^14^0^24^25^1431^0.3030^0.4899^14^Black Widow Hatchling^1081:6:6,1130:5:5,2251:1:1,3174:5:5,4428:3:3,7267:4:4,211784:1:1,211853:1:1^
 1727^1^0^16^16^1415^0.4103^0.7977^1^Defias Worker^2592:1:1^
 1731^1^0^0^0^0^0.0000^0.0000^0^^814:1:1,3376:1:1^
 1732^1^0^0^0^0^0.0000^0.0000^0^^1814:1:1^
@@ -23,6 +26,9 @@ GoldScout-export 9^3ozizojqleqd^1
 @i^414^Dalaran Sharp
 @i^814^Flask of Oil
 @i^872^Rockslicer
+@i^880^Staff of Horrors
+@i^1081^Crisp Spider Meat
+@i^1130^Vial of Spider Venom
 @i^1740^Laced Mail Bracers
 @i^1788^Patched Leather Boots
 @i^1812^Short-handled Battle Axe
@@ -31,6 +37,8 @@ GoldScout-export 9^3ozizojqleqd^1
 @i^1875^Thistlenettle's Badge
 @i^1894^Miners' Union Card
 @i^1930^Stonemason Cloak
+@i^2251^Gooey Spider Leg
+@i^2378^Skeleton Finger
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
@@ -38,23 +46,32 @@ GoldScout-export 9^3ozizojqleqd^1
 @i^2771^Tin Ore
 @i^2874^An Unsent Letter
 @i^3012^Scroll of Agility
+@i^3174^Spider Ichor
 @i^3376^Canvas Belt
+@i^4306^Silk Cloth
 @i^4363^Copper Modulator
+@i^4428^Spider Palp
 @i^4695^Burnished Cloak
 @i^5191^Cruel Barb
 @i^5523^Small Barnacled Clam
 @i^6553^Bard's Trousers of the Monkey
+@i^7267^Pristine Spider Silk
 @i^7365^Gnoam Sprecklesprocket
 @i^9775^Bandit Cinch of the Tiger
 @i^14168^Buccaneer's Gloves of Fire Protection
 @i^15222^Barbed Club of Shadow Protection
 @i^15248^Gleaming Claymore of Holy Wrath
+@i^211784^Scroll: WUBBA WUBBA
+@i^211853^Scroll: VOCE WELL
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^273298^Lookie's Spyglass
 @i^284715^First Mate Band
 @q^414^1:0:0
 @q^814^1:7:1
 @q^872^3:2:0
+@q^880^2:2:0
+@q^1081^1:7:1
+@q^1130^1:12:0
 @q^1740^0:4:0
 @q^1788^0:4:0
 @q^1812^0:2:0
@@ -63,6 +80,8 @@ GoldScout-export 9^3ozizojqleqd^1
 @q^1875^1:12:0
 @q^1894^1:12:0
 @q^1930^2:4:0
+@q^2251^1:7:1
+@q^2378^1:12:0
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
@@ -70,21 +89,28 @@ GoldScout-export 9^3ozizojqleqd^1
 @q^2771^1:7:1
 @q^2874^1:12:0
 @q^3012^1:0:0
+@q^3174^1:7:1
 @q^3376^0:4:0
+@q^4306^1:7:1
 @q^4363^1:7:1
+@q^4428^0:15:0
 @q^4695^2:4:0
 @q^5191^3:2:0
 @q^5523^1:7:0
 @q^6553^2:4:0
+@q^7267^1:12:0
 @q^7365^1:12:0
 @q^9775^2:4:0
 @q^14168^2:4:0
 @q^15222^2:2:0
 @q^15248^2:2:0
+@q^211784^1:0:0
+@q^211853^1:0:0
 @q^248702^2:0:1
 @q^273298^3:4:0
 @q^284715^3:4:0
 @m^1415^Eastern Kingdoms
+@m^1431^Duskwood
 @c^2300^
 @c^2302^
 @c^2303^
@@ -678,10 +704,16 @@ GoldScout-export 9^3ozizojqleqd^1
 @c^279941^
 @c^279945^
 @c^279978^
+@a^202^164:3,183:2,184:2
+@a^531^164:3
 @a^623^308:2,328:2
 @a^624^308:2
 @a^625^308:4,328:1
 @a^626^328:1
 @a^824^308:1
+@a^930^165:1,185:4,186:4,205:2,206:2,227:1
 @a^1727^308:1
+@t^202^7:488
+@t^531^3:89
+@t^930^13:615
 @l^0^enUS
