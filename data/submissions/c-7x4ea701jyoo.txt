@@ -1,4 +1,4 @@
-GoldScout-export 9^7x4ea701jyoo^50
+GoldScout-export 9^7x4ea701jyoo^51
 92^18^0^39^40^1418^0.4209^0.8036^18^Rock Elemental^4552:2:2,4553:6:6,4627:10:10,4784:10:10,7067:4:4,7912:7:9,8150:4:4,213543:1:1,248690:1:1^
 587^9^0^33^34^1434^0.3092^0.1799^9^Bloodscalp Warrior^1519:1:1,1520:1:1,2592:1:1,2725:1:1,2742:1:1,3797:1:1,3901:4:4,3915:4:4,4306:2:4^
 588^26^0^34^35^1434^0.2446^0.1216^26^Bloodscalp Scout^1708:1:1,1710:2:2,2592:2:4,3385:1:1,3771:1:1,3781:1:1,3901:8:8,3915:3:3,4306:10:13,277957:1:1^
@@ -352,6 +352,8 @@ GoldScout-export 9^7x4ea701jyoo^50
 6426^1^0^0^0^0^0.0000^0.0000^0^^^
 6427^1^0^0^0^0^0.0000^0.0000^0^^^
 6487^1^0^0^0^0^0.0000^0.0000^0^^7713:1:1,274294:1:1^
+6505^5^0^48^49^1449^0.6600^0.6710^5^Ravasaur^4587:1:1,11018:1:1,11116:2:2,11477:2:2,12184:2:2,20015:1:1,252914:1:1,280459:1:1^
+6506^3^0^49^50^1449^0.6598^0.6532^3^Ravasaur Runner^4588:1:1,11477:1:1,12184:1:1^
 6575^3^0^0^0^0^0.0000^0.0000^0^^1710:1:1^
 6733^2^0^39^40^1418^0.6433^0.4298^2^Stonevault Basher^3800:1:1,4306:1:4,5797:1:1^
 6906^1^0^0^0^0^0.0000^0.0000^0^^1645:1:1,9399:1:160,9400:1:1^
@@ -808,6 +810,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
 @i^4587^Tribal Raptor Feathers
+@i^4588^Pristine Raptor Skull
 @i^4589^Long Elegant Feather
 @i^4590^Curved Yellow Bill
 @i^4591^Eagle Eye
@@ -1016,12 +1019,15 @@ GoldScout-export 9^7x4ea701jyoo^50
 @i^10772^Glutton's Cleaver
 @i^10776^Silky Spider Cape
 @i^10777^Arachnid Gloves of Spirit
+@i^11018^Un'Goro Soil
+@i^11116^A Mangled Journal
 @i^11118^Archaedic Stone of Intellect
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
 @i^11416^Delicate Ribcage
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
+@i^11477^White Ravasaur Claw
 @i^11972^Carnelian Loop of the Beast
 @i^11997^Greenstone Circle of Concentration
 @i^12037^Mystery Meat
@@ -1095,6 +1101,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @i^19935^Empty Venom Sac
 @i^19936^Dried Scorpid Carapace
 @i^19937^Small Scorpid Claw
+@i^20015^Elder Raptor Feathers
 @i^20310^Flayed Demon Skin
 @i^20519^Southsea Pirate Hat
 @i^20763^Broken Weapon
@@ -1136,6 +1143,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @i^252845^Pattern: Warden's Leather Shoes
 @i^252846^Pattern: Skycaller's Leather Shoes
 @i^252869^Pattern: Warden's Leather Gauntlets
+@i^252914^Pattern: Supple Scorpid Leggings
 @i^252918^Pattern: Stalker's Mail Gauntlets
 @i^252919^Pattern: Skycaller's Mail Gauntlets
 @i^252931^Pattern: Supple Scorpid Helm
@@ -1224,6 +1232,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @i^278186^Brilliantly Polished Bangle
 @i^278515^Mus'hale's Stolen Supplies
 @i^279913^Ti'ik's Head
+@i^280459^Crystal Infused Scale
 @i^281052^Ombassa's Hide
 @i^284715^First Mate Band
 @i^286429^Big-Belly Belt
@@ -1446,6 +1455,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4587^0:15:0
+@q^4588^0:15:0
 @q^4589^1:7:1
 @q^4590^0:15:0
 @q^4591^0:15:0
@@ -1654,12 +1664,15 @@ GoldScout-export 9^7x4ea701jyoo^50
 @q^10772^3:2:0
 @q^10776^3:4:0
 @q^10777^3:4:0
+@q^11018^1:12:0
+@q^11116^2:15:0
 @q^11118^3:4:0
 @q^11386^0:15:0
 @q^11387^0:15:0
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
+@q^11477^1:12:0
 @q^11972^2:4:0
 @q^11997^2:4:0
 @q^12037^1:7:1
@@ -1733,6 +1746,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
+@q^20015^0:15:0
 @q^20310^1:12:0
 @q^20519^1:12:0
 @q^20763^0:15:0
@@ -1774,6 +1788,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @q^252845^3:9:0
 @q^252846^3:9:0
 @q^252869^3:9:0
+@q^252914^2:9:0
 @q^252918^3:9:0
 @q^252919^3:9:0
 @q^252931^2:9:0
@@ -1862,6 +1877,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @q^278186^1:12:0
 @q^278515^1:12:0
 @q^279913^1:12:0
+@q^280459^1:12:0
 @q^281052^1:12:0
 @q^284715^3:4:0
 @q^286429^3:4:0
@@ -1883,6 +1899,7 @@ GoldScout-export 9^7x4ea701jyoo^50
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
+@m^1449^Un'Goro Crater
 @m^2548^Riverglades
 @c^118^
 @c^724^
@@ -2367,6 +2384,8 @@ GoldScout-export 9^7x4ea701jyoo^50
 @a^6068^274:2
 @a^6366^169:1
 @a^6388^227:1
+@a^6505^253:2,273:1,293:1,313:1
+@a^6506^253:1,273:2
 @a^6733^172:2
 @a^7332^290:1
 @a^7335^290:2
@@ -2643,6 +2662,8 @@ GoldScout-export 9^7x4ea701jyoo^50
 @t^6006^19:1043
 @t^6366^1:90
 @t^6388^1:49
+@t^6505^4:401
+@t^6506^3:152
 @t^6733^2:450
 @t^7584^5:553
 @t^7725^6:119
