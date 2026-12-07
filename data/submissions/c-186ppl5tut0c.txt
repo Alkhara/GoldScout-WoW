@@ -1,4 +1,4 @@
-GoldScout-export 9^186ppl5tut0c^34
+GoldScout-export 9^186ppl5tut0c^35
 3^1^0^24^25^1431^0.2345^0.4001^1^Flesh Eater^2592:1:1^
 40^10^0^6^7^1429^0.6140^0.5220^10^Kobold Miner^1389:1:1,1414:1:1,2589:1:1,2770:1:1,4565:1:1^
 43^1^0^7^7^1429^0.6067^0.4690^1^Mine Spider^1476:1:1,5465:1:2^
@@ -124,7 +124,12 @@ GoldScout-export 9^186ppl5tut0c^34
 2407^1^0^33^34^1416^0.4401^0.7800^1^Hulking Mountain Lion^3731:1:1^
 2408^23^0^30^31^1416^0.7889^0.6000^22^Snapjaw^3041:1:1,3712:6:9,4555:7:7,4556:5:5,5524:11:11,6308:2:3^
 2462^2^0^25^25^1431^0.2780^0.3219^2^Flesh Eating Worm^^
-2559^2^0^30^31^1417^0.3309^0.4616^2^Highland Strider^3685:2:2,4461:1:1,12184:1:1^
+2559^3^0^30^31^1417^0.3622^0.4649^3^Highland Strider^3685:2:2,4461:2:2,12184:1:1^
+2565^1^0^35^35^1417^0.5614^0.5504^1^Giant Plains Creeper^2251:1:1^
+2586^6^0^30^31^1417^0.3274^0.2675^6^Syndicate Highwayman^4306:3:5,6986:2:2^
+2587^6^0^32^33^1417^0.3200^0.2777^6^Syndicate Pathstalker^3771:1:1,5113:1:1,6986:1:1^
+2589^14^0^31^32^1417^0.3270^0.2827^14^Syndicate Mercenary^1707:1:1,3779:1:1,4306:8:12,5113:2:2,255723:3:3^
+2714^1^0^35^35^1417^0.4281^0.5642^1^Forsaken Courier^3778:1:1,4482:1:1,9877:1:1^
 3664^1^0^24^24^1440^0.2534^0.6079^1^Ilkrud Magthrull^^
 3711^6^0^20^21^1440^0.0699^0.1426^6^Wrathtail Myrmidon^5490:6:6,5523:2:2^
 3713^3^0^18^19^1440^0.1434^0.2433^3^Wrathtail Wave Rider^5490:3:3,248702:1:1^
@@ -315,12 +320,16 @@ GoldScout-export 9^186ppl5tut0c^34
 @i^3730^Big Bear Meat
 @i^3731^Lion Meat
 @i^3770^Mutton Chop
+@i^3771^Wild Hog Shank
+@i^3778^Taut Compound Bow
+@i^3779^Hefty War Axe
 @i^3793^Interlaced Boots
 @i^3809^Double Mail Boots
 @i^4306^Silk Cloth
 @i^4402^Small Flame Sac
 @i^4428^Spider Palp
 @i^4461^Raptor Hide
+@i^4482^Sealed Folder
 @i^4537^Tel'Abim Banana
 @i^4538^Snapvine Watermelon
 @i^4542^Moist Cornbread
@@ -379,6 +388,7 @@ GoldScout-export 9^186ppl5tut0c^34
 @i^9774^Greenweave Vest of the Owl
 @i^9809^Superior Tunic of the Bandit
 @i^9838^Banded Cloak of the Champion
+@i^9877^Sorcerer Cloak of the Owl
 @i^10406^Scaled Leather Headband of the Owl
 @i^11152^Formula: Enchant Gloves - Fishing
 @i^11406^Rotting Bear Carcass
@@ -409,6 +419,7 @@ GoldScout-export 9^186ppl5tut0c^34
 @i^248705^Waylaid Crate: Journeyman Fabrics
 @i^248707^Waylaid Crate: Journeyman Parts
 @i^250182^Recipe: Bear Brisket
+@i^255723^Manual: Greater Healing Potion
 @i^262888^Sealed Journeyman's Writ
 @i^270180^Horrible Rootcore
 @i^270865^Titan Relic
@@ -553,12 +564,16 @@ GoldScout-export 9^186ppl5tut0c^34
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3770^1:0:0
+@q^3771^1:0:0
+@q^3778^0:2:0
+@q^3779^0:2:0
 @q^3793^0:4:0
 @q^3809^0:4:0
 @q^4306^1:7:1
 @q^4402^1:7:1
 @q^4428^0:15:0
 @q^4461^1:7:1
+@q^4482^1:12:0
 @q^4537^1:0:0
 @q^4538^1:0:0
 @q^4542^1:0:0
@@ -617,6 +632,7 @@ GoldScout-export 9^186ppl5tut0c^34
 @q^9774^2:4:0
 @q^9809^2:4:0
 @q^9838^2:4:0
+@q^9877^2:4:0
 @q^10406^2:4:0
 @q^11152^2:9:0
 @q^11406^0:15:0
@@ -647,6 +663,7 @@ GoldScout-export 9^186ppl5tut0c^34
 @q^248705^2:0:1
 @q^248707^2:0:1
 @q^250182^1:9:0
+@q^255723^2:9:0
 @q^262888^3:0:0
 @q^270180^1:12:0
 @q^270865^1:12:0
@@ -955,7 +972,12 @@ GoldScout-export 9^186ppl5tut0c^34
 @a^2407^308:1
 @a^2408^197:2,216:2,235:1,236:6,255:5,274:6
 @a^2462^125:2
-@a^2559^145:1,208:1
+@a^2559^145:1,188:1,208:1
+@a^2565^231:1
+@a^2586^86:2,106:3,126:1
+@a^2587^106:5,126:1
+@a^2589^106:12,126:2
+@a^2714^228:1
 @a^3664^245:1
 @a^3711^41:5,61:1
 @a^3713^82:1,102:2
@@ -1059,7 +1081,9 @@ GoldScout-export 9^186ppl5tut0c^34
 @t^2407^1:154
 @t^2408^23:1302
 @t^2462^2:111
-@t^2559^1:134
+@t^2559^2:589
+@t^2586^1:25
+@t^2714^1:379
 @t^4969^1:6
 @t^14276^1:2
 @t^248463^6:106
