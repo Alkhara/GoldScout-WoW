@@ -1,4 +1,4 @@
-GoldScout-export 9^d6gi4l3qrfd9^17
+GoldScout-export 9^d6gi4l3qrfd9^18
 1501^12^0^1^1^1420^0.3162^0.6339^12^Mindless Zombie^1374:1:1,1378:1:1,2210:1:1,2589:6:6,2651:1:1,4604:1:1^
 1502^14^0^1^2^1420^0.3205^0.6319^14^Wretched Zombie^1370:1:1,1378:1:1,2210:1:1,2589:6:6,2650:1:1,4604:2:2^
 1765^1^0^10^10^1421^0.5847^0.0925^1^Worg^2672:1:1^
@@ -50,8 +50,10 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 3278^16^0^16^17^1413^0.3921^0.1584^16^Witchwing Slayer^818:1:1,1766:1:1,2287:3:3,2589:3:3,2592:4:8,5064:4:4,5115:4:4,17056:5:5^
 3279^1^0^18^18^1413^0.3866^0.1429^1^Witchwing Ambusher^5114:1:1,17056:1:1^
 3280^6^0^17^18^1413^0.3872^0.1558^6^Witchwing Windcaller^2287:1:1,2589:2:3,2592:1:1,5064:2:2,5114:1:1,17056:1:1^
+3283^25^0^16^17^1413^0.6142^0.0433^25^Venture Co. Enforcer^858:3:3,1741:1:1,1813:1:1,2287:1:1,2589:4:7,2592:5:6^
 3284^1^0^14^14^1413^0.5293^0.1069^1^Venture Co. Drudger^^
 3285^7^0^13^14^1413^0.5215^0.1165^7^Venture Co. Peon^1509:1:1,1733:1:1,1737:1:1,2589:3:6,5071:1:1^
+3286^17^0^17^18^1413^0.6151^0.0432^17^Venture Co. Overseer^814:5:5,2287:2:2,2589:2:4,2592:3:3,5097:1:1,15501:1:1^
 3381^10^0^12^13^1413^0.6388^0.4727^10^Southsea Brigand^818:1:1,858:1:1,1514:1:1,2589:4:7^
 3382^8^0^13^14^1413^0.6390^0.4703^8^Southsea Cannoneer^1179:1:1,2589:2:4,5107:1:1^
 3383^3^0^14^15^1413^0.6202^0.4558^3^Southsea Cutthroat^858:1:1,2778:1:1^
@@ -193,6 +195,7 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @i^729^Stringy Vulture Meat
 @i^730^Murloc Eye
 @i^774^Malachite
+@i^814^Flask of Oil
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^1081^Crisp Spider Meat
@@ -232,7 +235,9 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @i^1733^Worn Cloak
 @i^1735^Worn Mail Pants
 @i^1737^Worn Mail Vest
+@i^1741^Laced Cloak
 @i^1766^Canvas Cloak
+@i^1813^Chipped Quarterstaff
 @i^2075^Priest's Mace of Defense
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
@@ -334,6 +339,7 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @i^5087^Plainstrider Beak
 @i^5089^Console Key
 @i^5096^Prowler Claws
+@i^5097^Cats Eye Emerald
 @i^5107^Deckhand's Shirt
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
@@ -440,6 +446,7 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @i^15301^Grizzly Slippers
 @i^15472^Charger's Belt
 @i^15485^War Torn Pants of Healing
+@i^15501^Outrunner's Cloak of Stamina
 @i^15554^Pillager's Girdle of Nature Protection
 @i^15747^Pattern: Frostsaber Leggings
 @i^16681^Beaststalker's Bindings
@@ -511,6 +518,7 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @q^729^1:7:1
 @q^730^1:7:1
 @q^774^2:7:1
+@q^814^1:7:1
 @q^818^2:7:1
 @q^858^1:0:0
 @q^1081^1:7:1
@@ -550,7 +558,9 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @q^1733^0:4:0
 @q^1735^0:4:0
 @q^1737^0:4:0
+@q^1741^0:4:0
 @q^1766^0:4:0
+@q^1813^0:2:0
 @q^2075^2:2:0
 @q^2210^0:4:0
 @q^2211^0:4:0
@@ -652,6 +662,7 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @q^5087^1:12:0
 @q^5089^1:13:0
 @q^5096^1:12:0
+@q^5097^1:12:0
 @q^5107^1:4:0
 @q^5114^0:15:0
 @q^5115^0:15:0
@@ -758,6 +769,7 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @q^15301^1:4:0
 @q^15472^1:4:0
 @q^15485^2:4:0
+@q^15501^2:4:0
 @q^15554^2:4:0
 @q^15747^2:9:0
 @q^16681^3:4:0
@@ -1841,8 +1853,10 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @a^3278^47:4,67:11,68:1
 @a^3279^47:1
 @a^3280^47:3,67:3
+@a^3283^12:20,32:5
 @a^3284^50:1
 @a^3285^50:7
+@a^3286^12:15,32:2
 @a^3381^192:10
 @a^3382^192:8
 @a^3383^192:3
@@ -1987,8 +2001,10 @@ GoldScout-export 9^d6gi4l3qrfd9^17
 @t^3278^16:264
 @t^3279^1:8
 @t^3280^6:112
+@t^3283^25:360
 @t^3284^1:1
 @t^3285^7:698
+@t^3286^16:353
 @t^3381^10:237
 @t^3382^7:73
 @t^3383^3:52
