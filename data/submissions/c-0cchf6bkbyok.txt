@@ -1,8 +1,10 @@
-GoldScout-export 9^0cchf6bkbyok^2
-428^16^0^18^19^1433^0.4907^0.4223^16^Dire Condor^1080:5:5,1464:4:4,4775:7:7,4776:2:2,5114:3:3,6889:12:12,14174:1:1,17056:6:6^
-441^5^0^17^18^1433^0.4211^0.3490^5^Black Dragon Whelp^3177:1:1,4410:1:1^
-505^68^0^19^20^1433^0.4952^0.4215^68^Greater Tarantula^1081:33:33,1475:5:5,2987:1:1,3065:1:1,3174:38:38,3182:2:2,3931:24:24,6545:1:1,6576:1:1,9775:1:1,9776:1:1,11081:1:1,211853:1:1,248682:1:1^
-547^3^0^16^17^1433^0.4970^0.4228^3^Great Goretusk^769:2:3,2295:1:1,2296:1:1,2677:1:1,3172:1:1^
+GoldScout-export 9^0cchf6bkbyok^3
+428^40^0^18^19^1433^0.4871^0.4143^40^Dire Condor^556:4:4,1080:16:16,1464:7:7,4775:12:12,4776:5:5,5114:4:4,6889:25:25,14174:1:1,17056:14:14,211853:2:2^
+440^2^0^20^20^1433^0.3519^0.4047^2^Blackrock Grunt^^
+441^10^0^17^18^1433^0.4248^0.3658^10^Black Dragon Whelp^3176:1:1,3177:1:1,4410:1:1,6551:1:1,20576:1:1^
+485^1^0^20^20^1433^0.3534^0.4088^1^Blackrock Outrunner^2287:1:1,2592:1:2^
+505^123^0^19^20^1433^0.4959^0.4237^123^Greater Tarantula^1081:61:61,1210:1:1,1475:12:12,2987:1:1,3040:1:1,3065:1:1,3174:65:65,3182:3:3,3196:1:1,3931:42:42,5207:1:1,6545:1:1,6576:1:1,9775:2:2,9776:1:1,11081:1:1,211853:1:1,248682:2:2^
+547^8^0^16^17^1433^0.5021^0.4210^8^Great Goretusk^723:3:3,769:7:12,2295:1:1,2296:2:2,2677:2:2,3172:3:3^
 1984^4^0^1^2^1438^0.5684^0.4503^4^Young Thistle Boar^117:1:1,3365:1:1,4865:4:4^
 1985^7^0^2^3^1438^0.6245^0.3682^7^Thistle Boar^117:1:1,1368:1:1,2654:1:1,4865:5:5,7098:3:3^
 1986^23^0^3^4^1438^0.5730^0.3011^23^Webwood Spider^1372:1:1,1476:10:10,2651:1:1,2652:1:1,5166:10:10,7100:8:8,7101:10:10^
@@ -11,10 +13,13 @@ GoldScout-export 9^0cchf6bkbyok^2
 2032^7^0^2^2^1438^0.6256^0.3709^7^Mangy Nightsaber^1368:1:1,1369:1:1,2649:1:1,4865:2:2,7073:4:4,7074:1:1^
 @i^117^Tough Jerky
 @i^159^Refreshing Spring Water
+@i^556^Buzzard Beak
+@i^723^Goretusk Liver
 @i^769^Chunk of Boar Meat
 @i^828^Small Blue Pouch
 @i^1080^Tough Condor Meat
 @i^1081^Crisp Spider Meat
+@i^1210^Shadowgem
 @i^1366^Ragged Leather Pants
 @i^1368^Ragged Leather Gloves
 @i^1369^Ragged Leather Belt
@@ -28,9 +33,11 @@ GoldScout-export 9^0cchf6bkbyok^2
 @i^1476^Snapped Spider Limb
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
+@i^2287^Haunch of Meat
 @i^2295^Large Boar Tusk
 @i^2296^Great Goretusk Snout
 @i^2589^Linen Cloth
+@i^2592^Wool Cloth
 @i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
 @i^2651^Flimsy Chain Bracers
@@ -40,11 +47,14 @@ GoldScout-export 9^0cchf6bkbyok^2
 @i^2656^Flimsy Chain Vest
 @i^2677^Boar Ribs
 @i^2987^Inscribed Leather Boots
+@i^3040^Hunter's Muzzle Loader
 @i^3065^Bright Boots
 @i^3172^Boar Intestines
 @i^3174^Spider Ichor
+@i^3176^Small Claw
 @i^3177^Tiny Fang
 @i^3182^Spider's Silk
+@i^3196^Edged Bastard Sword of the Gorilla
 @i^3297^Fel Moss
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
@@ -55,7 +65,9 @@ GoldScout-export 9^0cchf6bkbyok^2
 @i^4865^Ruined Pelt
 @i^5114^Severed Talon
 @i^5166^Webwood Venom Sac
+@i^5207^Opaque Wand
 @i^6545^Soldier's Armor of the Falcon
+@i^6551^Soldier's Boots of the Owl
 @i^6576^Defender Girdle of Stamina
 @i^6889^Small Egg
 @i^7073^Broken Fang
@@ -63,19 +75,23 @@ GoldScout-export 9^0cchf6bkbyok^2
 @i^7098^Splintered Tusk
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
-@i^9775^Bandit Cinch of Intellect
+@i^9775^Bandit Cinch of Frost Protection
 @i^9776^Bandit Boots of Agility
 @i^11081^Formula: Enchant Shield - Lesser Protection
 @i^14174^Buccaneer's Boots of the Sorcerer
 @i^17056^Light Feather
+@i^20576^Pattern: Black Whelp Tunic
 @i^211853^Scroll: VOCE WELL
 @i^248682^Waylaid Crate: Apprentice Herbs
 @q^117^1:0:0
 @q^159^1:0:0
+@q^556^0:15:0
+@q^723^1:7:1
 @q^769^1:7:1
 @q^828^1:1:0
 @q^1080^1:7:1
 @q^1081^1:7:1
+@q^1210^2:7:1
 @q^1366^0:4:0
 @q^1368^0:4:0
 @q^1369^0:4:0
@@ -89,9 +105,11 @@ GoldScout-export 9^0cchf6bkbyok^2
 @q^1476^0:15:0
 @q^2210^0:4:0
 @q^2211^0:4:0
+@q^2287^1:0:0
 @q^2295^0:15:0
 @q^2296^1:7:0
 @q^2589^1:7:1
+@q^2592^1:7:1
 @q^2649^0:4:0
 @q^2650^0:4:0
 @q^2651^0:4:0
@@ -101,11 +119,14 @@ GoldScout-export 9^0cchf6bkbyok^2
 @q^2656^0:4:0
 @q^2677^1:7:1
 @q^2987^2:4:0
+@q^3040^2:2:0
 @q^3065^2:4:0
 @q^3172^1:7:1
 @q^3174^1:7:1
+@q^3176^0:15:0
 @q^3177^0:15:0
 @q^3182^1:7:1
+@q^3196^2:2:0
 @q^3297^1:12:0
 @q^3363^0:4:0
 @q^3365^0:4:0
@@ -116,7 +137,9 @@ GoldScout-export 9^0cchf6bkbyok^2
 @q^4865^0:15:0
 @q^5114^0:15:0
 @q^5166^1:12:0
+@q^5207^2:2:0
 @q^6545^2:4:0
+@q^6551^2:4:0
 @q^6576^2:4:0
 @q^6889^1:7:1
 @q^7073^0:15:0
@@ -129,6 +152,7 @@ GoldScout-export 9^0cchf6bkbyok^2
 @q^11081^2:9:0
 @q^14174^2:4:0
 @q^17056^1:15:1
+@q^20576^1:9:0
 @q^211853^1:0:0
 @q^248682^1:0:1
 @m^1433^Redridge Mountains
@@ -1060,20 +1084,23 @@ GoldScout-export 9^0cchf6bkbyok^2
 @c^285280^
 @c^285281^
 @c^286152^
-@a^428^127:1,149:2,169:6,170:3,190:4
-@a^441^107:1,127:1,128:1,149:2
-@a^505^149:21,169:14,170:20,189:3,190:10
-@a^547^169:2,170:1
+@a^428^127:1,129:1,148:3,149:6,169:15,170:5,190:9
+@a^440^147:1,166:1
+@a^441^107:1,127:1,128:2,147:2,149:4
+@a^485^167:1
+@a^505^149:27,150:2,169:33,170:32,189:6,190:23
+@a^547^169:3,170:5
 @a^1984^171:1,191:3
 @a^1985^152:7
 @a^1986^111:15,131:8
 @a^1988^191:114
 @a^2031^171:1,172:1,191:5,192:1
 @a^2032^132:1,152:6
-@t^428^15:371
-@t^441^5:86
-@t^505^68:1773
-@t^547^3:159
+@t^428^39:1113
+@t^440^2:62
+@t^441^10:301
+@t^505^122:3321
+@t^547^8:304
 @t^1984^4:106
 @t^1985^7:163
 @t^1986^23:570

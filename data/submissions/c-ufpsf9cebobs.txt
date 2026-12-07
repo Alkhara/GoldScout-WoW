@@ -1,7 +1,9 @@
-GoldScout-export 9^ufpsf9cebobs^42
+GoldScout-export 9^ufpsf9cebobs^43
 4366^2^0^61^61^1445^0.7624^0.1867^2^Strashaz Serpent Guard^7973:1:1,22094:2:4^
 4368^4^0^60^61^1445^0.7634^0.1774^4^Strashaz Myrmidon^3950:1:1,7973:2:2,22094:2:2^
 4371^5^0^59^60^1445^0.7637^0.1816^5^Strashaz Siren^7973:3:3,22094:1:1^
+7428^5^0^59^60^1452^0.5964^0.6700^5^Frostmaul Giant^3996:1:1,22227:1:1^
+7429^3^0^59^60^1452^0.6161^0.6923^3^Frostmaul Preserver^3946:1:1,12334:1:1,248699:1:1^
 8889^1^23^0^0^0^0.0000^0.0000^0^^8950:1:1^3927:1:1,4601:1:1,5432:2:2
 8890^1^2^0^0^0^0.0000^0.0000^0^^10071:1:1^4601:1:1
 8891^4^114^0^0^0^0.0000^0.0000^0^^8950:1:1,10082:1:1,11754:1:1,14047:2:8,18945:1:8^3927:6:6,3928:1:1,4601:4:4,4602:1:1,5432:12:12,7910:1:1,16884:5:5
@@ -46,6 +48,7 @@ GoldScout-export 9^ufpsf9cebobs^42
 9819^1^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
 9938^1^0^0^0^0^0.0000^0.0000^0^^11746:1:1^
 9956^1^0^0^0^0^0.0000^0.0000^0^^11885:1:1^
+10198^1^0^60^60^1452^0.6265^0.6976^1^Kashoch the Reaver^284253:1:1^
 10316^1^0^0^0^0^0.0000^0.0000^0^^^
 10318^2^0^0^0^0^0.0000^0.0000^0^^248699:1:1^
 10319^1^0^0^0^0^0.0000^0.0000^0^^3914:1:1^
@@ -104,8 +107,10 @@ GoldScout-export 9^ufpsf9cebobs^42
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3944^Twill Belt
+@i^3946^Twill Bracers
 @i^3950^Twill Shoulderpads
 @i^3971^Smooth Leather Bracers
+@i^3996^Laminated Scale Gloves
 @i^4019^Heavy Flint Axe
 @i^4426^Scroll of Strength III
 @i^4540^Tough Hunk of Bread
@@ -151,6 +156,7 @@ GoldScout-export 9^ufpsf9cebobs^42
 @i^11885^Shadowforge Torch
 @i^11934^Emperor's Seal of the Owl
 @i^12037^Mystery Meat
+@i^12334^Frostmaul Shards
 @i^12557^Ebonsteel Spaulders
 @i^12607^Brilliant Chromatic Scale
 @i^12709^Pip's Skinner
@@ -200,6 +206,7 @@ GoldScout-export 9^ufpsf9cebobs^42
 @i^22047^Top Piece of Lord Valthalak's Amulet
 @i^22094^Bloodkelp
 @i^22204^Wristguards of Renown
+@i^22227^Starbreeze Village Relic
 @i^22228^Brilliant Sword of Zealotry
 @i^22234^Mantle of Lost Hope
 @i^22241^Dark Warder's Pauldrons
@@ -218,6 +225,7 @@ GoldScout-export 9^ufpsf9cebobs^42
 @i^279415^Ash of Asharell
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^282712^Libram of Binding
+@i^284253^Eternally Frozen Band
 @q^159^1:0:0
 @q^1369^0:4:0
 @q^1433^0:4:0
@@ -226,8 +234,10 @@ GoldScout-export 9^ufpsf9cebobs^42
 @q^3927^1:0:0
 @q^3928^1:0:0
 @q^3944^0:4:0
+@q^3946^0:4:0
 @q^3950^0:4:0
 @q^3971^0:4:0
+@q^3996^0:4:0
 @q^4019^0:2:0
 @q^4426^1:0:0
 @q^4540^1:0:0
@@ -273,6 +283,7 @@ GoldScout-export 9^ufpsf9cebobs^42
 @q^11885^1:12:0
 @q^11934^3:4:0
 @q^12037^1:7:1
+@q^12334^1:12:0
 @q^12557^3:4:0
 @q^12607^3:7:1
 @q^12709^3:2:0
@@ -322,6 +333,7 @@ GoldScout-export 9^ufpsf9cebobs^42
 @q^22047^1:12:0
 @q^22094^1:12:0
 @q^22204^3:4:0
+@q^22227^1:12:0
 @q^22228^1:12:0
 @q^22234^3:4:0
 @q^22241^3:4:0
@@ -340,10 +352,12 @@ GoldScout-export 9^ufpsf9cebobs^42
 @q^279415^1:12:0
 @q^281017^1:0:0
 @q^282712^2:9:0
+@q^284253^3:4:0
 @m^1423^Eastern Plaguelands
 @m^1428^Burning Steppes
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
+@m^1452^Winterspring
 @m^2521^Zephras Isle
 @c^724^
 @c^733^
@@ -700,7 +714,10 @@ GoldScout-export 9^ufpsf9cebobs^42
 @a^4366^75:2
 @a^4368^75:4
 @a^4371^75:5
+@a^7428^251:1,271:2,272:2
+@a^7429^271:1,272:2
 @a^9448^275:1,294:8
+@a^10198^272:1
 @a^11443^191:1
 @a^251145^127:3
 @a^251245^168:1

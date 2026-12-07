@@ -1,4 +1,4 @@
-GoldScout-export 9^1d3un1myg361^6
+GoldScout-export 9^1d3un1myg361^7
 3^3^0^24^25^1431^0.2446^0.3423^3^Flesh Eater^1129:2:2,2592:1:2,5529:1:1^
 6^18^0^1^2^1429^0.4773^0.3613^18^Kobold Vermin^159:1:1,755:4:4,1366:1:1,2589:4:4,2649:1:1,2651:1:1,3363:1:1,4536:2:2,247834:1:1,247839:5:5^
 38^27^0^3^4^1429^0.5306^0.4926^27^Defias Thug^159:2:2,752:13:13,1368:1:1,1369:1:1,1372:1:1,1377:1:1,2057:1:1,2070:6:6,2589:12:12,3363:1:1,3365:1:1^
@@ -23,7 +23,16 @@ GoldScout-export 9^1d3un1myg361^6
 948^4^0^25^26^1431^0.2431^0.3579^4^Rotted One^884:1:1,887:1:1,1780:1:1,5529:2:2,6530:1:1,12007:1:1^
 949^1^0^26^26^1431^0.2327^0.3650^1^Carrion Recluse^3174:1:1^
 1109^3^0^13^13^1436^0.3896^0.2744^3^Fleshripper^555:1:1,729:1:1^
+3099^16^0^6^7^1411^0.5285^0.5754^16^Dire Mottled Boar^769:16:16,771:1:1,3171:3:3,5571:1:1^
+3103^2^0^6^7^1411^0.5820^0.7620^2^Makrura Clacker^159:1:1,4887:2:2^
+3106^4^0^5^6^1411^0.5736^0.7738^4^Pygmy Surf Crawler^4873:1:1,4874:1:1,4888:2:2^
+3119^12^0^6^7^1411^0.5125^0.7989^12^Kolkar Drudge^159:2:2,1419:1:1,2589:3:4,4870:6:6^
+3120^4^0^7^8^1411^0.4857^0.7943^4^Kolkar Outrunner^1419:1:1,2589:1:2,4870:2:2^
+3125^1^0^6^6^1411^0.5313^0.6051^1^Clattering Scorpid^4872:1:1,5466:1:1^
 248362^2^0^3^3^1429^0.4905^0.2894^2^Shinyfinder Narf^755:2:2,2211:2:2,2589:1:1,4536:1:1,247886:1:1^
+266849^5^0^5^6^1411^0.5184^0.5576^5^Ridgeshade Lurker^1476:3:3,2590:2:2,5465:1:1^
+266850^5^0^5^6^1411^0.5149^0.5536^5^Ridgeshade Creeper^1476:3:3,2590:2:2,5465:3:4^
+266851^1^0^8^8^1411^0.4999^0.5656^1^Ukorsbane^1476:1:1,275722:1:1^
 @i^159^Refreshing Spring Water
 @i^555^Rough Vulture Feathers
 @i^723^Goretusk Liver
@@ -33,6 +42,7 @@ GoldScout-export 9^1d3un1myg361^6
 @i^752^Red Burlap Bandana
 @i^755^Melted Candle
 @i^769^Chunk of Boar Meat
+@i^771^Chipped Boar Tusk
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^884^Ghoul Rib
@@ -46,6 +56,8 @@ GoldScout-export 9^1d3un1myg361^6
 @i^1372^Ragged Cloak
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
+@i^1419^Worn Leather Boots
+@i^1476^Snapped Spider Limb
 @i^1780^Cross-stitched Sandals
 @i^1783^Cross-stitched Gloves
 @i^1804^Tough Leather Boots
@@ -58,6 +70,7 @@ GoldScout-export 9^1d3un1myg361^6
 @i^2091^Magic Dust
 @i^2211^Bent Large Shield
 @i^2589^Linen Cloth
+@i^2590^Forest Spider Webbing
 @i^2592^Wool Cloth
 @i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
@@ -81,7 +94,16 @@ GoldScout-export 9^1d3un1myg361^6
 @i^4678^Veteran Girdle
 @i^4757^Cracked Egg Shells
 @i^4865^Ruined Pelt
+@i^4870^Canvas Scraps
+@i^4872^Dry Scorpid Eye
+@i^4873^Dry Hardened Barnacle
+@i^4874^Clean Fishbones
+@i^4887^Intact Makrura Eye
+@i^4888^Crawler Mucus
+@i^5465^Small Spider Leg
+@i^5466^Scorpid Stinger
 @i^5529^Tomb Dust
+@i^5571^Small Black Pouch
 @i^5572^Small Green Pouch
 @i^5635^Sharp Claw
 @i^6530^Nightcrawlers
@@ -99,6 +121,7 @@ GoldScout-export 9^1d3un1myg361^6
 @i^247839^Stolen Book
 @i^247886^Sack of Picture Books
 @i^262888^Sealed Journeyman's Writ
+@i^275722^Ukor's Lost Pack
 @q^159^1:0:0
 @q^555^0:15:0
 @q^723^1:7:1
@@ -108,6 +131,7 @@ GoldScout-export 9^1d3un1myg361^6
 @q^752^1:12:0
 @q^755^0:15:0
 @q^769^1:7:1
+@q^771^0:15:0
 @q^818^2:7:1
 @q^858^1:0:0
 @q^884^1:12:0
@@ -121,6 +145,8 @@ GoldScout-export 9^1d3un1myg361^6
 @q^1372^0:4:0
 @q^1377^0:4:0
 @q^1378^0:4:0
+@q^1419^0:4:0
+@q^1476^0:15:0
 @q^1780^0:4:0
 @q^1783^0:4:0
 @q^1804^0:4:0
@@ -133,6 +159,7 @@ GoldScout-export 9^1d3un1myg361^6
 @q^2091^1:0:0
 @q^2211^0:4:0
 @q^2589^1:7:1
+@q^2590^0:15:0
 @q^2592^1:7:1
 @q^2649^0:4:0
 @q^2650^0:4:0
@@ -156,7 +183,16 @@ GoldScout-export 9^1d3un1myg361^6
 @q^4678^1:4:0
 @q^4757^0:15:0
 @q^4865^0:15:0
+@q^4870^1:12:0
+@q^4872^0:15:0
+@q^4873^0:15:0
+@q^4874^0:15:0
+@q^4887^1:12:0
+@q^4888^1:12:0
+@q^5465^1:7:1
+@q^5466^1:7:1
 @q^5529^0:15:0
+@q^5571^1:1:0
 @q^5572^1:1:0
 @q^5635^1:7:1
 @q^6530^1:0:0
@@ -174,6 +210,8 @@ GoldScout-export 9^1d3un1myg361^6
 @q^247839^1:12:0
 @q^247886^1:12:0
 @q^262888^3:0:0
+@q^275722^1:12:0
+@m^1411^Durotar
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
 @m^1436^Westfall
@@ -2226,5 +2264,23 @@ GoldScout-export 9^1d3un1myg361^6
 @a^948^144:4
 @a^949^144:1
 @a^1109^68:1,107:1,147:1
+@a^3099^190:3,210:1,230:6,250:5,270:1
+@a^3103^311:2
+@a^3106^291:1,311:2,330:1
+@a^3119^309:2,310:5,330:5
+@a^3120^309:2,329:1,330:1
+@a^3125^250:1
 @a^248362^109:2
+@a^266849^210:2,230:3
+@a^266850^210:2,230:2,250:1
+@a^266851^229:1
+@t^3099^16:674
+@t^3103^2:50
+@t^3106^3:122
+@t^3119^12:433
+@t^3120^4:121
+@t^3125^1:21
+@t^266849^5:161
+@t^266850^5:195
+@t^266851^1:39
 @l^0^enUS
