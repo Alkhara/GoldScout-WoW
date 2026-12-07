@@ -1,9 +1,15 @@
-GoldScout-export 9^lsb45kdk4rbv^5
+GoldScout-export 9^lsb45kdk4rbv^6
 687^18^0^40^41^1434^0.3002^0.4415^18^Jungle Stalker^3863:10:10,4461:12:12,4586:5:5,5637:2:2,12184:6:6,248692:1:1^
 854^1^0^37^37^1434^0.3072^0.4365^1^Young Jungle Stalker^3685:1:1,4461:1:1,12184:1:1^
 1557^8^0^40^41^1434^0.3172^0.6113^8^Elder Mistvale Gorilla^2799:4:4,3919:5:5,4096:2:2,4097:1:1^
 1561^1^0^41^41^1434^0.2995^0.7237^1^Bloodsail Raider^^
 1562^1^0^40^41^1434^0.2795^0.6923^1^Bloodsail Mage^^
+5229^3^0^40^41^1444^0.7551^0.3322^3^Gordunni Ogre^^
+5232^1^0^42^43^1444^0.7651^0.3321^1^Gordunni Brute^4338:1:1^
+5237^3^0^41^42^1444^0.7563^0.3406^3^Gordunni Ogre Mage^4338:1:2^
+5249^5^0^40^41^1444^0.7221^0.3832^5^Woodpaw Mongrel^4338:1:2,4419:1:1,9237:3:3,251462:1:1^
+5251^10^0^41^42^1444^0.7242^0.3806^10^Woodpaw Trapper^3965:1:1,4306:1:1,4338:3:4,4599:1:1,9237:5:5^
+5253^7^0^41^42^1444^0.7243^0.3807^7^Woodpaw Brute^4338:4:6,4599:1:1,9237:2:2^
 5420^1^0^46^46^1446^0.6549^0.4165^1^Glasshide Gazer^9437:1:1^
 5422^1^0^40^40^1446^0.6569^0.2863^1^Scorpid Hunter^9442:1:1,12037:1:1^
 5425^1^0^41^41^1446^0.6195^0.2333^1^Starving Blisterpaw^9439:1:1^
@@ -128,6 +134,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @i^3928^Superior Healing Potion
 @i^3938^Crochet Bracers
 @i^3941^Crochet Pants
+@i^3965^Thick Leather Gloves
 @i^3989^Blocking Targe
 @i^4003^Overlinked Chain Cloak
 @i^4022^Crushing Maul
@@ -145,6 +152,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @i^4552^Smooth Stone Chip
 @i^4582^Soft Bushy Tail
 @i^4586^Smooth Raptor Skin
+@i^4599^Cured Ham Steak
 @i^4601^Soft Banana Bread
 @i^4603^Raw Spotted Yellowtail
 @i^4607^Delicious Cave Mold
@@ -171,6 +179,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @i^8748^Double Mail Coif
 @i^8750^Thick Leather Hat
 @i^8751^Overlinked Coif
+@i^9237^Woodpaw Gnoll Mane
 @i^9246^Firebeard's Head
 @i^9260^Volatile Rum
 @i^9276^Pirate's Footlocker
@@ -210,6 +219,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^251400^Plans: Warder's Boots
+@i^251462^Plans: Mithril Claymore
 @i^262889^Sealed Expert's Writ
 @i^263972^Woodworker's Axe
 @i^265821^Twilight Key
@@ -276,6 +286,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @q^3928^1:0:0
 @q^3938^0:4:0
 @q^3941^0:4:0
+@q^3965^0:4:0
 @q^3989^0:4:0
 @q^4003^0:4:0
 @q^4022^0:2:0
@@ -293,6 +304,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @q^4552^0:15:0
 @q^4582^1:12:0
 @q^4586^0:15:0
+@q^4599^1:0:0
 @q^4601^1:0:0
 @q^4603^1:7:1
 @q^4607^1:0:0
@@ -319,6 +331,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @q^8748^0:4:0
 @q^8750^0:4:0
 @q^8751^0:4:0
+@q^9237^1:12:0
 @q^9246^1:12:0
 @q^9260^1:0:0
 @q^9276^1:15:0
@@ -358,6 +371,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @q^248694^1:0:1
 @q^248708^2:0:1
 @q^251400^3:9:0
+@q^251462^2:9:0
 @q^262889^3:0:0
 @q^263972^1:12:0
 @q^265821^1:12:0
@@ -397,6 +411,7 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @m^1413^The Barrens
 @m^1415^Eastern Kingdoms
 @m^1434^Stranglethorn Vale
+@m^1444^Feralas
 @m^1446^Tanaris
 @m^2548^Riverglades
 @c^724^
@@ -807,6 +822,12 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @a^1557^226:2,246:5,266:1
 @a^1561^285:1
 @a^1562^265:1
+@a^5229^135:3
+@a^5232^135:1
+@a^5237^135:3
+@a^5249^154:4,174:1
+@a^5251^154:9,174:1
+@a^5253^154:7
 @a^5420^173:1
 @a^5422^113:1
 @a^5425^92:1
@@ -867,6 +888,12 @@ GoldScout-export 9^lsb45kdk4rbv^5
 @t^1557^8:790
 @t^1561^1:50
 @t^1562^1:83
+@t^5229^3:287
+@t^5232^1:48
+@t^5237^3:142
+@t^5249^5:264
+@t^5251^8:352
+@t^5253^7:183
 @t^255898^2:22
 @t^255899^10:550
 @t^256383^12:586

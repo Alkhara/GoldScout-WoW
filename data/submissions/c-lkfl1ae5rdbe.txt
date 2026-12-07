@@ -1,4 +1,4 @@
-GoldScout-export 9^lkfl1ae5rdbe^125
+GoldScout-export 9^lkfl1ae5rdbe^126
 3^11^0^24^25^1431^0.2415^0.3790^11^Flesh Eater^885:3:3,887:1:1,1129:1:1,2592:3:3,2794:1:1,5529:1:1,6530:1:1^
 36^5^0^11^12^1436^0.4985^0.3273^5^Harvest Golem^732:3:3,814:1:1,1274:3:3,255007:3:3,255155:1:1^
 48^22^0^21^22^1431^0.7910^0.7054^22^Skeletal Warrior^1205:1:1,2378:5:5,2592:9:12,4306:2:2,12053:1:1,211784:1:1,251336:1:1^
@@ -247,9 +247,14 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 2408^2^0^30^31^1424^0.6862^0.1659^2^Snapjaw^4555:1:1,5524:1:1,6308:1:2^
 2462^4^0^25^25^1431^0.2520^0.3293^4^Flesh Eating Worm^^
 2575^1^0^32^32^1417^0.4860^0.8817^1^Dark Iron Supplier^^
+2586^10^1^30^31^1417^0.3295^0.3025^10^Syndicate Highwayman^4306:2:2,262889:1:1^17124:1:1
+2587^1^1^32^32^1417^0.3149^0.3072^1^Syndicate Pathstalker^3771:1:1,5113:1:1,248687:1:1^17124:1:1
 2588^2^0^36^37^1417^0.2902^0.6489^2^Syndicate Prowler^^
+2589^5^1^31^32^1417^0.3242^0.3055^5^Syndicate Mercenary^4306:1:2^17124:1:1
 2590^2^0^36^36^1417^0.2904^0.6511^2^Syndicate Conjuror^5113:2:2,6986:1:1^
 2653^2^0^44^45^1425^0.3283^0.7518^2^Witherbark Sadist^4338:1:1^
+2714^1^0^35^35^1417^0.5979^0.6194^1^Forsaken Courier^4482:1:1^
+2721^2^0^35^35^1417^0.5964^0.6186^2^Forsaken Bodyguard^1708:1:1,4306:1:1^
 2725^2^0^41^43^1418^0.8388^0.3318^2^Scalding Whelp^4460:2:2^
 3560^5^0^56^57^2482^0.2695^0.7118^5^Healing Ward^^
 3569^3^0^5^5^1438^0.6059^0.6852^3^Bogling^5206:3:3^
@@ -996,6 +1001,7 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 @i^1702^Intact Basilisk Spine
 @i^1705^Lesser Moonstone
 @i^1707^Stormwind Brie
+@i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
 @i^1711^Scroll of Stamina II
 @i^1712^Scroll of Spirit II
@@ -1253,6 +1259,7 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 @i^4425^Scroll of Agility III
 @i^4428^Spider Palp
 @i^4460^Ripped Wing Webbing
+@i^4482^Sealed Folder
 @i^4496^Small Brown Pouch
 @i^4536^Shiny Red Apple
 @i^4537^Tel'Abim Banana
@@ -2052,6 +2059,7 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 @i^256036^Handful of Dirt
 @i^256037^Grass Clippings
 @i^262888^Sealed Journeyman's Writ
+@i^262889^Sealed Expert's Writ
 @i^262890^Sealed Artisan's Writ
 @i^263028^Enchanted Harpy Amulet
 @i^263439^Deadwood Tribal Beads
@@ -2248,6 +2256,7 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 @q^1702^0:15:0
 @q^1705^2:7:1
 @q^1707^1:0:0
+@q^1708^1:0:0
 @q^1710^1:0:0
 @q^1711^1:0:0
 @q^1712^1:0:0
@@ -2505,6 +2514,7 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 @q^4425^1:0:0
 @q^4428^0:15:0
 @q^4460^0:15:0
+@q^4482^1:12:0
 @q^4496^1:1:0
 @q^4536^1:0:0
 @q^4537^1:0:0
@@ -3304,6 +3314,7 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 @q^256036^0:15:0
 @q^256037^0:15:0
 @q^262888^3:0:0
+@q^262889^3:0:0
 @q^262890^3:0:0
 @q^263028^1:12:0
 @q^263439^1:12:0
@@ -5992,9 +6003,14 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 @a^2408^53:1,73:1
 @a^2462^124:2,125:2
 @a^2575^349:1
+@a^2586^106:3,126:7
+@a^2587^126:1
 @a^2588^245:1,265:1
+@a^2589^106:2,126:3
 @a^2590^265:2
 @a^2653^306:2
+@a^2714^251:1
+@a^2721^251:2
 @a^2725^136:2
 @a^3560^264:3,286:2
 @a^3569^272:3
@@ -6459,7 +6475,10 @@ GoldScout-export 9^lkfl1ae5rdbe^125
 @t^2407^3:248
 @t^2408^1:23
 @t^2462^4:11
+@t^2586^10:673
+@t^2587^1:35
 @t^2588^2:69
+@t^2589^5:252
 @t^2590^1:3
 @t^3560^4:511
 @t^3711^1:21
