@@ -1,4 +1,4 @@
-GoldScout-export 9^sbm8bdysbpfh^53
+GoldScout-export 9^sbm8bdysbpfh^54
 588^1^0^34^34^1434^0.2270^0.1198^1^Explorador Cabellesangre^^
 701^1^0^35^35^1434^0.2266^0.1191^1^Místico Cabellesangre^4306:1:1^
 772^1^0^37^38^1434^0.4988^0.2395^1^Tigresa de Tuercespina^1686:1:1^
@@ -69,10 +69,15 @@ GoldScout-export 9^sbm8bdysbpfh^53
 7033^3^0^50^51^1428^0.7799^0.4500^3^Ogro Pirontraña^14047:2:3^
 7035^2^0^52^53^1428^0.7893^0.4351^2^Tosco Pirontraña^14047:1:2^
 7044^1^0^50^50^1428^0.9186^0.3990^1^Draco negro^248699:1:1^
+7086^1^0^49^49^1448^0.3988^0.6807^1^Moco maldito^^
 7105^1^0^49^50^1448^0.4162^0.8647^1^Sátiro Fuego de Jade^^
+7107^1^0^52^53^1448^0.3940^0.2234^1^Timador Fuego de Jade^14047:1:2^
 7110^1^0^51^51^1448^0.3761^0.6900^1^Acechasombras Fuego de Jade^14047:1:2^
+7111^2^0^53^54^1448^0.3940^0.2234^2^Clamainferno Fuego de Jade^14047:1:1^
 7113^1^0^50^50^1448^0.3894^0.5796^1^Guardián Jaedenar^^
 7115^1^0^52^52^1448^0.3889^0.5819^1^Adepto Jaedenar^^
+7136^1^0^53^53^1448^0.4334^0.4287^1^Argos Infernal^7912:1:1,8150:1:1^
+7139^1^0^53^53^1448^0.5309^0.2282^1^Vapuleador Troncoferro^^
 7438^8^0^57^58^1452^0.6574^0.3775^8^Ursa Nevada^8953:1:1,12771:1:1,14047:3:5^
 7439^4^0^56^57^1452^0.6719^0.3606^4^Chamán Nevada^14047:2:2,20742:1:1^
 7440^5^0^55^56^1452^0.3880^0.3647^5^Vigilante del cubil Nevada^12820:1:1^
@@ -422,11 +427,13 @@ GoldScout-export 9^sbm8bdysbpfh^53
 @i^7078^Esencia de Fuego
 @i^7098^Colmillo astillado
 @i^7910^Rubí estrella
+@i^7912^Piedra sólida
 @i^7972^Icor de no-muerto
 @i^7973^Almeja de boca grande
 @i^8080^Coraza de placas ligeras
 @i^8085^Pantalones de placas ligeras
 @i^8146^Garra maligna
+@i^8150^Sal de roca
 @i^8483^Faltriquera de agua de Deambulador
 @i^8752^Aro de escamas laminadas
 @i^8754^Abrigo sarga
@@ -778,11 +785,13 @@ GoldScout-export 9^sbm8bdysbpfh^53
 @q^7078^2:7:1
 @q^7098^0:15:0
 @q^7910^2:7:1
+@q^7912^1:7:1
 @q^7972^1:7:1
 @q^7973^1:7:0
 @q^8080^0:4:0
 @q^8085^0:4:0
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8483^1:12:0
 @q^8752^0:4:0
 @q^8754^0:4:0
@@ -1833,10 +1842,15 @@ GoldScout-export 9^sbm8bdysbpfh^53
 @a^7033^175:1,195:2
 @a^7035^175:1,195:1
 @a^7044^158:1
+@a^7086^267:1
 @a^7105^348:1
+@a^7107^87:1
 @a^7110^267:1
+@a^7111^87:2
 @a^7113^227:1
 @a^7115^227:1
+@a^7136^168:1
+@a^7139^90:1
 @a^7438^153:8
 @a^7439^153:4
 @a^7440^145:1,146:3,153:1
@@ -1982,8 +1996,12 @@ GoldScout-export 9^sbm8bdysbpfh^53
 @t^5860^2:354
 @t^7033^2:72
 @t^7035^1:2
+@t^7086^1:755
+@t^7107^1:2
 @t^7110^1:486
+@t^7111^2:737
 @t^7113^1:43
+@t^7136^1:660
 @t^7438^8:662
 @t^7439^4:930
 @t^7440^1:413
