@@ -1,4 +1,4 @@
-GoldScout-export 9^0lslr6rtn1j0^59
+GoldScout-export 9^0lslr6rtn1j0^61
 6^13^0^1^2^1429^0.4803^0.3632^13^Koboldgezücht^755:3:3,1372:1:1,1378:1:1,2210:1:1,2589:3:3,2649:2:2,4536:2:2,247834:1:1,247839:5:5^
 30^1^0^5^5^1429^0.3574^0.6843^1^Waldspinne^1476:1:1^
 36^1^0^11^11^1436^0.5701^0.3618^1^Erntegolem^732:1:1^
@@ -96,6 +96,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 7031^2^0^51^51^1428^0.7883^0.3759^2^Obsidianelementar^4784:2:2,7067:1:1,7912:1:1^
 7032^2^0^55^57^1428^0.5152^0.4446^2^Großer Obsidianelementar^4784:2:2,7912:1:2,8150:1:1^
 7055^2^0^55^55^1428^0.5205^0.5357^2^Worg der Blackrock^11467:2:10^
+7132^25^0^53^54^1448^0.4935^0.2526^25^Toxinschrecken^4791:17:51,7070:3:3,7079:5:5,7080:3:3,15653:1:1,16043:1:1,281017:1:1^
 7430^1^0^55^56^1452^0.5507^0.1539^1^Frostsäblerjunges^1688:1:1,4580:1:1^
 7431^3^0^56^57^1452^0.5518^0.1718^3^Frostsäbler^1688:1:1,4580:2:2,8146:1:1,21928:2:2^
 7432^3^0^59^60^1452^0.5481^0.1563^3^Frostsäblerpirscherin^1688:1:1,4580:1:1,8146:1:1,12202:2:2,21928:2:2,281016:1:1^
@@ -633,6 +634,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @i^4604^Waldpilzkappe
 @i^4784^Lebloser Stein
 @i^4787^Brennendes Pech
+@i^4791^Verzaubertes Wasser
 @i^4865^Verdorbener Pelz
 @i^5117^Farbenprächtiger Federbusch
 @i^5120^Langes Schweifhaar
@@ -664,12 +666,15 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @i^7067^Elementarerde
 @i^7068^Elementarfeuer
 @i^7069^Elementarluft
+@i^7070^Elementarwasser
 @i^7073^Zerbrochener Fangzahn
 @i^7074^Gesplitterte Klaue
 @i^7075^Erdenkern
 @i^7076^Essenz der Erde
 @i^7077^Herz des Feuers
 @i^7078^Essenz des Feuers
+@i^7079^Kugel des Wassers
+@i^7080^Essenz des Wassers
 @i^7081^Odem des Windes
 @i^7082^Essenz der Luft
 @i^7096^Ausgezupfte Feder
@@ -1024,6 +1029,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @i^15426^Unvergleichliche Stiefel der Heilung
 @i^15510^Grunzergürtel der Ausdauer
 @i^15645^Eisenhauthelm des Affen
+@i^15653^Gnadenlose Stulpen des Ritters
 @i^15665^Undurchdringliche Beinschützer der Bestie
 @i^15668^Wunderbare Armschienen des Zauberers
 @i^15730^Muster: Rote Drachenschuppenbrustplatte
@@ -1033,6 +1039,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @i^15930^Imperiales rotes Szepter
 @i^15936^Dämmergewirkter Zweig der Ausdauer
 @i^15984^Opulentes Szepter des Wals
+@i^16043^Bauplan: Thoriumgewehr
 @i^16049^Bauplan: Dunkeleisenbombe
 @i^16220^Formel: Stiefel - Willenskraft
 @i^16663^Blut des schwarzen Großdrachen-Helden
@@ -1439,6 +1446,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @q^4604^1:0:0
 @q^4784^0:15:0
 @q^4787^0:15:0
+@q^4791^1:0:0
 @q^4865^0:15:0
 @q^5117^1:12:0
 @q^5120^0:15:0
@@ -1470,12 +1478,15 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @q^7067^1:7:1
 @q^7068^1:7:1
 @q^7069^1:7:1
+@q^7070^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7075^1:7:1
 @q^7076^2:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
+@q^7079^1:7:1
+@q^7080^2:7:1
 @q^7081^1:7:1
 @q^7082^2:7:1
 @q^7096^0:15:0
@@ -1830,6 +1841,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @q^15426^2:4:0
 @q^15510^2:4:0
 @q^15645^2:4:0
+@q^15653^2:4:0
 @q^15665^2:4:0
 @q^15668^2:4:0
 @q^15730^3:9:0
@@ -1839,6 +1851,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @q^15930^2:4:0
 @q^15936^2:4:0
 @q^15984^2:4:0
+@q^16043^2:9:0
 @q^16049^2:9:0
 @q^16220^2:9:0
 @q^16663^1:12:0
@@ -2085,6 +2098,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @m^1436^Westfall
 @m^1444^Feralas
 @m^1447^Azshara
+@m^1448^Teufelswald
 @m^1449^Un'Goro-Krater
 @m^1451^Silithus
 @m^1452^Winterspring
@@ -2893,6 +2907,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @a^7031^156:1,175:1
 @a^7032^133:1,227:1
 @a^7055^210:1,229:1
+@a^7132^89:11,90:2,109:7,110:5
 @a^7430^71:1
 @a^7431^70:1,71:2
 @a^7432^70:2,71:1
@@ -3038,6 +3053,7 @@ GoldScout-export 9^0lslr6rtn1j0^59
 @t^7031^1:90
 @t^7032^2:180
 @t^7055^2:80
+@t^7132^23:2265
 @t^7430^1:10
 @t^7431^3:178
 @t^7432^3:107

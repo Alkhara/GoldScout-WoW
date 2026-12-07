@@ -1,4 +1,4 @@
-GoldScout-export 9^jyoh14ba15jf^69
+GoldScout-export 9^jyoh14ba15jf^70
 3^2^0^24^25^1431^0.2436^0.3253^2^Flesh Eater^1129:1:1,4606:1:1^
 48^8^0^21^22^1431^0.7978^0.7114^8^Skeletal Warrior^1205:1:1,1772:1:1,2378:2:2,2592:2:3^
 92^4^0^39^40^1418^0.1332^0.3429^4^Rock Elemental^4552:1:1,4553:2:2,4627:3:3,4784:1:1,7912:2:4^
@@ -201,6 +201,8 @@ GoldScout-export 9^jyoh14ba15jf^69
 1653^13^0^44^45^1434^0.3055^0.8987^13^Bloodsail Elder Magus^1645:1:1,2734:1:1,3910:3:3,3927:1:1,4306:1:1,4338:4:6,6149:1:1,7524:1:1,9260:2:2^
 1693^15^0^14^15^1432^0.6054^0.4073^15^Loch Crocolisk^2924:4:4,2925:5:5,3181:7:7,3401:6:6^
 1713^1^0^43^43^1434^0.3652^0.5400^1^Elder Shadowmaw Panther^1688:1:1^
+1783^11^0^50^51^1422^0.4956^0.7792^11^Skeletal Flayer^7972:2:2,12840:5:5,14047:1:2^
+1791^10^0^50^52^1422^0.5007^0.7778^10^Slavering Ghoul^12840:5:5,14047:1:1^
 1871^4^0^31^31^1431^0.2801^0.3163^4^Eliza's Guard^^
 1907^32^0^43^44^1434^0.2765^0.6268^32^Naga Explorer^1645:1:1,2728:1:1,2732:1:1,2740:1:1,2744:1:1,2751:1:1,3928:3:3,4029:10:10,4603:2:3,7973:10:10,17058:11:11^
 1981^1^0^10^10^1432^0.5222^0.6806^1^Dark Iron Ambusher^^
@@ -1151,6 +1153,7 @@ GoldScout-export 9^jyoh14ba15jf^69
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7912^Solid Stone
+@i^7972^Ichor of Undeath
 @i^7973^Big-mouth Clam
 @i^7989^Plans: Mithril Spurs
 @i^8142^Chromite Barbute
@@ -1245,12 +1248,14 @@ GoldScout-export 9^jyoh14ba15jf^69
 @i^12220^Intact Elemental Bracer
 @i^12237^Fine Crab Chunks
 @i^12238^Darkshore Grouper
+@i^12840^Minion's Scourgestone
 @i^12984^Skycaller
 @i^13017^Hellslayer Battle Axe
 @i^13032^Sword of Corruption
 @i^13121^Wing of the Whelpling
 @i^13422^Stonescale Eel
 @i^13760^Raw Sunscale Salmon
+@i^14047^Runecloth
 @i^14115^Aboriginal Bands
 @i^14117^Aboriginal Gloves of Intellect
 @i^14122^Ritual Bands of Intellect
@@ -1888,6 +1893,7 @@ GoldScout-export 9^jyoh14ba15jf^69
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
+@q^7972^1:7:1
 @q^7973^1:7:0
 @q^7989^2:9:0
 @q^8142^2:4:0
@@ -1982,12 +1988,14 @@ GoldScout-export 9^jyoh14ba15jf^69
 @q^12220^1:12:0
 @q^12237^1:12:0
 @q^12238^1:0:0
+@q^12840^1:12:0
 @q^12984^3:2:0
 @q^13017^3:2:0
 @q^13032^3:2:0
 @q^13121^3:4:0
 @q^13422^1:7:1
 @q^13760^1:7:1
+@q^14047^1:7:1
 @q^14115^1:4:0
 @q^14117^2:4:0
 @q^14122^2:4:0
@@ -2158,6 +2166,7 @@ GoldScout-export 9^jyoh14ba15jf^69
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
 @m^1418^Badlands
+@m^1422^Western Plaguelands
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1426^Dun Morogh
@@ -3164,6 +3173,8 @@ GoldScout-export 9^jyoh14ba15jf^69
 @a^1653^345:1,346:8,366:4
 @a^1693^131:1,151:2,152:1,172:11
 @a^1713^207:1
+@a^1783^309:5,310:3,329:3
+@a^1791^309:4,310:3,329:1,330:2
 @a^1871^125:4
 @a^1907^225:1,245:31
 @a^1981^270:1
@@ -3582,6 +3593,8 @@ GoldScout-export 9^jyoh14ba15jf^69
 @t^1565^5:101
 @t^1653^5:242
 @t^1713^1:115
+@t^1783^10:404
+@t^1791^10:285
 @t^1907^31:2461
 @t^2243^10:568
 @t^2245^6:105
