@@ -1,4 +1,4 @@
-GoldScout-export 9^26hsh3jppoa6^36
+GoldScout-export 9^26hsh3jppoa6^37
 1674^1^0^6^7^1420^0.5897^0.4057^1^Rot Hide Gnoll^2589:1:1^
 1765^1^0^11^11^1421^0.4629^0.4463^1^Worg^2672:1:1^
 1766^6^0^11^12^1421^0.5585^0.1179^6^Mottled Worg^2672:5:5,3299:1:1,3300:1:1,6518:1:1^
@@ -28,7 +28,9 @@ GoldScout-export 9^26hsh3jppoa6^36
 1974^18^0^19^20^1421^0.5891^0.7148^18^Ravenclaw Drudger^2589:2:4,2592:4:4,6530:3:3,271343:1:1^
 1983^1^0^14^14^1421^0.4562^0.2109^1^Nightlash^3622:1:1^
 2350^1^0^20^21^1424^0.6345^0.1286^1^Forest Moss Creeper^3477:1:1^
-2351^3^0^21^22^1424^0.6324^0.0870^3^Gray Bear^2940:1:1,3476:1:1,3730:1:1^
+2351^10^0^21^22^1424^0.6220^0.1389^10^Gray Bear^2940:4:4,3476:4:4,3730:4:4,11406:2:2^
+2354^12^0^22^23^1424^0.4761^0.3939^12^Vicious Gray Bear^1210:1:1,2940:5:5,3476:6:6,3730:5:5,11406:3:3,11407:1:1^
+2384^8^0^23^24^1424^0.4742^0.3738^8^Starving Mountain Lion^3496:3:3,3731:5:5,5135:2:2,5136:5:5,5635:1:1^
 2540^10^0^14^17^1421^0.6056^0.6354^10^Dalaran Serpent^^
 2675^1^0^19^19^1413^0.5628^0.0877^1^Explosive Sheep^^
 2676^1^0^19^19^1413^0.5628^0.0876^1^Compact Harvest Reaper^^
@@ -263,6 +265,7 @@ GoldScout-export 9^26hsh3jppoa6^36
 @i^3377^Canvas Bracers
 @i^3476^Gray Bear Tongue
 @i^3477^Creeper Ichor
+@i^3496^Mountain Lion Blood
 @i^3621^Ivar's Head
 @i^3622^Essence of Nightlash
 @i^3644^Barbaric Cloth Bracers
@@ -272,6 +275,7 @@ GoldScout-export 9^26hsh3jppoa6^36
 @i^3676^Slimy Ichor
 @i^3702^Bear Gall Bladder
 @i^3730^Big Bear Meat
+@i^3731^Lion Meat
 @i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
 @i^4346^Pattern: Heavy Woolen Cloak
@@ -325,6 +329,8 @@ GoldScout-export 9^26hsh3jppoa6^36
 @i^5124^Small Raptor Tooth
 @i^5128^Shed Lizard Skin
 @i^5134^Small Furry Paw
+@i^5135^Thin Black Claw
+@i^5136^Torn Furry Ear
 @i^5143^Thunder Lizard Blood
 @i^5164^Thunderhawk Wings
 @i^5165^Sunscale Feather
@@ -356,6 +362,7 @@ GoldScout-export 9^26hsh3jppoa6^36
 @i^9768^Greenweave Bracers of the Owl
 @i^10338^Fresh Zhevra Carcass
 @i^11406^Rotting Bear Carcass
+@i^11407^Torn Bear Pelt
 @i^14109^Native Robe of the Gorilla
 @i^14116^Aboriginal Cape
 @i^14122^Ritual Bands of Frozen Wrath
@@ -508,6 +515,7 @@ GoldScout-export 9^26hsh3jppoa6^36
 @q^3377^0:4:0
 @q^3476^1:12:0
 @q^3477^1:12:0
+@q^3496^1:12:0
 @q^3621^1:12:0
 @q^3622^1:12:0
 @q^3644^1:4:0
@@ -517,6 +525,7 @@ GoldScout-export 9^26hsh3jppoa6^36
 @q^3676^0:15:0
 @q^3702^0:15:0
 @q^3730^1:7:1
+@q^3731^1:7:1
 @q^3931^0:15:0
 @q^4306^1:7:1
 @q^4346^2:9:0
@@ -570,6 +579,8 @@ GoldScout-export 9^26hsh3jppoa6^36
 @q^5124^0:15:0
 @q^5128^0:15:0
 @q^5134^1:12:0
+@q^5135^0:15:0
+@q^5136^0:15:0
 @q^5143^1:12:0
 @q^5164^1:12:0
 @q^5165^1:12:0
@@ -601,6 +612,7 @@ GoldScout-export 9^26hsh3jppoa6^36
 @q^9768^2:4:0
 @q^10338^1:12:0
 @q^11406^0:15:0
+@q^11407^1:12:0
 @q^14109^2:4:0
 @q^14116^1:4:0
 @q^14122^2:4:0
@@ -1368,7 +1380,9 @@ GoldScout-export 9^26hsh3jppoa6^36
 @a^1974^271:2,291:11,292:5
 @a^1983^89:1
 @a^2350^52:1
-@a^2351^32:2,52:1
+@a^2351^13:1,32:4,33:1,52:1,91:1,111:1,131:1
+@a^2354^130:2,148:1,149:3,168:1,169:5
+@a^2384^129:1,130:2,148:2,168:1,169:1,188:1
 @a^2540^210:1,251:3,252:4,272:2
 @a^2675^31:1
 @a^2676^31:1
@@ -1490,7 +1504,9 @@ GoldScout-export 9^26hsh3jppoa6^36
 @t^1915^5:110
 @t^1973^21:505
 @t^1974^14:616
-@t^2351^3:130
+@t^2351^9:509
+@t^2354^12:556
+@t^2384^8:237
 @t^2540^9:261
 @t^2675^1:34
 @t^2676^1:19
