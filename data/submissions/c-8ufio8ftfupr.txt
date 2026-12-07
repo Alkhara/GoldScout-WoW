@@ -1,4 +1,4 @@
-GoldScout-export 9^8ufio8ftfupr^10
+GoldScout-export 9^8ufio8ftfupr^11
 36^1^0^12^12^1436^0.5548^0.3572^1^Harvest Golem^^
 40^14^0^6^7^1429^0.6207^0.5218^14^Kobold Miner^118:1:1,159:1:1,1389:1:1,1415:1:1,2589:3:5,4536:1:1^
 43^2^0^7^7^1429^0.6173^0.4795^2^Mine Spider^1476:2:2,2407:1:1,5465:1:2^
@@ -30,6 +30,7 @@ GoldScout-export 9^8ufio8ftfupr^10
 1116^9^0^9^10^1426^0.7429^0.5497^9^Rockjaw Ambusher^774:1:1,2065:1:1,2589:3:5,2591:1:1,2963:1:1,4659:1:1,267415:8:18^
 1117^13^0^9^10^1426^0.7274^0.5376^13^Rockjaw Bonesnapper^117:2:2,118:2:2,1181:1:1,1418:1:1,2067:1:1,2589:2:4,2591:2:2,2960:1:1,4690:1:1,268548:1:1^
 1127^2^0^7^8^1426^0.7185^0.4930^2^Elder Crag Boar^769:1:1,774:1:1,2886:1:1,3171:1:1,3172:1:1^
+1150^4^0^30^31^1434^0.3432^0.0866^4^River Crocolisk^770:1:1,3667:1:1,4053:2:2,12037:1:1^
 1161^18^0^11^12^1432^0.2695^0.4928^18^Stonesplinter Trogg^1179:1:1,2268:1:1,2287:2:2,2536:4:4,2589:5:10^
 1162^21^0^11^12^1432^0.2668^0.4894^21^Stonesplinter Scout^858:1:1,1179:1:1,1510:1:1,1511:1:1,2287:1:1,2536:4:4,2589:13:26,9754:1:1^
 1172^10^0^10^11^1432^0.3816^0.1901^10^Tunnel Rat Vermin^858:1:1,1179:1:1,2455:1:1,2589:2:2,3110:3:3^
@@ -56,6 +57,7 @@ GoldScout-export 9^8ufio8ftfupr^10
 @i^732^Okra
 @i^768^Lumberjack Axe
 @i^769^Chunk of Boar Meat
+@i^770^Pointy Crocolisk Tooth
 @i^771^Chipped Boar Tusk
 @i^774^Malachite
 @i^777^Prowler Teeth
@@ -122,6 +124,8 @@ GoldScout-export 9^8ufio8ftfupr^10
 @i^3300^Rabbit's Foot
 @i^3370^Patchwork Belt
 @i^3627^Fang of Vagash
+@i^3667^Tender Crocolisk Meat
+@i^4053^Large River Crocolisk Skin
 @i^4359^Handful of Copper Bolts
 @i^4361^Copper Tube
 @i^4536^Shiny Red Apple
@@ -143,6 +147,7 @@ GoldScout-export 9^8ufio8ftfupr^10
 @i^8178^Training Sword of the Boar
 @i^8181^Hunting Rifle
 @i^9754^Nomad Cloak
+@i^12037^Mystery Meat
 @i^248003^Geomancy for Curious Young Wizards
 @i^248004^Arcane Explainer: Magical Stuff in Simple Words
 @i^254548^Longshore Murloc Gill
@@ -159,6 +164,7 @@ GoldScout-export 9^8ufio8ftfupr^10
 @q^732^1:12:0
 @q^768^1:2:0
 @q^769^1:7:1
+@q^770^0:15:0
 @q^771^0:15:0
 @q^774^2:7:1
 @q^777^0:15:0
@@ -225,6 +231,8 @@ GoldScout-export 9^8ufio8ftfupr^10
 @q^3300^0:15:0
 @q^3370^0:4:0
 @q^3627^1:12:0
+@q^3667^1:7:1
+@q^4053^1:12:0
 @q^4359^1:7:1
 @q^4361^1:7:1
 @q^4536^1:0:0
@@ -246,6 +254,7 @@ GoldScout-export 9^8ufio8ftfupr^10
 @q^8178^2:2:0
 @q^8181^1:2:0
 @q^9754^1:4:0
+@q^12037^1:7:1
 @q^248003^1:12:0
 @q^248004^1:12:0
 @q^254548^1:12:0
@@ -257,6 +266,7 @@ GoldScout-export 9^8ufio8ftfupr^10
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
 @m^1432^Loch Modan
+@m^1434^Stranglethorn Vale
 @m^1436^Westfall
 @c^118^
 @c^724^
@@ -1532,6 +1542,7 @@ GoldScout-export 9^8ufio8ftfupr^10
 @a^1116^214:5,234:2,235:2
 @a^1117^214:9,234:3,235:1
 @a^1127^194:2
+@a^1150^26:3,27:1
 @a^1161^185:14,205:3,225:1
 @a^1162^185:16,205:5
 @a^1172^47:2,66:1,67:3,87:2,88:1,107:1
@@ -1581,6 +1592,7 @@ GoldScout-export 9^8ufio8ftfupr^10
 @t^1116^9:604
 @t^1117^13:568
 @t^1127^2:442
+@t^1150^3:117
 @t^1161^17:512
 @t^1162^21:586
 @t^1172^10:663

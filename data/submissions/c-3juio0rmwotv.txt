@@ -1,4 +1,4 @@
-GoldScout-export 9^3juio0rmwotv^4
+GoldScout-export 9^3juio0rmwotv^5
 681^1^0^31^31^1434^0.3567^0.1050^1^Young Stranglethorn Tiger^1686:1:1^
 684^9^0^37^38^1434^0.4927^0.2266^9^Shadowmaw Panther^1688:3:3,3838:8:8,7438:1:1,213544:1:1^
 729^1^0^37^37^1434^0.3215^0.1728^1^Sin'Dall^3879:1:1^
@@ -26,6 +26,9 @@ GoldScout-export 9^3juio0rmwotv^4
 2320^1^0^40^40^1416^0.3937^0.1498^1^Nagaz^^
 2423^1^0^41^41^1416^0.3926^0.1534^1^Lord Aliden Perenolde^^
 2431^1^0^37^37^1416^0.6145^0.4398^1^Jailor Borhuin^3704:1:1^
+2561^33^0^36^37^1417^0.5027^0.7219^33^Highland Fleshstalker^1696:4:4,3685:18:18,4461:17:17,4513:12:12,5637:2:2,9877:1:1,12184:15:15^
+2566^9^0^35^36^1417^0.5215^0.7391^9^Boulderfist Brute^1708:1:1,3771:1:1,4306:2:3,213422:3:3^
+2567^4^0^36^37^1417^0.5240^0.7378^4^Boulderfist Magus^4306:3:6,249487:1:1^
 2572^18^0^35^36^1417^0.8016^0.3732^18^Drywhisker Kobold^3782:1:1,3827:1:1,4306:5:10,4435:7:7,4539:1:1,262889:1:1^
 2573^7^0^37^38^1417^0.8475^0.3124^7^Drywhisker Surveyor^3827:1:1,4306:3:7,4338:1:1,4435:1:1,4636:1:1^
 2574^9^0^36^37^1417^0.8379^0.3413^9^Drywhisker Digger^4306:3:6,4435:4:4^
@@ -59,6 +62,7 @@ GoldScout-export 9^3juio0rmwotv^4
 @i^1630^Broken Electro-lantern
 @i^1686^Bristly Whisker
 @i^1688^Long Soft Tail
+@i^1696^Curved Raptor Talon
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
@@ -70,6 +74,7 @@ GoldScout-export 9^3juio0rmwotv^4
 @i^2750^Green Hills of Stranglethorn - Page 26
 @i^3626^Head of Baron Vardus
 @i^3667^Tender Crocolisk Meat
+@i^3685^Raptor Egg
 @i^3704^Rusted Iron Key
 @i^3771^Wild Hog Shank
 @i^3780^Long-barreled Musket
@@ -91,11 +96,13 @@ GoldScout-export 9^3juio0rmwotv^4
 @i^4461^Raptor Hide
 @i^4469^Rod of Order
 @i^4479^Burning Charm
+@i^4513^Raptor Heart
 @i^4539^Goldenbark Apple
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
 @i^4636^Strong Iron Lockbox
 @i^5113^Mark of the Syndicate
+@i^5637^Large Fang
 @i^5785^Thick Murloc Scale
 @i^5847^Mirefin Head
 @i^5851^Cozzle's Key
@@ -105,15 +112,19 @@ GoldScout-export 9^3juio0rmwotv^4
 @i^6362^Raw Rockscale Cod
 @i^7438^Twilight Belt of the Owl
 @i^8188^Explosive Shotgun
+@i^9877^Sorcerer Cloak of Shadow Protection
 @i^12037^Mystery Meat
+@i^12184^Raptor Flesh
 @i^12202^Tiger Meat
 @i^12205^White Spider Meat
 @i^15356^Headhunter's Armor of Nature Protection
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^213422^Illegible Recipe
 @i^213544^Scroll: TOPAZ YORAK
 @i^213546^Scroll: SHOOBEEDOOP
 @i^216616^Compound Cage Key
+@i^249487^Formula: Twisted Nether Wand
 @i^256036^Handful of Dirt
 @i^256037^Grass Clippings
 @i^258530^Lucky Lure
@@ -124,6 +135,7 @@ GoldScout-export 9^3juio0rmwotv^4
 @q^1630^0:15:0
 @q^1686^0:15:0
 @q^1688^0:15:0
+@q^1696^0:15:0
 @q^1707^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
@@ -135,6 +147,7 @@ GoldScout-export 9^3juio0rmwotv^4
 @q^2750^1:12:0
 @q^3626^1:12:0
 @q^3667^1:7:1
+@q^3685^1:7:1
 @q^3704^1:13:0
 @q^3771^1:0:0
 @q^3780^0:2:0
@@ -156,11 +169,13 @@ GoldScout-export 9^3juio0rmwotv^4
 @q^4461^1:7:1
 @q^4469^1:12:0
 @q^4479^1:0:0
+@q^4513^1:12:0
 @q^4539^1:0:0
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4636^2:15:0
 @q^5113^0:15:0
+@q^5637^1:7:1
 @q^5785^1:7:1
 @q^5847^1:12:0
 @q^5851^1:13:0
@@ -170,15 +185,19 @@ GoldScout-export 9^3juio0rmwotv^4
 @q^6362^1:7:1
 @q^7438^2:4:0
 @q^8188^2:2:0
+@q^9877^2:4:0
 @q^12037^1:7:1
+@q^12184^1:7:1
 @q^12202^1:7:1
 @q^12205^1:7:1
 @q^15356^2:4:0
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^213422^1:12:0
 @q^213544^1:0:0
 @q^213546^1:0:0
 @q^216616^1:12:0
+@q^249487^2:9:0
 @q^256036^0:15:0
 @q^256037^0:15:0
 @q^258530^1:12:0
@@ -215,6 +234,9 @@ GoldScout-export 9^3juio0rmwotv^4
 @a^2320^47:1
 @a^2423^67:1
 @a^2431^172:1
+@a^2561^250:1,269:1,270:15,289:1,290:2,309:12,329:1
+@a^2566^290:7,310:2
+@a^2567^290:3,310:1
 @a^2572^135:1,136:1,155:5,156:9,175:2
 @a^2573^116:2,136:3,137:2
 @a^2574^116:1,117:1,136:1,137:1,156:5
@@ -264,6 +286,9 @@ GoldScout-export 9^3juio0rmwotv^4
 @t^2320^1:43
 @t^2423^1:40
 @t^2431^1:197
+@t^2561^25:3323
+@t^2566^9:509
+@t^2567^3:159
 @t^2572^14:1662
 @t^2573^7:363
 @t^2574^7:297
