@@ -1,4 +1,4 @@
-GoldScout-export 9^77xribun6jj7^41
+GoldScout-export 9^77xribun6jj7^42
 92^3^0^39^40^1418^0.1544^0.3397^3^Rock Elemental^4553:1:1,4627:3:3,4784:1:1,7912:1:1^
 123^1^0^13^13^1436^0.3594^0.3446^1^Riverpaw Mongrel^^
 205^8^0^28^29^1431^0.6291^0.7198^8^Nightbane Dark Runner^^
@@ -225,7 +225,10 @@ GoldScout-export 9^77xribun6jj7^41
 4685^2^0^39^40^1443^0.5018^0.8140^2^Ley Hunter^4582:1:1,4583:1:1^
 4723^1^1^38^38^1434^0.4271^0.1852^1^Foreman Cozzle^4306:1:1^
 4969^2^0^25^26^1453^0.7378^0.5937^2^Old Town Thug^929:1:1,1205:1:1,2592:1:1^
+5422^1^0^40^40^1446^0.6288^0.2402^1^Scorpid Hunter^19935:1:1^
 5477^1^1^39^39^1435^0.5590^0.3750^1^Noboru the Cudgel^6196:1:1^
+5616^12^12^40^41^1446^0.6024^0.2355^12^Wastewander Thief^4306:1:2,4338:1:2,4424:1:1,8398:1:1,8483:4:4,213545:1:1,248692:1:1,264215:1:1^5431:2:2,16883:1:1
+5618^7^9^41^42^1446^0.6026^0.2324^7^Wastewander Bandit^4306:2:3,8483:2:2^4601:1:1,5432:2:2,16884:1:1
 5760^0^1^40^40^0^0.0000^0.0000^0^Lord Azrethoc^^
 6221^2^0^24^25^1415^0.4345^0.5330^2^Addled Leper^^
 6231^1^0^26^26^1415^0.4311^0.5281^1^Techbot^9277:1:1^
@@ -472,6 +475,7 @@ GoldScout-export 9^77xribun6jj7^41
 @i^4338^Mageweave Cloth
 @i^4402^Small Flame Sac
 @i^4421^Scroll of Protection III
+@i^4424^Scroll of Spirit III
 @i^4428^Spider Palp
 @i^4435^Mote of Myzrael
 @i^4460^Ripped Wing Webbing
@@ -586,6 +590,8 @@ GoldScout-export 9^77xribun6jj7^41
 @i^8153^Wildvine
 @i^8365^Raw Mithril Head Trout
 @i^8390^Pattern: Big Voodoo Cloak
+@i^8398^Pattern: Tough Scorpid Gloves
+@i^8483^Wastewander Water Pouch
 @i^8750^Thick Leather Hat
 @i^8751^Overlinked Coif
 @i^9259^Troll Tribal Necklace
@@ -624,6 +630,7 @@ GoldScout-export 9^77xribun6jj7^41
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
 @i^17124^Syndicate Emblem
+@i^19935^Empty Venom Sac
 @i^21150^Iron Bound Trunk
 @i^21151^Rumsey Rum Black Label
 @i^211269^Primitive Drawing
@@ -649,6 +656,7 @@ GoldScout-export 9^77xribun6jj7^41
 @i^260347^Tattered Journal
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
+@i^264215^Schematic: SAF-T Bomb
 @i^265738^Sootfur's Pelt
 @i^265821^Twilight Key
 @i^266148^Farmers' Mementos
@@ -847,6 +855,7 @@ GoldScout-export 9^77xribun6jj7^41
 @q^4338^1:7:1
 @q^4402^1:7:1
 @q^4421^1:0:0
+@q^4424^1:0:0
 @q^4428^0:15:0
 @q^4435^1:12:0
 @q^4460^0:15:0
@@ -961,6 +970,8 @@ GoldScout-export 9^77xribun6jj7^41
 @q^8153^1:7:1
 @q^8365^1:7:1
 @q^8390^2:9:0
+@q^8398^2:9:0
+@q^8483^1:12:0
 @q^8750^0:4:0
 @q^8751^0:4:0
 @q^9259^1:15:0
@@ -999,6 +1010,7 @@ GoldScout-export 9^77xribun6jj7^41
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^17124^1:12:0
+@q^19935^0:15:0
 @q^21150^1:15:0
 @q^21151^1:0:0
 @q^211269^1:12:0
@@ -1024,6 +1036,7 @@ GoldScout-export 9^77xribun6jj7^41
 @q^260347^1:15:0
 @q^262888^3:0:0
 @q^262889^3:0:0
+@q^264215^1:9:0
 @q^265738^1:12:0
 @q^265821^1:12:0
 @q^266148^1:12:0
@@ -1073,6 +1086,7 @@ GoldScout-export 9^77xribun6jj7^41
 @m^1440^Ashenvale
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^1453^Stormwind City
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -2078,7 +2092,10 @@ GoldScout-export 9^77xribun6jj7^41
 @a^4685^330:2
 @a^4723^68:1
 @a^4969^234:2
+@a^5422^92:1
 @a^5477^151:1
+@a^5616^91:5,92:7
+@a^5618^91:2,92:5
 @a^6221^208:2
 @a^6231^208:1
 @a^7327^290:1
@@ -2164,6 +2181,9 @@ GoldScout-export 9^77xribun6jj7^41
 @t^4676^1:583
 @t^4677^1:2
 @t^4685^1:181
+@t^5422^1:87
+@t^5616^10:743
+@t^5618^7:593
 @t^255849^3:54
 @t^255850^3:233
 @t^255898^8:401
