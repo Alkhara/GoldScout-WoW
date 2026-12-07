@@ -1,4 +1,4 @@
-GoldScout-export 9^43xy3qtol43k^2
+GoldScout-export 9^43xy3qtol43k^3
 1520^1^0^7^7^1420^0.4915^0.3843^1^Klappernder Skelettsoldat^2589:1:2^
 1528^3^0^8^8^1420^0.6920^0.4147^3^Torkelnder Schrecken^2589:2:3,4604:1:1^
 1530^10^0^10^11^1420^0.5179^0.2816^10^Faulender Vorfahr^818:1:1,2589:1:1,2642:1:1,4604:1:1,4689:1:1^
@@ -12,6 +12,7 @@ GoldScout-export 9^43xy3qtol43k^2
 1658^1^0^13^13^1420^0.5271^0.2634^1^Captain Dargol^3082:1:1^
 1660^1^0^8^8^1420^0.7948^0.2554^1^Scharlachrote Leibwache^^
 1946^1^0^12^12^1420^0.6671^0.4497^1^Lillith Nefara^^
+2955^13^0^1^2^1412^0.4689^0.7783^13^Ebenenschreiter^1368:1:1,1370:1:1,1372:1:1,1377:1:1,3365:1:1,4739:7:7,4740:7:7,4757:9:9,7096:6:6,7097:1:1^
 259431^1^0^12^12^1420^0.1156^0.6426^1^Rudolph Gelhardt^270435:1:1^
 259433^6^0^10^11^1420^0.1246^0.6399^6^Befleckte Fanatikerin^1516:1:1,2070:1:1,2963:1:1^
 259434^9^0^10^11^1420^0.1285^0.6529^9^Befleckte Akkordarbeiterin^159:1:1,1411:1:1,2070:1:1,2589:3:5,8178:1:1^
@@ -25,6 +26,10 @@ GoldScout-export 9^43xy3qtol43k^2
 @i^159^Erfrischendes Quellwasser
 @i^818^Tigerauge
 @i^1181^Rolle der Willenskraft
+@i^1368^Struppige Lederhandschuhe
+@i^1370^Struppige Lederarmschienen
+@i^1372^Struppiger Umhang
+@i^1377^Ausgefranste Handschuhe
 @i^1411^Verwitterter Stab
 @i^1413^Schwächliches Schwert
 @i^1416^Rostiges Kriegsbeil
@@ -43,14 +48,20 @@ GoldScout-export 9^43xy3qtol43k^2
 @i^3214^Kriegerarmschienen
 @i^3300^Hasenpfote
 @i^3321^Graue Fellstiefeletten
+@i^3365^Ausgefranste Armschienen
 @i^4345^Muster: Rote Wollstiefel
 @i^4604^Waldpilzkappe
 @i^4689^Jagdumhang
+@i^4739^Ebenenschreiter-Fleisch
+@i^4740^Ebenenschreiter-Feder
+@i^4757^Gesprungene Eierschalen
 @i^4865^Verdorbener Pelz
 @i^6268^Pioniertunika des Bären
 @i^6296^Büschel Fledermaushaar
 @i^6303^Rohe Glitschhautmakrele
 @i^7074^Gesplitterte Klaue
+@i^7096^Ausgezupfte Feder
+@i^7097^Beinfleisch
 @i^8178^Ausbildungsschwert des Gorillas
 @i^9742^Einfache Kordel
 @i^12223^Fleischiger Fledermausflügel
@@ -63,6 +74,10 @@ GoldScout-export 9^43xy3qtol43k^2
 @q^159^1:0:0
 @q^818^2:7:1
 @q^1181^1:0:0
+@q^1368^0:4:0
+@q^1370^0:4:0
+@q^1372^0:4:0
+@q^1377^0:4:0
 @q^1411^0:2:0
 @q^1413^0:2:0
 @q^1416^0:2:0
@@ -81,14 +96,20 @@ GoldScout-export 9^43xy3qtol43k^2
 @q^3214^1:4:0
 @q^3300^0:15:0
 @q^3321^1:4:0
+@q^3365^0:4:0
 @q^4345^2:9:0
 @q^4604^1:0:0
 @q^4689^1:4:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4757^0:15:0
 @q^4865^0:15:0
 @q^6268^2:4:0
 @q^6296^0:15:0
 @q^6303^1:7:1
 @q^7074^0:15:0
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^8178^2:2:0
 @q^9742^1:4:0
 @q^12223^1:7:1
@@ -97,6 +118,7 @@ GoldScout-export 9^43xy3qtol43k^2
 @q^270435^1:12:0
 @q^286259^1:12:0
 @q^286326^1:12:0
+@m^1412^Mulgore
 @m^1420^Tirisfal
 @c^724^
 @c^733^
@@ -1125,6 +1147,7 @@ GoldScout-export 9^43xy3qtol43k^2
 @a^1658^110:1
 @a^1660^115:1
 @a^1946^173:1
+@a^2955^309:12,329:1
 @a^259431^242:1
 @a^259433^242:5,262:1
 @a^259434^242:4,262:5
@@ -1145,6 +1168,7 @@ GoldScout-export 9^43xy3qtol43k^2
 @t^1554^4:1111
 @t^1658^1:22
 @t^1946^1:45
+@t^2955^12:224
 @t^259431^1:75
 @t^259433^5:137
 @t^259434^9:173
