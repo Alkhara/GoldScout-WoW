@@ -1,4 +1,4 @@
-GoldScout-export 9^67mghxwak7bc^22
+GoldScout-export 9^67mghxwak7bc^23
 3^4^0^24^25^1431^0.2346^0.3696^4^Dévoreur^^
 36^2^0^11^12^1436^0.5699^0.3448^2^Golem des moissons^814:1:1,818:1:1,1274:2:2,255007:1:1^
 46^1^0^10^10^1429^0.7665^0.8266^1^Fourrageur murloc^779:1:1^
@@ -37,8 +37,13 @@ GoldScout-export 9^67mghxwak7bc^22
 539^4^0^18^19^1431^0.1087^0.5121^4^Araignée Tisse-venin pygmée^1081:1:1,1130:1:1,1475:3:3,2251:1:1,2990:1:1,3174:3:3^
 565^2^0^20^21^1431^0.1096^0.5887^2^Loup redoutable enragé^1015:2:2^
 570^17^0^28^29^1431^0.2395^0.3042^17^Mangeur de cervelle^887:1:1,1129:4:4,1205:1:1,1784:1:1,1805:1:1,1825:1:1,2592:4:5,3210:1:1,3385:1:1,4306:1:1,6530:3:3,6595:1:1,211784:1:1^
+587^1^0^33^33^1434^0.3365^0.1543^1^Guerrier Bloodscalp^1519:1:1^
 604^26^0^27^28^1431^0.2418^0.3296^26^Répandeur de peste^887:2:2,1129:6:6,1711:1:1,2592:2:3,2786:1:1,4306:9:14,4606:1:1,5529:1:1,6530:2:2,9808:1:1,15284:1:1^
 681^4^0^30^31^1434^0.3358^0.1274^4^Jeune tigre de Strangleronce^1686:2:2,12202:3:3,248689:1:1^
+682^2^0^32^32^1434^0.3274^0.1530^2^Tigre de Strangleronce^1686:2:2^
+694^3^0^34^34^1434^0.3371^0.1551^3^Lanceur de haches Bloodscalp^1519:1:1,2735:1:1^
+697^1^0^33^33^1434^0.3456^0.1630^1^Chaman Bloodscalp^^
+702^2^0^33^34^1434^0.3228^0.1295^2^Charognard Bloodscalp^2751:1:1,4306:1:1^
 732^1^0^9^10^1429^0.7607^0.8289^1^Rôdeur murloc^^
 785^6^0^28^29^1431^0.1525^0.3232^6^Gardien squelette^3069:1:1,4306:1:2^
 787^3^0^26^27^1431^0.1595^0.3410^3^Soigneur squelette^4306:1:2^
@@ -211,6 +216,7 @@ GoldScout-export 9^67mghxwak7bc^22
 @i^1502^Ceinture déformée en cuir
 @i^1503^Bottes déformées en cuir
 @i^1516^Hachette usée
+@i^1519^Oreille de Bloodscalp
 @i^1598^Racine pourrie
 @i^1686^Moustache à poil dur
 @i^1697^Dent de raptor
@@ -255,6 +261,8 @@ GoldScout-export 9^67mghxwak7bc^22
 @i^2673^Viande de coyote
 @i^2675^Pince de clampant
 @i^2677^Côtes de sanglier
+@i^2735^Les vertes collines de Strangleronce - Page 11
+@i^2751^Les vertes collines de Strangleronce - Page 27
 @i^2763^Couteau de pêcheur
 @i^2766^Stylet rapide
 @i^2773^Arc court craquelé
@@ -506,6 +514,7 @@ GoldScout-export 9^67mghxwak7bc^22
 @q^1502^0:4:0
 @q^1503^0:4:0
 @q^1516^0:2:0
+@q^1519^1:12:0
 @q^1598^1:12:0
 @q^1686^0:15:0
 @q^1697^0:15:0
@@ -550,6 +559,8 @@ GoldScout-export 9^67mghxwak7bc^22
 @q^2673^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
+@q^2735^1:12:0
+@q^2751^1:12:0
 @q^2763^0:2:0
 @q^2766^0:2:0
 @q^2773^0:2:0
@@ -2114,8 +2125,13 @@ GoldScout-export 9^67mghxwak7bc^22
 @a^539^162:2,222:2
 @a^565^222:2
 @a^570^104:8,105:1,124:1,125:6,144:1
+@a^587^66:1
 @a^604^104:4,105:3,123:1,124:2,125:8,144:8
 @a^681^26:1,46:2,66:1
+@a^682^46:1,66:1
+@a^694^66:3
+@a^697^66:1
+@a^702^46:2
 @a^732^335:1
 @a^785^103:2,122:3,123:1
 @a^787^103:1,122:1,143:1

@@ -1,4 +1,4 @@
-GoldScout-export 9^xjifslmtwlrf^28
+GoldScout-export 9^xjifslmtwlrf^29
 480^4^0^9^10^1436^0.5669^0.2138^4^Gólem oxidado de la cosecha^814:1:1,1274:1:1,6517:1:1,255007:1:1,255154:1:1^
 1785^1^0^53^53^1422^0.4722^0.5193^1^Terror esquelético^14047:1:2^
 1787^4^0^54^55^1422^0.4059^0.6721^4^Ejecutor esquelético^3947:1:1,8948:1:1,10245:1:1^
@@ -50,9 +50,10 @@ GoldScout-export 9^xjifslmtwlrf^28
 7459^15^0^56^57^1452^0.6570^0.4242^15^Matriarca Cardo Nevado^7909:1:1,8146:2:2,12367:1:1,13446:1:1,248697:1:1,248698:1:1^
 7460^18^0^57^58^1452^0.6602^0.4348^18^Patriarca Cardo Nevado^8146:1:1,8766:1:1,12367:1:1^
 7524^1^0^55^56^1452^0.5093^0.4093^1^Altonato angustioso^^
-8519^25^0^54^55^1423^0.5380^0.6787^25^Marea apestada^4791:16:39,7070:5:5,7079:6:6,7080:3:3,248698:1:1^
-8520^39^0^55^56^1423^0.5396^0.6868^39^Devastador de la Peste^4791:23:75,7070:11:11,7079:5:5,281015:1:1,281016:1:1^
+8519^55^0^54^55^1423^0.5421^0.6813^55^Marea apestada^4791:35:98,7070:13:13,7079:10:10,7080:5:5,8270:1:1,10107:1:1,10111:1:1,248698:1:1,281015:1:1,281017:1:1^
+8520^67^0^55^56^1423^0.5413^0.6879^67^Devastador de la Peste^4791:41:126,7070:16:16,7079:11:11,7080:1:1,262890:1:1,281015:2:2,281016:1:1,281018:1:1^
 8522^1^0^58^58^1423^0.4422^0.4067^1^Monstruosidad de la Peste^4791:1:3^
+8534^1^0^55^55^1423^0.5237^0.6439^1^Gárgola pútrida^4552:1:1^
 8535^1^0^56^56^1423^0.4846^0.2197^1^Chillador pútrido^4554:1:1^
 8598^2^0^57^57^1423^0.4146^0.1707^2^Can de la Peste demenciado^12203:1:1,12208:2:2^
 8889^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -384,6 +385,7 @@ GoldScout-export 9^xjifslmtwlrf^28
 @i^8146^Garra maligna
 @i^8150^Sal de roca
 @i^8259^Capa de piel de serpiente
+@i^8270^Casco Fuerte ébano
 @i^8292^Manta Arcana
 @i^8483^Faltriquera de agua de Deambulador
 @i^8753^Casco de cuero liso
@@ -395,6 +397,8 @@ GoldScout-export 9^xjifslmtwlrf^28
 @i^9748^Toga simple de intelecto
 @i^9749^Blusa simple de protección contra el Fuego
 @i^9908^Manteo real de fuerza
+@i^10107^Brazales de errante de la bestia
+@i^10111^Sombrero de errante de la ballena
 @i^10123^Aro ornamentado de cólera de la Naturaleza
 @i^10155^Grebas volubles de protección contra la Naturaleza
 @i^10174^Manteo místico del lobo
@@ -758,6 +762,7 @@ GoldScout-export 9^xjifslmtwlrf^28
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8259^2:4:0
+@q^8270^2:4:0
 @q^8292^2:4:0
 @q^8483^1:12:0
 @q^8753^0:4:0
@@ -769,6 +774,8 @@ GoldScout-export 9^xjifslmtwlrf^28
 @q^9748^2:4:0
 @q^9749^2:4:0
 @q^9908^2:4:0
+@q^10107^2:4:0
+@q^10111^2:4:0
 @q^10123^2:4:0
 @q^10155^2:4:0
 @q^10174^2:4:0
@@ -1751,9 +1758,10 @@ GoldScout-export 9^xjifslmtwlrf^28
 @a^7459^152:1,172:2,173:12
 @a^7460^172:2,173:11,193:5
 @a^7524^170:1
-@a^8519^250:2,270:16,271:6,291:1
-@a^8520^250:1,270:18,271:9,290:8,291:3
+@a^8519^250:2,270:29,271:16,290:4,291:4
+@a^8520^250:4,270:24,271:16,290:16,291:7
 @a^8522^168:1
+@a^8534^250:1
 @a^8535^89:1
 @a^8598^68:2
 @a^9164^87:1,106:2,107:2,126:5,127:1,128:3,145:1,146:1
@@ -1862,8 +1870,9 @@ GoldScout-export 9^xjifslmtwlrf^28
 @t^7459^13:1458
 @t^7460^17:1230
 @t^7524^1:343
-@t^8519^22:1855
-@t^8520^39:3352
+@t^8519^52:5957
+@t^8520^66:6147
+@t^8534^1:52
 @t^9164^15:1042
 @t^9166^8:1188
 @t^9167^11:1345

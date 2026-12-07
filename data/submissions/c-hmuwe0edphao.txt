@@ -1,4 +1,4 @@
-GoldScout-export 9^hmuwe0edphao^40
+GoldScout-export 9^hmuwe0edphao^41
 1765^1^0^10^11^1421^0.4648^0.4486^1^Worg^2672:1:1^
 1779^8^0^12^13^1421^0.5659^0.4695^8^Moonrage Glutton^1179:1:1,1731:1:1,1735:1:1^
 1782^3^0^13^14^1421^0.5820^0.4488^3^Moonrage Darksoul^^
@@ -185,9 +185,10 @@ GoldScout-export 9^hmuwe0edphao^40
 3939^4^0^7^8^1413^0.5483^0.2596^4^Razormane Wolf^^
 3944^1^0^21^21^1440^0.0969^0.2752^1^Wrathtail Priestess^17057:1:1^
 4054^4^0^24^25^1440^0.5910^0.5474^4^Laughing Sister^2589:1:2,5867:1:1^
-4100^1^0^28^29^1441^0.2790^0.5043^1^Screeching Harpy^5117:1:1^
-4101^2^0^30^30^1441^0.2813^0.5161^2^Screeching Roguefeather^^
-4104^1^0^30^30^1441^0.2625^0.5267^1^Screeching Windcaller^17056:1:1^
+4100^18^0^28^29^1441^0.2641^0.5388^18^Screeching Harpy^1206:1:1,2290:1:1,2592:6:8,3770:2:2,4306:1:1,5117:3:3,17056:5:5^
+4101^21^0^29^30^1441^0.2672^0.5375^21^Screeching Roguefeather^1807:1:1,2592:2:3,3770:2:2,4306:5:7,5117:2:2,5635:3:3,5636:2:2,15344:1:1,17056:6:6^
+4104^13^0^30^30^1441^0.2640^0.5390^13^Screeching Windcaller^1205:2:2,2592:2:3,3770:2:2,4306:6:6,5635:2:2,17056:6:6,262888:1:1^
+4111^1^0^26^26^1441^0.3976^0.5559^1^Gravelsnout Kobold^4306:1:1^
 4126^4^0^25^26^1441^0.3910^0.4378^4^Crag Stalker^5136:2:2,5137:2:2^
 4127^2^0^15^16^1413^0.4185^0.2363^2^Hecklefang Hyena^3301:2:2^
 4128^1^0^22^23^1413^0.4990^0.7922^1^Hecklefang Stalker^3301:1:1^
@@ -302,6 +303,7 @@ GoldScout-export 9^hmuwe0edphao^40
 @i^1800^Rawhide Pants
 @i^1802^Rawhide Tunic
 @i^1804^Tough Leather Boots
+@i^1807^Tough Leather Gloves
 @i^1809^Tough Leather Shoulderpads
 @i^1811^Blunt Claymore
 @i^1814^Battered Mallet
@@ -379,6 +381,7 @@ GoldScout-export 9^hmuwe0edphao^40
 @i^3730^Big Bear Meat
 @i^3731^Lion Meat
 @i^3740^Decapitating Sword of the Whale
+@i^3770^Mutton Chop
 @i^4306^Silk Cloth
 @i^4346^Pattern: Heavy Woolen Cloak
 @i^4409^Schematic: Small Seaforium Charge
@@ -485,6 +488,7 @@ GoldScout-export 9^hmuwe0edphao^40
 @i^5523^Small Barnacled Clam
 @i^5569^Seaweed
 @i^5635^Sharp Claw
+@i^5636^Delicate Feather
 @i^5867^Etched Phial
 @i^5970^Serpent Gloves
 @i^5972^Pattern: Fine Leather Pants
@@ -545,6 +549,7 @@ GoldScout-export 9^hmuwe0edphao^40
 @i^15301^Grizzly Slippers
 @i^15304^Grizzly Jerkin of the Whale
 @i^15331^Wrangler's Wristbands of the Falcon
+@i^15344^Pathfinder Pants of the Gorilla
 @i^15480^War Torn Girdle
 @i^15487^War Torn Tunic of Frost Protection
 @i^15488^Bloodspattered Surcoat of the Tiger
@@ -654,6 +659,7 @@ GoldScout-export 9^hmuwe0edphao^40
 @q^1800^0:4:0
 @q^1802^0:4:0
 @q^1804^0:4:0
+@q^1807^0:4:0
 @q^1809^0:4:0
 @q^1811^0:2:0
 @q^1814^0:2:0
@@ -731,6 +737,7 @@ GoldScout-export 9^hmuwe0edphao^40
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3740^2:2:0
+@q^3770^1:0:0
 @q^4306^1:7:1
 @q^4346^2:9:0
 @q^4409^2:9:0
@@ -837,6 +844,7 @@ GoldScout-export 9^hmuwe0edphao^40
 @q^5523^1:7:0
 @q^5569^0:15:0
 @q^5635^1:7:1
+@q^5636^0:15:0
 @q^5867^1:12:0
 @q^5970^3:4:0
 @q^5972^2:9:0
@@ -897,6 +905,7 @@ GoldScout-export 9^hmuwe0edphao^40
 @q^15301^1:4:0
 @q^15304^2:4:0
 @q^15331^2:4:0
+@q^15344^2:4:0
 @q^15480^1:4:0
 @q^15487^2:4:0
 @q^15488^2:4:0
@@ -3156,9 +3165,10 @@ GoldScout-export 9^hmuwe0edphao^40
 @a^3939^110:2,111:2
 @a^3944^101:1
 @a^4054^211:2,231:2
-@a^4100^205:1
-@a^4101^205:2
-@a^4104^205:1
+@a^4100^205:14,225:4
+@a^4101^205:13,225:8
+@a^4104^205:9,225:4
+@a^4111^227:1
 @a^4126^107:1,127:1,208:1,228:1
 @a^4127^88:1,108:1
 @a^4128^309:1
@@ -3361,9 +3371,10 @@ GoldScout-export 9^hmuwe0edphao^40
 @t^3939^4:150
 @t^3944^1:58
 @t^4054^3:72
-@t^4100^1:108
-@t^4101^2:73
-@t^4104^1:71
+@t^4100^10:403
+@t^4101^14:540
+@t^4104^11:256
+@t^4111^1:158
 @t^4126^2:217
 @t^4127^2:6
 @t^4128^1:105
