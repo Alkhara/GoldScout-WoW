@@ -1,4 +1,4 @@
-GoldScout-export 9^coqkx6l55vel^9
+GoldScout-export 9^coqkx6l55vel^10
 7428^4^0^59^60^1452^0.5823^0.6904^4^Frostmaul Giant^12334:1:1^
 7429^5^0^59^60^1452^0.5845^0.6922^5^Frostmaul Preserver^3969:1:1,3975:1:1^
 7430^47^0^55^56^1452^0.5076^0.1416^47^Frostsaber Cub^1688:25:25,4580:17:17,4581:6:6,8146:4:4,12202:18:18,248697:1:1^
@@ -33,9 +33,9 @@ GoldScout-export 9^coqkx6l55vel^9
 11741^49^0^57^58^1451^0.4631^0.5913^49^Dredge Crusher^3669:23:23,3676:22:22,20424:22:22,281018:1:1^
 11746^2^0^58^58^1451^0.4200^0.6149^2^Desert Rumbler^4784:2:2,7912:1:1,8150:1:1^
 11747^4^0^58^59^1451^0.4043^0.8009^4^Desert Rager^4784:4:4,7075:1:1^
-249224^205^0^57^58^2482^0.3416^0.4523^205^Child of Tortolla^3712:98:98,4555:166:166,4556:36:36,7973:37:37,8959:23:23,15281:1:1,248695:1:1,250176:16:16,262890:1:1,281017:1:1^
-249474^17^0^56^57^2482^0.3354^0.4582^17^Rustleaf Fox^4583:7:7,4584:10:10,15426:1:1,248698:1:1^
-256809^77^0^57^58^2482^0.3452^0.4535^77^Predatory Hyjal Stag^5119:10:10,5120:24:24,5471:48:48,5566:18:18,14457:1:1,15179:1:1^
+249224^364^0^57^58^2482^0.3375^0.4490^364^Child of Tortolla^3712:172:172,4555:280:280,4556:72:72,7973:66:66,8959:37:37,12035:1:1,15265:1:1,15281:1:1,15967:1:1,248695:1:1,250176:20:20,262890:1:1,281017:1:1^
+249474^37^0^56^57^2482^0.3346^0.4523^37^Rustleaf Fox^4583:18:18,4584:16:16,13003:1:1,15426:1:1,248698:1:1,248699:1:1,262890:1:1^
+256809^128^0^57^58^2482^0.3394^0.4500^128^Predatory Hyjal Stag^5119:16:16,5120:35:35,5471:83:83,5566:30:30,14457:1:1,15179:1:1,248698:1:1^
 @i^1074^Hard Spider Leg Tip
 @i^1688^Long Soft Tail
 @i^3669^Gelatinous Goo
@@ -77,6 +77,7 @@ GoldScout-export 9^coqkx6l55vel^9
 @i^11411^Large Bear Bone
 @i^11417^Feathery Wing
 @i^11420^Elegant Writing Tool
+@i^12035^Obsidian Pendant of Intellect
 @i^12037^Mystery Meat
 @i^12202^Tiger Meat
 @i^12205^White Spider Meat
@@ -86,6 +87,7 @@ GoldScout-export 9^coqkx6l55vel^9
 @i^12622^Shardtooth Meat
 @i^12623^Chillwind Meat
 @i^12953^Dragoneye Coif of Arcane Resistance
+@i^13003^Lord Alexander's Battle Axe
 @i^14047^Runecloth
 @i^14227^Ironweb Spider Silk
 @i^14457^Elunarian Cuffs
@@ -93,10 +95,12 @@ GoldScout-export 9^coqkx6l55vel^9
 @i^14808^Warstrike Belt
 @i^14934^Heroic Girdle of Intellect
 @i^15179^Praetorian Padded Armor of Nature's Wrath
+@i^15265^Painbringer of the Channeler
 @i^15281^Glowstar Rod of Nature Protection
 @i^15420^Ironfeather
 @i^15426^Peerless Boots of the Elder
 @i^15931^Arcane Star
+@i^15967^Highborne Star
 @i^19441^Huge Venom Sac
 @i^19933^Glowing Scorpid Blood
 @i^19934^Large Scorpid Claw
@@ -105,6 +109,7 @@ GoldScout-export 9^coqkx6l55vel^9
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248698^Waylaid Crate: Artisan Textiles
+@i^248699^Waylaid Crate: Artisan Curiosities
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^250176^Recipe: Savory Turtle Stew
 @i^250178^Recipe: Bear Bruscitti
@@ -155,6 +160,7 @@ GoldScout-export 9^coqkx6l55vel^9
 @q^11411^0:2:0
 @q^11417^0:15:0
 @q^11420^0:15:0
+@q^12035^2:4:0
 @q^12037^1:7:1
 @q^12202^1:7:1
 @q^12205^1:7:1
@@ -164,6 +170,7 @@ GoldScout-export 9^coqkx6l55vel^9
 @q^12622^1:12:0
 @q^12623^1:12:0
 @q^12953^3:4:0
+@q^13003^3:2:0
 @q^14047^1:7:1
 @q^14227^1:7:1
 @q^14457^2:4:0
@@ -171,10 +178,12 @@ GoldScout-export 9^coqkx6l55vel^9
 @q^14808^2:4:0
 @q^14934^2:4:0
 @q^15179^2:4:0
+@q^15265^2:2:0
 @q^15281^2:2:0
 @q^15420^1:7:1
 @q^15426^2:4:0
 @q^15931^2:4:0
+@q^15967^2:4:0
 @q^19441^1:7:1
 @q^19933^1:15:0
 @q^19934^0:15:0
@@ -183,6 +192,7 @@ GoldScout-export 9^coqkx6l55vel^9
 @q^248696^1:0:1
 @q^248697^1:0:1
 @q^248698^1:0:1
+@q^248699^1:0:1
 @q^248711^2:0:1
 @q^250176^1:9:0
 @q^250178^1:9:0
@@ -219,9 +229,9 @@ GoldScout-export 9^coqkx6l55vel^9
 @a^11741^126:1,186:1,207:1,208:5,227:6,228:2,229:2,230:3,231:4,246:1,247:4,249:4,250:6,251:6,266:1,269:1,270:1
 @a^11746^227:1,249:1
 @a^11747^306:1,308:1,328:1,349:1
-@a^249224^166:79,167:18,186:80,187:28
-@a^249474^166:9,186:8
-@a^256809^166:26,167:8,186:24,187:19
+@a^249224^165:3,166:189,167:19,186:119,187:34
+@a^249474^165:1,166:22,186:13,187:1
+@a^256809^165:2,166:54,167:9,186:43,187:20
 @t^7428^4:269
 @t^7429^5:292
 @t^7430^47:3101
@@ -246,7 +256,7 @@ GoldScout-export 9^coqkx6l55vel^9
 @t^11741^49:2532
 @t^11746^2:53
 @t^11747^4:224
-@t^249224^203:10719
-@t^249474^17:825
-@t^256809^74:3479
+@t^249224^360:18727
+@t^249474^37:1723
+@t^256809^125:6357
 @l^0^enUS
