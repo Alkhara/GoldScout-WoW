@@ -1,6 +1,16 @@
-GoldScout-export 9^9wdquybkmz1n^60
+GoldScout-export 9^9wdquybkmz1n^61
 232^2^0^23^23^1424^0.3349^0.3578^2^Farmer Ray^2592:2:4,2782:1:1^
+587^4^0^33^34^1434^0.3205^0.1720^4^Bloodscalp Warrior^1519:2:2,2751:1:1,3901:1:1,3915:1:1,4306:2:2,4338:1:1^
+588^8^0^34^35^1434^0.2600^0.0957^8^Bloodscalp Scout^1519:3:3,2749:1:1,3815:1:1,3901:3:3,3915:1:1^
+595^6^0^34^35^1434^0.2582^0.1002^6^Bloodscalp Hunter^1519:2:2,2592:1:3,2730:1:1,3796:1:1,3901:2:2,3915:2:2,4306:2:2^
 681^5^0^30^31^1434^0.3596^0.1276^5^Young Stranglethorn Tiger^1686:2:2,4035:1:1,12202:3:3^
+683^4^0^30^31^1434^0.4005^0.1205^4^Young Panther^1686:4:4^
+689^1^0^34^35^1434^0.2491^0.1716^1^Crystal Spine Basilisk^1701:1:1,11386:1:1^
+694^4^0^33^34^1434^0.3336^0.1677^4^Bloodscalp Axe Thrower^1519:1:1,4306:1:2^
+697^1^0^33^34^1434^0.3429^0.1462^1^Bloodscalp Shaman^1519:1:1,3915:1:1^
+701^6^0^34^35^1434^0.2600^0.0981^6^Bloodscalp Mystic^1519:3:3,2592:1:1,2744:1:1,3804:1:1,3901:3:3,3915:2:2,4306:2:3^
+702^4^0^33^34^1434^0.3243^0.1354^4^Bloodscalp Scavenger^1519:2:2,1520:1:1,3915:1:1,4306:1:1,248689:1:1^
+736^2^0^32^33^1434^0.2873^0.1441^2^Panther^1686:2:2^
 1015^1^0^24^24^1437^0.5096^0.2477^1^Highland Raptor^3685:1:1^
 1111^1^0^21^22^1437^0.5627^0.6075^1^Leech Stalker^1081:1:1,4428:1:1^
 1150^3^0^30^31^1434^0.3424^0.0840^3^River Crocolisk^4053:2:2,12037:1:1^
@@ -583,6 +593,8 @@ GoldScout-export 9^9wdquybkmz1n^60
 @i^1514^Rusty Warhammer
 @i^1515^Rough Wooden Staff
 @i^1516^Worn Hatchet
+@i^1519^Bloodscalp Ear
+@i^1520^Troll Sweat
 @i^1686^Bristly Whisker
 @i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
@@ -670,6 +682,10 @@ GoldScout-export 9^9wdquybkmz1n^60
 @i^2672^Stringy Wolf Meat
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
+@i^2730^Green Hills of Stranglethorn - Page 6
+@i^2744^Green Hills of Stranglethorn - Page 20
+@i^2749^Green Hills of Stranglethorn - Page 25
+@i^2751^Green Hills of Stranglethorn - Page 27
 @i^2764^Small Dagger
 @i^2765^Hunting Knife
 @i^2770^Copper Ore
@@ -770,13 +786,18 @@ GoldScout-export 9^9wdquybkmz1n^60
 @i^3780^Long-barreled Musket
 @i^3783^Light Scimitar
 @i^3784^Metal Stave
+@i^3796^Interlaced Gloves
 @i^3799^Interlaced Vest
+@i^3804^Hardened Leather Gloves
 @i^3810^Double Mail Bracers
 @i^3811^Double-Stitched Cloak
+@i^3815^Double Mail Vest
 @i^3820^Stranglekelp
 @i^3827^Mana Potion
 @i^3857^Coal
 @i^3864^Citrine
+@i^3901^Bloodscalp Tusk
+@i^3915^Bloody Bone Necklace
 @i^3931^Poisoned Spider Fang
 @i^4035^Silver-thread Robe
 @i^4053^Large River Crocolisk Skin
@@ -1298,6 +1319,8 @@ GoldScout-export 9^9wdquybkmz1n^60
 @q^1514^0:2:0
 @q^1515^0:2:0
 @q^1516^0:2:0
+@q^1519^1:12:0
+@q^1520^0:15:0
 @q^1686^0:15:0
 @q^1696^0:15:0
 @q^1697^0:15:0
@@ -1385,6 +1408,10 @@ GoldScout-export 9^9wdquybkmz1n^60
 @q^2672^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
+@q^2730^1:12:0
+@q^2744^1:12:0
+@q^2749^1:12:0
+@q^2751^1:12:0
 @q^2764^0:2:0
 @q^2765^0:2:0
 @q^2770^1:7:1
@@ -1485,13 +1512,18 @@ GoldScout-export 9^9wdquybkmz1n^60
 @q^3780^0:2:0
 @q^3783^0:2:0
 @q^3784^0:2:0
+@q^3796^0:4:0
 @q^3799^0:4:0
+@q^3804^0:4:0
 @q^3810^0:4:0
 @q^3811^0:4:0
+@q^3815^0:4:0
 @q^3820^1:7:1
 @q^3827^1:0:0
 @q^3857^1:7:1
 @q^3864^2:7:1
+@q^3901^1:12:0
+@q^3915^1:12:0
 @q^3931^0:15:0
 @q^4035^2:4:0
 @q^4053^1:12:0
@@ -3197,7 +3229,17 @@ GoldScout-export 9^9wdquybkmz1n^60
 @c^279982^
 @c^286152^
 @a^232^146:2
+@a^587^66:3,85:1
+@a^588^25:6,45:2
+@a^595^25:4,45:2
 @a^681^46:2,47:3
+@a^683^28:1,46:1,48:2
+@a^689^64:1
+@a^694^66:4
+@a^697^46:1
+@a^701^25:4,45:2
+@a^702^46:4
+@a^736^45:1,65:1
 @a^1015^90:1
 @a^1111^251:1
 @a^1150^26:2,27:1
@@ -3595,7 +3637,16 @@ GoldScout-export 9^9wdquybkmz1n^60
 @a^276109^246:1
 @a^277882^13:1,32:1
 @t^232^2:100
+@t^587^4:449
+@t^588^8:256
+@t^595^6:203
 @t^681^5:1161
+@t^683^4:849
+@t^689^1:90
+@t^694^4:635
+@t^701^6:304
+@t^702^4:276
+@t^736^2:215
 @t^1150^2:121
 @t^1529^7:138
 @t^1532^9:178

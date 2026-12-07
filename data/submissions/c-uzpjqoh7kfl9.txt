@@ -1,4 +1,4 @@
-GoldScout-export 9^uzpjqoh7kfl9^42
+GoldScout-export 9^uzpjqoh7kfl9^44
 92^152^0^39^40^1418^0.3024^0.6183^152^Rock Elemental^3864:1:1,4042:1:1,4087:1:1,4552:34:34,4553:59:59,4627:5:5,4784:90:90,6432:1:1,7067:15:15,7909:1:1,7912:38:58,8150:34:34,213543:1:1,213544:1:1,213545:1:1,213546:1:1,213547:1:1,248691:1:1,248708:1:1^
 750^3^0^42^43^1435^0.8040^0.8215^3^Marsh Inkspewer^3941:1:1,17058:1:1^
 751^6^0^43^44^1435^0.6767^0.8871^6^Marsh Flesheater^7973:1:1,248692:1:1^
@@ -228,6 +228,9 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 7358^1^0^0^0^0^0.0000^0.0000^0^^10420:1:1,10762:1:1,274381:1:1^
 7396^6^0^0^0^0^0.0000^0.0000^0^^4338:1:1,4601:1:1,4637:1:1^
 7397^1^0^0^0^0^0.0000^0.0000^0^^^
+7440^9^0^55^56^1452^0.3150^0.3657^9^Winterfall Den Watcher^3971:1:1,12820:1:1,14047:1:2,20742:1:1^
+7441^8^0^54^55^1452^0.3200^0.3658^8^Winterfall Totemic^8953:1:1,12771:1:1,12820:2:2,13825:1:1,15694:1:1^
+7442^10^0^53^54^1452^0.3189^0.3659^10^Winterfall Pathfinder^4426:1:1,12820:1:1,14047:3:4^
 7604^2^0^0^0^0^0.0000^0.0000^0^^1645:1:1,4338:1:3,8548:1:1,9242:1:1,274646:2:2^
 7605^1^0^0^0^0^0.0000^0.0000^0^^^
 7768^10^0^25^25^1425^0.3501^0.6679^10^Witherbark Bloodling^^
@@ -721,7 +724,9 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12662^Demonic Rune
+@i^12771^Empty Firewater Flask
 @i^12803^Living Essence
+@i^12820^Winterfall Firewater
 @i^13003^Lord Alexander's Battle Axe
 @i^13017^Hellslayer Battle Axe
 @i^13112^Winged Helm
@@ -735,6 +740,7 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @i^13816^Fine Longsword
 @i^13818^Jagged Axe
 @i^13819^Balanced War Axe
+@i^13825^Primed Musket
 @i^14047^Runecloth
 @i^14252^Lunar Coronet of the Hierophant
 @i^14256^Felcloth
@@ -760,6 +766,7 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @i^15420^Ironfeather
 @i^15565^Marauder's Boots of the Falcon
 @i^15610^Bonelink Bracers of Nature's Wrath
+@i^15694^Merciless Greaves of Spirit
 @i^15760^Pattern: Ironfeather Breastplate
 @i^15798^Chipped Ogre Teeth
 @i^15879^Overlord Ror's Claw
@@ -782,6 +789,7 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
 @i^20015^Elder Raptor Feathers
+@i^20742^Winterfall Ritual Totem
 @i^20763^Broken Weapon
 @i^21377^Deadwood Headdress Feather
 @i^211269^Primitive Drawing
@@ -1217,7 +1225,9 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12662^2:7:1
+@q^12771^1:12:0
 @q^12803^2:7:1
+@q^12820^1:0:0
 @q^13003^3:2:0
 @q^13017^3:2:0
 @q^13112^3:4:0
@@ -1231,6 +1241,7 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @q^13816^0:2:0
 @q^13818^0:2:0
 @q^13819^0:2:0
+@q^13825^0:2:0
 @q^14047^1:7:1
 @q^14252^2:4:0
 @q^14256^1:7:1
@@ -1256,6 +1267,7 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @q^15420^1:7:1
 @q^15565^2:4:0
 @q^15610^2:4:0
+@q^15694^2:4:0
 @q^15760^3:9:0
 @q^15798^0:15:0
 @q^15879^1:12:0
@@ -1278,6 +1290,7 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^20015^0:15:0
+@q^20742^1:15:0
 @q^20763^0:15:0
 @q^21377^1:12:0
 @q^211269^1:12:0
@@ -2507,6 +2520,9 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @a^7158^32:2
 @a^7327^290:1
 @a^7332^290:3
+@a^7440^146:9
+@a^7441^146:8
+@a^7442^146:10
 @a^7768^247:4,266:4,267:2
 @a^7769^291:2
 @a^7803^212:2
@@ -2684,6 +2700,9 @@ GoldScout-export 9^uzpjqoh7kfl9^42
 @t^7154^7:156
 @t^7155^10:394
 @t^7157^1:70
+@t^7440^7:299
+@t^7441^6:64
+@t^7442^7:175
 @t^7768^10:191
 @t^7769^2:3
 @t^7803^2:5
