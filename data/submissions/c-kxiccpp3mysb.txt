@@ -1,4 +1,4 @@
-GoldScout-export 9^kxiccpp3mysb^41
+GoldScout-export 9^kxiccpp3mysb^44
 587^10^0^33^34^1434^0.3111^0.1810^10^Krieger der Bloodscalp^1519:2:2,1710:1:1,2592:1:3,2734:1:1,3901:2:2,3915:2:2,4306:2:4^
 588^11^0^34^35^1434^0.2442^0.1204^11^Späher der Bloodscalp^1519:2:2,2592:2:4,3817:1:1,4306:4:8^
 595^9^0^34^35^1434^0.2467^0.1215^9^Jäger der Bloodscalp^2728:1:1,2745:1:1,3792:1:1,3915:5:5,4306:4:6,8748:1:1,277957:1:1^
@@ -95,7 +95,7 @@ GoldScout-export 9^kxiccpp3mysb^41
 2587^7^0^32^33^1417^0.3182^0.2876^7^Pfadpirscherin des Syndikats^2592:1:3,3771:1:1,3793:1:1,4306:2:3,4495:4:4,5113:1:1^
 2589^15^0^31^32^1417^0.3242^0.2853^15^Söldnerin des Syndikats^1707:2:2,3185:1:1,4306:3:5,4495:5:5,6986:1:1,213544:1:1,255723:1:1^
 2628^1^0^33^33^1416^0.2230^0.5746^1^Tagelöhner von Dalaran^^
-2761^2^0^38^39^1417^0.6682^0.3101^2^Schäumender Verbannter^4481:1:1,4791:1:2^
+2761^15^0^38^39^1417^0.6687^0.2915^15^Schäumender Verbannter^4042:1:1,4481:6:6,4791:10:27,7070:2:2,213546:1:1^
 2887^1^0^44^44^1417^0.6244^0.3220^1^Prismatischer Verbannter^^
 3098^12^0^1^2^1411^0.4380^0.6416^12^Scheckiger Eber^117:1:1,1374:1:1,2211:1:1,2650:1:1,4865:8:8,7098:5:5^
 3099^9^0^6^7^1411^0.5052^0.4830^9^Scheckiger Terroreber^769:9:9,771:2:2^
@@ -507,6 +507,7 @@ GoldScout-export 9^kxiccpp3mysb^41
 @i^3918^Singender Kristallsplitter
 @i^3931^Vergifteter Spinnenfangzahn
 @i^4040^Nachthauchhandschuhe
+@i^4042^Aurorahandschuhe
 @i^4053^Große Flusskrokiliskenhaut
 @i^4077^Gepanzerter Gefechtskopfschutz
 @i^4093^Großer Basiliskenschwanz
@@ -659,6 +660,7 @@ GoldScout-export 9^kxiccpp3mysb^41
 @i^6986^Purpurroter Lotus
 @i^7067^Elementarerde
 @i^7069^Elementarluft
+@i^7070^Elementarwasser
 @i^7072^Nagaschuppe
 @i^7073^Zerbrochener Fangzahn
 @i^7074^Gesplitterte Klaue
@@ -979,6 +981,7 @@ GoldScout-export 9^kxiccpp3mysb^41
 @q^3918^1:12:0
 @q^3931^0:15:0
 @q^4040^2:4:0
+@q^4042^2:4:0
 @q^4053^1:12:0
 @q^4077^2:4:0
 @q^4093^0:15:0
@@ -1131,6 +1134,7 @@ GoldScout-export 9^kxiccpp3mysb^41
 @q^6986^0:15:0
 @q^7067^1:7:1
 @q^7069^1:7:1
+@q^7070^1:7:1
 @q^7072^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
@@ -2286,7 +2290,7 @@ GoldScout-export 9^kxiccpp3mysb^41
 @a^2587^106:5,126:2
 @a^2589^106:13,126:2
 @a^2628^224:1
-@a^2761^133:2
+@a^2761^113:10,133:5
 @a^2887^132:1
 @a^3098^248:10,268:2
 @a^3099^128:1,148:2,190:3,191:1,270:1,291:1
@@ -2536,6 +2540,7 @@ GoldScout-export 9^kxiccpp3mysb^41
 @t^2586^4:479
 @t^2587^7:307
 @t^2589^15:890
+@t^2761^10:705
 @t^2887^1:31
 @t^3098^11:452
 @t^3099^8:582
