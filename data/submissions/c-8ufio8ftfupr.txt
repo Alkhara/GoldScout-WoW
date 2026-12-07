@@ -1,4 +1,4 @@
-GoldScout-export 9^8ufio8ftfupr^15
+GoldScout-export 9^8ufio8ftfupr^16
 36^1^0^12^12^1436^0.5548^0.3572^1^Harvest Golem^^
 40^14^0^6^7^1429^0.6207^0.5218^14^Kobold Miner^118:1:1,159:1:1,1389:1:1,1415:1:1,2589:3:5,4536:1:1^
 43^2^0^7^7^1429^0.6173^0.4795^2^Mine Spider^1476:2:2,2407:1:1,5465:1:2^
@@ -88,6 +88,12 @@ GoldScout-export 9^8ufio8ftfupr^15
 12922^3^0^37^38^1435^0.6431^0.2294^3^Imp Minion^^
 248463^5^0^7^7^1429^0.6146^0.4884^5^Rumbler^^
 248474^1^0^7^7^1429^0.6146^0.4884^1^Geosculptor Yip^2589:1:2,2770:1:1,3370:1:1,248003:1:1^
+254560^5^0^39^40^2548^0.4785^0.5044^5^Twilight Shadowmancer^6438:1:1,266425:1:3,266427:1:1,267073:1:3^
+256798^14^0^37^38^2548^0.4805^0.5094^14^Twilight Neophyte^4306:4:9,4338:1:1,5431:1:1,266425:12:22,266427:1:1^
+256952^8^0^39^40^2548^0.4620^0.5065^8^Twilight Raider^4306:1:1,5431:1:1,6438:1:1^
+257017^1^0^37^37^2548^0.4799^0.5006^1^Twilight Worg^4583:1:1^
+262037^3^0^37^38^2548^0.6052^0.8503^3^Roosting Duskbat^11393:2:2,11394:1:1^
+272228^2^0^36^37^2548^0.5521^0.7537^2^Harvest Sentry^1465:1:1,3806:1:1,4306:1:1^
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
@@ -123,6 +129,7 @@ GoldScout-export 9^8ufio8ftfupr^15
 @i^1418^Worn Leather Belt
 @i^1422^Worn Leather Gloves
 @i^1423^Worn Leather Pants
+@i^1465^Tigerbane
 @i^1476^Snapped Spider Limb
 @i^1498^Calico Gloves
 @i^1503^Warped Leather Boots
@@ -208,6 +215,7 @@ GoldScout-export 9^8ufio8ftfupr^15
 @i^4536^Shiny Red Apple
 @i^4537^Tel'Abim Banana
 @i^4570^Birchwood Maul of Healing
+@i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
 @i^4659^Warrior's Girdle
 @i^4684^Spellbinder Belt
@@ -216,11 +224,13 @@ GoldScout-export 9^8ufio8ftfupr^15
 @i^4813^Small Leather Collar
 @i^4865^Ruined Pelt
 @i^5069^Fire Wand
+@i^5431^Empty Hip Flask
 @i^5465^Small Spider Leg
 @i^5523^Small Barnacled Clam
 @i^5637^Large Fang
 @i^6148^Web-covered Boots
 @i^6196^Noboru's Cudgel
+@i^6438^Dull Elemental Bracer
 @i^6506^Infantry Boots
 @i^6889^Small Egg
 @i^7070^Elemental Water
@@ -231,6 +241,8 @@ GoldScout-export 9^8ufio8ftfupr^15
 @i^8181^Hunting Rifle
 @i^9754^Nomad Cloak
 @i^10285^Shadow Silk
+@i^11393^Small Bat Skull
+@i^11394^Bat Heart
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
 @i^12202^Tiger Meat
@@ -249,6 +261,9 @@ GoldScout-export 9^8ufio8ftfupr^15
 @i^255010^Harvester Gyrostabilizer
 @i^255728^Manual: Potent Anti-Venom
 @i^258530^Lucky Lure
+@i^266425^Twilight Charm
+@i^266427^Field Marshal's Log
+@i^267073^Twilight Finger Bone
 @i^267415^Stolen Blasting Powder
 @i^268548^Empty Powder Keg
 @i^274045^Twisted Earth Totem
@@ -288,6 +303,7 @@ GoldScout-export 9^8ufio8ftfupr^15
 @q^1418^0:4:0
 @q^1422^0:4:0
 @q^1423^0:4:0
+@q^1465^2:2:0
 @q^1476^0:15:0
 @q^1498^0:4:0
 @q^1503^0:4:0
@@ -373,6 +389,7 @@ GoldScout-export 9^8ufio8ftfupr^15
 @q^4536^1:0:0
 @q^4537^1:0:0
 @q^4570^2:2:0
+@q^4583^0:15:0
 @q^4585^0:15:0
 @q^4659^1:4:0
 @q^4684^1:4:0
@@ -381,11 +398,13 @@ GoldScout-export 9^8ufio8ftfupr^15
 @q^4813^0:15:0
 @q^4865^0:15:0
 @q^5069^2:2:0
+@q^5431^0:15:0
 @q^5465^1:7:1
 @q^5523^1:7:0
 @q^5637^1:7:1
 @q^6148^1:4:0
 @q^6196^0:2:0
+@q^6438^0:15:0
 @q^6506^1:4:0
 @q^6889^1:7:1
 @q^7070^1:7:1
@@ -396,6 +415,8 @@ GoldScout-export 9^8ufio8ftfupr^15
 @q^8181^1:2:0
 @q^9754^1:4:0
 @q^10285^1:7:1
+@q^11393^0:15:0
+@q^11394^0:15:0
 @q^12037^1:7:1
 @q^12184^1:7:1
 @q^12202^1:7:1
@@ -414,6 +435,9 @@ GoldScout-export 9^8ufio8ftfupr^15
 @q^255010^1:12:0
 @q^255728^2:9:0
 @q^258530^1:12:0
+@q^266425^1:12:0
+@q^266427^1:12:0
+@q^267073^1:12:0
 @q^267415^1:12:0
 @q^268548^1:12:0
 @q^274045^1:12:0
@@ -425,6 +449,7 @@ GoldScout-export 9^8ufio8ftfupr^15
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -1757,6 +1782,12 @@ GoldScout-export 9^8ufio8ftfupr^15
 @a^12922^92:3
 @a^248463^192:5
 @a^248474^192:1
+@a^254560^189:2,209:3
+@a^256798^209:13,210:1
+@a^256952^188:1,189:2,209:5
+@a^257017^209:1
+@a^262037^332:1,352:2
+@a^272228^291:1,310:1
 @t^36^1:33
 @t^40^14:532
 @t^43^2:70
@@ -1837,4 +1868,10 @@ GoldScout-export 9^8ufio8ftfupr^15
 @t^12922^3:82
 @t^248463^5:105
 @t^248474^1:36
+@t^254560^5:140
+@t^256798^14:796
+@t^256952^8:211
+@t^257017^1:34
+@t^262037^2:93
+@t^272228^1:101
 @l^0^enUS
