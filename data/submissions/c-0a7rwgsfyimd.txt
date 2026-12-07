@@ -1,4 +1,4 @@
-GoldScout-export 9^0a7rwgsfyimd^45
+GoldScout-export 9^0a7rwgsfyimd^46
 212^10^0^29^30^1431^0.3482^0.7511^10^Splinter Fist Warrior^2592:1:1,3770:2:2,4306:4:5^
 300^1^0^30^30^1431^0.3789^0.7995^1^Zzarc' Vul^^
 334^1^0^26^26^1433^0.6427^0.5576^1^Gath'Ilzogg^3633:1:1^
@@ -328,6 +328,12 @@ GoldScout-export 9^0a7rwgsfyimd^45
 256040^2^0^0^0^0^0.0000^0.0000^0^^1501:1:1,3167:1:1^
 256097^1^0^0^0^0^0.0000^0.0000^0^^271210:1:1^
 256801^9^0^40^41^2548^0.7079^0.6697^9^Murloc Warrior^4603:1:2,5524:2:2,268344:2:2^
+256807^18^0^39^40^2548^0.8288^0.2993^18^Shore Crawler^5524:6:6,5569:7:7,7112:1:1,12206:2:2,17057:7:7,268632:13:13^
+257861^1^0^45^45^2548^0.9048^0.2924^1^Admiral Lamora^268520:1:1^
+257901^10^0^41^42^2548^0.8741^0.3415^10^Eastsea Buccaneer^4017:1:1,4018:1:1,4306:1:2,4338:1:1^
+257910^5^0^42^43^2548^0.8645^0.3752^5^Eastsea Musketeer^4023:1:1^
+257915^8^0^44^45^2548^0.8191^0.3222^8^Eastsea Raider^4338:3:4^
+257916^3^0^43^44^2548^0.7920^0.3193^3^Eastsea Bombardier^4338:2:2,9433:1:1^
 258573^5^0^36^37^2548^0.5038^0.8011^5^Mudfin Oracle^4421:1:1,5524:1:1,10302:1:1,17058:1:1^
 258574^4^0^37^38^2548^0.5040^0.8011^4^Mudfin Warrior^5524:2:2,17058:2:2^
 258792^8^0^0^0^0^0.0000^0.0000^0^^3787:1:1,3864:1:1,4306:2:5,4338:1:1,270343:2:2^
@@ -599,6 +605,9 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @i^3864^Citrine
 @i^3870^Plans: Green Iron Shoulders
 @i^3931^Poisoned Spider Fang
+@i^4017^Sharp Shortsword
+@i^4018^Whetted Claymore
+@i^4023^Fine Pointed Dagger
 @i^4041^Aurora Cowl
 @i^4048^Emblazoned Hat
 @i^4071^Glimmering Mail Breastplate
@@ -714,6 +723,7 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @i^7086^Pattern: Earthen Silk Belt
 @i^7096^Plucked Feather
 @i^7098^Splintered Tusk
+@i^7112^Aurora Armor
 @i^7191^Fused Wiring
 @i^7355^Elder's Bracers of Spirit
 @i^7367^Elder's Mantle of Intellect
@@ -745,6 +755,7 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @i^9309^Robo-mechanical Guts
 @i^9326^Grime-Encrusted Ring
 @i^9327^Security DELTA Data Access Card
+@i^9433^Forgotten Wraps
 @i^9446^Electrocutioner Leg
 @i^9448^Spidertank Oilrag
 @i^9454^Acidic Walkers
@@ -843,9 +854,11 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @i^268344^Saltwater Murloc Eye
 @i^268345^Sand Crawler Meat
 @i^268518^Head of the Baron
+@i^268520^Lamora's Key
 @i^268535^Bloodied Insignia
 @i^268540^Bloodied Insignia
 @i^268586^Trapclaw's Pincer
+@i^268632^Beast Entrails
 @i^270180^Horrible Rootcore
 @i^270229^Treads of the Protector Golem
 @i^270261^Robes of the Disgraced Thane
@@ -1113,6 +1126,9 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @q^3864^2:7:1
 @q^3870^2:9:0
 @q^3931^0:15:0
+@q^4017^0:2:0
+@q^4018^0:2:0
+@q^4023^0:2:0
 @q^4041^2:4:0
 @q^4048^2:4:0
 @q^4071^2:4:0
@@ -1228,6 +1244,7 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @q^7086^2:9:0
 @q^7096^0:15:0
 @q^7098^0:15:0
+@q^7112^2:4:0
 @q^7191^1:7:1
 @q^7355^2:4:0
 @q^7367^2:4:0
@@ -1259,6 +1276,7 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @q^9309^1:12:0
 @q^9326^1:12:0
 @q^9327^2:12:0
+@q^9433^3:4:0
 @q^9446^3:2:0
 @q^9448^3:4:0
 @q^9454^3:4:0
@@ -1357,9 +1375,11 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @q^268344^1:12:0
 @q^268345^1:12:0
 @q^268518^1:12:0
+@q^268520^1:12:0
 @q^268535^1:12:0
 @q^268540^1:12:0
 @q^268586^1:12:0
+@q^268632^1:12:0
 @q^270180^1:12:0
 @q^270229^3:4:0
 @q^270261^3:4:0
@@ -2700,6 +2720,12 @@ GoldScout-export 9^0a7rwgsfyimd^45
 @a^255899^274:8,293:19
 @a^255901^292:5,293:5
 @a^256801^254:4,274:3,293:1,294:1
+@a^256807^75:3,76:1,96:3,116:3,117:2,137:2,195:2,196:2
+@a^257861^118:1
+@a^257901^117:3,137:2,157:4,176:1
+@a^257910^137:2,157:1,176:1,177:1
+@a^257915^117:1,118:1,135:3,136:1,155:2
+@a^257916^135:3
 @a^258573^310:1,330:4
 @a^258574^310:1,330:3
 @a^258922^289:4

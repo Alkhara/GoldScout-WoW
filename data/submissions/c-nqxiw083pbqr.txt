@@ -1,4 +1,4 @@
-GoldScout-export 9^nqxiw083pbqr^5
+GoldScout-export 9^nqxiw083pbqr^6
 232^2^0^23^23^1424^0.3408^0.3428^2^Farmer Ray^4538:1:1^
 1765^3^0^10^11^1421^0.4683^0.4573^3^Worg^2672:3:3^
 1778^1^0^12^12^1421^0.5283^0.4874^1^Ferocious Grizzled Bear^3169:1:1^
@@ -77,16 +77,19 @@ GoldScout-export 9^nqxiw083pbqr^5
 11937^4^0^38^38^1443^0.5183^0.7672^4^Demon Portal Guardian^4306:3:5^
 12922^1^0^38^38^1443^0.5039^0.7618^1^Imp Minion^^
 212753^1^0^20^20^1421^0.5771^0.6986^1^Tortured Soul^^
+255851^7^0^38^39^2548^0.7015^0.3174^7^Mature Paletusk^769:3:3,2295:1:1,3403:3:3,3795:1:1,3796:1:1^
 256383^18^0^35^36^2548^0.4586^0.8124^18^Meadowsbrook Farmhand^3795:1:1,4306:6:11,4338:1:1^
 257926^33^0^38^39^2548^0.4796^0.6705^33^Farholde Scout^3803:1:1,3864:1:1,4306:8:18,4338:1:1,6415:1:1^
 258574^1^0^37^37^2548^0.5074^0.7818^1^Mudfin Warrior^^
 259054^1^0^38^38^2548^0.5738^0.5525^1^Wildplains Patriarch^1688:1:1^
 259055^1^0^39^39^2548^0.5719^0.5217^1^Wildplains Huntress^1688:1:1^
+260023^1^0^40^40^2548^0.7480^0.3361^1^Farholde Ambusher^^
 263343^14^0^37^38^2548^0.5778^0.5840^14^Low Plains Buzzard^1464:7:7,3404:6:6,5636:1:1,5829:1:1,11418:2:2,12037:7:7,271793:6:6^
-263348^5^0^37^38^2548^0.5681^0.5785^5^Roving Tallstrider^5116:2:2,5829:1:1,11416:1:1,11418:2:2,271778:1:1^
+263348^6^0^37^38^2548^0.5797^0.5565^6^Roving Tallstrider^5116:3:3,5829:1:1,11416:1:1,11418:2:2,271778:1:1^
 270667^6^0^38^39^2548^0.4690^0.6600^6^Farholde Priest^3798:1:1,4306:3:6^
 @i^414^Dalaran Sharp
 @i^422^Dwarven Mild
+@i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
 @i^954^Scroll of Strength
 @i^955^Scroll of Intellect
@@ -110,6 +113,7 @@ GoldScout-export 9^nqxiw083pbqr^5
 @i^1816^Unbalanced Axe
 @i^2080^Hillborne Axe of Shadow Protection
 @i^2251^Gooey Spider Leg
+@i^2295^Large Boar Tusk
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2672^Stringy Wolf Meat
@@ -118,6 +122,7 @@ GoldScout-export 9^nqxiw083pbqr^5
 @i^3169^Chipped Bear Tooth
 @i^3182^Spider's Silk
 @i^3385^Lesser Mana Potion
+@i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
 @i^3476^Gray Bear Tongue
 @i^3477^Creeper Ichor
@@ -134,6 +139,7 @@ GoldScout-export 9^nqxiw083pbqr^5
 @i^3784^Metal Stave
 @i^3786^Shiny Dirk
 @i^3795^Interlaced Cloak
+@i^3796^Interlaced Gloves
 @i^3798^Interlaced Shoulderpads
 @i^3803^Hardened Cloak
 @i^3864^Citrine
@@ -181,6 +187,7 @@ GoldScout-export 9^nqxiw083pbqr^5
 @i^271793^Plains Buzzard Feather
 @q^414^1:0:0
 @q^422^1:0:0
+@q^769^1:7:1
 @q^770^0:15:0
 @q^954^1:0:0
 @q^955^1:0:0
@@ -204,6 +211,7 @@ GoldScout-export 9^nqxiw083pbqr^5
 @q^1816^0:2:0
 @q^2080^2:2:0
 @q^2251^1:7:1
+@q^2295^0:15:0
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2672^1:7:1
@@ -212,6 +220,7 @@ GoldScout-export 9^nqxiw083pbqr^5
 @q^3169^0:15:0
 @q^3182^1:7:1
 @q^3385^1:0:0
+@q^3403^0:15:0
 @q^3404^1:7:1
 @q^3476^1:12:0
 @q^3477^1:12:0
@@ -228,6 +237,7 @@ GoldScout-export 9^nqxiw083pbqr^5
 @q^3784^0:2:0
 @q^3786^0:2:0
 @q^3795^0:4:0
+@q^3796^0:4:0
 @q^3798^0:4:0
 @q^3803^0:4:0
 @q^3864^2:7:1
@@ -1017,13 +1027,15 @@ GoldScout-export 9^nqxiw083pbqr^5
 @a^11937^290:1,310:2,330:1
 @a^12922^310:1
 @a^212753^271:1
+@a^255851^114:2,133:2,134:3
 @a^256383^308:2,309:2,328:2,329:12
 @a^257926^248:2,269:22,270:4,290:5
 @a^258574^310:1
 @a^259054^231:1
 @a^259055^211:1
+@a^260023^134:1
 @a^263343^231:12,232:2
-@a^263348^230:1,231:4
+@a^263348^172:1,230:1,231:4
 @a^270667^249:1,269:5
 @t^2242^10:469
 @t^2243^5:405
@@ -1060,12 +1072,14 @@ GoldScout-export 9^nqxiw083pbqr^5
 @t^11561^4:97
 @t^11937^1:50
 @t^12922^1:120
+@t^255851^6:545
 @t^256383^18:1012
 @t^257926^33:1737
 @t^258574^1:90
 @t^259054^1:36
 @t^259055^1:52
+@t^260023^1:62
 @t^263343^13:1177
-@t^263348^4:283
+@t^263348^5:413
 @t^270667^6:484
 @l^0^enUS
