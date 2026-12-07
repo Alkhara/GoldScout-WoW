@@ -1,4 +1,4 @@
-GoldScout-export 9^jhdost1hf66h^29
+GoldScout-export 9^jhdost1hf66h^30
 6^10^0^1^2^1429^0.4875^0.3670^10^Kobold Vermin^159:2:2,755:4:4,1367:1:1,1368:1:1,1378:1:1,2589:2:2,2653:1:1,247834:1:1^
 38^6^0^3^4^1429^0.5622^0.4131^6^Defias Thug^752:4:4,2070:1:1,2649:1:1^
 69^4^0^2^2^1429^0.4718^0.3855^4^Timber Wolf^750:2:2,2672:1:1,4865:3:3,7073:2:2^
@@ -53,6 +53,8 @@ GoldScout-export 9^jhdost1hf66h^29
 2120^1^0^22^22^1421^0.6344^0.6429^1^Archmage Ataeric^3515:1:1^
 2173^1^0^15^15^1421^0.3511^0.2437^1^Reef Frenzy^4874:1:1^
 2332^1^0^21^21^1421^0.4535^0.8462^1^Valdred Moray^858:1:1,3613:1:1^
+2350^2^0^21^21^1424^0.5820^0.2330^2^Forest Moss Creeper^2251:1:1,4428:2:2^
+2351^4^0^21^22^1424^0.5870^0.2957^4^Gray Bear^2940:2:2,3476:1:1,3730:1:1,11406:2:2^
 2529^4^0^0^0^0^0.0000^0.0000^0^^929:1:1,1800:1:1^
 2540^3^0^15^17^1421^0.6148^0.6572^3^Dalaran Serpent^^
 3100^3^0^8^9^1411^0.4445^0.2207^3^Elder Mottled Boar^769:2:2,771:1:1,15003:1:1^
@@ -136,7 +138,7 @@ GoldScout-export 9^jhdost1hf66h^29
 256035^1^0^0^0^0^0.0000^0.0000^0^^271212:1:1^
 256040^1^0^0^0^0^0.0000^0.0000^0^^2777:1:1^
 256097^2^0^0^0^0^0.0000^0.0000^0^^271210:1:1,271217:1:1^
-277882^1^0^13^13^1421^0.3739^0.1728^1^Foothills Duskbat^6293:1:1^
+277882^1^0^12^13^1421^0.3739^0.1728^1^Foothills Duskbat^6293:1:1^
 @i^159^Refreshing Spring Water
 @i^414^Dalaran Sharp
 @i^730^Murloc Eye
@@ -214,6 +216,7 @@ GoldScout-export 9^jhdost1hf66h^29
 @i^2781^Dirty Blunderbuss
 @i^2783^Shoddy Blunderbuss
 @i^2881^Plans: Runed Copper Breastplate
+@i^2940^Bloody Bear Paw
 @i^2971^Spellbinder Boots
 @i^2973^Hunting Tunic
 @i^2977^Veteran Armor
@@ -246,12 +249,14 @@ GoldScout-export 9^jhdost1hf66h^29
 @i^3376^Canvas Belt
 @i^3377^Canvas Bracers
 @i^3402^Soft Patch of Fur
+@i^3476^Gray Bear Tongue
 @i^3515^Ataeric's Staff
 @i^3613^Valdred's Hands
 @i^3622^Essence of Nightlash
 @i^3634^Head of Grimson
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
+@i^3730^Big Bear Meat
 @i^3770^Mutton Chop
 @i^3820^Stranglekelp
 @i^3931^Poisoned Spider Fang
@@ -312,6 +317,7 @@ GoldScout-export 9^jhdost1hf66h^29
 @i^9764^Cadet Shield of the Defender
 @i^10316^Pattern: Colorful Kilt
 @i^11392^Severed Bat Claw
+@i^11406^Rotting Bear Carcass
 @i^12052^Ring of the Moon
 @i^12982^Silver-linked Footguards
 @i^14099^Native Sash
@@ -439,6 +445,7 @@ GoldScout-export 9^jhdost1hf66h^29
 @q^2781^0:2:0
 @q^2783^0:2:0
 @q^2881^2:9:0
+@q^2940^0:15:0
 @q^2971^1:4:0
 @q^2973^2:4:0
 @q^2977^2:4:0
@@ -471,12 +478,14 @@ GoldScout-export 9^jhdost1hf66h^29
 @q^3376^0:4:0
 @q^3377^0:4:0
 @q^3402^0:15:0
+@q^3476^1:12:0
 @q^3515^1:12:0
 @q^3613^1:12:0
 @q^3622^1:12:0
 @q^3634^1:12:0
 @q^3669^0:15:0
 @q^3670^0:15:0
+@q^3730^1:7:1
 @q^3770^1:0:0
 @q^3820^1:7:1
 @q^3931^0:15:0
@@ -537,6 +546,7 @@ GoldScout-export 9^jhdost1hf66h^29
 @q^9764^2:4:0
 @q^10316^2:9:0
 @q^11392^0:15:0
+@q^11406^0:15:0
 @q^12052^2:4:0
 @q^12982^3:4:0
 @q^14099^1:4:0
@@ -590,6 +600,7 @@ GoldScout-export 9^jhdost1hf66h^29
 @m^1411^Durotar
 @m^1413^The Barrens
 @m^1421^Silverpine Forest
+@m^1424^Hillsbrad Foothills
 @m^1429^Elwynn Forest
 @m^1440^Ashenvale
 @c^118^
@@ -1010,6 +1021,8 @@ GoldScout-export 9^jhdost1hf66h^29
 @a^2120^252:1
 @a^2173^87:1
 @a^2332^329:1
+@a^2350^91:2
+@a^2351^111:3,131:1
 @a^2540^271:1,272:2
 @a^3100^88:3
 @a^3110^107:1
@@ -1076,6 +1089,8 @@ GoldScout-export 9^jhdost1hf66h^29
 @t^1974^1:82
 @t^2053^3:175
 @t^2054^3:144
+@t^2350^1:51
+@t^2351^4:847
 @t^2540^3:100
 @t^3100^2:41
 @t^3110^1:534
@@ -1102,5 +1117,6 @@ GoldScout-export 9^jhdost1hf66h^29
 @t^203139^1:107
 @f^1413^0^7^62^3820:1:2,6358:3:3,6361:2:2,20708:1:1^152:7
 @f^1421^0^32^23^6289:10:10,6291:2:2,6303:2:2,6308:7:7,6358:1:1,6361:5:5,21071:5:5^66:8,71:12,131:12
+@f^1424^0^10^69^6289:2:2,6308:1:1,21071:7:7^112:3,131:1,132:6
 @f^1440^0^1^68^6308:1:1^289:1
 @l^0^enUS
