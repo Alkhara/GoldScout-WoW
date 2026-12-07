@@ -1,4 +1,4 @@
-GoldScout-export 9^dy9amywk9txh^6
+GoldScout-export 9^dy9amywk9txh^7
 588^5^0^34^35^1434^0.2566^0.1172^5^Bloodscalp Scout^4306:2:2^
 595^1^0^34^35^1434^0.2514^0.1123^1^Bloodscalp Hunter^7357:1:1^
 597^1^0^36^37^1434^0.2465^0.1027^1^Bloodscalp Berserker^^
@@ -9,19 +9,22 @@ GoldScout-export 9^dy9amywk9txh^6
 699^1^0^35^35^1434^0.2752^0.1138^1^Bloodscalp Beastmaster^4306:1:1^
 701^1^0^34^35^1434^0.2541^0.1344^1^Bloodscalp Mystic^^
 729^1^0^37^37^1434^0.3296^0.1864^1^Sin'Dall^1686:1:1^
+780^1^0^39^39^1434^0.4335^0.3329^1^Skullsplitter Mystic^1524:1:1^
 871^4^0^35^36^1434^0.2456^0.2402^4^Saltscale Warrior^5785:1:1,5796:4:4,17057:2:2,17058:1:1^
 875^3^0^37^37^1434^0.2456^0.2471^3^Saltscale Tide Lord^2748:1:1,5796:3:3,17057:1:1,17058:2:2^
 879^3^0^35^36^1434^0.2495^0.2475^3^Saltscale Hunter^2738:1:1,5785:1:1,5796:3:3,17057:1:1,17058:1:1,248708:1:1^
 920^1^0^31^31^1431^0.5741^0.7612^1^Nightbane Tainted One^^
 1085^1^0^34^35^1434^0.3156^0.1664^1^Elder Stranglethorn Tiger^1686:1:1,12202:1:1^
+1114^1^0^38^38^1434^0.4268^0.2818^1^Jungle Thunderer^2799:1:1^
 1151^1^0^35^36^1434^0.2765^0.2060^1^Saltwater Crocolisk^770:1:1^
-1152^4^0^35^36^1434^0.3942^0.2840^4^Snapjaw Crocolisk^770:2:2,3667:2:2,12037:1:1^
+1152^6^0^35^36^1434^0.3951^0.2527^6^Snapjaw Crocolisk^770:3:3,3667:4:4,12037:3:3^
 2635^1^0^38^38^1434^0.2234^0.1948^1^Elder Saltwater Crocolisk^770:1:1,3667:1:1^
 4461^1^0^35^36^1434^0.3430^0.2326^1^Murkgill Warrior^1708:1:1,17058:1:1^
 6206^2^0^0^0^0^0.0000^0.0000^0^^4306:2:5^
 6208^1^0^26^26^1415^0.4308^0.5360^1^Caverndeep Invader^2592:1:3^
 6329^1^0^0^0^0^0.0000^0.0000^0^^1780:1:1^
 @i^770^Pointy Crocolisk Tooth
+@i^1524^Skullsplitter Tusk
 @i^1686^Bristly Whisker
 @i^1706^Azuredeep Shards
 @i^1708^Sweet Nectar
@@ -29,6 +32,7 @@ GoldScout-export 9^dy9amywk9txh^6
 @i^2592^Wool Cloth
 @i^2738^Green Hills of Stranglethorn - Page 14
 @i^2748^Green Hills of Stranglethorn - Page 24
+@i^2799^Gorilla Fang
 @i^3667^Tender Crocolisk Meat
 @i^3685^Raptor Egg
 @i^3813^Double Mail Pants
@@ -49,6 +53,7 @@ GoldScout-export 9^dy9amywk9txh^6
 @i^213545^Scroll: PEATCHY ATTAX
 @i^248708^Waylaid Crate: Expert Fabrics
 @q^770^0:15:0
+@q^1524^1:12:0
 @q^1686^0:15:0
 @q^1706^0:15:0
 @q^1708^1:0:0
@@ -56,6 +61,7 @@ GoldScout-export 9^dy9amywk9txh^6
 @q^2592^1:7:1
 @q^2738^1:12:0
 @q^2748^1:12:0
+@q^2799^1:12:0
 @q^3667^1:7:1
 @q^3685^1:7:1
 @q^3813^0:4:0
@@ -220,13 +226,15 @@ GoldScout-export 9^dy9amywk9txh^6
 @a^699^45:1
 @a^701^45:1
 @a^729^66:1
+@a^780^128:1
 @a^871^84:3,85:1
 @a^875^84:3
 @a^879^84:1,85:1,104:1
 @a^920^311:1
 @a^1085^66:1
+@a^1114^108:1
 @a^1151^85:1
-@a^1152^87:1,107:1,108:1,127:1
+@a^1152^67:1,87:2,107:1,108:1,127:1
 @a^2635^64:1
 @a^4461^86:1
 @a^6208^208:1

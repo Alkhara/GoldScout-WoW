@@ -1,4 +1,4 @@
-GoldScout-export 9^kue3nb6avufb^52
+GoldScout-export 9^kue3nb6avufb^53
 92^4^0^39^40^1418^0.1499^0.3388^4^Rock Elemental^4553:4:4,4784:3:3,7912:1:2^
 597^1^0^37^37^1434^0.2460^0.1021^1^Bloodscalp Berserker^^
 660^3^0^37^37^1434^0.2337^0.0898^3^Bloodscalp Witch Doctor^3385:1:1,4306:1:3^
@@ -80,8 +80,12 @@ GoldScout-export 9^kue3nb6avufb^52
 3117^3^0^9^10^1411^0.5349^0.2498^3^Dustwind Savage^2589:2:4,4563:1:1,4775:1:1^
 3118^6^0^10^11^1411^0.5191^0.2242^6^Dustwind Storm Witch^2589:4:6,17056:1:1,277661:3:3^
 3227^1^0^11^11^1411^0.4226^0.3010^1^Corrupted Bloodtalon Scythemaw^4877:1:1^
+3242^1^0^13^14^1413^0.5876^0.2199^1^Zhevra Runner^5086:1:1^
 3244^2^0^11^12^1413^0.4818^0.2543^2^Greater Plainstrider^5087:1:1,5469:1:1,17056:1:1^
-3268^1^0^10^11^1413^0.5528^0.2624^1^Razormane Thornweaver^^
+3254^1^0^11^13^1413^0.5352^0.2859^1^Sunscale Lashtail^5062:1:1^
+3265^1^0^11^11^1413^0.5827^0.2420^1^Razormane Hunter^^
+3267^3^0^10^11^1413^0.5549^0.2633^3^Razormane Water Seeker^1497:1:1,1513:1:1,15479:1:1^
+3268^3^0^10^11^1413^0.5482^0.2621^3^Razormane Thornweaver^858:1:1,1419:1:1,2589:1:3,4561:1:1^
 3560^6^0^37^41^1434^0.3047^0.2001^6^Healing Ward^^
 3851^11^0^0^0^0^0.0000^0.0000^0^^1814:1:1,3770:2:2^
 3853^19^0^0^0^0^0.0000^0.0000^0^^1739:1:1,1764:1:1,1811:1:1,1816:1:1,3385:1:1,3770:3:3,248684:2:2^
@@ -96,6 +100,7 @@ GoldScout-export 9^kue3nb6avufb^52
 3886^1^0^0^0^0^0.0000^0.0000^0^^6633:1:1^
 3887^1^0^0^0^0^0.0000^0.0000^0^^6323:1:1^
 3914^3^0^0^0^0^0.0000^0.0000^0^^5254:2:2,9784:1:1,253910:1:1,273456:1:1^
+3939^3^0^7^8^1413^0.5715^0.2496^3^Razormane Wolf^^
 3974^1^0^0^0^0^0.0000^0.0000^0^^7710:1:1,251351:1:1,273109:1:1^
 3989^1^0^18^19^1442^0.7436^0.5899^1^Venture Co. Logger^^
 3999^13^0^21^22^1442^0.7289^0.6098^13^Windshear Digger^2592:5:7,4538:1:1,7126:5:5^
@@ -243,10 +248,12 @@ GoldScout-export 9^kue3nb6avufb^52
 @i^1205^Melon Juice
 @i^1370^Ragged Leather Bracers
 @i^1415^Carpenter's Mallet
+@i^1419^Worn Leather Boots
 @i^1433^Patchwork Armor
 @i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1478^Scroll of Protection II
+@i^1497^Calico Cloak
 @i^1513^Old Greatsword
 @i^1520^Troll Sweat
 @i^1524^Skullsplitter Tusk
@@ -357,6 +364,7 @@ GoldScout-export 9^kue3nb6avufb^52
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4561^Scalping Tomahawk of Intellect
 @i^4563^Billy Club
 @i^4580^Sabertooth Fang
 @i^4582^Soft Bushy Tail
@@ -373,6 +381,8 @@ GoldScout-export 9^kue3nb6avufb^52
 @i^4865^Ruined Pelt
 @i^4876^Bloody Leather Boot
 @i^4877^Stone Arrowhead
+@i^5062^Raptor Head
+@i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
 @i^5113^Mark of the Syndicate
 @i^5116^Long Tail Feather
@@ -458,6 +468,7 @@ GoldScout-export 9^kue3nb6avufb^52
 @i^14170^Buccaneer's Mantle
 @i^14247^Lunar Mantle of the Hierophant
 @i^15242^Honed Stiletto of the Eagle
+@i^15479^Charger's Armor of Frost Protection
 @i^15529^Sentry's Leggings of Spirit
 @i^17008^Small Scroll
 @i^17056^Light Feather
@@ -524,10 +535,12 @@ GoldScout-export 9^kue3nb6avufb^52
 @q^1205^1:0:0
 @q^1370^0:4:0
 @q^1415^0:2:0
+@q^1419^0:4:0
 @q^1433^0:4:0
 @q^1464^0:15:0
 @q^1477^1:0:0
 @q^1478^1:0:0
+@q^1497^0:4:0
 @q^1513^0:2:0
 @q^1520^0:15:0
 @q^1524^1:12:0
@@ -638,6 +651,7 @@ GoldScout-export 9^kue3nb6avufb^52
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4561^2:2:0
 @q^4563^1:2:0
 @q^4580^0:15:0
 @q^4582^1:12:0
@@ -654,6 +668,8 @@ GoldScout-export 9^kue3nb6avufb^52
 @q^4865^0:15:0
 @q^4876^0:15:0
 @q^4877^0:15:0
+@q^5062^1:12:0
+@q^5086^1:12:0
 @q^5087^1:12:0
 @q^5113^0:15:0
 @q^5116^1:7:1
@@ -739,6 +755,7 @@ GoldScout-export 9^kue3nb6avufb^52
 @q^14170^1:4:0
 @q^14247^2:4:0
 @q^15242^2:2:0
+@q^15479^2:4:0
 @q^15529^2:4:0
 @q^17008^1:15:0
 @q^17056^1:15:1
@@ -1662,9 +1679,14 @@ GoldScout-export 9^kue3nb6avufb^52
 @a^3117^90:2,110:1
 @a^3118^70:1,90:5
 @a^3227^128:1
+@a^3242^91:1
 @a^3244^109:2
-@a^3268^111:1
+@a^3254^110:1
+@a^3265^91:1
+@a^3267^111:3
+@a^3268^110:1,111:2
 @a^3560^24:4,168:1,169:1
+@a^3939^91:2,111:1
 @a^3989^234:1
 @a^3999^234:2,254:11
 @a^4003^234:1,254:1
@@ -1785,9 +1807,14 @@ GoldScout-export 9^kue3nb6avufb^52
 @t^3116^3:219
 @t^3117^2:247
 @t^3118^6:540
+@t^3242^1:159
 @t^3244^1:487
-@t^3268^1:452
+@t^3254^1:53
+@t^3265^1:25
+@t^3267^3:179
+@t^3268^2:455
 @t^3560^5:400
+@t^3939^3:281
 @t^3989^1:37
 @t^3999^12:576
 @t^4003^2:616
