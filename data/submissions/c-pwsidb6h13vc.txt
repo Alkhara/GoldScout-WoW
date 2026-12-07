@@ -1,4 +1,4 @@
-GoldScout-export 9^pwsidb6h13vc^28
+GoldScout-export 9^pwsidb6h13vc^29
 48^5^0^21^22^1431^0.7999^0.7142^5^Guerrero esquelético^2378:2:2,2765:1:1,3385:1:1,4306:1:1^
 92^3^0^39^40^1418^0.1489^0.3643^3^Elemental de piedra^4552:3:3,4784:1:1,7067:1:1,7912:1:2^
 202^10^0^23^24^1431^0.5771^0.5351^10^Horror esquelético^2378:3:3,2592:3:6,9799:1:1,248689:1:1^
@@ -13,6 +13,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 589^2^0^15^15^1436^0.4371^0.6791^2^Saqueadora Defias^414:1:1,858:1:1^
 590^3^0^13^14^1436^0.4372^0.6813^3^Despojador Defias^858:1:1,1506:1:1,2589:3:5^
 930^12^0^24^25^1431^0.3717^0.5226^12^Viuda negra reproductora^878:2:2,1081:4:4,1130:5:5,1288:1:1,2251:5:5,3174:10:10,3182:1:1,4428:4:4^
+1557^19^0^40^41^1434^0.3301^0.6608^19^Gorila del Valle Velo de Bruma viejo^2799:8:8,3919:4:4,4096:11:11,4097:4:4,5637:1:1^
 1797^1^0^12^12^1421^0.5032^0.6680^1^Grisoso gigante^3170:1:1^
 1909^1^0^19^19^1421^0.7419^0.1866^1^Acechalagos Anca Vil^730:1:1^
 2000^1^0^9^9^1438^0.3616^0.3319^1^Virasedal Tejemadera^1476:1:1^
@@ -49,6 +50,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 2408^1^0^30^31^1416^0.2462^0.4430^1^Quijaforte^4555:1:1^
 2417^1^0^39^39^1416^0.3719^0.5282^1^Grel'borg el Avaro^3684:1:1,4306:1:4^
 2529^1^0^0^0^0^0.0000^0.0000^0^^5635:1:1^
+2545^1^0^39^39^1434^0.2748^0.6985^1^El Guapo Duncan^1707:1:1,4027:1:1^
 2554^5^0^32^33^1417^0.6979^0.6381^5^Lanzahachas Secacorteza^4306:2:4,4503:1:1^
 2555^16^0^33^34^1417^0.6996^0.6686^16^Médica bruja Secacorteza^2592:2:4,4306:5:8,4503:3:3,4522:4:4,216483:1:1^
 2556^8^0^34^35^1417^0.6841^0.7653^8^Rebanacabezas Secacorteza^2592:1:3,3784:1:1,4306:3:6,4503:4:4,4634:1:1^
@@ -206,6 +208,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 @i^1506^Guantes de cuero combados
 @i^1529^Jade
 @i^1688^Cola blanda larga
+@i^1707^Brie de Ventormenta
 @i^1708^Néctar dulce
 @i^1710^Poción de curación superior
 @i^1766^Capa de retal
@@ -233,6 +236,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 @i^2677^Costillas de jabalí
 @i^2765^Cuchillo de caza
 @i^2780^Arco de caza ligero
+@i^2799^Colmillo de gorila
 @i^2843^Nudillos sucios
 @i^2881^Diseño: peto de cobre con runas
 @i^2882^Diseño: hombreras de bronce plateado
@@ -279,6 +283,10 @@ GoldScout-export 9^pwsidb6h13vc^28
 @i^3815^Jubón de malla doble
 @i^3817^Rodela reforzada
 @i^3827^Poción de maná
+@i^3919^Tripas de Velo de Bruma
+@i^4027^Hoja de Catelyn
+@i^4096^Pelo de gorila burdo
+@i^4097^Diente de gorila astillado
 @i^4293^Patrón: jubón de cuero de montañero
 @i^4306^Paño de seda
 @i^4338^Tela de paño mágico
@@ -471,6 +479,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 @q^1506^0:4:0
 @q^1529^2:7:1
 @q^1688^0:15:0
+@q^1707^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^1766^0:4:0
@@ -498,6 +507,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 @q^2677^1:7:1
 @q^2765^0:2:0
 @q^2780^0:2:0
+@q^2799^1:12:0
 @q^2843^1:12:0
 @q^2881^2:9:0
 @q^2882^2:9:0
@@ -544,6 +554,10 @@ GoldScout-export 9^pwsidb6h13vc^28
 @q^3815^0:4:0
 @q^3817^0:4:0
 @q^3827^1:0:0
+@q^3919^1:12:0
+@q^4027^1:12:0
+@q^4096^1:15:0
+@q^4097^0:15:0
 @q^4293^2:9:0
 @q^4306^1:7:1
 @q^4338^1:7:1
@@ -714,6 +728,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 @m^1424^Laderas de Trabalomas
 @m^1425^Tierras del Interior
 @m^1431^Bosque del Ocaso
+@m^1434^Vega de Tuercespina
 @m^1436^Páramos de Poniente
 @m^1438^Teldrassil
 @m^1439^Costa Oscura
@@ -2241,6 +2256,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 @a^589^268:2
 @a^590^268:3
 @a^930^166:1,186:2,206:5,216:1,226:1,227:2
+@a^1557^246:3,266:16
 @a^1797^270:1
 @a^1909^74:1
 @a^2000^127:1
@@ -2276,6 +2292,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 @a^2356^187:1
 @a^2408^164:1
 @a^2417^207:1
+@a^2545^265:1
 @a^2554^254:4,292:1
 @a^2555^253:1,254:5,274:4,292:1,293:4,294:1
 @a^2556^274:1,293:1,313:5,333:1
@@ -2343,6 +2360,7 @@ GoldScout-export 9^pwsidb6h13vc^28
 @t^589^2:7
 @t^590^3:125
 @t^930^11:527
+@t^1557^19:1380
 @t^2015^4:144
 @t^2017^4:96
 @t^2018^9:311
