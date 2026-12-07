@@ -1,4 +1,4 @@
-GoldScout-export 9^r8kfl58urkcn^72
+GoldScout-export 9^r8kfl58urkcn^73
 121^1^0^15^16^1436^0.3652^0.7540^1^Defias Pathstalker^2589:1:1,7997:1:1^
 232^1^0^23^23^1424^0.3411^0.3540^1^Farmer Ray^4306:1:1^
 449^2^0^16^17^1436^0.3655^0.7521^2^Defias Knuckleduster^414:1:1^
@@ -445,6 +445,11 @@ GoldScout-export 9^r8kfl58urkcn^72
 4830^1^0^0^0^0^0.0000^0.0000^0^^6904:1:1^
 4831^1^0^0^0^0^0.0000^0.0000^0^^888:1:1,251349:1:1^
 4832^1^0^0^0^0^0.0000^0.0000^0^^1155:1:1,5881:1:1^
+4844^2^0^35^36^1418^0.3510^0.1496^2^Shadowforge Surveyor^3806:1:1,4544:1:1,8052:1:1^
+4845^2^0^37^37^1418^0.3527^0.1509^2^Shadowforge Ruffian^1708:1:1,8009:1:1^
+4846^1^0^36^36^1418^0.3691^0.1356^1^Shadowforge Digger^^
+4851^5^0^36^37^1418^0.3307^0.1547^5^Stonevault Rockchewer^3792:1:1,4306:1:2,248691:1:1^
+4856^3^0^36^37^1418^0.3376^0.1674^3^Stonevault Cave Hunter^4306:1:2^
 4887^1^0^0^0^0^0.0000^0.0000^0^^6908:1:1^
 5048^4^0^0^0^0^0.0000^0.0000^0^^6443:1:1,6444:3:3^
 5053^7^0^0^0^0^0.0000^0.0000^0^^2924:2:2,3181:2:2,3401:2:3,6443:4:4,6471:1:1^
@@ -981,9 +986,11 @@ GoldScout-export 9^r8kfl58urkcn^72
 @i^3784^Metal Stave
 @i^3786^Shiny Dirk
 @i^3787^Stone Club
+@i^3792^Interlaced Belt
 @i^3794^Interlaced Bracers
 @i^3798^Interlaced Shoulderpads
 @i^3802^Hardened Leather Bracers
+@i^3806^Hardened Leather Shoulderpads
 @i^3812^Double Mail Gloves
 @i^3815^Double Mail Vest
 @i^3817^Reinforced Buckler
@@ -1015,6 +1022,7 @@ GoldScout-export 9^r8kfl58urkcn^72
 @i^4538^Snapvine Watermelon
 @i^4540^Tough Hunk of Bread
 @i^4542^Moist Cornbread
+@i^4544^Mulgore Spice Bread
 @i^4553^Jagged Piece of Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
@@ -1238,6 +1246,8 @@ GoldScout-export 9^r8kfl58urkcn^72
 @i^7846^Crag Coyote Fang
 @i^7847^Buzzard Gizzard
 @i^7997^Red Defias Mask
+@i^8009^Dentrium Power Stone
+@i^8052^An'Alleum Power Stone
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
 @i^8180^Hunting Bow
@@ -1406,6 +1416,7 @@ GoldScout-export 9^r8kfl58urkcn^72
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248690^Waylaid Crate: Earthly Expert Herbs
+@i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248702^Waylaid Crate: Apprentice Fabrics
@@ -1843,9 +1854,11 @@ GoldScout-export 9^r8kfl58urkcn^72
 @q^3784^0:2:0
 @q^3786^0:2:0
 @q^3787^0:2:0
+@q^3792^0:4:0
 @q^3794^0:4:0
 @q^3798^0:4:0
 @q^3802^0:4:0
+@q^3806^0:4:0
 @q^3812^0:4:0
 @q^3815^0:4:0
 @q^3817^0:4:0
@@ -1877,6 +1890,7 @@ GoldScout-export 9^r8kfl58urkcn^72
 @q^4538^1:0:0
 @q^4540^1:0:0
 @q^4542^1:0:0
+@q^4544^1:0:0
 @q^4553^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
@@ -2100,6 +2114,8 @@ GoldScout-export 9^r8kfl58urkcn^72
 @q^7846^1:12:0
 @q^7847^1:12:0
 @q^7997^0:4:0
+@q^8009^1:12:0
+@q^8052^1:12:0
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8180^2:2:0
@@ -2268,6 +2284,7 @@ GoldScout-export 9^r8kfl58urkcn^72
 @q^248687^1:0:1
 @q^248689^1:0:1
 @q^248690^1:0:1
+@q^248691^1:0:1
 @q^248692^1:0:1
 @q^248694^1:0:1
 @q^248702^2:0:1
@@ -4144,6 +4161,11 @@ GoldScout-export 9^r8kfl58urkcn^72
 @a^4788^128:1
 @a^4789^128:1
 @a^4802^128:1,148:1
+@a^4844^46:1,67:1
+@a^4845^67:2
+@a^4846^47:1
+@a^4851^46:2,66:3
+@a^4856^46:1,66:2
 @a^5419^91:1
 @a^5425^91:2
 @a^5428^91:1
@@ -4357,6 +4379,11 @@ GoldScout-export 9^r8kfl58urkcn^72
 @t^4249^1:870
 @t^4260^1:36
 @t^4723^2:94
+@t^4844^2:637
+@t^4845^2:75
+@t^4846^1:165
+@t^4851^4:343
+@t^4856^3:244
 @t^5425^2:3
 @t^5428^1:1
 @t^7332^1:179
