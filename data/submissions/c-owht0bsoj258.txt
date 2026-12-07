@@ -1,4 +1,4 @@
-GoldScout-export 9^owht0bsoj258^115
+GoldScout-export 9^owht0bsoj258^116
 669^3^0^41^42^1434^0.4605^0.4260^3^Skullsplitter Hunter^4306:1:2^
 670^1^0^41^41^1434^0.4495^0.4173^1^Skullsplitter Witch Doctor^4026:1:1,4338:1:1^
 672^3^0^44^44^1434^0.4657^0.4404^3^Skullsplitter Spiritchaser^1520:1:1,2740:1:1,4306:1:2^
@@ -94,6 +94,7 @@ GoldScout-export 9^owht0bsoj258^115
 4196^23^0^0^0^1446^0.3798^0.4377^19^Silithid Swarm^^
 4263^6^0^14^14^1442^0.5326^0.7377^6^Deepmoss Hatchling^^
 4264^1^0^22^22^1442^0.5395^0.7422^1^Deepmoss Matriarch^3174:1:1^
+4342^1^0^36^36^1445^0.3779^0.3010^1^Drywallow Vicejaw^770:1:2^
 4357^3^0^40^41^1445^0.3170^0.6562^3^Bloodfen Lashtail^4461:2:2,4586:2:2,213543:1:1^
 4358^1^0^35^35^1445^0.5762^0.2008^1^Mirefin Puddlejumper^^
 4359^1^0^35^36^1445^0.5756^0.2017^1^Mirefin Murloc^17058:1:1^
@@ -958,9 +959,11 @@ GoldScout-export 9^owht0bsoj258^115
 @i^6291^Raw Brilliant Smallfish
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
+@i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
 @i^6309^17 Pound Catfish
 @i^6358^Oily Blackmouth
+@i^6361^Raw Rainbow Fin Albacore
 @i^6363^26 Pound Catfish
 @i^6429^Mistscape Wizard Hat
 @i^6431^Imperial Leather Boots
@@ -1741,9 +1744,11 @@ GoldScout-export 9^owht0bsoj258^115
 @q^6291^1:7:1
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^6303^1:7:1
 @q^6308^1:7:1
 @q^6309^1:15:0
 @q^6358^1:7:1
+@q^6361^1:7:1
 @q^6363^1:15:0
 @q^6429^2:4:0
 @q^6431^2:4:0
@@ -3736,6 +3741,7 @@ GoldScout-export 9^owht0bsoj258^115
 @a^4196^146:10,147:4,167:2,271:3
 @a^4263^290:4,310:2
 @a^4264^290:1
+@a^4342^127:1
 @a^4357^266:3
 @a^4358^91:1
 @a^4359^91:1
@@ -4307,7 +4313,7 @@ GoldScout-export 9^owht0bsoj258^115
 @t^268622^2:6
 @t^268623^1:193
 @t^276138^3:113
-@f^1413^0^4^125^6358:4:4^152:4
-@f^1445^0^25^126^6308:12:12,6363:1:1,8365:12:12^127:25
+@f^1413^0^19^125^6303:6:6,6358:7:7,6361:6:6^152:19
+@f^1445^0^74^126^1710:1:1,6308:23:23,6363:1:1,8365:49:49^107:49,127:25
 @f^1454^0^84^83^858:1:1,6289:49:49,6291:18:18,6308:14:14,6309:1:1,6645:1:1^133:84
 @l^0^enUS
