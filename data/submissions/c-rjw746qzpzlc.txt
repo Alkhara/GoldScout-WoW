@@ -1,4 +1,4 @@
-GoldScout-export 9^rjw746qzpzlc^4
+GoldScout-export 9^rjw746qzpzlc^5
 5308^1^0^44^45^1444^0.4640^0.4771^1^Hurleur des vallées insoumis^6826:1:1^
 5359^3^0^48^49^1444^0.4448^0.4926^3^Marcheur des rivages^4338:3:6,7973:1:1,18956:3:3^
 5360^7^0^47^49^1444^0.4474^0.4973^7^Marcheur des profondeurs zappé^1645:1:1,4338:2:3,18956:7:7^
@@ -18,6 +18,9 @@ GoldScout-export 9^rjw746qzpzlc^4
 7157^6^0^54^55^1448^0.6367^0.0875^6^Vengeur Mort-bois^8766:1:1,8953:1:1,20741:1:1,21377:2:2^
 7158^5^1^53^54^1448^0.6248^0.1019^5^Chaman Mort-bois^21377:3:3^
 7440^1^0^56^56^1452^0.3030^0.3699^1^Protecteur Tombe-hiver^20742:1:1^
+7444^1^0^53^54^1452^0.5319^0.3684^1^Ours Crocs acérés^8146:1:1,11408:1:1,11411:1:1^
+7450^5^0^53^55^1452^0.5354^0.3736^5^Chouettard éreinté^8766:1:1,12207:2:2,15420:2:2^
+7457^13^0^53^55^1452^0.4907^0.4095^13^Chardon de glace insoumis^8952:1:1,12366:5:5^
 8957^11^0^51^52^1448^0.5813^0.1930^11^Grizzly de la griffe colérique^8146:1:1,11408:2:2,11409:3:3,11410:2:2,11411:3:3,14313:1:1,277958:4:4^
 8959^1^0^48^48^1448^0.4804^0.8210^1^Loup Gangrepatte^12208:1:1^
 8961^1^0^51^52^1448^0.5635^0.1990^1^Ravageur Gangrepatte^4584:1:1^
@@ -46,6 +49,7 @@ GoldScout-export 9^rjw746qzpzlc^4
 @i^8836^Larmes d'Arthas
 @i^8846^Gromsang
 @i^8948^Cèpe des rois séché
+@i^8952^Poulet rôti
 @i^8953^Bananes frites
 @i^10286^Coeur de fauve
 @i^11408^Mâchoire d'ours
@@ -55,11 +59,14 @@ GoldScout-export 9^rjw746qzpzlc^4
 @i^11503^Ambre de sang
 @i^11668^Flûte de Xavaric
 @i^11674^Lien maudit Jadefeu
+@i^12207^Oeuf géant
 @i^12208^Viande de loup tendre
+@i^12366^Fourrure épaisse de yéti
 @i^12662^Rune démoniaque
 @i^14047^Etoffe runique
 @i^14256^Gangrétoffe
 @i^14313^Cape céleste de la chouette
+@i^15420^Plumacier
 @i^18956^Résidus de miniaturisation
 @i^18958^Noyau d'élémentaire d'eau
 @i^20741^Totem rituel mort-bois
@@ -88,6 +95,7 @@ GoldScout-export 9^rjw746qzpzlc^4
 @q^8836^1:7:1
 @q^8846^1:7:1
 @q^8948^1:0:0
+@q^8952^1:0:0
 @q^8953^1:0:0
 @q^10286^1:7:1
 @q^11408^0:15:0
@@ -97,11 +105,14 @@ GoldScout-export 9^rjw746qzpzlc^4
 @q^11503^1:12:0
 @q^11668^1:12:0
 @q^11674^1:12:0
+@q^12207^1:7:1
 @q^12208^1:7:1
+@q^12366^1:12:0
 @q^12662^2:7:1
 @q^14047^1:7:1
 @q^14256^1:7:1
 @q^14313^2:4:0
+@q^15420^1:7:1
 @q^18956^1:12:0
 @q^18958^1:12:0
 @q^20741^1:15:0
@@ -125,8 +136,14 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^2684^
 @c^2685^
 @c^2687^
+@c^2840^
+@c^2841^
+@c^2842^
 @c^2888^
 @c^3220^
+@c^3575^
+@c^3576^
+@c^3577^
 @c^3662^
 @c^3663^
 @c^3664^
@@ -136,6 +153,8 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^3727^
 @c^3728^
 @c^3729^
+@c^3859^
+@c^3860^
 @c^4457^
 @c^4592^
 @c^4593^
@@ -152,6 +171,7 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^5525^
 @c^5526^
 @c^5527^
+@c^6037^
 @c^6038^
 @c^6290^
 @c^6316^
@@ -163,6 +183,7 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^8364^
 @c^8957^
 @c^10841^
+@c^11371^
 @c^12209^
 @c^12210^
 @c^12212^
@@ -173,6 +194,7 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^12217^
 @c^12218^
 @c^12224^
+@c^12359^
 @c^13851^
 @c^13927^
 @c^13928^
@@ -187,6 +209,7 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^17197^
 @c^17198^
 @c^17222^
+@c^17771^
 @c^18045^
 @c^18254^
 @c^20074^
@@ -196,11 +219,13 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^21217^
 @c^232436^
 @c^232438^
+@c^234003^
 @c^238637^
 @c^238638^
 @c^238639^
 @c^238641^
 @c^238642^
+@c^249726^
 @c^249865^
 @c^249866^
 @c^249867^
@@ -230,6 +255,7 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^250079^
 @c^250080^
 @c^250081^
+@c^251291^
 @c^251525^
 @c^252683^
 @c^263507^
@@ -238,7 +264,10 @@ GoldScout-export 9^rjw746qzpzlc^4
 @c^267341^
 @c^274971^
 @c^274976^
+@c^279948^
+@c^279952^
 @c^279957^
+@c^279960^
 @c^279961^
 @c^279974^
 @c^279981^
@@ -263,6 +292,9 @@ GoldScout-export 9^rjw746qzpzlc^4
 @a^7157^32:6
 @a^7158^32:1,52:4
 @a^7440^146:1
+@a^7444^150:1
+@a^7450^150:5
+@a^7457^129:1,150:4,169:8
 @a^8957^52:1,71:4,72:2,91:4
 @a^8959^329:1
 @a^8961^71:1
@@ -284,6 +316,9 @@ GoldScout-export 9^rjw746qzpzlc^4
 @t^7156^5:191
 @t^7157^6:620
 @t^7158^5:691
+@t^7444^1:60
+@t^7450^4:191
+@t^7457^12:790
 @t^8957^10:636
 @t^8959^1:601
 @t^8961^1:112
