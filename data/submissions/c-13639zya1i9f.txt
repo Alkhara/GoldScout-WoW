@@ -1,6 +1,7 @@
-GoldScout-export 9^13639zya1i9f^10
+GoldScout-export 9^13639zya1i9f^12
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13938:1:1,16686:1:1^
 1884^5^0^54^56^1422^0.4800^0.3269^5^Scarlet Lumberjack^3998:1:1,14047:2:4^
+3461^1^0^15^16^1413^0.5600^0.4242^1^Oasis Snapjaw^5523:1:1^
 3560^3^0^56^57^2482^0.3787^0.7070^3^Healing Ward^^
 4474^1^0^53^53^1422^0.4629^0.4999^1^Rotting Cadaver^14047:1:1^
 4475^1^0^52^53^1422^0.4629^0.4999^1^Blighted Zombie^6530:1:1,14047:1:2^
@@ -111,6 +112,7 @@ GoldScout-export 9^13639zya1i9f^10
 252116^8^0^56^57^2482^0.3547^0.7155^8^Deadwood Totemic^8766:1:1,8952:1:1,14047:4:5,263439:4:4^
 260422^2^0^56^57^2482^0.4971^0.7110^2^Ashen Acolyte^^
 @i^1074^Hard Spider Leg Tip
+@i^3820^Stranglekelp
 @i^3945^Twill Boots
 @i^3998^Laminated Scale Shoulderpads
 @i^3999^Laminated Scale Armor
@@ -121,6 +123,12 @@ GoldScout-export 9^13639zya1i9f^10
 @i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
 @i^4784^Lifeless Stone
+@i^5523^Small Barnacled Clam
+@i^6289^Raw Longjaw Mud Snapper
+@i^6291^Raw Brilliant Smallfish
+@i^6303^Raw Slitherskin Mackerel
+@i^6308^Raw Bristle Whisker Catfish
+@i^6522^Deviate Fish
 @i^6530^Nightcrawlers
 @i^6660^Julie's Dagger
 @i^7972^Ichor of Undeath
@@ -205,6 +213,7 @@ GoldScout-export 9^13639zya1i9f^10
 @i^19933^Glowing Scorpid Blood
 @i^19936^Dried Scorpid Carapace
 @i^20520^Dark Rune
+@i^20708^Tightly Sealed Trunk
 @i^22231^Kayser's Boots of Precision
 @i^22309^Pattern: Big Bag of Enchantment
 @i^22313^Ironweave Bracers
@@ -219,6 +228,7 @@ GoldScout-export 9^13639zya1i9f^10
 @i^274964^Mote of Unstable Magic
 @i^282712^Libram of Binding
 @q^1074^0:15:0
+@q^3820^1:7:1
 @q^3945^0:4:0
 @q^3998^0:4:0
 @q^3999^0:4:0
@@ -229,6 +239,12 @@ GoldScout-export 9^13639zya1i9f^10
 @q^4583^0:15:0
 @q^4585^0:15:0
 @q^4784^0:15:0
+@q^5523^1:7:0
+@q^6289^1:7:1
+@q^6291^1:7:1
+@q^6303^1:7:1
+@q^6308^1:7:1
+@q^6522^1:0:1
 @q^6530^1:0:0
 @q^6660^3:2:0
 @q^7972^1:7:1
@@ -313,6 +329,7 @@ GoldScout-export 9^13639zya1i9f^10
 @q^19933^1:15:0
 @q^19936^0:15:0
 @q^20520^2:7:1
+@q^20708^1:15:0
 @q^22231^3:4:0
 @q^22309^2:9:0
 @q^22313^3:4:0
@@ -326,8 +343,11 @@ GoldScout-export 9^13639zya1i9f^10
 @q^273125^2:15:1
 @q^274964^1:15:0
 @q^282712^2:9:0
+@m^1411^Durotar
+@m^1413^The Barrens
 @m^1422^Western Plaguelands
 @m^1428^Burning Steppes
+@m^1454^Orgrimmar
 @m^2482^Mount Hyjal
 @c^118^
 @c^724^
@@ -683,6 +703,9 @@ GoldScout-export 9^13639zya1i9f^10
 @c^279961^
 @c^279962^
 @c^279964^
+@c^279965^
+@c^279966^
+@c^279967^
 @c^279968^
 @c^279970^
 @c^279974^
@@ -691,6 +714,7 @@ GoldScout-export 9^13639zya1i9f^10
 @c^279990^
 @c^286152^
 @a^1884^129:5
+@a^3461^171:1
 @a^3560^267:2,287:1
 @a^4474^189:1
 @a^4475^189:1
@@ -726,4 +750,7 @@ GoldScout-export 9^13639zya1i9f^10
 @t^252063^5:163
 @t^252096^6:244
 @t^252116^5:739
+@f^1411^0^54^30^6303:54:54^291:20,330:34
+@f^1413^0^37^81^3820:1:1,6289:11:11,6291:4:4,6308:4:4,6522:16:16,20708:1:1^171:37
+@f^1454^0^27^3^6289:19:19,6291:2:2,6308:6:6^113:25,134:2
 @l^0^enUS

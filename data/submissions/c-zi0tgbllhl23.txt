@@ -1,4 +1,4 @@
-GoldScout-export 9^zi0tgbllhl23^35
+GoldScout-export 9^zi0tgbllhl23^36
 92^17^0^39^40^1418^0.3938^0.7618^17^Elémentaire de roche^1207:1:1,4552:1:1,4553:8:8,4627:3:3,4784:11:11,7067:2:2,7848:5:5,7912:2:4,8150:4:4^
 212^3^0^29^30^1431^0.3664^0.7762^3^Guerrier Brisepoing^2592:1:2,15284:1:1,248689:1:1^
 300^1^0^30^30^1431^0.3694^0.8320^1^Zzarc' Vul^1968:1:1^
@@ -74,7 +74,7 @@ GoldScout-export 9^zi0tgbllhl23^35
 2253^8^0^35^36^1416^0.4941^0.5538^8^Brute Cassecrête^1710:1:1,2843:2:2,3658:2:2,3771:1:1,4306:2:3^
 2254^8^0^36^37^1416^0.4602^0.4671^8^Mutileur Cassecrête^2843:1:1,3658:2:2,4306:3:9,10603:1:1,248694:1:1^
 2255^1^0^37^38^1416^0.4557^0.4663^1^Mage Cassecrête^3783:1:1^
-2385^2^0^27^27^1424^0.6325^0.6784^2^Lion des montagnes farouche^5137:1:1^
+2385^2^0^27^28^1424^0.6325^0.6784^2^Lion des montagnes farouche^5137:1:1^
 2406^14^0^32^33^1416^0.3246^0.8324^14^Lion des montagnes^1686:2:2,1687:3:3,3731:6:6^
 2407^7^0^33^34^1416^0.3575^0.8354^7^Lion des montagnes massif^1686:3:3,3731:5:5,5637:1:1^
 2440^2^0^32^32^1416^0.5776^0.6699^2^Détrousseur ivre^3703:2:2^
@@ -262,6 +262,8 @@ GoldScout-export 9^zi0tgbllhl23^35
 8095^1^0^0^0^0^0.0000^0.0000^0^^8623:1:1^
 8136^1^0^47^47^1444^0.2785^0.6996^1^Seigneur Shalzaru^9248:1:1^
 8996^2^0^42^43^1446^0.6034^0.3588^2^Sbire marcheur du Vide^^
+9776^2^0^51^52^1428^0.7874^0.8160^2^Flammide cracheur^^
+9777^3^0^51^53^1428^0.7867^0.8059^3^Fée Flammide^8952:1:1^
 11562^5^0^33^34^1443^0.3368^0.3341^5^Rampant Claquesec^8748:1:1,15878:1:1,17057:2:2^
 11563^3^0^35^35^1443^0.3201^0.3498^3^Pinceur Claquesec^17057:1:1^
 11576^3^0^33^34^1443^0.6413^0.6487^3^Tourbillon éventreur^^
@@ -650,6 +652,7 @@ GoldScout-export 9^zi0tgbllhl23^35
 @i^8748^Camail doublentin
 @i^8749^Chapeau en crochet
 @i^8751^Camail en anneaux doubliers
+@i^8952^Poulet rôti
 @i^8973^Peau de yéti épaisse
 @i^9234^Tiare des abysses
 @i^9238^Carapace de scarabée intacte
@@ -1100,6 +1103,7 @@ GoldScout-export 9^zi0tgbllhl23^35
 @q^8748^0:4:0
 @q^8749^0:4:0
 @q^8751^0:4:0
+@q^8952^1:0:0
 @q^8973^1:12:0
 @q^9234^1:12:0
 @q^9238^1:12:0
@@ -1268,6 +1272,7 @@ GoldScout-export 9^zi0tgbllhl23^35
 @m^1418^Terres ingrates
 @m^1424^Contreforts de Hautebrande
 @m^1425^Les Hinterlands
+@m^1428^Steppes ardentes
 @m^1431^Bois de la Pénombre
 @m^1432^Loch Modan
 @m^1434^Vallée de Strangleronce
@@ -2094,6 +2099,8 @@ GoldScout-export 9^zi0tgbllhl23^35
 @a^7883^194:1
 @a^8136^265:1
 @a^8996^151:1,152:1
+@a^9776^335:2
+@a^9777^315:1,335:2
 @a^11562^126:4,127:1
 @a^11563^126:2,146:1
 @a^11576^251:1,253:1,273:1
@@ -2246,6 +2253,8 @@ GoldScout-export 9^zi0tgbllhl23^35
 @t^7857^7:297
 @t^7858^13:561
 @t^8996^2:140
+@t^9776^2:2
+@t^9777^2:5
 @t^12046^1:45
 @t^213795^1:47
 @t^254560^9:640

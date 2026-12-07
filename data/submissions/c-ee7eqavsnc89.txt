@@ -1,4 +1,12 @@
-GoldScout-export 9^ee7eqavsnc89^6
+GoldScout-export 9^ee7eqavsnc89^7
+1015^2^0^23^24^1437^0.5281^0.2398^2^Highland Raptor^1697:1:1,3685:1:1,5635:1:1^
+1017^2^0^25^25^1437^0.5975^0.2807^2^Highland Scytheclaw^3685:1:1,5635:1:1^
+1018^22^0^27^28^1437^0.6922^0.3050^22^Highland Razormaw^1696:1:1,1697:5:5,3685:17:17,9797:1:1,9837:1:1,262888:1:1^
+1019^19^0^29^29^1437^0.6916^0.3030^19^Elder Razormaw^1696:2:2,1697:5:5,3685:11:11,5635:2:2,5637:1:1^
+1044^1^0^26^26^1437^0.6301^0.3201^1^Flamesnorting Whelp^^
+1051^1^0^27^27^1437^0.6285^0.3226^1^Dark Iron Dwarf^4049:1:1^
+2559^3^0^30^31^1417^0.4546^0.6504^3^Highland Strider^1696:1:1,3685:1:1,12184:1:1^
+2563^2^0^32^33^1417^0.4643^0.6179^2^Plains Creeper^1074:1:1,1081:1:1,3182:1:1^
 3696^1^0^30^30^1440^0.5472^0.7949^1^Ran Bloodtooth^4306:1:1,5388:1:1^
 3736^1^0^23^23^1440^0.7562^0.7415^1^Darkslayer Mordenthal^9774:1:1^
 3743^5^0^23^24^1440^0.5590^0.6337^5^Foulweald Warrior^1205:1:1,2592:2:3,2782:1:1^
@@ -45,11 +53,15 @@ GoldScout-export 9^ee7eqavsnc89^6
 11683^2^0^28^29^1440^0.7184^0.8068^2^Horde Shaman^4306:1:1^
 11684^1^0^28^28^1440^0.7113^0.8144^1^Warsong Shredder^4306:1:1^
 12918^1^0^26^26^1440^0.5638^0.6357^1^Chief Murgut^1810:1:1,4306:1:2^
+271334^1^0^26^26^1437^0.5977^0.2803^1^Maddened Rotclaw^3702:1:1^
 @i^878^Fist-sized Spinneret
 @i^929^Healing Potion
 @i^1015^Lean Wolf Flank
+@i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
 @i^1205^Melon Juice
+@i^1696^Curved Raptor Talon
+@i^1697^Keen Raptor Tooth
 @i^1747^Linked Chain Boots
 @i^1785^Cross-stitched Shoulderpads
 @i^1803^Tough Leather Belt
@@ -73,8 +85,10 @@ GoldScout-export 9^ee7eqavsnc89^6
 @i^3356^Kingsblood
 @i^3385^Lesser Mana Potion
 @i^3402^Soft Patch of Fur
+@i^3685^Raptor Egg
 @i^3702^Bear Gall Bladder
 @i^3730^Big Bear Meat
+@i^4049^Emblazoned Bracers
 @i^4306^Silk Cloth
 @i^4416^Schematic: Goblin Land Mine
 @i^4428^Spider Palp
@@ -98,16 +112,23 @@ GoldScout-export 9^ee7eqavsnc89^6
 @i^7363^Pattern: Pilferer's Gloves
 @i^8186^Dire Wand
 @i^9774^Greenweave Vest of the Channeler
+@i^9797^Ivycloth Pants of the Sorcerer
+@i^9837^Banded Bracers of the Whale
 @i^11406^Rotting Bear Carcass
+@i^12184^Raptor Flesh
 @i^14402^Resilient Bands
 @i^15133^Cutthroat's Buckler of the Prophet
 @i^15230^Ridge Cleaver of Healing
 @i^211784^Scroll: WUBBA WUBBA
+@i^262888^Sealed Journeyman's Writ
 @q^878^0:7:0
 @q^929^1:0:0
 @q^1015^1:7:1
+@q^1074^0:15:0
 @q^1081^1:7:1
 @q^1205^1:0:0
+@q^1696^0:15:0
+@q^1697^0:15:0
 @q^1747^0:4:0
 @q^1785^0:4:0
 @q^1803^0:4:0
@@ -131,8 +152,10 @@ GoldScout-export 9^ee7eqavsnc89^6
 @q^3356^1:7:1
 @q^3385^1:0:0
 @q^3402^0:15:0
+@q^3685^1:7:1
 @q^3702^0:15:0
 @q^3730^1:7:1
+@q^4049^2:4:0
 @q^4306^1:7:1
 @q^4416^2:9:0
 @q^4428^0:15:0
@@ -156,12 +179,18 @@ GoldScout-export 9^ee7eqavsnc89^6
 @q^7363^2:9:0
 @q^8186^2:2:0
 @q^9774^2:4:0
+@q^9797^2:4:0
+@q^9837^2:4:0
 @q^11406^0:15:0
+@q^12184^1:7:1
 @q^14402^2:4:0
 @q^15133^2:4:0
 @q^15230^2:2:0
 @q^211784^1:0:0
+@q^262888^3:0:0
+@m^1417^Arathi Highlands
 @m^1434^Stranglethorn Vale
+@m^1437^Wetlands
 @m^1440^Ashenvale
 @c^118^
 @c^724^
@@ -923,6 +952,14 @@ GoldScout-export 9^ee7eqavsnc89^6
 @c^279981^
 @c^279982^
 @c^286152^
+@a^1015^90:2
+@a^1017^111:2
+@a^1018^113:3,114:5,133:10,134:4
+@a^1019^113:7,114:2,133:6,134:4
+@a^1044^132:1
+@a^1051^132:1
+@a^2559^209:1,249:1,308:1
+@a^2563^229:1,269:1
 @a^3696^310:1
 @a^3736^295:1
 @a^3743^250:2,251:3
@@ -969,6 +1006,15 @@ GoldScout-export 9^ee7eqavsnc89^6
 @a^11683^334:2
 @a^11684^334:1
 @a^12918^251:1
+@a^271334^111:1
+@t^1015^2:269
+@t^1017^2:135
+@t^1018^22:2513
+@t^1019^19:1115
+@t^1044^1:42
+@t^1051^1:281
+@t^2559^2:174
+@t^2563^2:55
 @t^3696^1:52
 @t^3743^5:146
 @t^3746^2:74
@@ -1009,6 +1055,7 @@ GoldScout-export 9^ee7eqavsnc89^6
 @t^11683^2:139
 @t^11684^1:64
 @t^12918^1:36
+@t^271334^1:123
 @f^1434^0^30^150^4603:3:3,6358:3:3,6359:4:4,6362:20:20^305:30
 @f^1440^0^27^150^6289:12:12,6308:14:14,6310:1:1^270:27
 @l^0^enUS
