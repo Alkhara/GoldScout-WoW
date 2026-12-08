@@ -1,4 +1,4 @@
-GoldScout-export 9^8pcsmhfvqjlh^6
+GoldScout-export 9^8pcsmhfvqjlh^7
 2572^12^0^35^36^1417^0.7977^0.3709^12^Drywhisker Kobold^2290:1:1,2592:1:1,4306:4:6,4435:4:4,4479:1:1,4539:1:1^
 2573^12^0^37^38^1417^0.8457^0.3145^12^Drywhisker Surveyor^2289:1:1,4306:5:9,4338:1:1,4435:4:4^
 2574^17^0^36^37^1417^0.8483^0.3210^17^Drywhisker Digger^1710:1:1,3781:1:1,4306:6:15,4338:1:1,4435:4:4,7445:1:1^
@@ -23,6 +23,16 @@ GoldScout-export 9^8pcsmhfvqjlh^6
 11876^1^0^37^37^1443^0.5517^0.2657^1^Demon Spirit^13542:1:1^
 12347^3^0^30^32^1443^0.3290^0.2815^3^Enraged Reef Crawler^2674:1:1,3010:1:1,5569:1:1,17057:1:1^
 12369^1^0^38^38^1443^0.2803^0.0590^1^Lord Kragaru^15803:1:1^
+256383^8^0^35^36^2548^0.4593^0.8019^8^Meadowsbrook Farmhand^4306:3:6^
+256433^1^0^32^32^2548^0.4158^0.6170^1^Woodworker^4306:1:2^
+256434^19^0^37^38^2548^0.3969^0.6180^19^Turner's Mill Lumberjack^4306:6:13,263972:12:12^
+257926^18^0^38^39^2548^0.4731^0.6646^18^Farholde Scout^4306:8:16,213545:1:1,262889:1:1^
+263307^1^0^37^38^2548^0.6080^0.5928^1^Glade Viper^6826:1:1^
+263343^11^0^37^38^2548^0.6194^0.5499^11^Low Plains Buzzard^1464:6:6,3404:5:5,11418:1:1,12037:7:7,271793:6:6^
+263380^1^0^42^42^2548^0.4761^0.5644^1^Ghostmaw^271828:1:1^
+270664^2^0^37^38^2548^0.3904^0.5895^2^Venomweb Spitter^4585:2:2^
+270667^4^0^38^39^2548^0.4603^0.6597^4^Farholde Priest^4306:1:1^
+@i^1464^Buzzard Talon
 @i^1645^Moonberry Juice
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
@@ -32,6 +42,7 @@ GoldScout-export 9^8pcsmhfvqjlh^6
 @i^2674^Crawler Meat
 @i^3010^Fine Sand
 @i^3385^Lesser Mana Potion
+@i^3404^Buzzard Wing
 @i^3781^Broad Claymore
 @i^3814^Double Mail Shoulderpads
 @i^3827^Mana Potion
@@ -43,14 +54,18 @@ GoldScout-export 9^8pcsmhfvqjlh^6
 @i^4539^Goldenbark Apple
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
+@i^4585^Dripping Spider Mandible
 @i^4599^Cured Ham Steak
 @i^5569^Seaweed
 @i^6149^Greater Mana Potion
 @i^6362^Raw Rockscale Cod
+@i^6826^Brilliant Scale
 @i^7072^Naga Scale
 @i^7445^Sentinel Shoulders of the Channeler
 @i^8705^OOX-22 FE Distress Beacon
 @i^11409^Bear Flank
+@i^11418^Hollow Wing Bone
+@i^12037^Mystery Meat
 @i^12203^Red Wolf Meat
 @i^12208^Tender Wolf Meat
 @i^13542^Demon Box
@@ -62,7 +77,13 @@ GoldScout-export 9^8pcsmhfvqjlh^6
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
 @i^211247^Pattern: Phoenix Bindings
+@i^213545^Scroll: PEATCHY ATTAX
 @i^249882^Recipe: Triage Tea
+@i^262889^Sealed Expert's Writ
+@i^263972^Woodworker's Axe
+@i^271793^Plains Buzzard Feather
+@i^271828^Ghostmaw's Fang
+@q^1464^0:15:0
 @q^1645^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
@@ -72,6 +93,7 @@ GoldScout-export 9^8pcsmhfvqjlh^6
 @q^2674^1:7:1
 @q^3010^0:15:0
 @q^3385^1:0:0
+@q^3404^1:7:1
 @q^3781^0:2:0
 @q^3814^0:4:0
 @q^3827^1:0:0
@@ -83,14 +105,18 @@ GoldScout-export 9^8pcsmhfvqjlh^6
 @q^4539^1:0:0
 @q^4583^0:15:0
 @q^4584^0:15:0
+@q^4585^0:15:0
 @q^4599^1:0:0
 @q^5569^0:15:0
 @q^6149^1:0:0
 @q^6362^1:7:1
+@q^6826^0:15:0
 @q^7072^1:7:1
 @q^7445^2:4:0
 @q^8705^2:12:0
 @q^11409^0:15:0
+@q^11418^0:15:0
+@q^12037^1:7:1
 @q^12203^1:7:1
 @q^12208^1:7:1
 @q^13542^1:12:0
@@ -102,10 +128,16 @@ GoldScout-export 9^8pcsmhfvqjlh^6
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^211247^2:9:0
+@q^213545^1:0:0
 @q^249882^1:9:0
+@q^262889^3:0:0
+@q^263972^1:12:0
+@q^271793^1:12:0
+@q^271828^1:12:0
 @m^1417^Arathi Highlands
 @m^1443^Desolace
 @m^1444^Feralas
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -1268,6 +1300,15 @@ GoldScout-export 9^8pcsmhfvqjlh^6
 @a^11876^111:1
 @a^12347^86:1,106:1,126:1
 @a^12369^25:1
+@a^256383^308:1,309:4,329:3
+@a^256433^248:1
+@a^256434^227:2,228:2,247:8,248:7
+@a^257926^249:3,269:11,289:1,290:3
+@a^263307^232:1
+@a^263343^193:1,212:2,213:2,231:4,232:1,233:1
+@a^263380^229:1
+@a^270664^227:1,228:1
+@a^270667^268:1,269:3
 @t^2572^11:384
 @t^2573^12:369
 @t^2574^17:590
