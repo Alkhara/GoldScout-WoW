@@ -1,4 +1,4 @@
-GoldScout-export 9^uz58gsaenk2p^29
+GoldScout-export 9^uz58gsaenk2p^30
 3^6^0^24^25^1431^0.2391^0.3691^6^Flesh Eater^1129:2:2,2592:1:2,3056:1:1,5529:1:1,6530:2:2^
 48^16^0^21^22^1431^0.7984^0.7043^16^Skeletal Warrior^1800:1:1,1819:1:1,2378:6:6,2592:7:10,4306:1:1,4606:1:1,4700:1:1,262888:1:1^
 202^17^0^23^24^1431^0.2855^0.4777^17^Skeletal Horror^1206:1:1,1598:5:5,1797:1:1,2592:6:8,15230:1:1,15259:1:1,248689:2:2^
@@ -102,6 +102,10 @@ GoldScout-export 9^uz58gsaenk2p^29
 1400^2^0^23^24^1437^0.3666^0.2959^2^Wetlands Crocolisk^3667:2:2^
 1417^7^0^21^22^1437^0.3280^0.4366^7^Young Wetlands Crocolisk^770:2:2,3397:6:6,3667:4:4^
 1418^1^0^28^29^1417^0.2351^0.9666^1^Bluegill Raider^5524:1:1,17057:1:1^
+1511^1^0^41^42^1434^0.3477^0.6140^1^Enraged Silverback Gorilla^2799:1:1^
+1557^13^0^40^41^1434^0.3351^0.6605^13^Elder Mistvale Gorilla^2799:2:2,3919:5:5,4096:5:5,4097:3:3,5637:2:2^
+1561^4^0^40^41^1434^0.2783^0.7010^4^Bloodsail Raider^1707:1:1,2748:1:1,4306:1:1,4338:1:1^
+1562^2^0^40^41^1434^0.2767^0.6968^2^Bloodsail Mage^4306:1:1^
 1663^1^0^0^0^0^0.0000^0.0000^0^^2909:1:1,3628:1:1,4306:1:1,273819:1:1^
 1666^1^0^0^0^0^0.0000^0.0000^0^^2280:1:1,3640:1:1^
 1696^2^0^0^0^0^0.0000^0.0000^0^^3630:1:1,273804:1:1^
@@ -473,6 +477,7 @@ GoldScout-export 9^uz58gsaenk2p^29
 @i^2778^Cheap Blunderbuss
 @i^2782^Mishandled Recurve Bow
 @i^2783^Shoddy Blunderbuss
+@i^2799^Gorilla Fang
 @i^2816^Death Speaker Scepter
 @i^2909^Red Wool Bandana
 @i^2926^Head of Bazil Thredd
@@ -549,6 +554,7 @@ GoldScout-export 9^uz58gsaenk2p^29
 @i^3864^Citrine
 @i^3870^Plans: Green Iron Shoulders
 @i^3918^Singing Crystal Shard
+@i^3919^Mistvale Giblets
 @i^3928^Superior Healing Potion
 @i^3931^Poisoned Spider Fang
 @i^4004^Overlinked Chain Gloves
@@ -556,6 +562,8 @@ GoldScout-export 9^uz58gsaenk2p^29
 @i^4053^Large River Crocolisk Skin
 @i^4078^Chief Brigadier Coif
 @i^4093^Large Basilisk Tail
+@i^4096^Coarse Gorilla Hair
+@i^4097^Chipped Gorilla Tooth
 @i^4106^Tumbled Crystal
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
@@ -924,6 +932,7 @@ GoldScout-export 9^uz58gsaenk2p^29
 @q^2778^0:2:0
 @q^2782^0:2:0
 @q^2783^0:2:0
+@q^2799^1:12:0
 @q^2816^3:2:0
 @q^2909^1:12:0
 @q^2926^1:12:0
@@ -1000,6 +1009,7 @@ GoldScout-export 9^uz58gsaenk2p^29
 @q^3864^2:7:1
 @q^3870^2:9:0
 @q^3918^1:12:0
+@q^3919^1:12:0
 @q^3928^1:0:0
 @q^3931^0:15:0
 @q^4004^0:4:0
@@ -1007,6 +1017,8 @@ GoldScout-export 9^uz58gsaenk2p^29
 @q^4053^1:12:0
 @q^4078^2:4:0
 @q^4093^0:15:0
+@q^4096^1:15:0
+@q^4097^0:15:0
 @q^4106^1:12:0
 @q^4306^1:7:1
 @q^4338^1:7:1
@@ -2107,6 +2119,10 @@ GoldScout-export 9^uz58gsaenk2p^29
 @a^1400^107:2
 @a^1417^125:1,145:1,146:2,165:1,182:1,292:1
 @a^1418^384:1
+@a^1511^246:1
+@a^1557^246:2,266:11
+@a^1561^265:1,285:3
+@a^1562^265:1,285:1
 @a^2044^277:1
 @a^2089^65:2,83:1,84:1,85:1
 @a^2091^230:1
@@ -2261,6 +2277,9 @@ GoldScout-export 9^uz58gsaenk2p^29
 @t^1097^3:114
 @t^1150^7:608
 @t^1251^4:147
+@t^1557^12:851
+@t^1561^3:148
+@t^1562^1:14
 @t^2240^2:118
 @t^2241^2:58
 @t^2248^11:538
