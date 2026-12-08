@@ -1,4 +1,4 @@
-GoldScout-export 9^ceq8qermrtpa^8
+GoldScout-export 9^ceq8qermrtpa^10
 2240^1^0^32^32^1416^0.4767^0.7817^1^Syndicate Footpad^^
 2241^1^0^34^34^1416^0.4683^0.7971^1^Syndicate Thief^3601:1:1^
 2248^15^0^30^31^1424^0.4438^0.2846^15^Cave Yeti^1786:1:1,3708:1:1,3786:1:1^
@@ -57,6 +57,10 @@ GoldScout-export 9^ceq8qermrtpa^8
 4248^2^0^26^27^1441^0.3790^0.4296^2^Pesterhide Hyena^3402:2:2,5635:1:1^
 4249^1^0^29^29^1441^0.5845^0.5122^1^Pesterhide Snarler^3301:1:1^
 4499^1^0^30^30^1441^0.2620^0.4050^1^Rok'Alim the Pounder^4784:1:1,5741:1:1,5844:1:1^
+4693^1^0^36^37^1443^0.4163^0.6285^1^Dread Flyer^12037:1:1^
+4725^2^0^37^39^1443^0.3292^0.7899^2^Crazed Sandstrider^5116:2:2,11418:1:1^
+4726^1^0^33^34^1443^0.4042^0.7000^1^Raging Thunder Lizard^5128:1:1^
+4727^2^0^37^38^1443^0.3026^0.8033^2^Elder Thunder Lizard^5133:1:1,15154:1:1^
 6020^1^0^18^19^1413^0.6567^0.4497^1^Slimeshell Makrura^^
 10757^2^0^27^28^1441^0.3664^0.3587^2^Boiling Elemental^9451:2:5^
 10758^14^0^25^26^1441^0.3545^0.3255^14^Grimtotem Bandit^2592:1:2,3385:1:1,3770:2:2,4306:3:4^
@@ -131,6 +135,8 @@ GoldScout-export 9^ceq8qermrtpa^8
 @i^5104^Heart of Isha Awak
 @i^5116^Long Tail Feather
 @i^5124^Small Raptor Tooth
+@i^5128^Shed Lizard Skin
+@i^5133^Seeping Gizzard
 @i^5136^Torn Furry Ear
 @i^5137^Bright Eyeball
 @i^5490^Wrathtail Head
@@ -147,10 +153,13 @@ GoldScout-export 9^ceq8qermrtpa^8
 @i^7067^Elemental Earth
 @i^9451^Bubbling Water
 @i^11416^Delicate Ribcage
+@i^11418^Hollow Wing Bone
+@i^12037^Mystery Meat
 @i^12184^Raptor Flesh
 @i^12925^Arikara Serpent Skin
 @i^14122^Ritual Bands of the Eagle
 @i^15016^Lupine Handwraps of the Monkey
+@i^15154^Nocturnal Sash of Magic
 @i^16647^Shredder Operating Manual - Page 3
 @i^17056^Light Feather
 @i^211784^Scroll: WUBBA WUBBA
@@ -225,6 +234,8 @@ GoldScout-export 9^ceq8qermrtpa^8
 @q^5104^1:12:0
 @q^5116^1:7:1
 @q^5124^0:15:0
+@q^5128^0:15:0
+@q^5133^0:15:0
 @q^5136^0:15:0
 @q^5137^0:15:0
 @q^5490^1:12:0
@@ -241,10 +252,13 @@ GoldScout-export 9^ceq8qermrtpa^8
 @q^7067^1:7:1
 @q^9451^1:0:0
 @q^11416^0:15:0
+@q^11418^0:15:0
+@q^12037^1:7:1
 @q^12184^1:7:1
 @q^12925^1:12:0
 @q^14122^2:4:0
 @q^15016^2:4:0
+@q^15154^2:4:0
 @q^16647^1:12:0
 @q^17056^1:15:1
 @q^211784^1:0:0
@@ -262,6 +276,7 @@ GoldScout-export 9^ceq8qermrtpa^8
 @m^1424^Hillsbrad Foothills
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
+@m^1443^Desolace
 @c^118^
 @c^724^
 @c^733^
@@ -1039,6 +1054,10 @@ GoldScout-export 9^ceq8qermrtpa^8
 @a^4248^145:1,190:1
 @a^4249^211:1
 @a^4499^165:1
+@a^4693^248:1
+@a^4725^306:1,326:1
+@a^4726^268:1
+@a^4727^325:1,326:1
 @a^6020^173:1
 @a^10757^127:1,147:1
 @a^10758^106:2,107:1,126:3,127:4,146:2,147:2
@@ -1077,6 +1096,9 @@ GoldScout-export 9^ceq8qermrtpa^8
 @t^4124^1:107
 @t^4248^1:72
 @t^4249^1:87
+@t^4725^1:67
+@t^4726^1:523
+@t^4727^2:273
 @t^10757^1:94
 @t^10758^9:1006
 @t^10759^3:214
