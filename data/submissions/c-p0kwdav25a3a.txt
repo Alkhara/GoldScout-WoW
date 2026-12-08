@@ -1,4 +1,4 @@
-GoldScout-export 9^p0kwdav25a3a^11
+GoldScout-export 9^p0kwdav25a3a^12
 689^1^0^34^35^1434^0.2349^0.1691^1^Crystal Spine Basilisk^3918:1:1^
 871^2^0^35^36^1434^0.2436^0.2569^2^Saltscale Warrior^17057:1:1^
 879^1^0^35^35^1434^0.2475^0.2330^1^Saltscale Hunter^17057:1:1,17058:1:1,248690:1:1^
@@ -40,6 +40,17 @@ GoldScout-export 9^p0kwdav25a3a^11
 4116^1^0^29^30^1441^0.5846^0.5781^1^Gravelsnout Surveyor^5842:1:1^
 4120^1^0^28^29^1441^0.1289^0.2634^1^Thundering Boulderkin^2838:1:1,4784:1:1^
 4124^5^0^27^28^1441^0.4236^0.4408^5^Needles Cougar^5136:1:1,5137:3:3,5637:1:1^
+4133^3^0^33^34^1441^0.6932^0.8188^3^Silithid Hive Drone^5853:1:1,5855:1:1,5877:1:1,6300:2:2^
+4139^3^0^33^34^1441^0.8251^0.7479^3^Scorpid Terror^1288:1:1,12037:1:1,19938:2:2^
+4140^5^0^31^32^1441^0.7149^0.7284^5^Scorpid Reaver^1288:1:1,5794:4:4,12037:1:1^
+4142^2^0^30^31^1441^0.7175^0.6803^2^Sparkleshell Tortoise^4555:1:1,5795:1:1^
+4143^1^0^34^35^1441^0.7084^0.7616^1^Sparkleshell Snapper^3712:1:1,4556:1:1,5795:1:1^
+4144^2^0^32^33^1441^0.7940^0.8510^2^Sparkleshell Borer^3712:1:1,5795:2:2,248692:1:1^
+4147^5^0^30^31^1441^0.7045^0.6562^5^Saltstone Basilisk^1701:2:2,1702:2:2,11384:1:1^
+4150^1^0^34^35^1441^0.8069^0.8582^1^Saltstone Gazer^1702:1:1,11386:1:1^
+4151^6^0^32^33^1441^0.7687^0.7750^6^Saltstone Crystalhide^1701:3:3,1702:1:1,11386:2:2,213544:1:1^
+4154^1^0^31^31^1441^0.7055^0.6828^1^Salt Flats Scavenger^729:1:1,5114:1:1,5116:1:1,5848:1:1,17056:1:1^
+4158^2^0^32^34^1441^0.8548^0.8245^2^Salt Flats Vulture^3399:1:1,5829:1:1,5848:2:2,12037:1:1^
 4202^1^0^27^27^1442^0.6342^0.3977^1^Gerenzo Wrenchwhistle^5736:1:1^
 4248^2^0^26^27^1441^0.3652^0.3600^2^Pesterhide Hyena^3402:1:1,5635:1:1^
 4249^2^0^28^29^1441^0.3779^0.4313^2^Pesterhide Snarler^3402:2:2^
@@ -63,13 +74,17 @@ GoldScout-export 9^p0kwdav25a3a^11
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^729^Stringy Vulture Meat
 @i^774^Malachite
 @i^790^Forester's Axe of the Gorilla
 @i^814^Flask of Oil
 @i^1206^Moss Agate
+@i^1288^Large Venom Sac
 @i^1478^Scroll of Protection II
 @i^1501^Calico Tunic
 @i^1513^Old Greatsword
+@i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^1733^Worn Cloak
 @i^1757^Reinforced Chain Cloak
 @i^1774^Brocade Cloak
@@ -90,10 +105,12 @@ GoldScout-export 9^p0kwdav25a3a^11
 @i^3176^Small Claw
 @i^3319^Short Sabre
 @i^3381^Cross-stitched Bracers
+@i^3399^Vulture Talon
 @i^3402^Soft Patch of Fur
 @i^3670^Large Slimy Bone
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
+@i^3712^Turtle Meat
 @i^3770^Mutton Chop
 @i^3792^Interlaced Belt
 @i^3805^Hardened Leather Pants
@@ -102,9 +119,12 @@ GoldScout-export 9^p0kwdav25a3a^11
 @i^3928^Superior Healing Potion
 @i^4306^Silk Cloth
 @i^4538^Snapvine Watermelon
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^4562^Severing Axe of the Wolf
 @i^4603^Raw Spotted Yellowtail
 @i^4784^Lifeless Stone
+@i^5114^Severed Talon
 @i^5116^Long Tail Feather
 @i^5120^Long Tail Hair
 @i^5128^Shed Lizard Skin
@@ -124,29 +144,44 @@ GoldScout-export 9^p0kwdav25a3a^11
 @i^5637^Large Fang
 @i^5736^Gerenzo's Mechanical Arm
 @i^5741^Rock Chip
+@i^5794^Salty Scorpid Venom
+@i^5795^Hardened Tortoise Shell
+@i^5829^Razor-sharp Beak
 @i^5837^Steelsnap's Rib
 @i^5842^Unrefined Ore Sample
 @i^5843^Grenka's Claw
 @i^5844^Fragments of Rok'Alim
+@i^5848^Hollow Vulture Bone
+@i^5853^Intact Silithid Carapace
+@i^5855^Silithid Heart
 @i^5871^Large Hoof
+@i^5877^Cracked Silithid Carapace
+@i^6300^Husk Fragment
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
 @i^6362^Raw Rockscale Cod
 @i^6508^Infantry Cloak
 @i^9451^Bubbling Water
 @i^11384^Broken Basilisk Teeth
+@i^11386^Squishy Basilisk Eye
+@i^12037^Mystery Meat
 @i^12203^Red Wolf Meat
 @i^12223^Meaty Bat Wing
 @i^12564^Assassination Note
 @i^12884^Arnak's Hoof
 @i^12946^Hypercapacitor Gizmo
+@i^13422^Stonescale Eel
 @i^15338^Wrangler's Mantle of Power
 @i^16312^Incendrites
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^19938^Heavy Scorpid Leg
+@i^21228^Mithril Bound Trunk
 @i^211786^Scroll: CHAP BALK WELLES
+@i^213544^Scroll: TOPAZ YORAK
 @i^248690^Waylaid Crate: Earthly Expert Herbs
+@i^248692^Waylaid Crate: Expert Ore
 @i^248704^Waylaid Crate: Apprentice Parts
 @i^248705^Waylaid Crate: Journeyman Fabrics
 @i^248710^Waylaid Crate: Expert Parts
@@ -157,13 +192,17 @@ GoldScout-export 9^p0kwdav25a3a^11
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^729^1:7:1
 @q^774^2:7:1
 @q^790^2:2:0
 @q^814^1:7:1
 @q^1206^2:7:1
+@q^1288^1:7:1
 @q^1478^1:0:0
 @q^1501^0:4:0
 @q^1513^0:2:0
+@q^1701^0:15:0
+@q^1702^0:15:0
 @q^1733^0:4:0
 @q^1757^0:4:0
 @q^1774^0:4:0
@@ -184,10 +223,12 @@ GoldScout-export 9^p0kwdav25a3a^11
 @q^3176^0:15:0
 @q^3319^1:2:0
 @q^3381^0:4:0
+@q^3399^0:15:0
 @q^3402^0:15:0
 @q^3670^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
+@q^3712^1:7:1
 @q^3770^1:0:0
 @q^3792^0:4:0
 @q^3805^0:4:0
@@ -196,9 +237,12 @@ GoldScout-export 9^p0kwdav25a3a^11
 @q^3928^1:0:0
 @q^4306^1:7:1
 @q^4538^1:0:0
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4562^2:2:0
 @q^4603^1:7:1
 @q^4784^0:15:0
+@q^5114^0:15:0
 @q^5116^1:7:1
 @q^5120^0:15:0
 @q^5128^0:15:0
@@ -218,29 +262,44 @@ GoldScout-export 9^p0kwdav25a3a^11
 @q^5637^1:7:1
 @q^5736^1:12:0
 @q^5741^0:15:0
+@q^5794^1:12:0
+@q^5795^1:12:0
+@q^5829^0:15:0
 @q^5837^1:12:0
 @q^5842^1:12:0
 @q^5843^1:12:0
 @q^5844^1:12:0
+@q^5848^1:12:0
+@q^5853^1:12:0
+@q^5855^1:12:0
 @q^5871^0:15:0
+@q^5877^1:12:0
+@q^6300^0:15:0
 @q^6358^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
 @q^6508^1:4:0
 @q^9451^1:0:0
 @q^11384^0:15:0
+@q^11386^0:15:0
+@q^12037^1:7:1
 @q^12203^1:7:1
 @q^12223^1:7:1
 @q^12564^1:12:0
 @q^12884^1:0:0
 @q^12946^1:12:0
+@q^13422^1:7:1
 @q^15338^2:4:0
 @q^16312^1:12:0
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^19938^0:15:0
+@q^21228^1:15:0
 @q^211786^1:0:0
+@q^213544^1:0:0
 @q^248690^1:0:1
+@q^248692^1:0:1
 @q^248704^2:0:1
 @q^248705^2:0:1
 @q^248710^2:0:1
@@ -1691,6 +1750,17 @@ GoldScout-export 9^p0kwdav25a3a^11
 @a^4116^231:1
 @a^4120^102:1
 @a^4124^84:1,123:1,170:1,232:1,252:1
+@a^4133^333:3
+@a^4139^297:1,314:1,317:1
+@a^4140^294:5
+@a^4142^274:2
+@a^4143^314:1
+@a^4144^335:1,356:1
+@a^4147^253:1,254:1,274:3
+@a^4150^356:1
+@a^4151^274:1,313:1,314:1,317:2,334:1
+@a^4154^274:1
+@a^4158^317:1,356:1
 @a^4202^152:1
 @a^4248^104:1,190:1
 @a^4249^143:1,211:1
@@ -1740,5 +1810,5 @@ GoldScout-export 9^p0kwdav25a3a^11
 @t^267006^2:102
 @t^275437^3:58
 @f^1413^0^1^225^6358:1:2^152:1
-@f^1434^0^5^213^4603:2:2,6359:1:2,6362:2:2^105:5
+@f^1434^0^9^213^4603:2:2,6359:1:2,6362:3:4,13422:3:4,21228:2:3^105:5,305:4
 @l^0^enUS

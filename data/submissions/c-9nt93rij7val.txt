@@ -1,4 +1,4 @@
-GoldScout-export 9^9nt93rij7val^13
+GoldScout-export 9^9nt93rij7val^14
 667^1^0^39^39^1434^0.4691^0.3020^1^Skullsplitter Warrior^1520:1:1,4306:1:2^
 681^4^0^30^31^1434^0.3616^0.1284^4^Young Stranglethorn Tiger^1687:1:1,6611:1:1,9821:1:1,12202:3:3^
 682^7^0^32^33^1434^0.2991^0.1090^7^Stranglethorn Tiger^1686:4:4,1687:1:1,8146:1:1,12202:5:5^
@@ -17,6 +17,9 @@ GoldScout-export 9^9nt93rij7val^13
 731^1^0^43^43^1434^0.3792^0.3570^1^King Bangalash^3880:1:1,12202:1:1^
 736^2^0^32^43^1434^0.2932^0.1423^2^Panther^1686:2:2^
 772^2^0^37^38^1434^0.3815^0.3473^2^Stranglethorn Tigress^12202:1:1,15226:1:1,15260:1:1^
+937^16^0^32^33^1434^0.4520^0.1075^16^Kurzen Jungle Fighter^1710:1:1,3805:1:1,4306:6:9,213546:1:1^
+938^1^0^35^35^1434^0.4428^0.0816^1^Kurzen Commando^4306:1:1^
+940^15^0^32^33^1434^0.4554^0.1128^15^Kurzen Medicine Man^1707:1:1,2592:1:2,2633:7:7,2740:1:1,3357:1:1,3802:1:1,3818:1:1,4306:3:5^
 1085^8^0^34^35^1434^0.3381^0.1883^8^Elder Stranglethorn Tiger^1686:5:5,1687:2:2,5637:1:1,12202:1:1,213543:1:1^
 2554^14^0^32^33^1417^0.6498^0.6759^14^Witherbark Axe Thrower^1708:1:1,2592:1:1,3786:1:1,4306:2:4,7273:10:10,213547:1:1,216483:2:2^
 2555^2^0^33^33^1417^0.6443^0.6981^2^Witherbark Witch Doctor^4306:1:2^
@@ -92,9 +95,12 @@ GoldScout-export 9^9nt93rij7val^13
 @i^2211^Bent Large Shield
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2633^Jungle Remedy
 @i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
 @i^2654^Flimsy Chain Pants
+@i^2740^Green Hills of Stranglethorn - Page 16
+@i^3357^Liferoot
 @i^3365^Frayed Bracers
 @i^3404^Buzzard Wing
 @i^3667^Tender Crocolisk Meat
@@ -103,9 +109,12 @@ GoldScout-export 9^9nt93rij7val^13
 @i^3785^Keen Axe
 @i^3786^Shiny Dirk
 @i^3793^Interlaced Boots
+@i^3802^Hardened Leather Bracers
 @i^3804^Hardened Leather Gloves
+@i^3805^Hardened Leather Pants
 @i^3813^Double Mail Pants
 @i^3815^Double Mail Vest
+@i^3818^Fadeleaf
 @i^3820^Stranglekelp
 @i^3876^Fang of Bhag'thera
 @i^3877^Talon of Tethis
@@ -163,6 +172,7 @@ GoldScout-export 9^9nt93rij7val^13
 @i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
 @i^213545^Scroll: PEATCHY ATTAX
+@i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
 @i^216483^Witherbark Mallet
 @i^248687^Waylaid Crate: Journeyman Ore
@@ -193,9 +203,12 @@ GoldScout-export 9^9nt93rij7val^13
 @q^2211^0:4:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2633^1:0:0
 @q^2649^0:4:0
 @q^2650^0:4:0
 @q^2654^0:4:0
+@q^2740^1:12:0
+@q^3357^1:7:1
 @q^3365^0:4:0
 @q^3404^1:7:1
 @q^3667^1:7:1
@@ -204,9 +217,12 @@ GoldScout-export 9^9nt93rij7val^13
 @q^3785^0:2:0
 @q^3786^0:2:0
 @q^3793^0:4:0
+@q^3802^0:4:0
 @q^3804^0:4:0
+@q^3805^0:4:0
 @q^3813^0:4:0
 @q^3815^0:4:0
+@q^3818^1:7:1
 @q^3820^1:7:1
 @q^3876^1:12:0
 @q^3877^1:12:0
@@ -264,6 +280,7 @@ GoldScout-export 9^9nt93rij7val^13
 @q^213543^1:0:0
 @q^213544^1:0:0
 @q^213545^1:0:0
+@q^213546^1:0:0
 @q^213547^1:0:0
 @q^216483^1:0:0
 @q^248687^1:0:1
@@ -1019,6 +1036,9 @@ GoldScout-export 9^9nt93rij7val^13
 @a^731^147:1
 @a^736^45:1,46:1
 @a^772^127:1,147:1
+@a^937^28:1,48:7,49:8
+@a^938^28:1
+@a^940^28:1,48:4,49:10
 @a^1085^66:6,67:2
 @a^2554^234:1,253:3,272:5,273:2,292:3
 @a^2555^272:1,292:1
@@ -1083,6 +1103,9 @@ GoldScout-export 9^9nt93rij7val^13
 @t^724^6:127
 @t^736^2:300
 @t^772^2:465
+@t^937^15:951
+@t^938^1:113
+@t^940^15:869
 @t^1085^8:410
 @t^2554^13:832
 @t^2555^2:130

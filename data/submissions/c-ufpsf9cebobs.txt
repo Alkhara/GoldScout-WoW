@@ -1,4 +1,4 @@
-GoldScout-export 9^ufpsf9cebobs^52
+GoldScout-export 9^ufpsf9cebobs^53
 4366^2^0^61^61^1445^0.7624^0.1867^2^Strashaz Serpent Guard^7973:1:1,22094:2:4^
 4368^4^0^60^61^1445^0.7634^0.1774^4^Strashaz Myrmidon^3950:1:1,7973:2:2,22094:2:2^
 4371^5^0^59^60^1445^0.7637^0.1816^5^Strashaz Siren^7973:3:3,22094:1:1^
@@ -109,14 +109,21 @@ GoldScout-export 9^ufpsf9cebobs^52
 16097^1^0^0^0^0^0.0000^0.0000^0^^22046:1:1,22345:1:1^
 16102^1^0^0^0^0^0.0000^0.0000^0^^21984:1:1^
 251145^3^0^4^4^2521^0.3617^0.3300^3^Al'Aketh Brute^159:2:2,2589:2:2,4540:1:1^
-251245^1^0^6^6^2521^0.4314^0.4018^1^Prideclaw^1433:1:1,252671:1:1^
+251245^2^0^5^6^2521^0.4441^0.4050^2^Prideclaw^1433:1:1,3299:1:1,252670:1:1,252671:1:1^
 251448^3^0^4^4^2521^0.3602^0.3304^3^Al'Aketh Neophyte^159:1:1,2589:2:2,4540:2:2^
 256935^1^0^5^5^2521^0.3607^0.3349^1^Malduko Cloudcrush^1369:1:1^
+257521^3^0^5^6^2521^0.4673^0.3902^3^High Order Apprentice^118:1:1,1366:1:1,1370:1:1,2649:1:1,3013:1:1,4540:1:1,255663:1:1^
 270451^1^0^62^62^1428^0.7250^0.6888^1^Executor Asharell^279415:1:1^
+@i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^1366^Ragged Leather Pants
 @i^1369^Ragged Leather Belt
+@i^1370^Ragged Leather Bracers
 @i^1433^Patchwork Armor
 @i^2589^Linen Cloth
+@i^2649^Flimsy Chain Belt
+@i^3013^Scroll of Protection
+@i^3299^Fractured Canine
 @i^3914^Journeyman's Backpack
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
@@ -283,8 +290,10 @@ GoldScout-export 9^ufpsf9cebobs^52
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^251405^Plans: Warder's Gloves
+@i^252670^Prideclaw Pelt
 @i^252671^Hoarder's Foot
 @i^254096^Pattern: Gilded Gloves
+@i^255663^Windstone
 @i^262890^Sealed Artisan's Writ
 @i^276397^Hand of the Zealous
 @i^276877^Brewmancer Nightcap
@@ -293,10 +302,16 @@ GoldScout-export 9^ufpsf9cebobs^52
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^282712^Libram of Binding
 @i^284253^Eternally Frozen Band
+@q^118^1:0:0
 @q^159^1:0:0
+@q^1366^0:4:0
 @q^1369^0:4:0
+@q^1370^0:4:0
 @q^1433^0:4:0
 @q^2589^1:7:1
+@q^2649^0:4:0
+@q^3013^1:0:0
+@q^3299^0:15:0
 @q^3914^1:1:0
 @q^3927^1:0:0
 @q^3928^1:0:0
@@ -463,8 +478,10 @@ GoldScout-export 9^ufpsf9cebobs^52
 @q^248699^1:0:1
 @q^248711^2:0:1
 @q^251405^3:9:0
+@q^252670^1:12:0
 @q^252671^0:15:0
 @q^254096^3:9:0
+@q^255663^1:0:0
 @q^262890^3:0:0
 @q^276397^3:2:0
 @q^276877^3:4:0
@@ -1435,9 +1452,10 @@ GoldScout-export 9^ufpsf9cebobs^52
 @a^10198^272:1
 @a^11443^191:1
 @a^251145^127:3
-@a^251245^168:1
+@a^251245^168:1,169:1
 @a^251448^127:3
 @a^256935^127:1
+@a^257521^149:3
 @a^270451^274:1
 @t^4366^2:111
 @t^4368^4:530
