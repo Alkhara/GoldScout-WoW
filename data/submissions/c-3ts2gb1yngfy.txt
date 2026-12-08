@@ -1,4 +1,6 @@
-GoldScout-export 9^3ts2gb1yngfy^2
+GoldScout-export 9^3ts2gb1yngfy^3
+69^1^0^2^2^1429^0.4627^0.4015^1^Loup des bois^7074:1:1^
+299^6^0^1^1^1429^0.4627^0.4115^6^Jeune loup^2672:2:2,3365:1:1,4865:4:4,7073:1:1,7074:2:2^
 1663^3^0^0^0^0^0.0000^0.0000^0^^929:1:1,4306:2:4,273819:2:2,273820:1:1^
 1666^3^0^0^0^0^0.0000^0.0000^0^^804:1:1,1711:1:1,4306:1:2,252817:1:1,253986:1:1,273807:1:1,273808:2:2^
 1696^3^0^0^0^0^0.0000^0.0000^0^^1775:1:1,2589:1:4,2592:2:8,6381:1:1,273804:1:1,273806:2:2^
@@ -139,6 +141,7 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @i^2220^Bouclier carré
 @i^2589^Etoffe de lin
 @i^2592^Etoffe de laine
+@i^2672^Viande de loup maigre
 @i^2766^Stylet rapide
 @i^2782^Arc courbe mal traité
 @i^2783^Tromblon de mauvaise qualité
@@ -146,6 +149,7 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @i^3055^Plastron sylvestre en cuir
 @i^3058^Gants sylvestres en cuir
 @i^3206^Epée à deux mains des écuyers d'esprit
+@i^3365^Brassards râpés
 @i^3378^Ceinture en brocart
 @i^3379^Brassards en brocart
 @i^3385^Potion de mana inférieure
@@ -158,6 +162,7 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @i^4552^Fragment de pierre lisse
 @i^4585^Mandibule d'araignée visqueuse
 @i^4784^Pierre morte
+@i^4865^Peau détruite
 @i^4999^Volonté d'Azora
 @i^5759^Coffret de thorium
 @i^6302^Aile d'insecte délicate
@@ -167,6 +172,8 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @i^6530^Asticots
 @i^6566^Amict chatoyant
 @i^6568^Pantalon chatoyant de la baleine
+@i^7073^Croc brisé
+@i^7074^Griffes émoussées
 @i^7092^Patron : Mains des ténèbres
 @i^7909^Aigue-marine
 @i^7910^Rubis étoilé
@@ -353,6 +360,7 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @q^2220^0:4:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2672^1:7:1
 @q^2766^0:2:0
 @q^2782^0:2:0
 @q^2783^0:2:0
@@ -360,6 +368,7 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @q^3055^2:4:0
 @q^3058^2:4:0
 @q^3206^2:2:0
+@q^3365^0:4:0
 @q^3378^0:4:0
 @q^3379^0:4:0
 @q^3385^1:0:0
@@ -372,6 +381,7 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @q^4552^0:15:0
 @q^4585^0:15:0
 @q^4784^0:15:0
+@q^4865^0:15:0
 @q^4999^2:4:0
 @q^5759^2:15:0
 @q^6302^0:15:0
@@ -381,6 +391,8 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @q^6530^1:0:0
 @q^6566^1:4:0
 @q^6568^2:4:0
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7092^2:9:0
 @q^7909^2:7:1
 @q^7910^2:7:1
@@ -535,6 +547,7 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @m^1422^Maleterres de l'ouest
 @m^1423^Maleterres de l'est
 @m^1428^Steppes ardentes
+@m^1429^Forêt d'Elwynn
 @m^1451^Silithus
 @m^1452^Berceau-de-l'Hiver
 @c^724^
@@ -1193,6 +1206,8 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @c^285280^
 @c^285281^
 @c^286152^
+@a^69^169:1
+@a^299^169:6
 @a^1806^152:3,153:1
 @a^1812^152:2,153:2,173:1
 @a^1813^152:1
@@ -1210,6 +1225,8 @@ GoldScout-export 9^3ts2gb1yngfy^2
 @a^12179^212:1
 @a^13136^212:3
 @a^16043^227:1
+@t^69^1:10
+@t^299^5:51
 @t^1806^4:193
 @t^1812^4:294
 @t^1813^1:18

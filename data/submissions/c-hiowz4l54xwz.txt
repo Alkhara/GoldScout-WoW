@@ -1,4 +1,4 @@
-GoldScout-export 9^hiowz4l54xwz^53
+GoldScout-export 9^hiowz4l54xwz^56
 92^7^0^39^40^1418^0.2418^0.5166^7^Rock Elemental^4552:2:2,4553:4:4,4627:3:3,4784:3:3,7912:1:1^
 587^5^0^33^34^1434^0.2970^0.1892^5^Bloodscalp Warrior^1519:2:2,1520:1:1,1711:1:1,2592:1:3,3901:2:2,3915:4:4,4306:2:4^
 588^12^0^34^35^1434^0.2434^0.1209^12^Bloodscalp Scout^1519:2:2,1708:1:1,2592:1:2,2734:1:1,2740:1:1,2742:1:1,3915:4:4,4306:3:4^
@@ -396,6 +396,9 @@ GoldScout-export 9^hiowz4l54xwz^53
 7396^5^0^0^0^0^0.0000^0.0000^0^^4338:2:2,4601:1:1^
 7397^1^0^0^0^0^0.0000^0.0000^0^^4338:1:1^
 7405^1^0^0^0^0^0.0000^0.0000^0^^12037:1:1,19936:1:1^
+7440^5^0^55^56^1452^0.3127^0.3687^5^Winterfall Den Watcher^14047:3:5^
+7441^5^0^54^55^1452^0.3198^0.3708^5^Winterfall Totemic^12771:1:1,13818:1:1,14047:2:3,248712:1:1^
+7442^9^0^53^54^1452^0.3228^0.3685^9^Winterfall Pathfinder^3994:1:1,8953:2:2,12820:1:1,14047:4:5,20742:1:1^
 7769^10^0^45^45^1446^0.5650^0.6933^10^Hazzali Parasite^^
 7803^2^0^46^47^1446^0.6130^0.5357^2^Scorpid Duneburrower^9442:2:2,12037:1:1,19936:1:1^
 7805^1^0^45^45^1446^0.6614^0.3490^1^Wastewander Scofflaw^^
@@ -784,6 +787,7 @@ GoldScout-export 9^hiowz4l54xwz^53
 @i^3967^Thick Leather Shoulderpads
 @i^3968^Thick Leather Tunic
 @i^3986^Protective Pavise
+@i^3994^Laminated Scale Bracers
 @i^4000^Overlinked Chain Belt
 @i^4001^Overlinked Chain Boots
 @i^4007^Overlinked Chain Armor
@@ -1086,11 +1090,14 @@ GoldScout-export 9^hiowz4l54xwz^53
 @i^12206^Tender Crab Meat
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
+@i^12771^Empty Firewater Flask
 @i^12803^Living Essence
+@i^12820^Winterfall Firewater
 @i^13045^Viscous Hammer
 @i^13063^Starfaller
 @i^13815^Some Rune
 @i^13816^Fine Longsword
+@i^13818^Jagged Axe
 @i^14025^Mystic's Belt
 @i^14047^Runecloth
 @i^14121^Aboriginal Vest of Nature Protection
@@ -1161,6 +1168,7 @@ GoldScout-export 9^hiowz4l54xwz^53
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
 @i^20519^Southsea Pirate Hat
+@i^20742^Winterfall Ritual Totem
 @i^20763^Broken Weapon
 @i^20767^Scum Covered Bag
 @i^211269^Primitive Drawing
@@ -1184,6 +1192,7 @@ GoldScout-export 9^hiowz4l54xwz^53
 @i^248704^Waylaid Crate: Apprentice Parts
 @i^248707^Waylaid Crate: Journeyman Parts
 @i^248709^Waylaid Crate: Expert Ingots
+@i^248712^Waylaid Crate: Artisan Ingots
 @i^249511^Formula: Enchant 2H Weapon - Lesser Agility
 @i^250184^Recipe: Raptor Rouladen
 @i^251406^Plans: Prefect's Gloves
@@ -1455,6 +1464,7 @@ GoldScout-export 9^hiowz4l54xwz^53
 @q^3967^0:4:0
 @q^3968^0:4:0
 @q^3986^0:4:0
+@q^3994^0:4:0
 @q^4000^0:4:0
 @q^4001^0:4:0
 @q^4007^0:4:0
@@ -1757,11 +1767,14 @@ GoldScout-export 9^hiowz4l54xwz^53
 @q^12206^1:7:1
 @q^12207^1:7:1
 @q^12208^1:7:1
+@q^12771^1:12:0
 @q^12803^2:7:1
+@q^12820^1:0:0
 @q^13045^3:2:0
 @q^13063^3:2:0
 @q^13815^1:12:0
 @q^13816^0:2:0
+@q^13818^0:2:0
 @q^14025^2:4:0
 @q^14047^1:7:1
 @q^14121^2:4:0
@@ -1832,6 +1845,7 @@ GoldScout-export 9^hiowz4l54xwz^53
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^20519^1:12:0
+@q^20742^1:15:0
 @q^20763^0:15:0
 @q^20767^1:15:0
 @q^211269^1:12:0
@@ -1855,6 +1869,7 @@ GoldScout-export 9^hiowz4l54xwz^53
 @q^248704^2:0:1
 @q^248707^2:0:1
 @q^248709^2:0:1
+@q^248712^2:0:1
 @q^249511^2:9:0
 @q^250184^1:9:0
 @q^251406^3:9:0
@@ -1952,6 +1967,7 @@ GoldScout-export 9^hiowz4l54xwz^53
 @m^1446^Tanaris
 @m^1447^Azshara
 @m^1448^Felwood
+@m^1452^Winterspring
 @m^2548^Riverglades
 @m^2652^Shen'dralas
 @c^118^
@@ -4479,6 +4495,9 @@ GoldScout-export 9^hiowz4l54xwz^53
 @a^7153^349:3,369:1
 @a^7154^349:2,369:1
 @a^7155^349:2,369:1
+@a^7440^145:2,146:3
+@a^7441^145:1,146:4
+@a^7442^146:9
 @a^7769^271:9,291:1
 @a^7803^212:2
 @a^7805^133:1
@@ -4722,6 +4741,9 @@ GoldScout-export 9^hiowz4l54xwz^53
 @t^7101^10:351
 @t^7112^5:276
 @t^7115^3:157
+@t^7440^4:265
+@t^7441^4:118
+@t^7442^6:431
 @t^7769^9:229
 @t^7803^2:98
 @t^7805^1:2

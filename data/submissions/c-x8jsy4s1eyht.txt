@@ -1,4 +1,4 @@
-GoldScout-export 9^x8jsy4s1eyht^58
+GoldScout-export 9^x8jsy4s1eyht^59
 92^10^0^39^40^1418^0.4094^0.8137^10^Rock Elemental^4552:2:2,4553:3:3,4784:3:3,7848:5:5,7912:2:2,8150:2:2^
 442^1^0^15^15^1433^0.1116^0.7157^1^Tarantula^^
 589^2^0^14^15^1436^0.4372^0.6773^2^Defias Pillager^2589:1:3^
@@ -30,6 +30,7 @@ GoldScout-export 9^x8jsy4s1eyht^58
 1827^1^0^55^55^1422^0.4817^0.2169^1^Scarlet Sentinel^^
 1839^1^0^63^63^1422^0.5500^0.2305^1^Scarlet High Clerist^284079:1:1^
 1853^2^0^0^0^0^0.0000^0.0000^0^^^
+1981^1^0^10^10^1432^0.5242^0.6802^1^Dark Iron Ambusher^^
 2546^1^0^48^48^1434^0.3074^0.9032^1^Fleet Master Firallon^9260:1:1^
 2547^1^0^43^43^1434^0.3074^0.9032^1^Ironpatch^4306:1:2^
 2548^1^0^47^47^1434^0.2925^0.8859^1^Captain Keelhaul^^
@@ -293,6 +294,8 @@ GoldScout-export 9^x8jsy4s1eyht^58
 7357^1^0^0^0^0^0.0000^0.0000^0^^10769:1:1^
 7358^1^0^0^0^0^0.0000^0.0000^0^^10762:1:1,10764:1:1^
 7361^1^0^0^0^0^0.0000^0.0000^0^^274042:1:1^
+7376^2^0^55^55^1430^0.3985^0.5411^2^Sky Shadow^556:1:1,11417:1:1,15229:1:1,15420:1:3^
+7379^1^0^55^55^1430^0.5883^0.6864^1^Deadwind Ogre Mage^249884:1:1^
 7396^5^0^0^0^0^0.0000^0.0000^0^^3928:1:1,4306:1:2,4338:1:1^
 7397^1^0^0^0^0^0.0000^0.0000^0^^4338:1:1^
 7428^4^0^59^60^1452^0.6185^0.6965^4^Frostmaul Giant^8952:1:1,12334:2:2,14319:1:1^
@@ -809,6 +812,7 @@ GoldScout-export 9^x8jsy4s1eyht^58
 280427^1^0^55^55^1447^0.3582^0.2674^1^Legashi Satyr^3998:1:1^
 @i^414^Dalaran Sharp
 @i^537^Dull Frenzy Scale
+@i^556^Buzzard Beak
 @i^765^Silverleaf
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
@@ -1459,6 +1463,7 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @i^15215^Furious Falchion of Defense
 @i^15216^Rune Sword of the Gorilla
 @i^15227^Diamond-Tip Bludgeon of the Champion
+@i^15229^Blesswind Hammer of the Beast
 @i^15235^Crescent Edge of Strength
 @i^15239^Felstone Reaver of the Whale
 @i^15246^Demon Blade of Spirit
@@ -1668,6 +1673,7 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @i^249696^Tusks of the Unbroken
 @i^249697^Claws of the Great Bear
 @i^249698^Feathered Charm Necklace
+@i^249884^Recipe: Sage's Tea
 @i^251403^Plans: Officer's Gloves
 @i^251439^Plans: Blessed Plate Boots
 @i^251444^Plans: Blessed Plate Belt
@@ -1803,6 +1809,7 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @i^287034^Grove Subjugator's Blade
 @q^414^1:0:0
 @q^537^0:15:0
+@q^556^0:15:0
 @q^765^1:7:1
 @q^818^2:7:1
 @q^858^1:0:0
@@ -2453,6 +2460,7 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @q^15215^2:2:0
 @q^15216^2:2:0
 @q^15227^2:2:0
+@q^15229^2:2:0
 @q^15235^2:2:0
 @q^15239^2:2:0
 @q^15246^2:2:0
@@ -2662,6 +2670,7 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @q^249696^1:12:0
 @q^249697^1:12:0
 @q^249698^1:12:0
+@q^249884^1:9:0
 @q^251403^3:9:0
 @q^251439^2:9:0
 @q^251444^2:9:0
@@ -2805,6 +2814,8 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @m^1426^Dun Morogh
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@m^1430^Deadwind Pass
+@m^1432^Loch Modan
 @m^1433^Redridge Mountains
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
@@ -3571,6 +3582,7 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @a^1826^151:1
 @a^1827^89:1
 @a^1839^91:1
+@a^1981^270:1
 @a^2546^366:1
 @a^2547^366:1
 @a^2548^345:1
@@ -3752,6 +3764,8 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @a^7156^32:20,52:13
 @a^7157^32:28,52:14
 @a^7158^32:22,52:9
+@a^7376^207:2
+@a^7379^271:1
 @a^7428^272:2,291:1,292:1
 @a^7429^252:1,292:1
 @a^7430^50:2
@@ -3991,6 +4005,8 @@ GoldScout-export 9^x8jsy4s1eyht^58
 @t^7156^24:852
 @t^7157^26:626
 @t^7158^17:747
+@t^7376^1:2
+@t^7379^1:96
 @t^7428^3:479
 @t^7429^2:158
 @t^7438^2:39
