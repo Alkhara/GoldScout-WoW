@@ -1,4 +1,4 @@
-GoldScout-export 9^c6pd0eudwewt^23
+GoldScout-export 9^c6pd0eudwewt^24
 61^1^0^11^11^1429^0.3020^0.5799^1^Thuros Lightfingers^805:1:1^
 116^1^0^9^9^1429^0.3019^0.5795^1^Defias Bandit^1414:1:1,2589:1:1,2968:1:1^
 704^2^0^2^2^1426^0.2959^0.7480^2^Ragged Timber Wolf^4865:2:2,7074:1:1^
@@ -74,7 +74,7 @@ GoldScout-export 9^c6pd0eudwewt^23
 4438^1^0^0^0^0^0.0000^0.0000^0^^4306:1:1^
 4440^3^0^0^0^0^0.0000^0.0000^0^^929:1:1,4306:1:2^
 4442^2^0^0^0^0^0.0000^0.0000^0^^^
-4467^1^0^47^47^1425^0.4939^0.6824^1^Vilebranch Soothsayer^9259:1:1^
+4467^2^0^46^47^1425^0.4838^0.6767^2^Vilebranch Soothsayer^9259:1:1^
 4511^1^0^0^0^0^0.0000^0.0000^0^^2295:1:1,2677:1:1,3172:1:1^
 4512^2^0^0^0^0^0.0000^0.0000^0^^3172:2:2^
 4514^4^0^0^0^0^0.0000^0.0000^0^^1210:1:1,2295:1:1,3172:2:2,3403:2:2^
@@ -183,6 +183,7 @@ GoldScout-export 9^c6pd0eudwewt^23
 7872^3^0^33^34^1413^0.4785^0.9015^3^Death's Head Cultist^4306:1:1,12039:1:1^
 7873^8^0^33^34^1413^0.4766^0.9143^8^Razorfen Battleguard^3796:1:1,3803:1:1,4306:5:9,14221:1:1,14398:1:1^
 7874^1^0^33^34^1413^0.4853^0.9259^1^Razorfen Thornweaver^^
+7996^1^0^50^50^1425^0.4786^0.6503^1^Qiaga the Keeper^9241:1:1,9259:1:1^
 8211^1^0^42^42^1425^0.1995^0.4918^1^Old Cliff Jumper^4583:1:1,284040:1:1^
 8567^4^0^0^0^0^0.0000^0.0000^0^^10772:1:1,10774:3:3^
 11559^2^0^39^40^2652^0.3180^0.2139^2^Outcast Necromancer^3771:2:2,4306:1:3,260347:1:1^
@@ -404,6 +405,10 @@ GoldScout-export 9^c6pd0eudwewt^23
 @i^5792^Razorflank's Medallion
 @i^5829^Razor-sharp Beak
 @i^6149^Greater Mana Potion
+@i^6354^Small Locked Chest
+@i^6358^Oily Blackmouth
+@i^6359^Firefin Snapper
+@i^6361^Raw Rainbow Fin Albacore
 @i^6400^Glimmering Shield
 @i^6409^Insignia Belt
 @i^6410^Insignia Bracers
@@ -485,6 +490,7 @@ GoldScout-export 9^c6pd0eudwewt^23
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
+@i^9241^Sacred Mallet
 @i^9259^Troll Tribal Necklace
 @i^9277^Techbot's Memory Core
 @i^9288^Field Plate Girdle of Intellect
@@ -859,6 +865,10 @@ GoldScout-export 9^c6pd0eudwewt^23
 @q^5792^1:12:0
 @q^5829^0:15:0
 @q^6149^1:0:0
+@q^6354^1:15:0
+@q^6358^1:7:1
+@q^6359^1:7:1
+@q^6361^1:7:1
 @q^6400^2:4:0
 @q^6409^2:4:0
 @q^6410^2:4:0
@@ -940,6 +950,7 @@ GoldScout-export 9^c6pd0eudwewt^23
 @q^8746^0:4:0
 @q^8747^0:4:0
 @q^8748^0:4:0
+@q^9241^1:12:0
 @q^9259^1:15:0
 @q^9277^1:12:0
 @q^9288^2:4:0
@@ -1139,6 +1150,7 @@ GoldScout-export 9^c6pd0eudwewt^23
 @m^1425^The Hinterlands
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
+@m^1437^Wetlands
 @m^1444^Feralas
 @m^1453^Stormwind City
 @m^2652^Shen'dralas
@@ -1697,7 +1709,7 @@ GoldScout-export 9^c6pd0eudwewt^23
 @a^4283^136:2,137:1
 @a^4284^136:1
 @a^4285^137:2
-@a^4467^269:1
+@a^4467^269:2
 @a^4844^67:1
 @a^4845^67:1
 @a^4846^47:1,67:5
@@ -1711,6 +1723,7 @@ GoldScout-export 9^c6pd0eudwewt^23
 @a^7872^349:2,369:1
 @a^7873^349:3,369:4,389:1
 @a^7874^369:1
+@a^7996^269:1
 @a^8211^183:1
 @a^11559^66:1,105:1
 @a^11561^85:1,86:3,87:1,105:2,126:1
@@ -1731,4 +1744,5 @@ GoldScout-export 9^c6pd0eudwewt^23
 @t^2945^1:28
 @t^3560^6:149
 @t^4467^1:230
+@f^1437^0^10^167^6354:1:1,6358:1:1,6359:1:1,6361:7:7^240:10
 @l^0^enUS

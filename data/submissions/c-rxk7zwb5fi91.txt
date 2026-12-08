@@ -1,4 +1,4 @@
-GoldScout-export 9^rxk7zwb5fi91^29
+GoldScout-export 9^rxk7zwb5fi91^30
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13951:1:1,16698:1:1^
 2583^1^0^37^38^1417^0.2364^0.6061^1^Stromgarde Troll Hunter^4306:1:1^
 2612^1^0^38^38^1417^0.2605^0.5667^1^Lieutenant Valorcall^^
@@ -63,6 +63,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 3425^6^0^14^15^1413^0.5872^0.4091^6^Savannah Prowler^818:1:1,5096:6:6,5134:1:1,211785:1:1^
 3438^2^0^15^15^1413^0.5853^0.2706^2^Kreenig Snarlsnout^2214:1:1,2589:1:1,4537:1:1,5063:1:1^
 3470^1^0^15^15^1413^0.4798^0.1917^1^Rathorian^6539:1:1^
+3475^1^0^16^16^1413^0.5582^0.1701^1^Echeyakee^3731:1:1,5100:1:1^
 3939^1^0^7^7^1413^0.5459^0.2563^1^Razormane Wolf^^
 3977^1^0^0^0^0^0.0000^0.0000^0^^7721:1:1,9894:1:1,251402:1:1^
 4127^1^0^15^16^1413^0.4314^0.1957^1^Hecklefang Hyena^211854:1:1^
@@ -74,6 +75,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 5280^2^0^0^0^0^0.0000^0.0000^0^^10191:1:1^
 5283^3^0^0^0^0^0.0000^0.0000^0^^^
 5709^1^0^0^0^0^0.0000^0.0000^0^^10833:1:1,10837:1:1,272026:1:1^
+6466^2^1^12^12^1454^0.5414^0.6801^2^Gamon^2287:1:1,2589:1:1,15484:1:1^7208:1:1
 7246^1^0^0^0^0^0.0000^0.0000^0^^4599:1:1^
 7272^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4306:1:4,252921:1:1,274639:1:1^
 8319^4^0^0^0^0^0.0000^0.0000^0^^^
@@ -304,6 +306,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @i^3650^Battle Shield
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
+@i^3731^Lion Meat
 @i^3779^Hefty War Axe
 @i^3805^Hardened Leather Pants
 @i^3946^Twill Bracers
@@ -369,6 +372,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
 @i^5096^Prowler Claws
+@i^5100^Echeyakee's Hide
 @i^5114^Severed Talon
 @i^5118^Large Flat Tooth
 @i^5123^Steel Arrowhead
@@ -400,6 +404,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @i^7099^Severed Pincer
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
+@i^7208^Tazan's Key
 @i^7721^Hand of Righteousness
 @i^7909^Aquamarine
 @i^7910^Star Ruby
@@ -534,6 +539,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @i^15301^Grizzly Slippers
 @i^15303^Grizzly Pants of the Falcon
 @i^15306^Feral Bindings of the Owl
+@i^15484^War Torn Handgrips
 @i^15495^Bloodspattered Wristbands of the Whale
 @i^15755^Pattern: Chimeric Vest
 @i^16669^Pauldrons of Elements
@@ -711,6 +717,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @q^3650^1:4:0
 @q^3669^0:15:0
 @q^3676^0:15:0
+@q^3731^1:7:1
 @q^3779^0:2:0
 @q^3805^0:4:0
 @q^3946^0:4:0
@@ -776,6 +783,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @q^5086^1:12:0
 @q^5087^1:12:0
 @q^5096^1:12:0
+@q^5100^1:12:0
 @q^5114^0:15:0
 @q^5118^0:15:0
 @q^5123^0:15:0
@@ -807,6 +815,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @q^7099^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
+@q^7208^1:12:0
 @q^7721^3:2:0
 @q^7909^2:7:1
 @q^7910^2:7:1
@@ -941,6 +950,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @q^15301^1:4:0
 @q^15303^2:4:0
 @q^15306^2:4:0
+@q^15484^1:4:0
 @q^15495^2:4:0
 @q^15755^2:9:0
 @q^16669^3:4:0
@@ -1048,6 +1058,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @m^1428^Burning Steppes
 @m^1447^Azshara
 @m^1451^Silithus
+@m^1454^Orgrimmar
 @m^2521^Zephras Isle
 @c^118^
 @c^724^
@@ -2362,8 +2373,10 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @a^3425^171:6
 @a^3438^111:2
 @a^3470^69:1
+@a^3475^71:1
 @a^3939^110:1
 @a^4127^68:1
+@a^6466^270:2
 @a^8519^270:1
 @a^8520^270:1
 @a^8521^112:2,148:1,149:2,168:5,169:1
@@ -2462,6 +2475,7 @@ GoldScout-export 9^rxk7zwb5fi91^29
 @t^3470^1:53
 @t^3939^1:54
 @t^4127^1:50
+@t^6466^1:520
 @t^8520^1:378
 @t^8521^10:1152
 @t^8522^6:453
