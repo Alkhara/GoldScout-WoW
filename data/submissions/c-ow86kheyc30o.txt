@@ -1,4 +1,4 @@
-GoldScout-export 9^ow86kheyc30o^41
+GoldScout-export 9^ow86kheyc30o^42
 597^1^0^37^37^1434^0.2409^0.0859^1^Bloodscalp Berserker^4306:1:2^
 660^2^0^37^37^1434^0.2405^0.0859^2^Bloodscalp Witch Doctor^1708:1:1^
 667^3^0^39^40^1434^0.4357^0.3564^3^Skullsplitter Warrior^1520:1:1,4306:1:2^
@@ -214,6 +214,7 @@ GoldScout-export 9^ow86kheyc30o^41
 7012^2^0^0^0^0^0.0000^0.0000^0^^11998:1:1,15251:1:1^
 7022^1^0^0^0^0^0.0000^0.0000^0^^12037:1:1,19938:1:1^
 7034^1^0^52^52^1428^0.7968^0.4525^1^Firegut Ogre Mage^^
+7039^17^0^53^55^1428^0.6193^0.3725^17^War Reaver^4552:2:2,4554:2:2,7912:7:9,8150:6:6,11266:10:10,14496:1:1^
 7047^7^0^52^52^1428^0.8651^0.3305^7^Black Broodling^5758:1:1,8146:1:1^
 7048^1^0^54^54^1428^0.5820^0.3061^1^Scalding Broodling^^
 7078^2^0^0^0^0^0.0000^0.0000^0^^12037:1:1,19937:1:1^
@@ -228,6 +229,7 @@ GoldScout-export 9^ow86kheyc30o^41
 7120^2^0^53^54^1448^0.3660^0.5523^2^Jaedenar Warlock^11515:1:1,14047:2:3^
 7125^2^0^50^51^1448^0.3689^0.5942^2^Jaedenar Hound^4583:2:2^
 7126^1^0^53^53^1448^0.3809^0.5465^1^Jaedenar Hunter^4583:1:1,11515:1:1^
+7132^6^0^53^54^1448^0.4969^0.2337^6^Toxic Horror^4791:1:1,7070:1:1,7079:2:2,7080:2:2,11515:3:3,12822:3:3^
 7136^1^0^52^53^1448^0.4093^0.3786^1^Infernal Sentry^4784:1:1,7075:1:1^
 7153^9^0^48^49^1448^0.4813^0.9134^9^Deadwood Warrior^4338:7:12^
 7154^7^0^48^49^1448^0.4773^0.9055^7^Deadwood Gardener^4338:2:3,4602:1:1,6149:1:1,248696:1:1^
@@ -313,7 +315,7 @@ GoldScout-export 9^ow86kheyc30o^41
 9879^1^0^53^54^1448^0.4128^0.3692^1^Entropic Horror^7068:1:1^
 10082^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,9523:1:4^
 10802^1^0^51^51^1425^0.5710^0.8621^1^Hitah'ya the Keeper^19064:1:1^
-10916^1^0^57^57^1448^0.6012^0.0629^1^Winterfall Runner^14047:1:2^
+10916^2^0^57^57^1452^0.2966^0.4204^1^Winterfall Runner^12829:1:1,14047:1:2^
 10928^7^0^42^43^1434^0.2833^0.8203^7^Succubus Minion^^
 11778^3^0^41^42^1414^0.3836^0.5734^3^Shadowshard Smasher^4552:1:1,4554:1:1,4784:3:3,7912:1:1,8150:1:1,14606:1:1,17756:1:1^
 11782^1^0^42^43^1414^0.3897^0.5870^1^Ambershard Destroyer^4552:1:1,4784:1:1,7912:1:1^
@@ -634,6 +636,8 @@ GoldScout-export 9^ow86kheyc30o^41
 @i^7068^Elemental Fire
 @i^7070^Elemental Water
 @i^7075^Core of Earth
+@i^7079^Globe of Water
+@i^7080^Essence of Water
 @i^7455^Knight's Legguards of the Champion
 @i^7461^Knight's Bracers of the Owl
 @i^7493^Captain's Bracers of the Boar
@@ -750,6 +754,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @i^11116^A Mangled Journal
 @i^11118^Archaedic Stone of the Bear
 @i^11203^Formula: Enchant Gloves - Advanced Mining
+@i^11266^Fractured Elemental Shard
 @i^11311^Emberscale Cape
 @i^11318^Atal'ai Haze
 @i^11386^Squishy Basilisk Eye
@@ -783,6 +788,8 @@ GoldScout-export 9^ow86kheyc30o^41
 @i^12662^Demonic Rune
 @i^12771^Empty Firewater Flask
 @i^12820^Winterfall Firewater
+@i^12822^Toxic Horror Droplet
+@i^12829^Winterfall Crate
 @i^13140^Blood Red Key
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
@@ -795,6 +802,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @i^14256^Felcloth
 @i^14268^Gaea's Cuffs of the Channeler
 @i^14484^Pattern: Brightcloth Cloak
+@i^14496^Pattern: Felcloth Hood
 @i^14606^Warden's Gloves
 @i^14662^Keeper's Hooves
 @i^14777^Ravager's Shield
@@ -1145,6 +1153,8 @@ GoldScout-export 9^ow86kheyc30o^41
 @q^7068^1:7:1
 @q^7070^1:7:1
 @q^7075^1:7:1
+@q^7079^1:7:1
+@q^7080^2:7:1
 @q^7455^2:4:0
 @q^7461^2:4:0
 @q^7493^2:4:0
@@ -1261,6 +1271,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @q^11116^2:15:0
 @q^11118^3:4:0
 @q^11203^2:9:0
+@q^11266^1:12:0
 @q^11311^3:4:0
 @q^11318^1:12:0
 @q^11386^0:15:0
@@ -1294,6 +1305,8 @@ GoldScout-export 9^ow86kheyc30o^41
 @q^12662^2:7:1
 @q^12771^1:12:0
 @q^12820^1:0:0
+@q^12822^1:12:0
+@q^12829^1:12:0
 @q^13140^1:12:0
 @q^13443^1:0:0
 @q^13446^1:0:0
@@ -1306,6 +1319,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @q^14256^1:7:1
 @q^14268^2:4:0
 @q^14484^2:9:0
+@q^14496^2:9:0
 @q^14606^2:4:0
 @q^14662^2:4:0
 @q^14777^2:4:0
@@ -2393,6 +2407,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @a^6511^131:1,133:2
 @a^6512^107:1,127:3
 @a^7034^195:1
+@a^7039^131:2,132:2,133:1,150:2,151:2,153:5,171:1,172:2
 @a^7047^116:1,117:1,135:1,136:1,137:1,158:2
 @a^7048^131:1
 @a^7100^70:2,71:5,91:3
@@ -2405,6 +2420,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @a^7120^207:1,227:1
 @a^7125^227:1,246:1
 @a^7126^207:1
+@a^7132^89:4,90:2
 @a^7136^148:1
 @a^7153^349:2,369:7
 @a^7154^349:3,369:4
@@ -2455,7 +2471,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @a^9878^168:2
 @a^9879^148:1
 @a^10802^351:1
-@a^10916^32:1
+@a^10916^165:1
 @a^10928^325:7
 @a^11778^227:3
 @a^11782^227:1
@@ -2593,6 +2609,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @t^6511^2:72
 @t^6512^4:226
 @t^7034^1:144
+@t^7039^16:551
 @t^7047^7:367
 @t^7100^10:266
 @t^7101^5:152
@@ -2604,6 +2621,7 @@ GoldScout-export 9^ow86kheyc30o^41
 @t^7120^2:323
 @t^7125^2:49
 @t^7126^1:50
+@t^7132^5:458
 @t^7136^1:105
 @t^7153^7:674
 @t^7154^3:107
