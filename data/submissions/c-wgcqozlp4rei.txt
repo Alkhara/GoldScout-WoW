@@ -1,4 +1,4 @@
-GoldScout-export 9^wgcqozlp4rei^65
+GoldScout-export 9^wgcqozlp4rei^66
 6^12^0^1^2^1429^0.4770^0.3580^12^Kobold Vermin^755:3:3,1368:1:1,2589:1:1,2652:1:1,4536:1:1,247839:3:3^
 38^20^0^3^4^1429^0.5346^0.4829^20^Defias Thug^159:1:1,752:15:15,1364:1:1,1366:1:1,1367:2:2,1368:1:1,1374:2:2,2070:4:4,2589:7:7^
 40^6^0^6^7^1429^0.4009^0.8009^6^Kobold Miner^773:1:1,1417:1:1,2589:4:7,2770:1:1,4536:2:2^
@@ -127,6 +127,10 @@ GoldScout-export 9^wgcqozlp4rei^65
 4719^4^0^35^36^1443^0.3016^0.0873^4^Slitherblade Sea Witch^6245:1:1,7072:1:1,17057:2:2^
 4723^1^0^38^38^1434^0.4261^0.1838^1^Foreman Cozzle^4306:1:2,5851:1:1,7441:1:1^
 4729^1^0^35^36^1443^0.5738^0.4515^1^Hulking Gritjaw Basilisk^1702:1:1^
+5331^9^0^42^43^1444^0.2851^0.5280^9^Hatecrest Warrior^4603:1:2,7973:3:3,9247:4:4,15215:1:1,17058:2:2^
+5332^3^0^42^42^1444^0.2935^0.5532^3^Hatecrest Wave Rider^8194:1:1^
+5335^12^0^41^42^1444^0.2894^0.5265^12^Hatecrest Screamer^3928:2:2,7973:1:1,9247:6:6,17058:2:2,213544:1:1^
+5337^1^0^42^42^1444^0.2749^0.5542^1^Hatecrest Siren^17058:1:1^
 5419^1^0^42^43^1446^0.4685^0.3034^1^Glasshide Basilisk^4093:1:1,11387:1:1^
 5616^5^0^40^40^1446^0.6046^0.2329^5^Wastewander Thief^4338:1:2,8483:2:2^
 5618^6^0^42^42^1446^0.6030^0.2397^6^Wastewander Bandit^3927:1:1,4005:1:1,4306:2:3,8483:1:1^
@@ -455,12 +459,14 @@ GoldScout-export 9^wgcqozlp4rei^65
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
 @i^8188^Explosive Shotgun
+@i^8194^Goblin Nutcracker of the Wolf
 @i^8365^Raw Mithril Head Trout
 @i^8366^Bloated Mithril Head Trout
 @i^8483^Wastewander Water Pouch
 @i^8748^Double Mail Coif
 @i^8750^Thick Leather Hat
 @i^8839^Blindweed
+@i^9247^Hatecrest Naga Scale
 @i^9259^Troll Tribal Necklace
 @i^9260^Volatile Rum
 @i^9290^Field Plate Helmet of the Monkey
@@ -507,7 +513,7 @@ GoldScout-export 9^wgcqozlp4rei^65
 @i^15163^Imposing Bracers of the Beast
 @i^15213^Mercenary Blade of the Whale
 @i^15214^Nobles Brand of Strength
-@i^15215^Furious Falchion of the Tiger
+@i^15215^Furious Falchion of the Falcon
 @i^15234^Greater Scythe of the Whale
 @i^15552^Thick Scale Shield of Fire Protection
 @i^15750^Sceptre of Light
@@ -822,12 +828,14 @@ GoldScout-export 9^wgcqozlp4rei^65
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8188^2:2:0
+@q^8194^2:2:0
 @q^8365^1:7:1
 @q^8366^2:15:0
 @q^8483^1:12:0
 @q^8748^0:4:0
 @q^8750^0:4:0
 @q^8839^1:7:1
+@q^9247^1:12:0
 @q^9259^1:15:0
 @q^9260^1:0:0
 @q^9290^2:4:0
@@ -2893,6 +2901,10 @@ GoldScout-export 9^wgcqozlp4rei^65
 @a^4719^25:2,26:2
 @a^4723^68:1
 @a^4729^191:1
+@a^5331^205:7,225:2
+@a^5332^205:1,225:2
+@a^5335^205:9,206:1,225:2
+@a^5337^225:1
 @a^5419^129:1
 @a^5616^92:5
 @a^5618^91:1,92:5
@@ -3034,6 +3046,10 @@ GoldScout-export 9^wgcqozlp4rei^65
 @t^4328^35:1918
 @t^4329^15:614
 @t^4331^19:868
+@t^5331^8:526
+@t^5332^3:37
+@t^5335^12:752
+@t^5337^1:39
 @t^5616^4:102
 @t^5618^5:97
 @t^7855^2:86
