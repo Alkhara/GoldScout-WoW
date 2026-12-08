@@ -1,6 +1,8 @@
-GoldScout-export 9^bryifwgdenf9^6
-11722^1^0^58^59^1451^0.4417^0.1552^1^Hive'Ashi Defender^6302:1:1^
-11723^2^0^58^59^1451^0.3837^0.1679^2^Hive'Ashi Sandstalker^6300:1:1,6302:1:1^
+GoldScout-export 9^bryifwgdenf9^7
+11698^2^0^57^58^1451^0.4307^0.2140^2^Hive'Ashi Stinger^6302:2:2^
+11721^1^0^57^58^1451^0.4193^0.1884^1^Hive'Ashi Worker^6302:1:1^
+11722^3^0^58^59^1451^0.4291^0.1579^3^Hive'Ashi Defender^6302:3:3,14508:1:1,248698:1:1^
+11723^3^0^58^59^1451^0.3955^0.1747^3^Hive'Ashi Sandstalker^6300:2:2,6302:1:1^
 11724^2^0^57^58^1451^0.5100^0.2769^2^Hive'Ashi Swarmer^6302:2:2,16251:1:1^
 11729^2^0^59^60^1451^0.2509^0.6152^2^Hive'Zora Hive Sister^6302:1:1,15219:1:1^
 11736^2^0^56^56^1451^0.4154^0.6198^2^Stonelash Pincer^12037:2:2,19441:1:1^
@@ -25,12 +27,14 @@ GoldScout-export 9^bryifwgdenf9^6
 @i^12037^Mystery Meat
 @i^12205^White Spider Meat
 @i^14227^Ironweb Spider Silk
+@i^14508^Pattern: Felcloth Shoulders
 @i^15219^Dimensional Blade of the Owl
 @i^15278^Solstice Staff of the Prophet
 @i^16251^Formula: Enchant Bracer - Superior Stamina
 @i^19441^Huge Venom Sac
 @i^19933^Glowing Scorpid Blood
 @i^19934^Large Scorpid Claw
+@i^248698^Waylaid Crate: Artisan Textiles
 @q^1074^0:15:0
 @q^4337^1:7:1
 @q^4585^0:15:0
@@ -47,12 +51,14 @@ GoldScout-export 9^bryifwgdenf9^6
 @q^12037^1:7:1
 @q^12205^1:7:1
 @q^14227^1:7:1
+@q^14508^2:9:0
 @q^15219^2:2:0
 @q^15278^2:2:0
 @q^16251^2:9:0
 @q^19441^1:7:1
 @q^19933^1:15:0
 @q^19934^0:15:0
+@q^248698^1:0:1
 @m^1451^Silithus
 @c^118^
 @c^724^
@@ -262,8 +268,10 @@ GoldScout-export 9^bryifwgdenf9^6
 @c^279981^
 @c^279982^
 @c^286152^
-@a^11722^68:1
-@a^11723^67:2
+@a^11698^48:1,109:1
+@a^11721^68:1
+@a^11722^68:3
+@a^11723^67:2,68:1
 @a^11724^110:2
 @a^11729^223:1,266:1
 @a^11736^248:2
@@ -272,7 +280,8 @@ GoldScout-export 9^bryifwgdenf9^6
 @a^11747^308:1,328:1
 @a^14474^244:1
 @a^14475^89:2,109:1
-@t^11723^1:292
+@t^11722^2:831
+@t^11723^2:292
 @t^11729^1:365
 @t^11736^1:25
 @t^11737^28:883
