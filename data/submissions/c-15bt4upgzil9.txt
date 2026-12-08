@@ -1,4 +1,4 @@
-GoldScout-export 9^15bt4upgzil9^108
+GoldScout-export 9^15bt4upgzil9^109
 6^16^0^1^2^1429^0.4963^0.3639^16^Alimaña kóbold^159:2:2,755:5:5,1372:1:1,2211:1:1,2589:2:2,2651:1:1,3365:1:1,247834:1:1,247839:2:2^
 30^4^0^5^6^1429^0.3883^0.7445^4^Araña del bosque^1476:2:2,2590:3:3,5465:3:5^
 38^36^0^3^4^1429^0.5477^0.4728^36^Matona Defias^159:7:7,752:12:12,828:1:1,1366:1:1,1374:1:1,1376:1:1,1377:1:1,1378:1:1,2070:7:7,2211:2:2,2589:6:6,2650:1:1,2651:1:1,2654:1:1,3363:1:1,3365:1:1^
@@ -404,6 +404,9 @@ GoldScout-export 9^15bt4upgzil9^108
 7440^10^0^55^56^1452^0.3917^0.4273^10^Vigía del cubil Nevada^3945:1:1,4425:1:1,12771:1:1,12820:1:1,14047:1:2,15264:1:1,15747:1:1^
 7441^3^0^54^55^1452^0.3986^0.4320^3^Totémico Nevada^^
 7442^13^0^53^54^1452^0.3825^0.4138^13^Abrecaminos Nevada^4425:1:1,8953:1:1,12820:1:1,14047:2:2,20742:2:2^
+7452^5^0^56^57^1452^0.6494^0.6105^5^Lechubestia enloquecida^8952:1:1,11420:1:1,15420:2:4^
+7453^6^0^57^58^1452^0.6560^0.6083^6^Lechubestia lunadón^11419:1:1,12207:1:1,12524:1:1,15420:3:6^
+7454^2^0^58^59^1452^0.6519^0.5993^2^Lechubestia rabiosa^5636:1:1,8146:1:1,12207:2:2,15420:2:4^
 7457^1^0^55^55^1452^0.5091^0.4038^1^Cardo Nevado huido^^
 7523^3^0^54^55^1452^0.5268^0.4293^3^Altonato sufrido^14047:1:1^
 7524^4^0^56^56^1452^0.5234^0.4200^4^Altonato angustiada^4426:1:1,14047:1:1^
@@ -457,7 +460,7 @@ GoldScout-export 9^15bt4upgzil9^108
 9877^2^0^55^55^1448^0.3660^0.5655^2^Príncipe Xavalis^8952:1:1^
 9878^1^0^51^52^1448^0.4204^0.3738^1^Bestia entrópica^4787:1:1^
 10648^1^0^55^55^1448^0.3914^0.2203^1^Xavaric^11668:1:1^
-10916^1^0^57^57^1448^0.6059^0.0553^1^Corredor Nevada^8766:1:1,14047:1:3^
+10916^4^0^57^57^1452^0.2806^0.3506^3^Corredor Nevada^8766:1:1,8953:1:1,12829:3:3,14047:3:9^
 10928^6^0^42^43^1434^0.2862^0.8179^6^Esbirro súcubo^^
 11075^1^0^53^53^1422^0.3694^0.5738^1^Señor de la caldera Garravil^12841:1:1,13194:1:1^
 11141^1^0^53^53^1448^0.3543^0.5929^1^Espíritu de Trey Forjaluz^^
@@ -1100,6 +1103,8 @@ GoldScout-export 9^15bt4upgzil9^108
 @i^11416^Caja torácica delicada
 @i^11417^Ala emplumada
 @i^11418^Hueso hueco de ala
+@i^11419^Huevo sin abrir misterioso
+@i^11420^Utensilio de escritura elegante
 @i^11476^Pelambre de U'cha
 @i^11478^Pelambre de gorila de Un'Goro
 @i^11479^Pelambre de vapuleador de Un'Goro
@@ -1126,10 +1131,12 @@ GoldScout-export 9^15bt4upgzil9^108
 @i^12207^Huevo gigante
 @i^12208^Carne de lobo tierna
 @i^12223^Ala de murciélago carnosa
+@i^12524^Amuleto de plumas azules
 @i^12662^Runa demoníaca
 @i^12771^Frasco vacío de aguardiente
 @i^12820^Aguardiente Nevada
 @i^12822^Gotita de horror tóxico
+@i^12829^Cajón de Nevada
 @i^12840^Piedra de la Plaga del esbirro
 @i^12841^Piedra de la Plaga del invasor
 @i^13029^Cristal umbrío
@@ -1170,6 +1177,7 @@ GoldScout-export 9^15bt4upgzil9^108
 @i^15370^Botas de Caballero Lobo de sanación
 @i^15375^Hombreras de Caballero Lobo de agilidad
 @i^15383^Guantes Garrafuria de fuerza
+@i^15420^Plumahierro
 @i^15614^Escarpes de vínculo de huesos del jabalí
 @i^15622^Coraza de malla de grifo del bandido
 @i^15629^Brazales formidables del médico
@@ -1834,6 +1842,8 @@ GoldScout-export 9^15bt4upgzil9^108
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
+@q^11419^0:15:0
+@q^11420^0:15:0
 @q^11476^1:12:0
 @q^11478^1:12:0
 @q^11479^1:12:0
@@ -1860,10 +1870,12 @@ GoldScout-export 9^15bt4upgzil9^108
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12223^1:7:1
+@q^12524^1:12:0
 @q^12662^2:7:1
 @q^12771^1:12:0
 @q^12820^1:0:0
 @q^12822^1:12:0
+@q^12829^1:12:0
 @q^12840^1:12:0
 @q^12841^1:12:0
 @q^13029^3:4:0
@@ -1904,6 +1916,7 @@ GoldScout-export 9^15bt4upgzil9^108
 @q^15370^2:4:0
 @q^15375^2:4:0
 @q^15383^2:4:0
+@q^15420^1:7:1
 @q^15614^2:4:0
 @q^15622^2:4:0
 @q^15629^2:4:0
@@ -4314,6 +4327,9 @@ GoldScout-export 9^15bt4upgzil9^108
 @a^7440^146:1,167:4,168:5
 @a^7441^167:2,168:1
 @a^7442^146:4,168:9
+@a^7452^232:1,233:1,252:1,253:2
+@a^7453^232:1,233:1,253:4
+@a^7454^233:1,252:1
 @a^7457^170:1
 @a^7523^170:3
 @a^7524^170:4
@@ -4359,7 +4375,7 @@ GoldScout-export 9^15bt4upgzil9^108
 @a^9877^227:2
 @a^9878^148:1
 @a^10648^87:1
-@a^10916^32:1
+@a^10916^125:1,145:2
 @a^10928^325:4,326:2
 @a^11075^227:1
 @a^11141^227:1
@@ -4649,6 +4665,9 @@ GoldScout-export 9^15bt4upgzil9^108
 @t^7440^2:71
 @t^7441^1:44
 @t^7442^6:457
+@t^7452^5:205
+@t^7453^5:289
+@t^7454^2:96
 @t^7523^3:110
 @t^7524^4:182
 @t^7725^15:581
@@ -4689,7 +4708,7 @@ GoldScout-export 9^15bt4upgzil9^108
 @t^9877^2:52
 @t^9878^1:338
 @t^10648^1:1
-@t^10916^1:1
+@t^10916^3:4
 @t^11075^1:1
 @t^11141^1:24
 @t^12046^1:61
