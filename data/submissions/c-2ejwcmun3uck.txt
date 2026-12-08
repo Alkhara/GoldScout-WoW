@@ -1,7 +1,8 @@
-GoldScout-export 9^2ejwcmun3uck^5
+GoldScout-export 9^2ejwcmun3uck^7
 4364^1^0^60^60^1445^0.7573^0.1373^1^Strashazkrieger^15239:1:1^
 4371^1^0^60^60^1445^0.7544^0.1315^1^Strashazsirene^^
 4374^1^0^47^50^1445^0.7102^0.1927^1^Strashazhydra^3010:1:1,7973:1:1^
+5856^11^0^43^45^1427^0.6307^0.6336^11^Glasnetzspinne^4337:1:1,4585:5:5,11725:8:22,12205:4:4,254685:1:1^
 6509^3^0^48^49^1449^0.5960^0.3556^3^Blutblütenpeitscher^785:1:1,4608:2:2,8846:1:1,11018:1:1^
 6510^3^0^51^52^1449^0.6109^0.4672^3^Blutblütenschinder^4607:2:2,11018:1:1,11116:1:1^
 6511^3^0^49^50^1449^0.6006^0.3985^3^Blutblütendrescher^4608:2:2,11116:1:1^
@@ -82,9 +83,11 @@ GoldScout-export 9^2ejwcmun3uck^5
 @i^4025^Ausbalancierter Langbogen
 @i^4026^Schildwachenmuskete
 @i^4306^Seidenstoff
+@i^4337^Dicke Spinnenseide
 @i^4338^Magiestoff
 @i^4552^Glattes Steinbruchstück
 @i^4583^Dicke fellige Mähne
+@i^4585^Tropfender Spinnenunterkiefer
 @i^4599^Räucherschinkensteak
 @i^4602^Monderntekürbis
 @i^4607^Köstlicher Höhlenschimmel
@@ -107,6 +110,8 @@ GoldScout-export 9^2ejwcmun3uck^5
 @i^10286^Herz der Wildnis
 @i^11018^Un'Goro-Erde
 @i^11116^Ein zerfleddertes Tagebuch
+@i^11725^Robuster Kristallbeinschaft
+@i^12205^Weißes Spinnenfleisch
 @i^14047^Runenstoff
 @i^14272^Gaeas Handlappen des Ältesten
 @i^14290^Arachnidenfußpolster des Zauberers
@@ -144,6 +149,7 @@ GoldScout-export 9^2ejwcmun3uck^5
 @i^251407^Pläne: Handschuhe des Rechtsprechers
 @i^252920^Muster: Panzerstulpen des Scharmützlers
 @i^254096^Muster: Vergoldete Handschuhe
+@i^254685^Muster: Sturmstoffschultern
 @i^262890^Versiegelte Verfügung des Fachmanns
 @i^273883^Ca'zass' Kopf
 @i^274028^Blutrotes Kopftuch
@@ -171,9 +177,11 @@ GoldScout-export 9^2ejwcmun3uck^5
 @q^4025^0:2:0
 @q^4026^0:2:0
 @q^4306^1:7:1
+@q^4337^1:7:1
 @q^4338^1:7:1
 @q^4552^0:15:0
 @q^4583^0:15:0
+@q^4585^0:15:0
 @q^4599^1:0:0
 @q^4602^1:0:0
 @q^4607^1:0:0
@@ -196,6 +204,8 @@ GoldScout-export 9^2ejwcmun3uck^5
 @q^10286^1:7:1
 @q^11018^1:12:0
 @q^11116^2:15:0
+@q^11725^1:12:0
+@q^12205^1:7:1
 @q^14047^1:7:1
 @q^14272^2:4:0
 @q^14290^2:4:0
@@ -233,6 +243,7 @@ GoldScout-export 9^2ejwcmun3uck^5
 @q^251407^3:9:0
 @q^252920^3:9:0
 @q^254096^3:9:0
+@q^254685^2:9:0
 @q^262890^3:0:0
 @q^273883^1:12:0
 @q^274028^1:12:0
@@ -242,6 +253,7 @@ GoldScout-export 9^2ejwcmun3uck^5
 @q^276742^3:4:0
 @q^276743^3:4:0
 @m^1414^Kalimdor
+@m^1427^Sengende Schlucht
 @m^1441^Tausend Nadeln
 @m^1445^Marschen von Dustwallow
 @m^1447^Azshara
@@ -933,6 +945,7 @@ GoldScout-export 9^2ejwcmun3uck^5
 @a^4364^55:1
 @a^4371^55:1
 @a^4374^74:1
+@a^5856^153:2,272:6,273:1,292:2
 @a^6509^131:1,151:1,153:1
 @a^6510^172:1,192:1,211:1
 @a^6511^151:2,172:1
@@ -953,6 +966,7 @@ GoldScout-export 9^2ejwcmun3uck^5
 @a^13718^227:1
 @a^237736^108:1
 @a^237738^109:1
+@t^5856^9:492
 @t^7864^1:173
 @t^11777^2:278
 @t^11778^4:759

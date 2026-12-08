@@ -1,4 +1,4 @@
-GoldScout-export 9^ee7eqavsnc89^9
+GoldScout-export 9^ee7eqavsnc89^10
 1015^2^0^23^24^1437^0.5281^0.2398^2^Highland Raptor^1697:1:1,3685:1:1,5635:1:1^
 1017^2^0^25^25^1437^0.5975^0.2807^2^Highland Scytheclaw^3685:1:1,5635:1:1^
 1018^22^0^27^28^1437^0.6922^0.3050^22^Highland Razormaw^1696:1:1,1697:5:5,3685:17:17,9797:1:1,9837:1:1,262888:1:1^
@@ -62,6 +62,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 11684^3^0^27^28^1440^0.8195^0.6355^3^Warsong Shredder^4306:2:3^
 12918^1^0^26^26^1440^0.5638^0.6357^1^Chief Murgut^1810:1:1,4306:1:2^
 251707^1^0^8^9^2521^0.5334^0.7224^1^Ornery Galestrider^4775:1:1^
+252802^5^0^8^9^2521^0.4806^0.8300^5^Hungry Bandit^774:1:1,1181:1:1,2213:1:1,2589:1:1,2645:1:1,3370:1:1,252022:1:2,252028:1:1,252032:1:2,267474:1:2^
 252820^3^0^8^8^2521^0.5125^0.7406^3^Bandit Highwayman^252022:1:2,252031:2:3^
 253282^5^0^8^9^2521^0.5142^0.6670^5^Shriekling Fledgling^818:1:1,1417:1:1,3299:5:5,211786:1:1^
 253283^1^0^9^9^2521^0.5236^0.6581^1^Shriekling Matriarch^257107:1:1^
@@ -70,12 +71,14 @@ GoldScout-export 9^ee7eqavsnc89^9
 276415^2^0^9^10^2521^0.4723^0.6977^2^Windshaper Guardian^4540:2:2^
 276416^1^0^9^10^2521^0.4774^0.6985^1^Windshaper Elementalist^159:1:1,211785:1:1^
 @i^159^Refreshing Spring Water
+@i^774^Malachite
 @i^818^Tigerseye
 @i^878^Fist-sized Spinneret
 @i^929^Healing Potion
 @i^1015^Lean Wolf Flank
 @i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
+@i^1181^Scroll of Spirit
 @i^1205^Melon Juice
 @i^1417^Beaten Battle Axe
 @i^1477^Scroll of Agility II
@@ -87,6 +90,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 @i^1803^Tough Leather Belt
 @i^1810^Tough Leather Armor
 @i^2072^Dwarven Magestaff of the Wolf
+@i^2213^Worn Large Shield
 @i^2222^Tower Shield
 @i^2251^Gooey Spider Leg
 @i^2290^Scroll of Intellect II
@@ -95,6 +99,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 @i^2452^Swiftthistle
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2645^Loose Chain Gloves
 @i^2675^Crawler Claw
 @i^2766^Deft Stiletto
 @i^2782^Mishandled Recurve Bow
@@ -106,6 +111,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 @i^3299^Fractured Canine
 @i^3301^Sharp Canine
 @i^3356^Kingsblood
+@i^3370^Patchwork Belt
 @i^3385^Lesser Mana Potion
 @i^3402^Soft Patch of Fur
 @i^3685^Raptor Egg
@@ -159,19 +165,24 @@ GoldScout-export 9^ee7eqavsnc89^9
 @i^211855^Scroll: STHENIC LUNATE
 @i^213422^Illegible Recipe
 @i^252022^Galestrider Jerky
+@i^252028^Fresh Gustberry Bread
 @i^252031^Crisp Spring Water
+@i^252032^Red Delicious Stormapple
 @i^257107^Shriekling Matriarch's Head
 @i^257941^Windsong Crawler Meat
 @i^262888^Sealed Journeyman's Writ
+@i^267474^Galeswept Forestshroom
 @i^279505^Jagged Orcish Sword
 @i^279507^Curved Orcish Dagger
 @q^159^1:0:0
+@q^774^2:7:1
 @q^818^2:7:1
 @q^878^0:7:0
 @q^929^1:0:0
 @q^1015^1:7:1
 @q^1074^0:15:0
 @q^1081^1:7:1
+@q^1181^1:0:0
 @q^1205^1:0:0
 @q^1417^0:2:0
 @q^1477^1:0:0
@@ -183,6 +194,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 @q^1803^0:4:0
 @q^1810^0:4:0
 @q^2072^2:2:0
+@q^2213^0:4:0
 @q^2222^0:4:0
 @q^2251^1:7:1
 @q^2290^1:0:0
@@ -191,6 +203,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 @q^2452^1:7:1
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2645^0:4:0
 @q^2675^1:7:1
 @q^2766^0:2:0
 @q^2782^0:2:0
@@ -202,6 +215,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 @q^3299^0:15:0
 @q^3301^0:15:0
 @q^3356^1:7:1
+@q^3370^0:4:0
 @q^3385^1:0:0
 @q^3402^0:15:0
 @q^3685^1:7:1
@@ -255,10 +269,13 @@ GoldScout-export 9^ee7eqavsnc89^9
 @q^211855^1:0:0
 @q^213422^1:12:0
 @q^252022^1:0:0
+@q^252028^1:0:0
 @q^252031^1:0:0
+@q^252032^1:0:0
 @q^257107^1:12:0
 @q^257941^1:12:0
 @q^262888^3:0:0
+@q^267474^1:0:0
 @q^279505^1:2:0
 @q^279507^1:2:0
 @m^1417^Arathi Highlands
@@ -1559,6 +1576,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 @a^11684^217:1,237:1,334:1
 @a^12918^251:1
 @a^251707^290:1
+@a^252802^329:5
 @a^252820^289:1,290:1,310:1
 @a^253282^270:5
 @a^253283^270:1
@@ -1622,6 +1640,7 @@ GoldScout-export 9^ee7eqavsnc89^9
 @t^11683^10:277
 @t^11684^3:314
 @t^12918^1:36
+@t^252802^4:163
 @t^252820^3:153
 @t^253282^4:132
 @t^254588^4:299
