@@ -1,4 +1,4 @@
-GoldScout-export 9^tht0xw0ej5yi^34
+GoldScout-export 9^tht0xw0ej5yi^35
 36^5^0^11^12^1436^0.4894^0.3363^5^Harvest Golem^732:1:1,814:2:2,1734:1:1,4359:1:1,255007:1:1^
 46^5^0^9^10^1429^0.7841^0.7359^5^Murloc Forager^779:1:1,3373:1:1^
 95^35^0^11^12^1436^0.4662^0.3497^35^Defias Smuggler^414:3:3,829:6:6,858:3:3,955:1:1,1179:1:1,1181:1:1,1498:1:1,1507:1:1,1514:1:1,1737:1:1,2589:12:25,2778:2:2,3375:1:1^
@@ -81,6 +81,8 @@ GoldScout-export 9^tht0xw0ej5yi^34
 1988^13^0^2^3^1438^0.5607^0.4586^13^Grell^117:3:3,1369:1:1,1380:1:1,2589:5:5,2654:1:1,3297:8:8^
 2031^8^0^1^1^1438^0.6179^0.4222^8^Young Nightsaber^2211:2:2,2656:1:1,4865:5:5,7073:4:4,7074:3:3^
 2032^7^0^2^2^1438^0.6180^0.3853^7^Mangy Nightsaber^1370:1:1,2653:1:1,3365:1:1,4865:2:2,7073:3:3,7074:2:2^
+2201^1^0^12^12^1439^0.3645^0.5067^1^Greymist Raider^^
+2231^12^0^9^10^1439^0.3563^0.4754^12^Pygmy Tide Crawler^2674:5:5,2675:3:3,4564:1:1,4874:5:5,5385:6:6,5506:2:2,5523:4:4^
 2655^2^0^46^47^1425^0.5690^0.4294^2^Green Sludge^20763:1:1^
 2656^5^0^47^48^1425^0.5809^0.4097^5^Jade Ooze^3671:2:2,3676:2:2,20767:1:1^
 4364^3^0^59^60^1445^0.7618^0.2088^3^Strashaz Warrior^7973:1:1,8959:1:1,15430:1:1,15683:1:1^
@@ -583,6 +585,8 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @i^2662^Ribbly's Quiver
 @i^2671^Wendigo Mane
 @i^2672^Stringy Wolf Meat
+@i^2674^Crawler Meat
+@i^2675^Crawler Claw
 @i^2676^Shimmerweed
 @i^2773^Cracked Shortbow
 @i^2777^Feeble Shortbow
@@ -666,6 +670,7 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @i^4560^Fine Scimitar
 @i^4561^Scalping Tomahawk of Magic
 @i^4563^Billy Club
+@i^4564^Spiked Club of the Wolf
 @i^4577^Compact Shotgun
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
@@ -679,12 +684,15 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @i^4813^Small Leather Collar
 @i^4814^Discolored Fang
 @i^4865^Ruined Pelt
+@i^4874^Clean Fishbones
 @i^4877^Stone Arrowhead
 @i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
 @i^5166^Webwood Venom Sac
+@i^5385^Crawler Leg
 @i^5446^Broken Elemental Bracer
 @i^5465^Small Spider Leg
+@i^5506^Beady Eye Stalk
 @i^5523^Small Barnacled Clam
 @i^5636^Delicate Feather
 @i^5744^Pale Skinner
@@ -1621,6 +1629,8 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @q^2662^2:11:0
 @q^2671^1:12:0
 @q^2672^1:7:1
+@q^2674^1:7:1
+@q^2675^1:7:1
 @q^2676^1:12:0
 @q^2773^0:2:0
 @q^2777^0:2:0
@@ -1704,6 +1714,7 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @q^4560^1:2:0
 @q^4561^2:2:0
 @q^4563^1:2:0
+@q^4564^2:2:0
 @q^4577^2:2:0
 @q^4583^0:15:0
 @q^4584^0:15:0
@@ -1717,12 +1728,15 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @q^4813^0:15:0
 @q^4814^0:15:0
 @q^4865^0:15:0
+@q^4874^0:15:0
 @q^4877^0:15:0
 @q^5117^1:12:0
 @q^5128^0:15:0
 @q^5166^1:12:0
+@q^5385^1:12:0
 @q^5446^0:15:0
 @q^5465^1:7:1
+@q^5506^0:15:0
 @q^5523^1:7:0
 @q^5636^0:15:0
 @q^5744^2:2:0
@@ -2578,6 +2592,7 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @m^1432^Loch Modan
 @m^1436^Westfall
 @m^1438^Teldrassil
+@m^1439^Darkshore
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1448^Felwood
@@ -3041,6 +3056,8 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @a^1988^191:13
 @a^2031^152:1,172:7
 @a^2032^152:7
+@a^2201^207:1
+@a^2231^167:1,186:1,187:8,207:2
 @a^2655^171:2
 @a^2656^151:1,171:4
 @a^4364^75:1,95:2
@@ -3189,6 +3206,8 @@ GoldScout-export 9^tht0xw0ej5yi^34
 @t^1397^6:456
 @t^1426^8:181
 @t^1961^1:35
+@t^2201^1:32
+@t^2231^11:610
 @t^6093^1:402
 @t^6123^14:326
 @t^6124^2:11
