@@ -1,4 +1,4 @@
-GoldScout-export 9^xuwlns6t04c5^43
+GoldScout-export 9^xuwlns6t04c5^44
 92^2^0^39^40^1418^0.4225^0.8220^2^Rock Elemental^4552:1:1,4553:1:1,4784:1:1,8150:1:1^
 674^2^0^41^41^1434^0.4138^0.4312^2^Venture Co. Strip Miner^1630:1:1^
 678^2^0^44^44^1434^0.5132^0.2802^2^Mosh'Ogg Mauler^4338:1:4^
@@ -220,6 +220,8 @@ GoldScout-export 9^xuwlns6t04c5^43
 7872^6^0^33^34^1413^0.4765^0.9197^6^Death's Head Cultist^4306:2:3^
 7873^12^0^33^34^1413^0.4783^0.9243^12^Razorfen Battleguard^2592:2:8,3784:1:1,4306:5:14,14401:1:1,248688:1:1^
 7874^7^0^33^34^1413^0.4765^0.9286^4^Razorfen Thornweaver^1708:1:1,15130:1:1,15232:1:1^
+7885^1^0^53^54^1447^0.6803^0.9085^1^Spitelash Battlemaster^^
+7886^55^0^54^55^1447^0.6904^0.8767^55^Spitelash Enchantress^3973:1:1,5758:1:1,7973:24:24,8081:1:1,8082:1:1,8766:1:1,8959:4:7,13823:1:1,15217:1:1,262890:1:1^
 7995^2^0^51^51^1425^0.5860^0.7835^2^Vile Priestess Hexx^4338:1:1,9472:1:1^
 8120^1^0^0^0^0^0.0000^0.0000^0^^4093:1:1^
 8127^1^0^0^0^0^0.0000^0.0000^0^^9379:1:1^
@@ -586,6 +588,7 @@ GoldScout-export 9^xuwlns6t04c5^43
 @i^3970^Smooth Leather Boots
 @i^3971^Smooth Leather Bracers
 @i^3972^Smooth Cloak
+@i^3973^Smooth Leather Gloves
 @i^3986^Protective Pavise
 @i^3989^Blocking Targe
 @i^3994^Laminated Scale Bracers
@@ -687,6 +690,8 @@ GoldScout-export 9^xuwlns6t04c5^43
 @i^7973^Big-mouth Clam
 @i^8009^Dentrium Power Stone
 @i^8052^An'Alleum Power Stone
+@i^8081^Light Plate Belt
+@i^8082^Light Plate Boots
 @i^8083^Light Plate Bracers
 @i^8107^Hibernal Boots
 @i^8119^Heraldic Breastplate
@@ -714,6 +719,7 @@ GoldScout-export 9^xuwlns6t04c5^43
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
+@i^8959^Raw Spinefin Halibut
 @i^9238^Uncracked Scarab Shell
 @i^9242^Ancient Tablet
 @i^9243^Shriveled Heart
@@ -955,7 +961,7 @@ GoldScout-export 9^xuwlns6t04c5^43
 @i^15183^Praetorian Cloak of the Elder
 @i^15191^Grand Belt of the Gorilla
 @i^15213^Mercenary Blade of Intellect
-@i^15217^Widow Blade of the Bandit
+@i^15217^Widow Blade of the Monkey
 @i^15232^Hacking Cleaver of the Bandit
 @i^15235^Crescent Edge of Arcane Protection
 @i^15236^Moon Cleaver of the Hierophant
@@ -1216,6 +1222,7 @@ GoldScout-export 9^xuwlns6t04c5^43
 @q^3970^0:4:0
 @q^3971^0:4:0
 @q^3972^0:4:0
+@q^3973^0:4:0
 @q^3986^0:4:0
 @q^3989^0:4:0
 @q^3994^0:4:0
@@ -1317,6 +1324,8 @@ GoldScout-export 9^xuwlns6t04c5^43
 @q^7973^1:7:0
 @q^8009^1:12:0
 @q^8052^1:12:0
+@q^8081^0:4:0
+@q^8082^0:4:0
 @q^8083^0:4:0
 @q^8107^2:4:0
 @q^8119^2:4:0
@@ -1344,6 +1353,7 @@ GoldScout-export 9^xuwlns6t04c5^43
 @q^8950^1:0:0
 @q^8952^1:0:0
 @q^8953^1:0:0
+@q^8959^1:7:1
 @q^9238^1:12:0
 @q^9242^0:15:0
 @q^9243^2:4:0
@@ -2649,6 +2659,8 @@ GoldScout-export 9^xuwlns6t04c5^43
 @a^7872^349:2,369:4
 @a^7873^349:3,369:9
 @a^7874^369:4
+@a^7885^373:1
+@a^7886^333:14,334:4,353:2,354:12,373:18,374:5
 @a^7995^311:2
 @a^8525^230:2
 @a^8528^154:1
@@ -2754,6 +2766,7 @@ GoldScout-export 9^xuwlns6t04c5^43
 @t^7460^1:17
 @t^7523^7:657
 @t^7524^6:209
+@t^7886^39:2613
 @t^8525^2:544
 @t^8531^2:117
 @t^8538^1:67
