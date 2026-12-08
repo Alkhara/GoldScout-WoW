@@ -1,4 +1,4 @@
-GoldScout-export 9^93mpzuhvdwdq^5
+GoldScout-export 9^93mpzuhvdwdq^6
 681^1^0^30^31^1434^0.3508^0.1374^1^Young Stranglethorn Tiger^12202:1:1^
 683^2^0^30^31^1434^0.4196^0.1118^2^Young Panther^1687:1:1,211853:1:1^
 690^1^0^40^40^1434^0.3838^0.4077^1^Cold Eye Basilisk^3918:1:1^
@@ -27,6 +27,15 @@ GoldScout-export 9^93mpzuhvdwdq^5
 1364^1^0^34^34^1437^0.4651^0.1882^1^Balgaras the Foul^3639:1:1,4306:1:2,8746:1:1^
 1550^1^0^42^42^1434^0.3868^0.4533^1^Thrashtail Basilisk^11386:1:1^
 1561^1^0^40^40^1434^0.2946^0.7181^1^Bloodsail Raider^4306:1:1^
+1663^1^0^0^0^0^0.0000^0.0000^0^^273820:1:1^
+1666^1^0^0^0^0^0.0000^0.0000^0^^273807:1:1^
+1696^1^0^0^0^0^0.0000^0.0000^0^^251347:1:1,273806:1:1^
+1706^3^0^0^0^0^0.0000^0.0000^0^^2592:2:4^
+1707^6^0^0^0^0^0.0000^0.0000^0^^2592:1:3,248707:1:1^
+1708^7^0^0^0^0^0.0000^0.0000^0^^2589:1:5,2782:1:1,3065:1:1,4306:1:1^
+1711^2^0^0^0^0^0.0000^0.0000^0^^929:1:1,2592:1:4,7558:1:1^
+1715^1^0^0^0^0^0.0000^0.0000^0^^1820:1:1,3385:1:1^
+1716^1^0^0^0^0^0.0000^0.0000^0^^273829:1:1^
 2091^1^0^32^32^1437^0.5437^0.5475^1^Chieftain Nek'rosh^1205:1:1,3625:1:1,4306:1:1^
 2368^1^0^29^29^1424^0.6030^0.7518^1^Daggerspine Shorestalker^5524:1:1,7072:1:1,17058:1:1^
 2369^10^0^30^31^1424^0.5697^0.6834^10^Daggerspine Shorehunter^1205:1:1,5524:2:2,17057:2:2,17058:4:4,248689:1:1^
@@ -106,16 +115,20 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @i^1785^Cross-stitched Shoulderpads
 @i^1804^Tough Leather Boots
 @i^1806^Tough Cloak
+@i^1820^Wooden Maul
 @i^1825^Bulky Bludgeon
 @i^1827^Meat Cleaver
 @i^1829^Short Cutlass
 @i^2221^Targe Shield
 @i^2251^Gooey Spider Leg
+@i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2629^Intrepid Strongbox Key
 @i^2766^Deft Stiletto
+@i^2782^Mishandled Recurve Bow
 @i^2785^Stiff Recurve Bow
 @i^3047^Lambent Scale Gloves
+@i^3065^Bright Boots
 @i^3179^Cracked Dragon Molting
 @i^3182^Spider's Silk
 @i^3203^Dense Triangle Mace
@@ -123,6 +136,7 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @i^3337^Dragonmaw War Banner
 @i^3349^Sida's Bag
 @i^3356^Kingsblood
+@i^3385^Lesser Mana Potion
 @i^3619^Snellig's Snuffbox
 @i^3625^Nek'rosh's Head
 @i^3639^Ear of Balgaras
@@ -178,6 +192,7 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @i^6986^Crimson Lotus
 @i^7072^Naga Scale
 @i^7356^Elder's Cloak of the Boar
+@i^7558^Shimmering Stave of the Wolf
 @i^7561^Schematic: Goblin Jumper Cables
 @i^8186^Dire Wand
 @i^8196^Ebon Scimitar of the Bear
@@ -204,6 +219,8 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248706^Waylaid Crate: Journeyman Ingots
+@i^248707^Waylaid Crate: Journeyman Parts
+@i^251347^Plans: Protector's Chain Leggings
 @i^255723^Manual: Greater Healing Potion
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
@@ -217,6 +234,10 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @i^273022^Supple Bellyskin Leggings
 @i^273026^Garb of Florid Feathers
 @i^273029^Golemsight Long Gun
+@i^273806^Dark Horde Band
+@i^273807^Demolition Girdle
+@i^273820^Nightskulker Ring
+@i^273829^Concealed Hand Crossbow
 @i^279537^Rotheap Innards
 @i^279993^Titanic Keystone
 @i^280103^Razormaw Incisor
@@ -246,16 +267,20 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @q^1785^0:4:0
 @q^1804^0:4:0
 @q^1806^0:4:0
+@q^1820^0:2:0
 @q^1825^0:2:0
 @q^1827^0:2:0
 @q^1829^0:2:0
 @q^2221^0:4:0
 @q^2251^1:7:1
+@q^2589^1:7:1
 @q^2592^1:7:1
 @q^2629^1:13:0
 @q^2766^0:2:0
+@q^2782^0:2:0
 @q^2785^0:2:0
 @q^3047^2:4:0
+@q^3065^2:4:0
 @q^3179^0:15:0
 @q^3182^1:7:1
 @q^3203^3:2:0
@@ -263,6 +288,7 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @q^3337^1:12:0
 @q^3349^1:12:0
 @q^3356^1:7:1
+@q^3385^1:0:0
 @q^3619^1:12:0
 @q^3625^1:12:0
 @q^3639^1:12:0
@@ -318,6 +344,7 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @q^6986^0:15:0
 @q^7072^1:7:1
 @q^7356^2:4:0
+@q^7558^2:4:0
 @q^7561^1:9:0
 @q^8186^2:2:0
 @q^8196^2:2:0
@@ -344,6 +371,8 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @q^248689^1:0:1
 @q^248693^1:0:1
 @q^248706^2:0:1
+@q^248707^2:0:1
+@q^251347^3:9:0
 @q^255723^2:9:0
 @q^262888^3:0:0
 @q^262889^3:0:0
@@ -357,6 +386,10 @@ GoldScout-export 9^93mpzuhvdwdq^5
 @q^273022^3:4:0
 @q^273026^3:4:0
 @q^273029^3:2:0
+@q^273806^3:4:0
+@q^273807^3:4:0
+@q^273820^3:4:0
+@q^273829^3:2:0
 @q^279537^1:15:0
 @q^279993^1:12:0
 @q^280103^1:12:0

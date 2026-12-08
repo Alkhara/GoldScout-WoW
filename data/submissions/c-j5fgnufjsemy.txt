@@ -1,4 +1,4 @@
-GoldScout-export 9^j5fgnufjsemy^30
+GoldScout-export 9^j5fgnufjsemy^32
 94^1^0^5^6^1429^0.3910^0.5462^1^Defias Cutpurse^2589:1:1^
 1783^64^0^50^51^1422^0.4147^0.6457^64^Skeletal Flayer^3995:1:1,4426:1:1,7972:6:6,8766:1:1,8948:4:4,9296:1:1,10306:1:1,12840:13:13,13446:1:1,13816:1:1,13825:1:1,14047:22:32,248698:1:1,248711:1:1^
 1784^25^0^51^52^1422^0.3769^0.5639^25^Skeletal Sorcerer^7972:1:1,8316:1:1,8948:4:4,12840:6:6,13446:1:1,14047:4:5,248697:1:1,248699:1:1^
@@ -21,6 +21,9 @@ GoldScout-export 9^j5fgnufjsemy^30
 1824^12^0^54^55^1422^0.5664^0.5485^12^Plague Lurker^1074:4:4,4337:1:1,4585:4:4,10285:3:3,12205:4:4,14227:1:1,19441:3:3^
 1833^2^0^55^55^1422^0.4791^0.3385^2^Scarlet Knight^14047:2:3^
 1884^4^0^54^56^1422^0.4783^0.3349^4^Scarlet Lumberjack^^
+1984^3^0^1^1^1438^0.5722^0.4185^3^Young Thistle Boar^4865:3:3^
+1985^5^0^2^3^1438^0.5619^0.3745^5^Thistle Boar^117:3:3,4865:2:2,7098:1:1^
+1986^1^0^3^3^1438^0.5608^0.3347^1^Webwood Spider^1476:1:1^
 2559^1^0^30^30^1417^0.4882^0.4850^1^Highland Strider^3685:1:1^
 2760^2^0^39^39^1417^0.2582^0.3042^2^Burning Exile^4479:1:1,7068:1:1^
 2762^4^0^38^39^1417^0.5166^0.5017^4^Thundering Exile^4480:2:2,7069:1:1^
@@ -232,8 +235,10 @@ GoldScout-export 9^j5fgnufjsemy^30
 264570^14^0^60^60^2482^0.7733^0.4555^14^Blackthorne Adept^8766:2:2,8952:3:3,14047:4:7,273828:1:1^
 276138^1^0^56^56^2482^0.4958^0.6940^1^Subjugated Assistant^^
 278137^1^0^56^56^2482^0.6607^0.7215^1^Fungal Bloom^^
+@i^117^Tough Jerky
 @i^785^Mageroyal
 @i^1074^Hard Spider Leg Tip
+@i^1476^Snapped Spider Limb
 @i^1497^Calico Cloak
 @i^1511^Commoner's Sword
 @i^1512^Crude Battle Axe
@@ -306,6 +311,7 @@ GoldScout-export 9^j5fgnufjsemy^30
 @i^4638^Reinforced Steel Lockbox
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
 @i^5119^Fine Loose Hair
@@ -332,6 +338,7 @@ GoldScout-export 9^j5fgnufjsemy^30
 @i^7077^Heart of Fire
 @i^7079^Globe of Water
 @i^7080^Essence of Water
+@i^7098^Splintered Tusk
 @i^7910^Star Ruby
 @i^7972^Ichor of Undeath
 @i^7973^Big-mouth Clam
@@ -511,8 +518,10 @@ GoldScout-export 9^j5fgnufjsemy^30
 @i^281241^Chillwind Chimaera Fur
 @i^281242^Winterspring Owl Feather
 @i^282028^Broken Frond of Celastrus
+@q^117^1:0:0
 @q^785^1:7:1
 @q^1074^0:15:0
+@q^1476^0:15:0
 @q^1497^0:4:0
 @q^1511^0:2:0
 @q^1512^0:2:0
@@ -585,6 +594,7 @@ GoldScout-export 9^j5fgnufjsemy^30
 @q^4638^2:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
 @q^5119^0:15:0
@@ -611,6 +621,7 @@ GoldScout-export 9^j5fgnufjsemy^30
 @q^7077^1:7:1
 @q^7079^1:7:1
 @q^7080^2:7:1
+@q^7098^0:15:0
 @q^7910^2:7:1
 @q^7972^1:7:1
 @q^7973^1:7:0
@@ -794,6 +805,7 @@ GoldScout-export 9^j5fgnufjsemy^30
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1429^Elwynn Forest
+@m^1438^Teldrassil
 @m^1440^Ashenvale
 @m^1447^Azshara
 @m^1448^Felwood
@@ -2016,6 +2028,9 @@ GoldScout-export 9^j5fgnufjsemy^30
 @a^1824^190:2,210:1,211:2,212:1,231:3,250:1,251:2
 @a^1833^129:2
 @a^1884^129:4
+@a^1984^171:3
+@a^1985^151:5
+@a^1986^131:1
 @a^2559^189:1
 @a^2760^104:1,125:1
 @a^2762^190:1,210:3
@@ -2240,6 +2255,9 @@ GoldScout-export 9^j5fgnufjsemy^30
 @t^1824^12:987
 @t^1833^2:100
 @t^1884^4:159
+@t^1984^1:19
+@t^1985^5:120
+@t^1986^1:35
 @t^2760^2:570
 @t^2762^4:300
 @t^3560^11:440
