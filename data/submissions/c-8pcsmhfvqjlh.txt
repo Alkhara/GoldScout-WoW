@@ -1,4 +1,4 @@
-GoldScout-export 9^8pcsmhfvqjlh^4
+GoldScout-export 9^8pcsmhfvqjlh^5
 4663^3^0^30^31^1443^0.5553^0.3021^3^Burning Blade Augur^4306:1:2,211247:1:1^
 4665^3^0^31^32^1443^0.5502^0.2720^3^Burning Blade Adept^3385:1:1,4306:1:2^
 4666^4^0^31^32^1443^0.5508^0.2772^4^Burning Blade Felsworn^4306:2:4^
@@ -15,8 +15,8 @@ GoldScout-export 9^8pcsmhfvqjlh^4
 5258^4^0^43^44^1444^0.7188^0.5665^4^Woodpaw Alpha^4306:1:2^
 5272^1^0^45^45^1444^0.6194^0.5166^1^Grizzled Ironfur Bear^11409:1:1^
 5287^3^0^43^44^1444^0.7160^0.5598^3^Longtooth Howler^4583:1:1,4584:1:1,12203:2:2,12208:2:2^
-11562^1^0^33^33^1443^0.3532^0.3447^1^Drysnap Crawler^^
-11563^2^0^34^34^1443^0.3296^0.2982^2^Drysnap Pincer^17057:1:1^
+11562^4^0^33^34^1443^0.3178^0.3323^4^Drysnap Crawler^3814:1:1,15878:1:1^
+11563^3^0^34^35^1443^0.3221^0.3035^3^Drysnap Pincer^17057:1:1^
 11876^1^0^37^37^1443^0.5517^0.2657^1^Demon Spirit^13542:1:1^
 12347^3^0^30^32^1443^0.3290^0.2815^3^Enraged Reef Crawler^2674:1:1,3010:1:1,5569:1:1,17057:1:1^
 12369^1^0^38^38^1443^0.2803^0.0590^1^Lord Kragaru^15803:1:1^
@@ -27,6 +27,7 @@ GoldScout-export 9^8pcsmhfvqjlh^4
 @i^3010^Fine Sand
 @i^3385^Lesser Mana Potion
 @i^3781^Broad Claymore
+@i^3814^Double Mail Shoulderpads
 @i^3827^Mana Potion
 @i^4004^Overlinked Chain Gloves
 @i^4306^Silk Cloth
@@ -45,6 +46,7 @@ GoldScout-export 9^8pcsmhfvqjlh^4
 @i^13542^Demon Box
 @i^13758^Raw Redgill
 @i^15803^Book of the Ancients
+@i^15878^Rackmore's Silver Key
 @i^15881^Rackmore's Golden Key
 @i^16967^Feralas Ahi
 @i^17057^Shiny Fish Scales
@@ -58,6 +60,7 @@ GoldScout-export 9^8pcsmhfvqjlh^4
 @q^3010^0:15:0
 @q^3385^1:0:0
 @q^3781^0:2:0
+@q^3814^0:4:0
 @q^3827^1:0:0
 @q^4004^0:4:0
 @q^4306^1:7:1
@@ -76,6 +79,7 @@ GoldScout-export 9^8pcsmhfvqjlh^4
 @q^13542^1:12:0
 @q^13758^1:7:1
 @q^15803^1:12:0
+@q^15878^1:12:0
 @q^15881^1:12:0
 @q^16967^1:15:0
 @q^17057^1:15:0
@@ -1238,8 +1242,8 @@ GoldScout-export 9^8pcsmhfvqjlh^4
 @a^5258^234:4
 @a^5272^212:1
 @a^5287^213:1,234:2
-@a^11562^127:1
-@a^11563^106:1,126:1
+@a^11562^126:3,127:1
+@a^11563^106:1,126:2
 @a^11876^111:1
 @a^12347^86:1,106:1,126:1
 @a^12369^25:1
@@ -1253,7 +1257,7 @@ GoldScout-export 9^8pcsmhfvqjlh^4
 @t^4716^1:70
 @t^4718^1:25
 @t^4719^2:57
-@t^11562^1:49
+@t^11562^4:139
 @t^11563^2:455
 @t^11876^1:8
 @t^12347^3:125

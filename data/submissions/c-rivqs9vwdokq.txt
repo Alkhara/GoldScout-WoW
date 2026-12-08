@@ -1,4 +1,4 @@
-GoldScout-export 9^rivqs9vwdokq^57
+GoldScout-export 9^rivqs9vwdokq^58
 232^1^1^23^23^1424^0.3366^0.3664^1^Farmer Ray^1210:1:1,1485:1:1,3692:1:1^16882:1:1
 499^1^0^29^29^1431^0.4451^0.6646^1^Watcher Paige^^
 587^3^0^33^34^1434^0.2928^0.2060^3^Bloodscalp Warrior^3915:1:1,4306:1:1^
@@ -94,6 +94,9 @@ GoldScout-export 9^rivqs9vwdokq^57
 3767^8^2^27^28^1440^0.8060^0.4922^8^Bleakheart Trickster^1805:1:1,4306:2:4,5481:3:3,16646:1:1^
 3770^13^0^27^28^1440^0.8123^0.4994^13^Bleakheart Shadowstalker^2592:1:1,3380:2:2,3770:1:1,4306:5:6,5481:4:4,16649:1:1^
 3771^8^4^26^27^1440^0.7991^0.5004^8^Bleakheart Hellcaller^1805:1:1,3385:1:1,3770:1:1,4306:4:7,5481:5:5^5375:2:2,16882:1:1
+3809^2^0^21^21^1440^0.3960^0.6289^2^Ashenvale Bear^3730:1:1,11406:1:1,250182:1:1^
+3817^1^0^22^23^1440^0.4020^0.6326^1^Shadowhorn Stag^5566:1:1^
+3824^1^0^23^24^1440^0.5529^0.6933^1^Ghostpaw Howler^1015:1:1,3301:1:1^
 3851^1^0^0^0^0^0.0000^0.0000^0^^1815:1:1^
 3853^2^0^0^0^0^0.0000^0.0000^0^^3184:1:1^
 3854^1^0^0^0^0^0.0000^0.0000^0^^1738:1:1^
@@ -360,6 +363,7 @@ GoldScout-export 9^rivqs9vwdokq^57
 @i^3280^Battle Chain Bracers
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
+@i^3301^Sharp Canine
 @i^3378^Brocade Belt
 @i^3380^Cross-stitched Belt
 @i^3385^Lesser Mana Potion
@@ -458,6 +462,7 @@ GoldScout-export 9^rivqs9vwdokq^57
 @i^5448^Fractured Elemental Bracer
 @i^5481^Satyr Horns
 @i^5524^Thick-shelled Clam
+@i^5566^Broken Antler
 @i^5567^Silver Hook
 @i^5569^Seaweed
 @i^5635^Sharp Claw
@@ -601,6 +606,7 @@ GoldScout-export 9^rivqs9vwdokq^57
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248704^Waylaid Crate: Apprentice Parts
+@i^250182^Recipe: Bear Brisket
 @i^251349^Plans: Crusader's Chain Leggings
 @i^253938^Pattern: Filigreed Pristine Leggings
 @i^256037^Grass Clippings
@@ -732,6 +738,7 @@ GoldScout-export 9^rivqs9vwdokq^57
 @q^3280^1:4:0
 @q^3299^0:15:0
 @q^3300^0:15:0
+@q^3301^0:15:0
 @q^3378^0:4:0
 @q^3380^0:4:0
 @q^3385^1:0:0
@@ -830,6 +837,7 @@ GoldScout-export 9^rivqs9vwdokq^57
 @q^5448^0:15:0
 @q^5481^1:12:0
 @q^5524^1:7:0
+@q^5566^0:15:0
 @q^5567^0:15:0
 @q^5569^0:15:0
 @q^5635^1:7:1
@@ -973,6 +981,7 @@ GoldScout-export 9^rivqs9vwdokq^57
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248704^2:0:1
+@q^250182^1:9:0
 @q^251349^3:9:0
 @q^253938^3:9:0
 @q^256037^0:15:0
@@ -2461,6 +2470,9 @@ GoldScout-export 9^rivqs9vwdokq^57
 @a^3767^196:7,216:1
 @a^3770^196:9,216:4
 @a^3771^195:2,215:4,216:2
+@a^3809^247:2
+@a^3817^248:1
+@a^3824^271:1
 @a^3917^289:3,290:3
 @a^3988^214:2,235:1
 @a^3989^213:1,232:1
@@ -2627,6 +2639,8 @@ GoldScout-export 9^rivqs9vwdokq^57
 @t^3767^8:336
 @t^3770^13:779
 @t^3771^8:240
+@t^3809^2:925
+@t^3817^1:20
 @t^3917^6:246
 @t^3988^3:250
 @t^3989^1:136
