@@ -1,4 +1,4 @@
-GoldScout-export 9^6oqy3kld17pf^45
+GoldScout-export 9^6oqy3kld17pf^46
 1111^1^0^21^22^1437^0.5206^0.6527^1^Leech Stalker^878:1:1,1081:1:1,3174:1:1^
 1501^11^0^1^1^1420^0.3130^0.6385^11^Mindless Zombie^159:3:3,1367:1:1,2653:1:1,4604:1:1^
 1502^13^0^1^2^1420^0.3192^0.6367^13^Wretched Zombie^1370:1:1,2589:2:2,2649:1:1,3365:1:1^
@@ -121,8 +121,11 @@ GoldScout-export 9^6oqy3kld17pf^45
 4124^1^0^28^28^1441^0.3800^0.5132^1^Needles Cougar^5137:1:1^
 4126^1^0^25^25^1441^0.4988^0.4693^1^Crag Stalker^5136:1:1^
 4128^3^0^22^23^1413^0.4628^0.7796^3^Hecklefang Stalker^3301:2:2,3402:1:1^
+4140^2^0^32^32^1441^0.8276^0.6945^2^Scorpid Reaver^12037:1:1,19937:1:1^
 4147^7^0^30^31^1441^0.7509^0.6372^7^Saltstone Basilisk^1701:3:3,1702:1:1,11384:4:4,11385:1:1^
-4151^2^0^32^33^1441^0.7663^0.6515^2^Saltstone Crystalhide^1702:1:1,4093:1:1^
+4151^3^0^32^33^1441^0.7668^0.6751^3^Saltstone Crystalhide^1702:1:1,4093:1:1,11386:1:1^
+4154^1^0^32^32^1441^0.8370^0.6788^1^Salt Flats Scavenger^729:1:1,5114:1:1,5116:1:1,5848:1:1^
+4158^1^0^34^34^1441^0.8234^0.6961^1^Salt Flats Vulture^729:1:1,3399:1:1,5848:1:1^
 4202^1^0^27^27^1442^0.6340^0.4049^1^Gerenzo Wrenchwhistle^5736:1:1^
 4248^1^0^27^27^1441^0.3188^0.4621^1^Pesterhide Hyena^3402:1:1^
 4249^1^0^29^29^1441^0.6102^0.5520^1^Pesterhide Snarler^3402:1:1^
@@ -189,6 +192,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^729^Stringy Vulture Meat
 @i^770^Pointy Crocolisk Tooth
 @i^774^Malachite
 @i^779^Shiny Seashell
@@ -317,6 +321,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @i^3375^Calico Bracers
 @i^3379^Brocade Bracers
 @i^3385^Lesser Mana Potion
+@i^3399^Vulture Talon
 @i^3402^Soft Patch of Fur
 @i^3509^Daggerspine Scale
 @i^3510^Torn Fin Eye
@@ -360,6 +365,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @i^5093^Razormane Backstabber
 @i^5103^Washte Pawne's Feather
 @i^5104^Heart of Isha Awak
+@i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
@@ -388,6 +394,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @i^5736^Gerenzo's Mechanical Arm
 @i^5842^Unrefined Ore Sample
 @i^5843^Grenka's Claw
+@i^5848^Hollow Vulture Bone
 @i^5871^Large Hoof
 @i^5881^Head of Kelris
 @i^6267^Disciple's Pants of the Owl
@@ -417,6 +424,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @i^10405^Bandit Shoulders
 @i^11384^Broken Basilisk Teeth
 @i^11385^Basilisk Scale
+@i^11386^Squishy Basilisk Eye
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^12037^Mystery Meat
@@ -442,6 +450,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^19937^Small Scorpid Claw
 @i^211784^Scroll: WUBBA WUBBA
 @i^211785^Scroll: CWAL
 @i^211854^Scroll: OMIT KESA
@@ -475,6 +484,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^729^1:7:1
 @q^770^0:15:0
 @q^774^2:7:1
 @q^779^0:15:0
@@ -603,6 +613,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @q^3375^0:4:0
 @q^3379^0:4:0
 @q^3385^1:0:0
+@q^3399^0:15:0
 @q^3402^0:15:0
 @q^3509^1:12:0
 @q^3510^1:12:0
@@ -646,6 +657,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @q^5093^1:2:0
 @q^5103^1:12:0
 @q^5104^1:12:0
+@q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
@@ -674,6 +686,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @q^5736^1:12:0
 @q^5842^1:12:0
 @q^5843^1:12:0
+@q^5848^1:12:0
 @q^5871^0:15:0
 @q^5881^1:12:0
 @q^6267^2:4:0
@@ -703,6 +716,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @q^10405^1:4:0
 @q^11384^0:15:0
 @q^11385^0:15:0
+@q^11386^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^12037^1:7:1
@@ -728,6 +742,7 @@ GoldScout-export 9^6oqy3kld17pf^45
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^19937^0:15:0
 @q^211784^1:0:0
 @q^211785^1:0:0
 @q^211854^1:0:0
@@ -1634,8 +1649,11 @@ GoldScout-export 9^6oqy3kld17pf^45
 @a^4124^207:1
 @a^4126^189:1
 @a^4128^309:2,329:1
+@a^4140^276:1,296:1
 @a^4147^254:1,255:6
-@a^4151^275:2
+@a^4151^275:2,295:1
+@a^4154^276:1
+@a^4158^276:1
 @a^4202^172:1
 @a^4248^186:1
 @a^4249^232:1
@@ -1731,8 +1749,11 @@ GoldScout-export 9^6oqy3kld17pf^45
 @t^4113^1:384
 @t^4124^1:61
 @t^4126^1:63
+@t^4140^2:105
 @t^4147^7:473
 @t^4151^2:63
+@t^4154^1:156
+@t^4158^1:427
 @t^4248^1:126
 @t^4249^1:42
 @t^4803^1:72
