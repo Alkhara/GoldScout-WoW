@@ -1,4 +1,4 @@
-GoldScout-export 9^zkphco7qzlht^31
+GoldScout-export 9^zkphco7qzlht^32
 212^5^0^29^30^1431^0.3632^0.7839^5^Splinter Fist Warrior^2592:1:1,3770:1:1,4306:1:2^
 426^1^0^18^18^1433^0.2140^0.3478^1^Redridge Brute^^
 429^1^0^25^25^1433^0.7386^0.3748^1^Shadowhide Darkweaver^^
@@ -163,12 +163,17 @@ GoldScout-export 9^zkphco7qzlht^31
 2559^2^0^30^31^1417^0.4850^0.4793^2^Highland Strider^3685:1:1,4461:2:2,12184:1:1^
 2560^1^0^34^34^1417^0.5863^0.6752^1^Highland Thrasher^4461:1:1,12184:1:1^
 2562^5^0^32^33^1417^0.3376^0.4480^5^Boulderfist Ogre^3792:1:1,213422:1:1,248710:1:1^
+2563^1^0^32^32^1417^0.5088^0.3785^1^Plains Creeper^2251:1:1,4337:1:1^
 2564^2^0^33^34^1417^0.3364^0.4553^2^Boulderfist Enforcer^3771:1:1^
 2565^2^0^35^36^1417^0.5539^0.6451^2^Giant Plains Creeper^878:1:1,2251:1:1,4585:2:2^
+2572^6^0^35^36^1417^0.8095^0.3846^6^Drywhisker Kobold^1710:1:1,4435:1:1,9854:1:1,10300:1:1^
+2573^10^0^37^38^1417^0.8478^0.3147^10^Drywhisker Surveyor^1708:1:1,1710:1:1,4306:2:2,4435:5:5^
+2574^21^0^35^37^1417^0.8441^0.3325^21^Drywhisker Digger^4306:1:1,4338:1:1,4435:6:6,4480:1:1^
+2578^1^0^32^32^1417^0.7091^0.4931^1^Young Mesa Buzzard^5116:1:1,12037:1:1^
 2586^2^0^30^31^1417^0.3055^0.2956^2^Syndicate Highwayman^4306:1:2^
 2587^7^0^32^33^1417^0.3097^0.2712^7^Syndicate Pathstalker^1477:1:1,1710:1:1,4306:1:1,5113:1:1,6986:1:1^
 2589^5^0^31^32^1417^0.3124^0.2702^5^Syndicate Mercenary^1707:1:1,4306:3:5,5113:1:1^
-2619^2^0^34^35^1417^0.5858^0.5536^2^Hammerfall Grunt^^
+2619^3^0^34^35^1417^0.5971^0.5659^3^Hammerfall Grunt^4306:1:2,9846:1:1^
 2992^3^0^37^37^1435^0.6240^0.1871^3^Healing Ward V^^
 3560^13^0^33^34^1417^0.6825^0.7162^13^Healing Ward^^
 3619^1^0^0^0^1439^0.5972^0.1814^1^Ghost Saber^5332:1:1^
@@ -555,11 +560,14 @@ GoldScout-export 9^zkphco7qzlht^31
 @i^4296^Pattern: Dark Leather Shoulders
 @i^4299^Pattern: Guardian Armor
 @i^4306^Silk Cloth
+@i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
 @i^4402^Small Flame Sac
 @i^4412^Schematic: Moonsight Rifle
 @i^4428^Spider Palp
+@i^4435^Mote of Myzrael
 @i^4461^Raptor Hide
+@i^4480^Thundering Charm
 @i^4503^Witherbark Tusk
 @i^4522^Witherbark Medicine Pouch
 @i^4539^Goldenbark Apple
@@ -691,10 +699,13 @@ GoldScout-export 9^zkphco7qzlht^31
 @i^9832^Scaled Leather Gloves of the Bandit
 @i^9838^Banded Cloak of Frozen Wrath
 @i^9845^Conjurer's Shoes of the Whale
+@i^9846^Conjurer's Bracers of Spirit
 @i^9848^Conjurer's Gloves of Intellect
 @i^9850^Conjurer's Mantle of the Eagle
+@i^9854^Archer's Jerkin of Stamina
 @i^9860^Archer's Cloak of Strength
 @i^10285^Shadow Silk
+@i^10300^Pattern: Red Mageweave Vest
 @i^11121^Darkwater Talwar
 @i^11164^Formula: Enchant Weapon - Lesser Beastslayer
 @i^11386^Squishy Basilisk Eye
@@ -1040,11 +1051,14 @@ GoldScout-export 9^zkphco7qzlht^31
 @q^4296^2:9:0
 @q^4299^2:9:0
 @q^4306^1:7:1
+@q^4337^1:7:1
 @q^4338^1:7:1
 @q^4402^1:7:1
 @q^4412^2:9:0
 @q^4428^0:15:0
+@q^4435^1:12:0
 @q^4461^1:7:1
+@q^4480^1:0:0
 @q^4503^1:12:0
 @q^4522^1:12:0
 @q^4539^1:0:0
@@ -1176,10 +1190,13 @@ GoldScout-export 9^zkphco7qzlht^31
 @q^9832^2:4:0
 @q^9838^2:4:0
 @q^9845^2:4:0
+@q^9846^2:4:0
 @q^9848^2:4:0
 @q^9850^2:4:0
+@q^9854^2:4:0
 @q^9860^2:4:0
 @q^10285^1:7:1
+@q^10300^2:9:0
 @q^11121^3:2:0
 @q^11164^2:9:0
 @q^11386^0:15:0
@@ -2162,12 +2179,17 @@ GoldScout-export 9^zkphco7qzlht^31
 @a^2559^170:1,209:1
 @a^2560^271:1
 @a^2562^166:2,186:1,187:2
+@a^2563^150:1
 @a^2564^166:1,186:1
 @a^2565^250:1,271:1
+@a^2572^155:1,156:4,175:1
+@a^2573^116:2,136:5,137:3
+@a^2574^136:5,137:9,156:7
+@a^2578^194:1
 @a^2586^106:1,126:1
 @a^2587^106:7
 @a^2589^106:5
-@a^2619^211:1,231:1
+@a^2619^211:1,231:1,232:1
 @a^2992^72:2,92:1
 @a^3560^273:1,274:3,292:1,293:8
 @a^3619^71:1
@@ -2287,10 +2309,11 @@ GoldScout-export 9^zkphco7qzlht^31
 @t^2562^4:282
 @t^2564^2:482
 @t^2565^2:297
+@t^2578^1:341
 @t^2586^1:110
 @t^2587^7:390
 @t^2589^5:232
-@t^2619^1:42
+@t^2619^2:171
 @t^2992^3:183
 @t^3560^13:337
 @t^3924^1:22

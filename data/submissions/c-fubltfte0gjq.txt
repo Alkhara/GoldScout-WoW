@@ -1,4 +1,4 @@
-GoldScout-export 9^fubltfte0gjq^14
+GoldScout-export 9^fubltfte0gjq^15
 92^8^0^39^40^1418^0.1729^0.4045^8^Rock Elemental^4552:2:2,4553:2:2,4627:3:3,4784:7:7,7912:3:3^
 683^1^0^30^31^1434^0.4242^0.0896^1^Young Panther^1686:1:1^
 687^20^0^40^41^1434^0.3257^0.3926^20^Jungle Stalker^3863:10:10,4461:7:7,4586:4:4,4587:5:5,5637:3:3,8146:1:1,12184:11:11^
@@ -31,6 +31,10 @@ GoldScout-export 9^fubltfte0gjq^14
 2735^21^0^37^39^1418^0.1827^0.4269^21^Lesser Rock Elemental^4552:3:3,4553:3:3,4626:9:9,4784:10:10,7067:2:2,7848:5:5,7912:2:4,8150:4:4^
 2831^12^0^39^41^1418^0.1931^0.5799^12^Giant Buzzard^1464:5:5,3404:7:7,4636:1:1,5116:4:4,5636:3:3,5829:1:1,7847:3:3,11416:3:3,11418:1:1,12037:4:4^
 4118^1^0^26^26^1441^0.2571^0.3967^1^Venomous Cloud Serpent^17056:1:1^
+4398^1^0^39^39^1445^0.4865^0.4258^1^Mudrock Burrower^4555:1:1,4556:1:1^
+4399^1^0^42^43^1445^0.5758^0.5298^1^Mudrock Borer^4556:1:1,7973:1:1^
+4400^1^0^41^41^1445^0.5923^0.5616^1^Mudrock Snapjaw^3712:1:1^
+4402^1^0^40^40^1445^0.5687^0.5074^1^Muckshell Snapclaw^1710:1:1^
 4457^1^0^36^36^1434^0.3668^0.2331^1^Murkgill Forager^^
 5249^1^0^40^41^1444^0.7167^0.3875^1^Woodpaw Mongrel^4338:1:1,8749:1:1^
 5253^2^0^41^42^1444^0.7189^0.3859^2^Woodpaw Brute^^
@@ -103,6 +107,7 @@ GoldScout-export 9^fubltfte0gjq^14
 @i^1686^Bristly Whisker
 @i^1688^Long Soft Tail
 @i^1701^Curved Basilisk Claw
+@i^1710^Greater Healing Potion
 @i^2295^Large Boar Tusk
 @i^2633^Jungle Remedy
 @i^2732^Green Hills of Stranglethorn - Page 8
@@ -170,6 +175,14 @@ GoldScout-export 9^fubltfte0gjq^14
 @i^5829^Razor-sharp Beak
 @i^6149^Greater Mana Potion
 @i^6166^Coyote Jawbone
+@i^6289^Raw Longjaw Mud Snapper
+@i^6291^Raw Brilliant Smallfish
+@i^6308^Raw Bristle Whisker Catfish
+@i^6355^Sturdy Locked Chest
+@i^6357^Sealed Crate
+@i^6358^Oily Blackmouth
+@i^6359^Firefin Snapper
+@i^6362^Raw Rockscale Cod
 @i^6422^Glyphed Helm
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
@@ -236,6 +249,7 @@ GoldScout-export 9^fubltfte0gjq^14
 @q^1686^0:15:0
 @q^1688^0:15:0
 @q^1701^0:15:0
+@q^1710^1:0:0
 @q^2295^0:15:0
 @q^2633^1:0:0
 @q^2732^1:12:0
@@ -303,6 +317,14 @@ GoldScout-export 9^fubltfte0gjq^14
 @q^5829^0:15:0
 @q^6149^1:0:0
 @q^6166^1:12:0
+@q^6289^1:7:1
+@q^6291^1:7:1
+@q^6308^1:7:1
+@q^6355^1:15:0
+@q^6357^1:15:0
+@q^6358^1:7:1
+@q^6359^1:7:1
+@q^6362^1:7:1
 @q^6422^2:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
@@ -366,7 +388,9 @@ GoldScout-export 9^fubltfte0gjq^14
 @m^1435^Swamp of Sorrows
 @m^1441^Thousand Needles
 @m^1444^Feralas
+@m^1445^Dustwallow Marsh
 @m^1446^Tanaris
+@m^1454^Orgrimmar
 @m^2548^Riverglades
 @c^118^
 @c^724^
@@ -588,6 +612,10 @@ GoldScout-export 9^fubltfte0gjq^14
 @a^2735^142:4,143:1,163:9,164:4,183:2,184:1
 @a^2831^183:1,185:1,204:1,223:5,243:2,245:1,282:1
 @a^4118^145:1
+@a^4398^169:1
+@a^4399^211:1
+@a^4400^231:1
+@a^4402^211:1
 @a^4457^87:1
 @a^5249^154:1
 @a^5253^154:2
@@ -683,6 +711,9 @@ GoldScout-export 9^fubltfte0gjq^14
 @t^2735^20:1271
 @t^2831^11:435
 @t^4118^1:552
+@t^4399^1:37
+@t^4400^1:54
+@t^4402^1:129
 @t^5249^1:64
 @t^5253^2:83
 @t^5268^2:178
@@ -742,4 +773,6 @@ GoldScout-export 9^fubltfte0gjq^14
 @t^266862^9:749
 @t^268831^11:1004
 @t^270664^6:660
+@f^1445^0^284^136^4603:61:61,6355:3:3,6357:1:1,6358:35:35,6359:29:29,6362:155:155^231:22,251:262
+@f^1454^0^65^110^6289:39:39,6291:12:12,6308:14:14^133:65
 @l^0^enUS
