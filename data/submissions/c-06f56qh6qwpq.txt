@@ -1,4 +1,9 @@
-GoldScout-export 9^06f56qh6qwpq^1
+GoldScout-export 9^06f56qh6qwpq^3
+5422^1^0^40^40^1446^0.5476^0.3798^1^Scorpid Hunter^19935:1:1^
+5424^1^0^46^47^1446^0.4340^0.7551^1^Scorpid Dunestalker^19935:1:1^
+5427^1^0^47^48^1446^0.4339^0.7545^1^Rabid Blisterpaw^12037:1:1^
+5431^21^0^48^50^1446^0.6662^0.5963^21^Surf Glider^3712:7:7,4555:13:13,4556:13:13,4603:3:4,7973:7:7,248695:1:1^
+5470^1^0^49^50^1446^0.3742^0.8193^1^Raging Dune Smasher^^
 5979^3^0^45^47^1419^0.4709^0.1911^3^Wretched Lost One^4338:2:5,8110:1:1^
 5982^13^0^46^48^1419^0.5508^0.2360^13^Black Slayer^1464:4:4,3404:3:3,5829:4:4,8146:1:1,8168:10:10,8396:3:3,11418:3:3,12037:3:3,12207:4:4,248692:1:1^
 5984^13^0^45^46^1419^0.4690^0.1947^13^Starving Snickerfang^4583:5:5,4584:1:1,8146:3:3,8391:5:5,12037:2:2,12203:7:7,12208:7:7^
@@ -10,12 +15,17 @@ GoldScout-export 9^06f56qh6qwpq^1
 @i^2295^Large Boar Tusk
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
+@i^3712^Turtle Meat
 @i^4092^Prismatic Basilisk Scale
 @i^4093^Large Basilisk Tail
 @i^4338^Mageweave Cloth
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
+@i^4603^Raw Spotted Yellowtail
 @i^5829^Razor-sharp Beak
+@i^7973^Big-mouth Clam
 @i^8110^Hibernal Gloves
 @i^8146^Wicked Claw
 @i^8168^Jet Black Feather
@@ -37,6 +47,7 @@ GoldScout-export 9^06f56qh6qwpq^1
 @i^19935^Empty Venom Sac
 @i^19936^Dried Scorpid Carapace
 @i^248692^Waylaid Crate: Expert Ore
+@i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248713^Waylaid Crate: Artisan Parts
 @i^249428^Pristine Hide
@@ -45,12 +56,17 @@ GoldScout-export 9^06f56qh6qwpq^1
 @q^2295^0:15:0
 @q^3403^0:15:0
 @q^3404^1:7:1
+@q^3712^1:7:1
 @q^4092^0:15:0
 @q^4093^0:15:0
 @q^4338^1:7:1
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4583^0:15:0
 @q^4584^0:15:0
+@q^4603^1:7:1
 @q^5829^0:15:0
+@q^7973^1:7:0
 @q^8110^2:4:0
 @q^8146^1:7:1
 @q^8168^1:7:1
@@ -72,11 +88,13 @@ GoldScout-export 9^06f56qh6qwpq^1
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^248692^1:0:1
+@q^248695^1:0:1
 @q^248696^1:0:1
 @q^248713^2:0:1
 @q^249428^2:7:1
 @q^281015^1:0:0
 @m^1419^Blasted Lands
+@m^1446^Tanaris
 @c^118^
 @c^724^
 @c^733^
@@ -837,6 +855,11 @@ GoldScout-export 9^06f56qh6qwpq^1
 @c^279981^
 @c^279982^
 @c^286152^
+@a^5422^150:1
+@a^5424^308:1
+@a^5427^308:1
+@a^5431^214:3,232:1,233:6,234:1,252:5,253:5
+@a^5470^327:1
 @a^5979^69:2,88:1
 @a^5982^69:5,89:1,111:1,112:6
 @a^5984^68:1,69:9,89:3
@@ -844,6 +867,10 @@ GoldScout-export 9^06f56qh6qwpq^1
 @a^5990^111:5,112:10,131:8,151:2
 @a^5991^150:1,170:1
 @a^5992^111:1,112:7,131:5,151:1
+@t^5422^1:424
+@t^5424^1:33
+@t^5431^20:763
+@t^5470^1:211
 @t^5979^3:73
 @t^5982^13:616
 @t^5984^13:823

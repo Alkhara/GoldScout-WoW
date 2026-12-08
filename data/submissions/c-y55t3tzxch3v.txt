@@ -1,8 +1,10 @@
-GoldScout-export 9^y55t3tzxch3v^6
+GoldScout-export 9^y55t3tzxch3v^7
 3101^6^0^3^4^1411^0.4330^0.5412^6^Familiar vil^117:1:1,159:1:1,1366:1:1,2589:2:2,2649:1:1,2651:2:2,3365:2:2,6487:3:3^
 3102^2^0^3^4^1411^0.4325^0.5337^2^Acechador vil^7074:1:1^
 3103^1^0^6^7^1411^0.6120^0.6978^1^Pinzador makrura^^
 3106^2^0^5^6^1411^0.5976^0.7198^2^Reptador de espuma pigmeo^4873:1:1^
+3111^1^0^6^7^1411^0.4347^0.4973^1^Jabaespín Crines de Acero^^
+3112^2^0^7^8^1411^0.4721^0.4889^2^Explorador Crines de Acero^4536:1:1^
 3119^4^0^6^7^1411^0.4842^0.7939^4^Bracero Kolkar^118:1:1,2589:1:1^
 3120^3^0^7^8^1411^0.4753^0.7965^3^Avanzada Kolkar^2589:1:2^
 3121^4^0^7^8^1411^0.6150^0.9160^4^Tigre de Durotar^4813:1:1,4814:2:2,4892:1:1^
@@ -13,11 +15,13 @@ GoldScout-export 9^y55t3tzxch3v^6
 3205^1^0^10^10^1411^0.6769^0.8669^1^Zalazane^2589:1:1,4866:1:1^
 3206^1^0^8^9^1411^0.6613^0.8654^1^Trol vudú^^
 3207^1^0^8^9^1411^0.6611^0.8306^1^Trol embrujado^^
+3225^1^0^11^11^1411^0.3637^0.4272^1^Jabalí jaspeado corrupto^769:1:1,3171:1:1^
 266850^3^0^5^6^1411^0.5131^0.5552^3^Trepador sombrarrisco^1476:1:1,5465:1:2^
 266851^1^0^8^8^1411^0.4956^0.5663^1^Ukorterror^1476:1:1,5465:1:2,275722:1:1^
 @i^117^Cecina dura
 @i^118^Poción de sanación menor
 @i^159^Agua de manantial refrescante
+@i^769^Trozo de carne de jabalí
 @i^1181^Pergamino de espíritu
 @i^1366^Pantalones de cuero harapiento
 @i^1368^Guantes de cuero harapiento
@@ -26,7 +30,9 @@ GoldScout-export 9^y55t3tzxch3v^6
 @i^2649^Cinturón de anillas endeble
 @i^2651^Brazales de anillas endebles
 @i^3013^Pergamino de protección
+@i^3171^Colmillo de jabalí roto
 @i^3365^Brazales deshilachados
+@i^4536^Manzana roja lustrosa
 @i^4813^Collera de cuero pequeña
 @i^4814^Colmillo descolorido
 @i^4862^Cola de escórpido obrero
@@ -43,6 +49,7 @@ GoldScout-export 9^y55t3tzxch3v^6
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^769^1:7:1
 @q^1181^1:0:0
 @q^1366^0:4:0
 @q^1368^0:4:0
@@ -51,7 +58,9 @@ GoldScout-export 9^y55t3tzxch3v^6
 @q^2649^0:4:0
 @q^2651^0:4:0
 @q^3013^1:0:0
+@q^3171^0:15:0
 @q^3365^0:4:0
+@q^4536^1:0:0
 @q^4813^0:15:0
 @q^4814^0:15:0
 @q^4862^1:12:0
@@ -267,6 +276,8 @@ GoldScout-export 9^y55t3tzxch3v^6
 @a^3102^208:2
 @a^3103^272:1
 @a^3106^272:1,291:1
+@a^3111^188:1
+@a^3112^189:2
 @a^3119^309:3,310:1
 @a^3120^309:2,329:1
 @a^3121^331:1,372:2,392:1
@@ -277,12 +288,15 @@ GoldScout-export 9^y55t3tzxch3v^6
 @a^3205^353:1
 @a^3206^353:1
 @a^3207^333:1
+@a^3225^167:1
 @a^266850^210:1,230:2
 @a^266851^229:1
 @t^3101^5:501
 @t^3102^2:49
 @t^3103^1:29
 @t^3106^2:574
+@t^3111^1:145
+@t^3112^1:173
 @t^3119^4:403
 @t^3120^3:64
 @t^3121^4:663
