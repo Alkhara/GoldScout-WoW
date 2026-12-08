@@ -1,4 +1,4 @@
-GoldScout-export 9^j03rbk855jpr^88
+GoldScout-export 9^j03rbk855jpr^89
 38^15^0^3^4^1429^0.5316^0.4835^15^Nervi défias^159:3:3,752:12:12,1372:1:1,1376:1:1,2070:5:5,2211:1:1,2589:3:3,2652:1:1,2654:1:1,2656:1:1^
 40^24^0^6^7^1429^0.5004^0.6734^24^Mineur kobold^159:1:1,772:4:4,773:5:5,1181:1:1,1417:1:1,1431:1:1,2589:3:4,2635:1:1,4536:2:2,248001:3:3^
 46^1^0^10^10^1429^0.8059^0.5349^1^Fourrageur murloc^780:1:1^
@@ -475,7 +475,12 @@ GoldScout-export 9^j03rbk855jpr^88
 255070^2^0^0^0^1416^0.0000^0.0000^0^^^
 255071^1^0^0^0^1416^0.0000^0.0000^0^^1831:1:1^
 256092^12^0^10^11^2521^0.5936^0.3631^12^Criailleuse trombenoire^1415:1:1,1507:1:1,3299:8:8,211785:1:1,252671:4:4^
+256795^5^0^42^43^2548^0.2886^0.4338^5^Fanatique du Crépuscule^4306:1:1,4338:1:2,5431:1:1^
+256797^11^0^42^43^2548^0.2714^0.4592^11^Corrupteur du Crépuscule^3671:1:1,4306:1:2,4338:2:3,4637:1:1,7544:1:1^
 256798^20^0^37^38^2548^0.4888^0.4667^20^Néophyte du Crépuscule^3671:1:1,4306:3:5,6438:1:1,9854:1:1,248694:1:1,266425:11:21,267073:3:6^
+256799^12^0^43^44^2548^0.2746^0.4613^12^Championne du Crépuscule^4306:1:2,4338:1:2,265821:7:7^
+256881^1^0^46^46^2548^0.2661^0.4495^1^Suzerain Kilgar^265837:1:1^
+256892^1^0^46^46^2548^0.2668^0.4761^1^Kargra l'Aveugle^3430:1:1^
 256952^22^0^39^40^2548^0.4909^0.4747^22^Ecumeur du Crépuscule^3671:3:3,4306:6:13,4338:1:1,5429:1:1,5431:1:1,266148:4:4,267073:2:4^
 257017^2^0^37^38^2548^0.4774^0.4597^2^Worg du Crépuscule^4582:1:1,6413:1:1^
 258522^1^0^38^38^2548^0.5390^0.8628^1^Fourre-Suie^4582:1:1,265738:1:1^
@@ -841,6 +846,7 @@ GoldScout-export 9^j03rbk855jpr^88
 @i^3409^Croc de Sabre-de-nuit
 @i^3411^Plume de Hibou Strigid
 @i^3412^Soie d'araignée Tissebois
+@i^3430^Carabine de précision de puissance
 @i^3505^Chevalière d'Alterac
 @i^3614^Patte de Couineur
 @i^3615^Tête de Kurzen
@@ -933,6 +939,7 @@ GoldScout-export 9^j03rbk855jpr^88
 @i^4633^Coffret lourd en bronze
 @i^4634^Coffret en fer
 @i^4636^Solide coffret en fer
+@i^4637^Coffret d'acier
 @i^4707^Ceinturon en écailles brillantes
 @i^4713^Cape brochée d'argent
 @i^4720^Echarpe nocturne
@@ -1068,6 +1075,7 @@ GoldScout-export 9^j03rbk855jpr^88
 @i^7421^Gantelets de la phalange d'hiérophante
 @i^7432^Capuche du crépuscule de canalisation
 @i^7438^Ceinture du crépuscule de la chouette
+@i^7544^Cape de champion de médecine
 @i^7682^Tisonnier de torture
 @i^7684^Mantelet de mage de sang
 @i^7710^Bâton d'entraînement de Loksey
@@ -1219,6 +1227,8 @@ GoldScout-export 9^j03rbk855jpr^88
 @i^262888^Commission de compagnon scellée
 @i^262889^Commission d'expert scellée
 @i^265738^Fourrure de Fourre-Suie
+@i^265821^Clé du Crépuscule
+@i^265837^Tête de Kilgar
 @i^266148^Souvenirs des fermiers
 @i^266252^Médaillon endommagé
 @i^266425^Charme du Crépuscule
@@ -1578,6 +1588,7 @@ GoldScout-export 9^j03rbk855jpr^88
 @q^3409^1:12:0
 @q^3411^1:12:0
 @q^3412^1:12:0
+@q^3430^2:2:0
 @q^3505^1:12:0
 @q^3614^1:12:0
 @q^3615^1:12:0
@@ -1670,6 +1681,7 @@ GoldScout-export 9^j03rbk855jpr^88
 @q^4633^2:15:0
 @q^4634^2:15:0
 @q^4636^2:15:0
+@q^4637^2:15:0
 @q^4707^2:4:0
 @q^4713^2:4:0
 @q^4720^2:4:0
@@ -1805,6 +1817,7 @@ GoldScout-export 9^j03rbk855jpr^88
 @q^7421^2:4:0
 @q^7432^2:4:0
 @q^7438^2:4:0
+@q^7544^2:4:0
 @q^7682^3:2:0
 @q^7684^3:4:0
 @q^7710^3:2:0
@@ -1956,6 +1969,8 @@ GoldScout-export 9^j03rbk855jpr^88
 @q^262888^3:0:0
 @q^262889^3:0:0
 @q^265738^1:12:0
+@q^265821^1:12:0
+@q^265837^1:12:0
 @q^266148^1:12:0
 @q^266252^1:12:0
 @q^266425^1:12:0
@@ -4237,7 +4252,12 @@ GoldScout-export 9^j03rbk855jpr^88
 @a^250927^170:3
 @a^254560^169:2,189:9,190:3,209:3
 @a^256092^132:4,151:6,152:1,170:1
+@a^256795^165:5
+@a^256797^165:3,185:8
 @a^256798^169:2,170:3,188:1,189:8,190:4,209:2
+@a^256799^165:3,185:9
+@a^256881^165:1
+@a^256892^185:1
 @a^256952^170:2,188:2,189:7,190:8,209:2,229:1
 @a^257017^170:1,188:1
 @a^258522^350:1

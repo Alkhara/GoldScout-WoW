@@ -1,4 +1,4 @@
-GoldScout-export 9^0t5s8i0zi1xy^69
+GoldScout-export 9^0t5s8i0zi1xy^70
 92^5^0^39^40^1418^0.1409^0.3580^5^Elémentaire de roche^4552:1:1,4553:4:4,4784:3:3,7848:1:1,8150:2:2^
 95^27^0^11^12^1436^0.4709^0.3428^27^Contrebandier défias^414:1:1,774:1:1,829:4:4,1179:1:1,2455:1:1,2589:10:18,6507:1:1,7997:1:1^
 114^21^0^14^15^1436^0.4512^0.3628^21^Gardien des moissons^732:9:9,814:10:10,1274:8:8,1733:1:1,4359:1:1,4361:1:1,255007:8:8^
@@ -80,8 +80,10 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 1783^12^0^50^51^1422^0.4926^0.7949^12^Ecorcheur Squelette^7972:3:3,8948:2:2,10306:1:1,14047:2:3^
 1784^1^0^52^52^1422^0.5302^0.7954^1^Ensorceleur Squelette^14047:1:1^
 1791^10^0^50^52^1422^0.5000^0.7958^10^Goule écumante^6530:1:1,8948:2:2,14047:3:5^
-1815^3^0^51^52^1422^0.3549^0.6458^3^Ours noir malade^11409:2:2,11411:1:1,20611:1:1^
-1822^8^0^50^51^1422^0.3594^0.6623^8^Rôdeuse venimeuse des brumes^1074:1:1,4337:1:1,4585:5:5,10285:2:2,12205:3:3,14227:2:4,20610:2:2^
+1809^3^0^50^52^1422^0.3390^0.6006^3^Vautour putride^556:1:1,3404:2:3,5117:3:3,11419:1:1,12037:1:1,12207:1:1,15420:1:1,20610:3:3^
+1815^14^0^51^52^1422^0.3532^0.6052^14^Ours noir malade^11408:3:3,11409:3:3,11410:3:3,11411:3:3,20611:8:8^
+1816^1^0^55^55^1422^0.5260^0.5001^1^Grizzly malade^11410:1:1^
+1822^13^0^50^51^1422^0.3531^0.6270^13^Rôdeuse venimeuse des brumes^1074:2:2,4337:1:1,4585:5:5,10285:4:4,12205:4:4,14227:2:4,20610:5:5^
 2261^1^0^21^21^1424^0.8111^0.4836^1^Sentinelle du Syndicat^251335:1:1^
 2649^3^0^40^41^1425^0.2319^0.5805^3^Scalpeuse Fânécorce^4338:1:1^
 2650^3^0^41^42^1425^0.2298^0.5749^3^Zélote Fânécorce^1645:1:1,4338:1:1,8151:1:1^
@@ -410,6 +412,7 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 @i^159^Eau de source
 @i^414^Dalaran piquant
 @i^555^Plumes de vautour
+@i^556^Bec de busard
 @i^723^Foie de Broche-tripes
 @i^725^Patte de gnoll
 @i^727^Epée courte ébréchée de protection contre la nature
@@ -856,6 +859,7 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 @i^11411^Grand os d'ours
 @i^11416^Cage thoracique délicate
 @i^11418^Os creux d'aile
+@i^11419^Oeuf mystérieux non-éclos
 @i^11984^Anneau de cobalt du sanglier
 @i^12012^Anneau des marais de protection contre les arcanes
 @i^12031^Collier de magnétite de brigandage
@@ -928,6 +932,7 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 @i^15374^Jambières de chevaucheur de loup de protection contre le givre
 @i^15382^Cape Grifferage de la baleine
 @i^15391^Coiffe Jadefeu de brigandage
+@i^15420^Plumacier
 @i^15576^Sandales de nacrétoile de médecine
 @i^15638^Protège-épaules formidables de la baleine
 @i^15750^Sceptre de lumière
@@ -1071,6 +1076,7 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 @q^159^1:0:0
 @q^414^1:0:0
 @q^555^0:15:0
+@q^556^0:15:0
 @q^723^1:7:1
 @q^725^1:12:0
 @q^727^2:2:0
@@ -1517,6 +1523,7 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 @q^11411^0:2:0
 @q^11416^0:15:0
 @q^11418^0:15:0
+@q^11419^0:15:0
 @q^11984^2:4:0
 @q^12012^2:4:0
 @q^12031^2:4:0
@@ -1589,6 +1596,7 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 @q^15374^2:4:0
 @q^15382^2:4:0
 @q^15391^2:4:0
+@q^15420^1:7:1
 @q^15576^2:4:0
 @q^15638^2:4:0
 @q^15750^1:12:0
@@ -4134,8 +4142,10 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 @a^1783^309:4,310:2,329:6
 @a^1784^310:1
 @a^1791^309:1,310:4,329:5
-@a^1815^246:1,247:1,266:1
-@a^1822^247:2,266:2,267:4
+@a^1809^226:2,246:1
+@a^1815^206:2,226:4,246:2,247:5,266:1
+@a^1816^210:1
+@a^1822^206:1,207:1,226:2,247:3,266:2,267:4
 @a^2261^196:1
 @a^2649^224:3
 @a^2650^224:3
@@ -4412,8 +4422,10 @@ GoldScout-export 9^0t5s8i0zi1xy^69
 @t^1783^11:431
 @t^1784^1:78
 @t^1791^9:241
-@t^1815^3:146
-@t^1822^7:434
+@t^1809^3:134
+@t^1815^14:1055
+@t^1816^1:169
+@t^1822^11:592
 @t^2649^3:326
 @t^2650^2:59
 @t^2651^5:216

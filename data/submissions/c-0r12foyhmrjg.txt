@@ -1,4 +1,4 @@
-GoldScout-export 9^0r12foyhmrjg^42
+GoldScout-export 9^0r12foyhmrjg^44
 1783^12^0^50^51^1422^0.4773^0.7516^12^Skeletal Flayer^8948:1:1,12840:2:2,14047:1:1^
 1784^7^0^51^52^1422^0.4016^0.5925^7^Skeletal Sorcerer^7972:2:2,12840:3:3,14047:3:6,14619:2:2^
 1785^1^0^53^53^1422^0.4757^0.4862^1^Skeletal Terror^14619:1:1,254120:1:1^
@@ -324,6 +324,11 @@ GoldScout-export 9^0r12foyhmrjg^42
 239942^1^0^52^52^1447^0.3735^0.5266^1^Lady Sesspira^238345:1:1^
 239966^1^0^52^52^1447^0.8985^0.2764^1^Storm Bay Tidecaller^7973:1:1^
 239971^1^0^52^52^1447^0.9014^0.2846^1^Razorgill^7973:1:1,238385:1:1^
+244525^1^0^55^56^2482^0.5857^0.7699^1^Hyjal Bear^11409:1:1^
+248041^3^0^56^57^2482^0.7776^0.7459^3^Hyjal Stag^5119:1:1,5566:1:1,251641:2:2^
+248395^15^0^55^56^2482^0.6187^0.7226^15^Tainted Shrubbery^8766:1:1,10286:2:2,15271:1:1,247892:12:12,256037:1:1^
+248709^1^0^56^56^2482^0.6273^0.7350^1^Sunderbark^^
+249051^1^0^57^57^2482^0.6582^0.7140^1^Celastrus the Bitter^282028:1:1^
 255271^1^0^0^0^0^0.0000^0.0000^0^^4000:1:1^
 255276^1^0^0^0^0^0.0000^0.0000^0^^213546:1:1^
 255309^3^0^0^0^0^0.0000^0.0000^0^^15291:1:1,16220:1:1^
@@ -615,6 +620,7 @@ GoldScout-export 9^0r12foyhmrjg^42
 @i^15245^Vorpal Dagger of the Gorilla
 @i^15262^Greater Maul of the Channeler
 @i^15270^Gigantic War Axe of Intellect
+@i^15271^Colossal Great Axe of Shadow Protection
 @i^15291^Harpy Needler of the Bandit
 @i^15323^Percussion Shotgun of Intellect
 @i^15374^Wolf Rider's Leggings of the Whale
@@ -654,6 +660,7 @@ GoldScout-export 9^0r12foyhmrjg^42
 @i^238385^Memory Crystal
 @i^238463^Mosshoof Hide
 @i^238503^Wild Honey
+@i^247892^Verdant Leaves
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
@@ -666,12 +673,14 @@ GoldScout-export 9^0r12foyhmrjg^42
 @i^250980^Recipe: Superior Spellblasting Potion
 @i^251441^Plans: Imperial Plate Gauntlets
 @i^251443^Plans: Blessed Plate Leggings
+@i^251641^Hyjal Venison Cut
 @i^252870^Pattern: Skycaller's Leather Gauntlets
 @i^252929^Pattern: Supple Scorpid Belt
 @i^254120^Pattern: Earthenweave Mantle
 @i^254692^Staff of Ohk'zi
 @i^255645^Swollen Venom Sac
 @i^255725^Manual: Superior Healing Potion
+@i^256037^Grass Clippings
 @i^262889^Sealed Expert's Writ
 @i^262890^Sealed Artisan's Writ
 @i^263992^Overseer's Keyring
@@ -700,6 +709,7 @@ GoldScout-export 9^0r12foyhmrjg^42
 @i^281018^Scroll: RARE SERVICHI RADAR
 @i^281241^Chillwind Chimaera Fur
 @i^281242^Winterspring Owl Feather
+@i^282028^Broken Frond of Celastrus
 @q^765^1:7:1
 @q^1074^0:15:0
 @q^1464^0:15:0
@@ -975,6 +985,7 @@ GoldScout-export 9^0r12foyhmrjg^42
 @q^15245^2:2:0
 @q^15262^2:2:0
 @q^15270^2:2:0
+@q^15271^2:2:0
 @q^15291^2:2:0
 @q^15323^2:2:0
 @q^15374^2:4:0
@@ -1014,6 +1025,7 @@ GoldScout-export 9^0r12foyhmrjg^42
 @q^238385^1:12:0
 @q^238463^1:12:0
 @q^238503^1:12:0
+@q^247892^1:12:0
 @q^248693^1:0:1
 @q^248695^1:0:1
 @q^248696^1:0:1
@@ -1026,12 +1038,14 @@ GoldScout-export 9^0r12foyhmrjg^42
 @q^250980^1:9:0
 @q^251441^2:9:0
 @q^251443^2:9:0
+@q^251641^1:12:0
 @q^252870^3:9:0
 @q^252929^2:9:0
 @q^254120^2:9:0
 @q^254692^1:12:0
 @q^255645^1:7:1
 @q^255725^2:9:0
+@q^256037^0:15:0
 @q^262889^3:0:0
 @q^262890^3:0:0
 @q^263992^1:13:0
@@ -1060,6 +1074,7 @@ GoldScout-export 9^0r12foyhmrjg^42
 @q^281018^1:0:0
 @q^281241^1:12:0
 @q^281242^1:12:0
+@q^282028^1:12:0
 @m^1419^Blasted Lands
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
@@ -1861,6 +1876,11 @@ GoldScout-export 9^0r12foyhmrjg^42
 @a^239942^207:1
 @a^239966^117:1
 @a^239971^118:1
+@a^244525^311:1
+@a^248041^296:1,315:2
+@a^248395^272:4,273:4,291:1,293:1,311:5
+@a^248709^292:1
+@a^249051^293:1
 @a^261914^315:1
 @a^262473^285:11,286:5,305:2
 @a^262477^285:1,286:2,305:1
@@ -1996,4 +2016,7 @@ GoldScout-export 9^0r12foyhmrjg^42
 @t^239942^1:48
 @t^239966^1:71
 @t^239971^1:88
+@t^248041^2:82
+@t^248395^13:661
+@t^248709^1:313
 @l^0^enUS
