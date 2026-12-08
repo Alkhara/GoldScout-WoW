@@ -1,4 +1,4 @@
-GoldScout-export 9^thkpps38kvso^1
+GoldScout-export 9^thkpps38kvso^2
 5226^5^0^0^0^0^0.0000^0.0000^0^^6444:1:1,11318:4:4^
 5228^1^0^0^0^0^0.0000^0.0000^0^^3671:1:1,20767:1:1^
 5235^1^0^46^46^1435^0.7530^0.4402^1^Fungal Ooze^3671:1:1,20767:1:1^
@@ -13,6 +13,9 @@ GoldScout-export 9^thkpps38kvso^1
 5277^1^0^0^0^0^0.0000^0.0000^0^^^
 5280^1^0^0^0^0^0.0000^0.0000^0^^17413:1:1^
 5283^2^0^0^0^0^0.0000^0.0000^0^^^
+5616^7^0^40^41^1446^0.6223^0.2776^7^Wastewander Thief^3817:1:1,4306:1:1,4338:3:4,8483:3:3,264215:1:1^
+5617^1^0^43^43^1446^0.5982^0.2396^1^Wastewander Shadow Mage^^
+5618^3^0^41^42^1446^0.6200^0.2770^3^Wastewander Bandit^4338:2:4,8483:1:1^
 5709^1^0^0^0^0^0.0000^0.0000^0^^10454:1:1,10833:1:1,10837:1:1,251405:1:1^
 5710^1^0^0^0^0^0.0000^0.0000^0^^6212:1:1^
 5715^1^0^0^0^0^0.0000^0.0000^0^^10788:1:1,252921:1:1^
@@ -28,11 +31,14 @@ GoldScout-export 9^thkpps38kvso^1
 8440^1^0^0^0^0^0.0000^0.0000^0^^^
 8497^1^0^0^0^0^0.0000^0.0000^0^^4599:1:1,9937:1:1^
 8580^1^0^0^0^0^0.0000^0.0000^0^^^
+8996^1^0^43^43^1446^0.5992^0.2399^1^Voidwalker Minion^^
 @i^1520^Troll Sweat
 @i^3669^Gelatinous Goo
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
+@i^3817^Reinforced Buckler
 @i^3928^Superior Healing Potion
+@i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4426^Scroll of Strength III
 @i^4599^Cured Ham Steak
@@ -43,6 +49,7 @@ GoldScout-export 9^thkpps38kvso^1
 @i^6361^Raw Rainbow Fin Albacore
 @i^6444^Forked Tongue
 @i^6826^Brilliant Scale
+@i^8483^Wastewander Water Pouch
 @i^9937^Abjurer's Bands of Nature Protection
 @i^10454^Essence of Eranikus
 @i^10788^Atal'ai Girdle of the Prophet
@@ -54,11 +61,14 @@ GoldScout-export 9^thkpps38kvso^1
 @i^251405^Plans: Warder's Gloves
 @i^252921^Pattern: Mender's Mail Gauntlets
 @i^254102^Pattern: Black Gloves
+@i^264215^Schematic: SAF-T Bomb
 @q^1520^0:15:0
 @q^3669^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
+@q^3817^0:4:0
 @q^3928^1:0:0
+@q^4306^1:7:1
 @q^4338^1:7:1
 @q^4426^1:0:0
 @q^4599^1:0:0
@@ -69,6 +79,7 @@ GoldScout-export 9^thkpps38kvso^1
 @q^6361^1:7:1
 @q^6444^0:15:0
 @q^6826^0:15:0
+@q^8483^1:12:0
 @q^9937^2:4:0
 @q^10454^2:12:0
 @q^10788^2:4:0
@@ -80,8 +91,10 @@ GoldScout-export 9^thkpps38kvso^1
 @q^251405^3:9:0
 @q^252921^3:9:0
 @q^254102^3:9:0
+@q^264215^1:9:0
 @m^1413^The Barrens
 @m^1435^Swamp of Sorrows
+@m^1446^Tanaris
 @c^118^
 @c^724^
 @c^733^
@@ -1318,5 +1331,13 @@ GoldScout-export 9^thkpps38kvso^1
 @a^5243^176:1
 @a^5263^176:1
 @a^5269^195:1
+@a^5616^91:2,112:5
+@a^5617^91:1
+@a^5618^91:1,112:2
+@a^8996^91:1
+@t^5616^7:308
+@t^5617^1:2
+@t^5618^2:96
+@t^8996^1:72
 @f^1413^0^9^133^6303:4:4,6358:1:1,6361:4:4^152:9
 @l^0^enUS
