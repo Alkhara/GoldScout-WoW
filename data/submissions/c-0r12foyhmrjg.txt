@@ -1,4 +1,4 @@
-GoldScout-export 9^0r12foyhmrjg^39
+GoldScout-export 9^0r12foyhmrjg^42
 1783^12^0^50^51^1422^0.4773^0.7516^12^Skeletal Flayer^8948:1:1,12840:2:2,14047:1:1^
 1784^7^0^51^52^1422^0.4016^0.5925^7^Skeletal Sorcerer^7972:2:2,12840:3:3,14047:3:6,14619:2:2^
 1785^1^0^53^53^1422^0.4757^0.4862^1^Skeletal Terror^14619:1:1,254120:1:1^
@@ -192,8 +192,12 @@ GoldScout-export 9^0r12foyhmrjg^39
 7440^6^0^55^56^1452^0.4934^0.4063^6^Winterfall Den Watcher^12820:1:1,14047:2:2^
 7441^1^0^54^55^1452^0.4131^0.4298^1^Winterfall Totemic^14047:1:1^
 7442^2^0^53^54^1452^0.3994^0.4336^2^Winterfall Pathfinder^12771:1:1^
-7453^2^0^57^57^1452^0.5967^0.5949^2^Moontouched Owlbeast^15420:1:1^
-7455^1^0^54^54^1452^0.6487^0.3378^1^Winterspring Owl^5117:1:1,281242:1:1^
+7449^5^0^57^59^1452^0.5939^0.2391^5^Chillwind Ravager^6444:1:1,6826:1:1,12444:1:1,281241:4:4^
+7452^2^0^56^57^1452^0.6469^0.2440^2^Crazed Owlbeast^8952:2:2,15420:1:1,251443:1:1^
+7453^3^0^57^57^1452^0.6142^0.4761^3^Moontouched Owlbeast^15420:1:1^
+7454^2^0^58^59^1452^0.6504^0.2359^2^Berserk Owlbeast^8146:1:1,8952:1:1,12524:1:1,13446:1:1,15420:1:1^
+7455^3^0^54^56^1452^0.6248^0.3031^3^Winterspring Owl^5117:1:1,15420:2:2,281242:2:2^
+7456^2^0^57^59^1452^0.6000^0.2565^2^Winterspring Screecher^5117:1:1,12207:2:2,281242:1:1^
 7458^27^0^55^56^1452^0.6623^0.4298^27^Ice Thistle Yeti^5758:1:1,8146:2:2,8766:1:1,8952:1:1,12366:9:9,13821:1:1^
 7459^1^0^56^57^1452^0.6673^0.4109^1^Ice Thistle Matriarch^8146:1:1,8766:1:1^
 7523^2^0^54^55^1452^0.5484^0.4296^2^Suffering Highborne^^
@@ -331,6 +335,7 @@ GoldScout-export 9^0r12foyhmrjg^39
 255995^1^0^0^0^0^0.0000^0.0000^0^^14470:1:1^
 255997^1^0^0^0^0^0.0000^0.0000^0^^273883:1:1,276735:1:1^
 256236^1^0^0^0^0^0.0000^0.0000^0^^274029:1:1,276741:1:1^
+261914^1^0^55^55^2482^0.7708^0.7564^1^Tainted Hyjal Owl^12207:1:1,15420:1:1^
 262473^18^0^39^40^2548^0.2957^0.7288^18^Cinderscale Whelp^4402:1:1,4460:11:11,6444:4:4^
 262477^4^0^41^42^2548^0.3002^0.7304^4^Cinderscale Warrior^1645:1:1^
 271784^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -570,7 +575,9 @@ GoldScout-export 9^0r12foyhmrjg^39
 @i^12208^Tender Wolf Meat
 @i^12223^Meaty Bat Wing
 @i^12366^Thick Yeti Fur
+@i^12444^Uncracked Chillwind Horn
 @i^12470^Sandstalker Ankleguards
+@i^12524^Blue-feathered Amulet
 @i^12532^Spire of the Stoneshaper
 @i^12549^Braincage
 @i^12662^Demonic Rune
@@ -658,6 +665,7 @@ GoldScout-export 9^0r12foyhmrjg^39
 @i^249516^Formula: Enchant Gloves - Advanced Skinning
 @i^250980^Recipe: Superior Spellblasting Potion
 @i^251441^Plans: Imperial Plate Gauntlets
+@i^251443^Plans: Blessed Plate Leggings
 @i^252870^Pattern: Skycaller's Leather Gauntlets
 @i^252929^Pattern: Supple Scorpid Belt
 @i^254120^Pattern: Earthenweave Mantle
@@ -690,6 +698,7 @@ GoldScout-export 9^0r12foyhmrjg^39
 @i^280610^Lord Sarthiss' Head
 @i^281015^Scroll: DOST OREM
 @i^281018^Scroll: RARE SERVICHI RADAR
+@i^281241^Chillwind Chimaera Fur
 @i^281242^Winterspring Owl Feather
 @q^765^1:7:1
 @q^1074^0:15:0
@@ -926,7 +935,9 @@ GoldScout-export 9^0r12foyhmrjg^39
 @q^12208^1:7:1
 @q^12223^1:7:1
 @q^12366^1:12:0
+@q^12444^1:12:0
 @q^12470^3:4:0
+@q^12524^1:12:0
 @q^12532^3:2:0
 @q^12549^3:4:0
 @q^12662^2:7:1
@@ -1014,6 +1025,7 @@ GoldScout-export 9^0r12foyhmrjg^39
 @q^249516^2:9:0
 @q^250980^1:9:0
 @q^251441^2:9:0
+@q^251443^2:9:0
 @q^252870^3:9:0
 @q^252929^2:9:0
 @q^254120^2:9:0
@@ -1046,6 +1058,7 @@ GoldScout-export 9^0r12foyhmrjg^39
 @q^280610^1:12:0
 @q^281015^1:0:0
 @q^281018^1:0:0
+@q^281241^1:12:0
 @q^281242^1:12:0
 @m^1419^Blasted Lands
 @m^1422^Western Plaguelands
@@ -1062,6 +1075,7 @@ GoldScout-export 9^0r12foyhmrjg^39
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
 @m^1452^Winterspring
+@m^2482^Mount Hyjal
 @m^2548^Riverglades
 @c^2568^
 @c^2569^
@@ -1781,8 +1795,12 @@ GoldScout-export 9^0r12foyhmrjg^39
 @a^7440^153:2,167:1,168:3
 @a^7441^168:1
 @a^7442^167:1,168:1
-@a^7453^231:2
-@a^7455^132:1
+@a^7449^91:3,92:1,111:1
+@a^7452^93:1,112:1
+@a^7453^92:1,231:2
+@a^7454^93:2
+@a^7455^112:1,131:1,132:1
+@a^7456^92:1,111:1
 @a^7458^172:2,173:22,193:3
 @a^7459^173:1
 @a^7523^170:2
@@ -1843,6 +1861,7 @@ GoldScout-export 9^0r12foyhmrjg^39
 @a^239942^207:1
 @a^239966^117:1
 @a^239971^118:1
+@a^261914^315:1
 @a^262473^285:11,286:5,305:2
 @a^262477^285:1,286:2,305:1
 @t^1783^11:266
@@ -1937,7 +1956,12 @@ GoldScout-export 9^0r12foyhmrjg^39
 @t^7156^5:113
 @t^7157^6:151
 @t^7158^5:288
-@t^7453^1:20
+@t^7449^5:229
+@t^7452^2:103
+@t^7453^2:40
+@t^7454^2:17
+@t^7455^1:35
+@t^7456^2:100
 @t^7458^27:717
 @t^7459^1:26
 @t^7523^1:49

@@ -1,4 +1,4 @@
-GoldScout-export 9^opkc7kkxpzuz^44
+GoldScout-export 9^opkc7kkxpzuz^47
 3^2^0^24^25^1431^0.2416^0.3277^2^Flesh Eater^887:1:1,1129:1:1^
 48^8^0^21^22^1431^0.7871^0.7036^8^Skeletal Warrior^1205:1:1,1798:1:1,2220:1:1,2378:2:2,2592:1:1^
 69^15^0^2^2^1429^0.4662^0.3791^15^Timber Wolf^1364:1:1,1368:1:1,2211:1:1,2672:3:3,4865:5:5,7073:5:5,7074:8:8^
@@ -135,6 +135,9 @@ GoldScout-export 9^opkc7kkxpzuz^44
 1755^1^0^30^30^1453^0.7239^0.3490^1^Marzon the Silent Blade^422:1:1^
 1756^1^0^60^60^1453^0.7835^0.4020^1^Stormwind Royal Guard^^
 1763^2^0^0^0^0^0.0000^0.0000^0^^2592:1:1,248683:1:1,273297:2:2^
+1984^10^0^1^2^1438^0.6076^0.4350^10^Young Thistle Boar^117:3:3,1364:1:1,1380:2:2,4865:3:3,7098:5:5^
+1988^1^0^3^3^1438^0.5658^0.4179^1^Grell^^
+2031^24^0^1^1^1438^0.6148^0.4344^24^Young Nightsaber^1368:2:2,2210:1:1,2649:1:1,2650:1:1,2656:2:2,3365:1:1,4865:8:8,7073:9:9,7074:11:11^
 2069^1^0^14^15^1439^0.3729^0.7192^1^Moonstalker^15970:1:1^
 2070^2^0^10^11^1439^0.4323^0.3288^2^Moonstalker Runt^3642:1:1^
 2089^6^0^25^26^1437^0.1821^0.2660^6^Giant Wetlands Crocolisk^770:1:1,3348:6:6,3667:3:3^
@@ -555,6 +558,7 @@ GoldScout-export 9^opkc7kkxpzuz^44
 278383^2^0^38^38^1441^0.3654^0.3931^2^Ravaging Quake Elemental^^
 278384^2^0^38^38^1441^0.3656^0.3933^2^Ravaging Flood Elemental^^
 278388^2^0^38^38^1441^0.3654^0.3942^2^Ravaging Drought Elemental^^
+@i^117^Tough Jerky
 @i^414^Dalaran Sharp
 @i^422^Dwarven Mild
 @i^729^Stringy Vulture Meat
@@ -594,6 +598,7 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @i^1372^Ragged Cloak
 @i^1376^Frayed Cloak
 @i^1378^Frayed Pants
+@i^1380^Frayed Robe
 @i^1381^A Mysterious Message
 @i^1468^Murloc Fin
 @i^1475^Small Venom Sac
@@ -704,11 +709,13 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @i^2592^Wool Cloth
 @i^2611^Crude Flint
 @i^2633^Jungle Remedy
+@i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
 @i^2651^Flimsy Chain Bracers
 @i^2652^Flimsy Chain Cloak
 @i^2653^Flimsy Chain Gloves
 @i^2654^Flimsy Chain Pants
+@i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
 @i^2675^Crawler Claw
 @i^2677^Boar Ribs
@@ -1012,6 +1019,7 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @i^7072^Naga Scale
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7098^Splintered Tusk
 @i^7365^Gnoam Sprecklesprocket
 @i^7370^Elder's Sash of the Elder
 @i^7414^Infiltrator Pants of the Elder
@@ -1312,6 +1320,7 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @i^284177^Sinslayer's Smasher
 @i^286977^Sword of the Fallen
 @i^286978^Rotmender's Garb
+@q^117^1:0:0
 @q^414^1:0:0
 @q^422^1:0:0
 @q^729^1:7:1
@@ -1351,6 +1360,7 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @q^1372^0:4:0
 @q^1376^0:4:0
 @q^1378^0:4:0
+@q^1380^0:4:0
 @q^1381^1:12:0
 @q^1468^1:7:1
 @q^1475^1:7:1
@@ -1461,11 +1471,13 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @q^2592^1:7:1
 @q^2611^1:12:0
 @q^2633^1:0:0
+@q^2649^0:4:0
 @q^2650^0:4:0
 @q^2651^0:4:0
 @q^2652^0:4:0
 @q^2653^0:4:0
 @q^2654^0:4:0
+@q^2656^0:4:0
 @q^2672^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
@@ -1769,6 +1781,7 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @q^7072^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7098^0:15:0
 @q^7365^1:12:0
 @q^7370^2:4:0
 @q^7414^2:4:0
@@ -2086,6 +2099,7 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
 @m^1437^Wetlands
+@m^1438^Teldrassil
 @m^1439^Darkshore
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
@@ -3712,6 +3726,9 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @a^1754^134:1
 @a^1755^134:1
 @a^1756^175:1
+@a^1984^171:2,172:6,191:2
+@a^1988^171:1
+@a^2031^171:2,172:22
 @a^2069^287:1
 @a^2070^128:2
 @a^2089^84:1,103:4,104:1
@@ -3956,6 +3973,8 @@ GoldScout-export 9^opkc7kkxpzuz^44
 @t^1270^1:628
 @t^1353^1:319
 @t^1756^1:169
+@t^1984^9:319
+@t^2031^23:456
 @t^2089^6:184
 @t^2240^12:540
 @t^2241^8:504

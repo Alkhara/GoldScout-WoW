@@ -1,4 +1,4 @@
-GoldScout-export 9^i8z5cdn0c1pg^4
+GoldScout-export 9^i8z5cdn0c1pg^5
 429^2^0^25^26^1433^0.7463^0.4817^2^Shadowhide Darkweaver^1205:1:1^
 431^2^0^26^26^1433^0.7439^0.4922^2^Shadowhide Slayer^^
 433^6^0^22^23^1433^0.6696^0.5643^6^Shadowhide Gnoll^2592:2:4,3770:1:1^
@@ -41,6 +41,11 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 3931^1^0^30^30^1440^0.6674^0.8185^1^Shadethicket Oracle^5508:1:1^
 3986^1^0^25^25^1413^0.4820^0.1913^1^Sarilus Foulborne^2592:1:2,5537:1:1^
 3987^1^0^25^25^1440^0.3679^0.3320^1^Dal Bloodclaw^5544:1:1^
+4007^2^0^17^18^1442^0.5273^0.4221^2^Deepmoss Venomspitter^1081:1:1,3931:1:1,248683:1:1^
+4012^6^0^21^22^1442^0.5115^0.4394^6^Pridewing Wyvern^5135:2:2,5136:2:2,5635:2:2,5808:3:3,211854:1:1,277917:4:4^
+4013^3^0^24^24^1442^0.5107^0.3872^3^Pridewing Skyhunter^5136:1:1,5808:2:2,277917:1:1^
+4014^4^0^23^23^1442^0.5300^0.4297^4^Pridewing Consort^1206:1:1,5135:1:1,5136:2:2,5808:1:1^
+4044^1^0^23^23^1442^0.4550^0.4363^1^Blackened Basilisk^11385:1:1^
 4065^2^0^21^21^1433^0.6249^0.5608^2^Blackrock Sentry^^
 4619^1^0^32^32^1440^0.7828^0.4270^1^Geltharis^5461:1:1^
 8996^1^0^27^27^1440^0.8133^0.4834^1^Voidwalker Minion^^
@@ -81,8 +86,11 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 @i^3725^Familiar Horn
 @i^3730^Big Bear Meat
 @i^3770^Mutton Chop
+@i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
 @i^4606^Spongy Morel
+@i^5135^Thin Black Claw
+@i^5136^Torn Furry Ear
 @i^5446^Broken Elemental Bracer
 @i^5447^Damaged Elemental Bracer
 @i^5448^Fractured Elemental Bracer
@@ -93,8 +101,11 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 @i^5533^Ilkrud Magthrull's Tome
 @i^5537^Sarilus Foulborne's Head
 @i^5544^Dal Bloodclaw's Skull
+@i^5635^Sharp Claw
+@i^5808^Pridewing Venom Sac
 @i^6581^Scouting Belt of the Boar
 @i^9451^Bubbling Water
+@i^11385^Basilisk Scale
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^12220^Intact Elemental Bracer
@@ -103,7 +114,9 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 @i^211853^Scroll: VOCE WELL
 @i^211854^Scroll: OMIT KESA
 @i^211855^Scroll: STHENIC LUNATE
+@i^248683^Waylaid Crate: Apprentice Ore
 @i^248687^Waylaid Crate: Journeyman Ore
+@i^277917^Stonetalon Supply Bundle
 @i^279505^Jagged Orcish Sword
 @i^279507^Curved Orcish Dagger
 @q^929^1:0:0
@@ -137,8 +150,11 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 @q^3725^0:15:0
 @q^3730^1:7:1
 @q^3770^1:0:0
+@q^3931^0:15:0
 @q^4306^1:7:1
 @q^4606^1:0:0
+@q^5135^0:15:0
+@q^5136^0:15:0
 @q^5446^0:15:0
 @q^5447^0:15:0
 @q^5448^0:15:0
@@ -149,8 +165,11 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 @q^5533^1:12:0
 @q^5537^1:12:0
 @q^5544^1:12:0
+@q^5635^1:7:1
+@q^5808^1:12:0
 @q^6581^2:4:0
 @q^9451^1:0:0
+@q^11385^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^12220^1:12:0
@@ -159,12 +178,15 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 @q^211853^1:0:0
 @q^211854^1:0:0
 @q^211855^1:0:0
+@q^248683^1:0:1
 @q^248687^1:0:1
+@q^277917^1:12:0
 @q^279505^1:2:0
 @q^279507^1:2:0
 @m^1413^The Barrens
 @m^1433^Redridge Mountains
 @m^1440^Ashenvale
+@m^1442^Stonetalon Mountains
 @c^118^
 @c^858^
 @c^929^
@@ -815,6 +837,11 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 @a^3931^333:1
 @a^3986^69:1
 @a^3987^127:1
+@a^4007^170:2
+@a^4012^169:1,170:2,171:1,190:2
+@a^4013^148:1,150:2
+@a^4014^170:3,171:1
+@a^4044^169:1
 @a^4065^232:2
 @a^4619^175:1
 @a^8996^196:1
@@ -863,6 +890,11 @@ GoldScout-export 9^i8z5cdn0c1pg^4
 @t^3928^3:228
 @t^3986^1:144
 @t^3987^1:60
+@t^4007^2:223
+@t^4012^6:487
+@t^4013^2:136
+@t^4014^4:266
+@t^4044^1:27
 @t^4065^1:51
 @t^4619^1:91
 @t^8996^1:50

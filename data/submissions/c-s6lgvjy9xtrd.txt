@@ -1,4 +1,4 @@
-GoldScout-export 9^s6lgvjy9xtrd^25
+GoldScout-export 9^s6lgvjy9xtrd^26
 1501^46^3^1^1^1420^0.3160^0.6413^46^Mindless Zombie^159:1:1,1364:1:1,1366:1:1,1367:1:1,1374:1:1,1376:1:1,1378:1:1,1380:1:1,2210:1:1,2589:5:5,2652:1:1,2656:1:1,3365:1:1,4604:4:4^
 1502^47^4^1^2^1420^0.3188^0.6433^47^Wretched Zombie^159:2:2,1364:1:1,1374:2:2,2589:5:5,2653:1:1,4604:2:2^4604:1:1
 1504^19^0^2^3^1420^0.2807^0.5778^19^Young Night Web Spider^1372:1:1,1376:1:1,1476:11:11,2649:1:1,7100:10:10,7101:5:5^
@@ -73,9 +73,10 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 3267^7^0^10^11^1413^0.5522^0.2662^7^Razormane Water Seeker^1416:1:1,2589:4:6,4671:1:1^
 3268^9^0^10^11^1413^0.5525^0.2658^9^Razormane Thornweaver^1429:1:1,2589:4:5,4537:1:1,6271:1:1^
 3269^6^0^12^13^1413^0.5909^0.2472^6^Razormane Geomancer^1730:1:1,2589:4:6,15481:1:1^
-3381^3^0^12^13^1413^0.6388^0.4344^3^Southsea Brigand^^
-3382^1^0^13^13^1413^0.6383^0.4368^1^Southsea Cannoneer^3192:1:1^
+3381^11^0^12^13^1413^0.6383^0.4644^11^Southsea Brigand^1732:1:1,2589:3:5^
+3382^6^0^13^14^1413^0.6385^0.4620^6^Southsea Cannoneer^2589:2:3,3192:1:1,15016:1:1^
 3438^1^0^15^15^1413^0.5886^0.2674^1^Kreenig Snarlsnout^5063:1:1^
+3467^1^0^16^16^1413^0.6389^0.4888^1^Baron Longshore^5084:1:1^
 3939^4^0^7^8^1413^0.5687^0.2526^4^Razormane Wolf^^
 5822^1^0^11^11^1411^0.5335^0.0799^1^Felweaver Scornn^117:1:1,1737:1:1,284287:1:1^
 8996^6^0^10^14^1411^0.5317^0.0820^6^Voidwalker Minion^^
@@ -133,6 +134,7 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 @i^1510^Heavy Hammer
 @i^1514^Rusty Warhammer
 @i^1730^Worn Mail Belt
+@i^1732^Worn Mail Bracers
 @i^1737^Worn Mail Vest
 @i^2070^Darnassian Bleu
 @i^2138^Sharpened Letter Opener
@@ -215,6 +217,7 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 @i^5062^Raptor Head
 @i^5063^Kreenig Snarlsnout's Tusk
 @i^5069^Fire Wand
+@i^5084^Baron Longshore's Head
 @i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
 @i^5115^Broken Wishbone
@@ -247,6 +250,7 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 @i^14544^Lieutenant's Insignia
 @i^15005^Primal Bands
 @i^15011^Lupine Cord of Fire Protection
+@i^15016^Lupine Handwraps of the Tiger
 @i^15481^War Torn Greaves
 @i^16333^Samuel's Remains
 @i^17056^Light Feather
@@ -306,6 +310,7 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 @q^1510^0:2:0
 @q^1514^0:2:0
 @q^1730^0:4:0
+@q^1732^0:4:0
 @q^1737^0:4:0
 @q^2070^1:0:0
 @q^2138^0:2:0
@@ -388,6 +393,7 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 @q^5062^1:12:0
 @q^5063^1:12:0
 @q^5069^2:2:0
+@q^5084^1:12:0
 @q^5086^1:12:0
 @q^5087^1:12:0
 @q^5115^0:15:0
@@ -420,6 +426,7 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 @q^14544^1:12:0
 @q^15005^1:4:0
 @q^15011^2:4:0
+@q^15016^2:4:0
 @q^15481^1:4:0
 @q^16333^1:12:0
 @q^17056^1:15:1
@@ -1247,9 +1254,10 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 @a^3267^110:2,111:5
 @a^3268^110:4,111:5
 @a^3269^91:4,111:2
-@a^3381^172:3
-@a^3382^172:1
+@a^3381^172:3,192:8
+@a^3382^172:2,192:4
 @a^3438^111:1
+@a^3467^192:1
 @a^3939^91:1,110:2,111:1
 @a^5822^30:1
 @a^8996^30:6
@@ -1329,7 +1337,9 @@ GoldScout-export 9^s6lgvjy9xtrd^25
 @t^3267^2:23
 @t^3268^2:39
 @t^3269^4:118
-@t^3381^1:140
+@t^3381^9:431
+@t^3382^4:64
+@t^3467^1:19
 @t^3939^4:159
 @t^5822^1:26
 @t^8996^6:46
