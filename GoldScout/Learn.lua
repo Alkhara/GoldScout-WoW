@@ -713,8 +713,9 @@ local function NotePosition(entry)
     end
     return
   end
-  if entry.m ~= map then
-    if (entry.c or 0) >= 5 then
+  -- A zone kept without a spot (first looted in a dungeon, or while the game gave no position) has no sums yet.
+  if entry.m ~= map or not entry.sx then
+    if entry.m ~= map and (entry.c or 0) >= 5 then
       return -- stick with the zone we've seen it in most
     end
     entry.m, entry.sx, entry.sy, entry.c, entry.a = map, 0, 0, 0, {}

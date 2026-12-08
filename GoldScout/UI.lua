@@ -1689,6 +1689,9 @@ local function AddTooltipPrices(tooltip, itemID)
     tooltip:AddLine(hint, 0.4, 1, 0.4, true)
   end
 end
+-- Another addon that redraws the item tooltip when a line is added would set off GoldScout's lines again, and so
+-- on until a "C stack overflow" (seen with an auction house addon's tooltip): a call from inside one is skipped.
+AddTooltipPrices = ns.NotReentrant(AddTooltipPrices)
 
 local function IsUsableTooltip(tooltip)
   if tooltip.IsForbidden and tooltip:IsForbidden() then

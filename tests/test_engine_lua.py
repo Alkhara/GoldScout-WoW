@@ -336,6 +336,44 @@ class ErrorLogTests(FarmRulesTests.__bases__[0]):
         self.assertEqual(errors[1].n, 2)
         self.assertIn("attempt to index nil", errors[1].m)
 
+    def test_a_hook_called_again_from_inside_itself_is_skipped(self):
+        # A player's report (v0.12.80): another addon redrew the item tooltip when GoldScout added its price
+        # lines, which called GoldScout's tooltip hook again, and so on until a C stack overflow.
+        calls = self.lua.execute("""
+          local ns = ...
+          local calls = {}
+          local hook
+          hook = ns.NotReentrant(function(tooltip, item, missing, last)
+            table.insert(calls, item)
+            assert(missing == nil and last == "end", "every argument passed on")
+            hook(tooltip, item + 1, nil, "end")       -- the other addon redrawing the tooltip
+          end)
+          hook("tooltip", 1, nil, "end")
+          hook("tooltip", 10, nil, "end")             -- the next tooltip still gets its lines
+          return calls
+        """, self.ns)
+        self.assertEqual(list(calls.values()), [1, 10])
+
+    def test_an_error_in_a_hook_is_reported_and_the_hook_still_runs_next_time(self):
+        reported = []
+        # xpcall needs a Lua function as its handler, as the game's is.
+        self.lua.execute("local report = ...; geterrorhandler = function() return function(m) report(m) end end",
+                         lambda message: reported.append(str(message)))
+        calls = self.lua.execute("""
+          local ns = ...
+          local calls = 0
+          local hook = ns.NotReentrant(function()
+            calls = calls + 1
+            if calls == 1 then error("broken") end
+          end)
+          hook()
+          hook()
+          return calls
+        """, self.ns)
+        self.assertEqual(calls, 2)
+        self.assertEqual(len(reported), 1)
+        self.assertIn("broken", reported[0])
+
     def test_another_addons_event_loop_is_not_goldscouts_error(self):
         # A player's report (v0.12.37): the C stack ran out while the game handed
         # an event to GoldScout's dispatcher, with no GoldScout handler running.

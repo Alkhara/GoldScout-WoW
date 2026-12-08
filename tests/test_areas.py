@@ -98,6 +98,18 @@ class RecordingTests(unittest.TestCase):
         mob = result.mobs[0]
         self.assertEqual((mob.m, mob.c, mob.x, mob.y), (291, 0, 0.0, 0.0))
 
+    def test_a_zone_kept_without_a_spot_gets_one_later(self):
+        # First looted while the game gave the map but no position, then again in the same zone with one: the
+        # second kill used to fail adding to sums that were never started, losing that kill's drops.
+        self.lua.execute("C_Map.GetPlayerMapPosition = function() return nil end")
+        self.loot(BEAR, 0, 0)
+        self.lua.execute("C_Map.GetPlayerMapPosition = function() return { GetXY = function() return POSITION.x, POSITION.y end } end")
+        self.loot(BEAR.replace("0001", "0002"), 0.27, 0.51)
+        entry = self.ns.db.drops[3809]
+        self.assertEqual((entry.k, entry.m, entry.c), (2, 1440, 1))
+        self.assertEqual(entry.i[3730].d, 2)
+        self.assertEqual(self.ns.Learn.Spot(self.ns.Learn, 3809), (1440, 27.0, 51.0))
+
     def test_loot_spots_land_in_grid_squares(self):
         self.loot(BEAR, 0.27, 0.51)                       # row 10, column 5 -> 205
         self.loot(BEAR.replace("0001", "0002"), 0.28, 0.52)

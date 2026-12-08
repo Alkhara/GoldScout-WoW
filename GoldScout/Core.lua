@@ -138,6 +138,25 @@ function ns.Debounce(key, delay, fn)
   end)
 end
 
+-- fn, except that a call made while it is already running returns at once. For hooks that change what they
+-- hook: another addon redrawing a tooltip from inside GoldScout's lines would otherwise call GoldScout again,
+-- and so on until the game's stack ran out ("C stack overflow"). An error in fn goes to the error handler
+-- as usual and doesn't leave fn stuck as running. Whatever fn returns is dropped.
+function ns.NotReentrant(fn)
+  local running = false
+  return function(...)
+    if running then
+      return
+    end
+    running = true
+    local args, count = { ... }, select("#", ...)
+    xpcall(function()
+      fn(unpack(args, 1, count))
+    end, geterrorhandler and geterrorhandler() or print)
+    running = false
+  end
+end
+
 ---------------------------------------------------------------------------
 -- Formatting
 ---------------------------------------------------------------------------
