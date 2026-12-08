@@ -7,6 +7,11 @@ releases add their own line automatically.
 
 ## Unreleased
 
+## v0.12.82
+
+- **Drops no longer go missing after a kill in some zones:** if GoldScout first saw a mob where the game gave your zone but not your position (inside a dungeon, or for a moment while the map loaded), every later kill of it in that zone with a position failed with a Lua error after counting the kill but before its drops. Those kills now count their drops again.
+- **No more "C stack overflow" from item tooltips with some auction house addons:** an addon that redraws the item tooltip whenever a line is added kept setting off GoldScout's price lines again until the game ran out of room. GoldScout now adds its lines only once each time.
+
 ## v0.12.68
 
 - **No more "script ran too long" in the Farm tab's By mob view:** the list itself was already built a few milliseconds at a time, but grouping it by mob, with each mob's other loot counted, still ran in one go after it. On a big list that could take longer than WoW lets one script run. It's now done as part of the same step-by-step build.
