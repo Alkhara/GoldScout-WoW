@@ -1,4 +1,4 @@
-GoldScout-export 9^2dzfelkoskp3^64
+GoldScout-export 9^2dzfelkoskp3^65
 1783^26^0^50^51^1422^0.3694^0.5834^26^Skeletal Flayer^4019:1:1,7972:2:2,8766:1:1,8948:1:1,9296:1:1,12840:6:6,13446:1:1,14047:5:6,14619:7:7^
 1784^19^0^51^52^1422^0.3676^0.5769^19^Skeletal Sorcerer^4425:1:1,7972:3:3,8766:1:1,12840:3:3,13446:1:1,14047:1:2,14619:8:8^
 1787^7^0^54^55^1422^0.4049^0.6648^7^Skeletal Executioner^14047:2:2,248699:1:1^
@@ -19,6 +19,9 @@ GoldScout-export 9^2dzfelkoskp3^64
 1840^1^0^0^0^1422^0.5371^0.2420^1^Grand Inquisitor Isillien^^
 1846^2^0^61^61^1422^0.4277^0.1526^2^High Protector Lorik^^
 1853^1^0^0^0^0^0.0000^0.0000^0^^^
+2642^4^0^47^48^1425^0.6479^0.7180^4^Vilebranch Shadowcaster^1520:1:1,4000:1:1,4338:1:4,8152:1:1,9259:2:2^
+2643^2^0^47^48^1425^0.6474^0.7147^2^Vilebranch Berserker^1520:1:1,4338:1:2,9259:1:1,11974:1:1^
+2648^4^0^50^51^1425^0.5723^0.8156^4^Vilebranch Aman'zasi Guard^1520:1:1,8152:1:1,8153:1:3,248713:1:1^
 4474^1^0^53^54^1422^0.4822^0.4973^1^Rotting Cadaver^^
 4493^1^0^57^57^1422^0.5371^0.2420^1^Scarlet Avenger^^
 5981^3^0^51^53^1419^0.5178^0.3764^3^Portal Seeker^^
@@ -125,6 +128,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 8922^4^0^0^0^0^0.0000^0.0000^0^^4584:1:1,12203:2:2,12208:2:2,18945:1:4^
 8927^1^0^0^0^0^0.0000^0.0000^0^^11404:1:1^
 8983^1^0^0^0^0^0.0000^0.0000^0^^11268:1:1,11823:1:1,273127:1:1^
+8996^4^0^47^48^1425^0.6487^0.7196^4^Voidwalker Minion^^
 9016^1^0^0^0^0^0.0000^0.0000^0^^^
 9017^3^0^0^0^0^0.0000^0.0000^0^^11126:1:1,11764:1:1,11765:1:1,11767:1:1^
 9018^1^0^0^0^0^0.0000^0.0000^0^^11625:1:1^
@@ -346,6 +350,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @i^811^Axe of the Deep Woods
 @i^1074^Hard Spider Leg Tip
 @i^1464^Buzzard Talon
+@i^1520^Troll Sweat
 @i^2594^Flagon of Dwarven Honeymead
 @i^2662^Ribbly's Quiver
 @i^3404^Buzzard Wing
@@ -368,10 +373,12 @@ GoldScout-export 9^2dzfelkoskp3^64
 @i^3992^Laminated Scale Belt
 @i^3994^Laminated Scale Bracers
 @i^3998^Laminated Scale Shoulderpads
+@i^4000^Overlinked Chain Belt
 @i^4019^Heavy Flint Axe
 @i^4092^Prismatic Basilisk Scale
 @i^4093^Large Basilisk Tail
 @i^4337^Thick Spider's Silk
+@i^4338^Mageweave Cloth
 @i^4425^Scroll of Agility III
 @i^4460^Ripped Wing Webbing
 @i^4552^Smooth Stone Chip
@@ -409,6 +416,8 @@ GoldScout-export 9^2dzfelkoskp3^64
 @i^7972^Ichor of Undeath
 @i^8084^Light Plate Gloves
 @i^8146^Wicked Claw
+@i^8152^Flask of Big Mojo
+@i^8153^Wildvine
 @i^8168^Jet Black Feather
 @i^8245^Imperial Red Tunic
 @i^8251^Imperial Red Pants
@@ -425,6 +434,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
 @i^9214^Grimoire of Inferno
+@i^9259^Troll Tribal Necklace
 @i^9296^Recipe: Gift of Arthas
 @i^9946^Abjurer's Tunic of the Sorcerer
 @i^9964^Warmonger's Leggings of Magic
@@ -504,6 +514,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @i^11839^Chief Architect's Monocle
 @i^11885^Shadowforge Torch
 @i^11928^Thaurissan's Royal Scepter
+@i^11974^Aquamarine Ring of Intellect
 @i^11990^Selenium Loop of Spirit
 @i^11991^Quicksilver Ring of the Falcon
 @i^11992^Vermilion Band of Concentration
@@ -694,6 +705,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @q^811^4:2:0
 @q^1074^0:15:0
 @q^1464^0:15:0
+@q^1520^0:15:0
 @q^2594^1:0:0
 @q^2662^2:11:0
 @q^3404^1:7:1
@@ -716,10 +728,12 @@ GoldScout-export 9^2dzfelkoskp3^64
 @q^3992^0:4:0
 @q^3994^0:4:0
 @q^3998^0:4:0
+@q^4000^0:4:0
 @q^4019^0:2:0
 @q^4092^0:15:0
 @q^4093^0:15:0
 @q^4337^1:7:1
+@q^4338^1:7:1
 @q^4425^1:0:0
 @q^4460^0:15:0
 @q^4552^0:15:0
@@ -757,6 +771,8 @@ GoldScout-export 9^2dzfelkoskp3^64
 @q^7972^1:7:1
 @q^8084^0:4:0
 @q^8146^1:7:1
+@q^8152^1:7:1
+@q^8153^1:7:1
 @q^8168^1:7:1
 @q^8245^2:4:0
 @q^8251^2:4:0
@@ -773,6 +789,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @q^8950^1:0:0
 @q^8952^1:0:0
 @q^9214^2:9:0
+@q^9259^1:15:0
 @q^9296^2:9:0
 @q^9946^2:4:0
 @q^9964^2:4:0
@@ -852,6 +869,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @q^11839^3:4:0
 @q^11885^1:12:0
 @q^11928^3:4:0
+@q^11974^2:4:0
 @q^11990^2:4:0
 @q^11991^2:4:0
 @q^11992^2:4:0
@@ -1042,6 +1060,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @m^1419^Blasted Lands
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
+@m^1425^The Hinterlands
 @m^1428^Burning Steppes
 @m^1444^Feralas
 @m^1449^Un'Goro Crater
@@ -1222,6 +1241,9 @@ GoldScout-export 9^2dzfelkoskp3^64
 @a^1836^48:5,68:1
 @a^1840^90:1
 @a^1846^68:2
+@a^2642^292:3,293:1
+@a^2643^292:2
+@a^2648^311:1,330:1,331:2
 @a^4474^189:1
 @a^4493^90:1
 @a^5981^149:1,150:2
@@ -1299,6 +1321,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @a^8606^213:1
 @a^8607^193:1
 @a^8675^210:1
+@a^8996^292:3,293:1
 @a^9044^106:2
 @a^9164^224:1
 @a^9167^166:1,185:1,205:1,225:1
@@ -1363,6 +1386,9 @@ GoldScout-export 9^2dzfelkoskp3^64
 @t^1835^4:290
 @t^1836^5:141
 @t^1846^2:262
+@t^2642^3:193
+@t^2643^2:180
+@t^2648^4:690
 @t^4493^1:1
 @t^5981^3:255
 @t^5982^11:3457
@@ -1426,6 +1452,7 @@ GoldScout-export 9^2dzfelkoskp3^64
 @t^8603^23:1834
 @t^8605^3:203
 @t^8675^1:459
+@t^8996^4:224
 @t^9044^1:357
 @t^9164^1:130
 @t^9167^3:424
