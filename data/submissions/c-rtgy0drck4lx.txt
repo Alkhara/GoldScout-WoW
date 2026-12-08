@@ -1,10 +1,15 @@
-GoldScout-export 9^rtgy0drck4lx^5
+GoldScout-export 9^rtgy0drck4lx^6
+4654^1^0^37^37^1443^0.3953^0.6127^1^Eclaireur maraudine^3771:1:1,4306:1:2^
+4655^2^0^37^38^1443^0.3697^0.5939^2^Querelleur maraudine^213543:1:1^
+4659^2^0^40^40^1443^0.3483^0.5752^2^Maraudeur maraudine^254432:1:1^
+4660^2^0^38^38^1443^0.3917^0.6131^2^Pattes-d'os maraudine^4582:1:1,4583:1:1,248690:1:1^
 5422^1^0^41^41^1446^0.5095^0.2933^1^Scorpide chasseur^^
 5425^2^0^41^42^1446^0.5130^0.3009^2^Brûlepatte affamée^12037:1:1^
 6498^1^0^55^55^1449^0.5769^0.3841^1^Diablosaure^4587:1:1^
 6499^5^0^55^56^1449^0.6346^0.3885^5^Diablosaure Cuiracier^4587:2:2,4588:1:1,11018:2:2,20015:1:1^
 6500^1^0^55^55^1449^0.7499^0.4345^1^Diablosaure Rex^11018:1:1,20015:1:1^
 6560^19^0^60^61^1449^0.5947^0.3837^19^Garde de pierre^3970:1:1,4552:3:3,4554:2:2,7076:2:2,7912:7:9,8150:1:1,11018:2:2,12809:9:9,16251:1:1^
+12201^1^0^0^0^0^0.0000^0.0000^0^^17711:1:1,17714:1:1^
 253201^1^0^0^0^1414^0.0000^0.0000^0^^^
 253214^4^0^0^0^1414^0.0000^0.0000^0^^4587:1:2,271972:3:3^
 253215^3^0^0^0^1414^0.0000^0.0000^0^^14323:1:1,271972:3:3^
@@ -29,11 +34,15 @@ GoldScout-export 9^rtgy0drck4lx^5
 272318^1^0^0^0^1414^0.0000^0.0000^0^^7077:1:1^
 279811^1^0^0^0^1414^0.0000^0.0000^0^^5128:1:1,11018:1:1^
 @i^2449^Terrestrine
+@i^3771^Jarret de cochon sauvage
 @i^3947^Cape sergée
 @i^3950^Protège-épaules sergés
 @i^3970^Bottes en cuir lisse
+@i^4306^Etoffe de soie
 @i^4552^Fragment de pierre lisse
 @i^4554^Pierre polie brillante
+@i^4582^Queue fournie soyeuse
+@i^4583^Epaisse crinière
 @i^4587^Plumes de raptor tribales
 @i^4588^Crâne de raptor en parfait état
 @i^5128^Peau de lézard dépouillée
@@ -54,7 +63,12 @@ GoldScout-export 9^rtgy0drck4lx^5
 @i^14323^Gantelets resplendissants de canalisation
 @i^14458^Bottes élunariennes
 @i^16251^Formule : Enchantement de bracelets (Endurance excellente)
+@i^17711^Jambières élémentaires de Rockridge
+@i^17714^Brassards de la princesse de pierre
 @i^20015^Plumes d'Ancien raptor
+@i^213543^Parchemin : BONHOMME
+@i^248690^Caisse détournée : plantes terreuses d'expert
+@i^254432^Totem centaure sculpté
 @i^271972^Page de journal partiellement digérée
 @i^272028^Cachet de Freya
 @i^273128^Étincelle d'invention
@@ -63,11 +77,15 @@ GoldScout-export 9^rtgy0drck4lx^5
 @i^280026^Poignes en fourrure albinos
 @i^280029^Croissant cendreffilé
 @q^2449^1:7:1
+@q^3771^1:0:0
 @q^3947^0:4:0
 @q^3950^0:4:0
 @q^3970^0:4:0
+@q^4306^1:7:1
 @q^4552^0:15:0
 @q^4554^0:15:0
+@q^4582^1:12:0
+@q^4583^0:15:0
 @q^4587^0:15:0
 @q^4588^0:15:0
 @q^5128^0:15:0
@@ -88,7 +106,12 @@ GoldScout-export 9^rtgy0drck4lx^5
 @q^14323^2:4:0
 @q^14458^2:4:0
 @q^16251^2:9:0
+@q^17711^3:4:0
+@q^17714^3:4:0
 @q^20015^0:15:0
+@q^213543^1:0:0
+@q^248690^1:0:1
+@q^254432^2:15:0
 @q^271972^1:12:0
 @q^272028^3:12:0
 @q^273128^2:15:1
@@ -98,14 +121,23 @@ GoldScout-export 9^rtgy0drck4lx^5
 @q^280029^3:2:0
 @m^1414^Kalimdor
 @m^1434^Vallée de Strangleronce
+@m^1443^Désolace
 @m^1446^Tanaris
 @m^1449^Cratère d'Un'Goro
+@a^4654^247:1
+@a^4655^226:1,247:1
+@a^4659^226:2
+@a^4660^247:2
 @a^5422^110:1
 @a^5425^110:1,130:1
 @a^6498^151:1
 @a^6499^111:1,132:1,133:1,171:1,233:1
 @a^6500^174:1
 @a^6560^131:1,149:1,150:6,151:3,153:4,154:1,171:1,172:1,174:1
+@t^4654^1:8
+@t^4655^2:245
+@t^4659^1:2
+@t^4660^2:272
 @t^5425^1:1103
 @t^6498^1:244
 @t^6499^4:601

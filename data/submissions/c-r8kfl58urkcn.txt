@@ -1,4 +1,4 @@
-GoldScout-export 9^r8kfl58urkcn^75
+GoldScout-export 9^r8kfl58urkcn^76
 92^1^0^39^39^1418^0.3676^0.7411^1^Rock Elemental^8150:1:1^
 121^1^0^15^16^1436^0.3652^0.7540^1^Defias Pathstalker^2589:1:1,7997:1:1^
 232^1^0^23^23^1424^0.3411^0.3540^1^Farmer Ray^4306:1:1^
@@ -483,6 +483,9 @@ GoldScout-export 9^r8kfl58urkcn^75
 5053^7^0^0^0^0^0.0000^0.0000^0^^2924:2:2,3181:2:2,3401:2:3,6443:4:4,6471:1:1^
 5055^2^0^0^0^0^0.0000^0.0000^0^^4604:2:2^
 5056^2^0^0^0^0^0.0000^0.0000^0^^6444:2:2^
+5272^3^0^44^45^1444^0.5898^0.5003^3^Grizzled Ironfur Bear^11408:1:1,11409:2:2,11410:2:2,248693:1:1^
+5287^2^0^43^44^1444^0.5877^0.5093^2^Longtooth Howler^4583:1:1,5216:1:1,12208:1:1^
+5307^1^0^42^42^1444^0.5763^0.5901^1^Vale Screecher^6444:1:1^
 5419^7^0^42^43^1446^0.4829^0.2980^7^Glasshide Basilisk^4093:1:1,11386:5:5,213546:1:1^
 5422^3^0^40^41^1446^0.5142^0.2891^3^Scorpid Hunter^7909:1:1,12037:1:1,19935:1:1,19936:1:1,19937:1:1^
 5423^1^0^44^44^1446^0.4266^0.3048^1^Scorpid Tail Lasher^19935:1:1^
@@ -1182,6 +1185,7 @@ GoldScout-export 9^r8kfl58urkcn^75
 @i^5137^Bright Eyeball
 @i^5165^Sunscale Feather
 @i^5212^Blazing Wand
+@i^5216^Umbral Wand of the Owl
 @i^5243^Firebelcher
 @i^5254^Rugged Spaulders
 @i^5268^Cracked Silithid Shell
@@ -1380,6 +1384,9 @@ GoldScout-export 9^r8kfl58urkcn^75
 @i^11394^Bat Heart
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
+@i^11408^Bear Jaw
+@i^11409^Bear Flank
+@i^11410^Savage Bear Claw
 @i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
 @i^11982^Viridian Band of Regeneration
@@ -1519,6 +1526,7 @@ GoldScout-export 9^r8kfl58urkcn^75
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
+@i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248703^Waylaid Crate: Apprentice Ingots
@@ -2103,6 +2111,7 @@ GoldScout-export 9^r8kfl58urkcn^75
 @q^5137^0:15:0
 @q^5165^1:12:0
 @q^5212^2:2:0
+@q^5216^2:2:0
 @q^5243^3:2:0
 @q^5254^3:4:0
 @q^5268^0:15:0
@@ -2301,6 +2310,9 @@ GoldScout-export 9^r8kfl58urkcn^75
 @q^11394^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
+@q^11408^0:15:0
+@q^11409^0:15:0
+@q^11410^0:15:0
 @q^11416^0:15:0
 @q^11418^0:15:0
 @q^11982^2:4:0
@@ -2440,6 +2452,7 @@ GoldScout-export 9^r8kfl58urkcn^75
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248692^1:0:1
+@q^248693^1:0:1
 @q^248694^1:0:1
 @q^248702^2:0:1
 @q^248703^2:0:1
@@ -2590,6 +2603,7 @@ GoldScout-export 9^r8kfl58urkcn^75
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1443^Desolace
+@m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1454^Orgrimmar
@@ -4350,6 +4364,9 @@ GoldScout-export 9^r8kfl58urkcn^75
 @a^4851^46:2,66:3
 @a^4856^46:1,66:2
 @a^4872^67:1
+@a^5272^191:1,211:1,212:1
+@a^5287^211:1,212:1
+@a^5307^231:1
 @a^5419^91:1,108:1,128:2,129:1,130:1,131:1
 @a^5422^111:1,129:2
 @a^5423^128:1
@@ -4602,6 +4619,9 @@ GoldScout-export 9^r8kfl58urkcn^75
 @t^4851^4:343
 @t^4856^3:244
 @t^4872^1:80
+@t^5272^3:452
+@t^5287^1:32
+@t^5307^1:180
 @t^5419^5:192
 @t^5422^3:385
 @t^5423^1:23
