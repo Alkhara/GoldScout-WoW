@@ -1,6 +1,6 @@
-GoldScout-export 9^rtgy0drck4lx^4
+GoldScout-export 9^rtgy0drck4lx^5
 5422^1^0^41^41^1446^0.5095^0.2933^1^Scorpide chasseur^^
-5425^1^0^41^41^1446^0.5095^0.2933^1^Brûlepatte affamée^^
+5425^2^0^41^42^1446^0.5130^0.3009^2^Brûlepatte affamée^12037:1:1^
 6498^1^0^55^55^1449^0.5769^0.3841^1^Diablosaure^4587:1:1^
 6499^5^0^55^56^1449^0.6346^0.3885^5^Diablosaure Cuiracier^4587:2:2,4588:1:1,11018:2:2,20015:1:1^
 6500^1^0^55^55^1449^0.7499^0.4345^1^Diablosaure Rex^11018:1:1,20015:1:1^
@@ -38,11 +38,15 @@ GoldScout-export 9^rtgy0drck4lx^4
 @i^4588^Crâne de raptor en parfait état
 @i^5128^Peau de lézard dépouillée
 @i^5133^Gésier suintant
+@i^6358^Bouche-noire huileux
+@i^6359^Lutjan de nagefeu
+@i^6362^Morue rochécaille crue
 @i^7076^Essence de terre
 @i^7077^Coeur de feu
 @i^7912^Pierre solide
 @i^8150^Sel de Fonderoc
 @i^11018^Humus d'Un'Goro
+@i^12037^Viande mystère
 @i^12184^Chair de raptor
 @i^12803^Essence de vie
 @i^12809^Pierre de gardien
@@ -68,11 +72,15 @@ GoldScout-export 9^rtgy0drck4lx^4
 @q^4588^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
+@q^6358^1:7:1
+@q^6359^1:7:1
+@q^6362^1:7:1
 @q^7076^2:7:1
 @q^7077^1:7:1
 @q^7912^1:7:1
 @q^8150^1:7:1
 @q^11018^1:12:0
+@q^12037^1:7:1
 @q^12184^1:7:1
 @q^12803^2:7:1
 @q^12809^2:7:1
@@ -89,10 +97,11 @@ GoldScout-export 9^rtgy0drck4lx^4
 @q^280026^3:4:0
 @q^280029^3:2:0
 @m^1414^Kalimdor
+@m^1434^Vallée de Strangleronce
 @m^1446^Tanaris
 @m^1449^Cratère d'Un'Goro
 @a^5422^110:1
-@a^5425^110:1
+@a^5425^110:1,130:1
 @a^6498^151:1
 @a^6499^111:1,132:1,133:1,171:1,233:1
 @a^6500^174:1
@@ -102,4 +111,5 @@ GoldScout-export 9^rtgy0drck4lx^4
 @t^6499^4:601
 @t^6500^1:124
 @t^6560^17:3405
+@f^1434^0^6^242^6358:2:2,6359:1:1,6362:3:3^285:6
 @l^0^frFR
