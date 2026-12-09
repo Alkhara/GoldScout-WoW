@@ -1,4 +1,4 @@
-GoldScout-export 9^15bt4upgzil9^116
+GoldScout-export 9^15bt4upgzil9^118
 6^16^0^1^2^1429^0.4963^0.3639^16^Alimaña kóbold^159:2:2,755:5:5,1372:1:1,2211:1:1,2589:2:2,2651:1:1,3365:1:1,247834:1:1,247839:2:2^
 30^4^0^5^6^1429^0.3883^0.7445^4^Araña del bosque^1476:2:2,2590:3:3,5465:3:5^
 38^36^0^3^4^1429^0.5477^0.4728^36^Matona Defias^159:7:7,752:12:12,828:1:1,1366:1:1,1374:1:1,1376:1:1,1377:1:1,1378:1:1,2070:7:7,2211:2:2,2589:6:6,2650:1:1,2651:1:1,2654:1:1,3363:1:1,3365:1:1^
@@ -414,6 +414,9 @@ GoldScout-export 9^15bt4upgzil9^116
 7440^10^0^55^56^1452^0.3917^0.4273^10^Vigía del cubil Nevada^3945:1:1,4425:1:1,12771:1:1,12820:1:1,14047:1:2,15264:1:1,15747:1:1^
 7441^3^0^54^55^1452^0.3986^0.4320^3^Totémico Nevada^^
 7442^13^0^53^54^1452^0.3825^0.4138^13^Abrecaminos Nevada^4425:1:1,8953:1:1,12820:1:1,14047:2:2,20742:2:2^
+7445^2^0^57^58^1452^0.5972^0.2078^2^Dentoesquirla anciano^3730:1:1,11409:2:2^
+7449^11^0^57^59^1452^0.6053^0.2140^11^Devastador Viento Gélido^6444:1:1,6826:5:5,12444:7:7,15282:1:1^
+7451^1^0^56^56^1452^0.5940^0.2738^1^Lechubestia enfurecida^11419:1:1,12207:1:1,15420:1:1^
 7452^5^0^56^57^1452^0.6494^0.6105^5^Lechubestia enloquecida^8952:1:1,11420:1:1,15420:2:4^
 7453^6^0^57^58^1452^0.6560^0.6083^6^Lechubestia lunadón^11419:1:1,12207:1:1,12524:1:1,15420:3:6^
 7454^2^0^58^59^1452^0.6519^0.5993^2^Lechubestia rabiosa^5636:1:1,8146:1:1,12207:2:2,15420:2:4^
@@ -862,6 +865,7 @@ GoldScout-export 9^15bt4upgzil9^116
 @i^3672^Cabeza de Nagaz
 @i^3676^Icor baboso
 @i^3712^Carne de tortuga
+@i^3730^Carne de oso grande
 @i^3770^Pata de cordero
 @i^3771^Pata de marrano salvaje
 @i^3778^Arco compuesto tenso
@@ -1236,6 +1240,7 @@ GoldScout-export 9^15bt4upgzil9^116
 @i^12207^Huevo gigante
 @i^12208^Carne de lobo tierna
 @i^12223^Ala de murciélago carnosa
+@i^12444^Cuerno de quimera Orvallo
 @i^12524^Amuleto de plumas azules
 @i^12662^Runa demoníaca
 @i^12771^Frasco vacío de aguardiente
@@ -1280,6 +1285,7 @@ GoldScout-export 9^15bt4upgzil9^116
 @i^15264^Partedorsales de protección de las Sombras
 @i^15275^Bastón de taumaturgo del jabalí
 @i^15279^Varita de marfil de intelecto
+@i^15282^Dedo de dragón de protección de la Naturaleza
 @i^15358^Prendas de lana de rebanacabezas del tigre
 @i^15370^Botas de Caballero Lobo de sanación
 @i^15375^Hombreras de Caballero Lobo de agilidad
@@ -1654,6 +1660,7 @@ GoldScout-export 9^15bt4upgzil9^116
 @q^3672^1:12:0
 @q^3676^0:15:0
 @q^3712^1:7:1
+@q^3730^1:7:1
 @q^3770^1:0:0
 @q^3771^1:0:0
 @q^3778^0:2:0
@@ -2028,6 +2035,7 @@ GoldScout-export 9^15bt4upgzil9^116
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12223^1:7:1
+@q^12444^1:12:0
 @q^12524^1:12:0
 @q^12662^2:7:1
 @q^12771^1:12:0
@@ -2072,6 +2080,7 @@ GoldScout-export 9^15bt4upgzil9^116
 @q^15264^2:2:0
 @q^15275^2:2:0
 @q^15279^2:2:0
+@q^15282^2:2:0
 @q^15358^2:4:0
 @q^15370^2:4:0
 @q^15375^2:4:0
@@ -4511,6 +4520,9 @@ GoldScout-export 9^15bt4upgzil9^116
 @a^7440^146:1,167:4,168:5
 @a^7441^167:2,168:1
 @a^7442^146:4,168:9
+@a^7445^71:1,91:1
+@a^7449^71:2,72:2,91:3,92:3,112:1
+@a^7451^111:1
 @a^7452^232:1,233:1,252:1,253:2
 @a^7453^232:1,233:1,253:4
 @a^7454^233:1,252:1
@@ -4863,6 +4875,8 @@ GoldScout-export 9^15bt4upgzil9^116
 @t^7440^2:71
 @t^7441^1:44
 @t^7442^6:457
+@t^7445^2:179
+@t^7449^10:600
 @t^7452^5:205
 @t^7453^5:289
 @t^7454^2:96
