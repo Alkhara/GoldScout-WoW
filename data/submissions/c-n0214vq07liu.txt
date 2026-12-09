@@ -1,4 +1,4 @@
-GoldScout-export 9^n0214vq07liu^9
+GoldScout-export 9^n0214vq07liu^10
 92^10^0^39^40^1418^0.1421^0.3558^10^Felselementar^4552:2:2,4553:4:4,4784:4:4,7067:1:1,7912:3:4,8150:5:5^
 215^1^0^25^25^1431^0.5255^0.7740^1^Nachtläufer der Defias^8186:1:1^
 2336^4^0^16^16^1439^0.5658^0.2661^4^Fanatikerin des dunklen Strangs^1179:1:1,14114:1:1^
@@ -30,8 +30,10 @@ GoldScout-export 9^n0214vq07liu^9
 5618^1^0^41^41^1446^0.6091^0.2438^1^Banditin der Wüstenläufer^8483:1:1^
 5933^1^0^31^31^1441^0.2262^0.4255^1^Achellios der Verbannte^7354:1:1^
 250874^1^0^10^10^2521^0.5253^0.7708^1^Vuldrenalpha^2672:1:1,3299:1:1^
-251707^7^0^8^9^2521^0.5241^0.7481^7^Störrischer Windschreiter^1427:1:1,1431:1:1,4775:4:4,4776:3:3^
-252820^1^0^8^9^2521^0.5107^0.7510^1^Banditenstraßenräuberin^252031:1:2^
+251707^21^0^8^9^2521^0.5505^0.7294^21^Störrischer Windschreiter^1413:1:1,1421:1:1,1427:1:1,1431:1:1,2635:1:1,4775:14:14,4776:7:7,5572:1:1,253597:7:7^
+252820^1^0^8^9^2521^0.5107^0.7510^1^Banditenstraßenräuber^252031:1:2^
+253195^3^0^8^9^2521^0.6146^0.6270^3^Prediger der Al'Aketh^252022:1:1,252030:1:2,252031:1:2,255663:2:2^
+253511^2^0^9^9^2521^0.6151^0.6344^2^Plünderer der Al'Aketh^252031:2:3,255663:2:2^
 254560^2^0^39^40^2548^0.4799^0.5017^2^Twilight-Schattenbeschwörerin^^
 255851^3^0^38^39^2548^0.7302^0.5077^3^Ausgewachsener Bleichhauer^2295:1:1,3403:1:1,3801:1:1,268632:3:3^
 255901^1^0^36^37^2548^0.6763^0.7711^1^Sandkriecher^17057:1:1,268345:1:1^
@@ -50,6 +52,8 @@ GoldScout-export 9^n0214vq07liu^9
 272228^3^0^36^37^2548^0.5539^0.7619^3^Erntewächter^4306:3:4^
 @i^1179^Eiskalte Milch
 @i^1288^Großer Giftbeutel
+@i^1413^Schwächliches Schwert
+@i^1421^Abgenutzter Balgumhang
 @i^1427^Flickwerkschuhe
 @i^1431^Flickwerkhose
 @i^1464^Bussardkralle
@@ -59,6 +63,7 @@ GoldScout-export 9^n0214vq07liu^9
 @i^1825^Unförmiger Knüttel
 @i^2295^Großer Eberhauer
 @i^2592^Wollstoff
+@i^2635^Lockerer Kettengürtel
 @i^2672^Sehniges Wolfsfleisch
 @i^3010^Feiner Sand
 @i^3299^Gerissener Eckzahn
@@ -87,6 +92,7 @@ GoldScout-export 9^n0214vq07liu^9
 @i^5383^Athrikus Narassins Kopf
 @i^5524^Dickschalige Muschel
 @i^5569^Seetang
+@i^5572^Kleiner grüner Beutel
 @i^5637^Großer Fangzahn
 @i^5829^Rasiermesserscharfer Schnabel
 @i^5839^Tagebuchseite
@@ -126,7 +132,11 @@ GoldScout-export 9^n0214vq07liu^9
 @i^19937^Kleine Skorpidklaue
 @i^213545^Schriftrolle: ZAEHLEZ STARKDEUTIEN
 @i^213547^Schriftrolle: WELCH SCHWESTER
+@i^252022^Windschreitertrockenfleisch
+@i^252030^Herber Himmelscheddar
 @i^252031^Frisches Quellwasser
+@i^253597^Tieflandwindschreiterfilet
+@i^255663^Windstein
 @i^266888^Geschätztes Löwenfell
 @i^268345^Sandkriecherfleisch
 @i^268632^Bestieninnereien
@@ -135,6 +145,8 @@ GoldScout-export 9^n0214vq07liu^9
 @i^282406^Schlüssel von Azshara
 @q^1179^1:0:0
 @q^1288^1:7:1
+@q^1413^0:2:0
+@q^1421^0:4:0
 @q^1427^0:4:0
 @q^1431^0:4:0
 @q^1464^0:15:0
@@ -144,6 +156,7 @@ GoldScout-export 9^n0214vq07liu^9
 @q^1825^0:2:0
 @q^2295^0:15:0
 @q^2592^1:7:1
+@q^2635^0:4:0
 @q^2672^1:7:1
 @q^3010^0:15:0
 @q^3299^0:15:0
@@ -172,6 +185,7 @@ GoldScout-export 9^n0214vq07liu^9
 @q^5383^1:12:0
 @q^5524^1:7:0
 @q^5569^0:15:0
+@q^5572^1:1:0
 @q^5637^1:7:1
 @q^5829^0:15:0
 @q^5839^0:15:0
@@ -211,7 +225,11 @@ GoldScout-export 9^n0214vq07liu^9
 @q^19937^0:15:0
 @q^213545^1:0:0
 @q^213547^1:0:0
+@q^252022^1:0:0
+@q^252030^1:0:0
 @q^252031^1:0:0
+@q^253597^1:12:0
+@q^255663^1:0:0
 @q^266888^1:12:0
 @q^268345^1:12:0
 @q^268632^1:12:0
@@ -392,8 +410,10 @@ GoldScout-export 9^n0214vq07liu^9
 @a^5618^92:1
 @a^5933^164:1
 @a^250874^310:1
-@a^251707^290:4,310:3
+@a^251707^271:3,290:7,291:6,310:3,311:2
 @a^252820^310:1
+@a^253195^252:2,272:1
+@a^253511^252:2
 @a^254560^209:2
 @a^255851^214:3
 @a^255901^313:1
@@ -440,8 +460,10 @@ GoldScout-export 9^n0214vq07liu^9
 @t^5618^1:36
 @t^5933^1:139
 @t^250874^1:89
-@t^251707^5:309
+@t^251707^19:1054
 @t^252820^1:33
+@t^253195^3:221
+@t^253511^1:36
 @t^254560^2:55
 @t^255851^3:138
 @t^255901^1:655
