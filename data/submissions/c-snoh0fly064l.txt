@@ -1,6 +1,10 @@
-GoldScout-export 9^snoh0fly064l^2
+GoldScout-export 9^snoh0fly064l^3
 1839^1^0^63^63^1422^0.5483^0.2308^1^Scarlet High Clerist^10246:1:1^
 4494^51^0^57^58^1422^0.5498^0.2337^51^Scarlet Spellbinder^3976:1:1,3994:1:1,4500:1:1,8766:2:2,8932:3:3,13446:1:1,14047:13:23,14504:1:1,15255:1:1^
+7438^1^0^57^57^1452^0.6816^0.3737^1^Winterfall Ursa^20742:1:1^
+7440^1^0^56^56^1452^0.6687^0.3572^1^Winterfall Den Watcher^^
+7523^2^0^54^55^1452^0.5550^0.4489^2^Suffering Highborne^^
+7524^3^0^55^56^1452^0.5399^0.4530^3^Anguished Highborne^14047:1:2^
 8521^2^0^56^57^1423^0.5364^0.3602^2^Blighted Horror^4791:2:5^
 8522^1^0^57^57^1423^0.6179^0.2697^1^Plague Monstrosity^4791:1:4^
 8539^5^0^57^58^1423^0.6338^0.2222^5^Eyeless Watcher^8948:1:1,14047:1:2^
@@ -11,12 +15,19 @@ GoldScout-export 9^snoh0fly064l^2
 9045^1^0^55^55^1428^0.3461^0.2941^1^Scarshield Acolyte^^
 9447^2^0^53^54^1423^0.5854^0.7013^2^Scarlet Warder^14047:1:1^
 11611^26^0^57^57^1422^0.5484^0.2310^26^Cavalier Durgen^3996:1:1,8766:1:1,8932:2:2,13446:1:1,14047:9:19^
+11746^114^0^56^58^1451^0.2346^0.1363^114^Desert Rumbler^4784:96:96,7067:16:16,7075:7:7,7076:5:5,7912:31:49,8150:22:22,248698:1:1,262890:1:1^
 @i^3976^Smooth Leather Armor
 @i^3994^Laminated Scale Bracers
 @i^3996^Laminated Scale Gloves
 @i^3999^Laminated Scale Armor
 @i^4500^Traveler's Backpack
+@i^4784^Lifeless Stone
 @i^4791^Enchanted Water
+@i^7067^Elemental Earth
+@i^7075^Core of Earth
+@i^7076^Essence of Earth
+@i^7912^Solid Stone
+@i^8150^Deeprock Salt
 @i^8754^Twill Cover
 @i^8766^Morning Glory Dew
 @i^8932^Alterac Swiss
@@ -31,12 +42,21 @@ GoldScout-export 9^snoh0fly064l^2
 @i^14504^Pattern: Runecloth Shoulders
 @i^15255^Gallant Flamberge of Holy Wrath
 @i^17682^Book: Gift of the Wild
+@i^20742^Winterfall Ritual Totem
+@i^248698^Waylaid Crate: Artisan Textiles
+@i^262890^Sealed Artisan's Writ
 @q^3976^0:4:0
 @q^3994^0:4:0
 @q^3996^0:4:0
 @q^3999^0:4:0
 @q^4500^2:1:0
+@q^4784^0:15:0
 @q^4791^1:0:0
+@q^7067^1:7:1
+@q^7075^1:7:1
+@q^7076^2:7:1
+@q^7912^1:7:1
+@q^8150^1:7:1
 @q^8754^0:4:0
 @q^8766^1:0:0
 @q^8932^1:0:0
@@ -51,9 +71,14 @@ GoldScout-export 9^snoh0fly064l^2
 @q^14504^2:9:0
 @q^15255^2:2:0
 @q^17682^3:9:0
+@q^20742^1:15:0
+@q^248698^1:0:1
+@q^262890^3:0:0
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1428^Burning Steppes
+@m^1451^Silithus
+@m^1452^Winterspring
 @c^2454^
 @c^2455^
 @c^2456^
@@ -250,6 +275,10 @@ GoldScout-export 9^snoh0fly064l^2
 @c^279990^
 @a^1839^90:1
 @a^4494^90:29,91:21,110:1
+@a^7438^153:1
+@a^7440^153:1
+@a^7523^171:1,191:1
+@a^7524^171:1,190:1,191:1
 @a^8521^112:1,168:1
 @a^8522^112:1
 @a^8539^92:5
@@ -260,7 +289,10 @@ GoldScout-export 9^snoh0fly064l^2
 @a^9045^106:1
 @a^9447^271:1,291:1
 @a^11611^90:26
+@a^11746^24:3,44:50,45:29,63:2,64:30
 @t^4494^50:5371
+@t^7438^1:40
+@t^7524^2:568
 @t^8521^1:30
 @t^8522^1:127
 @t^8539^5:1155
@@ -271,4 +303,5 @@ GoldScout-export 9^snoh0fly064l^2
 @t^9045^1:31
 @t^9447^1:105
 @t^11611^26:3672
+@t^11746^113:4499
 @l^0^enUS
