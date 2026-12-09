@@ -1,4 +1,4 @@
-GoldScout-export 9^iznlndjargrk^46
+GoldScout-export 9^iznlndjargrk^47
 36^15^0^11^12^1436^0.5186^0.3380^15^Harvest Golem^732:4:4,814:3:3,816:1:1,1274:3:3,1516:1:1,3192:1:1,255007:3:3,255010:2:2^
 94^3^0^5^6^1429^0.4293^0.5428^3^Defias Cutpurse^159:1:1,2645:1:1^
 95^19^0^11^12^1436^0.4825^0.4401^19^Defias Smuggler^829:9:9,1179:1:1,1498:1:1,1732:1:1,2589:10:19,7997:1:1,9746:1:1,9753:1:1^
@@ -140,8 +140,13 @@ GoldScout-export 9^iznlndjargrk^46
 1986^22^0^3^4^1438^0.5684^0.2873^22^Webwood Spider^1372:1:1,1376:1:1,1476:8:8,3363:1:1,3365:3:3,5166:10:10,7100:9:9,7101:4:4^
 1988^12^0^2^3^1438^0.5652^0.4565^12^Grell^1368:1:1,1374:1:1,1378:1:1,2589:2:2,2649:1:1,2653:1:1,3297:8:8,5572:1:1^
 1994^2^0^5^5^1438^0.5656^0.2539^2^Githyiss the Vile^7101:1:1,277190:2:2^
+1995^7^0^5^6^1438^0.5418^0.5843^7^Strigid Owl^3411:3:3,4775:2:2,6889:3:5,7097:2:2^
+1998^10^0^5^6^1438^0.5366^0.6124^10^Webwood Lurker^1476:6:6,3412:3:3,5465:4:4^
+2007^1^0^5^5^1438^0.6489^0.5690^1^Gnarlpine Gardener^3013:1:1^
+2022^1^0^6^6^1438^0.6073^0.6660^1^Timberling^^
 2031^9^0^1^1^1438^0.6035^0.4498^9^Young Nightsaber^1372:1:1,4865:4:4,7073:2:2,7074:4:4^
 2032^5^0^2^2^1438^0.6029^0.3485^5^Mangy Nightsaber^1377:1:1,4865:2:2,7073:2:2,7074:2:2^
+2042^10^0^5^6^1438^0.5501^0.5852^10^Nightsaber^3409:3:3,4813:1:1,4814:4:4,280087:5:5^
 2070^1^0^10^17^1439^0.4117^0.4783^1^Moonstalker Runt^14098:1:1^
 2089^7^0^25^26^1437^0.2440^0.2328^7^Giant Wetlands Crocolisk^770:1:1,3348:6:6,3667:1:1^
 2091^1^0^32^32^1437^0.5304^0.5446^1^Chieftain Nek'rosh^3625:1:1^
@@ -612,6 +617,7 @@ GoldScout-export 9^iznlndjargrk^46
 @i^2988^Inscribed Leather Gloves
 @i^3010^Fine Sand
 @i^3012^Scroll of Agility
+@i^3013^Scroll of Protection
 @i^3036^Heavy Shortbow
 @i^3039^Short Ash Bow
 @i^3057^Forest Leather Boots
@@ -647,6 +653,9 @@ GoldScout-export 9^iznlndjargrk^46
 @i^3401^Rough Crocolisk Scale
 @i^3402^Soft Patch of Fur
 @i^3403^Ivory Boar Tusk
+@i^3409^Nightsaber Fang
+@i^3411^Strigid Owl Feather
+@i^3412^Webwood Spider Silk
 @i^3608^Plans: Mighty Iron Hammer
 @i^3618^Gobbler's Head
 @i^3625^Nek'rosh's Head
@@ -825,6 +834,7 @@ GoldScout-export 9^iznlndjargrk^46
 @i^6909^Strike of the Hydra
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7097^Leg Meat
 @i^7098^Splintered Tusk
 @i^7099^Severed Pincer
 @i^7100^Sticky Ichor
@@ -1006,6 +1016,7 @@ GoldScout-export 9^iznlndjargrk^46
 @i^277661^Dull Storm Orb
 @i^279046^Cracked Crab Pincer
 @i^279993^Titanic Keystone
+@i^280087^Soft Nightsaber Pelt
 @i^280103^Razormaw Incisor
 @i^280319^Unruptured Stalker Gland
 @i^280330^Carnage's Head
@@ -1230,6 +1241,7 @@ GoldScout-export 9^iznlndjargrk^46
 @q^2988^2:4:0
 @q^3010^0:15:0
 @q^3012^1:0:0
+@q^3013^1:0:0
 @q^3036^2:2:0
 @q^3039^2:2:0
 @q^3057^2:4:0
@@ -1265,6 +1277,9 @@ GoldScout-export 9^iznlndjargrk^46
 @q^3401^0:15:0
 @q^3402^0:15:0
 @q^3403^0:15:0
+@q^3409^1:12:0
+@q^3411^1:12:0
+@q^3412^1:12:0
 @q^3608^2:9:0
 @q^3618^1:12:0
 @q^3625^1:12:0
@@ -1443,6 +1458,7 @@ GoldScout-export 9^iznlndjargrk^46
 @q^6909^3:2:0
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7097^1:0:0
 @q^7098^0:15:0
 @q^7099^0:15:0
 @q^7100^0:15:0
@@ -1624,6 +1640,7 @@ GoldScout-export 9^iznlndjargrk^46
 @q^277661^1:12:0
 @q^279046^0:15:0
 @q^279993^1:12:0
+@q^280087^1:12:0
 @q^280103^1:12:0
 @q^280319^1:12:0
 @q^280330^1:12:0
@@ -3249,8 +3266,13 @@ GoldScout-export 9^iznlndjargrk^46
 @a^1986^111:16,131:6
 @a^1988^191:11,192:1
 @a^1994^111:2
+@a^1995^212:1,229:1,230:4,250:1
+@a^1998^210:1,212:1,230:1,250:5,270:2
+@a^2007^232:1
+@a^2022^272:1
 @a^2031^171:1,172:4,191:2,192:2
 @a^2032^131:1,132:3,152:1
+@a^2042^210:1,229:1,230:3,232:3,250:2
 @a^2070^188:1
 @a^2089^65:2,84:1,85:1,103:1,104:1,105:1
 @a^2091^210:1
@@ -3329,4 +3351,9 @@ GoldScout-export 9^iznlndjargrk^46
 @a^271460^70:1
 @a^271462^293:1
 @t^689^17:1147
+@t^1995^3:232
+@t^1998^4:486
+@t^2007^1:62
+@t^2022^1:309
+@t^2042^4:202
 @l^0^enUS
