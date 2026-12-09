@@ -1,4 +1,4 @@
-GoldScout-export 9^kdmjkv6xw7g5^56
+GoldScout-export 9^kdmjkv6xw7g5^57
 3^1^0^25^25^1431^0.2588^0.3378^1^Flesh Eater^884:1:1^
 6^25^0^1^2^1429^0.4847^0.3630^25^Kobold Vermin^159:1:1,755:5:5,1372:1:1,1374:1:1,1376:1:1,1377:1:1,1380:1:1,2210:1:1,2589:6:6,4536:3:3,247834:2:2,247839:4:4^
 38^16^0^3^4^1429^0.5352^0.4679^16^Defias Thug^159:2:2,752:12:12,1369:1:1,1372:1:1,1376:4:4,2070:1:1,2210:1:1,2589:6:6,3363:1:1^
@@ -282,9 +282,10 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 4696^6^0^30^31^1443^0.6693^0.4178^6^Scorpashi Snapper^1288:1:1,6248:3:3,12037:5:5,19937:2:2^
 4697^5^0^34^35^1443^0.5681^0.5078^5^Scorpashi Lasher^6248:4:4,12037:3:3,19937:2:2,19938:2:2^
 4700^3^0^34^35^1443^0.5345^0.2603^3^Aged Kodo^5122:1:1,6249:3:3^
-4701^1^0^35^36^1443^0.5815^0.2159^1^Tamed Kodo^12204:1:1^
+4701^1^0^35^36^1443^0.5815^0.2159^1^Dying Kodo^12204:1:1^
 4726^1^0^33^34^1443^0.6696^0.7052^1^Raging Thunder Lizard^5128:1:1^
-4728^3^0^31^32^1443^0.6418^0.2032^3^Gritjaw Basilisk^1702:3:3^
+4727^1^0^38^38^1443^0.4247^0.4262^1^Elder Thunder Lizard^864:1:1^
+4728^5^0^31^32^1443^0.6114^0.2285^5^Gritjaw Basilisk^1701:1:1,1702:4:4,11386:1:1^
 4729^4^0^35^36^1443^0.5934^0.4792^4^Hulking Gritjaw Basilisk^1702:4:4,4093:1:1^
 4969^1^0^25^25^1453^0.7387^0.5917^1^Old Town Thug^4306:1:1^
 5477^1^0^39^39^1435^0.4012^0.3608^1^Noboru the Cudgel^6196:1:1^
@@ -376,6 +377,7 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 @i^774^Malachite
 @i^805^Small Red Pouch
 @i^814^Flask of Oil
+@i^864^Knightly Longsword of the Boar
 @i^878^Fist-sized Spinneret
 @i^880^Staff of Horrors
 @i^884^Ghoul Rib
@@ -417,6 +419,7 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 @i^1688^Long Soft Tail
 @i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
+@i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1705^Lesser Moonstone
 @i^1707^Stormwind Brie
@@ -754,6 +757,7 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 @i^11150^Formula: Enchant Gloves - Mining
 @i^11152^Formula: Enchant Gloves - Fishing
 @i^11384^Broken Basilisk Teeth
+@i^11386^Squishy Basilisk Eye
 @i^11391^Spined Bat Wing
 @i^11392^Severed Bat Claw
 @i^11393^Small Bat Skull
@@ -877,6 +881,7 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 @q^774^2:7:1
 @q^805^1:1:0
 @q^814^1:7:1
+@q^864^2:2:0
 @q^878^0:7:0
 @q^880^2:2:0
 @q^884^1:12:0
@@ -918,6 +923,7 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 @q^1688^0:15:0
 @q^1696^0:15:0
 @q^1697^0:15:0
+@q^1701^0:15:0
 @q^1702^0:15:0
 @q^1705^2:7:1
 @q^1707^1:0:0
@@ -1255,6 +1261,7 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 @q^11150^2:9:0
 @q^11152^2:9:0
 @q^11384^0:15:0
+@q^11386^0:15:0
 @q^11391^0:15:0
 @q^11392^0:15:0
 @q^11393^0:15:0
@@ -2425,7 +2432,8 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 @a^4700^91:2,128:1
 @a^4701^91:1
 @a^4726^293:1
-@a^4728^72:2,113:1
+@a^4727^168:1
+@a^4728^72:3,113:1,150:1
 @a^4729^191:1,192:3
 @a^4969^234:1
 @a^5477^148:1
@@ -2589,7 +2597,7 @@ GoldScout-export 9^kdmjkv6xw7g5^56
 @t^4700^2:301
 @t^4701^1:1
 @t^4726^1:100
-@t^4728^3:283
+@t^4728^5:1076
 @t^4729^3:197
 @t^5477^1:87
 @t^5643^1:122

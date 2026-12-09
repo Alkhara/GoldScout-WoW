@@ -1,9 +1,10 @@
-GoldScout-export 9^owa7o0pdd5zm^4
+GoldScout-export 9^owa7o0pdd5zm^5
 2960^1^0^9^10^1412^0.4812^0.2880^1^Prairie Wolf Alpha^3299:1:1^
 2964^3^0^9^10^1412^0.3300^0.3172^3^Windfury Sorceress^117:1:1,2589:1:1,15005:1:1^
 2965^3^0^10^11^1412^0.3339^0.3228^3^Windfury Matriarch^117:1:1,1181:1:1,2589:1:2,4775:1:1^
 3056^1^0^12^12^1412^0.4860^0.2851^1^Ghost Howl^2672:1:1,4854:1:1^
 3058^1^0^11^11^1412^0.4892^0.2852^1^Arra'chea^4841:1:1^
+3234^5^0^14^15^1413^0.4636^0.4310^5^Lost Barrens Kodo^4779:1:1,4780:2:2,5082:2:2,5467:1:1,15852:5:5^
 3239^1^0^21^21^1413^0.4544^0.5825^1^Thunderhead^^
 3242^9^0^13^14^1413^0.5633^0.3439^9^Zhevra Runner^5086:4:4,5118:3:3,5119:2:2,15491:1:1^
 3244^14^0^11^12^1413^0.5228^0.2649^14^Greater Plainstrider^4686:1:1,4775:1:1,4776:1:1,5087:7:7,5469:3:3,8178:1:1,15486:1:1,17056:7:7^
@@ -19,6 +20,7 @@ GoldScout-export 9^owa7o0pdd5zm^4
 3379^1^0^11^11^1413^0.4833^0.1909^1^Burning Blade Bruiser^^
 3380^1^0^11^11^1413^0.4802^0.1945^1^Burning Blade Acolyte^^
 3415^1^0^11^12^1413^0.5121^0.2683^1^Savannah Huntress^4813:1:1^
+3425^7^0^14^15^1413^0.4410^0.3215^7^Savannah Prowler^5096:7:7^
 3438^1^0^15^15^1413^0.5897^0.2701^1^Kreenig Snarlsnout^2589:1:1,5063:1:1^
 3566^1^0^9^9^1456^0.7319^0.1209^1^Flatland Prowler^4814:1:1^
 3939^3^0^7^8^1413^0.5394^0.2606^3^Razormane Wolf^^
@@ -34,6 +36,8 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @i^4686^Barbaric Cloth Cloak
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
+@i^4779^Dull Kodo Tooth
+@i^4780^Kodo Horn Fragment
 @i^4813^Small Leather Collar
 @i^4814^Discolored Fang
 @i^4841^Horn of Arra'chea
@@ -41,12 +45,15 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @i^4878^Broken Bloodstained Bow
 @i^5062^Raptor Head
 @i^5063^Kreenig Snarlsnout's Tusk
+@i^5082^Thin Kodo Leather
 @i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
+@i^5096^Prowler Claws
 @i^5118^Large Flat Tooth
 @i^5119^Fine Loose Hair
 @i^5123^Steel Arrowhead
 @i^5165^Sunscale Feather
+@i^5467^Kodo Meat
 @i^5469^Strider Meat
 @i^8178^Training Sword of the Owl
 @i^9760^Cadet Bracers
@@ -54,6 +61,7 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @i^15005^Primal Bands
 @i^15486^War Torn Shield of the Bear
 @i^15491^Bloodspattered Gloves of the Eagle
+@i^15852^Kodo Horn
 @i^17056^Light Feather
 @i^250187^Recipe: Tasty Raptor Bites
 @q^117^1:0:0
@@ -67,6 +75,8 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @q^4686^1:4:0
 @q^4775^0:15:0
 @q^4776^0:15:0
+@q^4779^0:15:0
+@q^4780^0:15:0
 @q^4813^0:15:0
 @q^4814^0:15:0
 @q^4841^1:12:0
@@ -74,12 +84,15 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @q^4878^0:15:0
 @q^5062^1:12:0
 @q^5063^1:12:0
+@q^5082^1:7:1
 @q^5086^1:12:0
 @q^5087^1:12:0
+@q^5096^1:12:0
 @q^5118^0:15:0
 @q^5119^0:15:0
 @q^5123^0:15:0
 @q^5165^1:12:0
+@q^5467^1:7:1
 @q^5469^1:7:1
 @q^8178^2:2:0
 @q^9760^1:4:0
@@ -87,6 +100,7 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @q^15005^1:4:0
 @q^15486^2:4:0
 @q^15491^2:4:0
+@q^15852^1:12:0
 @q^17056^1:15:1
 @q^250187^1:9:0
 @m^1412^Mulgore
@@ -816,6 +830,7 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @a^2965^126:3
 @a^3056^109:1
 @a^3058^109:1
+@a^3234^168:2,169:2,190:1
 @a^3239^229:1
 @a^3242^131:9
 @a^3244^110:14
@@ -831,6 +846,7 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @a^3379^69:1
 @a^3380^69:1
 @a^3415^110:1
+@a^3425^128:6,148:1
 @a^3438^111:1
 @a^3566^54:1
 @a^3939^110:2,111:1
@@ -838,6 +854,7 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @t^2964^2:118
 @t^2965^2:93
 @t^3056^1:65
+@t^3234^5:843
 @t^3242^8:855
 @t^3244^13:1113
 @t^3255^11:1862
@@ -850,6 +867,7 @@ GoldScout-export 9^owa7o0pdd5zm^4
 @t^3273^1:449
 @t^3379^1:324
 @t^3380^1:250
+@t^3425^6:713
 @t^3438^1:7
 @t^3939^3:176
 @t^5865^1:132
