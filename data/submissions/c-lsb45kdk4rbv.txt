@@ -1,4 +1,4 @@
-GoldScout-export 9^lsb45kdk4rbv^11
+GoldScout-export 9^lsb45kdk4rbv^12
 687^18^0^40^41^1434^0.3002^0.4415^18^Jungle Stalker^3863:10:10,4461:12:12,4586:5:5,5637:2:2,12184:6:6,248692:1:1^
 854^1^0^37^37^1434^0.3072^0.4365^1^Young Jungle Stalker^3685:1:1,4461:1:1,12184:1:1^
 1557^8^0^40^41^1434^0.3172^0.6113^8^Elder Mistvale Gorilla^2799:4:4,3919:5:5,4096:2:2,4097:1:1^
@@ -6,6 +6,9 @@ GoldScout-export 9^lsb45kdk4rbv^11
 1562^1^0^40^41^1434^0.2795^0.6923^1^Bloodsail Mage^^
 2653^1^0^44^45^1425^0.3544^0.6361^1^Witherbark Sadist^9320:1:1^
 2686^7^0^44^45^1425^0.3516^0.6737^7^Witherbark Broodguard^1074:1:1,4585:3:3,9322:1:1,12205:3:3^
+3101^6^0^3^4^1411^0.4459^0.5664^6^Vile Familiar^117:1:1,159:1:1,1367:1:1,1376:1:1,1380:1:1,2589:1:1,2656:1:1^
+3102^1^0^3^4^1411^0.4535^0.5565^1^Felstalker^1369:1:1,4865:1:1,7074:1:1^
+3183^1^0^5^5^1411^0.4292^0.5341^1^Yarrog Baneshadow^1370:1:1,2589:1:1^
 5229^10^0^40^41^1444^0.7559^0.3232^10^Gordunni Ogre^4338:2:3,8749:1:1^
 5232^8^0^42^43^1444^0.7360^0.3429^8^Gordunni Brute^4306:1:1,4338:3:3,213547:1:1^
 5234^7^0^43^44^1444^0.6088^0.5590^7^Gordunni Mauler^4006:1:1,4338:1:1^
@@ -160,8 +163,15 @@ GoldScout-export 9^lsb45kdk4rbv^11
 266862^4^0^33^34^2548^0.6882^0.2392^4^Juvenile Paletusk^3403:2:2,268632:4:4^
 268423^1^0^0^0^1415^0.0000^0.0000^0^^8751:1:1^
 268831^2^0^39^40^2548^0.7273^0.3856^2^Plains Prowler^12203:1:1,268632:2:2^
+@i^117^Tough Jerky
+@i^159^Refreshing Spring Water
 @i^769^Chunk of Boar Meat
 @i^1074^Hard Spider Leg Tip
+@i^1367^Ragged Leather Boots
+@i^1369^Ragged Leather Belt
+@i^1370^Ragged Leather Bracers
+@i^1376^Frayed Cloak
+@i^1380^Frayed Robe
 @i^1447^Ring of Saviors
 @i^1464^Buzzard Talon
 @i^1520^Troll Sweat
@@ -175,7 +185,9 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @i^1710^Greater Healing Potion
 @i^1711^Scroll of Stamina II
 @i^2295^Large Boar Tusk
+@i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2656^Flimsy Chain Vest
 @i^2677^Boar Ribs
 @i^2799^Gorilla Fang
 @i^3010^Fine Sand
@@ -234,6 +246,7 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @i^4634^Iron Lockbox
 @i^4784^Lifeless Stone
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5117^Vibrant Plume
 @i^5216^Umbral Wand of the Elder
 @i^5429^A Pretty Rock
@@ -248,6 +261,7 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
 @i^6826^Brilliant Scale
+@i^7074^Chipped Claw
 @i^7079^Globe of Water
 @i^7909^Aquamarine
 @i^7910^Star Ruby
@@ -406,8 +420,15 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @i^287012^Krol'dok Warplate Gauntlets
 @i^287013^Krol'dok Warplate Legplates
 @i^287014^Krol'dok Warplate Pauldrons
+@q^117^1:0:0
+@q^159^1:0:0
 @q^769^1:7:1
 @q^1074^0:15:0
+@q^1367^0:4:0
+@q^1369^0:4:0
+@q^1370^0:4:0
+@q^1376^0:4:0
+@q^1380^0:4:0
 @q^1447^4:4:0
 @q^1464^0:15:0
 @q^1520^0:15:0
@@ -421,7 +442,9 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @q^1710^1:0:0
 @q^1711^1:0:0
 @q^2295^0:15:0
+@q^2589^1:7:1
 @q^2592^1:7:1
+@q^2656^0:4:0
 @q^2677^1:7:1
 @q^2799^1:12:0
 @q^3010^0:15:0
@@ -480,6 +503,7 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @q^4634^2:15:0
 @q^4784^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5117^1:12:0
 @q^5216^2:2:0
 @q^5429^0:15:0
@@ -494,6 +518,7 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @q^6438^0:15:0
 @q^6444^0:15:0
 @q^6826^0:15:0
+@q^7074^0:15:0
 @q^7079^1:7:1
 @q^7909^2:7:1
 @q^7910^2:7:1
@@ -652,6 +677,7 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @q^287012^3:4:0
 @q^287013^3:4:0
 @q^287014^3:4:0
+@m^1411^Durotar
 @m^1413^The Barrens
 @m^1415^Eastern Kingdoms
 @m^1425^The Hinterlands
@@ -1069,6 +1095,9 @@ GoldScout-export 9^lsb45kdk4rbv^11
 @a^1562^265:1
 @a^2653^247:1
 @a^2686^247:1,266:4,267:2
+@a^3101^208:1,228:3,229:2
+@a^3102^229:1
+@a^3183^208:1
 @a^5229^114:1,135:9
 @a^5232^114:3,135:4,212:1
 @a^5234^212:3,232:4
