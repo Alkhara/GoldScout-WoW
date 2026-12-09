@@ -1,4 +1,4 @@
-GoldScout-export 9^thkpps38kvso^3
+GoldScout-export 9^thkpps38kvso^4
 5226^5^0^0^0^0^0.0000^0.0000^0^^6444:1:1,11318:4:4^
 5228^1^0^0^0^0^0.0000^0.0000^0^^3671:1:1,20767:1:1^
 5235^1^0^46^46^1435^0.7530^0.4402^1^Fungal Ooze^3671:1:1,20767:1:1^
@@ -31,6 +31,11 @@ GoldScout-export 9^thkpps38kvso^3
 5720^1^0^0^0^0^0.0000^0.0000^0^^^
 5721^1^0^0^0^0^0.0000^0.0000^0^^^
 7847^1^0^46^46^1446^0.5919^0.3931^1^Caliph Scorpidsting^3927:1:1,4338:1:2,8723:1:1^
+7855^11^0^44^45^1446^0.7257^0.4655^11^Southsea Pirate^3927:1:1,4306:1:1,4338:3:5,9260:1:1,9276:2:2,213543:1:1^
+7856^15^0^44^45^1446^0.7502^0.4579^15^Southsea Freebooter^3927:2:2,4306:3:3,4338:3:4,9260:2:2,20519:2:2^
+7857^20^0^44^45^1446^0.7398^0.4723^20^Southsea Dock Worker^1645:1:1,3927:1:1,4019:1:1,4306:1:1,4338:6:10,20519:9:9^
+7858^25^0^44^45^1446^0.7450^0.4622^25^Southsea Swashbuckler^1645:1:1,3927:2:2,4306:4:5,4338:5:8,9276:1:1,14433:1:1,20519:8:8^
+7883^1^0^45^45^1446^0.7310^0.4709^1^Andre Firebeard^4306:1:2,9246:1:1,20519:1:1^
 8311^3^0^0^0^0^0.0000^0.0000^0^^3669:1:1,3676:3:3^
 8318^5^0^0^0^0^0.0000^0.0000^0^^4338:3:5^
 8319^3^0^0^0^0^0.0000^0.0000^0^^4599:1:1^
@@ -41,6 +46,7 @@ GoldScout-export 9^thkpps38kvso^3
 8580^1^0^0^0^0^0.0000^0.0000^0^^^
 8996^8^0^42^43^1446^0.5895^0.3692^8^Voidwalker Minion^^
 @i^1520^Troll Sweat
+@i^1645^Moonberry Juice
 @i^3669^Gelatinous Goo
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
@@ -48,6 +54,7 @@ GoldScout-export 9^thkpps38kvso^3
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3966^Thick Leather Pants
+@i^4019^Heavy Flint Axe
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4426^Scroll of Strength III
@@ -62,6 +69,9 @@ GoldScout-export 9^thkpps38kvso^3
 @i^6826^Brilliant Scale
 @i^8483^Wastewander Water Pouch
 @i^8723^Caliph Scorpidsting's Head
+@i^9246^Firebeard's Head
+@i^9260^Volatile Rum
+@i^9276^Pirate's Footlocker
 @i^9437^Untested Basilisk Sample
 @i^9442^Untested Scorpid Sample
 @i^9937^Abjurer's Bands of Nature Protection
@@ -70,17 +80,21 @@ GoldScout-export 9^thkpps38kvso^3
 @i^10833^Horns of Eranikus
 @i^10837^Tooth of Eranikus
 @i^11318^Atal'ai Haze
+@i^14433^Windchaser Woolies
 @i^14825^Symbolic Crest
 @i^17413^Codex: Prayer of Fortitude
 @i^19935^Empty Venom Sac
 @i^19936^Dried Scorpid Carapace
 @i^19937^Small Scorpid Claw
+@i^20519^Southsea Pirate Hat
 @i^20767^Scum Covered Bag
+@i^213543^Scroll: UPDOG
 @i^251405^Plans: Warder's Gloves
 @i^252921^Pattern: Mender's Mail Gauntlets
 @i^254102^Pattern: Black Gloves
 @i^264215^Schematic: SAF-T Bomb
 @q^1520^0:15:0
+@q^1645^1:0:0
 @q^3669^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
@@ -88,6 +102,7 @@ GoldScout-export 9^thkpps38kvso^3
 @q^3927^1:0:0
 @q^3928^1:0:0
 @q^3966^0:4:0
+@q^4019^0:2:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4426^1:0:0
@@ -102,6 +117,9 @@ GoldScout-export 9^thkpps38kvso^3
 @q^6826^0:15:0
 @q^8483^1:12:0
 @q^8723^1:12:0
+@q^9246^1:12:0
+@q^9260^1:0:0
+@q^9276^1:15:0
 @q^9437^1:12:0
 @q^9442^1:12:0
 @q^9937^2:4:0
@@ -110,12 +128,15 @@ GoldScout-export 9^thkpps38kvso^3
 @q^10833^3:4:0
 @q^10837^3:2:0
 @q^11318^1:12:0
+@q^14433^2:4:0
 @q^14825^2:4:0
 @q^17413^3:9:0
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
+@q^20519^1:12:0
 @q^20767^1:15:0
+@q^213543^1:0:0
 @q^251405^3:9:0
 @q^252921^3:9:0
 @q^254102^3:9:0
@@ -1370,6 +1391,11 @@ GoldScout-export 9^thkpps38kvso^3
 @a^5618^91:3,92:1,112:2,132:5
 @a^5623^151:3,152:2,153:1
 @a^7847^151:1
+@a^7855^174:1,194:10
+@a^7856^175:2,194:5,195:8
+@a^7857^194:20
+@a^7858^175:1,194:14,195:10
+@a^7883^194:1
 @a^8996^91:1,151:7
 @t^5419^1:40
 @t^5420^1:60
@@ -1382,6 +1408,11 @@ GoldScout-export 9^thkpps38kvso^3
 @t^5618^10:574
 @t^5623^3:183
 @t^7847^1:2
+@t^7855^10:607
+@t^7856^15:565
+@t^7857^20:848
+@t^7858^25:1249
+@t^7883^1:126
 @t^8996^8:1123
 @f^1413^0^9^133^6303:4:4,6358:1:1,6361:4:4^152:9
 @l^0^enUS
