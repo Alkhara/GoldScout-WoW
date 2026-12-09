@@ -1,4 +1,4 @@
-GoldScout-export 9^ze4v3dlniaqg^15
+GoldScout-export 9^ze4v3dlniaqg^16
 2956^1^0^6^7^1412^0.4492^0.4975^1^Erwachsener Ebenenschreiter^7096:1:1^
 2957^2^0^9^9^1412^0.4430^0.4951^2^Alter Ebenenschreiter^4757:1:1,7097:1:1,14093:1:1,287505:1:1^
 2959^7^0^7^8^1412^0.4292^0.5602^7^Präriepirscher^2672:3:3,3300:1:1,4496:1:1,4801:6:6^
@@ -11,14 +11,17 @@ GoldScout-export 9^ze4v3dlniaqg^15
 5984^5^0^45^46^1419^0.4637^0.2182^5^Verhungernder Kicherfang^4583:1:1,4584:2:2,8391:2:2,12037:1:1,12203:2:2^
 5985^1^0^50^50^1419^0.5967^0.4441^1^Kicherfanghyäne^12037:1:1^
 5988^5^0^50^51^1419^0.4913^0.2560^5^Skorpokstecher^8393:2:2,12037:1:1,19933:2:2,19934:1:1,19935:1:1^
-6498^2^0^55^55^1449^0.4314^0.5554^2^Teufelssaurier^8146:1:1,11018:1:1,20015:2:2^
-6499^3^0^54^56^1449^0.4103^0.3280^3^Eisenhautteufelssaurier^4588:1:1,11018:2:2,20015:1:1^
+6498^2^0^54^55^1449^0.4314^0.5554^2^Teufelssaurier^8146:1:1,11018:1:1,20015:2:2^
+6499^9^0^54^56^1449^0.4682^0.4480^9^Eisenhautteufelssaurier^4588:3:3,5759:1:1,11018:5:5,20015:2:2,20016:1:1,248695:1:1^
+6500^1^0^54^55^1449^0.5798^0.2683^1^Tyrannoteufelssaurier^8146:1:1,15187:1:1^
 6508^1^0^50^50^1449^0.6989^0.5702^1^Gifthautravasaurus^4587:1:1^
+6559^1^0^54^54^1449^0.3039^0.7056^1^Klebriger Brühschlammer^^
 8520^1^0^56^56^1423^0.5115^0.6769^1^Seuchenverheerer^4791:1:4^
 8675^1^0^50^51^1419^0.4439^0.3702^1^Teufelsbestie^8146:1:1^
 9097^1^0^0^0^0^0.0000^0.0000^0^^14047:1:1^
 9163^1^0^51^52^1449^0.4110^0.1670^1^Dimetrodon^5133:1:1^
-9164^1^0^54^55^1449^0.2722^0.3145^1^Alter Dimetrodon^5128:1:1^
+9164^2^0^54^55^1449^0.3387^0.5307^2^Alter Dimetrodon^5128:1:1,11018:1:1^
+9166^1^0^50^51^1449^0.4291^0.8569^1^Pterrordax^5133:1:1^
 9167^2^0^53^54^1449^0.2425^0.3935^2^Rasender Pterrordax^5133:1:1,11018:1:1^
 9816^1^0^0^0^0^0.0000^0.0000^0^^12927:1:1,274964:1:1^
 9817^2^0^0^0^0^0.0000^0.0000^0^^274964:2:2^
@@ -224,6 +227,7 @@ GoldScout-export 9^ze4v3dlniaqg^15
 @i^14314^Himmlische Handlappen des Naturschutzes
 @i^14860^Schulterstücke des Vorposten
 @i^15179^Gefütterte Prätorianer-Rüstung der Macht
+@i^15187^Prätorianer-Schulterstücke der Bestie
 @i^15218^Kristallschwert der Magie
 @i^15237^Leichenspalter des Gorillas
 @i^15265^Peinbringer der Macht
@@ -267,12 +271,14 @@ GoldScout-export 9^ze4v3dlniaqg^15
 @i^19934^Große Skorpidklaue
 @i^19935^Leerer Giftbeutel
 @i^20015^Federn eines alten Raptors
+@i^20016^Raptorschädeltrophäe
 @i^20424^Sandwurmfleisch
 @i^22247^Stiefel der heilenden Psalme
 @i^22267^Spruchwirkerturban
 @i^22381^Giftprobe aus Silithus
 @i^22393^Kodex: Gebet des Schattenschutzes
 @i^22404^Willeys Rückenkratzer
+@i^248695^Abgefangene Kiste: Weltliche Kräuter des Fachmanns
 @i^248696^Abgefangene Kiste: Blühende Kräuter des Fachmanns
 @i^248699^Abgefangene Kiste: Kuriositäten des Fachmanns
 @i^248712^Abgefangene Kiste: Barren des Fachmanns
@@ -379,6 +385,7 @@ GoldScout-export 9^ze4v3dlniaqg^15
 @q^14314^2:4:0
 @q^14860^2:4:0
 @q^15179^2:4:0
+@q^15187^2:4:0
 @q^15218^2:2:0
 @q^15237^2:2:0
 @q^15265^2:2:0
@@ -422,12 +429,14 @@ GoldScout-export 9^ze4v3dlniaqg^15
 @q^19934^0:15:0
 @q^19935^0:15:0
 @q^20015^0:15:0
+@q^20016^0:15:0
 @q^20424^1:7:1
 @q^22247^3:4:0
 @q^22267^3:4:0
 @q^22381^1:12:0
 @q^22393^3:9:0
 @q^22404^3:2:0
+@q^248695^1:0:1
 @q^248696^1:0:1
 @q^248699^1:0:1
 @q^248712^2:0:1
@@ -1231,12 +1240,15 @@ GoldScout-export 9^ze4v3dlniaqg^15
 @a^5985^171:1
 @a^5988^69:2,89:2,191:1
 @a^6498^166:1,270:1
-@a^6499^91:1,106:1,186:1
+@a^6499^91:1,92:1,106:1,186:1,191:1,207:1,227:1,230:1,249:1
+@a^6500^111:1
 @a^6508^233:1
+@a^6559^286:1
 @a^8520^270:1
 @a^8675^148:1
 @a^9163^68:1
-@a^9164^125:1
+@a^9164^125:1,288:1
+@a^9166^348:1
 @a^9167^144:2
 @a^11735^127:1,135:1,148:2
 @a^11736^126:1,147:2,166:2,186:1,206:1,208:4,227:7,230:1,246:3,247:2,266:2
@@ -1264,10 +1276,13 @@ GoldScout-export 9^ze4v3dlniaqg^15
 @t^5984^5:189
 @t^5985^1:48
 @t^5988^5:552
-@t^6499^2:544
+@t^6499^6:1542
+@t^6500^1:234
 @t^6508^1:417
+@t^6559^1:270
 @t^8675^1:109
 @t^9164^1:83
+@t^9166^1:134
 @t^9167^1:62
 @t^11735^3:530
 @t^11736^26:1132

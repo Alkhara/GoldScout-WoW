@@ -1,4 +1,4 @@
-GoldScout-export 9^4aymx994lcjf^71
+GoldScout-export 9^4aymx994lcjf^72
 92^13^0^39^40^1418^0.1364^0.3653^13^Rock Elemental^4552:3:3,4553:4:4,4784:9:9,7848:3:3,7912:3:5,8150:4:4,248694:1:1^
 205^30^0^28^29^1431^0.6452^0.7313^30^Nightbane Dark Runner^1826:1:1,2232:1:1,3770:2:2,5576:1:1,5635:6:6,6394:1:1,211784:1:1,211853:2:2,211854:1:1^
 206^155^0^29^30^1431^0.7071^0.7187^155^Nightbane Vile Fang^897:2:2,929:4:4,1205:4:4,1478:1:1,1803:1:1,1825:1:1,2221:1:1,2785:1:1,3210:1:1,3612:1:1,3770:8:8,3868:1:1,5214:1:1,5635:6:6,5637:2:2,6599:1:1,10288:1:1,15242:1:1,211784:1:1,211853:1:1,211854:2:2,248688:2:2^
@@ -275,6 +275,7 @@ GoldScout-export 9^4aymx994lcjf^71
 6243^2^0^0^0^0^0.0000^0.0000^0^^273141:1:1,273840:1:1^
 6426^3^0^0^0^0^0.0000^0.0000^0^^2592:1:1,4306:1:2,4717:1:1^
 6487^1^0^0^0^0^0.0000^0.0000^0^^7714:1:1^
+6510^3^0^52^52^1449^0.5590^0.2198^3^Bloodpetal Flayer^4607:2:2,10286:1:1,11018:2:2,11316:1:1,262890:1:1^
 6547^1^0^0^0^0^0.0000^0.0000^0^^2592:1:2^
 6575^4^0^0^0^0^0.0000^0.0000^0^^1707:1:1,1831:1:1,4306:2:3^
 6910^1^0^0^0^0^0.0000^0.0000^0^^9389:1:1,248708:1:1^
@@ -801,6 +802,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @i^4603^Raw Spotted Yellowtail
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
+@i^4607^Delicious Cave Mold
 @i^4608^Raw Black Truffle
 @i^4616^Ryedol's Lucky Pick
 @i^4626^Small Stone Shard
@@ -981,6 +983,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @i^9908^Royal Cape of Frozen Wrath
 @i^9910^Royal Gloves of Shadow Wrath
 @i^9929^Brigade Cloak of the Bandit
+@i^10286^Heart of the Wild
 @i^10288^Sage's Circlet of the Elder
 @i^10315^Pattern: Red Mageweave Shoulders
 @i^10316^Pattern: Colorful Kilt
@@ -991,9 +994,11 @@ GoldScout-export 9^4aymx994lcjf^71
 @i^10763^Icemetal Barbute
 @i^10769^Glowing Eye of Mordresh
 @i^10777^Arachnid Gloves of the Falcon
+@i^11018^Un'Goro Soil
 @i^11118^Archaedic Stone of the Elder
 @i^11152^Formula: Enchant Gloves - Fishing
 @i^11166^Formula: Enchant Gloves - Skinning
+@i^11316^Bloodpetal
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
 @i^11392^Severed Bat Claw
@@ -1157,6 +1162,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @i^255726^Manual: Leather Tourniquet
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
+@i^262890^Sealed Artisan's Writ
 @i^264218^Schematic: EZ-Thro Tru-Trigger
 @i^265738^Sootfur's Pelt
 @i^265750^Chogg's Head
@@ -1518,6 +1524,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @q^4603^1:7:1
 @q^4605^1:0:0
 @q^4606^1:0:0
+@q^4607^1:0:0
 @q^4608^1:0:0
 @q^4616^1:2:0
 @q^4626^1:12:0
@@ -1698,6 +1705,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @q^9908^2:4:0
 @q^9910^2:4:0
 @q^9929^2:4:0
+@q^10286^1:7:1
 @q^10288^2:4:0
 @q^10315^2:9:0
 @q^10316^2:9:0
@@ -1708,9 +1716,11 @@ GoldScout-export 9^4aymx994lcjf^71
 @q^10763^3:4:0
 @q^10769^3:4:0
 @q^10777^3:4:0
+@q^11018^1:12:0
 @q^11118^3:4:0
 @q^11152^2:9:0
 @q^11166^2:9:0
+@q^11316^1:12:0
 @q^11386^0:15:0
 @q^11387^0:15:0
 @q^11392^0:15:0
@@ -1874,6 +1884,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @q^255726^2:9:0
 @q^262888^3:0:0
 @q^262889^3:0:0
+@q^262890^3:0:0
 @q^264218^1:9:0
 @q^265738^1:12:0
 @q^265750^1:12:0
@@ -2006,6 +2017,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @m^1444^Feralas
 @m^1446^Tanaris
 @m^1447^Azshara
+@m^1449^Un'Goro Crater
 @m^2482^Mount Hyjal
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -3027,6 +3039,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @a^6213^208:1
 @a^6221^208:2
 @a^6231^208:1
+@a^6510^91:3
 @a^7725^193:11
 @a^7726^193:20
 @a^7727^193:9
@@ -3182,6 +3195,7 @@ GoldScout-export 9^4aymx994lcjf^71
 @t^6198^1:37
 @t^6210^1:212
 @t^6221^1:3
+@t^6510^2:105
 @t^7725^8:249
 @t^7726^13:771
 @t^7727^2:2

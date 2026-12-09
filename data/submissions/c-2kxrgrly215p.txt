@@ -1,4 +1,4 @@
-GoldScout-export 9^2kxrgrly215p^13
+GoldScout-export 9^2kxrgrly215p^14
 36^4^0^11^12^1436^0.5656^0.3612^4^Erntegolem^732:1:1,814:1:1,255007:1:1^
 114^13^0^14^15^1436^0.5237^0.3388^13^Erntebehüter^732:3:3,814:3:3,1274:4:4,1509:1:1,1514:1:1,2763:1:1,4359:1:1,255007:3:3,255010:4:4^
 116^1^0^9^9^1429^0.3143^0.5701^1^Banditin der Defias^2589:1:2^
@@ -26,6 +26,7 @@ GoldScout-export 9^2kxrgrly215p^13
 712^12^0^14^15^1433^0.1278^0.6567^12^Hauer der Rotkammgnolle^2589:1:1,2592:1:2,3652:1:1,4577:1:1,280911:5:5^
 832^1^0^19^19^1436^0.4226^0.4194^1^Staubteufel^5669:1:1^
 834^1^0^10^10^1436^0.5539^0.2907^1^Kojote^2673:1:1^
+1120^2^0^7^8^1426^0.7010^0.3962^2^Troll der Frostmane^^
 1162^2^0^11^12^1432^0.3205^0.7919^2^Späher der Splittersteintroggs^2268:1:1,2589:1:2^
 1163^5^0^13^14^1432^0.4265^0.5043^5^Schädelhauer der Splittersteintroggs^2589:1:3^
 1164^1^0^16^16^1432^0.3164^0.8595^1^Knochenknacker der Splittersteintroggs^^
@@ -82,6 +83,7 @@ GoldScout-export 9^2kxrgrly215p^13
 3733^1^0^18^18^1440^0.3110^0.2443^1^Kräuterkundige der Verlassenen^^
 3899^1^0^24^24^1440^0.2934^0.1736^1^Balizar der Anstößige^^
 3900^1^0^24^24^1440^0.2959^0.1665^1^Caedakar der Heimtückische^2592:1:2^
+4015^1^0^25^25^1442^0.4524^0.4286^1^Prachtschwingenpatriarch^5751:1:1^
 4463^1^0^22^22^1433^0.6865^0.7909^1^Beschwörer der Blackrock^3014:1:1^
 6669^1^0^20^20^1439^0.5683^0.1395^1^Der Dreschonator 4100^^
 8996^1^0^18^18^1440^0.2979^0.3109^1^Leerwandlerdiener^^
@@ -277,6 +279,7 @@ GoldScout-export 9^2kxrgrly215p^13
 @i^5523^Kleine rankenfüßige Muschel
 @i^5568^Glatter Kiesel
 @i^5669^Staubteufeltrümmer
+@i^5751^Netzschwingenumhang
 @i^5784^Schleimige Murlocschuppe
 @i^6150^Ein ausgefranster Knoten
 @i^6289^Roher Langzahniger Matschschnapper
@@ -505,6 +508,7 @@ GoldScout-export 9^2kxrgrly215p^13
 @q^5523^1:7:0
 @q^5568^1:6:0
 @q^5669^1:12:0
+@q^5751^2:4:0
 @q^5784^1:7:1
 @q^6150^0:15:0
 @q^6289^1:7:1
@@ -583,12 +587,14 @@ GoldScout-export 9^2kxrgrly215p^13
 @q^279591^1:12:0
 @q^280686^1:12:0
 @q^280911^1:12:0
+@m^1426^Dun Morogh
 @m^1429^Wald von Elwynn
 @m^1432^Loch Modan
 @m^1433^Rotkammgebirge
 @m^1436^Westfall
 @m^1439^Dunkelküste
 @m^1440^Ashenvale
+@m^1442^Steinkrallengebirge
 @m^1453^Stormwind
 @m^2521^Insel Zephras
 @c^118^
@@ -2128,6 +2134,7 @@ GoldScout-export 9^2kxrgrly215p^13
 @a^712^241:3,242:6,262:1,305:1,324:1
 @a^832^168:1
 @a^834^111:1
+@a^1120^154:2
 @a^1162^286:1,346:1
 @a^1163^89:1,109:2,346:2
 @a^1164^346:1
@@ -2184,6 +2191,7 @@ GoldScout-export 9^2kxrgrly215p^13
 @a^3733^86:1
 @a^3899^65:1
 @a^3900^65:1
+@a^4015^169:1
 @a^4463^313:1
 @a^6669^51:1
 @a^8996^125:1
@@ -2247,6 +2255,7 @@ GoldScout-export 9^2kxrgrly215p^13
 @t^712^9:240
 @t^832^1:297
 @t^834^1:70
+@t^1120^1:0
 @t^1162^2:337
 @t^1163^5:301
 @t^1164^1:39
