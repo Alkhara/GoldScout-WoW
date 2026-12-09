@@ -1,4 +1,4 @@
-GoldScout-export 9^7wcgv11q7ccm^77
+GoldScout-export 9^7wcgv11q7ccm^78
 92^24^0^39^40^1418^0.3028^0.6182^24^Rock Elemental^4552:7:7,4553:10:10,4627:3:3,4784:17:17,7067:4:4,7848:5:5,7912:4:7,8150:5:5^
 588^2^0^34^35^1434^0.2484^0.1190^2^Bloodscalp Scout^2740:1:1,4306:1:1^
 595^2^0^34^35^1434^0.2387^0.1265^2^Bloodscalp Hunter^3809:1:1,4306:2:3^
@@ -470,6 +470,10 @@ GoldScout-export 9^7wcgv11q7ccm^77
 7012^5^0^0^0^0^0.0000^0.0000^0^^4601:1:1,6429:1:1^
 7023^1^0^0^0^0^0.0000^0.0000^0^^274428:1:1^
 7030^1^0^0^0^0^0.0000^0.0000^0^^4306:1:3^
+7032^1^0^55^56^1428^0.5581^0.4739^1^Greater Obsidian Elemental^4784:1:1,11266:1:1^
+7036^1^0^53^53^1428^0.6636^0.3532^1^Thaurissan Spy^14047:1:1^
+7038^1^0^55^55^1428^0.6389^0.4160^1^Thaurissan Agent^^
+7039^7^0^53^55^1428^0.6569^0.3864^7^War Reaver^4552:1:1,4554:1:1,11266:4:4^
 7077^1^0^0^0^0^0.0000^0.0000^0^^^
 7153^34^0^48^49^1448^0.4809^0.9100^34^Deadwood Warrior^4338:13:25,4602:2:2,21377:5:5,248711:1:1^
 7154^14^0^48^49^1448^0.4821^0.9063^14^Deadwood Gardener^4338:5:9,4602:2:2^
@@ -1405,6 +1409,7 @@ GoldScout-export 9^7wcgv11q7ccm^77
 @i^11202^Formula: Enchant Shield - Stamina
 @i^11204^Formula: Enchant Bracer - Greater Spirit
 @i^11207^Formula: Enchant Weapon - Fiery Weapon
+@i^11266^Fractured Elemental Shard
 @i^11312^Lost Thunderbrew Recipe
 @i^11370^Dark Iron Ore
 @i^11384^Broken Basilisk Teeth
@@ -2331,6 +2336,7 @@ GoldScout-export 9^7wcgv11q7ccm^77
 @q^11202^2:9:0
 @q^11204^2:9:0
 @q^11207^2:9:0
+@q^11266^1:12:0
 @q^11312^1:12:0
 @q^11370^1:7:1
 @q^11384^0:15:0
@@ -2676,6 +2682,7 @@ GoldScout-export 9^7wcgv11q7ccm^77
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
+@m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1441^Thousand Needles
@@ -4313,6 +4320,10 @@ GoldScout-export 9^7wcgv11q7ccm^77
 @a^6527^91:3,92:5,93:1,129:1,149:1
 @a^6554^329:1
 @a^6556^153:1
+@a^7032^191:1
+@a^7036^153:1
+@a^7038^172:1
+@a^7039^132:1,153:3,172:3
 @a^7153^349:9,369:25
 @a^7154^349:6,369:8
 @a^7155^349:4,369:8
@@ -4646,6 +4657,9 @@ GoldScout-export 9^7wcgv11q7ccm^77
 @t^6527^11:545
 @t^6554^1:163
 @t^6556^1:80
+@t^7036^1:60
+@t^7038^1:65
+@t^7039^7:460
 @t^7153^33:1548
 @t^7154^14:390
 @t^7155^12:862
