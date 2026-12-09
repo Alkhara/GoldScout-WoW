@@ -284,15 +284,27 @@ def small_differences(result):
 # and takes the rest in. Odd rates on more mobs, or on a big share of a small export, still wait for review.
 # The limit was 3 mobs until 2026-11-30, when a 433-mob export kept waiting over 4 Stratholme mobs: two with a
 # scroll that drops only now and then, two with more Motes of Unstable Magic than other players got.
+# From 2026-12-09 a mob flagged only for drops seen twice (submission.OUTLIER_MIN_DROPS, more often than
+# everyone else) doesn't count toward LEAVE_OUT_MOBS: it's still left out, within LEAVE_OUT_SHARE. Eight 500- to
+# 900-mob uploads in three days waited over 6 or 7 mobs, nearly all rare green items that came twice: among the
+# hundreds of rare drops a dungeon farmer's export holds, a few doubles are expected.
 LEAVE_OUT_MOBS = 5
 LEAVE_OUT_SHARE = 0.05
 
 
+def seen_twice(outlier):
+    """True for the weakest flag compare() raises: just OUTLIER_MIN_DROPS drops, more often than everyone else."""
+    return (outlier.drops == submission.OUTLIER_MIN_DROPS
+            and outlier.drops * outlier.other_attempts > outlier.theirs * outlier.attempts)
+
+
 def mobs_to_leave_out(result):
     """The NPC IDs of the mobs compare() flagged, when leaving them out lets the rest of the upload in: at most
-    LEAVE_OUT_MOBS of them and at most LEAVE_OUT_SHARE of its mobs. Otherwise None, and the upload waits."""
+    LEAVE_OUT_MOBS of them flagged for more than drops seen twice, and at most LEAVE_OUT_SHARE of its mobs in
+    all. Otherwise None, and the upload waits."""
     npcs = sorted({outlier.npc for outlier in result.outliers})
-    if npcs and len(npcs) <= LEAVE_OUT_MOBS and len(npcs) <= LEAVE_OUT_SHARE * len(result.mobs):
+    strong = {outlier.npc for outlier in result.outliers if not seen_twice(outlier)}
+    if npcs and len(strong) <= LEAVE_OUT_MOBS and len(npcs) <= LEAVE_OUT_SHARE * len(result.mobs):
         return npcs
     return None
 
@@ -430,7 +442,7 @@ def collect_uploads(uploads_path):
             body.append("- `%s` (%d mobs): %s." % (install, mobs, "; ".join(map(describe_shift, outliers))))
     if trimmed:   # also before the held list, for the same reason
         body += ["", "Accepted without the mobs whose rates differ sharply from other players' (at most %d mobs, "
-                 "and at most %d%% of the upload). To take a whole upload in, add its install ID to "
+                 "not counting drops seen twice, and at most %d%% of the upload). To take a whole upload in, add its install ID to "
                  "`data/approved-installs.txt`; to take one back out, add it to `data/held-installs.txt` and "
                  "delete its `data/submissions/c-<install ID>.txt`:" % (LEAVE_OUT_MOBS, 100 * LEAVE_OUT_SHARE), ""]
         for install, mobs, outliers in trimmed:

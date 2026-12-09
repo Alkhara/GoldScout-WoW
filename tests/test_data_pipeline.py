@@ -548,6 +548,50 @@ class BotTests(unittest.TestCase):
         result.outliers = []
         self.assertIsNone(data_bot.mobs_to_leave_out(result))
 
+    def test_drops_seen_twice_dont_count_toward_the_mob_limit(self):
+        # Merges #774 and #805: 500- to 700-mob uploads waited over 6 or 7 mobs, each a rare item that came twice.
+        def twice(npc):
+            return submission.Outlier(npc, "i", 10233, 2, 46, 4, 2749)
+        result = submission.Result()
+        result.mobs = [None] * 559
+        result.outliers = [twice(npc) for npc in range(1, 8)]
+        self.assertEqual(data_bot.mobs_to_leave_out(result), list(range(1, 8)))       # all left out, none held
+        # Five mobs flagged for more than that still fit; a sixth makes the upload wait, as before.
+        result.outliers += [submission.Outlier(npc, "i", 274964, 34, 50, 500, 2857) for npc in range(11, 16)]
+        self.assertEqual(len(data_bot.mobs_to_leave_out(result)), 12)
+        result.outliers.append(submission.Outlier(16, "i", 274964, 34, 50, 500, 2857))
+        self.assertIsNone(data_bot.mobs_to_leave_out(result))
+        # Seen twice still counts toward the share: 7 of 100 mobs is more than 5%.
+        result.outliers, result.mobs = [twice(npc) for npc in range(1, 8)], [None] * 100
+        self.assertIsNone(data_bot.mobs_to_leave_out(result))
+        # Three drops, or two where everyone else gets it more often, is more than a lucky double.
+        self.assertFalse(data_bot.seen_twice(submission.Outlier(1, "i", 1, 3, 84, 1, 3428)))
+        self.assertFalse(data_bot.seen_twice(submission.Outlier(1, "i", 1, 2, 90, 900, 3000)))
+        self.assertTrue(data_bot.seen_twice(twice(1)))
+
+    def test_a_big_upload_with_many_doubles_goes_in_without_them(self):
+        # Everyone else: one 2675 in 3,000 kills of each of 7 mobs. The upload: 2 in 40 on each, and 193 more.
+        (data_bot.SUBMISSIONS / "9-zzzzzzzzzzzz.txt").write_text(
+            "GoldScout-export 2^zzzzzzzzzzzz^3\n" + "".join(
+                "%d^3000^0^19^20^1440^0.1179^0.2989^500^Clattering Crawler^2675:1:1^\n" % (3000 + n)
+                for n in range(7)), encoding="utf-8")
+        lines = ["GoldScout-export 2^bigexport000^4"]
+        lines += ["%d^40^0^19^20^1440^0.1179^0.2989^40^Clattering Crawler^2675:2:2^" % (3000 + n) for n in range(7)]
+        lines += ["%d^40^0^19^20^1440^0.1179^0.2989^40^Clattering Crawler^2674:3:3^" % (4000 + n)
+                  for n in range(193)]
+        Path("uploads.json").write_text(json.dumps({"uploads": [
+            {"install_id": "bigexport000", "seq": 4, "terms": "2026-11-07", "body": "\n".join(lines) + "\n"}]}),
+            encoding="utf-8")
+        Path("pr_body.md").write_text("", encoding="utf-8")
+        data_bot.collect_uploads("uploads.json")
+        body = Path("pr_body.md").read_text(encoding="utf-8")
+        stored = submission.parse((data_bot.SUBMISSIONS / "c-bigexport000.txt").read_text(encoding="utf-8"))
+        self.assertEqual(len(stored.mobs), 193)
+        self.assertIn("- `bigexport000` (193 mobs kept): left out NPC 3000, 3001, 3002, 3003, 3004, 3005, 3006.",
+                      body)
+        self.assertIn("not counting drops seen twice", body)
+        self.assertNotIn("Held back for review", body)
+
     def test_many_small_differences_wait_for_review(self):
         result = submission.Result()
         result.outliers = [submission.Outlier(3812, "i", item, 2, 40, 0, 3000) for item in (1, 2, 3)]
