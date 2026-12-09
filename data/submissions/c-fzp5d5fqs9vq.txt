@@ -1,4 +1,4 @@
-GoldScout-export 9^fzp5d5fqs9vq^99
+GoldScout-export 9^fzp5d5fqs9vq^100
 92^10^0^39^40^1418^0.1463^0.3511^10^Felselementar^4553:6:6,4627:3:3,4784:5:5,7067:1:1,7848:1:1,7912:4:8,8150:2:2,9892:1:1^
 587^1^0^34^34^1434^0.2826^0.1930^1^Krieger der Bloodscalp^1519:1:1,4306:1:2^
 588^4^0^34^35^1434^0.2367^0.1213^4^Späher der Bloodscalp^1708:1:1,2592:1:1,3792:1:1,4306:1:1^
@@ -86,6 +86,8 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 1653^5^0^44^45^1434^0.3092^0.8961^5^Hochmagus der Blutsegelbukaniere^2749:1:1^
 1689^3^0^9^10^1426^0.7433^0.4984^3^Vernarbter Klippeneber^769:1:1,771:2:2,2886:1:1,3171:1:1^
 1693^2^0^14^15^1432^0.6061^0.4110^2^Lochkrokilisk^2924:2:2,2979:1:1,3401:2:2^
+1783^12^0^50^51^1422^0.4911^0.7941^12^Skelettschinder^4019:1:1,4023:1:1,8750:1:1,12840:4:4,13443:1:1,13446:1:1,14047:1:1^
+1791^10^0^50^52^1422^0.5000^0.7670^10^Sabbernder Ghul^4017:1:1,4425:1:1,6530:2:2,7972:1:1,8948:1:1,12840:7:7,13816:1:1,14047:2:3,248698:1:1^
 1907^29^0^43^44^1434^0.2586^0.6160^29^Forscher der Naga^2730:1:1,2732:1:1,2742:1:1,3962:1:1,3968:1:1,4029:10:10,7541:1:1,7973:10:10,17058:5:5^
 1984^4^0^1^2^1438^0.5844^0.4533^4^Junger Disteleber^117:1:1,4865:2:2,7098:2:2^
 2031^2^0^1^1^1438^0.5839^0.4503^2^Junger Nachtsäbler^4865:2:2^
@@ -617,6 +619,7 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @i^4419^Rolle der Intelligenz III
 @i^4421^Rolle des Schutzes III
 @i^4422^Rolle der Ausdauer III
+@i^4425^Rolle der Beweglichkeit III
 @i^4435^Korn von Myzrael
 @i^4459^Spröder Großdrachenknochen
 @i^4460^Zerfetztes Flügelnetz
@@ -763,6 +766,7 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @i^8746^Geflochtene Kutte
 @i^8750^Dicker Lederhut
 @i^8766^Trichterwindentau
+@i^8948^Getrockneter Königsboletus
 @i^8952^Geröstete Wachtel
 @i^8973^Dicker Yetibalg
 @i^9238^Unbeschädigte Skarabäusschale
@@ -831,10 +835,14 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @i^12208^Zartes Wolfsfleisch
 @i^12469^Verstümmler
 @i^12704^Pläne: Thoriumgamaschen
+@i^12840^Geißelstein des Dieners
 @i^13422^Steinschuppenaal
+@i^13443^Überragender Manatrank
+@i^13446^Erheblicher Heiltrank
 @i^13757^Zitteraal
 @i^13758^Roher Rotkiemen
 @i^13760^Roher Sonnenschuppenlachs
+@i^13816^Feines Langschwert
 @i^13825^Scharfe Muskete
 @i^14047^Runenstoff
 @i^14243^Graunebelmantel des Propheten
@@ -909,6 +917,7 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @i^248693^Abgefangene Kiste: Textilien des Experten
 @i^248694^Abgefangene Kiste: Kuriositäten des Experten
 @i^248697^Abgefangene Kiste: Erz des Fachmanns
+@i^248698^Abgefangene Kiste: Textilien des Fachmanns
 @i^248708^Abgefangene Kiste: Stoffe des Experten
 @i^248709^Abgefangene Kiste: Barren des Experten
 @i^248710^Abgefangene Kiste: Bauteile des Experten
@@ -1124,6 +1133,7 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @q^4419^1:0:0
 @q^4421^1:0:0
 @q^4422^1:0:0
+@q^4425^1:0:0
 @q^4435^1:12:0
 @q^4459^0:15:0
 @q^4460^0:15:0
@@ -1270,6 +1280,7 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @q^8746^0:4:0
 @q^8750^0:4:0
 @q^8766^1:0:0
+@q^8948^1:0:0
 @q^8952^1:0:0
 @q^8973^1:12:0
 @q^9238^1:12:0
@@ -1338,10 +1349,14 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @q^12208^1:7:1
 @q^12469^3:2:0
 @q^12704^2:9:0
+@q^12840^1:12:0
 @q^13422^1:7:1
+@q^13443^1:0:0
+@q^13446^1:0:0
 @q^13757^1:7:1
 @q^13758^1:7:1
 @q^13760^1:7:1
+@q^13816^0:2:0
 @q^13825^0:2:0
 @q^14047^1:7:1
 @q^14243^2:4:0
@@ -1416,6 +1431,7 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @q^248693^1:0:1
 @q^248694^1:0:1
 @q^248697^1:0:1
+@q^248698^1:0:1
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^248710^2:0:1
@@ -1453,6 +1469,7 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @m^1416^Alteracgebirge
 @m^1417^Arathihochland
 @m^1418^Ödland
+@m^1422^Westliche Pestländer
 @m^1424^Vorgebirge von Hillsbrad
 @m^1425^Hinterland
 @m^1426^Dun Morogh
@@ -2018,6 +2035,8 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @a^1653^345:1,346:2,366:2
 @a^1689^194:1,214:1,215:1
 @a^1693^151:1,192:1
+@a^1783^310:5,329:7
+@a^1791^289:2,309:2,310:4,329:2
 @a^1907^225:8,244:8,245:13
 @a^1984^171:1,191:3
 @a^2031^171:1,191:1
@@ -2340,6 +2359,8 @@ GoldScout-export 9^fzp5d5fqs9vq^99
 @t^1653^5:351
 @t^1689^3:137
 @t^1693^2:135
+@t^1783^11:405
+@t^1791^10:383
 @t^1907^27:982
 @t^1984^4:133
 @t^2031^1:2
