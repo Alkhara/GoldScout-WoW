@@ -1,5 +1,9 @@
-GoldScout-export 9^xuwlns6t04c5^47
+GoldScout-export 9^xuwlns6t04c5^48
+6^2^0^1^1^1429^0.4988^0.3708^2^Kobold Vermin^755:2:2,2653:1:1,247834:1:1^
+69^2^0^2^2^1429^0.4913^0.3787^2^Timber Wolf^750:1:1,1366:1:1,7073:1:1,7074:1:1^
 92^2^0^39^40^1418^0.4225^0.8220^2^Rock Elemental^4552:1:1,4553:1:1,4784:1:1,8150:1:1^
+257^1^0^3^3^1429^0.4997^0.3632^1^Kobold Worker^755:1:1,2589:1:1,3363:1:1^
+299^7^0^1^1^1429^0.4816^0.3855^7^Young Wolf^750:4:4,1367:1:1,1377:1:1,2672:2:2,4865:4:4,7073:3:3,7074:2:2^
 674^2^0^41^41^1434^0.4138^0.4312^2^Venture Co. Strip Miner^1630:1:1^
 678^2^0^44^44^1434^0.5132^0.2802^2^Mosh'Ogg Mauler^4338:1:4^
 679^2^0^43^44^1434^0.5117^0.2770^2^Mosh'Ogg Shaman^3395:1:1,4338:1:2^
@@ -524,13 +528,17 @@ GoldScout-export 9^xuwlns6t04c5^47
 @i^159^Refreshing Spring Water
 @i^556^Buzzard Beak
 @i^750^Tough Wolf Meat
+@i^755^Melted Candle
 @i^805^Small Red Pouch
 @i^863^Gloom Reaper of Frost Protection
 @i^1074^Hard Spider Leg Tip
 @i^1204^The Green Tower
 @i^1364^Ragged Leather Vest
+@i^1366^Ragged Leather Pants
+@i^1367^Ragged Leather Boots
 @i^1370^Ragged Leather Bracers
 @i^1374^Frayed Shoes
+@i^1377^Frayed Gloves
 @i^1464^Buzzard Talon
 @i^1465^Tigerbane
 @i^1477^Scroll of Agility II
@@ -557,6 +565,8 @@ GoldScout-export 9^xuwlns6t04c5^47
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2650^Flimsy Chain Boots
+@i^2653^Flimsy Chain Gloves
+@i^2672^Stringy Wolf Meat
 @i^2725^Green Hills of Stranglethorn - Page 1
 @i^2732^Green Hills of Stranglethorn - Page 8
 @i^2735^Green Hills of Stranglethorn - Page 11
@@ -1086,6 +1096,7 @@ GoldScout-export 9^xuwlns6t04c5^47
 @i^213547^Scroll: THAW WORDS
 @i^221314^Wanted Notice
 @i^243203^Humongous Crystal
+@i^247834^Nibbled-On Book
 @i^247892^Verdant Leaves
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248691^Waylaid Crate: Flowering Expert Herbs
@@ -1176,13 +1187,17 @@ GoldScout-export 9^xuwlns6t04c5^47
 @q^159^1:0:0
 @q^556^0:15:0
 @q^750^1:12:0
+@q^755^0:15:0
 @q^805^1:1:0
 @q^863^2:2:0
 @q^1074^0:15:0
 @q^1204^4:4:0
 @q^1364^0:4:0
+@q^1366^0:4:0
+@q^1367^0:4:0
 @q^1370^0:4:0
 @q^1374^0:4:0
+@q^1377^0:4:0
 @q^1464^0:15:0
 @q^1465^2:2:0
 @q^1477^1:0:0
@@ -1209,6 +1224,8 @@ GoldScout-export 9^xuwlns6t04c5^47
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2650^0:4:0
+@q^2653^0:4:0
+@q^2672^1:7:1
 @q^2725^1:12:0
 @q^2732^1:12:0
 @q^2735^1:12:0
@@ -1738,6 +1755,7 @@ GoldScout-export 9^xuwlns6t04c5^47
 @q^213547^1:0:0
 @q^221314^1:12:0
 @q^243203^1:15:0
+@q^247834^1:15:0
 @q^247892^1:12:0
 @q^248688^1:0:1
 @q^248691^1:0:1
@@ -1834,6 +1852,7 @@ GoldScout-export 9^xuwlns6t04c5^47
 @m^1426^Dun Morogh
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@m^1429^Elwynn Forest
 @m^1430^Deadwind Pass
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
@@ -2540,7 +2559,11 @@ GoldScout-export 9^xuwlns6t04c5^47
 @c^285280^
 @c^285281^
 @c^286152^
+@a^6^149:2
+@a^69^149:2
 @a^92^328:2
+@a^257^149:1
+@a^299^149:7
 @a^674^168:2
 @a^678^110:2
 @a^679^110:2
@@ -2793,6 +2816,10 @@ GoldScout-export 9^xuwlns6t04c5^47
 @a^260826^230:1
 @a^261914^295:1
 @a^269213^233:1
+@t^6^2:19
+@t^69^2:20
+@t^257^1:11
+@t^299^6:84
 @t^704^1:113
 @t^705^8:102
 @t^706^9:191
