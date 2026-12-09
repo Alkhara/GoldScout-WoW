@@ -1,4 +1,4 @@
-GoldScout-export 9^mvxv82mxvuou^14
+GoldScout-export 9^mvxv82mxvuou^15
 587^22^0^33^34^1434^0.2957^0.1996^22^Bloodscalp Warrior^1519:5:5,1520:2:2,2592:1:2,3185:1:1,3771:1:1,3901:4:4,3915:7:7,4306:3:6^
 588^4^0^34^35^1434^0.2481^0.1171^4^Bloodscalp Scout^3915:1:1,4306:1:2^
 595^5^0^34^35^1434^0.2569^0.1161^5^Bloodscalp Hunter^2592:1:3,2725:1:1,2742:1:1,3771:2:2,3915:3:3,4306:2:2^
@@ -27,8 +27,14 @@ GoldScout-export 9^mvxv82mxvuou^14
 1502^11^0^1^2^1420^0.3262^0.6344^11^Wretched Zombie^159:1:1,1374:1:1,2210:1:1,2589:3:3,3365:1:1^
 1504^9^0^2^3^1420^0.2934^0.5804^9^Young Night Web Spider^1378:1:1,1476:5:5,2656:2:2,7100:3:3,7101:4:4^
 1505^6^0^3^4^1420^0.2513^0.6014^6^Night Web Spider^1476:2:2,2653:1:1,7100:2:2,7101:2:2^
+1506^12^0^3^3^1420^0.3650^0.6818^12^Scarlet Convert^1366:1:1,1376:1:1,2070:1:1,2589:6:6,2649:1:1,3266:10:10^
+1507^1^0^3^3^1420^0.3648^0.6824^1^Scarlet Initiate^^
 1508^6^0^1^1^1420^0.2981^0.6452^6^Young Scavenger^3265:6:6,3365:1:1,4865:1:1,7073:3:3,7074:3:3^
 1512^8^0^1^2^1420^0.2930^0.6593^8^Duskbat^1364:1:1,1372:1:1,2650:1:1,3264:6:6,4865:4:4,7073:3:3,7074:1:1^
+1525^2^0^5^5^1420^0.5536^0.5108^2^Rotting Dead^2649:1:1,2855:1:1^
+1526^1^0^6^6^1420^0.5444^0.5143^1^Ravaged Corpse^2589:1:2,2855:1:1^
+1547^1^0^5^6^1420^0.4818^0.5429^1^Decrepit Darkhound^2672:1:1^
+1667^4^0^5^5^1420^0.3617^0.6836^4^Meven Korgal^159:1:1,1364:1:1,2070:1:1,2885:1:1,3266:2:2^
 1867^1^0^14^14^1421^0.5071^0.7014^1^Dalaran Apprentice^2589:1:1^
 1890^12^0^2^3^1420^0.3409^0.6338^12^Rattlecage Skeleton^159:2:2,1370:1:1,2210:1:1,2589:7:7,3262:1:1,4604:3:3^
 1919^1^0^5^5^1420^0.3631^0.6113^1^Samuel Fipps^1370:1:1,16333:1:1^
@@ -103,16 +109,19 @@ GoldScout-export 9^mvxv82mxvuou^14
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
 @i^1725^Large Knapsack
+@i^2070^Darnassian Bleu
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
 @i^2251^Gooey Spider Leg
 @i^2290^Scroll of Intellect II
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
 @i^2653^Flimsy Chain Gloves
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
+@i^2672^Stringy Wolf Meat
 @i^2725^Green Hills of Stranglethorn - Page 1
 @i^2728^Green Hills of Stranglethorn - Page 4
 @i^2732^Green Hills of Stranglethorn - Page 8
@@ -123,12 +132,15 @@ GoldScout-export 9^mvxv82mxvuou^14
 @i^2745^Green Hills of Stranglethorn - Page 21
 @i^2748^Green Hills of Stranglethorn - Page 24
 @i^2749^Green Hills of Stranglethorn - Page 25
+@i^2855^Putrid Claw
+@i^2885^Scarlet Crusade Documents
 @i^3037^Whipwood Recurve Bow
 @i^3182^Spider's Silk
 @i^3185^Acrobatic Staff of Agility
 @i^3262^Putrid Wooden Hammer
 @i^3264^Duskbat Wing
 @i^3265^Scavenger Paw
+@i^3266^Scarlet Armband
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3385^Lesser Mana Potion
@@ -232,16 +244,19 @@ GoldScout-export 9^mvxv82mxvuou^14
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^1725^1:1:0
+@q^2070^1:0:0
 @q^2210^0:4:0
 @q^2211^0:4:0
 @q^2251^1:7:1
 @q^2290^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2649^0:4:0
 @q^2650^0:4:0
 @q^2653^0:4:0
 @q^2654^0:4:0
 @q^2656^0:4:0
+@q^2672^1:7:1
 @q^2725^1:12:0
 @q^2728^1:12:0
 @q^2732^1:12:0
@@ -252,12 +267,15 @@ GoldScout-export 9^mvxv82mxvuou^14
 @q^2745^1:12:0
 @q^2748^1:12:0
 @q^2749^1:12:0
+@q^2855^1:12:0
+@q^2885^1:12:0
 @q^3037^2:2:0
 @q^3182^1:7:1
 @q^3185^2:2:0
 @q^3262^1:2:0
 @q^3264^1:12:0
 @q^3265^1:12:0
+@q^3266^1:12:0
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3385^1:0:0
@@ -1579,8 +1597,14 @@ GoldScout-export 9^mvxv82mxvuou^14
 @a^1502^246:9,266:2
 @a^1504^225:9
 @a^1505^225:2,244:4
+@a^1506^267:12
+@a^1507^267:1
 @a^1508^226:1,245:2,265:3
 @a^1512^245:3,265:4,266:1
+@a^1525^211:2
+@a^1526^210:1
+@a^1547^209:1
+@a^1667^267:4
 @a^1867^290:1
 @a^1890^246:12
 @a^1919^247:1
@@ -1625,8 +1649,14 @@ GoldScout-export 9^mvxv82mxvuou^14
 @t^1502^8:246
 @t^1504^9:362
 @t^1505^2:56
+@t^1506^12:443
+@t^1507^1:14
 @t^1508^6:211
 @t^1512^8:181
+@t^1525^2:410
+@t^1526^1:32
+@t^1547^1:220
+@t^1667^3:62
 @t^1890^12:493
 @t^1919^1:38
 @t^3098^1:20

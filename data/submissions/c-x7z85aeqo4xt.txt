@@ -1,4 +1,4 @@
-GoldScout-export 9^x7z85aeqo4xt^51
+GoldScout-export 9^x7z85aeqo4xt^52
 92^3^0^39^40^1418^0.1527^0.3692^3^Rock Elemental^4553:1:1,4627:3:3,4784:1:1,7912:1:2,262889:1:1^
 595^1^0^35^35^1434^0.2302^0.1205^1^Bloodscalp Hunter^^
 701^2^0^35^35^1434^0.2532^0.1143^2^Bloodscalp Mystic^4306:1:1^
@@ -341,9 +341,9 @@ GoldScout-export 9^x7z85aeqo4xt^51
 6008^3^0^53^54^1419^0.3902^0.3249^3^Shadowsworn Warlock^10593:1:1,13820:1:1,14047:1:1^
 6009^3^0^55^55^1419^0.3925^0.3369^3^Shadowsworn Dreadweaver^14047:1:2^
 6116^3^0^45^46^1447^0.1823^0.6795^3^Highborne Apparition^7972:1:1,15980:1:1^
-6146^1^0^55^55^1447^0.4769^0.7509^1^Cliff Breaker^4552:1:1,8150:1:1,11405:1:1^
-6147^2^0^54^54^1447^0.4673^0.7323^2^Cliff Thunderer^7912:1:1,11405:2:4^
-6148^4^0^52^53^1447^0.3952^0.6942^4^Cliff Walker^4554:2:2,7912:2:3,8150:1:1,11405:3:5^
+6146^2^0^54^55^1447^0.4666^0.7482^2^Cliff Breaker^4552:1:1,8150:2:2,11405:1:1,15763:1:1^
+6147^3^0^53^54^1447^0.4589^0.7315^3^Cliff Thunderer^7912:1:1,8150:1:1,11405:2:4^
+6148^5^0^52^53^1447^0.4109^0.7037^5^Cliff Walker^3976:1:1,4554:2:2,7912:2:3,8150:2:2,11405:3:5,246888:1:1^
 6195^1^0^51^52^1447^0.4741^0.4320^1^Spitelash Siren^^
 6196^6^0^50^51^1447^0.4456^0.4470^6^Spitelash Myrmidon^7973:4:4,13815:1:1^
 6198^9^0^51^52^1447^0.5622^0.2958^9^Blood Elf Surveyor^4425:1:1,8953:1:1,13825:1:1,14047:4:6,15183:1:1^
@@ -1070,6 +1070,7 @@ GoldScout-export 9^x7z85aeqo4xt^51
 @i^3972^Smooth Cloak
 @i^3973^Smooth Leather Gloves
 @i^3975^Smooth Leather Shoulderpads
+@i^3976^Smooth Leather Armor
 @i^3985^Monogrammed Sash
 @i^3989^Blocking Targe
 @i^3990^Crested Buckler
@@ -1624,6 +1625,7 @@ GoldScout-export 9^x7z85aeqo4xt^51
 @i^15750^Sceptre of Light
 @i^15755^Pattern: Chimeric Vest
 @i^15757^Pattern: Wicked Leather Pants
+@i^15763^Pattern: Blue Dragonscale Shoulders
 @i^15772^Pattern: Devilsaur Leggings
 @i^15798^Chipped Ogre Teeth
 @i^15803^Book of the Ancients
@@ -1718,6 +1720,7 @@ GoldScout-export 9^x7z85aeqo4xt^51
 @i^246722^Seal of the Ranger
 @i^246725^Seal of the Warden
 @i^246780^Heart of Vek'zol
+@i^246888^Humongous Crystal
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^248688^Waylaid Crate: Journeyman Textiles
@@ -2058,6 +2061,7 @@ GoldScout-export 9^x7z85aeqo4xt^51
 @q^3972^0:4:0
 @q^3973^0:4:0
 @q^3975^0:4:0
+@q^3976^0:4:0
 @q^3985^2:4:0
 @q^3989^0:4:0
 @q^3990^0:4:0
@@ -2612,6 +2616,7 @@ GoldScout-export 9^x7z85aeqo4xt^51
 @q^15750^1:12:0
 @q^15755^2:9:0
 @q^15757^2:9:0
+@q^15763^3:9:0
 @q^15772^3:9:0
 @q^15798^0:15:0
 @q^15803^1:12:0
@@ -2706,6 +2711,7 @@ GoldScout-export 9^x7z85aeqo4xt^51
 @q^246722^1:12:0
 @q^246725^1:12:0
 @q^246780^1:12:0
+@q^246888^1:15:0
 @q^248686^1:0:1
 @q^248687^1:0:1
 @q^248688^1:0:1
@@ -3849,9 +3855,9 @@ GoldScout-export 9^x7z85aeqo4xt^51
 @a^6008^127:3
 @a^6009^127:3
 @a^6116^263:3
-@a^6146^309:1
-@a^6147^289:2
-@a^6148^204:1,288:1,309:2
+@a^6146^289:1,309:1
+@a^6147^288:1,289:2
+@a^6148^204:1,288:1,289:1,309:2
 @a^6195^169:1
 @a^6196^168:2,169:1,188:2,189:1
 @a^6198^111:8,131:1
