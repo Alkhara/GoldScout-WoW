@@ -1,4 +1,4 @@
-GoldScout-export 9^71isn2giwzih^37
+GoldScout-export 9^71isn2giwzih^38
 210^1^0^26^27^1431^0.2211^0.2681^1^Knochenkauer^887:1:1,1803:1:1^
 570^2^0^28^29^1431^0.2210^0.2683^2^Hirnfresser^887:1:1^
 587^1^0^33^34^1434^0.3408^0.1686^1^Krieger der Bloodscalp^1520:1:1,3385:1:1,4306:1:2^
@@ -84,7 +84,10 @@ GoldScout-export 9^71isn2giwzih^37
 1353^3^0^29^29^1437^0.3325^0.5152^3^Sarlatan^3638:1:1,3685:1:1,4461:1:1^
 1364^1^0^34^34^1437^0.4680^0.1865^1^Balgaras der Niederträchtige^3639:1:1^
 1417^2^0^21^22^1437^0.6516^0.7329^2^Junger Sumpflandkrokilisk^248683:1:1^
+1561^4^0^40^41^1434^0.2653^0.6759^4^Räuber der Blutsegelbukaniere^1707:2:2,3910:1:1,4306:1:2^
+1562^2^0^40^41^1434^0.2728^0.6982^2^Magier der Blutsegelbukaniere^2732:1:1,4306:2:6^
 1755^1^0^30^30^1453^0.7221^0.3538^1^Marzon die Stille Klinge^^
+1907^34^0^43^44^1434^0.2545^0.6168^34^Forscher der Naga^1645:2:2,2738:1:1,2740:3:3,3941:1:1,4003:1:1,4029:10:10,7973:12:12,8142:1:1,17058:7:7,248690:1:1,248692:1:1^
 2089^1^0^26^26^1437^0.2191^0.2305^1^Riesiger Sumpflandkrokilisk^770:1:1,3667:1:1^
 2091^1^0^32^32^1437^0.5277^0.5437^1^Häuptling Nek'rosh^3625:1:1,3770:1:1,248688:1:1^
 2240^1^0^32^33^1416^0.5574^0.6564^1^Schleicher des Syndikats^^
@@ -577,9 +580,13 @@ GoldScout-export 9^71isn2giwzih^37
 @i^3901^Hauer der Bloodscalp
 @i^3904^Gan'zulahs Kopf
 @i^3905^Nezzlioks Kopf
+@i^3910^Schnupftabak
 @i^3915^Blutige Knochenhalskette
 @i^3918^Singender Kristallsplitter
 @i^3931^Vergifteter Spinnenfangzahn
+@i^3941^Häkelhose
+@i^4003^Doppelverbundkettenumhang
+@i^4029^Akirisschilfrohr
 @i^4036^Silberfadenmanschetten
 @i^4038^Nachthauchrobe
 @i^4053^Große Flusskrokiliskenhaut
@@ -660,6 +667,7 @@ GoldScout-export 9^71isn2giwzih^37
 @i^6315^Stahlpfeilarmbrust
 @i^6320^Wappen des Kommandanten
 @i^6321^Silverlaines Familiensiegel
+@i^6357^Versiegelte Kiste
 @i^6358^Öliges Schwarzmaul
 @i^6359^Feuerflossenschnapper
 @i^6361^Roher Regenbogenflossenthunfisch
@@ -706,7 +714,9 @@ GoldScout-export 9^71isn2giwzih^37
 @i^7712^Mantel von Doan
 @i^7726^Aegis des Scharlachroten Kommandanten
 @i^7909^Aquamarin
+@i^7973^Großmaulmuschel
 @i^7997^Rote Maske der Defias
+@i^8142^Chromitbarbute
 @i^8146^Tückische Klaue
 @i^8150^Tiefsteinsalz
 @i^8183^Präzisionsbogen
@@ -1092,9 +1102,13 @@ GoldScout-export 9^71isn2giwzih^37
 @q^3901^1:12:0
 @q^3904^1:12:0
 @q^3905^1:12:0
+@q^3910^1:12:0
 @q^3915^1:12:0
 @q^3918^1:12:0
 @q^3931^0:15:0
+@q^3941^0:4:0
+@q^4003^0:4:0
+@q^4029^1:12:0
 @q^4036^2:4:0
 @q^4038^2:4:0
 @q^4053^1:12:0
@@ -1175,6 +1189,7 @@ GoldScout-export 9^71isn2giwzih^37
 @q^6315^2:2:0
 @q^6320^3:4:0
 @q^6321^3:4:0
+@q^6357^1:15:0
 @q^6358^1:7:1
 @q^6359^1:7:1
 @q^6361^1:7:1
@@ -1221,7 +1236,9 @@ GoldScout-export 9^71isn2giwzih^37
 @q^7712^2:4:0
 @q^7726^3:4:0
 @q^7909^2:7:1
+@q^7973^1:7:0
 @q^7997^0:4:0
+@q^8142^2:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8183^2:2:0
@@ -2058,7 +2075,10 @@ GoldScout-export 9^71isn2giwzih^37
 @a^1353^206:3
 @a^1364^69:1
 @a^1417^292:1,293:1
+@a^1561^265:3,285:1
+@a^1562^265:2
 @a^1755^154:1
+@a^1907^224:3,225:6,244:10,245:14,264:1
 @a^2089^84:1
 @a^2091^210:1
 @a^2240^271:1
@@ -2216,7 +2236,7 @@ GoldScout-export 9^71isn2giwzih^37
 @t^4694^1:399
 @f^1413^0^7^127^6303:1:1,6361:6:6^152:7
 @f^1424^0^82^111^3820:1:1,6289:15:15,6308:10:10,6358:1:1,6359:3:3,6361:8:8,21071:36:36,21113:5:5,21114:3:4^34:8,53:3,73:5,93:4,152:7,153:3,172:20,191:8,211:11,269:1,270:9,290:3
-@f^1434^0^173^130^3820:14:30,4603:2:2,6308:3:3,6358:47:47,6359:49:49,6362:16:16,8365:7:7,21150:24:24,21151:6:9,21228:5:5^26:3,43:19,47:1,64:46,65:2,68:5,85:32,105:16,106:23,126:22,147:4
+@f^1434^0^208^130^3820:14:30,4603:9:9,6308:3:3,6357:1:1,6358:54:54,6359:50:50,6362:38:39,8365:7:7,21150:24:24,21151:6:9,21228:6:6^26:3,43:19,47:1,64:46,65:2,68:5,85:32,105:16,106:23,126:22,147:4,225:1,305:34
 @f^1437^0^29^105^6307:1:1,6358:4:4,6359:3:3,6361:21:21^220:17,240:12
 @f^1439^0^16^118^6303:7:7,6358:2:2,6361:4:4,12238:3:3^166:16
 @f^1445^0^3^129^6358:1:1,6362:2:2^234:3

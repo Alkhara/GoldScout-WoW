@@ -1,4 +1,4 @@
-GoldScout-export 9^q84vlbzdw8g1^51
+GoldScout-export 9^q84vlbzdw8g1^52
 3^2^0^24^25^1431^0.2535^0.3609^2^Flesh Eater^887:1:1,1749:1:1,2592:1:1,6530:1:1,9802:1:1,248705:1:1^
 6^40^0^1^2^1429^0.4910^0.3600^40^Kobold Vermin^159:4:4,755:11:11,1374:1:1,1378:1:1,1380:1:1,2210:2:2,2589:14:14,2649:1:1,2650:1:1,2654:1:1,2656:1:1,3363:1:1,4536:3:3,247834:2:2,247839:4:4^
 36^1^0^11^12^1436^0.4736^0.3457^1^Harvest Golem^^
@@ -86,6 +86,8 @@ GoldScout-export 9^q84vlbzdw8g1^51
 920^8^0^30^31^1431^0.5734^0.7692^8^Nightbane Tainted One^5635:1:1,7609:1:1^
 946^4^0^3^4^1426^0.3002^0.8129^4^Frostmane Novice^1364:1:1,1374:1:1,1377:1:1,1378:1:1^
 948^11^0^25^26^1431^0.2413^0.3516^11^Rotted One^884:2:2,887:4:4,2592:5:6,5529:2:2,7307:1:1,9793:1:1^
+1007^11^0^20^21^1437^0.6102^0.7205^11^Mosshide Gnoll^2592:3:3,3770:1:1,12997:1:1^
+1008^10^0^21^22^1437^0.6086^0.7223^10^Mosshide Mongrel^929:1:1,1205:1:1,2592:1:2,2782:1:1,3770:1:1,4306:1:1,248683:1:1,262888:1:1^
 1017^1^0^25^26^1437^0.6077^0.2185^1^Highland Scytheclaw^3685:1:1^
 1018^12^0^27^28^1437^0.7179^0.3782^12^Highland Razormaw^1696:1:1,1697:3:3,3685:6:6,7355:1:1,248689:1:1,280103:6:6^
 1019^5^0^29^29^1437^0.7156^0.3671^5^Elder Razormaw^1696:1:1,1697:1:1,5637:1:1,280103:4:4^
@@ -206,6 +208,8 @@ GoldScout-export 9^q84vlbzdw8g1^51
 2721^2^0^35^35^1417^0.4982^0.5933^2^Forsaken Bodyguard^4306:1:2,9856:1:1^
 2733^1^0^36^36^1417^0.6037^0.5890^1^Apothecary Jorell^1710:1:1,4306:1:2^
 3586^1^0^0^0^0^0.0000^0.0000^0^^5443:1:1^
+3781^1^0^24^24^1440^0.3413^0.6676^1^Shadethicket Wood Shaper^^
+3783^1^0^22^22^1440^0.3387^0.6739^1^Shadethicket Raincaller^^
 3947^3^0^0^0^0^0.0000^0.0000^0^^1742:1:1,1792:1:1,2589:1:4^
 4107^15^0^28^29^1441^0.1174^0.3653^15^Highperch Wyvern^5136:3:3,5137:9:9,5635:1:1,5809:7:7,248688:1:1^
 4109^8^0^28^29^1441^0.1167^0.3693^8^Highperch Consort^5137:6:6,5809:3:3^
@@ -495,6 +499,7 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @i^2774^Rust-covered Blunderbuss
 @i^2777^Feeble Shortbow
 @i^2780^Light Hunting Bow
+@i^2782^Mishandled Recurve Bow
 @i^2783^Shoddy Blunderbuss
 @i^2785^Stiff Recurve Bow
 @i^2835^Rough Stone
@@ -744,6 +749,7 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @i^12184^Raptor Flesh
 @i^12205^White Spider Meat
 @i^12238^Darkshore Grouper
+@i^12997^Redbeard Crest
 @i^15212^Fighter Broadsword of the Boar
 @i^15222^Barbed Club of Intellect
 @i^15226^Giant Club of the Falcon
@@ -768,6 +774,7 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @i^247886^Sack of Picture Books
 @i^248001^Lost Book
 @i^248002^Picture Book: Fun with Elementals
+@i^248683^Waylaid Crate: Apprentice Ore
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^248688^Waylaid Crate: Journeyman Textiles
@@ -1024,6 +1031,7 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @q^2774^0:2:0
 @q^2777^0:2:0
 @q^2780^0:2:0
+@q^2782^0:2:0
 @q^2783^0:2:0
 @q^2785^0:2:0
 @q^2835^1:7:1
@@ -1273,6 +1281,7 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @q^12184^1:7:1
 @q^12205^1:7:1
 @q^12238^1:0:0
+@q^12997^3:4:0
 @q^15212^2:2:0
 @q^15222^2:2:0
 @q^15226^2:2:0
@@ -1297,6 +1306,7 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @q^247886^1:12:0
 @q^248001^1:12:0
 @q^248002^1:12:0
+@q^248683^1:0:1
 @q^248686^1:0:1
 @q^248687^1:0:1
 @q^248688^1:0:1
@@ -1373,6 +1383,7 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @m^1436^Westfall
 @m^1437^Wetlands
 @m^1439^Darkshore
+@m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
@@ -3752,6 +3763,8 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @a^920^311:8
 @a^946^306:1,325:1,326:2
 @a^948^124:4,125:2,144:4,145:1
+@a^1007^292:11
+@a^1008^292:10
 @a^1017^92:1
 @a^1018^114:2,134:1,154:4,174:5
 @a^1019^133:3,174:2
@@ -3858,6 +3871,8 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @a^2714^229:1
 @a^2721^229:2
 @a^2733^232:1
+@a^3781^266:1
+@a^3783^266:1
 @a^4107^122:4,142:11
 @a^4109^122:2,142:6
 @a^4110^142:1
@@ -3963,6 +3978,8 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @t^920^8:300
 @t^946^4:100
 @t^948^10:667
+@t^1007^8:226
+@t^1008^5:163
 @t^1018^7:267
 @t^1019^2:83
 @t^1034^1:374
@@ -4022,6 +4039,7 @@ GoldScout-export 9^q84vlbzdw8g1^51
 @t^2376^10:236
 @t^2377^12:953
 @t^2462^20:43
+@t^3783^1:45
 @t^4107^14:668
 @t^4109^8:291
 @t^4110^1:2
