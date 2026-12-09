@@ -1,4 +1,4 @@
-GoldScout-export 9^66j1hs865315^7
+GoldScout-export 9^66j1hs865315^8
 587^7^0^33^34^1434^0.3311^0.1651^7^Krieger der Bloodscalp^1519:4:4,1708:1:1,2745:1:1,3771:1:1,3798:1:1,3901:1:1,3915:1:1^
 681^2^0^30^31^1434^0.3220^0.1003^2^Junger Schlingendorntiger^12202:2:2^
 682^4^0^32^33^1434^0.3343^0.1467^4^Schlingendorntiger^12202:4:4^
@@ -26,8 +26,11 @@ GoldScout-export 9^66j1hs865315^7
 1509^8^0^2^3^1420^0.3553^0.5729^8^Struppiger Aasfresser^1370:1:1,3265:4:4,4865:2:2,7073:2:2,7074:1:1^
 1512^4^0^1^2^1420^0.3368^0.5809^4^Nachtsauger^1374:1:1,3264:4:4,4865:4:4,7073:1:1^
 1513^5^0^3^4^1420^0.3606^0.5792^5^Räudiger Nachtsauger^2211:1:1,3264:2:2,7073:2:2,7074:2:2^
+1525^6^0^5^6^1420^0.5368^0.5790^6^Faulender Toter^818:1:1,2589:1:1,2855:3:3^
+1526^17^0^6^7^1420^0.5314^0.5777^17^Verheerter Kadaver^774:1:1,1416:1:1,1423:1:1,1431:1:1,2589:2:3,2773:1:1,2855:4:4^
 1535^2^0^6^7^1420^0.3441^0.4725^2^Scharlachroter Krieger^1419:1:1,2589:1:2^
-1547^2^0^6^6^1420^0.4437^0.5537^2^Altersschwacher Schattenhund^2672:2:2^
+1547^4^0^5^6^1420^0.4850^0.5436^4^Altersschwacher Schattenhund^2672:4:4,2858:1:1,3300:1:1^
+1548^4^0^7^8^1420^0.4650^0.4919^4^Verfluchter Schattenhund^2672:1:1,2858:4:4^
 1554^1^0^8^8^1420^0.4664^0.6056^1^Vampirnachtsauger^12223:1:1^
 1667^2^0^5^5^1420^0.3635^0.6882^2^Meven Korgal^2885:1:1^
 1779^2^0^12^13^1421^0.3920^0.2480^2^Moonrage-Nimmersatt^2778:1:1^
@@ -81,6 +84,7 @@ GoldScout-export 9^66j1hs865315^7
 @i^766^Gebördelter Streitkolben
 @i^770^Spitzer Krokiliskenzahn
 @i^774^Malachit
+@i^818^Tigerauge
 @i^863^Düsterschneide der Eule
 @i^1179^Eiskalte Milch
 @i^1364^Struppige Lederweste
@@ -95,6 +99,8 @@ GoldScout-export 9^66j1hs865315^7
 @i^1416^Rostiges Kriegsbeil
 @i^1419^Abgenutzte Lederstiefel
 @i^1421^Abgenutzter Balgumhang
+@i^1423^Abgenutzte Lederhose
+@i^1431^Flickwerkhose
 @i^1475^Kleiner Giftbeutel
 @i^1476^Abgeknicktes Spinnengliedmaß
 @i^1519^Ohr der Bloodscalp
@@ -125,6 +131,8 @@ GoldScout-export 9^66j1hs865315^7
 @i^2745^Die Grünen Hügel des Schlingendorntals - Seite 21
 @i^2773^Gesprungener Kurzbogen
 @i^2778^Billige Donnerbüchse
+@i^2855^Eitrige Klaue
+@i^2858^Schattenhundblut
 @i^2885^Dokumente des Scharlachroten Kreuzzugs
 @i^3037^Peitschenholzdoppelbogen
 @i^3039^Kurzer Aschenbogen
@@ -137,6 +145,7 @@ GoldScout-export 9^66j1hs865315^7
 @i^3264^Nachtsaugerflügel
 @i^3265^Aasfressertatze
 @i^3266^Scharlachrote Armbinde
+@i^3300^Hasenpfote
 @i^3365^Ausgefranste Armschienen
 @i^3403^Elfenbeineberhauer
 @i^3621^Ivars Kopf
@@ -208,6 +217,7 @@ GoldScout-export 9^66j1hs865315^7
 @q^766^1:2:0
 @q^770^0:15:0
 @q^774^2:7:1
+@q^818^2:7:1
 @q^863^2:2:0
 @q^1179^1:0:0
 @q^1364^0:4:0
@@ -222,6 +232,8 @@ GoldScout-export 9^66j1hs865315^7
 @q^1416^0:2:0
 @q^1419^0:4:0
 @q^1421^0:4:0
+@q^1423^0:4:0
+@q^1431^0:4:0
 @q^1475^1:7:1
 @q^1476^0:15:0
 @q^1519^1:12:0
@@ -252,6 +264,8 @@ GoldScout-export 9^66j1hs865315^7
 @q^2745^1:12:0
 @q^2773^0:2:0
 @q^2778^0:2:0
+@q^2855^1:12:0
+@q^2858^1:12:0
 @q^2885^1:12:0
 @q^3037^2:2:0
 @q^3039^2:2:0
@@ -264,6 +278,7 @@ GoldScout-export 9^66j1hs865315^7
 @q^3264^1:12:0
 @q^3265^1:12:0
 @q^3266^1:12:0
+@q^3300^0:15:0
 @q^3365^0:4:0
 @q^3403^0:15:0
 @q^3621^1:12:0
@@ -1642,8 +1657,11 @@ GoldScout-export 9^66j1hs865315^7
 @a^1509^226:3,227:5
 @a^1512^226:4
 @a^1513^226:1,227:4
+@a^1525^230:4,231:1,250:1
+@a^1526^230:17
 @a^1535^186:1,187:1
-@a^1547^207:1,229:1
+@a^1547^207:1,209:1,211:1,229:1
+@a^1548^189:2,209:2
 @a^1554^249:1
 @a^1667^267:2
 @a^1779^87:1,108:1
