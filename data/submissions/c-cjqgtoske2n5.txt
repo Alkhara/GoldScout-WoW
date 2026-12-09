@@ -1,4 +1,4 @@
-GoldScout-export 9^cjqgtoske2n5^29
+GoldScout-export 9^cjqgtoske2n5^30
 1501^17^0^1^1^1420^0.3270^0.6355^17^Mindless Zombie^1367:1:1,1377:1:1,2211:1:1,2589:5:5,4604:3:3^
 1502^17^0^1^2^1420^0.3287^0.6353^17^Wretched Zombie^159:1:1,1370:1:1,1376:1:1,2211:1:1,2589:4:4,2651:2:2,2656:1:1,3365:1:1,4604:1:1^
 1504^10^0^2^3^1420^0.2841^0.5924^10^Young Night Web Spider^1366:1:1,1376:1:1,1476:5:5,2650:1:1,7100:5:5,7101:2:2^
@@ -45,8 +45,10 @@ GoldScout-export 9^cjqgtoske2n5^29
 1769^7^0^10^11^1421^0.4960^0.3230^7^Moonrage Whitescalp^818:1:1,1417:1:1^
 1770^4^0^11^12^1421^0.5282^0.2801^4^Moonrage Darkrunner^1504:1:1,7351:1:1^
 1778^14^0^11^12^1421^0.4809^0.2380^14^Ferocious Grizzled Bear^2940:1:1,3169:2:2,3170:4:4,3173:7:7,3253:6:6^
+1779^16^0^12^13^1421^0.4199^0.2829^16^Moonrage Glutton^1511:1:1,2287:1:1,3156:6:6,3375:1:1,4566:1:1^
 1780^3^0^12^13^1421^0.3704^0.1562^3^Moss Stalker^3174:2:2,3254:1:1,5465:2:2^
 1781^7^0^13^14^1421^0.3447^0.0946^7^Mist Creeper^3167:2:2,3174:3:3,3254:5:5,5465:3:5^
+1782^4^0^13^14^1421^0.4285^0.3021^4^Moonrage Darksoul^1179:1:1,1505:1:1,3157:3:3^
 1866^1^0^11^12^1421^0.5353^0.1344^1^Ravenclaw Slave^^
 1868^1^0^13^13^1421^0.5300^0.3375^1^Ravenclaw Servant^1510:1:1^
 1890^12^0^2^3^1420^0.3384^0.6283^12^Rattlecage Skeleton^1372:1:1,1377:1:1,1378:2:2,1380:1:1,2211:1:1,2589:2:2,2650:1:1,3365:1:1^
@@ -387,7 +389,9 @@ GoldScout-export 9^cjqgtoske2n5^29
 @i^1501^Calico Tunic
 @i^1502^Warped Leather Belt
 @i^1504^Warped Leather Bracers
+@i^1505^Warped Cloak
 @i^1510^Heavy Hammer
+@i^1511^Commoner's Sword
 @i^1513^Old Greatsword
 @i^1515^Rough Wooden Staff
 @i^1516^Worn Hatchet
@@ -472,6 +476,8 @@ GoldScout-export 9^cjqgtoske2n5^29
 @i^3013^Scroll of Protection
 @i^3048^Lambent Scale Legguards
 @i^3082^Dargol's Skull
+@i^3156^Glutton Shackle
+@i^3157^Darksoul Shackle
 @i^3162^Notched Rib
 @i^3163^Blackened Skull
 @i^3164^Discolored Worg Heart
@@ -502,6 +508,7 @@ GoldScout-export 9^cjqgtoske2n5^29
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3370^Patchwork Belt
+@i^3375^Calico Bracers
 @i^3376^Canvas Belt
 @i^3381^Cross-stitched Bracers
 @i^3401^Rough Crocolisk Scale
@@ -544,6 +551,7 @@ GoldScout-export 9^cjqgtoske2n5^29
 @i^4561^Scalping Tomahawk of Healing
 @i^4562^Severing Axe of the Bear
 @i^4563^Billy Club
+@i^4566^Sturdy Quarterstaff of the Beast
 @i^4569^Staunch Hammer of Healing
 @i^4576^Light Bow
 @i^4585^Dripping Spider Mandible
@@ -852,7 +860,9 @@ GoldScout-export 9^cjqgtoske2n5^29
 @q^1501^0:4:0
 @q^1502^0:4:0
 @q^1504^0:4:0
+@q^1505^0:4:0
 @q^1510^0:2:0
+@q^1511^0:2:0
 @q^1513^0:2:0
 @q^1515^0:2:0
 @q^1516^0:2:0
@@ -937,6 +947,8 @@ GoldScout-export 9^cjqgtoske2n5^29
 @q^3013^1:0:0
 @q^3048^2:4:0
 @q^3082^1:12:0
+@q^3156^1:12:0
+@q^3157^1:12:0
 @q^3162^1:12:0
 @q^3163^1:12:0
 @q^3164^1:12:0
@@ -967,6 +979,7 @@ GoldScout-export 9^cjqgtoske2n5^29
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3370^0:4:0
+@q^3375^0:4:0
 @q^3376^0:4:0
 @q^3381^0:4:0
 @q^3401^0:15:0
@@ -1009,6 +1022,7 @@ GoldScout-export 9^cjqgtoske2n5^29
 @q^4561^2:2:0
 @q^4562^2:2:0
 @q^4563^1:2:0
+@q^4566^2:2:0
 @q^4569^2:2:0
 @q^4576^2:2:0
 @q^4585^0:15:0
@@ -3118,8 +3132,10 @@ GoldScout-export 9^cjqgtoske2n5^29
 @a^1769^110:2,129:4,149:1
 @a^1770^110:4
 @a^1778^69:5,89:3,109:3,129:3
+@a^1779^87:2,88:3,108:6,128:5
 @a^1780^67:3
 @a^1781^26:5,46:2
+@a^1782^108:1,127:1,128:2
 @a^1866^50:1
 @a^1868^130:1
 @a^1890^246:12
@@ -3391,8 +3407,10 @@ GoldScout-export 9^cjqgtoske2n5^29
 @t^1769^7:1123
 @t^1770^4:140
 @t^1778^13:679
+@t^1779^16:1033
 @t^1780^3:183
 @t^1781^7:217
+@t^1782^3:78
 @t^1866^1:82
 @t^1868^1:82
 @t^1890^12:346
