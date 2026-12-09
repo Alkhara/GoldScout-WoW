@@ -1,7 +1,10 @@
-GoldScout-export 9^oeluiuokdcy6^2
+GoldScout-export 9^oeluiuokdcy6^3
 6^3^0^1^2^1429^0.4970^0.3590^3^Kobold Vermin^755:1:1,1376:1:1,2589:1:1,247834:1:1^
 69^3^0^2^2^1429^0.4628^0.3647^3^Timber Wolf^750:3:3,1372:1:1,2672:1:1,4865:1:1,7073:2:2,7074:1:1^
 299^6^0^1^1^1429^0.4743^0.3806^6^Young Wolf^750:5:5,1366:1:1,2653:1:1,4865:5:5,7073:1:1,7074:1:1^
+705^5^0^1^1^1426^0.2887^0.7392^5^Ragged Young Wolf^750:4:4,2211:1:1,4865:3:3,7074:4:4^
+707^1^0^2^2^1426^0.2997^0.7439^1^Rockjaw Trogg^2210:1:1,2589:1:1^
+724^2^0^2^2^1426^0.2985^0.7465^2^Burly Rockjaw Trogg^2589:1:1^
 8606^2^0^55^55^1423^0.6695^0.5239^2^Living Decay^3671:1:1,281016:1:1^
 8607^3^0^54^54^1423^0.6585^0.5344^3^Rotting Sludge^20763:1:1,281016:1:1^
 @i^750^Tough Wolf Meat
@@ -9,6 +12,8 @@ GoldScout-export 9^oeluiuokdcy6^2
 @i^1366^Ragged Leather Pants
 @i^1372^Ragged Cloak
 @i^1376^Frayed Cloak
+@i^2210^Battered Buckler
+@i^2211^Bent Large Shield
 @i^2589^Linen Cloth
 @i^2653^Flimsy Chain Gloves
 @i^2672^Stringy Wolf Meat
@@ -24,6 +29,8 @@ GoldScout-export 9^oeluiuokdcy6^2
 @q^1366^0:4:0
 @q^1372^0:4:0
 @q^1376^0:4:0
+@q^2210^0:4:0
+@q^2211^0:4:0
 @q^2589^1:7:1
 @q^2653^0:4:0
 @q^2672^1:7:1
@@ -35,6 +42,7 @@ GoldScout-export 9^oeluiuokdcy6^2
 @q^247834^1:15:0
 @q^281016^1:0:0
 @m^1423^Eastern Plaguelands
+@m^1426^Dun Morogh
 @m^1429^Elwynn Forest
 @c^118^
 @c^724^
@@ -492,9 +500,15 @@ GoldScout-export 9^oeluiuokdcy6^2
 @a^6^149:2,150:1
 @a^69^149:3
 @a^299^149:5,169:1
+@a^705^285:5
+@a^707^285:1
+@a^724^285:1,286:1
 @a^8606^213:2
 @a^8607^212:1,213:2
 @t^6^3:79
 @t^69^3:42
 @t^299^5:61
+@t^705^4:60
+@t^707^1:13
+@t^724^2:31
 @l^0^enUS

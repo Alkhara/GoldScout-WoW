@@ -1,4 +1,4 @@
-GoldScout-export 9^3z8uclmnq0p2^2
+GoldScout-export 9^3z8uclmnq0p2^3
 2347^1^0^40^40^1424^0.8163^0.3622^1^Wild Gryphon^4589:1:1,4590:1:1,213526:1:1^
 2558^1^0^36^36^1417^0.1923^0.6748^1^Witherbark Berserker^^
 2560^1^0^34^34^1417^0.3197^0.6386^1^Highland Thrasher^3685:1:1,4461:1:1^
@@ -10,48 +10,92 @@ GoldScout-export 9^3z8uclmnq0p2^2
 2580^2^0^37^37^1417^0.3923^0.7455^2^Elder Mesa Buzzard^1464:1:1,11418:1:1,12037:2:2^
 2595^5^0^38^39^1417^0.1874^0.8604^5^Daggerspine Raider^7072:4:4,17057:3:3,17058:2:2^
 2596^1^0^40^40^1417^0.2411^0.9232^1^Daggerspine Sorceress^3817:1:1,17057:1:1,17058:1:1^
+3238^1^0^23^23^1413^0.4534^0.8430^1^Stormhide^5470:1:1^
+3258^5^0^17^17^1413^0.5102^0.5572^5^Bristleback Hunter^858:1:1,2592:1:2,4537:1:1,5075:1:1^
+3260^5^0^16^17^1413^0.5116^0.5656^5^Bristleback Water Seeker^2592:2:4,5075:4:8,248683:1:1^
+3261^5^0^18^19^1413^0.5118^0.5565^5^Bristleback Thornweaver^1180:1:1,2589:1:1,5075:3:4^
+3263^2^0^19^19^1413^0.5109^0.5758^2^Bristleback Geomancer^2592:1:1^
+4111^1^0^27^27^1441^0.2633^0.2551^1^Gravelsnout Kobold^^
+4118^1^0^28^28^1441^0.2642^0.2473^1^Venomous Cloud Serpent^6826:1:1,17056:1:1^
+4119^1^0^29^29^1441^0.1773^0.3135^1^Elder Cloud Serpent^211855:1:1^
+4120^1^0^29^29^1441^0.0983^0.1595^1^Thundering Boulderkin^5741:1:1^
+4124^2^0^28^28^1441^0.1756^0.2243^2^Needles Cougar^5136:1:1,5137:1:1^
+4248^3^0^26^27^1441^0.2579^0.2799^3^Pesterhide Hyena^3402:3:3^
+4249^3^0^28^28^1441^0.1804^0.2347^3^Pesterhide Snarler^3402:3:3^
+10079^1^0^30^30^1441^0.3241^0.2203^1^Brave Moonhorn^^
+268624^2^0^17^18^1413^0.5076^0.5471^2^Razormane Raider^^
+@i^858^Lesser Healing Potion
+@i^1180^Scroll of Stamina
 @i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
+@i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^3402^Soft Patch of Fur
 @i^3685^Raptor Egg
 @i^3771^Wild Hog Shank
 @i^3817^Reinforced Buckler
 @i^4306^Silk Cloth
 @i^4461^Raptor Hide
 @i^4527^Azure Agate
+@i^4537^Tel'Abim Banana
 @i^4589^Long Elegant Feather
 @i^4590^Curved Yellow Bill
 @i^4725^Chief Brigadier Pauldrons
+@i^5075^Blood Shard
+@i^5136^Torn Furry Ear
+@i^5137^Bright Eyeball
+@i^5470^Thunder Lizard Tail
+@i^5741^Rock Chip
+@i^6826^Brilliant Scale
 @i^7072^Naga Scale
 @i^11418^Hollow Wing Bone
 @i^12037^Mystery Meat
+@i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^211855^Scroll: STHENIC LUNATE
 @i^213526^Hybrid Haunch
+@i^248683^Waylaid Crate: Apprentice Ore
+@q^858^1:0:0
+@q^1180^1:0:0
 @q^1464^0:15:0
 @q^1477^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^2589^1:7:1
 @q^2592^1:7:1
+@q^3402^0:15:0
 @q^3685^1:7:1
 @q^3771^1:0:0
 @q^3817^0:4:0
 @q^4306^1:7:1
 @q^4461^1:7:1
 @q^4527^1:12:0
+@q^4537^1:0:0
 @q^4589^1:7:1
 @q^4590^0:15:0
 @q^4725^2:4:0
+@q^5075^1:12:0
+@q^5136^0:15:0
+@q^5137^0:15:0
+@q^5470^1:7:1
+@q^5741^0:15:0
+@q^6826^0:15:0
 @q^7072^1:7:1
 @q^11418^0:15:0
 @q^12037^1:7:1
+@q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^211855^1:0:0
 @q^213526^1:12:0
+@q^248683^1:0:1
+@m^1413^The Barrens
 @m^1417^Arathi Highlands
 @m^1424^Hillsbrad Foothills
+@m^1441^Thousand Needles
 @c^118^
 @c^724^
 @c^733^
@@ -754,9 +798,36 @@ GoldScout-export 9^3z8uclmnq0p2^2
 @a^2580^265:1,329:1
 @a^2595^323:1,324:1,343:2,363:1
 @a^2596^364:1
+@a^3238^329:1
+@a^3258^210:2,230:3
+@a^3260^230:5
+@a^3261^210:2,230:3
+@a^3263^230:2
+@a^4111^105:1
+@a^4118^85:1
+@a^4119^123:1
+@a^4120^61:1
+@a^4124^61:1,105:1
+@a^4248^104:1,105:2
+@a^4249^62:1,103:1,105:1
+@a^10079^86:1
+@a^268624^210:1,230:1
 @t^2566^4:201
 @t^2567^2:153
 @t^2580^1:246
 @t^2595^5:1151
 @t^2596^1:122
+@t^3238^1:807
+@t^3258^5:219
+@t^3260^4:151
+@t^3261^5:222
+@t^3263^2:184
+@t^4111^1:44
+@t^4118^1:1077
+@t^4119^1:186
+@t^4120^1:2
+@t^4124^2:911
+@t^4248^3:189
+@t^4249^3:768
+@t^268624^2:115
 @l^0^enUS
