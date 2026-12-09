@@ -1,4 +1,4 @@
-GoldScout-export 9^vh10gzsr3vux^71
+GoldScout-export 9^vh10gzsr3vux^72
 678^1^0^43^43^1434^0.5080^0.2756^1^Mosh'Ogg Mauler^4338:1:3^
 679^1^0^43^44^1434^0.5080^0.2763^1^Mosh'Ogg Shaman^4338:1:2^
 814^1^0^38^38^1434^0.4724^0.0559^1^Sergeant Malthus^^
@@ -108,6 +108,12 @@ GoldScout-export 9^vh10gzsr3vux^71
 7372^48^0^57^58^1430^0.6261^0.7444^48^Deadwind Warlock^8766:2:2,8952:3:3,10308:1:1,13446:1:1,14047:14:30^
 7376^2^0^55^55^1430^0.4901^0.4899^2^Sky Shadow^5117:1:1,11417:1:1,11420:1:1,12037:2:2,15420:1:2^
 7379^12^0^55^57^1430^0.5865^0.7327^12^Deadwind Ogre Mage^8952:1:1,13444:1:1,14047:3:7,249884:1:1^
+7429^2^0^59^60^1452^0.6348^0.6974^2^Frostmaul Preserver^8754:1:1^
+7439^1^0^57^57^1452^0.6679^0.3440^1^Winterfall Shaman^14047:1:2^
+7440^4^0^55^56^1452^0.6616^0.3468^4^Winterfall Den Watcher^8953:1:1,20742:1:1,252890:1:1^
+7458^20^0^55^56^1452^0.6897^0.4128^20^Ice Thistle Yeti^8952:1:1,12366:6:6,248697:1:1,248712:1:1,258323:4:4^
+7459^10^0^56^57^1452^0.6955^0.4052^10^Ice Thistle Matriarch^^
+7460^11^0^57^58^1452^0.7001^0.4046^11^Ice Thistle Patriarch^13444:1:1^
 7523^1^0^55^55^1452^0.5316^0.3944^1^Suffering Highborne^7972:1:1^
 7795^1^0^0^0^0^0.0000^0.0000^0^^274652:1:1^
 7856^1^0^44^44^1446^0.7100^0.4730^1^Southsea Freebooter^^
@@ -622,6 +628,7 @@ GoldScout-export 9^vh10gzsr3vux^71
 @i^8948^Dried King Bolete
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
+@i^8953^Deep Fried Plantains
 @i^8959^Raw Spinefin Halibut
 @i^9214^Grimoire of Inferno
 @i^9641^Lifeblood Amulet
@@ -720,6 +727,7 @@ GoldScout-export 9^vh10gzsr3vux^71
 @i^12223^Meaty Bat Wing
 @i^12335^Gemstone of Smolderthorn
 @i^12336^Gemstone of Spirestone
+@i^12366^Thick Yeti Fur
 @i^12382^Key to the City
 @i^12534^Omokk's Head
 @i^12553^Swiftwalker Boots
@@ -982,6 +990,7 @@ GoldScout-export 9^vh10gzsr3vux^71
 @i^19935^Empty Venom Sac
 @i^20015^Elder Raptor Feathers
 @i^20520^Dark Rune
+@i^20742^Winterfall Ritual Totem
 @i^20763^Broken Weapon
 @i^20770^Bubbling Green Ichor
 @i^21071^Raw Sagefish
@@ -1041,11 +1050,13 @@ GoldScout-export 9^vh10gzsr3vux^71
 @i^251444^Plans: Blessed Plate Belt
 @i^251446^Plans: Blessed Plate Chest
 @i^251781^Head Scratcher's Scratchers
+@i^252890^Pattern: Blue Suede Hat
 @i^252920^Pattern: Skirmisher's Mail Gauntlets
 @i^252937^Pattern: Red Dragonscale Leggings
 @i^252939^Pattern: Black Dragonscale Helm
 @i^253341^Hyjal Owl Feather
 @i^253904^Pattern: Filigreed Silky Gown
+@i^258323^Missing Mail
 @i^262890^Sealed Artisan's Writ
 @i^263028^Enchanted Harpy Amulet
 @i^263439^Deadwood Tribal Beads
@@ -1264,6 +1275,7 @@ GoldScout-export 9^vh10gzsr3vux^71
 @q^8948^1:0:0
 @q^8950^1:0:0
 @q^8952^1:0:0
+@q^8953^1:0:0
 @q^8959^1:7:1
 @q^9214^2:9:0
 @q^9641^3:4:0
@@ -1362,6 +1374,7 @@ GoldScout-export 9^vh10gzsr3vux^71
 @q^12223^1:7:1
 @q^12335^2:12:0
 @q^12336^2:12:0
+@q^12366^1:12:0
 @q^12382^2:13:0
 @q^12534^1:12:0
 @q^12553^3:4:0
@@ -1624,6 +1637,7 @@ GoldScout-export 9^vh10gzsr3vux^71
 @q^19935^0:15:0
 @q^20015^0:15:0
 @q^20520^2:7:1
+@q^20742^1:15:0
 @q^20763^0:15:0
 @q^20770^0:15:0
 @q^21071^1:7:1
@@ -1683,11 +1697,13 @@ GoldScout-export 9^vh10gzsr3vux^71
 @q^251444^2:9:0
 @q^251446^2:9:0
 @q^251781^1:12:0
+@q^252890^2:9:0
 @q^252920^3:9:0
 @q^252937^4:9:0
 @q^252939^4:9:0
 @q^253341^1:12:0
 @q^253904^3:9:0
+@q^258323^1:12:0
 @q^262890^3:0:0
 @q^263028^1:12:0
 @q^263439^1:12:0
@@ -3633,6 +3649,12 @@ GoldScout-export 9^vh10gzsr3vux^71
 @a^7372^252:1,292:29,293:1,312:15,313:2
 @a^7376^190:1,209:1
 @a^7379^271:2,291:6,311:4
+@a^7429^272:1,292:1
+@a^7439^133:1
+@a^7440^133:3,153:1
+@a^7458^153:3,154:5,173:9,193:3
+@a^7459^154:3,173:7
+@a^7460^154:3,173:5,174:3
 @a^7523^150:1
 @a^7856^194:1
 @a^8197^212:1
@@ -3786,6 +3808,12 @@ GoldScout-export 9^vh10gzsr3vux^71
 @t^7372^48:2404
 @t^7376^1:42
 @t^7379^12:714
+@t^7429^2:590
+@t^7439^1:19
+@t^7440^4:226
+@t^7458^19:1887
+@t^7459^10:659
+@t^7460^11:669
 @t^8519^1:111
 @t^8520^3:147
 @t^8521^1:18

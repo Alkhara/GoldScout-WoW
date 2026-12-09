@@ -1,4 +1,4 @@
-GoldScout-export 9^v47hhdsw85n3^71
+GoldScout-export 9^v47hhdsw85n3^72
 36^3^0^11^12^1436^0.5660^0.3559^3^Harvest Golem^814:1:1,1274:1:1,9751:1:1,255007:2:2^
 114^9^0^14^15^1436^0.4598^0.3808^9^Harvest Watcher^732:3:3,814:1:1,1274:3:3,1731:1:1,4361:1:1,255007:2:2^
 115^8^0^17^18^1436^0.6406^0.6144^8^Harvest Reaper^814:2:2,1274:3:3,1744:1:1,4359:2:2,4363:1:1,255007:7:7^
@@ -120,6 +120,9 @@ GoldScout-export 9^v47hhdsw85n3^71
 7076^2^0^0^0^0^0.0000^0.0000^0^^^
 7115^1^0^51^51^1448^0.3461^0.5966^1^Jaedenar Adept^8766:1:1^
 7125^1^0^51^51^1448^0.3454^0.6032^1^Jaedenar Hound^4583:1:1^
+7138^4^0^52^53^1448^0.4962^0.2168^4^Irontree Wanderer^2449:1:1^
+7139^22^0^52^53^1448^0.4918^0.2492^22^Irontree Stomper^4625:1:1,8766:1:1,10286:4:4,13443:1:1,13446:1:1,13464:1:1,15236:2:2^
+7149^1^0^55^56^1448^0.5293^0.2007^1^Withered Protector^10286:1:1,12803:1:1^
 7175^1^0^0^0^0^0.0000^0.0000^0^^^
 7206^1^0^0^0^0^0.0000^0.0000^0^^274431:1:1^
 7228^1^0^0^0^0^0.0000^0.0000^0^^3799:1:1,9408:1:1^
@@ -190,6 +193,8 @@ GoldScout-export 9^v47hhdsw85n3^71
 8927^3^0^0^0^0^0.0000^0.0000^0^^11395:1:1,18945:2:13,248712:1:1^
 8929^1^0^0^0^0^0.0000^0.0000^0^^^
 8933^2^0^0^0^0^0.0000^0.0000^0^^12205:1:1,15254:1:1,18945:1:4^
+8960^4^0^49^50^1448^0.5242^0.3048^4^Felpaw Scavenger^4583:2:2,4584:2:2,12203:2:2,12208:4:4^
+8961^2^0^51^52^1448^0.5286^0.2662^2^Felpaw Ravager^4584:1:1,8146:1:1,12208:1:1^
 8983^1^0^0^0^0^0.0000^0.0000^0^^11268:1:1,11823:1:1^
 9016^3^0^0^0^0^0.0000^0.0000^0^^3995:1:1,7068:1:1,11802:1:1,11803:1:1,11807:1:1^
 9017^4^0^0^0^0^0.0000^0.0000^0^^11126:1:1,11129:1:3,11764:1:1,11766:3:3,21987:1:1^
@@ -570,6 +575,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @i^1823^Bludgeoning Cudgel
 @i^2220^Box Shield
 @i^2304^Light Armor Kit
+@i^2449^Earthroot
 @i^2592^Wool Cloth
 @i^2608^Threshadon Ambergris
 @i^2674^Crawler Meat
@@ -646,6 +652,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @i^4588^Pristine Raptor Skull
 @i^4595^Junglevine Wine
 @i^4599^Cured Ham Steak
+@i^4625^Firebloom
 @i^4633^Heavy Bronze Lockbox
 @i^4638^Reinforced Steel Lockbox
 @i^4787^Burning Pitch
@@ -836,6 +843,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @i^10278^Emerald Girdle of the Eagle
 @i^10281^Emerald Pauldrons of Power
 @i^10285^Shadow Silk
+@i^10286^Heart of the Wild
 @i^10305^Scroll of Protection IV
 @i^10306^Scroll of Spirit IV
 @i^10307^Scroll of Stamina IV
@@ -1067,6 +1075,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @i^13443^Superior Mana Potion
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
+@i^13464^Golden Sansam
 @i^13469^Head of Weldon Barov
 @i^13498^Handcrafted Mastersmith Leggings
 @i^13499^Recipe: Greater Shadow Protection Potion
@@ -1159,6 +1168,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @i^15219^Dimensional Blade of the Wolf
 @i^15220^Battlefell Sabre of Power
 @i^15235^Crescent Edge of the Defender
+@i^15236^Moon Cleaver of the Eagle
 @i^15237^Corpse Harvester of the Bandit
 @i^15238^Warlord's Axe of the Boar
 @i^15246^Demon Blade of Shadow Protection
@@ -1555,6 +1565,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @q^1823^0:2:0
 @q^2220^0:4:0
 @q^2304^1:0:0
+@q^2449^1:7:1
 @q^2592^1:7:1
 @q^2608^0:15:0
 @q^2674^1:7:1
@@ -1631,6 +1642,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @q^4588^0:15:0
 @q^4595^1:0:0
 @q^4599^1:0:0
+@q^4625^1:7:1
 @q^4633^2:15:0
 @q^4638^2:15:0
 @q^4787^0:15:0
@@ -1821,6 +1833,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @q^10278^2:4:0
 @q^10281^2:4:0
 @q^10285^1:7:1
+@q^10286^1:7:1
 @q^10305^1:0:0
 @q^10306^1:0:0
 @q^10307^1:0:0
@@ -2052,6 +2065,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @q^13443^1:0:0
 @q^13444^1:0:0
 @q^13446^1:0:0
+@q^13464^1:7:1
 @q^13469^1:12:0
 @q^13498^3:4:0
 @q^13499^2:9:0
@@ -2144,6 +2158,7 @@ GoldScout-export 9^v47hhdsw85n3^71
 @q^15219^2:2:0
 @q^15220^2:2:0
 @q^15235^2:2:0
+@q^15236^2:2:0
 @q^15237^2:2:0
 @q^15238^2:2:0
 @q^15246^2:2:0
@@ -3292,6 +3307,9 @@ GoldScout-export 9^v47hhdsw85n3^71
 @a^7048^254:1
 @a^7115^226:1
 @a^7125^246:1
+@a^7138^89:3,90:1
+@a^7139^89:10,90:2,109:7,110:3
+@a^7149^90:1
 @a^7437^210:2
 @a^7458^110:1,111:2,131:1
 @a^7523^170:7
@@ -3317,6 +3335,8 @@ GoldScout-export 9^v47hhdsw85n3^71
 @a^8602^88:1
 @a^8606^193:3,213:1
 @a^8675^129:1,149:2,150:3,151:1,152:2,170:1,171:3,172:1,210:1,230:1
+@a^8960^130:4
+@a^8961^110:2
 @a^9043^106:3,107:2
 @a^9044^106:8
 @a^9045^107:3
@@ -3419,6 +3439,8 @@ GoldScout-export 9^v47hhdsw85n3^71
 @t^7028^2:15
 @t^7029^1:2
 @t^7125^1:65
+@t^7138^4:7
+@t^7139^22:1136
 @t^8527^5:165
 @t^8529^3:132
 @t^8532^10:104
@@ -3432,6 +3454,8 @@ GoldScout-export 9^v47hhdsw85n3^71
 @t^8558^12:461
 @t^8602^1:37
 @t^8606^1:1
+@t^8960^4:134
+@t^8961^2:4
 @t^9043^5:524
 @t^9044^8:665
 @t^9045^3:124
