@@ -1,4 +1,4 @@
-GoldScout-export 9^40o01hdryvej^66
+GoldScout-export 9^40o01hdryvej^67
 3^4^0^24^25^1431^0.2512^0.3308^4^Fleischfresser^884:1:1,887:1:1,1129:1:1,1751:1:1,2592:1:1,4606:1:1^
 6^22^0^1^2^1429^0.4825^0.3615^22^Koboldgezücht^159:3:3,755:7:7,1367:3:3,1378:1:1,2589:5:5,2650:1:1,2654:1:1,2656:1:1,4536:1:1,247834:1:1,247839:1:1^
 38^25^0^3^4^1429^0.5288^0.4960^25^Rohling der Defias^159:4:4,752:11:11,1370:2:2,1374:1:1,1380:1:1,2070:4:4,2589:6:6,2650:1:1,2651:1:1,2652:1:1,2654:1:1^
@@ -525,6 +525,9 @@ GoldScout-export 9^40o01hdryvej^66
 6910^1^0^0^0^0^0.0000^0.0000^0^^7741:1:1,9388:1:1^
 7011^2^0^0^0^0^0.0000^0.0000^0^^8140:1:1^
 7023^1^0^0^0^0^0.0000^0.0000^0^^251401:1:1^
+7033^9^0^50^51^1428^0.7530^0.4706^9^Oger der Feuermägen^13446:1:1,14047:1:1,213546:1:1^
+7034^15^0^51^52^1428^0.7901^0.4607^15^Ogermagier der Feuermägen^4425:1:1,4426:1:1,13443:1:1,14047:5:8^
+7035^7^0^52^53^1428^0.8168^0.4402^7^Schläger der Feuermägen^3969:1:1,14047:1:2^
 7076^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2,4601:1:1^
 7079^1^0^0^0^0^0.0000^0.0000^0^^9453:1:1^
 7091^1^0^0^0^0^0.0000^0.0000^0^^8052:1:1^
@@ -1054,6 +1057,7 @@ GoldScout-export 9^40o01hdryvej^66
 @i^3964^Dicker Umhang
 @i^3966^Dicke Lederhose
 @i^3968^Dicke Ledertunika
+@i^3969^Glatter Ledergürtel
 @i^3985^Schärpe mit Monogramm
 @i^3989^Blocktartsche
 @i^4002^Doppelverbundkettenarmschienen
@@ -1092,6 +1096,8 @@ GoldScout-export 9^40o01hdryvej^66
 @i^4421^Rolle des Schutzes III
 @i^4422^Rolle der Ausdauer III
 @i^4424^Rolle der Willenskraft III
+@i^4425^Rolle der Beweglichkeit III
+@i^4426^Rolle der Stärke III
 @i^4428^Spinnentaster
 @i^4435^Korn von Myzrael
 @i^4460^Zerfetztes Flügelnetz
@@ -1374,6 +1380,8 @@ GoldScout-export 9^40o01hdryvej^66
 @i^12238^Dunkelküstenbarsch
 @i^13112^Geflügelter Helm
 @i^13422^Steinschuppenaal
+@i^13443^Überragender Manatrank
+@i^13446^Erheblicher Heiltrank
 @i^14047^Runenstoff
 @i^14126^Rituelle Amicia
 @i^14127^Ritualtuch der Willenskraft
@@ -1435,6 +1443,7 @@ GoldScout-export 9^40o01hdryvej^66
 @i^213422^Unleserliches Rezept
 @i^213543^Schriftrolle: UPDOG
 @i^213544^Schriftrolle: TOPAZ YORAK
+@i^213546^Schriftrolle: SCHUBIDU
 @i^213547^Schriftrolle: WELCH SCHWESTER
 @i^216616^Lagerkäfigschlüssel
 @i^217161^Zerrissene mystische Schriftrolle
@@ -1877,6 +1886,7 @@ GoldScout-export 9^40o01hdryvej^66
 @q^3964^0:4:0
 @q^3966^0:4:0
 @q^3968^0:4:0
+@q^3969^0:4:0
 @q^3985^2:4:0
 @q^3989^0:4:0
 @q^4002^0:4:0
@@ -1915,6 +1925,8 @@ GoldScout-export 9^40o01hdryvej^66
 @q^4421^1:0:0
 @q^4422^1:0:0
 @q^4424^1:0:0
+@q^4425^1:0:0
+@q^4426^1:0:0
 @q^4428^0:15:0
 @q^4435^1:12:0
 @q^4460^0:15:0
@@ -2197,6 +2209,8 @@ GoldScout-export 9^40o01hdryvej^66
 @q^12238^1:0:0
 @q^13112^3:4:0
 @q^13422^1:7:1
+@q^13443^1:0:0
+@q^13446^1:0:0
 @q^14047^1:7:1
 @q^14126^1:4:0
 @q^14127^2:4:0
@@ -2258,6 +2272,7 @@ GoldScout-export 9^40o01hdryvej^66
 @q^213422^1:12:0
 @q^213543^1:0:0
 @q^213544^1:0:0
+@q^213546^1:0:0
 @q^213547^1:0:0
 @q^216616^1:12:0
 @q^217161^1:15:0
@@ -2393,6 +2408,7 @@ GoldScout-export 9^40o01hdryvej^66
 @m^1425^Hinterland
 @m^1426^Dun Morogh
 @m^1427^Sengende Schlucht
+@m^1428^Brennende Steppe
 @m^1429^Wald von Elwynn
 @m^1431^Dämmerwald
 @m^1432^Loch Modan
@@ -3889,6 +3905,9 @@ GoldScout-export 9^40o01hdryvej^66
 @a^6388^228:1
 @a^6412^189:1,210:1
 @a^6506^292:2
+@a^7033^154:1,174:1,175:1,194:1,195:2,214:1,215:2
+@a^7034^154:1,155:3,175:1,176:1,194:3,197:1,215:1,216:4
+@a^7035^155:1,175:2,176:1,196:2,197:1
 @a^7725^153:1,154:1,193:12
 @a^7726^153:4,193:9
 @a^7727^154:1,193:7
@@ -4318,6 +4337,9 @@ GoldScout-export 9^40o01hdryvej^66
 @t^6213^2:113
 @t^6221^8:308
 @t^6388^1:9
+@t^7033^8:231
+@t^7034^15:591
+@t^7035^7:237
 @t^7725^14:549
 @t^7726^13:753
 @t^7727^8:751

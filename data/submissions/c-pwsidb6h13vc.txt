@@ -1,4 +1,4 @@
-GoldScout-export 9^pwsidb6h13vc^36
+GoldScout-export 9^pwsidb6h13vc^37
 48^5^0^21^22^1431^0.7999^0.7142^5^Guerrero esquelético^2378:2:2,2765:1:1,3385:1:1,4306:1:1^
 92^3^0^39^40^1418^0.1489^0.3643^3^Elemental de piedra^4552:3:3,4784:1:1,7067:1:1,7912:1:2^
 202^10^0^23^24^1431^0.5771^0.5351^10^Horror esquelético^2378:3:3,2592:3:6,9799:1:1,248689:1:1^
@@ -23,6 +23,9 @@ GoldScout-export 9^pwsidb6h13vc^36
 728^1^0^40^40^1434^0.4889^0.1974^1^Bhag'thera^1688:1:1,3876:1:1,5637:1:1,12202:1:1^
 730^1^0^43^43^1434^0.2904^0.4482^1^Tethis^3877:1:1^
 731^1^0^43^43^1434^0.3888^0.3572^1^Rey Bangalash^3880:1:1,4580:1:1,8146:1:1^
+764^3^0^38^39^1435^0.4894^0.3791^3^Caminalodo^2449:1:1^
+766^4^0^40^41^1435^0.7096^0.2665^4^Horror enredado^3819:1:1,6065:1:1,10286:1:1^
+767^1^0^36^37^1435^0.3741^0.4869^1^Jaguar del pantano^1688:1:1^
 780^25^0^39^40^1434^0.4391^0.3461^25^Místico Machacacráneos^1520:5:5,1524:2:2,1708:2:2,1725:1:1,2466:4:4,2738:1:1,2740:1:1,3385:1:1,3794:1:1,3797:1:1,4306:13:24,8151:1:1,8153:1:3,9294:1:1,213127:1:1^
 813^1^0^40^40^1434^0.4988^0.0390^1^Coronel Kurzen^3615:1:1^
 873^1^0^36^37^1434^0.2517^0.2339^1^Oráculo Escama de Sal^17058:1:1^
@@ -349,6 +352,7 @@ GoldScout-export 9^pwsidb6h13vc^36
 @i^3809^Botas de malla doble
 @i^3815^Jubón de malla doble
 @i^3817^Rodela reforzada
+@i^3819^Invernalia
 @i^3820^Alga estranguladora
 @i^3827^Poción de maná
 @i^3876^Colmillo de Bhag'thera
@@ -425,6 +429,7 @@ GoldScout-export 9^pwsidb6h13vc^36
 @i^5571^Faltriquera negra pequeña
 @i^5635^Garra afilada
 @i^5637^Colmillo grande
+@i^6065^Ensayos sobre convergencia dimensional de Khadgar
 @i^6226^Mandil sangriento
 @i^6258^Hígado de Cueracero
 @i^6271^Patrón: jubón de lino rojo
@@ -485,6 +490,7 @@ GoldScout-export 9^pwsidb6h13vc^36
 @i^9799^Fajín de paño de hiedra del profeta
 @i^9870^Aro de renegado del águila
 @i^10285^Seda de las Sombras
+@i^10286^Corazón del Salvaje
 @i^10300^Patrón: jubón de paño mágico rojo
 @i^10413^Guantes del Colmillo
 @i^10441^Fragmento resplandeciente
@@ -690,6 +696,7 @@ GoldScout-export 9^pwsidb6h13vc^36
 @q^3809^0:4:0
 @q^3815^0:4:0
 @q^3817^0:4:0
+@q^3819^1:7:1
 @q^3820^1:7:1
 @q^3827^1:0:0
 @q^3876^1:12:0
@@ -766,6 +773,7 @@ GoldScout-export 9^pwsidb6h13vc^36
 @q^5571^1:1:0
 @q^5635^1:7:1
 @q^5637^1:7:1
+@q^6065^1:12:0
 @q^6226^3:4:0
 @q^6258^1:12:0
 @q^6271^2:9:0
@@ -826,6 +834,7 @@ GoldScout-export 9^pwsidb6h13vc^36
 @q^9799^2:4:0
 @q^9870^2:4:0
 @q^10285^1:7:1
+@q^10286^1:7:1
 @q^10300^2:9:0
 @q^10413^3:4:0
 @q^10441^1:12:0
@@ -912,6 +921,7 @@ GoldScout-export 9^pwsidb6h13vc^36
 @m^1425^Tierras del Interior
 @m^1431^Bosque del Ocaso
 @m^1434^Vega de Tuercespina
+@m^1435^Pantano de las Penas
 @m^1436^Páramos de Poniente
 @m^1438^Teldrassil
 @m^1439^Costa Oscura
@@ -2958,6 +2968,9 @@ GoldScout-export 9^pwsidb6h13vc^36
 @a^728^69:1
 @a^730^165:1
 @a^731^147:1
+@a^764^149:2,170:1
+@a^766^93:1,114:3
+@a^767^187:1
 @a^780^128:9,129:6,148:10
 @a^813^9:1
 @a^873^85:1
@@ -3105,6 +3118,9 @@ GoldScout-export 9^pwsidb6h13vc^36
 @t^728^1:180
 @t^730^1:183
 @t^731^1:522
+@t^764^2:110
+@t^766^4:168
+@t^767^1:637
 @t^780^24:1410
 @t^813^1:2
 @t^873^1:257
