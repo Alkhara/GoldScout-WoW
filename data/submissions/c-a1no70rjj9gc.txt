@@ -1,4 +1,4 @@
-GoldScout-export 9^a1no70rjj9gc^2
+GoldScout-export 9^a1no70rjj9gc^3
 5840^4^0^46^47^1427^0.3853^0.4911^4^Dampfschmied der Dunkeleisenzwerge^4338:2:4,18959:1:1^
 5843^10^1^45^47^1427^0.3999^0.4106^10^Sklavenarbeiter^4338:4:5,4601:1:1,7522:1:1,9949:1:1,10551:3:3^
 5844^8^1^45^46^1427^0.3806^0.4016^8^Sklavenhändler der Dunkeleisenzwerge^4019:1:1,4338:2:3,10551:1:1^
@@ -10,18 +10,34 @@ GoldScout-export 9^a1no70rjj9gc^2
 5858^13^0^46^49^1427^0.3029^0.7039^13^Versengende Lavaspinne^1074:2:2,4337:2:2,4585:6:6,12205:6:6,14227:1:1^
 5860^1^0^47^47^1427^0.2508^0.3934^1^Dunkelschamanin des Schattenhammers^^
 5861^2^0^48^49^1427^0.2294^0.3927^2^Twilight-Feuerwache^10552:1:1^
+6116^5^0^45^46^1447^0.1600^0.7168^5^Erscheinung einer Hochgeborenen^4338:2:4,6149:1:1,251438:1:1^
+6117^3^0^46^47^1447^0.1551^0.7094^3^Lichling eines Hochgeborenen^4338:2:6^
+6125^5^0^45^46^1447^0.1956^0.6213^5^Satyr der Haldarr^1645:1:1,3928:1:1,3964:1:1,4338:1:1^
+6126^2^0^45^47^1447^0.2033^0.6097^2^Schwindler der Haldarr^4338:1:3^
+6127^2^0^46^47^1447^0.1956^0.6236^2^Teufelsanbeter der Haldarr^4338:2:4,4426:1:1^
+6199^1^0^53^53^1447^0.5733^0.2511^1^Blutelfenwiederbeschafferin^^
+6378^1^0^51^52^1447^0.5016^0.2693^1^Donnerkopfhimmelsstürmer^10450:1:1^
+7035^1^0^52^52^1428^0.7857^0.4349^1^Schläger der Feuermägen^15732:1:1^
+7047^10^0^51^52^1428^0.8539^0.3067^10^Schwarzer Brutling^4460:3:3,4557:1:1,8146:2:2^
 8504^2^0^48^48^1427^0.4002^0.6121^2^Wachposten der Dunkeleisenzwerge^^
 8566^3^1^47^48^1427^0.3686^0.5667^3^Ausguck der Dunkeleisenzwerge^4338:3:8^
 9318^8^0^47^49^1427^0.4922^0.2812^8^Incendosaurier^5128:4:4,5133:4:4^
+12922^2^0^46^47^1447^0.1956^0.6236^2^Wichteldiener^^
+228609^1^0^57^57^1428^0.5704^0.2608^1^Sulfuronschmuggler^^
 @i^1074^Harte Spinnenbeinspitze
+@i^1645^Mondbeerensaft
 @i^3857^Kohle
+@i^3928^Überragender Heiltrank
 @i^3964^Dicker Umhang
 @i^4019^Schwere Feuersteinaxt
 @i^4022^Schmetterschlägel
 @i^4337^Dicke Spinnenseide
 @i^4338^Magiestoff
+@i^4426^Rolle der Stärke III
+@i^4460^Zerfetztes Flügelnetz
 @i^4552^Glattes Steinbruchstück
 @i^4554^Glänzender polierter Stein
+@i^4557^Feurige Drüse
 @i^4585^Tropfender Spinnenunterkiefer
 @i^4601^Weiches Bananenbrot
 @i^4787^Brennendes Pech
@@ -33,24 +49,33 @@ GoldScout-export 9^a1no70rjj9gc^2
 @i^7522^Hauchzarte Stiefel der Ausdauer
 @i^7538^Championrüstung des Ebers
 @i^7912^Robuster Stein
+@i^8146^Tückische Klaue
 @i^8150^Tiefsteinsalz
 @i^9949^Häuptlingsarmschienen des Champions
+@i^10450^Unbeschädigte Hippogryphenfeder
 @i^10509^Herz der Flamme
 @i^10511^Golemöl
 @i^10551^Thoriumbeschichteter Dolch
 @i^10552^Symbol von Ragnaros
 @i^12205^Weißes Spinnenfleisch
 @i^14227^Eisenweberseide
+@i^15732^Muster: Vulkanische Gamaschen
 @i^18959^Schmiedewindform
+@i^251438^Pläne: Gesegnete Plattenschulterstücke
 @q^1074^0:15:0
+@q^1645^1:0:0
 @q^3857^1:7:1
+@q^3928^1:0:0
 @q^3964^0:4:0
 @q^4019^0:2:0
 @q^4022^0:2:0
 @q^4337^1:7:1
 @q^4338^1:7:1
+@q^4426^1:0:0
+@q^4460^0:15:0
 @q^4552^0:15:0
 @q^4554^0:15:0
+@q^4557^0:15:0
 @q^4585^0:15:0
 @q^4601^1:0:0
 @q^4787^0:15:0
@@ -62,16 +87,22 @@ GoldScout-export 9^a1no70rjj9gc^2
 @q^7522^2:4:0
 @q^7538^2:4:0
 @q^7912^1:7:1
+@q^8146^1:7:1
 @q^8150^1:7:1
 @q^9949^2:4:0
+@q^10450^1:12:0
 @q^10509^1:12:0
 @q^10511^1:12:0
 @q^10551^1:12:0
 @q^10552^1:12:0
 @q^12205^1:7:1
 @q^14227^1:7:1
+@q^15732^2:9:0
 @q^18959^1:12:0
+@q^251438^2:9:0
 @m^1427^Sengende Schlucht
+@m^1428^Brennende Steppe
+@m^1447^Azshara
 @c^118^
 @c^858^
 @c^929^
@@ -115,9 +146,20 @@ GoldScout-export 9^a1no70rjj9gc^2
 @a^5858^165:1,226:1,266:1,268:2,284:1,286:2,304:1,305:3,325:1
 @a^5860^145:1
 @a^5861^144:2
+@a^6116^263:1,282:1,283:3
+@a^6117^263:1,282:1,283:1
+@a^6125^243:3,244:2
+@a^6126^243:1,244:1
+@a^6127^243:2
+@a^6199^111:1
+@a^6378^110:1
+@a^7035^175:1
+@a^7047^115:1,116:2,117:1,135:1,136:1,137:3,138:1
 @a^8504^247:1,248:1
 @a^8566^206:2,248:1
 @a^9318^89:2,109:3,110:1,150:2
+@a^12922^243:2
+@a^228609^111:1
 @t^5840^1:103
 @t^5843^9:605
 @t^5844^5:414
@@ -127,6 +169,12 @@ GoldScout-export 9^a1no70rjj9gc^2
 @t^5854^9:536
 @t^5855^8:409
 @t^5858^7:336
+@t^6125^4:243
+@t^6126^2:151
+@t^6127^2:23
+@t^7035^1:251
+@t^7047^10:648
 @t^8566^1:51
 @t^9318^1:206
+@t^12922^2:61
 @l^0^deDE
