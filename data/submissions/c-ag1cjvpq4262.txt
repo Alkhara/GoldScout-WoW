@@ -1,4 +1,4 @@
-GoldScout-export 9^ag1cjvpq4262^28
+GoldScout-export 9^ag1cjvpq4262^29
 587^1^0^33^34^1434^0.2874^0.2105^1^Bloodscalp Warrior^1520:1:1^
 681^5^0^30^31^1434^0.3377^0.0973^5^Young Stranglethorn Tiger^1686:3:3,12202:2:2^
 682^6^0^32^33^1434^0.4423^0.1553^6^Stranglethorn Tiger^1686:6:6,12202:5:5,213545:1:1^
@@ -68,6 +68,9 @@ GoldScout-export 9^ag1cjvpq4262^28
 11562^1^0^33^34^1443^0.2607^0.8140^1^Drysnap Crawler^^
 11563^3^0^34^35^1443^0.2608^0.8133^3^Drysnap Pincer^^
 12922^1^0^39^39^1443^0.5634^0.7233^1^Imp Minion^^
+254560^6^0^39^40^2548^0.4648^0.4575^6^Twilight Shadowmancer^4306:2:3,213545:1:1,213546:1:1,265745:3:3^
+256798^5^0^37^38^2548^0.5253^0.4438^5^Twilight Neophyte^1529:1:1,4306:1:1^
+256952^6^0^39^40^2548^0.4978^0.4577^6^Twilight Raider^3783:1:1,4306:2:6,5431:1:1^
 270094^1^0^30^30^1441^0.5591^0.5543^1^Stormheart^279186:1:1^
 278383^2^0^38^38^1441^0.3673^0.3972^2^Ravaging Quake Elemental^^
 278384^1^0^38^38^1441^0.3718^0.3722^1^Ravaging Flood Elemental^^
@@ -89,6 +92,7 @@ GoldScout-export 9^ag1cjvpq4262^28
 @i^1499^Calico Pants
 @i^1507^Warped Leather Pants
 @i^1520^Troll Sweat
+@i^1529^Jade
 @i^1686^Bristly Whisker
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
@@ -131,6 +135,7 @@ GoldScout-export 9^ag1cjvpq4262^28
 @i^3730^Big Bear Meat
 @i^3745^Rune of Opening
 @i^3770^Mutton Chop
+@i^3783^Light Scimitar
 @i^3784^Metal Stave
 @i^3811^Double-Stitched Cloak
 @i^3812^Double Mail Gloves
@@ -157,6 +162,7 @@ GoldScout-export 9^ag1cjvpq4262^28
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
 @i^5123^Steel Arrowhead
+@i^5431^Empty Hip Flask
 @i^5469^Strider Meat
 @i^5498^Small Lustrous Pearl
 @i^5795^Hardened Tortoise Shell
@@ -191,9 +197,11 @@ GoldScout-export 9^ag1cjvpq4262^28
 @i^211855^Scroll: STHENIC LUNATE
 @i^213543^Scroll: UPDOG
 @i^213545^Scroll: PEATCHY ATTAX
+@i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248689^Waylaid Crate: Journeyman Curiosities
+@i^265745^Twilight Missive
 @i^279186^Stormheart's Still-beating Heart
 @q^414^1:0:0
 @q^729^1:7:1
@@ -213,6 +221,7 @@ GoldScout-export 9^ag1cjvpq4262^28
 @q^1499^0:4:0
 @q^1507^0:4:0
 @q^1520^0:15:0
+@q^1529^2:7:1
 @q^1686^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
@@ -255,6 +264,7 @@ GoldScout-export 9^ag1cjvpq4262^28
 @q^3730^1:7:1
 @q^3745^1:12:0
 @q^3770^1:0:0
+@q^3783^0:2:0
 @q^3784^0:2:0
 @q^3811^0:4:0
 @q^3812^0:4:0
@@ -281,6 +291,7 @@ GoldScout-export 9^ag1cjvpq4262^28
 @q^5115^0:15:0
 @q^5116^1:7:1
 @q^5123^0:15:0
+@q^5431^0:15:0
 @q^5469^1:7:1
 @q^5498^2:7:1
 @q^5795^1:12:0
@@ -315,9 +326,11 @@ GoldScout-export 9^ag1cjvpq4262^28
 @q^211855^1:0:0
 @q^213543^1:0:0
 @q^213545^1:0:0
+@q^213546^1:0:0
 @q^213547^1:0:0
 @q^248686^1:0:1
 @q^248689^1:0:1
+@q^265745^1:12:0
 @q^279186^1:12:0
 @m^1411^Durotar
 @m^1413^The Barrens
@@ -329,6 +342,7 @@ GoldScout-export 9^ag1cjvpq4262^28
 @m^1441^Thousand Needles
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -1902,6 +1916,9 @@ GoldScout-export 9^ag1cjvpq4262^28
 @a^11562^325:1
 @a^11563^325:3
 @a^12922^291:1
+@a^254560^169:2,189:4
+@a^256798^170:4,190:1
+@a^256952^169:1,170:1,188:1,189:1,190:2
 @a^270094^231:1
 @a^278383^147:2
 @a^278384^147:1
@@ -1930,6 +1947,8 @@ GoldScout-export 9^ag1cjvpq4262^28
 @t^4668^1:16
 @t^6494^1:14
 @t^11563^2:153
+@t^254560^6:441
+@t^256952^2:37
 @f^1413^0^34^150^6303:13:13,6358:5:5,6361:16:16^152:34
 @f^1434^0^3^150^4603:1:1,6358:1:1,6362:1:1^305:3
 @f^1443^0^282^153^1710:1:1,4603:33:33,6308:26:26,6355:1:1,6357:1:1,6358:30:30,6359:26:26,6362:99:99,8365:65:65^88:174,284:92,325:16
