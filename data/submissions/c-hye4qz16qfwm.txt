@@ -1,4 +1,4 @@
-GoldScout-export 9^hye4qz16qfwm^56
+GoldScout-export 9^hye4qz16qfwm^57
 98^1^0^17^18^1436^0.5621^0.6936^1^Riverpaw Taskmaster^^
 124^1^0^15^15^1436^0.5621^0.6935^1^Riverpaw Brute^2970:1:1,248682:1:1^
 452^4^0^16^17^1436^0.5621^0.6934^4^Riverpaw Bandit^2589:1:3,2592:1:2,9788:1:1^
@@ -270,6 +270,11 @@ GoldScout-export 9^hye4qz16qfwm^56
 4830^1^0^0^0^0^0.0000^0.0000^0^^^
 4832^1^0^0^0^0^0.0000^0.0000^0^^^
 4887^1^0^0^0^0^0.0000^0.0000^0^^^
+5249^3^0^40^41^1444^0.7228^0.3981^3^Woodpaw Mongrel^1645:1:1,4306:1:1,9237:1:1^
+5251^5^0^41^42^1444^0.7237^0.3806^5^Woodpaw Trapper^4338:1:1,9237:2:2,15363:1:1^
+5253^3^0^41^42^1444^0.7260^0.3895^3^Woodpaw Brute^4306:1:1^
+5268^1^0^41^41^1444^0.7108^0.4079^1^Ironfur Bear^11409:1:1,11411:1:1^
+5286^5^0^40^41^1444^0.7129^0.4152^5^Longtooth Runner^4583:3:3,12208:3:3^
 5477^1^0^39^39^1435^0.4460^0.3486^1^Noboru the Cudgel^2289:1:1,4306:1:1,6196:1:1^
 5600^1^0^35^35^1443^0.7323^0.4283^1^Khan Dez'hepah^6066:1:1^
 6035^4^0^0^0^0^0.0000^0.0000^0^^4306:1:3^
@@ -755,6 +760,7 @@ GoldScout-export 9^hye4qz16qfwm^56
 @i^8188^Explosive Shotgun
 @i^8365^Raw Mithril Head Trout
 @i^8746^Interlaced Cowl
+@i^9237^Woodpaw Gnoll Mane
 @i^9260^Volatile Rum
 @i^9289^Field Plate Boots of the Tiger
 @i^9290^Field Plate Helmet of the Champion
@@ -803,6 +809,8 @@ GoldScout-export 9^hye4qz16qfwm^56
 @i^11392^Severed Bat Claw
 @i^11394^Bat Heart
 @i^11406^Rotting Bear Carcass
+@i^11409^Bear Flank
+@i^11411^Large Bear Bone
 @i^12007^Prairie Ring of Power
 @i^12009^Tundra Ring of the Boar
 @i^12011^Forest Hoop of the Bandit
@@ -813,6 +821,7 @@ GoldScout-export 9^hye4qz16qfwm^56
 @i^12202^Tiger Meat
 @i^12203^Red Wolf Meat
 @i^12206^Tender Crab Meat
+@i^12208^Tender Wolf Meat
 @i^12884^Arnak's Hoof
 @i^13017^Hellslayer Battle Axe
 @i^13088^Gazlowe's Charm
@@ -840,6 +849,7 @@ GoldScout-export 9^hye4qz16qfwm^56
 @i^15339^Pathfinder Hat of the Elder
 @i^15342^Pathfinder Guard of the Gorilla
 @i^15354^Headhunter's Cloak of the Hierophant
+@i^15363^Trickster's Headdress of the Tiger
 @i^15558^Pillager's Crown of Strength
 @i^15590^Steadfast Bracelets of Spirit
 @i^15597^Steadfast Shoulders of the Bandit
@@ -1290,6 +1300,7 @@ GoldScout-export 9^hye4qz16qfwm^56
 @q^8188^2:2:0
 @q^8365^1:7:1
 @q^8746^0:4:0
+@q^9237^1:12:0
 @q^9260^1:0:0
 @q^9289^2:4:0
 @q^9290^2:4:0
@@ -1338,6 +1349,8 @@ GoldScout-export 9^hye4qz16qfwm^56
 @q^11392^0:15:0
 @q^11394^0:15:0
 @q^11406^0:15:0
+@q^11409^0:15:0
+@q^11411^0:2:0
 @q^12007^2:4:0
 @q^12009^2:4:0
 @q^12011^2:4:0
@@ -1348,6 +1361,7 @@ GoldScout-export 9^hye4qz16qfwm^56
 @q^12202^1:7:1
 @q^12203^1:7:1
 @q^12206^1:7:1
+@q^12208^1:7:1
 @q^12884^1:0:0
 @q^13017^3:2:0
 @q^13088^3:4:0
@@ -1375,6 +1389,7 @@ GoldScout-export 9^hye4qz16qfwm^56
 @q^15339^2:4:0
 @q^15342^2:4:0
 @q^15354^2:4:0
+@q^15363^2:4:0
 @q^15558^2:4:0
 @q^15590^2:4:0
 @q^15597^2:4:0
@@ -1516,6 +1531,7 @@ GoldScout-export 9^hye4qz16qfwm^56
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1443^Desolace
+@m^1444^Feralas
 @m^2548^Riverglades
 @c^118^
 @c^724^
@@ -2491,6 +2507,11 @@ GoldScout-export 9^hye4qz16qfwm^56
 @a^4725^326:1
 @a^4727^331:1
 @a^4789^128:1
+@a^5249^154:3
+@a^5251^154:5
+@a^5253^154:3
+@a^5268^174:1
+@a^5286^174:5
 @a^5477^128:1
 @a^5600^174:1
 @a^7327^290:1
@@ -2676,6 +2697,11 @@ GoldScout-export 9^hye4qz16qfwm^56
 @t^4679^1:53
 @t^4725^1:33
 @t^4727^1:60
+@t^5249^2:27
+@t^5251^5:68
+@t^5253^3:313
+@t^5268^1:100
+@t^5286^5:112
 @t^5477^1:201
 @t^11937^6:366
 @t^12922^1:46
