@@ -1,4 +1,4 @@
-GoldScout-export 9^0wxpxbk6i11f^22
+GoldScout-export 9^0wxpxbk6i11f^24
 742^2^0^41^42^1435^0.6212^0.5998^2^Green Wyrmkin^^
 743^1^0^42^42^1435^0.6264^0.6026^1^Wyrmkin Dreamwalker^^
 745^1^0^44^44^1435^0.7789^0.4886^1^Scalebane Captain^^
@@ -231,7 +231,7 @@ GoldScout-export 9^0wxpxbk6i11f^22
 236028^6^0^47^49^1447^0.2184^0.5555^6^Honey Wasp^6300:1:1,6302:2:2,238503:4:5^
 237732^5^0^47^48^1447^0.3324^0.4373^5^Blackmaw Warrior^1645:1:1,4338:2:4^
 237735^3^0^46^47^1447^0.3381^0.4245^3^Blackmaw Pathfinder^4338:2:2^
-237738^1^0^51^51^1447^0.4497^0.2164^1^Blackmaw Ursa^14047:1:1^
+237738^1^0^51^52^1447^0.4497^0.2164^1^Blackmaw Ursa^14047:1:1^
 246920^3^0^52^53^1447^0.6737^0.2858^3^Blood Elf Arcanist^246680:1:1^
 246991^1^0^53^53^1447^0.5686^0.2752^1^Magister Hawkhelm^14047:1:1,246721:1:1,281017:1:1^
 247006^1^0^53^53^1447^0.6703^0.2902^1^Lieutenant Suncrest^3975:1:1,7910:1:1,246725:1:1^
@@ -241,7 +241,11 @@ GoldScout-export 9^0wxpxbk6i11f^22
 247470^3^0^50^51^1447^0.4747^0.5953^3^Makrinni Burrower^7973:2:2,246684:2:2^
 250023^2^0^0^0^0^0.0000^0.0000^0^^3976:1:1,249695:1:1^
 255247^7^0^55^56^1447^0.3595^0.2693^7^Swarming Imp^^
-280423^2^0^55^57^1447^0.3949^0.3343^2^Blackmaw Thrall^^
+280422^2^0^57^57^1447^0.3686^0.2932^2^Blackmaw Champion^274964:1:1^
+280423^4^0^55^57^1447^0.3917^0.3354^4^Blackmaw Thrall^274964:2:2^
+280424^1^0^55^55^1447^0.3643^0.2809^1^Blackmaw Headhunter^274964:1:1^
+280426^1^0^57^57^1447^0.3606^0.2577^1^Legashi Slayer^287036:1:1^
+280427^1^0^55^55^1447^0.3606^0.2573^1^Legashi Satyr^274964:1:1^
 @i^785^Mageroyal
 @i^1074^Hard Spider Leg Tip
 @i^1179^Ice Cold Milk
@@ -507,6 +511,7 @@ GoldScout-export 9^0wxpxbk6i11f^22
 @i^252931^Pattern: Supple Scorpid Helm
 @i^254100^Pattern: Fiery Gloves
 @i^262890^Sealed Artisan's Writ
+@i^274964^Mote of Unstable Magic
 @i^277958^Putrescent Bear Organs
 @i^277959^Putrescent Wolf Organs
 @i^280459^Crystal Infused Scale
@@ -514,6 +519,7 @@ GoldScout-export 9^0wxpxbk6i11f^22
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
 @i^284079^High Clerist's Seal
+@i^287036^Satyr's Touch
 @q^785^1:7:1
 @q^1074^0:15:0
 @q^1179^1:0:0
@@ -779,6 +785,7 @@ GoldScout-export 9^0wxpxbk6i11f^22
 @q^252931^2:9:0
 @q^254100^3:9:0
 @q^262890^3:0:0
+@q^274964^1:15:0
 @q^277958^1:12:0
 @q^277959^1:12:0
 @q^280459^1:12:0
@@ -786,6 +793,7 @@ GoldScout-export 9^0wxpxbk6i11f^22
 @q^281017^1:0:0
 @q^281018^1:0:0
 @q^284079^3:4:0
+@q^287036^3:2:0
 @m^1413^The Barrens
 @m^1419^Blasted Lands
 @m^1422^Western Plaguelands
@@ -1696,7 +1704,11 @@ GoldScout-export 9^0wxpxbk6i11f^22
 @a^247033^133:1
 @a^247470^229:3
 @a^255247^107:7
-@a^280423^127:2
+@a^280422^107:1,127:1
+@a^280423^127:4
+@a^280424^107:1
+@a^280426^107:1
+@a^280427^107:1
 @t^742^1:48
 @t^743^1:22
 @t^745^1:388

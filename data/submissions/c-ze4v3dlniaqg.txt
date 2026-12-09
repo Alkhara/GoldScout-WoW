@@ -1,4 +1,4 @@
-GoldScout-export 9^ze4v3dlniaqg^18
+GoldScout-export 9^ze4v3dlniaqg^19
 678^3^0^43^44^1434^0.5101^0.2870^3^Raufer der Mosh'Ogg^4338:1:2,4599:1:1^
 679^5^0^43^44^1434^0.5048^0.2941^5^Schamane der Mosh'Ogg^2740:1:1,4001:1:1,4002:1:1,4025:1:1,4026:1:1,4599:1:1^
 680^2^0^45^45^1434^0.5151^0.2959^2^Lord der Mosh'Ogg^2740:1:1,4306:1:3,4338:1:1^
@@ -23,6 +23,11 @@ GoldScout-export 9^ze4v3dlniaqg^18
 6500^1^0^54^55^1449^0.5798^0.2683^1^Tyrannoteufelssaurier^8146:1:1,15187:1:1^
 6508^1^0^50^50^1449^0.6989^0.5702^1^Gifthautravasaurus^4587:1:1^
 6559^1^0^54^54^1449^0.3039^0.7056^1^Klebriger Brühschlammer^^
+7430^1^0^55^56^1452^0.5185^0.0939^1^Frostsäblerjunges^1688:1:1^
+7431^5^0^56^57^1452^0.5050^0.1939^5^Frostsäbler^1688:3:3,4580:3:3,4581:1:1,12202:1:1^
+7432^2^0^59^60^1452^0.5057^0.1650^2^Frostsäblerpirscherin^1688:1:1,4581:1:1,12202:1:1^
+7433^7^0^58^59^1452^0.5028^0.1281^7^Frostsäblerjägerin^1688:1:1,4580:2:2,4581:3:3,12202:4:4,281017:1:1^
+7434^4^0^59^60^1452^0.5059^0.1008^4^Rudelbehüterin der Frostsäbler^1688:2:2,4580:1:1,4581:1:1,12202:3:3^
 8520^1^0^56^56^1423^0.5115^0.6769^1^Seuchenverheerer^4791:1:4^
 8675^1^0^50^51^1419^0.4439^0.3702^1^Teufelsbestie^8146:1:1^
 9097^1^0^0^0^0^0.0000^0.0000^0^^14047:1:1^
@@ -176,6 +181,7 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @i^805^Kleiner roter Beutel
 @i^1074^Harte Spinnenbeinspitze
 @i^1464^Bussardkralle
+@i^1688^Langer weicher Schwanz
 @i^2589^Leinenstoff
 @i^2672^Sehniges Wolfsfleisch
 @i^2734^Die Grünen Hügel des Schlingendorntals - Seite 10
@@ -202,6 +208,8 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @i^4338^Magiestoff
 @i^4460^Zerfetztes Flügelnetz
 @i^4496^Kleiner brauner Beutel
+@i^4580^Säblerfangzahn
+@i^4581^Feiner Fellflicken
 @i^4583^Dicke fellige Mähne
 @i^4584^Große Trophäentatze
 @i^4587^Stammesraptorfedern
@@ -251,6 +259,7 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @i^10370^Magieerfüllter Plattengurt
 @i^11018^Un'Goro-Erde
 @i^12037^Eigenartiges Fleisch
+@i^12202^Tigerfleisch
 @i^12203^Rotes Wolfsfleisch
 @i^12207^Riesenei
 @i^12589^Staubfederschärpe
@@ -359,10 +368,12 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @i^280076^Hörner von Varrox
 @i^281015^Schriftrolle: DOST OREM
 @i^281016^Schriftrolle: DU GANG RENKEN
+@i^281017^Schriftrolle: KEF RANKE FUGE
 @i^287505^Zartes Schreiterfleisch
 @q^805^1:1:0
 @q^1074^0:15:0
 @q^1464^0:15:0
+@q^1688^0:15:0
 @q^2589^1:7:1
 @q^2672^1:7:1
 @q^2734^1:12:0
@@ -389,6 +400,8 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @q^4338^1:7:1
 @q^4460^0:15:0
 @q^4496^1:1:0
+@q^4580^0:15:0
+@q^4581^0:15:0
 @q^4583^0:15:0
 @q^4584^0:15:0
 @q^4587^0:15:0
@@ -438,6 +451,7 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @q^10370^2:4:0
 @q^11018^1:12:0
 @q^12037^1:7:1
+@q^12202^1:7:1
 @q^12203^1:7:1
 @q^12207^1:7:1
 @q^12589^3:4:0
@@ -546,6 +560,7 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @q^280076^3:4:0
 @q^281015^1:0:0
 @q^281016^1:0:0
+@q^281017^1:0:0
 @q^287505^1:12:0
 @m^1412^Mulgore
 @m^1419^Verwüstete Lande
@@ -556,6 +571,7 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @m^1447^Azshara
 @m^1449^Un'Goro-Krater
 @m^1451^Silithus
+@m^1452^Winterspring
 @m^2482^Hyjal
 @c^118^
 @c^724^
@@ -1340,6 +1356,11 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @a^6500^111:1
 @a^6508^233:1
 @a^6559^286:1
+@a^7430^30:1
+@a^7431^69:1,70:3,89:1
+@a^7432^50:1,70:1
+@a^7433^30:1,49:2,50:2,69:2
+@a^7434^30:2,49:1,50:1
 @a^8520^270:1
 @a^8675^148:1
 @a^9163^68:1
@@ -1376,6 +1397,11 @@ GoldScout-export 9^ze4v3dlniaqg^18
 @t^6500^1:234
 @t^6508^1:417
 @t^6559^1:270
+@t^7430^1:50
+@t^7431^4:110
+@t^7432^2:112
+@t^7433^7:253
+@t^7434^4:191
 @t^8675^1:109
 @t^9164^1:83
 @t^9166^1:134

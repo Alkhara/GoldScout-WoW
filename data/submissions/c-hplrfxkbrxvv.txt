@@ -1,4 +1,4 @@
-GoldScout-export 9^hplrfxkbrxvv^38
+GoldScout-export 9^hplrfxkbrxvv^39
 588^3^0^34^35^1434^0.2655^0.1153^3^Eclaireur Bloodscalp^1708:1:1,2592:1:2,4338:1:1^
 595^2^0^34^35^1434^0.2338^0.1240^2^Chasseur Bloodscalp^^
 660^2^0^37^37^1434^0.2468^0.0945^2^Sorcier-docteur Bloodscalp^2730:1:1,4306:1:2^
@@ -98,6 +98,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 5617^0^1^42^43^0^0.0000^0.0000^0^Mage de l'ombre Bat-le-désert^^3928:1:1
 5618^3^0^41^42^1446^0.6342^0.3128^3^Bandit Bat-le-désert^4306:1:1,8483:1:1^
 5623^2^0^44^45^1446^0.5998^0.3958^2^Assassin Bat-le-désert^4338:1:1,8483:1:1^
+6510^3^0^51^52^1449^0.5436^0.1710^3^Ecorcheur Pétale-de-sang^4606:1:1,4607:1:1,11316:1:1,262890:1:1^
 7726^1^0^41^42^1444^0.6998^0.3763^1^Naturaliste du Totem-sinistre^4338:1:2^
 7847^1^0^46^46^1446^0.5884^0.3929^1^Caliph Dard-de-scorpide^8723:1:1^
 7855^1^0^45^45^1446^0.7346^0.4646^1^Pirate des Mers du sud^4338:1:1^
@@ -108,6 +109,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 7873^3^0^33^34^1413^0.4804^0.9098^3^Garde de guerre de Tranchebauge^3785:1:1,4539:1:1,248693:1:1^
 7874^2^0^33^34^1413^0.4727^0.8818^2^Tisseur d'épines de Tranchebauge^3780:1:1,11204:1:1^
 7883^1^0^45^45^1446^0.7380^0.4624^1^Andre Barbe-en-feu^9246:1:1^
+9163^1^0^52^52^1449^0.5557^0.1869^1^Dimeurtrodon^5128:1:1,11116:1:1,11830:1:1^
 9318^11^0^47^49^1427^0.4761^0.2416^11^Incendosaure^5128:5:5,5133:6:6^
 11559^3^0^39^40^2652^0.3147^0.2886^3^Nécromancien renégat^4338:1:1,260347:1:1^
 11561^8^0^37^43^2652^0.3290^0.2680^8^Ravageur mort-vivant^3827:1:1,4306:3:6^
@@ -235,6 +237,8 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @i^4599^Jambonneau traité
 @i^4602^Citrouille lunaire
 @i^4603^Jaune-queue tacheté cru
+@i^4606^Morilles spongieuses
+@i^4607^Délicieux humus des grottes
 @i^4814^Croc décoloré
 @i^5128^Peau de lézard dépouillée
 @i^5133^Gésier suintant
@@ -271,7 +275,9 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @i^9246^Tête de Barbe-en-feu
 @i^9259^Collier tribal troll
 @i^9827^Ceinture en cuir écaillé d'agilité
+@i^11116^Un journal abîmé
 @i^11204^Formule : Enchantement de bracelets (Esprit supérieur)
+@i^11316^Pétale-de-sang
 @i^11386^Oeil spongieux de basilic
 @i^11393^Petit crâne de chauve-souris
 @i^11394^Coeur de chauve-souris
@@ -280,6 +286,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @i^11410^Griffe d'ours sauvage
 @i^11411^Grand os d'ours
 @i^11416^Cage thoracique délicate
+@i^11830^Ecaille étoilée de dimeurtrodon
 @i^11972^Anneau de carnélian d'esquive
 @i^11989^Anneau de vanadium de régénération
 @i^12037^Viande mystère
@@ -340,6 +347,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @i^254432^Totem centaure sculpté
 @i^260347^Journal en lambeaux
 @i^262888^Commission de compagnon scellée
+@i^262890^Commission d'artisan scellée
 @i^265821^Clé du Crépuscule
 @i^265837^Tête de Kilgar
 @i^266148^Souvenirs des fermiers
@@ -445,6 +453,8 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @q^4599^1:0:0
 @q^4602^1:0:0
 @q^4603^1:7:1
+@q^4606^1:0:0
+@q^4607^1:0:0
 @q^4814^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
@@ -481,7 +491,9 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @q^9246^1:12:0
 @q^9259^1:15:0
 @q^9827^2:4:0
+@q^11116^2:15:0
 @q^11204^2:9:0
+@q^11316^1:12:0
 @q^11386^0:15:0
 @q^11393^0:15:0
 @q^11394^0:15:0
@@ -490,6 +502,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @q^11410^0:15:0
 @q^11411^0:2:0
 @q^11416^0:15:0
+@q^11830^1:12:0
 @q^11972^2:4:0
 @q^11989^2:4:0
 @q^12037^1:7:1
@@ -550,6 +563,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @q^254432^2:15:0
 @q^260347^1:15:0
 @q^262888^3:0:0
+@q^262890^3:0:0
 @q^265821^1:12:0
 @q^265837^1:12:0
 @q^266148^1:12:0
@@ -584,6 +598,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @m^1444^Féralas
 @m^1445^Marécage d'Âprefange
 @m^1446^Tanaris
+@m^1449^Cratère d'Un'Goro
 @m^1453^Hurlevent
 @m^2548^Rives Claires
 @m^2652^Shen'dralas
@@ -1474,6 +1489,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @a^5616^132:3,133:2
 @a^5618^112:1,132:2
 @a^5623^151:1,152:1
+@a^6510^50:2,91:1
 @a^7726^153:1
 @a^7847^151:1
 @a^7855^194:1
@@ -1484,6 +1500,7 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @a^7873^349:1,369:2
 @a^7874^349:2
 @a^7883^194:1
+@a^9163^71:1
 @a^9318^88:1,89:5,108:1,109:2,110:2
 @a^11559^106:3
 @a^11561^86:1,105:2,106:3,108:1,126:1
@@ -1514,6 +1531,8 @@ GoldScout-export 9^hplrfxkbrxvv^38
 @a^269075^245:1
 @a^272228^290:3,310:1,311:1
 @t^5422^1:1
+@t^6510^2:103
+@t^9163^1:103
 @t^9318^6:417
 @f^1413^0^2^165^6358:2:2^152:2
 @f^1424^0^65^170^3820:3:8,6289:11:11,6308:38:38,6359:3:3,21071:8:8,21113:2:2^191:6,211:47,231:8,269:4
