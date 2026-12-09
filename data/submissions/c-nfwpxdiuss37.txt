@@ -1,4 +1,4 @@
-GoldScout-export 9^nfwpxdiuss37^67
+GoldScout-export 9^nfwpxdiuss37^68
 3^9^0^24^25^1431^0.2485^0.3604^9^Flesh Eater^884:1:1,887:1:1,1129:2:2,2592:5:6^
 38^3^0^3^4^1429^0.5467^0.4660^3^Defias Thug^159:1:1,1367:1:1,2070:1:1^
 40^17^0^6^7^1429^0.4061^0.8010^17^Kobold Miner^118:1:1,772:3:3,773:2:2,1389:1:1,1411:1:1,1420:1:1,2589:2:4,2648:1:1,4536:1:1^
@@ -185,6 +185,9 @@ GoldScout-export 9^nfwpxdiuss37^67
 2407^7^0^33^34^1416^0.3553^0.8585^7^Hulking Mountain Lion^1686:3:3,1687:1:1,3731:5:5^
 2408^2^0^30^31^1424^0.6703^0.3482^2^Snapjaw^4555:1:1,4556:1:1,5524:1:1^
 2440^1^0^32^32^1416^0.5802^0.6888^1^Drunken Footpad^3703:1:1^
+2560^3^0^33^34^1417^0.4188^0.3560^3^Highland Thrasher^3685:2:2,4461:1:1,12184:1:1^
+2565^1^0^35^36^1417^0.4576^0.3640^1^Giant Plains Creeper^878:1:1,1074:1:1,1081:1:1,2251:1:1^
+2579^1^0^34^35^1417^0.4594^0.3649^1^Mesa Buzzard^11416:1:1,12037:1:1^
 3560^5^0^17^18^1439^0.5263^0.3322^5^Healing Ward^^
 3664^1^0^24^24^1440^0.2530^0.6071^1^Ilkrud Magthrull^5533:1:1^
 3711^1^0^21^21^1440^0.1131^0.3111^1^Wrathtail Myrmidon^5490:1:1,5523:1:1,17057:1:1^
@@ -620,6 +623,7 @@ GoldScout-export 9^nfwpxdiuss37^67
 @i^4352^Pattern: Boots of the Enchanter
 @i^4363^Copper Modulator
 @i^4428^Spider Palp
+@i^4461^Raptor Hide
 @i^4536^Shiny Red Apple
 @i^4538^Snapvine Watermelon
 @i^4542^Moist Cornbread
@@ -753,6 +757,7 @@ GoldScout-export 9^nfwpxdiuss37^67
 @i^11994^Coral Band of Power
 @i^12006^Meadow Ring of Nature Protection
 @i^12037^Mystery Meat
+@i^12184^Raptor Flesh
 @i^12202^Tiger Meat
 @i^12237^Fine Crab Chunks
 @i^12238^Darkshore Grouper
@@ -1124,6 +1129,7 @@ GoldScout-export 9^nfwpxdiuss37^67
 @q^4352^2:9:0
 @q^4363^1:7:1
 @q^4428^0:15:0
+@q^4461^1:7:1
 @q^4536^1:0:0
 @q^4538^1:0:0
 @q^4542^1:0:0
@@ -1257,6 +1263,7 @@ GoldScout-export 9^nfwpxdiuss37^67
 @q^11994^2:4:0
 @q^12006^2:4:0
 @q^12037^1:7:1
+@q^12184^1:7:1
 @q^12202^1:7:1
 @q^12237^1:12:0
 @q^12238^1:0:0
@@ -1363,6 +1370,7 @@ GoldScout-export 9^nfwpxdiuss37^67
 @q^286215^1:12:0
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1424^Hillsbrad Foothills
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
@@ -2863,6 +2871,9 @@ GoldScout-export 9^nfwpxdiuss37^67
 @a^2407^326:3,347:4
 @a^2408^133:1,153:1
 @a^2440^271:1
+@a^2560^127:1,148:2
+@a^2565^149:1
+@a^2579^149:1
 @a^3560^130:5
 @a^3664^245:1
 @a^3711^122:1
@@ -3009,6 +3020,8 @@ GoldScout-export 9^nfwpxdiuss37^67
 @t^2406^10:656
 @t^2407^7:747
 @t^2408^2:248
+@t^2560^3:130
+@t^2565^1:38
 @t^3560^5:154
 @t^3664^1:39
 @t^3711^1:44
