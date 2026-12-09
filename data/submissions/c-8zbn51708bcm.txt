@@ -1,7 +1,9 @@
-GoldScout-export 9^8zbn51708bcm^80
+GoldScout-export 9^8zbn51708bcm^81
 40^4^0^6^7^1429^0.3988^0.7999^4^Kobold Miner^^
+46^1^0^9^9^1429^0.8025^0.5597^1^Murloc Forager^2138:1:1,8181:1:1^
 94^1^0^6^6^1429^0.4289^0.5569^1^Defias Cutpurse^^
 116^6^0^8^9^1429^0.5748^0.6557^6^Defias Bandit^767:1:1,1418:1:1,2589:3:6,4563:1:1^
+118^7^0^9^10^1429^0.8225^0.6501^7^Prowler^777:1:1,2672:5:5,3299:1:1,3300:3:3^
 330^1^0^9^9^1429^0.6944^0.7898^1^Princess^769:1:1,1006:1:1,3171:1:1^
 345^1^0^24^24^1433^0.1011^0.5081^1^Bellygrub^^
 390^1^0^7^7^1429^0.6944^0.7898^1^Porcine Entourage^769:1:1^
@@ -52,6 +54,7 @@ GoldScout-export 9^8zbn51708bcm^80
 783^3^0^43^44^1434^0.4648^0.4189^3^Skullsplitter Berserker^1520:1:1,2751:1:1,4599:1:1^
 784^2^0^41^42^1434^0.4484^0.4165^2^Skullsplitter Beastmaster^1520:1:1,1524:1:1,4338:1:2,4599:1:1,8151:1:1^
 813^1^0^40^40^1434^0.4963^0.0404^1^Colonel Kurzen^3615:1:1^
+822^5^0^8^9^1429^0.8316^0.6344^5^Young Forest Bear^3169:1:1,4865:2:2,7073:1:1,7074:2:2^
 846^2^0^14^15^1436^0.4166^0.3009^2^Ghoul^4605:1:1^
 905^1^0^31^32^1434^0.3356^0.0902^1^Sharptooth Frenzy^17057:1:1^
 921^2^0^34^35^1434^0.4280^0.1900^2^Venture Co. Lumberjack^4306:1:1^
@@ -483,6 +486,7 @@ GoldScout-export 9^8zbn51708bcm^80
 @i^771^Chipped Boar Tusk
 @i^773^Gold Dust
 @i^774^Malachite
+@i^777^Prowler Teeth
 @i^785^Mageroyal
 @i^818^Tigerseye
 @i^828^Small Blue Pouch
@@ -584,6 +588,7 @@ GoldScout-export 9^8zbn51708bcm^80
 @i^1830^Long Bastard Sword
 @i^1972^Westfall Deed
 @i^2078^Northern Shortsword of the Falcon
+@i^2138^Sharpened Letter Opener
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
 @i^2221^Targe Shield
@@ -907,6 +912,7 @@ GoldScout-export 9^8zbn51708bcm^80
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
 @i^8161^Jouster's Visor
+@i^8181^Hunting Rifle
 @i^8186^Dire Wand
 @i^8194^Goblin Nutcracker of Fire Protection
 @i^8196^Ebon Scimitar of the Monkey
@@ -1120,6 +1126,7 @@ GoldScout-export 9^8zbn51708bcm^80
 @q^771^0:15:0
 @q^773^1:12:0
 @q^774^2:7:1
+@q^777^0:15:0
 @q^785^1:7:1
 @q^818^2:7:1
 @q^828^1:1:0
@@ -1221,6 +1228,7 @@ GoldScout-export 9^8zbn51708bcm^80
 @q^1830^0:2:0
 @q^1972^1:12:0
 @q^2078^2:2:0
+@q^2138^0:2:0
 @q^2210^0:4:0
 @q^2211^0:4:0
 @q^2221^0:4:0
@@ -1544,6 +1552,7 @@ GoldScout-export 9^8zbn51708bcm^80
 @q^8152^1:7:1
 @q^8153^1:7:1
 @q^8161^2:4:0
+@q^8181^1:2:0
 @q^8186^2:2:0
 @q^8194^2:2:0
 @q^8196^2:2:0
@@ -2628,8 +2637,10 @@ GoldScout-export 9^8zbn51708bcm^80
 @c^279987^
 @c^286152^
 @a^40^307:3,327:1
+@a^46^236:1
 @a^94^228:1
 @a^116^230:2,250:2,313:2
+@a^118^256:2,257:1,274:2,277:2
 @a^330^313:1
 @a^345^202:1
 @a^390^313:1
@@ -2680,6 +2691,7 @@ GoldScout-export 9^8zbn51708bcm^80
 @a^783^169:3
 @a^784^168:2
 @a^813^9:1
+@a^822^236:1,254:1,257:2,277:1
 @a^846^128:2
 @a^905^26:1
 @a^921^68:2
@@ -2985,13 +2997,16 @@ GoldScout-export 9^8zbn51708bcm^80
 @a^272228^290:1
 @a^275703^270:5,271:1,290:4
 @t^40^3:206
+@t^46^1:123
 @t^116^6:839
+@t^118^6:319
 @t^330^1:2
 @t^390^1:80
 @t^454^1:4
 @t^474^1:64
 @t^475^28:2633
 @t^572^1:3
+@t^822^5:293
 @t^846^1:13
 @t^921^1:3
 @t^940^2:573
