@@ -1,4 +1,4 @@
-GoldScout-export 9^s9r7ooqna9x5^63
+GoldScout-export 9^s9r7ooqna9x5^64
 92^5^0^39^40^1418^0.4163^0.7987^5^Felselementar^3864:1:1,4552:1:1,4553:2:2,4627:4:4,4784:2:2,7912:1:2^
 587^4^0^33^34^1434^0.3047^0.1952^4^Krieger der Bloodscalp^1520:1:1,2730:1:1,3779:1:1,3915:1:1,4306:2:3^
 588^8^0^34^35^1434^0.2494^0.1301^8^Späher der Bloodscalp^1519:2:2,1710:1:1,2725:1:1,3771:1:1,3901:2:2,3915:5:5,4306:6:9^
@@ -72,7 +72,8 @@ GoldScout-export 9^s9r7ooqna9x5^63
 2250^2^0^32^33^1416^0.3876^0.7020^2^Bergyeti^^
 2251^4^0^33^34^1416^0.4023^0.6460^4^Riesenyeti^5637:1:1^
 2252^1^0^34^35^1416^0.4589^0.6259^1^Crushridge-Oger^^
-2261^2^0^20^21^1424^0.8016^0.4407^2^Wachmann des Syndikats^2592:1:2^
+2260^1^0^21^22^1424^0.8035^0.4684^1^Schurke des Syndikats^422:1:1^
+2261^3^0^20^21^1424^0.8010^0.4418^3^Wachmann des Syndikats^1822:1:1,2589:1:2,2592:1:2^
 2306^1^0^40^40^1416^0.5348^0.2036^1^Baron Vardus^3626:1:1^
 2318^1^0^35^35^1416^0.5322^0.2090^1^Schattenmagier der Arguswacht^^
 2319^3^0^34^35^1416^0.6102^0.4356^3^Hexerin des Syndikats^4306:1:2^
@@ -299,6 +300,7 @@ GoldScout-export 9^s9r7ooqna9x5^63
 264096^3^0^28^29^1412^0.3339^0.0910^3^Angenagter Leichnam^6530:1:1,273001:2:2^
 270094^1^0^30^30^1441^0.5553^0.5513^1^Sturmherz^279186:1:1^
 @i^117^Zähes Stockfleisch
+@i^422^Zwergenmild
 @i^729^Sehniges Geierfleisch
 @i^770^Spitzer Krokiliskenzahn
 @i^878^Faustgroße Spinndrüse
@@ -329,10 +331,12 @@ GoldScout-export 9^s9r7ooqna9x5^63
 @i^1708^Süßer Nektar
 @i^1710^Großer Heiltrank
 @i^1725^Große Reisetasche
+@i^1822^Zedernholz-Wanderstecken
 @i^2211^Gebogener großer Schild
 @i^2251^Klebriges Spinnenbein
 @i^2289^Rolle der Stärke II
 @i^2290^Rolle der Intelligenz II
+@i^2589^Leinenstoff
 @i^2592^Wollstoff
 @i^2672^Sehniges Wolfsfleisch
 @i^2674^Kriecherfleisch
@@ -665,6 +669,7 @@ GoldScout-export 9^s9r7ooqna9x5^63
 @i^279601^Intakter Raptorbalg
 @i^285094^Verheerte Angelrute
 @q^117^1:0:0
+@q^422^1:0:0
 @q^729^1:7:1
 @q^770^0:15:0
 @q^878^0:7:0
@@ -695,10 +700,12 @@ GoldScout-export 9^s9r7ooqna9x5^63
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^1725^1:1:0
+@q^1822^0:2:0
 @q^2211^0:4:0
 @q^2251^1:7:1
 @q^2289^1:0:0
 @q^2290^1:0:0
+@q^2589^1:7:1
 @q^2592^1:7:1
 @q^2672^1:7:1
 @q^2674^1:7:1
@@ -1921,7 +1928,8 @@ GoldScout-export 9^s9r7ooqna9x5^63
 @a^2250^267:1,287:1
 @a^2251^248:2,267:2
 @a^2252^249:1
-@a^2261^175:1,176:1
+@a^2260^196:1
+@a^2261^175:2,176:1
 @a^2306^90:1
 @a^2318^90:1
 @a^2319^172:3
@@ -2174,7 +2182,7 @@ GoldScout-export 9^s9r7ooqna9x5^63
 @t^1084^1:46
 @t^1111^1:59
 @t^1512^2:59
-@t^2261^1:151
+@t^2261^2:1060
 @t^2561^33:3940
 @t^2565^3:613
 @t^2566^5:309
