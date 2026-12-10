@@ -1,4 +1,4 @@
-GoldScout-export 9^0yuf1xfqpjvr^61
+GoldScout-export 9^0yuf1xfqpjvr^62
 3^2^0^24^25^1431^0.2353^0.3438^2^Flesh Eater^887:1:1,2592:1:2,4306:1:1,6530:1:1^
 6^22^0^1^2^1429^0.4767^0.3594^22^Kobold Vermin^755:7:7,1367:1:1,1376:1:1,2589:11:11,2649:2:2,2653:1:1,4536:5:5,247834:2:2,247839:2:2^
 30^2^0^5^6^1429^0.3977^0.6635^2^Forest Spider^2590:1:1,5465:1:2^
@@ -183,7 +183,10 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 1922^42^0^7^8^1429^0.6801^0.6436^42^Gray Forest Wolf^774:1:1,2672:34:34,3190:1:1,3299:5:5,3300:11:11,4563:1:1,5572:1:1^
 1961^3^0^11^11^1426^0.7875^0.3712^3^Mangeclaw^3169:1:1,3183:3:3^
 1984^3^0^1^2^1438^0.6209^0.4162^3^Young Thistle Boar^1367:1:1,4865:2:2,7098:2:2^
-1985^2^0^2^2^1438^0.6256^0.3726^2^Thistle Boar^3365:1:1,4865:2:2^
+1985^8^0^2^3^1438^0.5793^0.3729^8^Thistle Boar^117:1:1,3365:1:1,4865:4:4,7098:4:4^
+1986^1^0^3^4^1438^0.5632^0.3487^1^Webwood Spider^7100:1:1,10640:1:1^
+1988^2^0^3^3^1438^0.5609^0.4199^2^Grell^2654:1:1,3297:1:1,3365:1:1^
+1989^5^0^3^4^1438^0.5574^0.3798^5^Grellkin^117:1:1,1370:1:1,2210:1:1,3297:3:3^
 2031^7^0^1^1^1438^0.6155^0.4311^7^Young Nightsaber^4865:1:1,7073:3:3,7074:3:3^
 2032^2^0^2^2^1438^0.6310^0.3768^2^Mangy Nightsaber^4865:1:1,7073:1:1,7074:1:1^
 2044^3^0^25^26^1429^0.8559^0.6979^1^Forlorn Spirit^2592:1:2^
@@ -428,6 +431,7 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @i^1367^Ragged Leather Boots
 @i^1368^Ragged Leather Gloves
 @i^1369^Ragged Leather Belt
+@i^1370^Ragged Leather Bracers
 @i^1372^Ragged Cloak
 @i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
@@ -641,6 +645,7 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @i^3205^Inscribed Leather Bracers
 @i^3214^Warrior's Bracers
 @i^3288^Tribal Vest
+@i^3297^Fel Moss
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3301^Sharp Canine
@@ -845,6 +850,7 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @i^7074^Chipped Claw
 @i^7096^Plucked Feather
 @i^7098^Splintered Tusk
+@i^7100^Sticky Ichor
 @i^7108^Infantry Shield of the Defender
 @i^7288^Pattern: Rugged Leather Pants
 @i^7350^Disciple's Bracers
@@ -874,6 +880,7 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @i^9779^Bandit Cloak of the Owl
 @i^9813^Fortified Gauntlets of Stamina
 @i^10287^Greenweave Mantle of the Channeler
+@i^10640^Webwood Ichor
 @i^11121^Darkwater Talwar
 @i^11384^Broken Basilisk Teeth
 @i^11385^Basilisk Scale
@@ -1040,6 +1047,7 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @q^1367^0:4:0
 @q^1368^0:4:0
 @q^1369^0:4:0
+@q^1370^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
 @q^1376^0:4:0
@@ -1253,6 +1261,7 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @q^3205^2:4:0
 @q^3214^1:4:0
 @q^3288^2:4:0
+@q^3297^1:12:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3301^0:15:0
@@ -1457,6 +1466,7 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @q^7074^0:15:0
 @q^7096^0:15:0
 @q^7098^0:15:0
+@q^7100^0:15:0
 @q^7108^2:4:0
 @q^7288^2:9:0
 @q^7350^1:4:0
@@ -1486,6 +1496,7 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @q^9779^2:4:0
 @q^9813^2:4:0
 @q^10287^2:4:0
+@q^10640^1:12:0
 @q^11121^3:2:0
 @q^11384^0:15:0
 @q^11385^0:15:0
@@ -3811,7 +3822,10 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @a^1922^233:3,253:9,254:11,271:4,272:4,273:4,274:5,292:2
 @a^1961^155:3
 @a^1984^172:3
-@a^1985^152:2
+@a^1985^151:6,152:2
+@a^1986^131:1
+@a^1988^171:2
+@a^1989^150:1,151:4
 @a^2031^172:7
 @a^2032^152:2
 @a^2044^277:1
@@ -4060,7 +4074,10 @@ GoldScout-export 9^0yuf1xfqpjvr^61
 @t^1689^10:892
 @t^1693^2:100
 @t^1922^26:874
-@t^1985^1:74
+@t^1985^7:441
+@t^1986^1:12
+@t^1988^1:337
+@t^1989^5:312
 @t^2032^2:42
 @t^2069^18:1873
 @t^2070^12:1400
