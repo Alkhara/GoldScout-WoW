@@ -1,4 +1,4 @@
-GoldScout-export 9^ci959smyk2ly^10
+GoldScout-export 9^ci959smyk2ly^11
 334^1^0^26^26^1433^0.6331^0.5641^1^Gath'Ilzogg^3633:1:1^
 345^1^0^24^24^1433^0.1153^0.4836^1^Bellygrub^2296:1:1,3631:1:1^
 422^4^0^18^18^1433^0.4371^0.7013^4^Murloc Flesheater^730:2:2,1467:1:1,1468:1:1,5523:2:2,5784:1:1^
@@ -59,6 +59,13 @@ GoldScout-export 9^ci959smyk2ly^10
 4040^8^0^21^22^1437^0.4862^0.6139^8^Cave Stalker^878:3:3,1081:4:4,2251:3:3,3174:2:2,4428:2:2,280319:1:1^
 4064^3^0^20^21^1433^0.5998^0.6138^3^Blackrock Scout^2592:1:2,3014:1:1^
 4065^13^0^21^22^1433^0.6068^0.6120^13^Blackrock Sentry^1775:2:2,2589:1:5,2592:3:9,2782:1:1,3014:7:7,3770:1:1^
+4139^3^0^33^34^1441^0.7021^0.7777^3^Scorpid Terror^12037:2:2,15553:1:1,19937:1:1,19938:2:2^
+4140^1^0^31^32^1441^0.8532^0.5716^1^Scorpid Reaver^12037:1:1^
+4142^10^0^30^31^1441^0.7758^0.5622^10^Sparkleshell Tortoise^3712:3:3,4555:3:3,4556:1:1,6308:3:6,15123:1:1,248689:1:1^
+4143^25^0^34^35^1441^0.7737^0.7110^25^Sparkleshell Snapper^3712:7:7,4555:10:10,4556:13:13,6362:4:7^
+4150^2^0^34^35^1441^0.8012^0.8722^2^Saltstone Gazer^1701:1:1,4093:1:1^
+4151^3^0^32^33^1441^0.8114^0.6967^3^Saltstone Crystalhide^1701:2:2,1702:1:1,11386:1:1^
+4154^2^0^30^32^1441^0.8327^0.6174^2^Salt Flats Scavenger^3399:2:2,5115:1:1,5116:1:1,17056:1:1^
 4462^3^0^23^24^1433^0.6442^0.5667^3^Blackrock Hunter^1205:1:1,1798:1:1^
 4463^6^0^22^23^1433^0.2614^0.1166^6^Blackrock Summoner^2592:2:3,3056:1:1^
 4464^1^0^24^24^1433^0.6364^0.5550^1^Blackrock Gladiator^2589:1:2^
@@ -92,6 +99,8 @@ GoldScout-export 9^ci959smyk2ly^10
 @i^1468^Murloc Fin
 @i^1475^Small Venom Sac
 @i^1502^Warped Leather Belt
+@i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^1739^Laced Mail Boots
 @i^1740^Laced Mail Bracers
 @i^1742^Laced Mail Gloves
@@ -141,6 +150,7 @@ GoldScout-export 9^ci959smyk2ly^10
 @i^3349^Sida's Bag
 @i^3377^Canvas Bracers
 @i^3397^Young Crocolisk Skin
+@i^3399^Vulture Talon
 @i^3614^Yowler's Paw
 @i^3618^Gobbler's Head
 @i^3631^Bellygrub's Tusk
@@ -150,17 +160,23 @@ GoldScout-export 9^ci959smyk2ly^10
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
 @i^3685^Raptor Egg
+@i^3712^Turtle Meat
 @i^3740^Decapitating Sword of Strength
 @i^3770^Mutton Chop
 @i^3931^Poisoned Spider Fang
+@i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
 @i^4412^Schematic: Moonsight Rifle
 @i^4428^Spider Palp
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^4697^Burnished Girdle
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^5109^Stonesplinter Rags
 @i^5114^Severed Talon
+@i^5115^Broken Wishbone
+@i^5116^Long Tail Feather
 @i^5212^Blazing Wand
 @i^5465^Small Spider Leg
 @i^5523^Small Barnacled Clam
@@ -168,6 +184,7 @@ GoldScout-export 9^ci959smyk2ly^10
 @i^5635^Sharp Claw
 @i^5784^Slimy Murloc Scale
 @i^6308^Raw Bristle Whisker Catfish
+@i^6362^Raw Rockscale Cod
 @i^6380^Inscribed Buckler
 @i^6382^Forest Leather Belt
 @i^6537^Willow Boots of the Sorcerer
@@ -179,13 +196,20 @@ GoldScout-export 9^ci959smyk2ly^10
 @i^7812^Corrupt Manifestation's Bracers
 @i^9781^Bandit Pants of the Eagle
 @i^10407^Raider's Shoulderpads
+@i^11386^Squishy Basilisk Eye
+@i^12037^Mystery Meat
 @i^14174^Buccaneer's Boots of Stamina
+@i^15123^Robust Buckler of the Whale
 @i^15259^Hefty Battlehammer of Intellect
+@i^15553^Thick Scale Shoulder Pads of the Wolf
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
+@i^19937^Small Scorpid Claw
+@i^19938^Heavy Scorpid Leg
 @i^211853^Scroll: VOCE WELL
 @i^248682^Waylaid Crate: Apprentice Herbs
 @i^248685^Waylaid Crate: Apprentice Curiosities
+@i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^271872^Broken Staff of Incinerator Gar'im
 @i^280319^Unruptured Stalker Gland
@@ -213,6 +237,8 @@ GoldScout-export 9^ci959smyk2ly^10
 @q^1468^1:7:1
 @q^1475^1:7:1
 @q^1502^0:4:0
+@q^1701^0:15:0
+@q^1702^0:15:0
 @q^1739^0:4:0
 @q^1740^0:4:0
 @q^1742^0:4:0
@@ -262,6 +288,7 @@ GoldScout-export 9^ci959smyk2ly^10
 @q^3349^1:12:0
 @q^3377^0:4:0
 @q^3397^1:12:0
+@q^3399^0:15:0
 @q^3614^1:12:0
 @q^3618^1:12:0
 @q^3631^1:12:0
@@ -271,17 +298,23 @@ GoldScout-export 9^ci959smyk2ly^10
 @q^3674^0:15:0
 @q^3676^0:15:0
 @q^3685^1:7:1
+@q^3712^1:7:1
 @q^3740^2:2:0
 @q^3770^1:0:0
 @q^3931^0:15:0
+@q^4093^0:15:0
 @q^4306^1:7:1
 @q^4412^2:9:0
 @q^4428^0:15:0
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4697^2:4:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^5109^1:4:0
 @q^5114^0:15:0
+@q^5115^0:15:0
+@q^5116^1:7:1
 @q^5212^2:2:0
 @q^5465^1:7:1
 @q^5523^1:7:0
@@ -289,6 +322,7 @@ GoldScout-export 9^ci959smyk2ly^10
 @q^5635^1:7:1
 @q^5784^1:7:1
 @q^6308^1:7:1
+@q^6362^1:7:1
 @q^6380^2:4:0
 @q^6382^2:4:0
 @q^6537^2:4:0
@@ -300,13 +334,20 @@ GoldScout-export 9^ci959smyk2ly^10
 @q^7812^1:12:0
 @q^9781^2:4:0
 @q^10407^1:4:0
+@q^11386^0:15:0
+@q^12037^1:7:1
 @q^14174^2:4:0
+@q^15123^2:4:0
 @q^15259^2:2:0
+@q^15553^2:4:0
 @q^17056^1:15:1
 @q^17057^1:15:0
+@q^19937^0:15:0
+@q^19938^0:15:0
 @q^211853^1:0:0
 @q^248682^1:0:1
 @q^248685^1:0:1
+@q^248689^1:0:1
 @q^248702^2:0:1
 @q^271872^1:12:0
 @q^280319^1:12:0
@@ -315,6 +356,7 @@ GoldScout-export 9^ci959smyk2ly^10
 @m^1433^Redridge Mountains
 @m^1436^Westfall
 @m^1437^Wetlands
+@m^1441^Thousand Needles
 @m^1446^Tanaris
 @c^118^
 @c^724^
@@ -1972,6 +2014,13 @@ GoldScout-export 9^ci959smyk2ly^10
 @a^4040^229:1,249:5,250:2
 @a^4064^251:1,252:2
 @a^4065^232:5,251:2,252:4,271:2
+@a^4139^313:2,314:1
+@a^4140^237:1
+@a^4142^214:2,215:1,216:4,236:1,254:2
+@a^4143^216:2,235:1,236:3,256:1,276:2,294:1,297:1,313:2,314:7,316:1,317:1,334:3
+@a^4150^355:1,356:1
+@a^4151^237:1,297:1,314:1
+@a^4154^216:1,276:1
 @a^4462^232:3
 @a^4463^25:2,26:1,44:1,64:2
 @a^4464^232:1
@@ -2024,6 +2073,13 @@ GoldScout-export 9^ci959smyk2ly^10
 @t^1981^1:15
 @t^2089^1:136
 @t^4040^8:267
+@t^4139^3:132
+@t^4140^1:110
+@t^4142^10:901
+@t^4143^24:2115
+@t^4150^2:144
+@t^4151^3:212
+@t^4154^2:89
 @t^12922^1:79
 @t^214519^1:57
 @t^260803^2:5
