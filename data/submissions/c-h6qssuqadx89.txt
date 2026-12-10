@@ -1,10 +1,26 @@
-GoldScout-export 9^h6qssuqadx89^4
+GoldScout-export 9^h6qssuqadx89^5
+1939^1^0^17^17^1421^0.6673^0.3362^1^Rot Hide Brute^^
+1940^1^0^18^18^1421^0.6943^0.3733^1^Rot Hide Plague Weaver^1179:1:1^
+1953^11^0^15^16^1421^0.7176^0.3625^11^Lake Skulker^3256:4:4,4605:1:1^
+1954^10^0^16^17^1421^0.7313^0.3541^10^Elder Lake Skulker^2449:1:1,3256:2:2,4605:1:1^
+1955^10^0^17^18^1421^0.7703^0.2755^10^Lake Creeper^818:1:1,858:1:1,1764:1:1,1769:1:1,3257:4:4,4605:1:1^
+1956^2^0^18^19^1421^0.7869^0.2465^2^Elder Lake Creeper^1179:1:1,3257:2:2^
+1958^1^0^17^17^1421^0.7560^0.3037^1^Vile Fin Tidecaller^3258:1:1^
 2559^3^0^30^31^1417^0.6465^0.4195^3^Highland Strider^3685:1:1,4461:1:1,4512:1:1,12184:1:1^
 2578^2^0^31^32^1417^0.6209^0.4001^2^Young Mesa Buzzard^1464:2:2,5116:1:1,12037:1:1^
 5431^87^0^48^50^1446^0.5572^0.9013^87^Surf Glider^3712:36:36,4555:60:60,4556:48:48,4603:5:8,7973:37:37,248711:1:1^
 7132^8^0^53^54^1448^0.5039^0.2422^8^Toxic Horror^4791:4:11,7070:2:2,7079:4:4^
 7139^1^0^52^53^1448^0.5085^0.2494^1^Irontree Stomper^14296:1:1^
+@i^818^Tigerseye
+@i^858^Lesser Healing Potion
+@i^1179^Ice Cold Milk
 @i^1464^Buzzard Talon
+@i^1764^Canvas Shoes
+@i^1769^Canvas Shoulderpads
+@i^2449^Earthroot
+@i^3256^Lake Skulker Moss
+@i^3257^Lake Creeper Moss
+@i^3258^Hardened Tumor
 @i^3685^Raptor Egg
 @i^3712^Turtle Meat
 @i^4461^Raptor Hide
@@ -12,6 +28,7 @@ GoldScout-export 9^h6qssuqadx89^4
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
 @i^4603^Raw Spotted Yellowtail
+@i^4605^Red-speckled Mushroom
 @i^4791^Enchanted Water
 @i^5116^Long Tail Feather
 @i^7070^Elemental Water
@@ -21,7 +38,16 @@ GoldScout-export 9^h6qssuqadx89^4
 @i^12184^Raptor Flesh
 @i^14296^Arachnidian Pauldrons of Frost Protection
 @i^248711^Waylaid Crate: Artisan Fabrics
+@q^818^2:7:1
+@q^858^1:0:0
+@q^1179^1:0:0
 @q^1464^0:15:0
+@q^1764^0:4:0
+@q^1769^0:4:0
+@q^2449^1:7:1
+@q^3256^1:12:0
+@q^3257^1:12:0
+@q^3258^1:12:0
 @q^3685^1:7:1
 @q^3712^1:7:1
 @q^4461^1:7:1
@@ -29,6 +55,7 @@ GoldScout-export 9^h6qssuqadx89^4
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^4603^1:7:1
+@q^4605^1:0:0
 @q^4791^1:0:0
 @q^5116^1:7:1
 @q^7070^1:7:1
@@ -39,6 +66,7 @@ GoldScout-export 9^h6qssuqadx89^4
 @q^14296^2:4:0
 @q^248711^2:0:1
 @m^1417^Arathi Highlands
+@m^1421^Silverpine Forest
 @m^1446^Tanaris
 @m^1448^Felwood
 @c^724^
@@ -725,11 +753,23 @@ GoldScout-export 9^h6qssuqadx89^4
 @c^279985^
 @c^279987^
 @c^286152^
+@a^1939^133:1
+@a^1940^153:1
+@a^1953^134:1,153:1,154:9
+@a^1954^134:1,154:9
+@a^1955^115:10
+@a^1956^95:2
+@a^1958^135:1
 @a^2559^153:1,173:1,191:1
 @a^2578^152:1,172:1
 @a^5431^331:3,332:13,349:7,351:15,352:2,369:1,370:21,371:13,390:11,391:1
 @a^7132^89:1,90:4,109:2,110:1
 @a^7139^90:1
+@t^1940^1:25
+@t^1953^11:213
+@t^1954^9:182
+@t^1955^10:224
+@t^1956^2:37
 @t^5431^86:5657
 @t^7132^7:1201
 @t^7139^1:104

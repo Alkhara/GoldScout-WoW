@@ -1,5 +1,12 @@
-GoldScout-export 9^2tsnfr03x6sz^13
+GoldScout-export 9^2tsnfr03x6sz^14
 674^1^0^40^41^1434^0.4036^0.4382^1^Venture Co. Strip Miner^1630:1:1,3771:1:1,4338:1:1^
+813^1^0^40^40^1434^0.5012^0.0393^1^Colonel Kurzen^3615:1:1^
+938^2^0^34^35^1434^0.4588^0.0808^2^Kurzen Commando^4306:1:2^
+939^11^0^36^37^1434^0.4896^0.0775^11^Kurzen Elite^1707:1:1,1708:1:1,2740:1:1,2748:1:1,4306:6:15,4338:1:1^
+941^1^0^34^34^1434^0.4820^0.0840^1^Kurzen Headshrinker^2633:1:1^
+942^5^0^36^37^1434^0.4874^0.0689^5^Kurzen Witch Doctor^2633:4:4^
+978^24^0^38^38^1434^0.4908^0.0536^24^Kurzen Subchief^1707:2:2,2289:1:1,2742:1:1,2748:1:1,4306:9:16,248694:1:1^
+979^8^0^38^38^1434^0.4908^0.0528^8^Kurzen Shadow Hunter^3779:1:1,4306:2:4,4338:1:1,248692:1:1^
 1511^2^0^41^42^1434^0.3496^0.6105^2^Enraged Silverback Gorilla^2799:2:2^
 1514^1^0^44^44^1434^0.3490^0.6115^1^Mokk the Savage^2797:1:1^
 1550^20^0^41^42^1434^0.3971^0.5095^20^Thrashtail Basilisk^3918:10:10,4092:3:3,4093:7:7,11386:6:6,11387:3:3,248693:1:1^
@@ -81,21 +88,29 @@ GoldScout-export 9^2tsnfr03x6sz^13
 @i^1645^Moonberry Juice
 @i^1688^Long Soft Tail
 @i^1707^Stormwind Brie
+@i^1708^Sweet Nectar
 @i^1746^Linked Chain Belt
 @i^1776^Brocade Pants
 @i^1820^Wooden Maul
 @i^1823^Bludgeoning Cudgel
+@i^2289^Scroll of Strength II
 @i^2290^Scroll of Intellect II
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2633^Jungle Remedy
 @i^2730^Green Hills of Stranglethorn - Page 6
+@i^2740^Green Hills of Stranglethorn - Page 16
+@i^2742^Green Hills of Stranglethorn - Page 18
+@i^2748^Green Hills of Stranglethorn - Page 24
 @i^2783^Shoddy Blunderbuss
 @i^2797^Heart of Mokk
 @i^2799^Gorilla Fang
 @i^3010^Fine Sand
 @i^3385^Lesser Mana Potion
 @i^3404^Buzzard Wing
+@i^3615^Kurzen's Head
 @i^3771^Wild Hog Shank
+@i^3779^Hefty War Axe
 @i^3783^Light Scimitar
 @i^3918^Singing Crystal Shard
 @i^3928^Superior Healing Potion
@@ -145,7 +160,9 @@ GoldScout-export 9^2tsnfr03x6sz^13
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
 @i^217161^Torn Mystical Scroll
+@i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
+@i^248694^Waylaid Crate: Expert Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248710^Waylaid Crate: Expert Parts
 @i^265821^Twilight Key
@@ -171,21 +188,29 @@ GoldScout-export 9^2tsnfr03x6sz^13
 @q^1645^1:0:0
 @q^1688^0:15:0
 @q^1707^1:0:0
+@q^1708^1:0:0
 @q^1746^0:4:0
 @q^1776^0:4:0
 @q^1820^0:2:0
 @q^1823^0:2:0
+@q^2289^1:0:0
 @q^2290^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2633^1:0:0
 @q^2730^1:12:0
+@q^2740^1:12:0
+@q^2742^1:12:0
+@q^2748^1:12:0
 @q^2783^0:2:0
 @q^2797^1:12:0
 @q^2799^1:12:0
 @q^3010^0:15:0
 @q^3385^1:0:0
 @q^3404^1:7:1
+@q^3615^1:12:0
 @q^3771^1:0:0
+@q^3779^0:2:0
 @q^3783^0:2:0
 @q^3918^1:12:0
 @q^3928^1:0:0
@@ -235,7 +260,9 @@ GoldScout-export 9^2tsnfr03x6sz^13
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^217161^1:15:0
+@q^248692^1:0:1
 @q^248693^1:0:1
+@q^248694^1:0:1
 @q^248708^2:0:1
 @q^248710^2:0:1
 @q^265821^1:12:0
@@ -948,6 +975,13 @@ GoldScout-export 9^2tsnfr03x6sz^13
 @c^285281^
 @c^286152^
 @a^674^168:1
+@a^813^10:1
+@a^938^29:2
+@a^939^29:11
+@a^941^29:1
+@a^942^29:5
+@a^978^9:9,29:15
+@a^979^9:2,29:6
 @a^1511^246:1,247:1
 @a^1514^246:1
 @a^1550^187:2,188:1,207:7,208:10
@@ -1017,6 +1051,12 @@ GoldScout-export 9^2tsnfr03x6sz^13
 @a^272313^294:1
 @a^272315^217:1
 @t^674^1:88
+@t^938^1:20
+@t^939^6:198
+@t^941^1:72
+@t^942^1:17
+@t^978^11:384
+@t^979^3:322
 @t^1550^19:1424
 @t^1557^1:83
 @t^1558^1:139

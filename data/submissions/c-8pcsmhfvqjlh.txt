@@ -1,7 +1,8 @@
-GoldScout-export 9^8pcsmhfvqjlh^8
+GoldScout-export 9^8pcsmhfvqjlh^9
 2572^12^0^35^36^1417^0.7977^0.3709^12^Drywhisker Kobold^2290:1:1,2592:1:1,4306:4:6,4435:4:4,4479:1:1,4539:1:1^
 2573^12^0^37^38^1417^0.8457^0.3145^12^Drywhisker Surveyor^2289:1:1,4306:5:9,4338:1:1,4435:4:4^
 2574^17^0^36^37^1417^0.8483^0.3210^17^Drywhisker Digger^1710:1:1,3781:1:1,4306:6:15,4338:1:1,4435:4:4,7445:1:1^
+2674^3^0^37^37^1456^0.3928^0.5565^3^Advanced Target Dummy^4234:3:6,4382:2:2,4387:2:2,4389:2:2^
 4663^3^0^30^31^1443^0.5553^0.3021^3^Burning Blade Augur^4306:1:2,211247:1:1^
 4665^3^0^31^32^1443^0.5502^0.2720^3^Burning Blade Adept^3385:1:1,4306:1:2^
 4666^4^0^31^32^1443^0.5508^0.2772^4^Burning Blade Felsworn^4306:2:4^
@@ -75,8 +76,12 @@ GoldScout-export 9^8pcsmhfvqjlh^8
 @i^4004^Overlinked Chain Gloves
 @i^4019^Heavy Flint Axe
 @i^4022^Crushing Maul
+@i^4234^Heavy Leather
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
+@i^4382^Bronze Framework
+@i^4387^Iron Strut
+@i^4389^Gyrochronatom
 @i^4435^Mote of Myzrael
 @i^4479^Burning Charm
 @i^4539^Goldenbark Apple
@@ -148,8 +153,12 @@ GoldScout-export 9^8pcsmhfvqjlh^8
 @q^4004^0:4:0
 @q^4019^0:2:0
 @q^4022^0:2:0
+@q^4234^1:7:1
 @q^4306^1:7:1
 @q^4338^1:7:1
+@q^4382^1:7:1
+@q^4387^1:7:1
+@q^4389^1:7:1
 @q^4435^1:12:0
 @q^4479^1:0:0
 @q^4539^1:0:0
@@ -204,6 +213,7 @@ GoldScout-export 9^8pcsmhfvqjlh^8
 @m^1417^Arathi Highlands
 @m^1443^Desolace
 @m^1444^Feralas
+@m^1456^Thunder Bluff
 @m^2548^Riverglades
 @c^118^
 @c^724^
@@ -1346,6 +1356,7 @@ GoldScout-export 9^8pcsmhfvqjlh^8
 @a^2572^135:1,155:4,156:5,175:2
 @a^2573^116:3,136:5,137:3,156:1
 @a^2574^116:1,117:1,136:4,137:9,156:2
+@a^2674^227:3
 @a^4663^111:2,131:1
 @a^4665^110:1,111:2
 @a^4666^110:1,111:3
