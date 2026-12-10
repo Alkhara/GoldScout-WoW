@@ -1,4 +1,4 @@
-GoldScout-export 9^3fdxdiogz9aj^116
+GoldScout-export 9^3fdxdiogz9aj^117
 92^4^0^39^40^1418^0.3566^0.6975^4^Rock Elemental^4552:2:2,4784:3:3,7912:1:2^
 122^1^0^17^18^1436^0.3730^0.8298^1^Defias Highwayman^2589:1:1^
 123^4^0^13^14^1436^0.3698^0.3157^4^Riverpaw Mongrel^2287:1:1,2589:2:4,9746:1:1^
@@ -44,6 +44,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 1096^1^0^35^36^1434^0.4250^0.1844^1^Venture Co. Geologist^4306:1:2^
 1097^2^0^35^35^1434^0.4227^0.1836^2^Venture Co. Mechanic^4306:1:1^
 1106^1^0^37^37^1435^0.6559^0.2525^1^Lost One Cook^4338:1:1^
+1169^5^0^18^19^1437^0.6376^0.7835^5^Dark Iron Insurgent^2592:1:1,4541:1:1^
 1180^1^0^20^20^1432^0.7586^0.1516^1^Mo'grosh Brute^^
 1183^1^0^19^19^1432^0.7669^0.1435^1^Mo'grosh Mystic^2589:1:5^
 1465^1^0^15^15^1432^0.3546^0.4948^1^Drac Roughcut^^
@@ -174,6 +175,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 2066^1^0^13^13^1421^0.4662^0.7370^1^Councilman Higarth^^
 2067^1^0^13^13^1421^0.4662^0.7396^1^Councilman Brunswick^2589:1:3^
 2068^1^0^15^15^1421^0.4654^0.7388^1^Lord Mayor Morrison^^
+2099^1^0^20^20^1437^0.0541^0.5674^1^Maiden's Virtue Crewman^^
 2106^1^0^16^16^1421^0.4284^0.7321^1^Apothecary Berard^^
 2248^11^0^30^31^1424^0.4434^0.2976^11^Cave Yeti^^
 2249^6^0^31^32^1424^0.4383^0.3005^6^Ferocious Yeti^^
@@ -795,6 +797,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 13601^1^0^0^0^0^0.0000^0.0000^0^^4338:1:4,17718:1:1^
 13696^1^0^0^0^0^0.0000^0.0000^0^^7909:1:1^
 13718^1^0^41^41^1414^0.3834^0.5816^1^The Nameless Prophet^17757:1:1^
+14428^1^0^7^7^1438^0.6736^0.5913^1^Uruson^5572:1:1^
 14621^1^0^50^50^1427^0.4095^0.3574^1^Overseer Maltorius^18946:1:1^
 14711^1^0^57^57^1423^0.0400^0.3312^1^Plague Eater^^
 14748^2^0^49^49^1425^0.8450^0.4133^2^Vilebranch Kidnapper^19034:1:1^
@@ -1048,6 +1051,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 276020^1^0^13^13^1420^0.8451^0.4426^1^Riptear^286326:1:1^
 276061^1^0^8^8^1420^0.5377^0.5838^1^Decrepit Harvester^277470:1:1^
 276089^1^0^11^11^1420^0.6585^0.4715^1^The Condemned One^828:1:1^
+276099^1^0^8^8^1438^0.5341^0.7048^1^Wrathvine^5571:1:1^
 276138^8^0^56^57^2482^0.4925^0.7142^8^Subjugated Assistant^^
 276401^1^0^43^43^2652^0.3625^0.5852^1^Nascent Pylon Protector^^
 277882^1^0^12^13^1421^0.5696^0.1602^1^Foothills Duskbat^6293:1:1^
@@ -1414,6 +1418,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @i^4536^Shiny Red Apple
 @i^4539^Goldenbark Apple
 @i^4540^Tough Hunk of Bread
+@i^4541^Freshly Baked Bread
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
 @i^4554^Shiny Polished Stone
@@ -1487,6 +1492,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @i^5566^Broken Antler
 @i^5567^Silver Hook
 @i^5569^Seaweed
+@i^5571^Small Black Pouch
 @i^5572^Small Green Pouch
 @i^5573^Green Leather Bag
 @i^5578^Plans: Silvered Bronze Breastplate
@@ -2700,6 +2706,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @q^4536^1:0:0
 @q^4539^1:0:0
 @q^4540^1:0:0
+@q^4541^1:0:0
 @q^4552^0:15:0
 @q^4553^0:15:0
 @q^4554^0:15:0
@@ -2773,6 +2780,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @q^5566^0:15:0
 @q^5567^0:15:0
 @q^5569^0:15:0
+@q^5571^1:1:0
 @q^5572^1:1:0
 @q^5573^1:1:0
 @q^5578^2:9:0
@@ -3648,6 +3656,8 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
+@m^1437^Wetlands
+@m^1438^Teldrassil
 @m^1439^Darkshore
 @m^1440^Ashenvale
 @m^1443^Desolace
@@ -5730,6 +5740,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @a^1096^68:1
 @a^1097^68:2
 @a^1106^113:1
+@a^1169^312:5
 @a^1180^75:1
 @a^1183^55:1
 @a^1465^187:1
@@ -5855,6 +5866,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @a^2066^289:1
 @a^2067^289:1
 @a^2068^289:1
+@a^2099^221:1
 @a^2106^288:1
 @a^2248^108:5,128:4,129:2
 @a^2249^108:2,109:1,128:3
@@ -6166,6 +6178,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @a^12865^369:1
 @a^12922^92:1
 @a^13718^227:1
+@a^14428^233:1
 @a^14621^148:1
 @a^14711^120:1
 @a^14748^176:2
@@ -6345,6 +6358,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @a^276020^176:1
 @a^276061^230:1
 @a^276089^193:1
+@a^276099^290:1
 @a^276138^269:1,270:1,289:3,290:2,310:1
 @a^276401^227:1
 @a^277882^71:1
@@ -6353,6 +6367,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @t^751^6:238
 @t^752^1:81
 @t^950^1:399
+@t^1169^4:16
 @t^1520^4:350
 @t^1522^12:268
 @t^1523^7:217
@@ -6615,6 +6630,7 @@ GoldScout-export 9^3fdxdiogz9aj^116
 @t^11735^16:1026
 @t^11738^22:1132
 @t^12431^1:53
+@t^14428^1:222
 @t^14621^1:4
 @t^16093^2:1
 @t^185333^1:261
