@@ -1,4 +1,4 @@
-GoldScout-export 9^71mvpnivhlzi^77
+GoldScout-export 9^71mvpnivhlzi^78
 92^12^0^39^40^1418^0.4479^0.8156^12^Elemental de piedra^4552:2:2,4553:3:3,4627:3:3,4784:6:6,7067:1:1,7848:5:5,7912:5:7,8150:4:4,9854:1:1,9909:1:1^
 115^1^0^18^18^1436^0.6248^0.6183^1^Segador de la cosecha^1274:1:1^
 547^1^0^17^17^1433^0.4149^0.1541^1^Gran dentosangre^769:1:2,2677:1:1,3172:1:1,6547:1:1^
@@ -209,6 +209,16 @@ GoldScout-export 9^71mvpnivhlzi^77
 5359^1^0^49^49^1444^0.4542^0.5224^1^Zancacostas machacado^^
 5361^1^0^47^47^1444^0.4461^0.4953^1^Asaltaolas machacado^18956:1:1^
 5391^1^0^37^37^1435^0.6499^0.2167^1^Galen Bonguarda^^
+5419^2^0^42^42^1446^0.3919^0.3144^2^Basilisco Cristaldermo^4093:2:2^
+5420^1^0^45^45^1446^0.4950^0.4895^1^Observador Cristaldermo^4092:1:1,11386:1:1^
+5423^2^0^43^44^1446^0.4269^0.3401^2^Colazote escórpido^19935:2:2^
+5424^1^0^47^47^1446^0.4415^0.4571^1^Acechadunas escórpido^19935:1:1^
+5425^2^0^42^42^1446^0.4843^0.3308^2^Llagapata hambrienta^4583:1:1,12037:1:1,12208:1:1^
+5426^2^0^44^45^1446^0.4488^0.3626^2^Hiena Llagapata^12037:1:1,12203:1:1^
+5429^2^0^44^44^1446^0.4886^0.4495^2^Roc de fuego^1464:2:2,5829:1:1,8146:2:2^
+5471^0^1^45^45^0^0.0000^0.0000^0^Ogro Machacaduna^^5428:1:1,16884:1:1
+5472^4^2^46^47^1446^0.4213^0.5407^4^Déspota Machacaduna^278186:1:1^
+5474^1^1^47^47^1446^0.4123^0.5315^1^Tosco Machacaduna^^
 5616^5^2^40^41^1446^0.6300^0.2949^5^Ladrón Deambulador^3927:1:1,4338:1:1,8483:1:1,248691:1:1^
 5617^0^1^43^43^0^0.0000^0.0000^0^Maga oscura Deambuladora^^3928:1:1
 5618^8^6^41^42^1446^0.6194^0.2709^8^Bandida Deambuladora^1645:1:1,4338:3:5,6149:1:1,8483:3:3,8750:1:1^3927:1:1,5432:1:1,7909:1:1
@@ -487,6 +497,7 @@ GoldScout-export 9^71mvpnivhlzi^77
 @i^4023^Daga puntiaguda refinada
 @i^4071^Peto de malla de luz trémula
 @i^4074^Armadura de combate de malla
+@i^4092^Escama de basilisco prismática
 @i^4093^Cola de basilisco grande
 @i^4106^Cristal caído
 @i^4306^Paño de seda
@@ -656,6 +667,7 @@ GoldScout-export 9^71mvpnivhlzi^77
 @i^12203^Carne de lobo rojo
 @i^12205^Carne de araña blanca
 @i^12206^Carne de cangrejo tierna
+@i^12208^Carne de lobo tierna
 @i^13105^Anillo de Sutarn
 @i^14208^Cinta vital del anciano
 @i^14214^Botas vitales de intelecto
@@ -683,6 +695,7 @@ GoldScout-export 9^71mvpnivhlzi^77
 @i^17058^Aceite de pescado
 @i^17124^Emblema de la Hermandad
 @i^18956^Resíduo de reducción
+@i^19935^Glándula de veneno vacía
 @i^19938^Pierna de escórpido pesado
 @i^20763^Arma rota
 @i^211784^Pergamino: WUBBA WUBBA
@@ -754,6 +767,7 @@ GoldScout-export 9^71mvpnivhlzi^77
 @i^274999^Leotardos de proyector de sombras
 @i^275010^Capucha de olor intenso
 @i^276894^Antiguo ídolo Gurubashi
+@i^278186^Broche pulido reluciente
 @i^278402^Artefacto sin estudiar
 @i^280203^Espada de entrenamiento de Jameson
 @i^281052^Pellejo de Ombassa
@@ -890,6 +904,7 @@ GoldScout-export 9^71mvpnivhlzi^77
 @q^4023^0:2:0
 @q^4071^2:4:0
 @q^4074^2:4:0
+@q^4092^0:15:0
 @q^4093^0:15:0
 @q^4106^1:12:0
 @q^4306^1:7:1
@@ -1059,6 +1074,7 @@ GoldScout-export 9^71mvpnivhlzi^77
 @q^12203^1:7:1
 @q^12205^1:7:1
 @q^12206^1:7:1
+@q^12208^1:7:1
 @q^13105^3:4:0
 @q^14208^2:4:0
 @q^14214^2:4:0
@@ -1086,6 +1102,7 @@ GoldScout-export 9^71mvpnivhlzi^77
 @q^17058^1:15:0
 @q^17124^1:12:0
 @q^18956^1:12:0
+@q^19935^0:15:0
 @q^19938^0:15:0
 @q^20763^0:15:0
 @q^211784^1:0:0
@@ -1157,6 +1174,7 @@ GoldScout-export 9^71mvpnivhlzi^77
 @q^274999^3:4:0
 @q^275010^3:4:0
 @q^276894^1:12:0
+@q^278186^1:12:0
 @q^278402^1:12:0
 @q^280203^1:12:0
 @q^281052^1:12:0
@@ -2146,6 +2164,15 @@ GoldScout-export 9^71mvpnivhlzi^77
 @a^5359^209:1
 @a^5361^188:1
 @a^5391^92:1
+@a^5419^107:1,128:1
+@a^5420^189:1
+@a^5423^128:1,129:1
+@a^5424^188:1
+@a^5425^129:1,149:1
+@a^5426^128:1,148:1
+@a^5429^169:2
+@a^5472^208:3,228:1
+@a^5474^208:1
 @a^5616^92:1,112:1,132:3
 @a^5618^91:2,92:2,132:4
 @a^7872^369:3
@@ -2299,6 +2326,14 @@ GoldScout-export 9^71mvpnivhlzi^77
 @t^5332^3:238
 @t^5335^5:776
 @t^5337^5:275
+@t^5419^2:610
+@t^5420^1:88
+@t^5423^2:166
+@t^5424^1:151
+@t^5425^2:611
+@t^5426^2:352
+@t^5472^4:581
+@t^5474^1:100
 @t^5616^5:308
 @t^5618^7:645
 @t^10928^2:95
