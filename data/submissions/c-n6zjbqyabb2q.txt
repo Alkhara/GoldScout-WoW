@@ -1,4 +1,4 @@
-GoldScout-export 9^n6zjbqyabb2q^6
+GoldScout-export 9^n6zjbqyabb2q^7
 1783^2^0^50^51^1422^0.5242^0.7737^2^Ecorcheur Squelette^5758:1:1,12840:2:2^
 1784^11^0^51^52^1422^0.5413^0.7957^11^Ensorceleur Squelette^3974:1:1,7972:1:1,12840:1:1,14047:1:1^
 1787^6^0^54^55^1422^0.4328^0.6883^6^Bourreau Squelette^12840:3:3,13824:1:1,14047:2:2^
@@ -42,18 +42,26 @@ GoldScout-export 9^n6zjbqyabb2q^6
 11291^3^0^54^55^1423^0.2367^0.7365^3^Non-vivant Mossflayer^8952:1:1,14047:2:4^
 11611^1^0^57^57^1422^0.5504^0.2306^1^Cavalier Durgen^^
 244525^2^0^55^56^2482^0.6365^0.6846^2^Ours d'Hyjal^11409:2:2^
-248395^18^0^55^56^2482^0.6434^0.6973^18^Massif corrompu^8085:1:1,8258:1:1,8766:1:1,8831:1:1,8948:2:2,10286:3:3,13446:2:2,13816:1:1,13818:1:1,247892:12:12^
+248041^7^0^56^57^2482^0.5966^0.8573^7^Cerf d'Hyjal^5119:1:1,5120:3:3,5471:3:3,5566:2:2,251641:2:2^
+248395^19^0^55^56^2482^0.6438^0.6973^19^Massif corrompu^3997:1:1,8085:1:1,8258:1:1,8766:1:1,8831:1:1,8948:2:2,10286:3:3,13446:2:2,13816:1:1,13818:1:1,247892:12:12^
+249051^1^0^57^57^2482^0.6584^0.7321^1^Celastrus l'Amer^282028:1:1^
 272342^2^0^60^60^1423^0.2546^0.5983^2^Chauve-souris pestiférée gargantuesque^11403:1:1,12223:2:2^
+278137^8^0^55^56^2482^0.6587^0.7296^8^Floraison fongique^^
 @i^3669^Bave gélatineuse
 @i^3676^Ichor visqueux
 @i^3974^Pantalon en cuir lisse
 @i^3996^Gants en écailles laminées
+@i^3997^Pantalon en écailles laminées
 @i^4425^Parchemin d'Agilité III
 @i^4552^Fragment de pierre lisse
 @i^4554^Pierre polie brillante
 @i^4583^Epaisse crinière
 @i^4584^Grande patte trophée
 @i^4791^Eau enchantée
+@i^5119^Fin cheveu flottant
+@i^5120^Long poil de queue
+@i^5471^Viande de cerf
+@i^5566^Ramure brisée
 @i^5758^Coffret en mithril
 @i^6530^Asticots
 @i^7972^Ichor de non-mort
@@ -89,18 +97,25 @@ GoldScout-export 9^n6zjbqyabb2q^6
 @i^20770^Ichor vert bouillonnant
 @i^247892^Feuilles verdoyantes
 @i^248698^Caisse détournée : textiles d'artisan
+@i^251641^Tranche de venaison d'Hyjal
 @i^281015^Parchemin : STIONE DUPPLS
 @i^281016^Parchemin : RIÉLFÉCH RIATF AC
+@i^282028^Fronde brisée de Celastrus
 @q^3669^0:15:0
 @q^3676^0:15:0
 @q^3974^0:4:0
 @q^3996^0:4:0
+@q^3997^0:4:0
 @q^4425^1:0:0
 @q^4552^0:15:0
 @q^4554^0:15:0
 @q^4583^0:15:0
 @q^4584^0:15:0
 @q^4791^1:0:0
+@q^5119^0:15:0
+@q^5120^0:15:0
+@q^5471^1:7:1
+@q^5566^0:15:0
 @q^5758^2:15:0
 @q^6530^1:0:0
 @q^7972^1:7:1
@@ -136,8 +151,10 @@ GoldScout-export 9^n6zjbqyabb2q^6
 @q^20770^0:15:0
 @q^247892^1:12:0
 @q^248698^1:0:1
+@q^251641^1:12:0
 @q^281015^1:0:0
 @q^281016^1:0:0
+@q^282028^1:12:0
 @m^1422^Maleterres de l'ouest
 @m^1423^Maleterres de l'est
 @m^1428^Steppes ardentes
@@ -550,8 +567,11 @@ GoldScout-export 9^n6zjbqyabb2q^6
 @a^11291^284:3
 @a^11611^91:1
 @a^244525^272:2
-@a^248395^272:11,273:1,291:1,293:2,294:3
+@a^248041^315:1,351:6
+@a^248395^272:11,273:2,291:1,293:2,294:3
+@a^249051^293:1
 @a^272342^225:1,245:1
+@a^278137^293:8
 @t^1783^1:59
 @t^1784^11:584
 @t^1787^6:759
@@ -589,6 +609,8 @@ GoldScout-export 9^n6zjbqyabb2q^6
 @t^11290^5:918
 @t^11291^2:73
 @t^244525^2:193
-@t^248395^14:837
+@t^248041^6:525
+@t^248395^15:1021
 @t^272342^2:104
+@t^278137^8:112
 @l^0^frFR
