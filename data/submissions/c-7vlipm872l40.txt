@@ -1,4 +1,4 @@
-GoldScout-export 9^7vlipm872l40^14
+GoldScout-export 9^7vlipm872l40^15
 1010^1^0^22^23^1437^0.4508^0.3226^1^Mosshide Fenrunner^^
 1756^2^0^60^60^1453^0.7955^0.3939^2^Onyxia's Elite Guard^^
 7435^1^0^55^56^1452^0.5681^0.4902^1^Cobalt Wyrmkin^8952:1:1^
@@ -70,9 +70,26 @@ GoldScout-export 9^7vlipm872l40^14
 9956^1^0^0^0^0^0.0000^0.0000^0^^11885:1:1,14047:1:2^
 12580^2^0^0^0^1453^0.7931^0.3779^2^Reginald Windsor^^
 203138^9^0^48^49^1428^0.2518^0.1942^1^Anvilrage Overseer^8766:1:1,10194:1:1,10306:1:1,11468:2:2,13443:1:1,14047:1:2,17682:1:1,18945:4:18^
+250873^10^0^1^1^2521^0.4384^0.2596^10^Juvenile Vuldren^1368:1:1,1372:1:1,1378:1:1,1380:1:1,2672:3:3,4865:2:2,7073:5:5,7074:3:3^
+251143^2^0^2^3^2521^0.4684^0.2112^2^Roiling Winds^251930:2:2^
+251160^2^0^2^3^2521^0.4646^0.2027^2^Al'Aketh Convert^1374:1:1,2589:1:1^
+251169^8^0^1^1^2521^0.4481^0.2698^8^Pesky Cirrusfly^1372:1:1,2211:1:1,2652:1:1,3363:1:1,251927:5:5,251928:3:3^
+251402^2^0^2^2^2521^0.4737^0.2902^2^Cirrusfly Soldier^1364:1:1,251928:2:2,251932:1:1^
+251404^1^0^3^3^2521^0.4766^0.2903^1^Cirrusfly Queen^251927:1:1^
 274902^2^0^55^55^1453^0.7975^0.3929^2^Stormwind City Defender^^
 278644^2^0^0^0^0^0.0000^0.0000^0^^7912:1:1,10173:1:1^
+@i^1364^Ragged Leather Vest
+@i^1368^Ragged Leather Gloves
+@i^1372^Ragged Cloak
+@i^1374^Frayed Shoes
+@i^1378^Frayed Pants
+@i^1380^Frayed Robe
+@i^2211^Bent Large Shield
+@i^2589^Linen Cloth
+@i^2652^Flimsy Chain Cloak
 @i^2663^Ribbly's Bandolier
+@i^2672^Stringy Wolf Meat
+@i^3363^Frayed Belt
 @i^3730^Big Bear Meat
 @i^3948^Twill Gloves
 @i^3963^Thick Leather Bracers
@@ -90,10 +107,13 @@ GoldScout-export 9^7vlipm872l40^14
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
 @i^4787^Burning Pitch
+@i^4865^Ruined Pelt
 @i^5117^Vibrant Plume
 @i^6444^Forked Tongue
 @i^6826^Brilliant Scale
 @i^7068^Elemental Fire
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
 @i^7912^Solid Stone
@@ -162,12 +182,27 @@ GoldScout-export 9^7vlipm872l40^14
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
+@i^251930^Minor Essence of the Four Winds
+@i^251932^Sharpened Cirrusfly Stinger
 @i^254098^Pattern: Frothing Gloves
 @i^273127^Golem Heart
 @i^276884^Verek's Loyal Wraps
 @i^281241^Chillwind Chimaera Fur
 @i^281242^Winterspring Owl Feather
+@q^1364^0:4:0
+@q^1368^0:4:0
+@q^1372^0:4:0
+@q^1374^0:4:0
+@q^1378^0:4:0
+@q^1380^0:4:0
+@q^2211^0:4:0
+@q^2589^1:7:1
+@q^2652^0:4:0
 @q^2663^2:11:0
+@q^2672^1:7:1
+@q^3363^0:4:0
 @q^3730^1:7:1
 @q^3948^0:4:0
 @q^3963^0:4:0
@@ -185,10 +220,13 @@ GoldScout-export 9^7vlipm872l40^14
 @q^4583^0:15:0
 @q^4584^0:15:0
 @q^4787^0:15:0
+@q^4865^0:15:0
 @q^5117^1:12:0
 @q^6444^0:15:0
 @q^6826^0:15:0
 @q^7068^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7077^1:7:1
 @q^7078^2:7:1
 @q^7912^1:7:1
@@ -257,6 +295,10 @@ GoldScout-export 9^7vlipm872l40^14
 @q^248695^1:0:1
 @q^248696^1:0:1
 @q^248697^1:0:1
+@q^251927^0:15:0
+@q^251928^0:15:0
+@q^251930^0:15:0
+@q^251932^1:2:0
 @q^254098^3:9:0
 @q^273127^2:15:1
 @q^276884^3:4:0
@@ -268,6 +310,7 @@ GoldScout-export 9^7vlipm872l40^14
 @m^1437^Wetlands
 @m^1452^Winterspring
 @m^1453^Stormwind City
+@m^2521^Zephras Isle
 @c^724^
 @c^733^
 @c^787^
@@ -1016,6 +1059,12 @@ GoldScout-export 9^7vlipm872l40^14
 @a^8917^65:1,84:3,85:1
 @a^12580^155:2
 @a^203138^65:1
+@a^250873^108:10
+@a^251143^89:2
+@a^251160^89:2
+@a^251169^108:6,109:2
+@a^251402^109:2
+@a^251404^109:1
 @a^274902^155:1,156:1
 @t^1756^2:19
 @t^7440^1:22
@@ -1033,5 +1082,11 @@ GoldScout-export 9^7vlipm872l40^14
 @t^8890^5:920
 @t^8917^4:178
 @t^203138^6:755
+@t^250873^9:357
+@t^251143^2:190
+@t^251160^2:36
+@t^251169^8:302
+@t^251402^2:78
+@t^251404^1:24
 @t^274902^2:53
 @l^0^enUS
