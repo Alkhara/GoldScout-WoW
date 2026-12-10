@@ -1,4 +1,8 @@
-GoldScout-export 9^0h2mbus1i3np^11
+GoldScout-export 9^0h2mbus1i3np^14
+2957^1^0^9^9^1412^0.3886^0.2426^1^Elder Plainstrider^4776:1:1^
+2964^1^0^10^10^1412^0.4051^0.1902^1^Windfury Sorceress^1429:1:1,2589:1:1,4775:1:1^
+2965^2^0^11^11^1412^0.4050^0.1925^2^Windfury Matriarch^2589:1:1,4776:1:1,17056:1:1^
+3566^1^0^9^9^1412^0.4035^0.2127^1^Flatland Prowler^4814:1:1^
 7026^4^0^55^56^1428^0.4309^0.3736^4^Blackrock Sorcerer^13825:1:1,16221:1:1^
 7027^3^0^56^56^1428^0.4348^0.3749^3^Blackrock Slayer^14047:1:2^
 7028^3^0^56^57^1428^0.4988^0.4736^3^Blackrock Warlock^8766:1:1,14047:1:1^
@@ -13,16 +17,29 @@ GoldScout-export 9^0h2mbus1i3np^11
 7048^4^0^53^54^1428^0.5588^0.4382^4^Scalding Broodling^4460:1:1^
 9694^1^0^54^54^1428^0.4044^0.5204^1^Slavering Ember Worg^4584:1:1,8146:1:1,12203:1:1^
 228610^1^0^58^58^1428^0.5502^0.3339^1^Blackrock Bootlegger^14047:1:2^
+250874^1^0^10^10^2521^0.6116^0.6790^1^Vuldren Alpha^3299:1:1^
+251676^6^0^10^11^2521^0.5812^0.3142^6^Wind Hollow^6297:2:2,15302:1:1,257224:1:1,257226:3:3^
+251707^2^0^9^9^2521^0.5900^0.6333^2^Ornery Galestrider^4775:1:1,4776:1:1^
+252664^4^0^10^11^2521^0.6244^0.3615^4^Al'Aketh Stormchaser^2589:1:2,252030:3:5,252031:1:2,258771:1:1,265141:4:4^
+253511^1^0^9^9^2521^0.6111^0.6776^1^Al'Aketh Pillager^2589:1:2,252028:1:1^
+256092^4^0^10^11^2521^0.5722^0.3786^4^Shadowgale Shriekling^3299:2:2,252671:2:2^
 260152^4^0^0^0^0^0.0000^0.0000^0^^7080:4:4^
 260452^1^0^0^0^0^0.0000^0.0000^0^^7910:1:1^
 266595^1^0^0^0^0^0.0000^0.0000^0^^^
+@i^1429^Patchwork Cloak
+@i^2589^Linen Cloth
+@i^3299^Fractured Canine
 @i^3968^Thick Leather Tunic
 @i^3992^Laminated Scale Belt
 @i^4460^Ripped Wing Webbing
 @i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4584^Large Trophy Paw
+@i^4775^Cracked Bill
+@i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
+@i^4814^Discolored Fang
+@i^6297^Old Skull
 @i^7080^Essence of Water
 @i^7910^Star Ruby
 @i^7912^Solid Stone
@@ -38,18 +55,35 @@ GoldScout-export 9^0h2mbus1i3np^11
 @i^13825^Primed Musket
 @i^14047^Runecloth
 @i^15294^Siege Bow of the Tiger
+@i^15302^Grizzly Belt
 @i^15732^Pattern: Volcanic Leggings
 @i^16221^Formula: Enchant Chest - Major Stamina
+@i^17056^Light Feather
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248699^Waylaid Crate: Artisan Curiosities
+@i^252028^Fresh Gustberry Bread
+@i^252030^Pungent Skycheddar
+@i^252031^Crisp Spring Water
+@i^252671^Hoarder's Foot
+@i^257224^Cracked Windstone
+@i^257226^Lesser Essence of the Four Winds
+@i^258771^Al'Aketh Cultist's Ear
 @i^262890^Sealed Artisan's Writ
+@i^265141^Bloody Heirloom
+@q^1429^0:4:0
+@q^2589^1:7:1
+@q^3299^0:15:0
 @q^3968^0:4:0
 @q^3992^0:4:0
 @q^4460^0:15:0
 @q^4552^0:15:0
 @q^4554^0:15:0
 @q^4584^0:15:0
+@q^4775^0:15:0
+@q^4776^0:15:0
 @q^4784^0:15:0
+@q^4814^0:15:0
+@q^6297^0:15:0
 @q^7080^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
@@ -65,12 +99,24 @@ GoldScout-export 9^0h2mbus1i3np^11
 @q^13825^0:2:0
 @q^14047^1:7:1
 @q^15294^2:2:0
+@q^15302^1:4:0
 @q^15732^2:9:0
 @q^16221^1:9:0
+@q^17056^1:15:1
 @q^248695^1:0:1
 @q^248699^1:0:1
+@q^252028^1:0:0
+@q^252030^1:0:0
+@q^252031^1:0:0
+@q^252671^0:15:0
+@q^257224^0:15:0
+@q^257226^0:15:0
+@q^258771^1:15:0
 @q^262890^3:0:0
+@q^265141^1:12:0
+@m^1412^Mulgore
 @m^1428^Burning Steppes
+@m^2521^Zephras Isle
 @c^2840^
 @c^2841^
 @c^2842^
@@ -595,6 +641,10 @@ GoldScout-export 9^0h2mbus1i3np^11
 @c^285279^
 @c^285280^
 @c^285281^
+@a^2957^87:1
+@a^2964^68:1
+@a^2965^68:2
+@a^3566^88:1
 @a^7026^148:4
 @a^7027^148:3
 @a^7028^148:1,210:2
@@ -609,6 +659,15 @@ GoldScout-export 9^0h2mbus1i3np^11
 @a^7048^114:1,174:1,207:1,208:1
 @a^9694^208:1
 @a^228610^131:1
+@a^250874^272:1
+@a^251676^131:6
+@a^251707^251:2
+@a^252664^152:4
+@a^253511^272:1
+@a^256092^151:4
+@t^2964^1:53
+@t^2965^2:33
+@t^3566^1:31
 @t^7026^4:172
 @t^7027^2:36
 @t^7028^1:1
@@ -622,4 +681,9 @@ GoldScout-export 9^0h2mbus1i3np^11
 @t^7039^17:1056
 @t^7048^2:271
 @t^228610^1:231
+@t^251676^6:336
+@t^251707^2:96
+@t^252664^2:45
+@t^253511^1:5
+@t^256092^4:461
 @l^0^enUS

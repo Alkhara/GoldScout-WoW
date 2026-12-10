@@ -1,5 +1,7 @@
-GoldScout-export 9^ghe7a1diylfe^6
+GoldScout-export 9^ghe7a1diylfe^7
 1853^1^0^0^0^0^0.0000^0.0000^0^^^
+3101^4^0^3^4^1411^0.4447^0.5530^4^Vile Familiar^117:1:1,2589:1:1,2653:2:2^
+3102^5^0^3^4^1411^0.4486^0.5516^5^Felstalker^4865:3:3,7073:1:1,7074:2:2^
 7132^90^0^53^54^1448^0.4928^0.2431^90^Toxic Horror^4791:54:151,5758:1:1,7070:17:17,7079:15:15,7080:17:17,7910:1:1,14452:1:1,262890:1:1,281016:1:1^
 9096^4^0^0^0^0^0.0000^0.0000^0^^12046:1:1,13444:1:1^
 9259^2^0^0^0^0^0.0000^0.0000^0^^16713:1:1^
@@ -81,6 +83,9 @@ GoldScout-export 9^ghe7a1diylfe^6
 14308^1^0^0^0^0^0.0000^0.0000^0^^11414:1:1^
 14351^3^0^0^0^0^0.0000^0.0000^0^^14047:2:7,18250:1:1^
 16042^1^0^0^0^0^0.0000^0.0000^0^^22336:1:1,22342:1:1^
+@i^117^Tough Jerky
+@i^2589^Linen Cloth
+@i^2653^Flimsy Chain Gloves
 @i^3969^Smooth Leather Belt
 @i^3973^Smooth Leather Gloves
 @i^3990^Crested Buckler
@@ -93,10 +98,13 @@ GoldScout-export 9^ghe7a1diylfe^6
 @i^4585^Dripping Spider Mandible
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5758^Mithril Lockbox
 @i^6300^Husk Fragment
 @i^6530^Nightcrawlers
 @i^7070^Elemental Water
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7079^Globe of Water
 @i^7080^Essence of Water
 @i^7910^Star Ruby
@@ -185,6 +193,9 @@ GoldScout-export 9^ghe7a1diylfe^6
 @i^251452^Plans: Martyr's Legplates
 @i^262890^Sealed Artisan's Writ
 @i^281016^Scroll: FORGOT HOOF THUD
+@q^117^1:0:0
+@q^2589^1:7:1
+@q^2653^0:4:0
 @q^3969^0:4:0
 @q^3973^0:4:0
 @q^3990^0:4:0
@@ -197,10 +208,13 @@ GoldScout-export 9^ghe7a1diylfe^6
 @q^4585^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5758^2:15:0
 @q^6300^0:15:0
 @q^6530^1:0:0
 @q^7070^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7079^1:7:1
 @q^7080^2:7:1
 @q^7910^2:7:1
@@ -289,6 +303,7 @@ GoldScout-export 9^ghe7a1diylfe^6
 @q^251452^4:9:0
 @q^262890^3:0:0
 @q^281016^1:0:0
+@m^1411^Durotar
 @m^1444^Feralas
 @m^1448^Felwood
 @c^2300^
@@ -884,10 +899,14 @@ GoldScout-export 9^ghe7a1diylfe^6
 @c^279941^
 @c^279945^
 @c^279978^
+@a^3101^208:1,228:2,229:1
+@a^3102^208:2,228:1,229:2
 @a^7132^89:68,90:1,109:11,110:10
 @a^11440^152:1
 @a^11442^112:1
 @a^11443^112:9,132:6,152:4,171:1
+@t^3101^3:38
+@t^3102^5:90
 @t^7132^86:14636
 @t^11440^1:196
 @t^11442^1:56
