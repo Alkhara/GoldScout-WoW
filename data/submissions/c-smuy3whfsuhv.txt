@@ -1,4 +1,4 @@
-GoldScout-export 9^smuy3whfsuhv^40
+GoldScout-export 9^smuy3whfsuhv^41
 1038^1^0^29^29^1437^0.4906^0.4631^1^Dragonmaw Shadowwarder^1205:1:1,4306:1:2,6930:1:1^
 1057^8^0^27^28^1437^0.4955^0.4804^8^Dragonmaw Bonewarder^2592:2:4,4306:3:4,6930:2:2^
 1529^6^0^9^10^1420^0.7618^0.6085^6^Bleeding Horror^2213:1:1,2589:2:3,15925:1:1,211780:1:1^
@@ -114,6 +114,9 @@ GoldScout-export 9^smuy3whfsuhv^40
 4126^1^0^25^26^1441^0.3314^0.3081^1^Crag Stalker^5137:1:1^
 4128^3^0^22^23^1413^0.4810^0.7883^3^Hecklefang Stalker^3301:2:2,3402:1:1^
 4129^1^0^18^19^1413^0.4495^0.5265^1^Hecklefang Snarler^5635:1:1^
+4130^2^0^32^33^1441^0.6896^0.8406^2^Silithid Searcher^5853:1:1,5877:1:1^
+4131^3^0^35^35^1441^0.6557^0.8594^3^Silithid Invader^5853:1:1,5854:1:1,6300:1:1^
+4133^7^0^33^34^1441^0.6887^0.8610^7^Silithid Hive Drone^5853:1:1,5854:4:4,5855:1:1,6300:1:1,6302:1:1,9405:1:1^
 4139^5^0^33^34^1441^0.8091^0.7396^5^Scorpid Terror^5794:2:2,12037:4:4,19937:1:1^
 4140^10^0^31^32^1441^0.7800^0.5989^10^Scorpid Reaver^5794:4:4,12037:4:4,19937:1:1,19938:1:1^
 4142^8^0^30^31^1441^0.7966^0.5506^8^Sparkleshell Tortoise^3712:3:3,4555:1:1,4556:2:2,5795:4:4,6308:1:2,15123:1:1^
@@ -539,11 +542,17 @@ GoldScout-export 9^smuy3whfsuhv^40
 @i^5843^Grenka's Claw
 @i^5844^Fragments of Rok'Alim
 @i^5848^Hollow Vulture Bone
+@i^5853^Intact Silithid Carapace
+@i^5854^Silithid Talon
+@i^5855^Silithid Heart
+@i^5877^Cracked Silithid Carapace
 @i^5881^Head of Kelris
 @i^6211^Recipe: Elixir of Ogre's Strength
 @i^6226^Bloody Apron
 @i^6289^Raw Longjaw Mud Snapper
 @i^6297^Old Skull
+@i^6300^Husk Fragment
+@i^6302^Delicate Insect Wing
 @i^6303^Raw Slitherskin Mackerel
 @i^6307^Message in a Bottle
 @i^6308^Raw Bristle Whisker Catfish
@@ -587,6 +596,7 @@ GoldScout-export 9^smuy3whfsuhv^40
 @i^7101^Bug Eye
 @i^8180^Hunting Bow
 @i^8365^Raw Mithril Head Trout
+@i^9405^Girdle of Golem Strength
 @i^9451^Bubbling Water
 @i^9738^Gem of Cobrahn
 @i^9739^Gem of Anacondra
@@ -971,11 +981,17 @@ GoldScout-export 9^smuy3whfsuhv^40
 @q^5843^1:12:0
 @q^5844^1:12:0
 @q^5848^1:12:0
+@q^5853^1:12:0
+@q^5854^1:12:0
+@q^5855^1:12:0
+@q^5877^1:12:0
 @q^5881^1:12:0
 @q^6211^1:9:0
 @q^6226^3:4:0
 @q^6289^1:7:1
 @q^6297^0:15:0
+@q^6300^0:15:0
+@q^6302^0:15:0
 @q^6303^1:7:1
 @q^6307^1:15:0
 @q^6308^1:7:1
@@ -1019,6 +1035,7 @@ GoldScout-export 9^smuy3whfsuhv^40
 @q^7101^0:15:0
 @q^8180^2:2:0
 @q^8365^1:7:1
+@q^9405^3:4:0
 @q^9451^1:0:0
 @q^9738^1:12:0
 @q^9739^1:12:0
@@ -2518,6 +2535,9 @@ GoldScout-export 9^smuy3whfsuhv^40
 @a^4126^126:1
 @a^4128^309:3
 @a^4129^208:1
+@a^4130^333:2
+@a^4131^352:1,353:2
+@a^4133^353:7
 @a^4139^294:2,297:2,317:1
 @a^4140^215:1,234:1,235:2,236:1,254:2,257:2,294:1
 @a^4142^215:1,216:4,234:1,235:2
