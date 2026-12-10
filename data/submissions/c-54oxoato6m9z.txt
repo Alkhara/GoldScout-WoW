@@ -1,4 +1,4 @@
-GoldScout-export 9^54oxoato6m9z^84
+GoldScout-export 9^54oxoato6m9z^85
 3^2^0^24^25^1431^0.2283^0.3737^2^Flesh Eater^1750:1:1^
 48^17^0^21^22^1431^0.7916^0.7024^17^Skeletal Warrior^929:2:2,954:1:1,2378:5:5,2589:1:2,2592:2:2,2794:1:1,3378:1:1,4606:4:4^
 124^1^0^15^16^1436^0.2893^0.4902^1^Riverpaw Brute^858:1:1^
@@ -304,6 +304,9 @@ GoldScout-export 9^54oxoato6m9z^84
 2241^8^0^33^34^1416^0.4818^0.8309^8^Syndicate Thief^3795:1:1,4040:1:1,4306:4:5,5113:1:1^
 2248^24^0^30^31^1424^0.4494^0.2916^24^Cave Yeti^1708:1:1,3720:6:6,3771:1:1,5637:1:1^
 2249^6^0^31^32^1424^0.4457^0.2765^6^Ferocious Yeti^3720:1:1,3771:1:1,5637:3:3^
+2254^2^0^36^37^1416^0.4298^0.4683^2^Crushridge Mauler^4306:2:6^
+2255^1^0^37^38^1416^0.3922^0.4957^1^Crushridge Mage^4306:1:3^
+2287^10^0^39^40^1416^0.3707^0.5316^10^Crushridge Warmonger^3385:1:1,3787:1:1,3814:1:1,4306:1:1,4338:1:3,9886:1:1,248692:1:1,284870:2:2^
 2321^12^0^11^13^1439^0.4206^0.4970^12^Foreststrider Fledgling^4775:2:2,4776:3:3,5114:2:2,5469:3:3,14089:1:1,17056:4:4^
 2322^6^0^14^16^1439^0.4475^0.4474^6^Foreststrider^4775:1:1,5115:1:1,5469:1:1,17056:4:4^
 2323^4^0^17^19^1439^0.5545^0.2663^4^Giant Foreststrider^5114:2:2,5469:1:1,7498:1:1^
@@ -320,6 +323,7 @@ GoldScout-export 9^54oxoato6m9z^84
 2406^8^0^32^33^1416^0.3839^0.8587^8^Mountain Lion^1686:3:3,3731:5:5,5637:1:1^
 2407^10^0^33^34^1416^0.3862^0.8907^10^Hulking Mountain Lion^1686:5:5,3185:1:1,3731:6:6^
 2408^6^0^30^31^1424^0.6275^0.4140^6^Snapjaw^1206:1:1,4555:2:2,4556:3:3,5524:2:2,6308:1:1,248686:1:1,262888:1:1^
+2417^1^0^39^39^1416^0.3570^0.5335^1^Grel'borg the Miser^3684:1:1^
 2552^1^0^30^30^1417^0.3482^0.3936^1^Witherbark Troll^4503:1:1^
 2553^1^0^32^32^1417^0.3733^0.4095^1^Witherbark Shadowcaster^^
 2554^10^0^32^33^1417^0.6329^0.7117^10^Witherbark Axe Thrower^3771:1:1,4306:3:5,4503:3:3,216483:1:1^
@@ -1190,6 +1194,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @i^3671^Lifeless Skull
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
+@i^3684^Perenolde Tiara
 @i^3685^Raptor Egg
 @i^3712^Turtle Meat
 @i^3716^Murloc Head
@@ -1222,6 +1227,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @i^3811^Double-Stitched Cloak
 @i^3812^Double Mail Gloves
 @i^3813^Double Mail Pants
+@i^3814^Double Mail Shoulderpads
 @i^3815^Double Mail Vest
 @i^3817^Reinforced Buckler
 @i^3818^Fadeleaf
@@ -1573,6 +1579,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @i^9846^Conjurer's Bracers of Nature Protection
 @i^9866^Renegade Chestguard of the Falcon
 @i^9869^Renegade Belt of the Defender
+@i^9886^Huntsman's Bands of Nature's Wrath
 @i^9900^Jazeraint Gauntlets of the Owl
 @i^9902^Jazeraint Helm of Agility
 @i^9908^Royal Cape of the Hierophant
@@ -1858,6 +1865,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @i^281146^Grant's Mace
 @i^281147^Grant's Shield
 @i^284845^Thicket Raptor Hide
+@i^284870^Schematic: Unsanctified Grenade
 @i^285292^Dull Sawblade
 @i^286017^Dewy Lasher Frond
 @i^286325^Avala's Core
@@ -2245,6 +2253,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @q^3671^0:15:0
 @q^3674^0:15:0
 @q^3676^0:15:0
+@q^3684^1:12:0
 @q^3685^1:7:1
 @q^3712^1:7:1
 @q^3716^1:12:0
@@ -2277,6 +2286,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @q^3811^0:4:0
 @q^3812^0:4:0
 @q^3813^0:4:0
+@q^3814^0:4:0
 @q^3815^0:4:0
 @q^3817^0:4:0
 @q^3818^1:7:1
@@ -2628,6 +2638,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @q^9846^2:4:0
 @q^9866^2:4:0
 @q^9869^2:4:0
+@q^9886^2:4:0
 @q^9900^2:4:0
 @q^9902^2:4:0
 @q^9908^2:4:0
@@ -2913,6 +2924,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @q^281146^1:12:0
 @q^281147^1:15:0
 @q^284845^1:12:0
+@q^284870^1:9:0
 @q^285292^3:2:0
 @q^286017^1:12:0
 @q^286325^1:12:0
@@ -5172,6 +5184,9 @@ GoldScout-export 9^54oxoato6m9z^84
 @a^2241^329:7,349:1
 @a^2248^108:12,109:2,128:2,129:8
 @a^2249^108:5,109:1
+@a^2254^188:2
+@a^2255^187:1
+@a^2287^207:9,208:1
 @a^2321^148:2,168:1,187:1,188:1,208:5,227:1,228:1
 @a^2322^109:3,129:1,307:2
 @a^2323^32:3,307:1
@@ -5188,6 +5203,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @a^2406^327:2,329:1,347:5
 @a^2407^347:6,367:4
 @a^2408^113:1,133:1,152:1,153:1,211:1,231:1
+@a^2417^207:1
 @a^2552^146:1
 @a^2553^167:1
 @a^2554^253:1,272:2,291:2,292:5
@@ -5514,6 +5530,7 @@ GoldScout-export 9^54oxoato6m9z^84
 @t^1388^1:363
 @t^1397^6:139
 @t^1689^14:256
+@t^2287^2:112
 @t^2906^3:99
 @t^2907^2:77
 @t^3245^7:983
