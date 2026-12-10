@@ -1,4 +1,4 @@
-GoldScout-export 9^186ppl5tut0c^40
+GoldScout-export 9^186ppl5tut0c^41
 3^1^0^24^25^1431^0.2345^0.4001^1^Flesh Eater^2592:1:1^
 40^10^0^6^7^1429^0.6140^0.5220^10^Kobold Miner^1389:1:1,1414:1:1,2589:1:1,2770:1:1,4565:1:1^
 43^1^0^7^7^1429^0.6067^0.4690^1^Mine Spider^1476:1:1,5465:1:2^
@@ -176,7 +176,9 @@ GoldScout-export 9^186ppl5tut0c^40
 4120^2^0^28^29^1441^0.1232^0.2528^2^Thundering Boulderkin^2838:1:2,4784:1:1,5741:1:1,7067:1:1^
 4124^1^0^27^28^1441^0.1443^0.2641^1^Needles Cougar^5137:1:1^
 4139^1^0^33^33^1441^0.7771^0.8327^1^Scorpid Terror^12037:1:1,19937:1:1^
-4150^1^0^34^34^1441^0.7774^0.8393^1^Saltstone Gazer^1701:1:1,5637:1:1^
+4150^4^0^34^35^1441^0.7786^0.8842^4^Saltstone Gazer^1701:3:3,1702:1:1,4093:1:1,5637:2:2^
+4151^7^0^32^33^1441^0.7751^0.8964^7^Saltstone Crystalhide^1701:4:4,1702:2:2,4093:1:1^
+4158^1^0^34^34^1441^0.7773^0.9042^1^Salt Flats Vulture^729:1:1,5848:1:1,11416:1:1^
 4420^1^0^0^0^0^0.0000^0.0000^0^^6686:1:1^
 4421^1^0^0^0^0^0.0000^0.0000^0^^5792:1:1,6692:1:1^
 4424^1^0^0^0^0^0.0000^0.0000^0^^274159:1:1^
@@ -221,6 +223,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^422^Dwarven Mild
+@i^729^Stringy Vulture Meat
 @i^730^Murloc Eye
 @i^750^Tough Wolf Meat
 @i^765^Silverleaf
@@ -266,6 +269,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
 @i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^1705^Lesser Moonstone
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
@@ -369,6 +373,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @i^3779^Hefty War Axe
 @i^3793^Interlaced Boots
 @i^3809^Double Mail Boots
+@i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
 @i^4402^Small Flame Sac
 @i^4428^Spider Palp
@@ -416,6 +421,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @i^5792^Razorflank's Medallion
 @i^5808^Pridewing Venom Sac
 @i^5809^Highperch Venom Sac
+@i^5848^Hollow Vulture Bone
 @i^6148^Web-covered Boots
 @i^6211^Recipe: Elixir of Ogre's Strength
 @i^6303^Raw Slitherskin Mackerel
@@ -451,6 +457,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @i^11393^Small Bat Skull
 @i^11394^Bat Heart
 @i^11406^Rotting Bear Carcass
+@i^11416^Delicate Ribcage
 @i^12037^Mystery Meat
 @i^12052^Ring of the Moon
 @i^12184^Raptor Flesh
@@ -498,6 +505,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @q^118^1:0:0
 @q^159^1:0:0
 @q^422^1:0:0
+@q^729^1:7:1
 @q^730^1:7:1
 @q^750^1:12:0
 @q^765^1:7:1
@@ -543,6 +551,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @q^1696^0:15:0
 @q^1697^0:15:0
 @q^1701^0:15:0
+@q^1702^0:15:0
 @q^1705^2:7:1
 @q^1707^1:0:0
 @q^1708^1:0:0
@@ -646,6 +655,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @q^3779^0:2:0
 @q^3793^0:4:0
 @q^3809^0:4:0
+@q^4093^0:15:0
 @q^4306^1:7:1
 @q^4402^1:7:1
 @q^4428^0:15:0
@@ -693,6 +703,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @q^5792^1:12:0
 @q^5808^1:12:0
 @q^5809^1:12:0
+@q^5848^1:12:0
 @q^6148^1:4:0
 @q^6211^1:9:0
 @q^6303^1:7:1
@@ -728,6 +739,7 @@ GoldScout-export 9^186ppl5tut0c^40
 @q^11393^0:15:0
 @q^11394^0:15:0
 @q^11406^0:15:0
+@q^11416^0:15:0
 @q^12037^1:7:1
 @q^12052^2:4:0
 @q^12184^1:7:1
@@ -1116,7 +1128,9 @@ GoldScout-export 9^186ppl5tut0c^40
 @a^4120^82:1,102:1
 @a^4124^102:1
 @a^4139^335:1
-@a^4150^335:1
+@a^4150^335:1,355:1,375:2
+@a^4151^355:5,375:2
+@a^4158^375:1
 @a^4499^102:1
 @a^4969^234:2
 @a^6412^168:3
@@ -1199,7 +1213,9 @@ GoldScout-export 9^186ppl5tut0c^40
 @t^4110^4:124
 @t^4111^1:272
 @t^4120^1:11
-@t^4150^1:4
+@t^4150^4:141
+@t^4151^6:295
+@t^4158^1:12
 @t^4499^1:104
 @t^4969^1:6
 @t^14276^1:2
