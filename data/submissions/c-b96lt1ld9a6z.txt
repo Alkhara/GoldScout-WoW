@@ -1,4 +1,4 @@
-GoldScout-export 9^b96lt1ld9a6z^13
+GoldScout-export 9^b96lt1ld9a6z^15
 116^1^0^9^9^1429^0.3130^0.5697^1^Defias Bandit^^
 428^31^0^18^19^1433^0.5169^0.7592^31^Dire Condor^556:3:3,1080:10:10,1464:3:3,2982:1:1,4775:15:15,4776:5:5,5114:3:3,5115:1:1,6889:16:16,9788:1:1,17056:11:11,250188:2:2^
 441^6^0^17^18^1433^0.4845^0.7538^6^Black Dragon Whelp^^
@@ -17,18 +17,28 @@ GoldScout-export 9^b96lt1ld9a6z^13
 701^15^0^34^35^1434^0.2447^0.1156^15^Bloodscalp Mystic^1519:7:7,2592:1:3,2749:1:1,4055:1:1,4306:2:3,254018:1:1^
 702^1^0^33^34^1434^0.3151^0.1293^1^Bloodscalp Scavenger^1519:1:1,3771:1:1^
 736^1^0^32^33^1434^0.2853^0.1374^1^Panther^248686:1:1^
+755^2^0^34^35^1435^0.2401^0.4707^2^Lost One Mudlurker^^
+757^1^0^35^35^1435^0.5386^0.3055^1^Lost One Fisherman^4306:1:2^
+759^2^0^37^37^1435^0.5748^0.2480^2^Lost One Hunter^3814:1:1,4306:1:2^
+767^9^0^36^37^1435^0.2775^0.5743^9^Swamp Jaguar^1686:1:1,1688:8:8^
+858^5^0^36^37^1435^0.2711^0.5692^5^Sorrow Spinner^1074:1:1,4337:1:1,4585:2:2,12205:2:2,213543:1:1^
+861^1^0^37^37^1435^0.2539^0.5573^1^Stonard Scout^^
+1084^7^0^35^36^1435^0.2740^0.5389^7^Young Sawtooth Crocolisk^770:3:3,3667:5:5,12037:4:4,213543:1:1^
 1085^7^0^34^35^1434^0.3168^0.1527^7^Elder Stranglethorn Tiger^1686:4:4,5637:1:1,12202:4:4^
 1152^13^0^35^36^1434^0.4005^0.1587^13^Snapjaw Crocolisk^770:3:3,863:1:1,3667:6:6,4104:5:5,12037:4:4,213543:1:1^
 2638^1^0^35^35^1434^0.4423^0.1097^1^Syndicate Spectre^^
 3560^1^0^37^37^1434^0.2559^0.1090^1^Healing Ward^^
+255597^1^0^34^34^1435^0.2527^0.4525^1^Father Tuttle^^
 @i^556^Buzzard Beak
 @i^770^Pointy Crocolisk Tooth
 @i^863^Gloom Reaper of the Physician
+@i^1074^Hard Spider Leg Tip
 @i^1080^Tough Condor Meat
 @i^1464^Buzzard Talon
 @i^1519^Bloodscalp Ear
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
+@i^1688^Long Soft Tail
 @i^1702^Intact Basilisk Spine
 @i^1706^Azuredeep Shards
 @i^1708^Sweet Nectar
@@ -43,11 +53,14 @@ GoldScout-export 9^b96lt1ld9a6z^13
 @i^3667^Tender Crocolisk Meat
 @i^3771^Wild Hog Shank
 @i^3799^Interlaced Vest
+@i^3814^Double Mail Shoulderpads
 @i^3923^Water Elemental Bracers
 @i^4055^Insignia Boots
 @i^4093^Large Basilisk Tail
 @i^4104^Snapjaw Crocolisk Skin
 @i^4306^Silk Cloth
+@i^4337^Thick Spider's Silk
+@i^4585^Dripping Spider Mandible
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4791^Enchanted Water
@@ -64,6 +77,7 @@ GoldScout-export 9^b96lt1ld9a6z^13
 @i^9788^Raider's Belt of the Bear
 @i^12037^Mystery Meat
 @i^12202^Tiger Meat
+@i^12205^White Spider Meat
 @i^17056^Light Feather
 @i^213543^Scroll: UPDOG
 @i^248686^Waylaid Crate: Journeyman Herbs
@@ -74,11 +88,13 @@ GoldScout-export 9^b96lt1ld9a6z^13
 @q^556^0:15:0
 @q^770^0:15:0
 @q^863^2:2:0
+@q^1074^0:15:0
 @q^1080^1:7:1
 @q^1464^0:15:0
 @q^1519^1:12:0
 @q^1686^0:15:0
 @q^1687^0:15:0
+@q^1688^0:15:0
 @q^1702^0:15:0
 @q^1706^0:15:0
 @q^1708^1:0:0
@@ -93,11 +109,14 @@ GoldScout-export 9^b96lt1ld9a6z^13
 @q^3667^1:7:1
 @q^3771^1:0:0
 @q^3799^0:4:0
+@q^3814^0:4:0
 @q^3923^1:12:0
 @q^4055^2:4:0
 @q^4093^0:15:0
 @q^4104^1:12:0
 @q^4306^1:7:1
+@q^4337^1:7:1
+@q^4585^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4791^1:0:0
@@ -114,6 +133,7 @@ GoldScout-export 9^b96lt1ld9a6z^13
 @q^9788^2:4:0
 @q^12037^1:7:1
 @q^12202^1:7:1
+@q^12205^1:7:1
 @q^17056^1:15:1
 @q^213543^1:0:0
 @q^248686^1:0:1
@@ -124,6 +144,7 @@ GoldScout-export 9^b96lt1ld9a6z^13
 @m^1429^Elwynn Forest
 @m^1433^Redridge Mountains
 @m^1434^Stranglethorn Vale
+@m^1435^Swamp of Sorrows
 @c^724^
 @c^733^
 @c^787^
@@ -829,10 +850,18 @@ GoldScout-export 9^b96lt1ld9a6z^13
 @a^701^25:1,44:8,45:6
 @a^702^46:1
 @a^736^45:1
+@a^755^184:2
+@a^757^130:1
+@a^759^91:2
+@a^767^206:3,224:4,245:2
+@a^858^205:1,206:1,225:2,244:1
+@a^861^225:1
+@a^1084^204:1,205:4,206:1,225:1
 @a^1085^46:3,66:4
 @a^1152^67:11,68:2
 @a^2638^48:1
 @a^3560^45:1
+@a^255597^185:1
 @t^428^30:1116
 @t^441^6:278
 @t^587^1:196
@@ -845,9 +874,16 @@ GoldScout-export 9^b96lt1ld9a6z^13
 @t^694^1:34
 @t^701^3:295
 @t^736^1:697
+@t^755^2:159
+@t^757^1:428
+@t^759^1:1
+@t^767^8:1016
+@t^858^3:150
+@t^1084^6:567
 @t^1085^5:360
 @t^1152^12:2172
 @t^2638^1:526
 @t^3560^1:1
+@t^255597^1:25
 @f^1429^0^385^150^2455:1:1,6289:133:133,6291:242:242,6292:6:6,6294:2:2,8182:1:1^246:385
 @l^0^enUS
