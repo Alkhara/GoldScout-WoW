@@ -1,4 +1,4 @@
-GoldScout-export 9^v298ba2c5qsv^4
+GoldScout-export 9^v298ba2c5qsv^5
 2069^2^0^14^14^1439^0.4718^0.3445^2^Moonstalker^4813:1:1,5134:1:1^
 2163^6^0^11^12^1439^0.4418^0.3076^6^Thistle Bear^3169:2:2,3170:2:2,3173:3:3,11406:1:1^
 2164^4^0^13^14^1439^0.4726^0.3098^4^Rabid Thistle Bear^3169:2:2,3170:2:2,3173:1:1^
@@ -29,6 +29,11 @@ GoldScout-export 9^v298ba2c5qsv^4
 10160^5^0^12^14^1439^0.4566^0.4748^5^Raging Moonkin^5115:1:1,6889:3:3,15303:1:1,17056:1:1^
 11559^1^0^40^40^2652^0.3553^0.6262^1^Outcast Necromancer^^
 14123^2^0^42^43^1446^0.6628^0.2470^2^Steeljaw Snapper^3712:1:1,4555:2:2,4556:1:1^
+250873^8^0^1^1^2521^0.4429^0.2719^8^Juvenile Vuldren^1374:1:1,2672:2:2,4865:1:1,7073:6:6,7074:4:4^
+251143^6^0^2^3^2521^0.4704^0.2112^6^Roiling Winds^2211:1:1,251930:1:1,251931:5:5^
+251160^7^0^2^3^2521^0.4764^0.2108^7^Al'Aketh Convert^159:1:1,2589:3:3^
+251169^8^0^1^1^2521^0.4583^0.2757^8^Pesky Cirrusfly^1366:1:1,251927:4:4,251928:4:4^
+251402^1^0^2^2^2521^0.4714^0.2930^1^Cirrusfly Soldier^251928:1:1^
 252711^1^0^42^42^2652^0.7286^0.2313^1^Decrepit Pylon Protector^260350:1:1^
 253524^1^0^43^43^2652^0.7275^0.3396^1^Bristleback Nomad^^
 253525^1^0^43^43^2652^0.7128^0.3020^1^Bristleback Thornweaver^^
@@ -50,10 +55,15 @@ GoldScout-export 9^v298ba2c5qsv^4
 262065^1^0^0^0^1415^0.0000^0.0000^0^^4583:1:1^
 262067^2^0^0^0^1415^0.0000^0.0000^0^^^
 262838^1^0^42^42^2652^0.5936^0.4835^1^Magram Marauder^^
+@i^159^Refreshing Spring Water
 @i^1179^Ice Cold Milk
+@i^1366^Ragged Leather Pants
+@i^1374^Frayed Shoes
 @i^1645^Moonberry Juice
+@i^2211^Bent Large Shield
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2672^Stringy Wolf Meat
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
 @i^3010^Fine Sand
@@ -76,6 +86,7 @@ GoldScout-export 9^v298ba2c5qsv^4
 @i^4599^Cured Ham Steak
 @i^4775^Cracked Bill
 @i^4813^Small Leather Collar
+@i^4865^Ruined Pelt
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5134^Small Furry Paw
@@ -84,6 +95,8 @@ GoldScout-export 9^v298ba2c5qsv^4
 @i^5523^Small Barnacled Clam
 @i^6358^Oily Blackmouth
 @i^6889^Small Egg
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^8395^Pattern: Tough Scorpid Breastplate
 @i^8483^Wastewander Water Pouch
 @i^11406^Rotting Bear Carcass
@@ -99,6 +112,10 @@ GoldScout-export 9^v298ba2c5qsv^4
 @i^20708^Tightly Sealed Trunk
 @i^20709^Rumsey Rum Light
 @i^21228^Mithril Bound Trunk
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
+@i^251930^Minor Essence of the Four Winds
+@i^251931^Depleted Windstone
 @i^254432^Carved Centaur Totem
 @i^260348^Barely Legible Journal Entry, Page I
 @i^260350^Barely Legible Journal Entry, Page III
@@ -106,10 +123,15 @@ GoldScout-export 9^v298ba2c5qsv^4
 @i^260352^Barely Legible Journal Entry, Page V
 @i^267104^Tome of Twilight
 @i^267138^Krol'dok Moulding
+@q^159^1:0:0
 @q^1179^1:0:0
+@q^1366^0:4:0
+@q^1374^0:4:0
 @q^1645^1:0:0
+@q^2211^0:4:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2672^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
 @q^3010^0:15:0
@@ -132,6 +154,7 @@ GoldScout-export 9^v298ba2c5qsv^4
 @q^4599^1:0:0
 @q^4775^0:15:0
 @q^4813^0:15:0
+@q^4865^0:15:0
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5134^1:12:0
@@ -140,6 +163,8 @@ GoldScout-export 9^v298ba2c5qsv^4
 @q^5523^1:7:0
 @q^6358^1:7:1
 @q^6889^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^8395^2:9:0
 @q^8483^1:12:0
 @q^11406^0:15:0
@@ -155,6 +180,10 @@ GoldScout-export 9^v298ba2c5qsv^4
 @q^20708^1:15:0
 @q^20709^1:0:0
 @q^21228^1:15:0
+@q^251927^0:15:0
+@q^251928^0:15:0
+@q^251930^0:15:0
+@q^251931^0:15:0
 @q^254432^2:15:0
 @q^260348^1:15:0
 @q^260350^1:15:0
@@ -166,6 +195,7 @@ GoldScout-export 9^v298ba2c5qsv^4
 @m^1439^Darkshore
 @m^1443^Desolace
 @m^1446^Tanaris
+@m^2521^Zephras Isle
 @m^2652^Shen'dralas
 @a^2069^129:2
 @a^2163^88:2,108:1,128:2,169:1
@@ -197,6 +227,11 @@ GoldScout-export 9^v298ba2c5qsv^4
 @a^10160^188:2,189:3
 @a^11559^247:1
 @a^14123^93:2
+@a^250873^108:6,109:2
+@a^251143^89:6
+@a^251160^89:7
+@a^251169^108:2,109:6
+@a^251402^109:1
 @a^252711^94:1
 @a^253524^134:1
 @a^253525^134:1
@@ -236,6 +271,11 @@ GoldScout-export 9^v298ba2c5qsv^4
 @t^10160^5:200
 @t^11559^1:29
 @t^14123^1:324
+@t^250873^7:84
+@t^251143^6:353
+@t^251160^7:117
+@t^251169^8:114
+@t^251402^1:502
 @t^252711^1:40
 @t^253524^1:18
 @t^253525^1:27

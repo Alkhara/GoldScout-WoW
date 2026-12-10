@@ -1,4 +1,4 @@
-GoldScout-export 9^0dscx0qyx2rw^4
+GoldScout-export 9^0dscx0qyx2rw^5
 6^20^0^1^2^1429^0.5028^0.3678^20^Kobold Vermin^755:7:7,1367:1:1,1370:1:1,1376:2:2,1380:1:1,2210:1:1,2589:7:7,2653:1:1,4536:4:4,247834:1:1,247839:3:3^
 36^11^0^11^12^1436^0.5613^0.3486^11^Harvest Golem^732:4:4,814:5:5,1274:4:4,1497:1:1,4359:1:1,255007:3:3^
 38^26^0^3^4^1429^0.5324^0.4781^26^Defias Thug^159:3:3,752:12:12,1367:1:1,1368:1:1,1370:1:1,1374:1:1,1376:2:2,2070:6:6,2210:1:1,2589:9:9,2652:1:1,3365:2:2^
@@ -48,6 +48,11 @@ GoldScout-export 9^0dscx0qyx2rw^4
 248463^1^0^6^7^1429^0.4128^0.8036^1^Rumbler^^
 248464^3^0^6^6^1429^0.4144^0.8013^3^Nimsy^772:3:3,773:3:3,1418:1:1,2835:1:3,248002:1:1^
 248474^1^0^7^7^1429^0.6113^0.4914^1^Geosculptor Yip^2835:1:3,5571:1:1,248003:1:1^
+261306^1^0^0^0^0^0.0000^0.0000^0^^271096:1:1^
+263389^3^0^0^0^0^0.0000^0.0000^0^^1516:1:1,1733:1:1,2589:2:6,5071:1:1^
+263390^3^0^0^0^0^0.0000^0.0000^0^^1509:1:1,1734:1:1,2589:1:2,275894:1:1^
+263396^2^0^0^0^0^0.0000^0.0000^0^^818:1:1,4566:1:1^
+263470^2^0^0^0^0^0.0000^0.0000^0^^2672:1:1,2763:1:1^
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
@@ -106,10 +111,13 @@ GoldScout-export 9^0dscx0qyx2rw^4
 @i^1476^Snapped Spider Limb
 @i^1497^Calico Cloak
 @i^1501^Calico Tunic
+@i^1509^Warped Leather Vest
 @i^1510^Heavy Hammer
 @i^1513^Old Greatsword
 @i^1514^Rusty Warhammer
 @i^1516^Worn Hatchet
+@i^1733^Worn Cloak
+@i^1734^Worn Mail Gloves
 @i^1931^Huge Gnoll Claw
 @i^2055^Small Wooden Hammer
 @i^2070^Darnassian Bleu
@@ -127,6 +135,7 @@ GoldScout-export 9^0dscx0qyx2rw^4
 @i^2672^Stringy Wolf Meat
 @i^2673^Coyote Meat
 @i^2677^Boar Ribs
+@i^2763^Fisherman Knife
 @i^2770^Copper Ore
 @i^2777^Feeble Shortbow
 @i^2778^Cheap Blunderbuss
@@ -150,11 +159,13 @@ GoldScout-export 9^0dscx0qyx2rw^4
 @i^4363^Copper Modulator
 @i^4536^Shiny Red Apple
 @i^4562^Severing Axe of Healing
+@i^4566^Sturdy Quarterstaff of Magic
 @i^4569^Staunch Hammer of Spirit
 @i^4570^Birchwood Maul of Healing
 @i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4865^Ruined Pelt
+@i^5071^Shadow Wand
 @i^5114^Severed Talon
 @i^5465^Small Spider Leg
 @i^5523^Small Barnacled Clam
@@ -196,6 +207,8 @@ GoldScout-export 9^0dscx0qyx2rw^4
 @i^255010^Harvester Gyrostabilizer
 @i^255154^Ruined Gyrostabilizer
 @i^255155^Precessive Autocognition Assembly
+@i^271096^Aetherwisp Bracers
+@i^275894^Ghastly Cloth
 @i^286215^Vial of Animal Blood
 @q^117^1:0:0
 @q^118^1:0:0
@@ -255,10 +268,13 @@ GoldScout-export 9^0dscx0qyx2rw^4
 @q^1476^0:15:0
 @q^1497^0:4:0
 @q^1501^0:4:0
+@q^1509^0:4:0
 @q^1510^0:2:0
 @q^1513^0:2:0
 @q^1514^0:2:0
 @q^1516^0:2:0
+@q^1733^0:4:0
+@q^1734^0:4:0
 @q^1931^1:12:0
 @q^2055^1:2:0
 @q^2070^1:0:0
@@ -276,6 +292,7 @@ GoldScout-export 9^0dscx0qyx2rw^4
 @q^2672^1:7:1
 @q^2673^1:7:1
 @q^2677^1:7:1
+@q^2763^0:2:0
 @q^2770^1:7:1
 @q^2777^0:2:0
 @q^2778^0:2:0
@@ -299,11 +316,13 @@ GoldScout-export 9^0dscx0qyx2rw^4
 @q^4363^1:7:1
 @q^4536^1:0:0
 @q^4562^2:2:0
+@q^4566^2:2:0
 @q^4569^2:2:0
 @q^4570^2:2:0
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4865^0:15:0
+@q^5071^2:2:0
 @q^5114^0:15:0
 @q^5465^1:7:1
 @q^5523^1:7:0
@@ -345,6 +364,8 @@ GoldScout-export 9^0dscx0qyx2rw^4
 @q^255010^1:12:0
 @q^255154^0:15:0
 @q^255155^1:12:0
+@q^271096^3:4:0
+@q^275894^0:15:0
 @q^286215^1:12:0
 @m^1424^Hillsbrad Foothills
 @m^1429^Elwynn Forest
