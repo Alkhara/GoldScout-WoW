@@ -1,4 +1,4 @@
-GoldScout-export 9^89glr8ohzr1k^27
+GoldScout-export 9^89glr8ohzr1k^28
 587^9^0^33^34^1434^0.2942^0.1972^9^Bloodscalp Warrior^1519:2:2,1710:1:1,2592:1:3,2740:1:1,3901:2:2,3915:3:3,4306:2:3,4634:1:1^
 588^13^0^34^35^1434^0.2614^0.1074^13^Bloodscalp Scout^1519:1:1,3784:1:1,3813:1:1,3915:5:5,4306:4:6^
 595^14^0^34^35^1434^0.2577^0.1114^14^Bloodscalp Hunter^1519:3:3,2734:1:1,3771:1:1,3915:4:4,4306:2:2^
@@ -13,6 +13,10 @@ GoldScout-export 9^89glr8ohzr1k^27
 702^2^0^33^34^1434^0.3148^0.1425^2^Bloodscalp Scavenger^1519:1:1,3771:1:1^
 772^4^0^37^38^1434^0.3794^0.3713^4^Stranglethorn Tigress^1688:3:3,3839:1:1,5637:1:1,12202:1:1^
 1490^1^0^44^44^1434^0.3517^0.5100^1^Zanzil Witch Doctor^^
+1514^1^0^44^44^1434^0.3463^0.6156^1^Mokk the Savage^2797:1:1^
+1516^1^0^43^43^1434^0.3465^0.6104^1^Konda^^
+1551^6^0^43^44^1434^0.4312^0.4887^6^Ironjaw Basilisk^3911:2:2,4092:2:2,4093:1:1,8146:1:1,11386:3:3,11387:2:2^
+1557^23^0^40^41^1434^0.3278^0.6619^23^Elder Mistvale Gorilla^2799:10:10,4096:11:11,4097:6:6,5637:1:1^
 1561^7^0^40^41^1434^0.3105^0.7158^7^Bloodsail Raider^3910:2:2,4306:2:5,4338:2:2^
 1562^1^0^40^41^1434^0.2756^0.6963^1^Bloodsail Mage^3827:1:1^
 1563^6^0^42^43^1434^0.2692^0.6897^6^Bloodsail Swashbuckler^3910:2:2,4338:2:3^
@@ -56,6 +60,7 @@ GoldScout-export 9^89glr8ohzr1k^27
 2415^3^0^33^33^1416^0.1668^0.8888^3^Warden Belamoore^3711:3:3,4306:1:3^
 2431^1^0^37^37^1416^0.6299^0.4372^1^Jailor Borhuin^3704:1:1^
 2535^1^0^44^44^1434^0.3526^0.5128^1^Maury Club Foot Wilkins^3924:1:1^
+2537^1^0^44^44^1434^0.4016^0.5856^1^Chucky Ten Thumbs^3926:1:1,4338:1:1^
 2544^1^0^40^41^1434^0.3310^0.7582^1^Southern Sand Crawler^5569:1:1^
 2545^1^0^39^39^1434^0.2741^0.6951^1^Pretty Boy Duncan^^
 2552^1^0^30^30^1417^0.3439^0.3910^1^Witherbark Troll^^
@@ -231,6 +236,8 @@ GoldScout-export 9^89glr8ohzr1k^27
 @i^2749^Green Hills of Stranglethorn - Page 25
 @i^2751^Green Hills of Stranglethorn - Page 27
 @i^2785^Stiff Recurve Bow
+@i^2797^Heart of Mokk
+@i^2799^Gorilla Fang
 @i^2819^Cross Dagger of the Eagle
 @i^2838^Heavy Stone
 @i^3172^Boar Intestines
@@ -279,15 +286,20 @@ GoldScout-export 9^89glr8ohzr1k^27
 @i^3897^Dizzy's Eye
 @i^3901^Bloodscalp Tusk
 @i^3910^Snuff
+@i^3911^Pulsing Blue Shard
 @i^3915^Bloody Bone Necklace
 @i^3918^Singing Crystal Shard
 @i^3924^Maury's Clubbed Foot
+@i^3926^Chucky's Huge Ring
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^4020^Splintering Battle Axe
 @i^4029^Akiris Reed
 @i^4037^Silver-thread Pants
+@i^4092^Prismatic Basilisk Scale
 @i^4093^Large Basilisk Tail
+@i^4096^Coarse Gorilla Hair
+@i^4097^Chipped Gorilla Tooth
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
@@ -373,6 +385,7 @@ GoldScout-export 9^89glr8ohzr1k^27
 @i^9931^Brigade Girdle of the Eagle
 @i^10441^Glowing Shard
 @i^11386^Squishy Basilisk Eye
+@i^11387^Basilisk Heart
 @i^11391^Spined Bat Wing
 @i^11392^Severed Bat Claw
 @i^11393^Small Bat Skull
@@ -468,6 +481,8 @@ GoldScout-export 9^89glr8ohzr1k^27
 @q^2749^1:12:0
 @q^2751^1:12:0
 @q^2785^0:2:0
+@q^2797^1:12:0
+@q^2799^1:12:0
 @q^2819^2:2:0
 @q^2838^1:7:1
 @q^3172^1:7:1
@@ -516,15 +531,20 @@ GoldScout-export 9^89glr8ohzr1k^27
 @q^3897^1:12:0
 @q^3901^1:12:0
 @q^3910^1:12:0
+@q^3911^1:12:0
 @q^3915^1:12:0
 @q^3918^1:12:0
 @q^3924^1:12:0
+@q^3926^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
 @q^4020^0:2:0
 @q^4029^1:12:0
 @q^4037^2:4:0
+@q^4092^0:15:0
 @q^4093^0:15:0
+@q^4096^1:15:0
+@q^4097^0:15:0
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
@@ -610,6 +630,7 @@ GoldScout-export 9^89glr8ohzr1k^27
 @q^9931^2:4:0
 @q^10441^1:12:0
 @q^11386^0:15:0
+@q^11387^0:15:0
 @q^11391^0:15:0
 @q^11392^0:15:0
 @q^11393^0:15:0
@@ -1997,6 +2018,10 @@ GoldScout-export 9^89glr8ohzr1k^27
 @a^702^46:2
 @a^772^147:4
 @a^1490^207:1
+@a^1514^246:1
+@a^1516^246:1
+@a^1551^188:6
+@a^1557^246:5,266:18
 @a^1561^265:2,286:5
 @a^1562^265:1
 @a^1563^204:1,224:2,306:1,325:1,345:1
@@ -2040,6 +2065,7 @@ GoldScout-export 9^89glr8ohzr1k^27
 @a^2415^343:3
 @a^2431^172:1
 @a^2535^207:1
+@a^2537^228:1
 @a^2544^306:1
 @a^2545^265:1
 @a^2552^146:1
@@ -2084,6 +2110,10 @@ GoldScout-export 9^89glr8ohzr1k^27
 @t^697^3:152
 @t^772^3:185
 @t^1490^1:74
+@t^1514^1:85
+@t^1516^1:403
+@t^1551^6:739
+@t^1557^22:1858
 @t^1561^7:849
 @t^1562^1:4
 @t^1563^6:729
