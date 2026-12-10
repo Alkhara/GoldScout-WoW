@@ -1,4 +1,4 @@
-GoldScout-export 9^hplrfxkbrxvv^42
+GoldScout-export 9^hplrfxkbrxvv^43
 588^3^0^34^35^1434^0.2655^0.1153^3^Eclaireur Bloodscalp^1708:1:1,2592:1:2,4338:1:1^
 595^2^0^34^35^1434^0.2338^0.1240^2^Chasseur Bloodscalp^^
 660^2^0^37^37^1434^0.2468^0.0945^2^Sorcier-docteur Bloodscalp^2730:1:1,4306:1:2^
@@ -44,6 +44,8 @@ GoldScout-export 9^hplrfxkbrxvv^42
 1151^1^0^36^36^1434^0.2590^0.1949^1^Crocilisque marin^12037:1:1^
 1562^1^0^41^41^1434^0.2579^0.6626^1^Mage de la Voile sanglante^4306:1:2^
 1718^4^0^3^4^1426^0.3487^0.6842^4^Ecumeur Mâcheroc^1377:1:1,2589:1:1^
+1783^13^0^50^51^1422^0.4819^0.8068^13^Ecorcheur Squelette^14047:3:5^
+1791^9^0^50^52^1422^0.4909^0.8009^9^Goule écumante^6530:4:4,7972:2:2,8766:1:1,14047:3:6^
 2354^1^0^22^23^1424^0.5480^0.5226^1^Ours gris vicieux^2940:1:1,3702:1:1^
 2384^1^0^23^24^1424^0.5637^0.5191^1^Lion des montagnes affamé^5136:1:1^
 2385^1^0^27^27^1424^0.5780^0.5050^1^Lion des montagnes farouche^262888:1:1^
@@ -281,11 +283,13 @@ GoldScout-export 9^hplrfxkbrxvv^42
 @i^6359^Lutjan de nagefeu
 @i^6362^Morue rochécaille crue
 @i^6438^Bracelet élémentaire terne
+@i^6530^Asticots
 @i^7073^Croc brisé
 @i^7098^Défense brisée
 @i^7440^Pantalon de sentinelle de l'ours
 @i^7463^Targe de sentinelle de défense
 @i^7909^Aigue-marine
+@i^7972^Ichor de non-mort
 @i^7973^Palourde à large bouche
 @i^8146^Serre cruelle
 @i^8151^Flacon de mojo
@@ -340,6 +344,7 @@ GoldScout-export 9^hplrfxkbrxvv^42
 @i^13874^Caisse lourde
 @i^13881^Rouget boursouflé
 @i^13885^Rouget de 34 livres
+@i^14047^Etoffe runique
 @i^14434^Robe chasse-vent
 @i^14479^Patron : Gants en étoffe lumineuse
 @i^14770^Garde-bras de ravageur
@@ -522,11 +527,13 @@ GoldScout-export 9^hplrfxkbrxvv^42
 @q^6359^1:7:1
 @q^6362^1:7:1
 @q^6438^0:15:0
+@q^6530^1:0:0
 @q^7073^0:15:0
 @q^7098^0:15:0
 @q^7440^2:4:0
 @q^7463^2:4:0
 @q^7909^2:7:1
+@q^7972^1:7:1
 @q^7973^1:7:0
 @q^8146^1:7:1
 @q^8151^1:7:1
@@ -581,6 +588,7 @@ GoldScout-export 9^hplrfxkbrxvv^42
 @q^13874^1:15:0
 @q^13881^2:15:0
 @q^13885^1:15:0
+@q^14047^1:7:1
 @q^14434^2:4:0
 @q^14479^2:9:0
 @q^14770^2:4:0
@@ -651,6 +659,7 @@ GoldScout-export 9^hplrfxkbrxvv^42
 @q^282720^2:0:0
 @m^1413^Les Tarides
 @m^1418^Terres ingrates
+@m^1422^Maleterres de l'ouest
 @m^1424^Contreforts de Hautebrande
 @m^1425^Les Hinterlands
 @m^1426^Dun Morogh
@@ -1501,6 +1510,8 @@ GoldScout-export 9^hplrfxkbrxvv^42
 @a^1151^65:1
 @a^1562^265:1
 @a^1718^266:1,267:2,286:1
+@a^1783^309:1,329:10,330:2
+@a^1791^309:2,329:6,330:1
 @a^2354^210:1
 @a^2384^211:1
 @a^2385^211:1
@@ -1610,6 +1621,8 @@ GoldScout-export 9^hplrfxkbrxvv^42
 @a^262037^332:3
 @a^269075^245:1
 @a^272228^290:3,310:1,311:1
+@t^1783^12:745
+@t^1791^9:397
 @t^5422^1:1
 @t^6507^1:43
 @t^6508^3:523
