@@ -1,4 +1,4 @@
-GoldScout-export 9^osc11rbc2ibm^7
+GoldScout-export 9^osc11rbc2ibm^8
 1783^4^0^50^51^1422^0.4801^0.8095^4^Skeletal Flayer^14047:2:2,14619:2:2^
 1853^2^0^0^0^0^0.0000^0.0000^0^^12843:2:2,13964:1:1,14514:2:2,16693:1:1,16707:1:1,22433:1:1^
 7031^1^0^52^53^1428^0.7765^0.3704^1^Obsidian Elemental^^
@@ -52,7 +52,14 @@ GoldScout-export 9^osc11rbc2ibm^7
 266590^1^0^0^0^0^0.0000^0.0000^0^^^
 266749^1^0^0^0^0^0.0000^0.0000^0^^7080:1:1^
 267528^1^0^0^0^0^0.0000^0.0000^0^^15283:1:1^
-267535^1^0^0^0^0^0.0000^0.0000^0^^8766:1:1^
+267531^3^0^0^0^0^0.0000^0.0000^0^^8766:1:1,273050:1:1,279512:1:1^
+267532^2^0^0^0^0^0.0000^0.0000^0^^14973:1:1,15664:1:1^
+267533^1^0^0^0^0^0.0000^0.0000^0^^8952:1:1,273050:1:1^
+267535^3^0^0^0^0^0.0000^0.0000^0^^8766:1:1,10307:1:1,262890:1:1^
+267799^1^0^0^0^0^0.0000^0.0000^0^^15189:1:1^
+271405^2^0^0^0^0^0.0000^0.0000^0^^275985:2:2^
+271411^1^0^0^0^0^0.0000^0.0000^0^^14047:1:3,14256:1:1^
+271412^2^0^0^0^0^0.0000^0.0000^0^^12662:2:2^
 271418^3^0^0^0^0^0.0000^0.0000^0^^12662:2:2,14323:1:1^
 @i^1074^Hard Spider Leg Tip
 @i^3970^Smooth Leather Boots
@@ -79,12 +86,14 @@ GoldScout-export 9^osc11rbc2ibm^7
 @i^8766^Morning Glory Dew
 @i^8948^Dried King Bolete
 @i^8950^Homemade Cherry Pie
+@i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
 @i^10101^Councillor's Pants of Spirit
 @i^10236^Engraved Leggings of Arcane Protection
 @i^10258^Adventurer's Cape of Strength
 @i^10280^Emerald Legplates of the Champion
 @i^10285^Shadow Silk
+@i^10307^Scroll of Stamina IV
 @i^11991^Quicksilver Ring of the Beast
 @i^12037^Mystery Meat
 @i^12205^White Spider Meat
@@ -102,6 +111,7 @@ GoldScout-export 9^osc11rbc2ibm^7
 @i^14024^Frightalon
 @i^14047^Runecloth
 @i^14227^Ironweb Spider Silk
+@i^14256^Felcloth
 @i^14323^Resplendent Gauntlets of Stamina
 @i^14502^Frostbite Girdle
 @i^14514^Pattern: Robe of the Void
@@ -112,11 +122,14 @@ GoldScout-export 9^osc11rbc2ibm^7
 @i^14633^Necropile Mantle
 @i^14798^Bloodlust Breastplate
 @i^14933^Heroic Gauntlets of the Knight
+@i^14973^Glorious Shield of the Defender
 @i^14977^Exalted Girdle of the Bear
+@i^15189^Grand Boots of the Beast
 @i^15239^Felstone Reaver of the Bandit
 @i^15278^Solstice Staff of Strength
 @i^15283^Lunar Wand of the Whale
 @i^15432^Peerless Shoulders of Intellect
+@i^15664^Impenetrable Helmet of the Monkey
 @i^15939^Councillor's Scepter of the Channeler
 @i^16255^Formula: Enchant 2H Weapon - Major Spirit
 @i^16693^Devout Crown
@@ -137,8 +150,12 @@ GoldScout-export 9^osc11rbc2ibm^7
 @i^23201^Libram of Divinity
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
+@i^262890^Sealed Artisan's Writ
+@i^273050^Blackmaw Pouch
 @i^273125^Lich's Index Finger
 @i^273130^Undeath Engine
+@i^275985^Unsullied Owl Statuette
+@i^279512^Ring of Feral Hunger
 @i^281017^Scroll: KEEP CLEF FOCI
 @q^1074^0:15:0
 @q^3970^0:4:0
@@ -165,12 +182,14 @@ GoldScout-export 9^osc11rbc2ibm^7
 @q^8766^1:0:0
 @q^8948^1:0:0
 @q^8950^1:0:0
+@q^8952^1:0:0
 @q^8953^1:0:0
 @q^10101^2:4:0
 @q^10236^2:4:0
 @q^10258^2:4:0
 @q^10280^2:4:0
 @q^10285^1:7:1
+@q^10307^1:0:0
 @q^11991^2:4:0
 @q^12037^1:7:1
 @q^12205^1:7:1
@@ -188,6 +207,7 @@ GoldScout-export 9^osc11rbc2ibm^7
 @q^14024^3:2:0
 @q^14047^1:7:1
 @q^14227^1:7:1
+@q^14256^1:7:1
 @q^14323^2:4:0
 @q^14502^3:4:0
 @q^14514^4:9:0
@@ -198,11 +218,14 @@ GoldScout-export 9^osc11rbc2ibm^7
 @q^14633^3:4:0
 @q^14798^2:4:0
 @q^14933^2:4:0
+@q^14973^2:4:0
 @q^14977^2:4:0
+@q^15189^2:4:0
 @q^15239^2:2:0
 @q^15278^2:2:0
 @q^15283^2:2:0
 @q^15432^2:4:0
+@q^15664^2:4:0
 @q^15939^2:4:0
 @q^16255^2:9:0
 @q^16693^3:4:0
@@ -223,8 +246,12 @@ GoldScout-export 9^osc11rbc2ibm^7
 @q^23201^3:4:0
 @q^248695^1:0:1
 @q^248697^1:0:1
+@q^262890^3:0:0
+@q^273050^1:15:0
 @q^273125^2:15:1
 @q^273130^2:15:1
+@q^275985^3:15:0
+@q^279512^4:4:0
 @q^281017^1:0:0
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
