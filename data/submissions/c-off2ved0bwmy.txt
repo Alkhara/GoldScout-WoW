@@ -1,4 +1,5 @@
-GoldScout-export 9^off2ved0bwmy^1
+GoldScout-export 9^off2ved0bwmy^2
+2505^14^0^49^50^1425^0.8247^0.6564^14^Saltwater Snapjaw^3712:7:7,4555:11:11,4556:7:7,4603:1:1,7973:8:8,8112:1:1,248696:1:1^
 7132^8^0^53^54^1448^0.4967^0.2462^8^Toxic Horror^4791:3:9,7070:3:3,7079:3:3^
 7138^10^0^52^53^1448^0.4859^0.2172^10^Irontree Wanderer^785:1:1,3820:1:1,8766:1:1,8948:1:1,12803:1:1,248696:1:1^
 7139^39^0^52^53^1448^0.4842^0.2249^39^Irontree Stomper^2447:1:1,2452:1:1,4426:1:1,5758:1:1,8753:1:1,8766:1:1,8948:2:2,10286:7:7,10305:1:1,13446:1:1,13463:1:1,13817:1:1,15648:1:1^
@@ -7,12 +8,21 @@ GoldScout-export 9^off2ved0bwmy^1
 @i^785^Mageroyal
 @i^2447^Peacebloom
 @i^2452^Swiftthistle
+@i^3712^Turtle Meat
 @i^3820^Stranglekelp
 @i^4426^Scroll of Strength III
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
+@i^4603^Raw Spotted Yellowtail
 @i^4791^Enchanted Water
 @i^5758^Mithril Lockbox
+@i^6358^Oily Blackmouth
+@i^6359^Firefin Snapper
+@i^6362^Raw Rockscale Cod
 @i^7070^Elemental Water
 @i^7079^Globe of Water
+@i^7973^Big-mouth Clam
+@i^8112^Hibernal Pants
 @i^8753^Smooth Leather Helmet
 @i^8766^Morning Glory Dew
 @i^8948^Dried King Bolete
@@ -23,18 +33,33 @@ GoldScout-export 9^off2ved0bwmy^1
 @i^12803^Living Essence
 @i^13446^Major Healing Potion
 @i^13463^Dreamfoil
+@i^13758^Raw Redgill
+@i^13759^Raw Nightfin Snapper
 @i^13817^Tapered Greatsword
 @i^15648^Ironhide Shield of Magic
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris Striker
+@i^16969^Savage Coast Blue Sailfin
+@i^16970^Misty Reed Mahi Mahi
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @q^785^1:7:1
 @q^2447^1:7:1
 @q^2452^1:7:1
+@q^3712^1:7:1
 @q^3820^1:7:1
 @q^4426^1:0:0
+@q^4555^0:15:0
+@q^4556^0:15:0
+@q^4603^1:7:1
 @q^4791^1:0:0
 @q^5758^2:15:0
+@q^6358^1:7:1
+@q^6359^1:7:1
+@q^6362^1:7:1
 @q^7070^1:7:1
 @q^7079^1:7:1
+@q^7973^1:7:0
+@q^8112^2:4:0
 @q^8753^0:4:0
 @q^8766^1:0:0
 @q^8948^1:0:0
@@ -45,9 +70,20 @@ GoldScout-export 9^off2ved0bwmy^1
 @q^12803^2:7:1
 @q^13446^1:0:0
 @q^13463^1:7:1
+@q^13758^1:7:1
+@q^13759^1:7:1
 @q^13817^0:2:0
 @q^15648^2:4:0
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^248696^1:0:1
+@m^1425^The Hinterlands
+@m^1434^Stranglethorn Vale
+@m^1435^Swamp of Sorrows
+@m^1443^Desolace
+@m^1444^Feralas
 @m^1448^Felwood
 @c^724^
 @c^733^
@@ -765,22 +801,34 @@ GoldScout-export 9^off2ved0bwmy^1
 @c^279256^
 @c^279257^
 @c^279258^
+@c^279938^
 @c^279941^
 @c^279945^
 @c^279957^
 @c^279961^
+@c^279965^
+@c^279966^
+@c^279967^
+@c^279969^
 @c^279974^
 @c^279978^
+@c^279979^
 @c^279981^
 @c^279982^
 @c^286152^
+@a^2505^235:1,236:3,255:2,256:2,276:2,296:2,316:2
 @a^7132^89:3,90:3,109:1,110:1
 @a^7138^69:1,70:1,89:7,90:1
 @a^7139^69:4,70:2,89:21,90:6,109:6
 @a^7149^109:1
 @a^8958^88:1
+@t^2505^13:821
 @t^7132^8:733
 @t^7138^10:465
 @t^7139^39:2894
 @t^7149^1:598
+@f^1434^0^15^225^4603:5:5,6358:3:4,6362:12:16,16969:1:1^126:15
+@f^1435^0^12^225^4603:3:3,6359:2:2,6362:8:10,16970:1:1^338:12
+@f^1443^0^4^225^4603:1:1,6358:1:1,6359:1:1,6362:3:3,16968:1:1^305:4
+@f^1444^0^3^225^13758:2:3,13759:1:1,16967:1:1^212:3
 @l^0^enUS

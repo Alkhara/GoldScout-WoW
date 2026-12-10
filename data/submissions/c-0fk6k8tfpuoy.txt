@@ -1,14 +1,18 @@
-GoldScout-export 9^0fk6k8tfpuoy^68
+GoldScout-export 9^0fk6k8tfpuoy^69
 92^4^0^39^39^1418^0.1382^0.3571^4^Rock Elemental^4553:2:2,4784:3:3,7848:2:2,7912:1:2^
 232^1^0^23^23^1424^0.3448^0.3544^1^Farmer Ray^^
+588^1^0^34^35^1434^0.2648^0.1124^1^Bloodscalp Scout^1710:1:1,3901:1:1^
 595^1^0^35^35^1434^0.2318^0.1194^1^Bloodscalp Hunter^2748:1:1,4338:1:1^
 672^1^0^44^44^1434^0.4785^0.4387^1^Skullsplitter Spiritchaser^1520:1:1^
 681^5^0^30^31^1434^0.3427^0.1237^5^Young Stranglethorn Tiger^1686:2:2,1687:1:1,12202:3:3^
 682^6^0^32^33^1434^0.4729^0.1543^6^Stranglethorn Tiger^1686:3:3,1687:1:1,12202:2:2^
 683^3^0^30^31^1434^0.4169^0.1086^3^Young Panther^1529:1:1,1686:1:1,12047:1:1,211854:1:1^
+685^8^0^33^34^1434^0.2776^0.1577^8^Stranglethorn Raptor^1696:1:1,3685:3:3,4461:5:5,12184:5:5^
 697^3^0^33^34^1434^0.3335^0.1597^3^Bloodscalp Shaman^2740:1:1,3783:1:1,3901:2:2,3915:1:1,4306:1:2^
-702^5^0^33^34^1434^0.3297^0.1264^5^Bloodscalp Scavenger^1520:1:1,2751:1:1,3901:3:3,3915:2:2,4306:1:2^
+702^9^0^33^34^1434^0.3248^0.1292^9^Bloodscalp Scavenger^1520:2:2,2745:1:1,2751:1:1,3771:1:1,3901:6:6,3915:3:3,4306:3:4^
+736^6^0^32^33^1434^0.2870^0.1360^6^Panther^1686:6:6^
 783^2^0^43^44^1434^0.4787^0.4428^2^Skullsplitter Berserker^4338:1:2^
+855^1^0^30^30^1434^0.2550^0.1572^1^Young Stranglethorn Raptor^4461:1:1^
 1047^1^0^60^60^1437^0.8297^0.4792^1^Red Scalebane^^
 1060^1^0^44^44^1434^0.4778^0.4429^1^Mogh the Undying^4644:1:1^
 1783^1^0^50^51^1422^0.4959^0.7844^1^Skeletal Flayer^14047:1:2^
@@ -1099,6 +1103,7 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
 @i^1688^Long Soft Tail
+@i^1696^Curved Raptor Talon
 @i^1701^Curved Basilisk Claw
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
@@ -1144,6 +1149,7 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @i^2675^Crawler Claw
 @i^2677^Boar Ribs
 @i^2740^Green Hills of Stranglethorn - Page 16
+@i^2745^Green Hills of Stranglethorn - Page 21
 @i^2748^Green Hills of Stranglethorn - Page 24
 @i^2750^Green Hills of Stranglethorn - Page 26
 @i^2751^Green Hills of Stranglethorn - Page 27
@@ -1184,6 +1190,7 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @i^3669^Gelatinous Goo
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
+@i^3685^Raptor Egg
 @i^3688^Bloodstone Oval
 @i^3689^Bloodstone Marble
 @i^3690^Bloodstone Shard
@@ -1304,6 +1311,7 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @i^4428^Spider Palp
 @i^4440^Sigil of Strom
 @i^4460^Ripped Wing Webbing
+@i^4461^Raptor Hide
 @i^4469^Rod of Order
 @i^4473^Eldritch Shackles
 @i^4500^Traveler's Backpack
@@ -2325,6 +2333,7 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @q^1686^0:15:0
 @q^1687^0:15:0
 @q^1688^0:15:0
+@q^1696^0:15:0
 @q^1701^0:15:0
 @q^1707^1:0:0
 @q^1708^1:0:0
@@ -2370,6 +2379,7 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @q^2675^1:7:1
 @q^2677^1:7:1
 @q^2740^1:12:0
+@q^2745^1:12:0
 @q^2748^1:12:0
 @q^2750^1:12:0
 @q^2751^1:12:0
@@ -2410,6 +2420,7 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @q^3669^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
+@q^3685^1:7:1
 @q^3688^1:12:0
 @q^3689^1:12:0
 @q^3690^1:12:0
@@ -2530,6 +2541,7 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @q^4428^0:15:0
 @q^4440^1:12:0
 @q^4460^0:15:0
+@q^4461^1:7:1
 @q^4469^1:12:0
 @q^4473^1:12:0
 @q^4500^2:1:0
@@ -4460,14 +4472,18 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @c^286152^
 @a^92^122:1,142:2,143:1
 @a^232^146:1
+@a^588^45:1
 @a^595^44:1
 @a^672^169:1
 @a^681^46:4,47:1
 @a^682^49:2,69:4
 @a^683^48:3
+@a^685^45:2,65:6
 @a^697^66:3
-@a^702^46:5
+@a^702^46:9
+@a^736^45:5,65:1
 @a^783^169:2
+@a^855^65:1
 @a^1047^196:1
 @a^1060^169:1
 @a^1783^309:1
@@ -4986,11 +5002,15 @@ GoldScout-export 9^0fk6k8tfpuoy^68
 @a^280423^127:1
 @a^280424^127:1
 @a^280427^107:1
+@t^588^1:81
 @t^681^4:242
 @t^682^6:692
 @t^683^3:290
+@t^685^8:477
 @t^697^3:328
-@t^702^5:278
+@t^702^8:416
+@t^736^6:465
+@t^855^1:116
 @t^1785^1:42
 @t^1787^8:1155
 @t^1789^5:473
