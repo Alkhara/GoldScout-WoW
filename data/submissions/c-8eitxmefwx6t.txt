@@ -1,4 +1,4 @@
-GoldScout-export 9^8eitxmefwx6t^46
+GoldScout-export 9^8eitxmefwx6t^47
 92^3^0^40^40^1418^0.1445^0.3607^3^Rock Elemental^4552:2:2,4627:3:3,4784:1:1,8150:2:2^
 598^18^0^0^0^0^0.0000^0.0000^0^^414:3:3,955:1:1,2589:3:4,2592:4:5,5212:1:1,211853:2:2^
 622^1^0^0^0^0^0.0000^0.0000^0^^211855:1:1^
@@ -310,6 +310,9 @@ GoldScout-export 9^8eitxmefwx6t^46
 4832^1^0^0^0^0^0.0000^0.0000^0^^2592:1:3,273846:1:1^
 4841^1^0^45^45^1445^0.4597^0.5519^1^Deadmire^5945:1:1^
 4842^1^0^0^0^0^0.0000^0.0000^0^^6688:1:1^
+4844^3^0^36^36^1418^0.4336^0.1190^3^Shadowforge Surveyor^4306:3:4,7666:1:1,8009:3:3,8188:1:1^
+4845^1^0^36^37^1418^0.3884^0.1179^1^Shadowforge Ruffian^^
+4856^1^0^36^36^1418^0.3784^0.1659^1^Stonevault Cave Hunter^^
 4887^1^0^0^0^0^0.0000^0.0000^0^^6907:1:1^
 4978^1^0^0^0^0^0.0000^0.0000^0^^9451:1:3,211855:1:1^
 5402^1^0^42^42^1443^0.2955^0.5212^1^Khan Hratha^6077:1:1^
@@ -863,6 +866,7 @@ GoldScout-export 9^8eitxmefwx6t^46
 @i^7447^Sentinel Bracers of Fire Protection
 @i^7457^Knight's Gauntlets of Strength
 @i^7485^Ranger Cord of the Beast
+@i^7666^Shattered Necklace
 @i^7682^Torturing Poker
 @i^7683^Bloody Brass Knuckles
 @i^7684^Bloodmage Mantle
@@ -882,9 +886,11 @@ GoldScout-export 9^8eitxmefwx6t^46
 @i^7848^Rock Elemental Shard
 @i^7909^Aquamarine
 @i^7912^Solid Stone
+@i^8009^Dentrium Power Stone
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
 @i^8183^Precision Bow
+@i^8188^Explosive Shotgun
 @i^8746^Interlaced Cowl
 @i^8749^Crochet Hat
 @i^9295^Recipe: Invisibility Potion
@@ -1488,6 +1494,7 @@ GoldScout-export 9^8eitxmefwx6t^46
 @q^7447^2:4:0
 @q^7457^2:4:0
 @q^7485^2:4:0
+@q^7666^2:12:0
 @q^7682^3:2:0
 @q^7683^3:2:0
 @q^7684^3:4:0
@@ -1507,9 +1514,11 @@ GoldScout-export 9^8eitxmefwx6t^46
 @q^7848^1:12:0
 @q^7909^2:7:1
 @q^7912^1:7:1
+@q^8009^1:12:0
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8183^2:2:0
+@q^8188^2:2:0
 @q^8746^0:4:0
 @q^8749^0:4:0
 @q^9295^2:9:0
@@ -2701,6 +2710,9 @@ GoldScout-export 9^8eitxmefwx6t^46
 @a^4719^25:1
 @a^4726^293:1
 @a^4841^229:1
+@a^4844^48:3
+@a^4845^47:1
+@a^4856^67:1
 @a^5402^205:1
 @a^5600^194:1
 @a^5760^311:1
@@ -2815,6 +2827,7 @@ GoldScout-export 9^8eitxmefwx6t^46
 @t^4716^2:219
 @t^4718^1:88
 @t^4719^1:17
+@t^4844^1:137
 @t^5600^1:45
 @t^5760^1:184
 @t^5771^1:15

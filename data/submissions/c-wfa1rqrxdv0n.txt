@@ -1,4 +1,4 @@
-GoldScout-export 9^wfa1rqrxdv0n^7
+GoldScout-export 9^wfa1rqrxdv0n^8
 2653^1^0^44^44^1425^0.3333^0.7550^1^Witherbark Sadist^^
 4196^12^0^49^50^1446^0.5453^0.6961^12^Silithid Swarm^^
 4323^22^0^41^42^1445^0.4619^0.6752^22^Searing Hatchling^4402:2:2,4460:6:6,6444:2:2^
@@ -27,11 +27,14 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 5855^2^0^46^48^1427^0.4371^0.5090^2^Magma Elemental^3857:1:1,4787:1:1^
 5856^1^0^43^45^1427^0.6702^0.3993^1^Glassweb Spider^12205:1:1^
 5858^6^0^47^49^1427^0.3301^0.3770^6^Searing Lava Spider^4585:6:6,12205:2:2,14227:1:2,248699:1:1^
+6506^1^0^49^50^1449^0.6590^0.7747^1^Ravasaur Runner^280459:1:1^
+6557^1^0^50^50^1449^0.4801^0.2597^1^Primal Ooze^20767:1:1^
 7767^1^0^45^45^1425^0.3610^0.7300^1^Witherbark Felhunter^^
 7768^3^0^25^25^1425^0.3553^0.6953^3^Witherbark Bloodling^^
 7769^26^0^45^45^1446^0.5479^0.7063^26^Hazzali Parasite^^
 8566^1^0^48^48^1427^0.3367^0.5143^1^Dark Iron Lookout^18960:1:1^
 8637^1^0^44^44^1427^0.6937^0.3618^1^Dark Iron Watchman^6149:1:1^
+9683^1^0^50^50^1449^0.7356^0.5424^1^Lar'korwi Mate^4587:1:1,11509:1:1^
 255898^1^0^38^39^2548^0.7673^0.7160^1^Murloc Oracle^^
 264850^6^0^48^50^1446^0.5418^0.7173^2^Hawk^^
 @i^1645^Moonberry Juice
@@ -45,6 +48,7 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 @i^4460^Ripped Wing Webbing
 @i^4552^Smooth Stone Chip
 @i^4585^Dripping Spider Mandible
+@i^4587^Tribal Raptor Feathers
 @i^4599^Cured Ham Steak
 @i^4787^Burning Pitch
 @i^5116^Long Tail Feather
@@ -57,6 +61,7 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
 @i^8749^Crochet Hat
+@i^11509^Ravasaur Pheromone Gland
 @i^12205^White Spider Meat
 @i^14227^Ironweb Spider Silk
 @i^15393^Jadefire Gloves of the Bear
@@ -65,9 +70,11 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 @i^18959^Smithing Tuyere
 @i^18960^Lookout's Spyglass
 @i^18969^Pristine Yeti Hide
+@i^20767^Scum Covered Bag
 @i^213544^Scroll: TOPAZ YORAK
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^262890^Sealed Artisan's Writ
+@i^280459^Crystal Infused Scale
 @q^1645^1:0:0
 @q^2799^1:12:0
 @q^3857^1:7:1
@@ -79,6 +86,7 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 @q^4460^0:15:0
 @q^4552^0:15:0
 @q^4585^0:15:0
+@q^4587^0:15:0
 @q^4599^1:0:0
 @q^4787^0:15:0
 @q^5116^1:7:1
@@ -91,6 +99,7 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8749^0:4:0
+@q^11509^1:12:0
 @q^12205^1:7:1
 @q^14227^1:7:1
 @q^15393^2:4:0
@@ -99,14 +108,17 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 @q^18959^1:12:0
 @q^18960^1:12:0
 @q^18969^1:12:0
+@q^20767^1:15:0
 @q^213544^1:0:0
 @q^248699^1:0:1
 @q^262890^3:0:0
+@q^280459^1:12:0
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
+@m^1449^Un'Goro Crater
 @m^2548^Riverglades
 @a^2653^306:1
 @a^4196^270:5,290:4,291:3
@@ -136,11 +148,14 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 @a^5855^167:1,250:1
 @a^5856^153:1
 @a^5858^127:2,145:1,146:1,166:2
+@a^6506^313:1
+@a^6557^109:1
 @a^7767^287:1
 @a^7768^267:1,287:2
 @a^7769^270:6,290:12,291:8
 @a^8566^206:1
 @a^8637^153:1
+@a^9683^214:1
 @a^255898^295:1
 @a^264850^290:2
 @t^2653^1:130
@@ -169,6 +184,7 @@ GoldScout-export 9^wfa1rqrxdv0n^7
 @t^5854^13:978
 @t^5855^2:202
 @t^5858^6:1063
+@t^6557^1:340
 @t^7767^1:101
 @t^7768^2:124
 @t^7769^25:480
