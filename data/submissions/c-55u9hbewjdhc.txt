@@ -1,4 +1,4 @@
-GoldScout-export 9^55u9hbewjdhc^54
+GoldScout-export 9^55u9hbewjdhc^55
 587^15^0^33^34^1434^0.2925^0.2044^15^Bloodscalp Warrior^1520:2:2,2592:1:2,3771:1:1,3782:1:1,3901:3:3,3915:5:5,4306:6:6^
 588^10^0^34^35^1434^0.2482^0.1175^10^Bloodscalp Scout^2592:1:1,2751:1:1,3781:1:1,3915:2:2,4306:3:4^
 595^7^0^34^35^1434^0.2433^0.1196^7^Bloodscalp Hunter^2738:1:1,3799:1:1,3802:1:1,3915:4:4,4306:1:1^
@@ -30,6 +30,8 @@ GoldScout-export 9^55u9hbewjdhc^54
 1142^10^0^36^37^1434^0.3665^0.3091^10^Mosh'Ogg Brute^2289:1:1,3385:1:1,4059:1:1,4338:3:3^
 1144^6^0^36^37^1434^0.3624^0.3085^6^Mosh'Ogg Witch Doctor^2740:1:1,3771:2:2,3778:1:1,4306:2:4,4338:1:1^
 1488^1^0^43^43^1434^0.3418^0.5064^1^Zanzil Zombie^6530:1:1^
+1529^2^0^9^10^1420^0.7514^0.6154^2^Bleeding Horror^3319:1:1,4604:1:1,4665:1:1^
+1532^2^0^10^11^1420^0.7514^0.6154^2^Wandering Spirit^2589:2:2,4604:1:1^
 1713^1^0^42^42^1434^0.3172^0.6032^1^Elder Shadowmaw Panther^1688:1:1,8146:1:1^
 2174^108^0^14^16^1439^0.3372^0.6908^108^Coastal Frenzy^537:41:41,2073:1:1,3036:1:1,3312:1:1,3314:1:1,4567:1:1,4874:19:19,5468:42:42,6361:20:28,14097:1:1,14116:1:1,211780:1:1,248683:1:1,249474:2:2^
 2240^1^0^33^33^1416^0.5470^0.6629^1^Syndicate Footpad^3601:1:1,248694:1:1^
@@ -511,6 +513,7 @@ GoldScout-export 9^55u9hbewjdhc^54
 @i^3304^Brackwater Gauntlets
 @i^3312^Ceremonial Leather Bracers
 @i^3314^Ceremonial Leather Gloves
+@i^3319^Short Sabre
 @i^3358^Khadgar's Whisker
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
@@ -617,9 +620,11 @@ GoldScout-export 9^55u9hbewjdhc^54
 @i^4599^Cured Ham Steak
 @i^4602^Moon Harvest Pumpkin
 @i^4603^Raw Spotted Yellowtail
+@i^4604^Forest Mushroom Cap
 @i^4606^Spongy Morel
 @i^4634^Iron Lockbox
 @i^4636^Strong Iron Lockbox
+@i^4665^Burnt Cloak
 @i^4721^Insignia Mantle
 @i^4731^Glyphed Epaulets
 @i^4734^Mistscape Mantle
@@ -1033,6 +1038,7 @@ GoldScout-export 9^55u9hbewjdhc^54
 @q^3304^1:4:0
 @q^3312^1:4:0
 @q^3314^2:4:0
+@q^3319^1:2:0
 @q^3358^1:7:1
 @q^3363^0:4:0
 @q^3365^0:4:0
@@ -1139,9 +1145,11 @@ GoldScout-export 9^55u9hbewjdhc^54
 @q^4599^1:0:0
 @q^4602^1:0:0
 @q^4603^1:7:1
+@q^4604^1:0:0
 @q^4606^1:0:0
 @q^4634^2:15:0
 @q^4636^2:15:0
+@q^4665^1:4:0
 @q^4721^2:4:0
 @q^4731^2:4:0
 @q^4734^2:4:0
@@ -1432,6 +1440,7 @@ GoldScout-export 9^55u9hbewjdhc^54
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
+@m^1420^Tirisfal Glades
 @m^1424^Hillsbrad Foothills
 @m^1434^Stranglethorn Vale
 @m^1439^Darkshore
@@ -2349,6 +2358,8 @@ GoldScout-export 9^55u9hbewjdhc^54
 @a^1142^127:10
 @a^1144^127:6
 @a^1488^206:1
+@a^1529^255:2
+@a^1532^255:2
 @a^1713^246:1
 @a^2174^246:5,266:54,267:10,286:36,287:2,306:1
 @a^2240^270:1
@@ -2591,6 +2602,8 @@ GoldScout-export 9^55u9hbewjdhc^54
 @t^1142^10:311
 @t^1144^6:597
 @t^1488^1:127
+@t^1529^1:4
+@t^1532^2:10
 @t^2667^11:172
 @t^3100^1:191
 @t^3110^13:746
