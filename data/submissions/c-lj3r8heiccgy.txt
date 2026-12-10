@@ -1,4 +1,4 @@
-GoldScout-export 9^lj3r8heiccgy^75
+GoldScout-export 9^lj3r8heiccgy^76
 6^10^0^1^2^1429^0.4815^0.3547^10^Alimaña kóbold^159:2:2,755:3:3,1364:2:2,1369:1:1,1374:1:1,2589:2:2,4536:1:1,247834:1:1^
 38^30^0^3^4^1429^0.5387^0.4672^30^Matona Defias^159:3:3,752:12:12,1374:1:1,1376:1:1,1378:1:1,1380:1:1,2070:3:3,2211:1:1,2589:7:7,2650:1:1,2654:1:1,2656:1:1,3363:1:1^
 69^1^0^2^2^1429^0.4904^0.3876^1^Lobo maderero^750:1:1,4865:1:1^
@@ -175,6 +175,8 @@ GoldScout-export 9^lj3r8heiccgy^75
 2925^1^0^45^46^1425^0.5099^0.6274^1^Aullador Melenargenta^12203:1:1,12208:1:1^
 2932^1^0^38^38^1418^0.3878^0.1899^1^Magregan Sombraprofunda^4635:1:1^
 2944^1^0^41^42^1418^0.6095^0.6850^1^Jefe Tho'grun^4640:1:1^
+3245^1^0^16^17^1413^0.6109^0.3355^1^Zancudo de llanura Ornery^4775:1:1,5469:1:1,17056:1:1^
+3928^1^0^20^20^1440^0.6772^0.7916^1^Babosa putrefacta^3676:1:1^
 3975^1^0^0^0^0^0.0000^0.0000^0^^7717:1:1,252897:1:1^
 3976^1^0^0^0^0^0.0000^0.0000^0^^10330:1:1^
 3977^1^0^0^0^0^0.0000^0.0000^0^^7722:1:1,254040:1:1^
@@ -238,6 +240,7 @@ GoldScout-export 9^lj3r8heiccgy^75
 5648^5^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4306:1:3,7909:1:1,9523:1:1^
 5649^6^0^0^0^0^0.0000^0.0000^0^^1520:3:3,3187:1:1,3938:1:1,4306:2:3,9242:1:1,9523:1:1^
 5650^4^0^0^0^0^0.0000^0.0000^0^^1520:2:2,3943:1:1,8151:1:1^
+5831^1^0^21^21^1413^0.6116^0.3359^1^Velocrín^285330:1:1^
 6123^26^0^10^11^1426^0.7721^0.6132^26^Espía Hierro Negro^159:3:3,1181:1:1,1415:1:1,1420:1:1,2589:5:7,3373:1:1,4540:1:1,7351:1:1,211785:1:1,274268:3:3^
 6124^2^0^11^11^1426^0.7792^0.6259^2^Capitán Beld^274268:1:1^
 6427^1^0^0^0^0^0.0000^0.0000^0^^4306:1:1^
@@ -688,6 +691,7 @@ GoldScout-export 9^lj3r8heiccgy^75
 @i^3667^Carne de crocolisco tierna
 @i^3669^Goo gelatinoso
 @i^3671^Calavera inerte
+@i^3676^Icor baboso
 @i^3685^Huevo de raptor
 @i^3702^Vejiga de bilis de oso
 @i^3770^Pata de cordero
@@ -804,6 +808,7 @@ GoldScout-export 9^lj3r8heiccgy^75
 @i^5431^Petaca vacía
 @i^5446^Brazal elemental roto
 @i^5465^Pata de araña pequeña
+@i^5469^Carne de zancudo
 @i^5524^Almeja de concha espesa
 @i^5569^Algas
 @i^5571^Faltriquera negra pequeña
@@ -1098,6 +1103,7 @@ GoldScout-export 9^lj3r8heiccgy^75
 @i^279591^Cuchillo para cazar crocoliscos de Marek
 @i^280426^Saco de peces
 @i^281052^Pellejo de Ombassa
+@i^285330^Sello de zhebra
 @i^286325^Núcleo de Avala
 @i^286429^Cinturón para grandes panzas
 @i^286647^Corazón de cristal agotado
@@ -1353,6 +1359,7 @@ GoldScout-export 9^lj3r8heiccgy^75
 @q^3667^1:7:1
 @q^3669^0:15:0
 @q^3671^0:15:0
+@q^3676^0:15:0
 @q^3685^1:7:1
 @q^3702^0:15:0
 @q^3770^1:0:0
@@ -1469,6 +1476,7 @@ GoldScout-export 9^lj3r8heiccgy^75
 @q^5431^0:15:0
 @q^5446^0:15:0
 @q^5465^1:7:1
+@q^5469^1:7:1
 @q^5524^1:7:0
 @q^5569^0:15:0
 @q^5571^1:1:0
@@ -1763,10 +1771,12 @@ GoldScout-export 9^lj3r8heiccgy^75
 @q^279591^1:12:0
 @q^280426^1:12:0
 @q^281052^1:12:0
+@q^285330^3:4:0
 @q^286325^1:12:0
 @q^286429^3:4:0
 @q^286647^1:12:0
 @q^287002^3:4:0
+@m^1413^Los Baldíos
 @m^1414^Kalimdor
 @m^1415^Reinos del Este
 @m^1416^Montañas de Alterac
@@ -1778,6 +1788,7 @@ GoldScout-export 9^lj3r8heiccgy^75
 @m^1432^Loch Modan
 @m^1434^Vega de Tuercespina
 @m^1437^Los Humedales
+@m^1440^Vallefresno
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1446^Tanaris
@@ -3703,6 +3714,8 @@ GoldScout-export 9^lj3r8heiccgy^75
 @a^2925^250:1
 @a^2932^67:1
 @a^2944^272:1
+@a^3245^132:1
+@a^3928^313:1
 @a^4260^88:1
 @a^4466^249:1
 @a^4467^269:1
@@ -3727,6 +3740,7 @@ GoldScout-export 9^lj3r8heiccgy^75
 @a^5617^132:2,151:2
 @a^5618^132:5
 @a^5623^132:2,171:1
+@a^5831^132:1
 @a^6123^235:1,255:25
 @a^6124^255:2
 @a^7327^290:1

@@ -1,4 +1,4 @@
-GoldScout-export 9^wgcqozlp4rei^79
+GoldScout-export 9^wgcqozlp4rei^80
 6^12^0^1^2^1429^0.4770^0.3580^12^Kobold Vermin^755:3:3,1368:1:1,2589:1:1,2652:1:1,4536:1:1,247839:3:3^
 38^20^0^3^4^1429^0.5346^0.4829^20^Defias Thug^159:1:1,752:15:15,1364:1:1,1366:1:1,1367:2:2,1368:1:1,1374:2:2,2070:4:4,2589:7:7^
 40^6^0^6^7^1429^0.4009^0.8009^6^Kobold Miner^773:1:1,1417:1:1,2589:4:7,2770:1:1,4536:2:2^
@@ -173,7 +173,8 @@ GoldScout-export 9^wgcqozlp4rei^79
 5618^12^0^41^42^1446^0.6194^0.2803^12^Wastewander Bandit^3927:2:2,4005:1:1,4306:3:4,8483:1:1,213544:1:1^
 5623^6^0^44^45^1446^0.6047^0.3791^6^Wastewander Assassin^3940:1:1,4306:1:2,4338:1:1,8483:3:3,213543:1:1^
 5643^1^0^36^36^1443^0.5313^0.2938^1^Tyranis Malem^6767:1:1^
-7086^151^0^49^50^1448^0.3975^0.7081^151^Cursed Ooze^3671:12:12,3676:17:17,3962:1:1,3963:1:1,4006:1:1,8751:1:1,14279:1:1,15216:1:1,20763:36:36,20767:23:23,213547:1:1,248699:1:1^
+7086^222^0^49^50^1448^0.3953^0.7100^222^Cursed Ooze^3671:15:15,3676:30:30,3938:1:1,3962:1:1,3963:1:1,4000:1:1,4006:1:1,4020:1:1,4023:1:1,4025:1:1,8751:1:1,14279:1:1,15216:1:1,15323:1:1,20763:51:51,20767:34:34,213543:1:1,213547:1:1,248697:1:1,248699:1:1^
+7109^2^0^50^50^1448^0.3868^0.6980^2^Jadefire Felsworn^4338:1:3,12662:1:1^
 7725^22^0^42^43^1444^0.6666^0.4694^22^Grimtotem Raider^1645:1:1,4306:4:6,4338:3:4,4601:2:2,248691:1:1^
 7726^14^0^41^42^1444^0.6675^0.4694^14^Grimtotem Naturalist^4087:1:1,4338:5:9,4601:1:1^
 7727^7^0^43^44^1444^0.6725^0.4680^7^Grimtotem Shaman^4306:1:1,4338:1:2^
@@ -414,10 +415,12 @@ GoldScout-export 9^wgcqozlp4rei^79
 @i^3963^Thick Leather Bracers
 @i^3986^Protective Pavise
 @i^3989^Blocking Targe
+@i^4000^Overlinked Chain Belt
 @i^4005^Overlinked Chain Pants
 @i^4006^Overlinked Chain Shoulderpads
 @i^4017^Sharp Shortsword
 @i^4019^Heavy Flint Axe
+@i^4020^Splintering Battle Axe
 @i^4021^Blunting Mace
 @i^4022^Crushing Maul
 @i^4023^Fine Pointed Dagger
@@ -587,6 +590,7 @@ GoldScout-export 9^wgcqozlp4rei^79
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12359^Thorium Bar
+@i^12662^Demonic Rune
 @i^13422^Stonescale Eel
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
@@ -614,6 +618,7 @@ GoldScout-export 9^wgcqozlp4rei^79
 @i^15215^Furious Falchion of Intellect
 @i^15216^Rune Sword of the Wolf
 @i^15234^Greater Scythe of the Whale
+@i^15323^Percussion Shotgun of the Bandit
 @i^15552^Thick Scale Shield of Fire Protection
 @i^15599^Ancient Greaves of the Whale
 @i^15750^Sceptre of Light
@@ -656,6 +661,7 @@ GoldScout-export 9^wgcqozlp4rei^79
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
+@i^248697^Waylaid Crate: Artisan Ore
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248710^Waylaid Crate: Expert Parts
 @i^248713^Waylaid Crate: Artisan Parts
@@ -842,10 +848,12 @@ GoldScout-export 9^wgcqozlp4rei^79
 @q^3963^0:4:0
 @q^3986^0:4:0
 @q^3989^0:4:0
+@q^4000^0:4:0
 @q^4005^0:4:0
 @q^4006^0:4:0
 @q^4017^0:2:0
 @q^4019^0:2:0
+@q^4020^0:2:0
 @q^4021^0:2:0
 @q^4022^0:2:0
 @q^4023^0:2:0
@@ -1015,6 +1023,7 @@ GoldScout-export 9^wgcqozlp4rei^79
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12359^1:7:1
+@q^12662^2:7:1
 @q^13422^1:7:1
 @q^13443^1:0:0
 @q^13446^1:0:0
@@ -1042,6 +1051,7 @@ GoldScout-export 9^wgcqozlp4rei^79
 @q^15215^2:2:0
 @q^15216^2:2:0
 @q^15234^2:2:0
+@q^15323^2:2:0
 @q^15552^2:4:0
 @q^15599^2:4:0
 @q^15750^1:12:0
@@ -1084,6 +1094,7 @@ GoldScout-export 9^wgcqozlp4rei^79
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248695^1:0:1
+@q^248697^1:0:1
 @q^248699^1:0:1
 @q^248710^2:0:1
 @q^248713^2:0:1
@@ -3117,7 +3128,8 @@ GoldScout-export 9^wgcqozlp4rei^79
 @a^5618^91:1,92:5,112:1,132:5
 @a^5623^132:1,151:4,152:1
 @a^5643^110:1
-@a^7086^268:31,287:100,288:20
+@a^7086^267:8,268:31,287:159,288:24
+@a^7109^267:2
 @a^7725^193:22
 @a^7726^193:14
 @a^7727^193:7
@@ -3308,7 +3320,8 @@ GoldScout-export 9^wgcqozlp4rei^79
 @t^5617^15:517
 @t^5618^10:317
 @t^5623^6:367
-@t^7086^147:3857
+@t^7086^217:5144
+@t^7109^2:203
 @t^7725^22:1832
 @t^7726^14:413
 @t^7727^7:123
