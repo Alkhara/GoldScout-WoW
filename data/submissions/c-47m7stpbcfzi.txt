@@ -1,4 +1,4 @@
-GoldScout-export 9^47m7stpbcfzi^4
+GoldScout-export 9^47m7stpbcfzi^5
 2230^1^0^1^1^1424^0.6251^0.1957^1^Umpi^^
 3035^1^0^8^8^1412^0.3591^0.3706^1^Flatland Cougar^4814:1:1^
 3752^7^0^29^30^1440^0.7826^0.4563^7^Xavian Rogue^1780:1:1,3770:1:1,4306:2:4,5481:1:1^
@@ -16,6 +16,11 @@ GoldScout-export 9^47m7stpbcfzi^4
 3820^1^0^25^25^1440^0.7093^0.5444^1^Wildthorn Venomspitter^2251:1:1,3174:1:1^
 3821^8^0^28^29^1440^0.8258^0.4727^8^Wildthorn Lurker^878:3:3,1081:3:3,1288:3:3,2251:3:3,3174:3:3,3182:1:1^
 3825^1^0^28^28^1440^0.7742^0.5527^1^Ghostpaw Alpha^5635:1:1^
+4140^10^0^31^32^1441^0.7440^0.5709^10^Scorpid Reaver^1288:1:1,5794:6:6,12037:4:4,19937:2:2,19938:2:2^
+4142^14^0^30^31^1441^0.7210^0.5708^14^Sparkleshell Tortoise^3712:7:7,4555:4:4,4556:2:2,4634:1:1,5795:8:8,6308:1:2,248689:1:1^
+4147^18^0^30^31^1441^0.7374^0.5863^18^Saltstone Basilisk^1701:7:7,1702:6:6,5635:2:2,11384:8:8,11385:4:4^
+4151^6^0^32^33^1441^0.7899^0.6037^6^Saltstone Crystalhide^1701:3:3,1702:3:3,14210:1:1^
+4154^10^0^30^32^1441^0.7414^0.5929^10^Salt Flats Scavenger^729:4:4,3399:2:2,5114:4:4,5115:1:1,5116:2:2,5848:10:10,11416:2:2,12037:1:1,17056:5:5^
 8996^5^0^26^27^1440^0.8126^0.5043^5^Voidwalker Minion^^
 12922^3^0^27^27^1440^0.8105^0.5040^3^Imp Minion^^
 264079^6^0^27^28^1412^0.3349^0.1014^6^Gloomrise Hatchling^3167:6:6^
@@ -23,11 +28,14 @@ GoldScout-export 9^47m7stpbcfzi^4
 264082^1^0^30^30^1412^0.3370^0.0691^1^Broodmother Valraxx^273658:1:1^
 264083^5^0^28^29^1412^0.3410^0.0925^5^Gloomrise Soldier^1081:2:2,3174:2:2,5465:2:2^
 264096^1^0^28^29^1412^0.3273^0.0881^1^Gnawed Corpse^273001:1:1^
+@i^729^Stringy Vulture Meat
 @i^878^Fist-sized Spinneret
 @i^1081^Crisp Spider Meat
 @i^1205^Melon Juice
 @i^1288^Large Venom Sac
 @i^1475^Small Venom Sac
+@i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^1705^Lesser Moonstone
 @i^1780^Cross-stitched Sandals
 @i^1786^Cross-stitched Vest
@@ -41,34 +49,58 @@ GoldScout-export 9^47m7stpbcfzi^4
 @i^3167^Thick Spider Hair
 @i^3174^Spider Ichor
 @i^3182^Spider's Silk
+@i^3399^Vulture Talon
 @i^3702^Bear Gall Bladder
+@i^3712^Turtle Meat
 @i^3730^Big Bear Meat
 @i^3770^Mutton Chop
 @i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
+@i^4634^Iron Lockbox
 @i^4814^Discolored Fang
+@i^5114^Severed Talon
+@i^5115^Broken Wishbone
+@i^5116^Long Tail Feather
 @i^5465^Small Spider Leg
 @i^5471^Stag Meat
 @i^5481^Satyr Horns
 @i^5635^Sharp Claw
+@i^5794^Salty Scorpid Venom
+@i^5795^Hardened Tortoise Shell
+@i^5848^Hollow Vulture Bone
+@i^6308^Raw Bristle Whisker Catfish
 @i^8184^Firestarter
+@i^11384^Broken Basilisk Teeth
+@i^11385^Basilisk Scale
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
+@i^11416^Delicate Ribcage
 @i^12009^Tundra Ring of Stamina
+@i^12037^Mystery Meat
+@i^14210^Vital Cape of the Owl
 @i^15347^Pathfinder Belt of the Elder
 @i^16647^Shredder Operating Manual - Page 3
 @i^16648^Shredder Operating Manual - Page 4
 @i^16649^Shredder Operating Manual - Page 5
 @i^16650^Shredder Operating Manual - Page 6
 @i^16653^Shredder Operating Manual - Page 9
+@i^17056^Light Feather
+@i^19937^Small Scorpid Claw
+@i^19938^Heavy Scorpid Leg
+@i^248689^Waylaid Crate: Journeyman Curiosities
 @i^273001^Gloomrise Toxin Sample
 @i^273181^Crystalline Silk
 @i^273658^Bloody Parchment
+@q^729^1:7:1
 @q^878^0:7:0
 @q^1081^1:7:1
 @q^1205^1:0:0
 @q^1288^1:7:1
 @q^1475^1:7:1
+@q^1701^0:15:0
+@q^1702^0:15:0
 @q^1705^2:7:1
 @q^1780^0:4:0
 @q^1786^0:4:0
@@ -82,32 +114,54 @@ GoldScout-export 9^47m7stpbcfzi^4
 @q^3167^0:15:0
 @q^3174^1:7:1
 @q^3182^1:7:1
+@q^3399^0:15:0
 @q^3702^0:15:0
+@q^3712^1:7:1
 @q^3730^1:7:1
 @q^3770^1:0:0
 @q^3931^0:15:0
 @q^4306^1:7:1
+@q^4555^0:15:0
+@q^4556^0:15:0
+@q^4634^2:15:0
 @q^4814^0:15:0
+@q^5114^0:15:0
+@q^5115^0:15:0
+@q^5116^1:7:1
 @q^5465^1:7:1
 @q^5471^1:7:1
 @q^5481^1:12:0
 @q^5635^1:7:1
+@q^5794^1:12:0
+@q^5795^1:12:0
+@q^5848^1:12:0
+@q^6308^1:7:1
 @q^8184^2:2:0
+@q^11384^0:15:0
+@q^11385^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
+@q^11416^0:15:0
 @q^12009^2:4:0
+@q^12037^1:7:1
+@q^14210^2:4:0
 @q^15347^2:4:0
 @q^16647^1:12:0
 @q^16648^1:12:0
 @q^16649^1:12:0
 @q^16650^1:12:0
 @q^16653^1:12:0
+@q^17056^1:15:1
+@q^19937^0:15:0
+@q^19938^0:15:0
+@q^248689^1:0:1
 @q^273001^1:12:0
 @q^273181^1:12:0
 @q^273658^1:15:0
 @m^1412^Mulgore
 @m^1424^Hillsbrad Foothills
 @m^1440^Ashenvale
+@m^1441^Thousand Needles
 @c^118^
 @c^724^
 @c^733^
@@ -1651,6 +1705,11 @@ GoldScout-export 9^47m7stpbcfzi^4
 @a^3820^214:1
 @a^3821^196:8
 @a^3825^235:1
+@a^4140^214:1,215:1,234:5,235:2,275:1
+@a^4142^214:2,234:10,254:2
+@a^4147^234:14,235:1,254:1,275:2
+@a^4151^235:2,255:2,256:2
+@a^4154^234:4,235:3,254:2,255:1
 @a^8996^196:1,216:4
 @a^12922^195:1,196:1,216:1
 @a^264079^26:3,46:3
@@ -1673,6 +1732,11 @@ GoldScout-export 9^47m7stpbcfzi^4
 @t^3820^1:21
 @t^3821^8:310
 @t^3825^1:59
+@t^4140^9:501
+@t^4142^14:934
+@t^4147^18:622
+@t^4151^6:296
+@t^4154^10:837
 @t^8996^5:287
 @t^12922^3:282
 @t^264079^5:262
