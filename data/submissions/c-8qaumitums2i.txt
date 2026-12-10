@@ -1,4 +1,4 @@
-GoldScout-export 9^8qaumitums2i^108
+GoldScout-export 9^8qaumitums2i^110
 92^6^0^39^40^1418^0.2532^0.5511^6^Rock Elemental^4552:2:2,4553:4:4,4627:3:3,4784:3:3,7067:1:1,7912:3:4,8150:3:3^
 232^1^0^23^23^1424^0.3312^0.3459^1^Farmer Ray^^
 587^3^0^33^34^1434^0.3228^0.1744^3^Bloodscalp Warrior^1519:1:1,1520:1:1,3901:1:1,3915:1:1,4306:2:4^
@@ -551,6 +551,9 @@ GoldScout-export 9^8qaumitums2i^108
 5053^12^0^0^0^0^0.0000^0.0000^0^^2924:4:4,3181:7:14,3401:7:16,6470:1:1^
 5055^3^0^0^0^0^0.0000^0.0000^0^^4604:1:1^
 5056^3^0^0^0^0^0.0000^0.0000^0^^6443:1:1,6444:2:2,17056:1:1^
+5249^5^0^40^41^1444^0.7247^0.3769^5^Woodpaw Mongrel^4306:1:2,4338:1:2,8705:1:1,9237:3:3^
+5251^5^0^41^42^1444^0.7262^0.3820^5^Woodpaw Trapper^4306:2:4,4338:1:2^
+5253^6^0^41^42^1444^0.7291^0.3810^6^Woodpaw Brute^4306:1:2,4338:2:3,9237:2:2^
 5422^7^0^40^41^1446^0.5519^0.3116^7^Scorpid Hunter^9442:7:7,12037:5:5,19935:1:1,19936:1:1,19937:1:1^
 5423^7^0^43^44^1446^0.5665^0.4123^7^Scorpid Tail Lasher^9442:7:7,12037:1:1,19935:1:1,19936:1:1,19937:3:3^
 5477^1^0^39^39^1435^0.3399^0.4048^1^Noboru the Cudgel^6196:1:1^
@@ -1392,10 +1395,12 @@ GoldScout-export 9^8qaumitums2i^108
 @i^8395^Pattern: Tough Scorpid Breastplate
 @i^8398^Pattern: Tough Scorpid Gloves
 @i^8483^Wastewander Water Pouch
+@i^8705^OOX-22 FE Distress Beacon
 @i^8723^Caliph Scorpidsting's Head
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
 @i^8750^Thick Leather Hat
+@i^9237^Woodpaw Gnoll Mane
 @i^9295^Recipe: Invisibility Potion
 @i^9355^Hoop Earring
 @i^9389^Revelosh's Spaulders of the Beast
@@ -2260,10 +2265,12 @@ GoldScout-export 9^8qaumitums2i^108
 @q^8395^2:9:0
 @q^8398^2:9:0
 @q^8483^1:12:0
+@q^8705^2:12:0
 @q^8723^1:12:0
 @q^8747^0:4:0
 @q^8748^0:4:0
 @q^8750^0:4:0
+@q^9237^1:12:0
 @q^9295^2:9:0
 @q^9355^0:15:0
 @q^9389^3:4:0
@@ -2521,6 +2528,7 @@ GoldScout-export 9^8qaumitums2i^108
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1443^Desolace
+@m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1456^Thunder Bluff
@@ -4558,6 +4566,9 @@ GoldScout-export 9^8qaumitums2i^108
 @a^5044^148:2
 @a^5045^148:1
 @a^5046^148:1
+@a^5249^154:5
+@a^5251^154:5
+@a^5253^154:6
 @a^5422^91:2,130:2,131:2,151:1
 @a^5423^150:2,171:5
 @a^5477^166:1
@@ -4857,6 +4868,9 @@ GoldScout-export 9^8qaumitums2i^108
 @t^5044^2:49
 @t^5045^1:8
 @t^5046^1:135
+@t^5249^4:260
+@t^5251^5:254
+@t^5253^5:121
 @t^5422^6:627
 @t^5423^7:310
 @t^5477^1:698

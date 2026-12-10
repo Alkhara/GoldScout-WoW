@@ -1,9 +1,10 @@
-GoldScout-export 9^xu9uwl775ic0^28
+GoldScout-export 9^xu9uwl775ic0^29
 589^2^0^14^15^1436^0.4345^0.6750^2^Saqueadora Defias^774:1:1,2589:1:2^
 590^3^0^14^14^1436^0.4353^0.6768^3^Despojador Defias^2589:1:1^
 2654^1^0^46^46^1425^0.3713^0.7166^1^Clamadora Secacorteza^4599:1:1^
 2970^1^0^7^9^1412^0.4130^0.5401^1^Aguilón^4775:1:1,7096:1:1^
-3098^6^0^1^2^1411^0.4447^0.7069^6^Jabalí jaspeado^117:2:2,1380:1:1,4865:3:3,7098:1:1^
+3098^10^0^1^2^1411^0.4447^0.7085^10^Jabalí jaspeado^117:3:3,1374:1:1,1380:1:1,2652:1:1,4865:4:4,7098:3:3^
+3124^1^0^3^3^1411^0.4477^0.7213^1^Trabajador escórpido^7100:1:1^
 3560^7^0^56^57^2482^0.2344^0.6736^7^Guarda de sanación^^
 3836^1^0^44^44^1432^0.1815^0.8404^1^Montaraz Guijarro^^
 5226^4^0^0^0^0^0.0000^0.0000^0^^6444:2:2,6826:2:2^
@@ -210,12 +211,14 @@ GoldScout-export 9^xu9uwl775ic0^28
 @i^117^Cecina dura
 @i^774^Malaquita
 @i^1074^Punta de pata de araña dura
+@i^1374^Zapatos deshilachados
 @i^1380^Toga deshilachada
 @i^1520^Sudor trol
 @i^1608^Maza Trituracráneos del águila
 @i^1688^Cola blanda larga
 @i^2450^Brezospina
 @i^2589^Paño de lino
+@i^2652^Capa de anillas endeble
 @i^3669^Goo gelatinoso
 @i^3671^Calavera inerte
 @i^3676^Icor baboso
@@ -277,6 +280,7 @@ GoldScout-export 9^xu9uwl775ic0^28
 @i^7081^Aliento del Viento
 @i^7096^Pluma arrancada
 @i^7098^Colmillo astillado
+@i^7100^Icor pegajoso
 @i^7909^Aguamarina
 @i^7910^Rubí estrella
 @i^7912^Piedra sólida
@@ -458,12 +462,14 @@ GoldScout-export 9^xu9uwl775ic0^28
 @q^117^1:0:0
 @q^774^2:7:1
 @q^1074^0:15:0
+@q^1374^0:4:0
 @q^1380^0:4:0
 @q^1520^0:15:0
 @q^1608^2:2:0
 @q^1688^0:15:0
 @q^2450^1:7:1
 @q^2589^1:7:1
+@q^2652^0:4:0
 @q^3669^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
@@ -525,6 +531,7 @@ GoldScout-export 9^xu9uwl775ic0^28
 @q^7081^1:7:1
 @q^7096^0:15:0
 @q^7098^0:15:0
+@q^7100^0:15:0
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
@@ -1489,7 +1496,8 @@ GoldScout-export 9^xu9uwl775ic0^28
 @a^590^268:3
 @a^2654^287:1
 @a^2970^208:1
-@a^3098^268:1,269:1,288:4
+@a^3098^268:1,269:1,288:8
+@a^3124^288:1
 @a^3560^264:7
 @a^3836^323:1
 @a^5243^175:1,194:2,195:3
@@ -1598,7 +1606,7 @@ GoldScout-export 9^xu9uwl775ic0^28
 @a^275174^93:1
 @t^589^2:10
 @t^590^2:163
-@t^3098^5:96
+@t^3098^8:168
 @t^3560^7:106
 @t^6499^1:236
 @t^6500^1:309
