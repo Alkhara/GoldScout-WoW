@@ -609,6 +609,14 @@ PICKPOCKET_ONLY = frozenset((
 ))
 
 
+# Items whose drop rate depends on the player, so a rate far from everyone else's says nothing about the upload.
+# compare() skips them like quest items. Mote of Unstable Magic: among 351 players with 100+ kills of the mobs
+# that drop it, 215 got it under 10% of the time and 11 got it 50 to 70% (checked 2026-12-10). It held four
+# uploads in two weeks, each from a player whose earlier accepted data showed the same high rate.
+NOT_COMPARED = frozenset((
+    274964,                       # Mote of Unstable Magic
+))
+
 class Outlier:
     """One rate compare() flagged: this player's drops of item from npc (key "i" loot, "pi" pickpocket) over
     attempts, against everyone else's theirs over other_attempts."""
@@ -645,8 +653,10 @@ def compare(result, others, quest_items=(), totals=None, minus=None):
     two proportions. Quest items (class QUEST_ITEM_CLASS in this export's item
     details, or in quest_items, from other players') aren't compared: they drop
     only while you're on the quest, so a player who isn't sees 0% where others
-    saw 40%, and they can't be sold, so their rates change no one's gold."""
-    skip = set(quest_items) | {item for item, meta in result.item_meta.items() if meta[1] == QUEST_ITEM_CLASS}
+    saw 40%, and they can't be sold, so their rates change no one's gold. Nor
+    are NOT_COMPARED items, whose rates depend on the player."""
+    skip = set(quest_items) | NOT_COMPARED | {item for item, meta in result.item_meta.items()
+                                             if meta[1] == QUEST_ITEM_CLASS}
     totals = tally(others) if totals is None else totals
     minus = minus or {}
     flagged = 0

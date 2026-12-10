@@ -281,6 +281,15 @@ class OutlierTests(unittest.TestCase):
         self.assertFalse(any("item 2674" in w for w in submission.compare(own, [self.OTHERS]).warnings))
 
 
+    def test_items_whose_rate_depends_on_the_player_are_not_compared(self):
+        # Mote of Unstable Magic: some players get it 50-70% of the time, most under 10%.
+        self.assertIn(274964, submission.NOT_COMPARED)
+        big = (CLATTERING.replace("3812^11^0", "3812^100^0").replace("^11^Clattering", "^100^Clattering")
+               .replace("2674:4:4", "2674:90:90"))
+        export = submission.parse("GoldScout-export 2^abcdefghijkl^3\n" + big)
+        with mock.patch.object(submission, "NOT_COMPARED", frozenset((2674,))):
+            self.assertFalse(any("item 2674" in w for w in submission.compare(export, [self.OTHERS]).warnings))
+
 class BotTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
