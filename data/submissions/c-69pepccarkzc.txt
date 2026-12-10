@@ -1,4 +1,4 @@
-GoldScout-export 9^69pepccarkzc^4
+GoldScout-export 9^69pepccarkzc^5
 1806^8^0^54^55^1422^0.6344^0.3642^8^Vile Slime^20763:1:1,20770:2:2^
 1808^16^0^55^56^1422^0.6215^0.3620^16^Devouring Ooze^8080:1:1,8081:1:1,13825:1:1,20763:2:2,20768:1:1,20770:3:3^
 1812^14^0^55^56^1422^0.6185^0.3687^14^Rotting Behemoth^3970:1:1,8948:1:1,10286:3:3,13825:1:1^
@@ -108,6 +108,15 @@ GoldScout-export 9^69pepccarkzc^4
 10814^1^0^0^0^0^0.0000^0.0000^0^^8952:1:1^
 11121^2^0^0^0^0^0.0000^0.0000^0^^276434:1:1,276455:1:1^
 12387^2^0^57^57^1422^0.6260^0.3740^2^Large Vile Slime^3671:1:1,20763:2:2^
+260152^2^0^0^0^0^0.0000^0.0000^0^^7080:1:1,14506:1:1^
+260154^1^0^0^0^0^0.0000^0.0000^0^^7076:1:1,7080:1:1^
+260451^2^0^0^0^0^0.0000^0.0000^0^^15296:1:1,279512:1:1^
+260455^2^0^0^0^0^0.0000^0.0000^0^^^
+266592^1^0^0^0^0^0.0000^0.0000^0^^14047:1:3,275985:1:1^
+266595^1^0^0^0^0^0.0000^0.0000^0^^^
+266749^1^0^0^0^0^0.0000^0.0000^0^^7080:1:1^
+271381^1^0^0^0^0^0.0000^0.0000^0^^275985:1:1^
+271405^1^0^0^0^0^0.0000^0.0000^0^^12662:1:1^
 @i^1074^Hard Spider Leg Tip
 @i^2449^Earthroot
 @i^2450^Briarthorn
@@ -135,7 +144,9 @@ GoldScout-export 9^69pepccarkzc^4
 @i^5758^Mithril Lockbox
 @i^5759^Thorium Lockbox
 @i^6530^Nightcrawlers
+@i^7076^Essence of Earth
 @i^7078^Essence of Fire
+@i^7080^Essence of Water
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7912^Solid Stone
@@ -198,6 +209,7 @@ GoldScout-export 9^69pepccarkzc^4
 @i^12587^Eye of Rend
 @i^12608^Butcher's Apron
 @i^12654^Doomshot
+@i^12662^Demonic Rune
 @i^12693^Plans: Thorium Boots
 @i^12735^Frayed Abomination Stitching
 @i^12803^Living Essence
@@ -231,6 +243,7 @@ GoldScout-export 9^69pepccarkzc^4
 @i^14300^Bonecaster's Cape of the Beast
 @i^14452^Highborne Pauldrons
 @i^14496^Pattern: Felcloth Hood
+@i^14506^Pattern: Felcloth Robe
 @i^14803^Bloodlust Belt
 @i^14972^Glorious Sabatons of Agility
 @i^15229^Blesswind Hammer of the Hierophant
@@ -238,6 +251,7 @@ GoldScout-export 9^69pepccarkzc^4
 @i^15267^Brutehammer of Fire Protection
 @i^15276^Magus Long Staff of the Boar
 @i^15294^Siege Bow of the Champion
+@i^15296^Hawkeye Bow of the Monkey
 @i^15389^Jadefire Sabatons of the Bandit
 @i^16250^Formula: Enchant Weapon - Superior Striking
 @i^16675^Beaststalker's Boots
@@ -280,8 +294,10 @@ GoldScout-export 9^69pepccarkzc^4
 @i^272019^Bronzebeard Wedding Contract
 @i^273122^Blueprint: Molten Foundry
 @i^273131^Bottled Screams
+@i^275985^Unsullied Owl Statuette
 @i^276434^Black Guard Skullcap
 @i^276455^Swordsmith Mitts
+@i^279512^Ring of Feral Hunger
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
 @q^1074^0:15:0
@@ -311,7 +327,9 @@ GoldScout-export 9^69pepccarkzc^4
 @q^5758^2:15:0
 @q^5759^2:15:0
 @q^6530^1:0:0
+@q^7076^2:7:1
 @q^7078^2:7:1
+@q^7080^2:7:1
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
@@ -374,6 +392,7 @@ GoldScout-export 9^69pepccarkzc^4
 @q^12587^3:4:0
 @q^12608^3:4:0
 @q^12654^3:6:0
+@q^12662^2:7:1
 @q^12693^2:9:0
 @q^12735^2:12:0
 @q^12803^2:7:1
@@ -407,6 +426,7 @@ GoldScout-export 9^69pepccarkzc^4
 @q^14300^2:4:0
 @q^14452^2:4:0
 @q^14496^2:9:0
+@q^14506^2:9:0
 @q^14803^2:4:0
 @q^14972^2:4:0
 @q^15229^2:2:0
@@ -414,6 +434,7 @@ GoldScout-export 9^69pepccarkzc^4
 @q^15267^2:2:0
 @q^15276^2:2:0
 @q^15294^2:2:0
+@q^15296^2:2:0
 @q^15389^2:4:0
 @q^16250^2:9:0
 @q^16675^3:4:0
@@ -456,8 +477,10 @@ GoldScout-export 9^69pepccarkzc^4
 @q^272019^3:12:0
 @q^273122^2:9:0
 @q^273131^2:15:1
+@q^275985^3:15:0
 @q^276434^3:4:0
 @q^276455^3:4:0
+@q^279512^4:4:0
 @q^281017^1:0:0
 @q^281018^1:0:0
 @m^1422^Western Plaguelands

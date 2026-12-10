@@ -1,4 +1,4 @@
-GoldScout-export 9^r2ulpeec7gk4^60
+GoldScout-export 9^r2ulpeec7gk4^61
 587^30^0^33^34^1434^0.2981^0.1987^30^Bloodscalp Warrior^1519:2:2,1520:4:4,1710:1:1,2592:1:2,2742:1:1,2745:1:1,2750:1:1,3771:1:1,3786:1:1,3795:2:2,3901:4:4,3915:9:9,4306:5:7,213545:1:1,213546:1:1,248690:1:1^
 681^4^0^30^31^1434^0.3363^0.1075^4^Young Stranglethorn Tiger^1686:3:3,12202:1:1,211853:1:1^
 682^8^0^32^33^1434^0.4380^0.1543^8^Stranglethorn Tiger^1686:7:7,1687:1:1,12202:3:3,213544:1:1^
@@ -313,6 +313,7 @@ GoldScout-export 9^r2ulpeec7gk4^60
 253195^1^0^8^9^2521^0.6177^0.6643^1^Al'Aketh Preacher^1433:1:1,252022:1:1^
 254588^9^0^8^9^2521^0.6398^0.6128^9^Windsong Crawler^1415:1:1,1417:1:1,1423:1:1,2675:7:7,4873:3:3,4874:6:6,257941:6:6^
 254589^1^0^8^8^2521^0.4267^0.5216^1^Vulgara the Insatiable^257942:1:1^
+256383^12^0^35^36^2548^0.4567^0.7969^12^Meadowsbrook Farmhand^3787:1:1,4306:4:7,6417:1:1,11970:1:1^
 256433^2^0^32^33^2548^0.3775^0.6115^2^Woodworker^2592:1:2,4306:1:1^
 256434^26^0^37^38^2548^0.3987^0.6353^26^Turner's Mill Lumberjack^4057:1:1,4065:1:1,4306:9:18,263972:10:10^
 256798^1^0^38^38^2548^0.5069^0.5403^1^Twilight Neophyte^^
@@ -322,6 +323,7 @@ GoldScout-export 9^r2ulpeec7gk4^60
 257521^6^0^5^6^2521^0.4632^0.3848^6^High Order Apprentice^118:3:3,159:1:1,1413:1:1,2589:4:6,4540:2:2^
 257532^1^0^6^6^2521^0.3938^0.4852^1^Windshaper Novice Seer^4540:1:1^
 258963^1^0^36^36^2548^0.4107^0.6382^1^Hurley^^
+259046^6^0^38^39^2548^0.5761^0.4323^6^Freshwater Crocolisk^770:4:4,3795:1:1,3807:1:1^
 260429^1^0^39^39^1434^0.4291^0.2069^1^Venture Co. Agent^1179:1:1^
 263343^1^0^38^38^2548^0.6864^0.4785^1^Low Plains Buzzard^3404:1:1^
 264079^3^0^27^28^1412^0.3352^0.1022^3^Gloomrise Hatchling^3167:3:3^
@@ -535,11 +537,13 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @i^3781^Broad Claymore
 @i^3785^Keen Axe
 @i^3786^Shiny Dirk
+@i^3787^Stone Club
 @i^3792^Interlaced Belt
 @i^3794^Interlaced Bracers
 @i^3795^Interlaced Cloak
 @i^3796^Interlaced Gloves
 @i^3799^Interlaced Vest
+@i^3807^Hardened Leather Tunic
 @i^3817^Reinforced Buckler
 @i^3820^Stranglekelp
 @i^3827^Mana Potion
@@ -669,6 +673,7 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @i^6362^Raw Rockscale Cod
 @i^6370^Blackmouth Oil
 @i^6391^Pattern: Stylish Green Shirt
+@i^6417^Aurora Cloak
 @i^6438^Dull Elemental Bracer
 @i^6443^Deviate Hide
 @i^6444^Forked Tongue
@@ -719,6 +724,7 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @i^11407^Torn Bear Pelt
 @i^11416^Delicate Ribcage
 @i^11969^Jacinth Circle of Stamina
+@i^11970^Spinel Ring of Strength
 @i^12028^Basalt Necklace of Intellect
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
@@ -1053,11 +1059,13 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @q^3781^0:2:0
 @q^3785^0:2:0
 @q^3786^0:2:0
+@q^3787^0:2:0
 @q^3792^0:4:0
 @q^3794^0:4:0
 @q^3795^0:4:0
 @q^3796^0:4:0
 @q^3799^0:4:0
+@q^3807^0:4:0
 @q^3817^0:4:0
 @q^3820^1:7:1
 @q^3827^1:0:0
@@ -1187,6 +1195,7 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @q^6362^1:7:1
 @q^6370^1:7:1
 @q^6391^2:9:0
+@q^6417^2:4:0
 @q^6438^0:15:0
 @q^6443^1:12:0
 @q^6444^0:15:0
@@ -1237,6 +1246,7 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @q^11407^1:12:0
 @q^11416^0:15:0
 @q^11969^2:4:0
+@q^11970^2:4:0
 @q^12028^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
@@ -3436,6 +3446,7 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @a^253195^272:1
 @a^254588^232:1,233:1,252:7
 @a^254589^208:1
+@a^256383^308:3,309:5,329:4
 @a^256433^247:2
 @a^256434^227:3,247:7,248:9,267:3,268:4
 @a^256798^210:1
@@ -3445,6 +3456,7 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @a^257521^149:5,169:1
 @a^257532^187:1
 @a^258963^248:1
+@a^259046^152:1,171:2,172:1,191:1,210:1
 @a^260429^88:1
 @a^263343^193:1
 @a^264079^26:1,46:2
@@ -3572,11 +3584,13 @@ GoldScout-export 9^r2ulpeec7gk4^60
 @t^252820^2:79
 @t^253195^1:162
 @t^254588^9:351
+@t^256383^11:578
 @t^256433^2:300
 @t^256434^26:1336
 @t^256966^1:81
 @t^256996^1:112
 @t^258963^1:47
+@t^259046^6:964
 @t^260429^1:59
 @t^269175^3:249
 @t^270664^1:17
