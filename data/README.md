@@ -1,9 +1,17 @@
 # Community drop data
 
 `submissions/` holds accepted `/gscout export` submissions, one file per
-contributor, named after their numeric GitHub user ID. Each file is rebuilt
-from validated data by `tools/data_bot.py`, never copied from the issue text.
-A newer export from the same player replaces their file.
+GoldScout install:
+
+- `c-<install ID>.txt`: shared by GoldScout Companion or the website's share
+  page (nearly all of them).
+- `<GitHub user ID>-<install ID>.txt`: shared with the GitHub "Share drop
+  data" form.
+
+Each file is rebuilt from validated data by `tools/data_bot.py`, never copied
+from the upload or issue text. A newer export from the same install replaces
+its file, and a companion upload wins over a form submission from the same
+install.
 
 `tools/merge_data.py` combines these files into `GoldScout/Data_Community.lua`.
 Contributions are covered by the [Contributor Terms](../docs/CONTRIBUTOR_TERMS.md).
