@@ -1,4 +1,4 @@
-GoldScout-export 9^brjols4y676f^14
+GoldScout-export 9^brjols4y676f^15
 114^1^0^14^15^1436^0.3741^0.5144^1^Harvest Watcher^1274:1:1,4359:1:1,255007:1:1^
 550^1^0^14^14^1436^0.4490^0.6993^1^Defias Messenger^2589:1:3^
 589^5^0^14^15^1436^0.4314^0.6998^5^Defias Pillager^2589:2:5,211785:1:1^
@@ -22,6 +22,7 @@ GoldScout-export 9^brjols4y676f^14
 1731^2^0^0^0^0^0.0000^0.0000^0^^814:1:1,1813:1:1^
 1732^7^0^0^0^0^0.0000^0.0000^0^^1787:1:1,1813:1:1,1817:1:1,1951:2:2,7608:1:1^
 1763^1^0^0^0^0^0.0000^0.0000^0^^273297:1:1^
+2321^2^0^11^13^1439^0.3852^0.5516^2^Foreststrider Fledgling^4775:1:1,5114:1:1,17056:2:2,211787:1:1^
 3100^1^0^8^8^1411^0.4602^0.1635^1^Elder Mottled Boar^769:1:1^
 3255^5^0^13^15^1413^0.5604^0.3893^5^Sunscale Screecher^4878:1:1,5123:2:2,5165:3:3^
 3425^8^0^14^15^1413^0.5844^0.4058^8^Savannah Prowler^5134:5:5,15011:1:1,211785:1:1,248682:1:1^
@@ -197,9 +198,11 @@ GoldScout-export 9^brjols4y676f^14
 @i^4602^Moon Harvest Pumpkin
 @i^4603^Raw Spotted Yellowtail
 @i^4637^Steel Lockbox
+@i^4775^Cracked Bill
 @i^4784^Lifeless Stone
 @i^4791^Enchanted Water
 @i^4878^Broken Bloodstained Bow
+@i^5114^Severed Talon
 @i^5123^Steel Arrowhead
 @i^5133^Seeping Gizzard
 @i^5134^Small Furry Paw
@@ -288,6 +291,7 @@ GoldScout-export 9^brjols4y676f^14
 @i^15222^Barbed Club of Holy Wrath
 @i^15244^Razor Blade of Agility
 @i^15386^Rageclaw Shoulder Pads of the Beast
+@i^17056^Light Feather
 @i^17058^Fish Oil
 @i^17703^Celebrian Diamond
 @i^17730^Gatorbite Axe
@@ -302,6 +306,7 @@ GoldScout-export 9^brjols4y676f^14
 @i^20767^Scum Covered Bag
 @i^21150^Iron Bound Trunk
 @i^211785^Scroll: CWAL
+@i^211787^Scroll: LOWER PING WHOMEVER
 @i^211853^Scroll: VOCE WELL
 @i^213544^Scroll: TOPAZ YORAK
 @i^213546^Scroll: SHOOBEEDOOP
@@ -398,9 +403,11 @@ GoldScout-export 9^brjols4y676f^14
 @q^4602^1:0:0
 @q^4603^1:7:1
 @q^4637^2:15:0
+@q^4775^0:15:0
 @q^4784^0:15:0
 @q^4791^1:0:0
 @q^4878^0:15:0
+@q^5114^0:15:0
 @q^5123^0:15:0
 @q^5133^0:15:0
 @q^5134^1:12:0
@@ -489,6 +496,7 @@ GoldScout-export 9^brjols4y676f^14
 @q^15222^2:2:0
 @q^15244^2:2:0
 @q^15386^2:4:0
+@q^17056^1:15:1
 @q^17058^1:15:0
 @q^17703^1:12:0
 @q^17730^3:2:0
@@ -503,6 +511,7 @@ GoldScout-export 9^brjols4y676f^14
 @q^20767^1:15:0
 @q^21150^1:15:0
 @q^211785^1:0:0
+@q^211787^1:0:0
 @q^211853^1:0:0
 @q^213544^1:0:0
 @q^213546^1:0:0
@@ -537,6 +546,7 @@ GoldScout-export 9^brjols4y676f^14
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1436^Westfall
+@m^1439^Darkshore
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
@@ -1715,6 +1725,7 @@ GoldScout-export 9^brjols4y676f^14
 @a^625^308:1,328:3
 @a^626^328:1
 @a^824^308:4
+@a^2321^207:1,227:1
 @a^3100^69:1
 @a^3255^128:1,151:1,171:1,172:2
 @a^3425^151:2,171:6
@@ -1777,6 +1788,7 @@ GoldScout-export 9^brjols4y676f^14
 @a^11777^227:2
 @a^12046^228:1
 @a^14235^210:1
+@t^2321^1:55
 @t^3255^3:102
 @t^3425^7:434
 @t^4127^5:196

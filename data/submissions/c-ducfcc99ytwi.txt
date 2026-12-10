@@ -1,4 +1,4 @@
-GoldScout-export 9^ducfcc99ytwi^2
+GoldScout-export 9^ducfcc99ytwi^4
 8529^1^0^59^60^1423^0.7046^0.3571^1^Scourge Champion^12841:1:1^
 8532^9^0^58^59^1423^0.3323^0.4319^9^Diseased Flayer^8766:1:1,12841:2:2,13444:1:1,13821:1:1,14047:4:8^
 8539^3^0^57^58^1423^0.3437^0.4149^3^Eyeless Watcher^12841:2:2^
@@ -8,9 +8,18 @@ GoldScout-export 9^ducfcc99ytwi^2
 8550^31^0^59^60^1423^0.4354^0.4087^31^Shadowmage^8766:1:1,8932:1:1,10230:1:1,12841:9:9,13817:1:1,14047:20:36^
 8558^36^0^58^59^1423^0.3535^0.4190^36^Crypt Slayer^1074:6:6,4337:11:11,4585:11:11,10285:4:4,12841:14:14,14504:1:1,19441:4:4^
 8600^1^0^54^54^1423^0.3746^0.5641^1^Plaguebat^12223:1:1^
+11744^74^0^55^57^1451^0.3049^0.1751^74^Dust Stormer^7069:34:34,7081:25:25,7082:14:14,14321:1:1,14802:1:1,14813:1:1,14930:1:1,15179:1:1,15218:1:1,248695:1:1,248697:1:1,248699:1:1,262890:2:2^
+250873^4^0^1^1^2521^0.4410^0.2586^4^Juvenile Vuldren^1380:1:1,2672:1:1,4865:2:2,7073:2:2^
 @i^1074^Hard Spider Leg Tip
+@i^1380^Frayed Robe
+@i^2672^Stringy Wolf Meat
 @i^4337^Thick Spider's Silk
 @i^4585^Dripping Spider Mandible
+@i^4865^Ruined Pelt
+@i^7069^Elemental Air
+@i^7073^Broken Fang
+@i^7081^Breath of Wind
+@i^7082^Essence of Air
 @i^7972^Ichor of Undeath
 @i^8084^Light Plate Gloves
 @i^8753^Smooth Leather Helmet
@@ -28,12 +37,29 @@ GoldScout-export 9^ducfcc99ytwi^2
 @i^13821^Bulky Maul
 @i^13824^Recurve Long Bow
 @i^14047^Runecloth
+@i^14321^Resplendent Cloak of the Gorilla
 @i^14504^Pattern: Runecloth Shoulders
+@i^14802^Bloodlust Gauntlets
+@i^14813^Warstrike Cape
+@i^14930^Lofty Shield of the Hierophant
+@i^15179^Praetorian Padded Armor of the Eagle
+@i^15218^Crystal Sword of the Gorilla
 @i^19441^Huge Venom Sac
+@i^248695^Waylaid Crate: Earthly Artisan Herbs
+@i^248697^Waylaid Crate: Artisan Ore
+@i^248699^Waylaid Crate: Artisan Curiosities
+@i^262890^Sealed Artisan's Writ
 @i^264227^Schematic: EZ-Thro Dark Bomb
 @q^1074^0:15:0
+@q^1380^0:4:0
+@q^2672^1:7:1
 @q^4337^1:7:1
 @q^4585^0:15:0
+@q^4865^0:15:0
+@q^7069^1:7:1
+@q^7073^0:15:0
+@q^7081^1:7:1
+@q^7082^2:7:1
 @q^7972^1:7:1
 @q^8084^0:4:0
 @q^8753^0:4:0
@@ -51,10 +77,22 @@ GoldScout-export 9^ducfcc99ytwi^2
 @q^13821^0:2:0
 @q^13824^0:2:0
 @q^14047^1:7:1
+@q^14321^2:4:0
 @q^14504^2:9:0
+@q^14802^2:4:0
+@q^14813^2:4:0
+@q^14930^2:4:0
+@q^15179^2:4:0
+@q^15218^2:2:0
 @q^19441^1:7:1
+@q^248695^1:0:1
+@q^248697^1:0:1
+@q^248699^1:0:1
+@q^262890^3:0:0
 @q^264227^1:9:0
 @m^1423^Eastern Plaguelands
+@m^1451^Silithus
+@m^2521^Zephras Isle
 @c^118^
 @c^858^
 @c^929^
@@ -623,6 +661,8 @@ GoldScout-export 9^ducfcc99ytwi^2
 @a^8550^134:3,146:2,154:1,155:3,166:9,167:8,186:4,187:1
 @a^8558^134:1,146:2,166:21,167:10,186:2
 @a^8600^227:1
+@a^11744^45:1,46:13,65:19,66:27,85:13,86:1
+@a^250873^108:4
 @t^8532^8:249
 @t^8539^3:181
 @t^8542^3:22
@@ -631,4 +671,6 @@ GoldScout-export 9^ducfcc99ytwi^2
 @t^8550^31:991
 @t^8558^36:1375
 @t^8600^1:664
+@t^11744^70:10141
+@t^250873^3:30
 @l^0^enUS
