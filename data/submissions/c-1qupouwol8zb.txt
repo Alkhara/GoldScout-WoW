@@ -1,4 +1,4 @@
-GoldScout-export 9^1qupouwol8zb^87
+GoldScout-export 9^1qupouwol8zb^88
 92^3^0^39^40^1418^0.1500^0.3358^3^Rock Elemental^4553:1:1,4627:3:3,4784:1:1^
 587^8^0^33^34^1434^0.3086^0.1854^8^Bloodscalp Warrior^1520:1:1,2725:1:1,2734:1:1,3915:2:2,4306:1:2^
 588^1^0^34^35^1434^0.2600^0.0949^1^Bloodscalp Scout^3915:1:1^
@@ -321,6 +321,11 @@ GoldScout-export 9^1qupouwol8zb^87
 6391^3^0^0^0^0^0.0000^0.0000^0^^1705:1:1,2786:1:1,4542:1:1^
 6392^2^0^0^0^0^0.0000^0.0000^0^^1783:1:1,4306:2:3^
 6407^1^0^0^0^0^0.0000^0.0000^0^^2592:1:1^
+6509^2^0^48^49^1449^0.6851^0.3579^2^Bloodpetal Lasher^4607:1:1,11116:1:1^
+6510^1^0^51^52^1449^0.5502^0.2548^1^Bloodpetal Flayer^4606:1:1,4608:1:1^
+6511^1^0^49^50^1449^0.6604^0.3449^1^Bloodpetal Thresher^4606:1:1,11116:1:1^
+6512^2^0^52^53^1449^0.4277^0.4578^2^Bloodpetal Trapper^4606:1:1,11018:1:1^
+6519^1^0^53^54^1449^0.5189^0.2474^1^Tar Lord^14962:1:1^
 6575^6^0^0^0^0^0.0000^0.0000^0^^1803:1:1,2592:1:1,255730:1:1^
 6867^1^0^30^30^1417^0.2684^0.3036^1^Tracking Hound^^
 6906^1^0^0^0^0^0.0000^0.0000^0^^9399:1:160,9401:1:1^
@@ -440,6 +445,7 @@ GoldScout-export 9^1qupouwol8zb^87
 12225^1^0^0^0^0^0.0000^0.0000^0^^17740:1:1^
 12236^1^0^0^0^0^0.0000^0.0000^0^^17684:1:1,17703:1:1^
 12237^1^0^0^0^0^0.0000^0.0000^0^^4019:1:1,17767:1:1^
+12239^1^0^42^42^1414^0.3837^0.5739^1^Gelk^4338:1:2,17762:1:1^
 12240^1^0^43^43^1414^0.3851^0.5769^1^Kolk^8194:1:1,17684:1:1,17761:1:1^
 12241^1^0^43^43^1414^0.3923^0.5770^1^Magra^11998:1:1,17763:1:1^
 12242^1^0^0^0^0^0.0000^0.0000^0^^17764:1:1^
@@ -839,6 +845,7 @@ GoldScout-export 9^1qupouwol8zb^87
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
 @i^4607^Delicious Cave Mold
+@i^4608^Raw Black Truffle
 @i^4614^Pendant of Myzrael
 @i^4615^Blacklash's Bindings
 @i^4626^Small Stone Shard
@@ -1034,6 +1041,8 @@ GoldScout-export 9^1qupouwol8zb^87
 @i^10770^Mordresh's Lifeless Skull
 @i^10775^Carapace of Tuten'kash
 @i^10776^Silky Spider Cape
+@i^11018^Un'Goro Soil
+@i^11116^A Mangled Journal
 @i^11118^Archaedic Stone of Spirit
 @i^11206^Formula: Enchant Cloak - Lesser Agility
 @i^11208^Formula: Enchant Weapon - Demonslaying
@@ -1088,6 +1097,7 @@ GoldScout-export 9^1qupouwol8zb^87
 @i^14906^Brutish Belt of the Physician
 @i^14911^Brutish Boots of Agility
 @i^14917^Jade Gauntlets of the Whale
+@i^14962^High Chief's Legguards of Stamina
 @i^15161^Imposing Belt of Agility
 @i^15222^Barbed Club of Intellect
 @i^15226^Giant Club of Healing
@@ -1130,6 +1140,7 @@ GoldScout-export 9^1qupouwol8zb^87
 @i^17756^Shadowshard Fragment
 @i^17757^Amulet of Spirits
 @i^17761^Gem of the First Khan
+@i^17762^Gem of the Second Khan
 @i^17763^Gem of the Third Khan
 @i^17764^Gem of the Fourth Khan
 @i^17765^Gem of the Fifth Khan
@@ -1493,6 +1504,7 @@ GoldScout-export 9^1qupouwol8zb^87
 @q^4605^1:0:0
 @q^4606^1:0:0
 @q^4607^1:0:0
+@q^4608^1:0:0
 @q^4614^2:4:0
 @q^4615^1:12:0
 @q^4626^1:12:0
@@ -1688,6 +1700,8 @@ GoldScout-export 9^1qupouwol8zb^87
 @q^10770^3:4:0
 @q^10775^3:4:0
 @q^10776^3:4:0
+@q^11018^1:12:0
+@q^11116^2:15:0
 @q^11118^3:4:0
 @q^11206^2:9:0
 @q^11208^2:9:0
@@ -1742,6 +1756,7 @@ GoldScout-export 9^1qupouwol8zb^87
 @q^14906^2:4:0
 @q^14911^2:4:0
 @q^14917^2:4:0
+@q^14962^2:4:0
 @q^15161^2:4:0
 @q^15222^2:2:0
 @q^15226^2:2:0
@@ -1784,6 +1799,7 @@ GoldScout-export 9^1qupouwol8zb^87
 @q^17756^1:12:0
 @q^17757^1:12:0
 @q^17761^1:12:0
+@q^17762^1:12:0
 @q^17763^1:12:0
 @q^17764^1:12:0
 @q^17765^1:12:0
@@ -1933,6 +1949,7 @@ GoldScout-export 9^1qupouwol8zb^87
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1448^Felwood
+@m^1449^Un'Goro Crater
 @m^2548^Riverglades
 @m^2652^Shen'dralas
 @c^118^
@@ -2967,6 +2984,11 @@ GoldScout-export 9^1qupouwol8zb^87
 @a^5647^87:1
 @a^5780^210:1
 @a^6366^169:1
+@a^6509^133:1,154:1
+@a^6510^111:1
+@a^6511^133:1
+@a^6512^168:1,188:1
+@a^6519^90:1
 @a^6867^125:1
 @a^7092^168:1
 @a^7327^290:1
@@ -2998,6 +3020,7 @@ GoldScout-export 9^1qupouwol8zb^87
 @a^11786^227:1
 @a^11787^227:3
 @a^11788^227:2
+@a^12239^227:1
 @a^12240^227:1
 @a^12241^227:1
 @a^12865^369:1
