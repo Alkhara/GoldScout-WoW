@@ -1,4 +1,4 @@
-GoldScout-export 9^n8iz1edpamfa^61
+GoldScout-export 9^n8iz1edpamfa^62
 157^1^0^15^15^1436^0.3063^0.7639^1^Goretusk^769:1:1^
 232^2^0^23^23^1424^0.3342^0.3572^2^Farmer Ray^954:1:1,2589:1:3,4538:1:1^
 452^1^0^17^17^1436^0.5483^0.6169^1^Riverpaw Bandit^2592:1:1^
@@ -77,6 +77,11 @@ GoldScout-export 9^n8iz1edpamfa^61
 2525^1^0^30^30^1432^0.4443^0.1279^1^Mountaineer Barn^^
 2526^1^0^30^30^1432^0.4620^0.1459^1^Mountaineer Morlic^^
 2527^1^0^30^30^1432^0.4872^0.1438^1^Mountaineer Angst^^
+2559^8^0^30^31^1417^0.3167^0.2472^8^Highland Strider^3685:1:1,4461:6:6,4512:3:3,12184:1:1^
+2562^1^0^33^33^1417^0.3115^0.4496^1^Boulderfist Ogre^4306:1:1^
+2563^8^0^32^33^1417^0.4741^0.3285^8^Plains Creeper^878:2:2,1074:3:3,1081:1:1,2251:3:3,3182:1:1,278225:5:5^
+2565^5^0^35^36^1417^0.4210^0.2987^5^Giant Plains Creeper^878:2:2,1074:3:3,1081:5:5,2251:3:3,4585:1:1,278225:2:2^
+2578^3^0^31^32^1417^0.3997^0.2785^3^Young Mesa Buzzard^1464:1:1,5116:2:2,11416:1:1,11418:1:1^
 2623^5^0^32^33^1416^0.2442^0.5684^5^Spirit of Old^^
 2676^1^0^22^22^1442^0.6287^0.4083^1^Compact Harvest Reaper^^
 2959^1^0^8^8^1412^0.4155^0.4517^1^Prairie Stalker^2672:1:1,3300:1:1^
@@ -333,6 +338,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @i^954^Scroll of Strength
 @i^955^Scroll of Intellect
 @i^1015^Lean Wolf Flank
+@i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1180^Scroll of Stamina
@@ -354,6 +360,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @i^1413^Feeble Sword
 @i^1423^Worn Leather Pants
 @i^1425^Worn Leather Vest
+@i^1464^Buzzard Talon
 @i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1485^Pitchfork
@@ -465,6 +472,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @i^3671^Lifeless Skull
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
+@i^3685^Raptor Egg
 @i^3688^Bloodstone Oval
 @i^3689^Bloodstone Marble
 @i^3690^Bloodstone Shard
@@ -490,6 +498,8 @@ GoldScout-export 9^n8iz1edpamfa^61
 @i^4306^Silk Cloth
 @i^4414^Schematic: Portable Bronze Mortar
 @i^4428^Spider Palp
+@i^4461^Raptor Hide
+@i^4512^Highland Raptor Eye
 @i^4537^Tel'Abim Banana
 @i^4538^Snapvine Watermelon
 @i^4542^Moist Cornbread
@@ -500,6 +510,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @i^4564^Spiked Club of the Boar
 @i^4571^War Knife of Spirit
 @i^4576^Light Bow
+@i^4585^Dripping Spider Mandible
 @i^4604^Forest Mushroom Cap
 @i^4606^Spongy Morel
 @i^4607^Delicious Cave Mold
@@ -643,8 +654,10 @@ GoldScout-export 9^n8iz1edpamfa^61
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^11416^Delicate Ribcage
+@i^11418^Hollow Wing Bone
 @i^12007^Prairie Ring of the Gorilla
 @i^12037^Mystery Meat
+@i^12184^Raptor Flesh
 @i^12223^Meaty Bat Wing
 @i^12564^Assassination Note
 @i^12884^Arnak's Hoof
@@ -719,6 +732,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @i^271350^Tortured Soul
 @i^277277^Olgra's Adornments
 @i^277936^Glittering Sunstone
+@i^278225^Surgical Spidersilk
 @q^118^1:0:0
 @q^159^1:0:0
 @q^414^1:0:0
@@ -736,6 +750,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @q^954^1:0:0
 @q^955^1:0:0
 @q^1015^1:7:1
+@q^1074^0:15:0
 @q^1081^1:7:1
 @q^1179^1:0:0
 @q^1180^1:0:0
@@ -757,6 +772,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @q^1413^0:2:0
 @q^1423^0:4:0
 @q^1425^0:4:0
+@q^1464^0:15:0
 @q^1475^1:7:1
 @q^1476^0:15:0
 @q^1485^0:2:0
@@ -868,6 +884,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @q^3671^0:15:0
 @q^3674^0:15:0
 @q^3676^0:15:0
+@q^3685^1:7:1
 @q^3688^1:12:0
 @q^3689^1:12:0
 @q^3690^1:12:0
@@ -893,6 +910,8 @@ GoldScout-export 9^n8iz1edpamfa^61
 @q^4306^1:7:1
 @q^4414^2:9:0
 @q^4428^0:15:0
+@q^4461^1:7:1
+@q^4512^1:12:0
 @q^4537^1:0:0
 @q^4538^1:0:0
 @q^4542^1:0:0
@@ -903,6 +922,7 @@ GoldScout-export 9^n8iz1edpamfa^61
 @q^4564^2:2:0
 @q^4571^2:2:0
 @q^4576^2:2:0
+@q^4585^0:15:0
 @q^4604^1:0:0
 @q^4606^1:0:0
 @q^4607^1:0:0
@@ -1046,8 +1066,10 @@ GoldScout-export 9^n8iz1edpamfa^61
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^11416^0:15:0
+@q^11418^0:15:0
 @q^12007^2:4:0
 @q^12037^1:7:1
+@q^12184^1:7:1
 @q^12223^1:7:1
 @q^12564^1:12:0
 @q^12884^1:0:0
@@ -1122,11 +1144,13 @@ GoldScout-export 9^n8iz1edpamfa^61
 @q^271350^1:12:0
 @q^277277^1:12:0
 @q^277936^1:12:0
+@q^278225^1:12:0
 @m^1411^Durotar
 @m^1412^Mulgore
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
@@ -3516,6 +3540,11 @@ GoldScout-export 9^n8iz1edpamfa^61
 @a^2525^48:1
 @a^2526^49:1
 @a^2527^49:1
+@a^2559^65:1,66:2,85:3,130:1,145:1
+@a^2562^166:1
+@a^2563^85:1,105:1,130:2,131:1,145:1,152:1,153:1
+@a^2565^107:1,108:2,128:1,129:1
+@a^2578^85:2,152:1
 @a^2623^204:1,205:1,224:1,245:2
 @a^2676^172:1
 @a^2959^188:1
@@ -3814,6 +3843,11 @@ GoldScout-export 9^n8iz1edpamfa^61
 @t^2503^7:226
 @t^2526^1:75
 @t^2527^1:54
+@t^2559^8:398
+@t^2562^1:150
+@t^2563^7:357
+@t^2565^4:161
+@t^2578^3:202
 @t^2623^4:99
 @t^2676^1:45
 @t^2960^26:1612
