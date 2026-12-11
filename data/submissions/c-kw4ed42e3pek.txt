@@ -1,4 +1,4 @@
-GoldScout-export 9^kw4ed42e3pek^38
+GoldScout-export 9^kw4ed42e3pek^39
 48^8^0^21^22^1431^0.7938^0.6912^8^Skeletal Warrior^1205:1:1,1823:1:1,2589:2:4,2592:2:3,9782:1:1^
 203^6^0^22^23^1431^0.7988^0.6974^6^Skeletal Mage^2589:1:3,2592:1:1,4606:1:1^
 217^9^0^19^20^1431^0.5498^0.1886^9^Venom Web Spider^1081:6:6,1475:1:1,2251:2:2,3174:5:5,4428:1:1^
@@ -213,7 +213,9 @@ GoldScout-export 9^kw4ed42e3pek^38
 4842^1^0^0^0^0^0.0000^0.0000^0^^6688:1:1^
 4887^3^0^0^0^0^0.0000^0.0000^0^^3712:1:1,4556:1:1,5524:1:1,6907:1:1,15224:1:1,273839:2:2^
 4978^1^0^0^0^0^0.0000^0.0000^0^^15342:1:1^
+5475^1^0^48^48^1446^0.4731^0.6324^1^Dunemaul Warlock^4599:1:1,278186:1:1^
 5477^1^0^39^39^1435^0.5587^0.3613^1^Noboru the Cudgel^6196:1:1^
+5615^7^0^43^44^1446^0.5871^0.3922^7^Wastewander Rogue^1645:1:1,3927:1:1,4306:1:1,4338:1:1,8399:1:1,8483:5:5^
 5838^1^0^17^17^1413^0.5672^0.4371^1^Brokespear^^
 6132^1^0^23^24^1413^0.4264^0.9006^1^Razorfen Servitor^^
 6168^2^0^0^0^0^0.0000^0.0000^0^^6841:1:1,274155:2:2^
@@ -268,6 +270,8 @@ GoldScout-export 9^kw4ed42e3pek^38
 7361^1^0^0^0^0^0.0000^0.0000^0^^3770:1:1,3797:1:1,4306:1:2,274042:1:1^
 7603^15^0^0^0^0^0.0000^0.0000^0^^1205:1:1,1780:1:1,2592:2:3,4064:1:1,4306:1:2,6590:1:1,9309:6:6^
 7800^1^0^0^0^0^0.0000^0.0000^0^^4414:1:1,9492:1:1,9835:1:1,253980:1:1^
+7847^1^0^46^46^1446^0.5883^0.3921^1^Caliph Scorpidsting^8723:1:1^
+7857^2^0^44^45^1446^0.7484^0.4747^2^Southsea Dock Worker^4306:1:1,4338:1:1,20519:1:1^
 7872^4^0^33^34^1413^0.4784^0.9174^4^Death's Head Cultist^3778:1:1,4338:1:1,213547:1:1,262889:1:1^
 7873^6^0^33^34^1413^0.4799^0.9027^6^Razorfen Battleguard^4306:1:2^
 7874^2^0^33^34^1413^0.4794^0.9046^2^Razorfen Thornweaver^1708:1:1,3797:1:1^
@@ -622,6 +626,7 @@ GoldScout-export 9^kw4ed42e3pek^38
 @i^3901^Bloodscalp Tusk
 @i^3918^Singing Crystal Shard
 @i^3923^Water Elemental Bracers
+@i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3938^Crochet Bracers
 @i^3940^Crochet Gloves
@@ -798,6 +803,9 @@ GoldScout-export 9^kw4ed42e3pek^38
 @i^8365^Raw Mithril Head Trout
 @i^8385^Pattern: Turtle Scale Gloves
 @i^8386^Pattern: Big Voodoo Robe
+@i^8399^Pattern: Tough Scorpid Boots
+@i^8483^Wastewander Water Pouch
+@i^8723^Caliph Scorpidsting's Head
 @i^8747^Hardened Leather Helm
 @i^8751^Overlinked Coif
 @i^9277^Techbot's Memory Core
@@ -916,6 +924,7 @@ GoldScout-export 9^kw4ed42e3pek^38
 @i^19507^Inquisitor's Shawl
 @i^19508^Branded Leather Bracers
 @i^19509^Dusty Mail Boots
+@i^20519^Southsea Pirate Hat
 @i^20763^Broken Weapon
 @i^213127^Partial Mystical Notes
 @i^213543^Scroll: UPDOG
@@ -1071,6 +1080,7 @@ GoldScout-export 9^kw4ed42e3pek^38
 @i^276160^Mana Fragment
 @i^276894^Ancient Gurubashi Idol
 @i^277957^Primitive Key
+@i^278186^Brilliantly Polished Bangle
 @i^279046^Cracked Crab Pincer
 @i^279385^Pristine Crimson Scale
 @i^279993^Titanic Keystone
@@ -1268,6 +1278,7 @@ GoldScout-export 9^kw4ed42e3pek^38
 @q^3901^1:12:0
 @q^3918^1:12:0
 @q^3923^1:12:0
+@q^3927^1:0:0
 @q^3928^1:0:0
 @q^3938^0:4:0
 @q^3940^0:4:0
@@ -1444,6 +1455,9 @@ GoldScout-export 9^kw4ed42e3pek^38
 @q^8365^1:7:1
 @q^8385^1:9:0
 @q^8386^2:9:0
+@q^8399^2:9:0
+@q^8483^1:12:0
+@q^8723^1:12:0
 @q^8747^0:4:0
 @q^8751^0:4:0
 @q^9277^1:12:0
@@ -1562,6 +1576,7 @@ GoldScout-export 9^kw4ed42e3pek^38
 @q^19507^3:4:0
 @q^19508^3:4:0
 @q^19509^3:4:0
+@q^20519^1:12:0
 @q^20763^0:15:0
 @q^213127^1:15:0
 @q^213543^1:0:0
@@ -1717,6 +1732,7 @@ GoldScout-export 9^kw4ed42e3pek^38
 @q^276160^0:15:0
 @q^276894^1:12:0
 @q^277957^1:12:0
+@q^278186^1:12:0
 @q^279046^0:15:0
 @q^279385^1:12:0
 @q^279993^1:12:0
@@ -1748,6 +1764,7 @@ GoldScout-export 9^kw4ed42e3pek^38
 @m^1435^Swamp of Sorrows
 @m^1437^Wetlands
 @m^1443^Desolace
+@m^1446^Tanaris
 @m^1453^Stormwind City
 @m^1455^Ironforge
 @m^2548^Riverglades
@@ -2341,7 +2358,9 @@ GoldScout-export 9^kw4ed42e3pek^38
 @a^4693^232:1
 @a^4788^128:1
 @a^4803^128:1
+@a^5475^249:1
 @a^5477^151:1
+@a^5615^151:7
 @a^5838^171:1
 @a^6132^368:1
 @a^6221^208:10
@@ -2350,6 +2369,8 @@ GoldScout-export 9^kw4ed42e3pek^38
 @a^6240^193:8
 @a^7327^290:1
 @a^7335^290:1
+@a^7847^151:1
+@a^7857^194:1,195:1
 @a^7872^369:4
 @a^7873^349:4,369:1,389:1
 @a^7874^349:1,369:1
@@ -2551,9 +2572,13 @@ GoldScout-export 9^kw4ed42e3pek^38
 @t^3560^17:655
 @t^4040^2:2
 @t^4693^1:219
+@t^5475^1:267
 @t^5477^1:98
+@t^5615^6:373
 @t^6238^1:60
 @t^6240^7:268
+@t^7847^1:14
+@t^7857^2:330
 @t^11559^20:725
 @t^11561^29:1072
 @t^12922^2:53
