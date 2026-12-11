@@ -1,8 +1,9 @@
-GoldScout-export 9^0pfgzl4v3l8a^15
+GoldScout-export 9^0pfgzl4v3l8a^16
 6200^5^0^51^52^1447^0.5666^0.2089^5^Sátiro Legashi^12662:1:1,14047:1:1,235256:3:3^
 6201^5^0^51^53^1447^0.5705^0.2139^5^Pícaro Legashi^14256:1:1,235256:4:4^
 6202^5^0^52^53^1447^0.5764^0.2125^5^Clamainferno Legashi^14047:1:1^
 7032^1^0^55^56^1428^0.3360^0.5697^1^Elemental obsidiano mayor^4784:1:1^
+7043^1^0^57^58^1428^0.3349^0.6870^1^Vermis flamascala^13444:1:1,15255:1:1^
 7523^8^0^54^55^1452^0.5483^0.4386^8^Altonato sufrido^14047:2:2,21936:8:8^
 7524^4^0^55^56^1452^0.5486^0.4376^4^Altonato angustioso^13822:1:1,14047:1:1,21936:4:4^
 8529^2^0^59^60^1423^0.6792^0.4460^2^Campeón de la Plaga^13157:2:2^
@@ -156,6 +157,8 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 11261^1^0^0^0^0^0.0000^0.0000^0^^^
 11551^1^0^0^0^0^0.0000^0.0000^0^^1074:1:1,12841:1:1^
 11582^1^0^0^0^0^0.0000^0.0000^0^^12841:1:1^
+11744^13^0^55^57^1451^0.2495^0.2189^13^Sirocoso^7069:5:5,7081:5:5,7082:3:3,15255:1:1,262890:1:1^
+11746^27^0^56^58^1451^0.2308^0.1368^27^Estruendor del desierto^4784:23:23,7067:2:2,7075:4:4,7076:1:1,7909:1:1,7912:12:16,8150:7:7,13096:1:1^
 11886^1^0^57^57^1423^0.2385^0.7397^1^Mercutio Comerroña^14613:1:1^
 12178^8^0^55^56^1451^0.6139^0.5230^8^Druida torturado^14047:1:3,21937:8:8^
 12179^5^0^56^57^1451^0.6161^0.5252^5^Centinela torturado^21937:4:4^
@@ -208,13 +211,21 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @i^6300^Fragmento de colmillo
 @i^6302^Ala de insecto delicada
 @i^6530^Reptadores nocturnos
+@i^7067^Elemental de tierra
 @i^7068^Elemental de Fuego
+@i^7069^Elemental de aire
+@i^7075^Núcleo de tierra
+@i^7076^Esencia de tierra
 @i^7077^Corazón de fuego
+@i^7081^Aliento del Viento
+@i^7082^Esencia de aire
 @i^7909^Aguamarina
 @i^7910^Rubí estrella
+@i^7912^Piedra sólida
 @i^7972^Icor de no-muerto
 @i^8086^Hombreras de placas ligeras
 @i^8146^Garra maligna
+@i^8150^Sal de roca
 @i^8288^Protectores Arcanos
 @i^8289^Leotardos Arcanos
 @i^8292^Manta Arcana
@@ -288,6 +299,7 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @i^12964^Musleras de Tristam
 @i^12965^Leotardos de sudario de espíritus
 @i^12968^Manteo Tejescarcha
+@i^13096^Sortija de Hierofante
 @i^13141^Diente de Gnarr
 @i^13142^Faja de Brigam
 @i^13157^Calavera fétida
@@ -332,6 +344,7 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @i^14613^Martillo de Taelan
 @i^15189^Botas grandiosas del bandido
 @i^15219^Hoja dimensional del gorila
+@i^15255^Flamberge de galante del tigre
 @i^15256^Espada de masacre del gorila
 @i^15265^Castigador del hechicero
 @i^15276^Bastón largo de mago del búho
@@ -456,13 +469,21 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6530^1:0:0
+@q^7067^1:7:1
 @q^7068^1:7:1
+@q^7069^1:7:1
+@q^7075^1:7:1
+@q^7076^2:7:1
 @q^7077^1:7:1
+@q^7081^1:7:1
+@q^7082^2:7:1
 @q^7909^2:7:1
 @q^7910^2:7:1
+@q^7912^1:7:1
 @q^7972^1:7:1
 @q^8086^0:4:0
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8288^2:4:0
 @q^8289^2:4:0
 @q^8292^2:4:0
@@ -536,6 +557,7 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @q^12964^3:4:0
 @q^12965^3:4:0
 @q^12968^3:4:0
+@q^13096^3:4:0
 @q^13141^3:4:0
 @q^13142^3:4:0
 @q^13157^1:12:0
@@ -580,6 +602,7 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @q^14613^1:12:0
 @q^15189^2:4:0
 @q^15219^2:2:0
+@q^15255^2:2:0
 @q^15256^2:2:0
 @q^15265^2:2:0
 @q^15276^2:2:0
@@ -1049,6 +1072,7 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @a^6201^71:1,91:4
 @a^6202^71:1,91:4
 @a^7032^226:1
+@a^7043^266:1
 @a^7523^170:4,171:4
 @a^7524^170:2,171:2
 @a^8529^173:1,193:1
@@ -1065,6 +1089,8 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @a^8762^148:1
 @a^9043^106:1
 @a^10698^230:2,250:1
+@a^11744^65:4,66:2,83:1,84:3,103:2,104:1
+@a^11746^24:3,44:11,45:5,64:8
 @a^11886^284:1
 @a^12178^192:2,212:5,232:1
 @a^12179^192:1,212:3,232:1
@@ -1087,6 +1113,8 @@ GoldScout-export 9^0pfgzl4v3l8a^15
 @t^8600^13:1137
 @t^8603^22:2224
 @t^10698^3:76
+@t^11744^12:1692
+@t^11746^27:2742
 @t^12178^3:230
 @t^12179^2:350
 @t^13136^3:68
