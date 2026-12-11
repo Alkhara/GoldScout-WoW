@@ -1,4 +1,4 @@
-GoldScout-export 9^0cfwb4f4pi08^65
+GoldScout-export 9^0cfwb4f4pi08^66
 588^3^0^34^35^1434^0.2298^0.1195^3^Bloodscalp Scout^4306:1:2^
 597^5^0^36^37^1434^0.2383^0.1008^5^Bloodscalp Berserker^2749:1:1,3771:2:2,4306:2:4^
 660^6^0^37^37^1434^0.2362^0.0951^6^Bloodscalp Witch Doctor^3785:1:1,4306:2:4,9886:1:1^
@@ -117,6 +117,9 @@ GoldScout-export 9^0cfwb4f4pi08^65
 2926^15^0^47^48^1425^0.5982^0.4887^15^Silvermane Stalker^4583:5:5,12203:12:12,12208:8:8^
 2928^13^0^44^45^1425^0.4977^0.5453^13^Primitive Owlbeast^8146:1:1,11417:3:3,12207:4:4^
 2929^19^0^46^47^1425^0.5534^0.5016^19^Savage Owlbeast^4419:1:1,4599:1:1,5117:4:4,5636:2:2,11417:5:5,12207:8:8^
+4022^3^0^23^24^1442^0.3432^0.6097^3^Bloodfury Harpy^5116:1:1,17056:2:2^
+4026^3^0^24^25^1442^0.3452^0.6125^3^Bloodfury Windcaller^2592:1:2,3857:1:1,5635:1:1^
+4044^1^0^23^23^1442^0.3489^0.5828^1^Blackened Basilisk^1702:1:1^
 4063^1^0^39^39^1417^0.5333^0.4718^1^Feeboz^^
 4260^2^0^37^37^1434^0.4652^0.2313^2^Venture Co. Shredder^4306:1:3^
 4374^4^0^47^50^1445^0.7141^0.1895^4^Strashaz Hydra^3010:1:1,5569:2:2,7973:1:1,8959:1:2,15604:1:1^
@@ -1080,6 +1083,7 @@ GoldScout-export 9^0cfwb4f4pi08^65
 @i^5524^Thick-shelled Clam
 @i^5566^Broken Antler
 @i^5569^Seaweed
+@i^5635^Sharp Claw
 @i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5758^Mithril Lockbox
@@ -1501,6 +1505,7 @@ GoldScout-export 9^0cfwb4f4pi08^65
 @i^16969^Savage Coast Blue Sailfin
 @i^16970^Misty Reed Mahi Mahi
 @i^17009^Ambassador Malcin's Head
+@i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
 @i^17414^Codex: Prayer of Fortitude II
@@ -2011,6 +2016,7 @@ GoldScout-export 9^0cfwb4f4pi08^65
 @q^5524^1:7:0
 @q^5566^0:15:0
 @q^5569^0:15:0
+@q^5635^1:7:1
 @q^5636^0:15:0
 @q^5637^1:7:1
 @q^5758^2:15:0
@@ -2432,6 +2438,7 @@ GoldScout-export 9^0cfwb4f4pi08^65
 @q^16969^1:12:0
 @q^16970^1:12:0
 @q^17009^1:12:0
+@q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^17414^3:9:0
@@ -2717,6 +2724,7 @@ GoldScout-export 9^0cfwb4f4pi08^65
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1437^Wetlands
+@m^1442^Stonetalon Mountains
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
@@ -3567,6 +3575,9 @@ GoldScout-export 9^0cfwb4f4pi08^65
 @a^2926^171:1,172:3,190:3,210:2,211:1,212:2,213:2,253:1
 @a^2928^170:2,190:2,229:5,230:3,249:1
 @a^2929^171:2,172:1,190:2,191:3,210:3,211:4,230:4
+@a^4022^246:3
+@a^4026^246:3
+@a^4044^226:1
 @a^4063^190:1
 @a^4260^89:2
 @a^4374^74:3,93:1
@@ -4000,6 +4011,9 @@ GoldScout-export 9^0cfwb4f4pi08^65
 @t^2926^14:1008
 @t^2928^13:854
 @t^2929^19:1178
+@t^4022^3:103
+@t^4026^2:7
+@t^4044^1:117
 @t^4466^26:1601
 @t^4467^15:500
 @t^6010^4:200
