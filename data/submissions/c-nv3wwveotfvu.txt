@@ -1,4 +1,4 @@
-GoldScout-export 9^nv3wwveotfvu^9
+GoldScout-export 9^nv3wwveotfvu^10
 2748^1^0^0^0^0^0.0000^0.0000^0^^3986:1:1,11118:1:1,252871:1:1,274432:1:1^
 2932^1^0^38^38^1418^0.3796^0.1501^1^Magregan Deepshadow^4635:1:1^
 4844^2^0^35^36^1418^0.3714^0.1533^2^Shadowforge Surveyor^^
@@ -52,6 +52,11 @@ GoldScout-export 9^nv3wwveotfvu^9
 7796^1^0^0^0^0^0.0000^0.0000^0^^274643:1:1^
 7797^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1^
 7847^1^0^46^46^1446^0.6280^0.3620^1^Caliph Scorpidsting^4338:1:2,8723:1:1^
+7855^14^0^44^45^1446^0.7245^0.4584^14^Southsea Pirate^3927:2:2,4018:1:1,4306:2:2,4338:4:6,6149:1:1,9260:3:3,9276:1:1,20519:4:4^
+7856^19^0^44^45^1446^0.7211^0.4507^19^Southsea Freebooter^3927:2:2,4306:2:2,4338:2:3,9276:2:2,14652:1:1,14825:1:1,14839:1:1,20519:4:4^
+7857^19^0^44^45^1446^0.7353^0.4727^19^Southsea Dock Worker^1645:1:1,3927:2:2,4306:3:3,4338:2:3,8623:1:1,20519:8:8^
+7858^16^0^44^45^1446^0.7458^0.4615^16^Southsea Swashbuckler^3942:1:1,4020:1:1,4338:4:5,8623:1:1,15287:1:1,20519:4:4^
+7883^1^0^45^45^1446^0.7320^0.4655^1^Andre Firebeard^4306:1:2,9246:1:1^
 8095^2^0^0^0^0^0.0000^0.0000^0^^1701:1:1,1702:1:1,4092:1:1^
 8127^1^0^0^0^0^0.0000^0.0000^0^^9639:1:1^
 8996^11^0^42^43^1446^0.6129^0.3382^11^Voidwalker Minion^^
@@ -107,10 +112,13 @@ GoldScout-export 9^nv3wwveotfvu^9
 @i^3817^Reinforced Buckler
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
+@i^3942^Crochet Shoulderpads
 @i^3963^Thick Leather Bracers
 @i^3967^Thick Leather Shoulderpads
 @i^3986^Protective Pavise
+@i^4018^Whetted Claymore
 @i^4019^Heavy Flint Axe
+@i^4020^Splintering Battle Axe
 @i^4024^Heavy War Staff
 @i^4025^Balanced Long Bow
 @i^4026^Sentinel Musket
@@ -152,12 +160,16 @@ GoldScout-export 9^nv3wwveotfvu^9
 @i^8150^Deeprock Salt
 @i^8483^Wastewander Water Pouch
 @i^8548^Divino-matic Rod
+@i^8623^OOX-17 TN Distress Beacon
 @i^8707^Gahz'rilla's Electrified Scale
 @i^8723^Caliph Scorpidsting's Head
 @i^8747^Hardened Leather Helm
 @i^9234^Tiara of the Deep
 @i^9238^Uncracked Scarab Shell
 @i^9242^Ancient Tablet
+@i^9246^Firebeard's Head
+@i^9260^Volatile Rum
+@i^9276^Pirate's Footlocker
 @i^9408^Ironshod Bludgeon
 @i^9411^Rockshard Pauldrons
 @i^9469^Gahz'rilla Scale Armor
@@ -182,11 +194,16 @@ GoldScout-export 9^nv3wwveotfvu^9
 @i^12208^Tender Wolf Meat
 @i^14245^Darkmist Girdle of Stamina
 @i^14253^Lunar Handwraps of the Eagle
+@i^14652^Scorpashi Sash
 @i^14768^Ravager's Armor
+@i^14825^Symbolic Crest
+@i^14839^Tyrant's Greaves
 @i^15233^Savage Axe of the Bear
 @i^15262^Greater Maul of the Monkey
+@i^15287^Crusader Bow of the Bandit
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^20519^Southsea Pirate Hat
 @i^213546^Scroll: SHOOBEEDOOP
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^252871^Pattern: Mender's Leather Gauntlets
@@ -232,10 +249,13 @@ GoldScout-export 9^nv3wwveotfvu^9
 @q^3817^0:4:0
 @q^3927^1:0:0
 @q^3928^1:0:0
+@q^3942^0:4:0
 @q^3963^0:4:0
 @q^3967^0:4:0
 @q^3986^0:4:0
+@q^4018^0:2:0
 @q^4019^0:2:0
+@q^4020^0:2:0
 @q^4024^0:2:0
 @q^4025^0:2:0
 @q^4026^0:2:0
@@ -277,12 +297,16 @@ GoldScout-export 9^nv3wwveotfvu^9
 @q^8150^1:7:1
 @q^8483^1:12:0
 @q^8548^1:0:0
+@q^8623^2:12:0
 @q^8707^1:12:0
 @q^8723^1:12:0
 @q^8747^0:4:0
 @q^9234^1:12:0
 @q^9238^1:12:0
 @q^9242^0:15:0
+@q^9246^1:12:0
+@q^9260^1:0:0
+@q^9276^1:15:0
 @q^9408^3:2:0
 @q^9411^3:4:0
 @q^9469^3:4:0
@@ -307,11 +331,16 @@ GoldScout-export 9^nv3wwveotfvu^9
 @q^12208^1:7:1
 @q^14245^2:4:0
 @q^14253^2:4:0
+@q^14652^2:4:0
 @q^14768^2:4:0
+@q^14825^2:4:0
+@q^14839^2:4:0
 @q^15233^2:2:0
 @q^15262^2:2:0
+@q^15287^2:2:0
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^20519^1:12:0
 @q^213546^1:0:0
 @q^248690^1:0:1
 @q^252871^3:9:0
@@ -984,6 +1013,11 @@ GoldScout-export 9^nv3wwveotfvu^9
 @a^5618^91:3,112:2,132:7
 @a^5623^132:2,151:2,152:1,153:1
 @a^7847^152:1
+@a^7855^174:5,194:9
+@a^7856^174:11,194:8
+@a^7857^194:19
+@a^7858^175:1,194:9,195:6
+@a^7883^194:1
 @a^8996^112:1,132:8,151:1,153:1
 @a^255851^194:1
 @a^255898^254:2,274:4,293:2
@@ -1026,6 +1060,8 @@ GoldScout-export 9^nv3wwveotfvu^9
 @t^5618^11:415
 @t^5623^6:300
 @t^7847^1:140
+@t^7855^4:78
+@t^7856^9:308
 @t^8996^11:259
 @t^255851^1:193
 @t^255898^8:176
