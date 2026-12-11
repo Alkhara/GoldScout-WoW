@@ -1,4 +1,4 @@
-GoldScout-export 9^mypdvx6jvsbq^10
+GoldScout-export 9^mypdvx6jvsbq^12
 1783^3^0^50^51^1422^0.5213^0.7768^3^Skeletal Flayer^13446:1:1,14047:1:1,248695:1:1^
 1784^6^0^51^52^1422^0.5433^0.7995^6^Skeletal Sorcerer^14047:1:1,15228:1:1,248699:1:1^
 1791^5^0^50^52^1422^0.5103^0.7653^5^Slavering Ghoul^6530:3:3,14047:1:1^
@@ -24,16 +24,24 @@ GoldScout-export 9^mypdvx6jvsbq^10
 256809^1^0^57^58^2482^0.2688^0.4342^1^Predatory Hyjal Stag^5471:1:1^
 259875^4^0^58^58^2482^0.2657^0.5967^4^Chieftain Deeproar^14047:2:2^
 259876^5^0^58^58^2482^0.2882^0.5920^5^Deadwood Death Mystic^14047:2:4,263439:2:2^
+@i^3832^Recipe: Elixir of Detect Lesser Invisibility
 @i^3944^Twill Belt
 @i^3949^Twill Pants
 @i^3950^Twill Shoulderpads
 @i^3993^Laminated Scale Boots
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
+@i^4603^Raw Spotted Yellowtail
 @i^5471^Stag Meat
+@i^6308^Raw Bristle Whisker Catfish
+@i^6310^19 Pound Catfish
+@i^6358^Oily Blackmouth
+@i^6359^Firefin Snapper
+@i^6362^Raw Rockscale Cod
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^8146^Wicked Claw
+@i^8365^Raw Mithril Head Trout
 @i^8766^Morning Glory Dew
 @i^8948^Dried King Bolete
 @i^8952^Roasted Quail
@@ -46,12 +54,22 @@ GoldScout-export 9^mypdvx6jvsbq^10
 @i^13443^Superior Mana Potion
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
+@i^13758^Raw Redgill
+@i^13759^Raw Nightfin Snapper
 @i^13816^Fine Longsword
+@i^13884^49 Pound Redgill
+@i^13889^Raw Whitescale Salmon
+@i^13890^Raw Plated Armorfish
+@i^13891^Bloated Whitescale Salmon
 @i^14047^Runecloth
 @i^14256^Felcloth
 @i^14304^Bonecaster's Belt of Shadow Protection
 @i^15228^Smashing Star of Arcane Protection
 @i^15420^Ironfeather
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris Striker
+@i^16969^Savage Coast Blue Sailfin
+@i^16970^Misty Reed Mahi Mahi
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248699^Waylaid Crate: Artisan Curiosities
@@ -65,16 +83,24 @@ GoldScout-export 9^mypdvx6jvsbq^10
 @i^281015^Scroll: DOST OREM
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
+@q^3832^2:9:0
 @q^3944^0:4:0
 @q^3949^0:4:0
 @q^3950^0:4:0
 @q^3993^0:4:0
 @q^4583^0:15:0
 @q^4584^0:15:0
+@q^4603^1:7:1
 @q^5471^1:7:1
+@q^6308^1:7:1
+@q^6310^1:15:0
+@q^6358^1:7:1
+@q^6359^1:7:1
+@q^6362^1:7:1
 @q^6444^0:15:0
 @q^6530^1:0:0
 @q^8146^1:7:1
+@q^8365^1:7:1
 @q^8766^1:0:0
 @q^8948^1:0:0
 @q^8952^1:0:0
@@ -87,12 +113,22 @@ GoldScout-export 9^mypdvx6jvsbq^10
 @q^13443^1:0:0
 @q^13444^1:0:0
 @q^13446^1:0:0
+@q^13758^1:7:1
+@q^13759^1:7:1
 @q^13816^0:2:0
+@q^13884^1:15:0
+@q^13889^1:7:1
+@q^13890^1:12:1
+@q^13891^2:15:0
 @q^14047^1:7:1
 @q^14256^1:7:1
 @q^14304^2:4:0
 @q^15228^2:2:0
 @q^15420^1:7:1
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^248695^1:0:1
 @q^248698^1:0:1
 @q^248699^1:0:1
@@ -108,6 +144,10 @@ GoldScout-export 9^mypdvx6jvsbq^10
 @q^281018^1:0:0
 @m^1422^Western Plaguelands
 @m^1430^Deadwind Pass
+@m^1434^Stranglethorn Vale
+@m^1435^Swamp of Sorrows
+@m^1443^Desolace
+@m^1444^Feralas
 @m^1448^Felwood
 @m^2482^Mount Hyjal
 @c^118^
@@ -816,6 +856,9 @@ GoldScout-export 9^mypdvx6jvsbq^10
 @c^279957^
 @c^279959^
 @c^279961^
+@c^279965^
+@c^279966^
+@c^279967^
 @c^279968^
 @c^279972^
 @c^279973^
@@ -875,4 +918,9 @@ GoldScout-export 9^mypdvx6jvsbq^10
 @t^256809^1:213
 @t^259875^3:100
 @t^259876^2:93
+@f^1434^0^250^186^3832:1:1,4603:1:1,6308:76:76,6310:1:1,6358:3:3,6362:9:9,8365:159:159,16969:1:1^106:222,126:28
+@f^1435^0^2^225^4603:2:2,16970:1:1^239:2
+@f^1443^0^12^225^4603:2:2,6308:3:3,6358:1:1,6359:2:2,6362:2:2,8365:2:2,16968:1:1^284:5,305:7
+@f^1444^0^5^225^8365:1:1,13758:3:3,13884:1:1,16967:1:1^212:5
+@f^2482^0^137^225^13758:10:10,13759:39:39,13889:60:60,13890:28:28,13891:1:1^155:137
 @l^0^enUS

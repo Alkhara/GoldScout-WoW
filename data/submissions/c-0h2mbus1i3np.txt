@@ -1,4 +1,12 @@
-GoldScout-export 9^0h2mbus1i3np^15
+GoldScout-export 9^0h2mbus1i3np^16
+1765^2^0^10^11^1421^0.6568^0.0644^1^Worg^2672:2:2^
+1766^9^0^11^12^1421^0.5854^0.1361^9^Mottled Worg^2672:7:7,2957:1:1,3164:2:2,3299:1:1,3300:3:3^
+1767^2^0^12^13^1421^0.5980^0.1580^2^Vile Fin Shredder^730:2:2,1516:1:1^
+1768^2^0^13^14^1421^0.5970^0.1656^2^Vile Fin Tidehunter^730:1:1,5523:1:1^
+1769^8^0^10^11^1421^0.5189^0.3752^8^Moonrage Whitescalp^1179:1:1,1498:1:1,2287:1:1,2958:1:1^
+1770^5^0^11^12^1421^0.5288^0.2793^5^Moonrage Darkrunner^2778:1:1^
+1778^3^0^11^12^1421^0.5051^0.3683^3^Ferocious Grizzled Bear^3170:2:2,3253:2:2^
+1866^2^0^12^12^1421^0.5385^0.1410^2^Ravenclaw Slave^818:1:1,1179:1:1^
 2957^1^0^9^9^1412^0.3886^0.2426^1^Elder Plainstrider^4776:1:1^
 2964^1^0^10^10^1412^0.4051^0.1902^1^Windfury Sorceress^1429:1:1,2589:1:1,4775:1:1^
 2965^2^0^11^11^1412^0.4050^0.1925^2^Windfury Matriarch^2589:1:1,4776:1:1,17056:1:1^
@@ -28,12 +36,27 @@ GoldScout-export 9^0h2mbus1i3np^15
 260152^4^0^0^0^0^0.0000^0.0000^0^^7080:4:4^
 260452^1^0^0^0^0^0.0000^0.0000^0^^7910:1:1^
 266595^1^0^0^0^0^0.0000^0.0000^0^^^
+277882^2^0^13^13^1421^0.6153^0.1096^2^Foothills Duskbat^6293:2:2^
+@i^730^Murloc Eye
+@i^818^Tigerseye
+@i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
 @i^1429^Patchwork Cloak
+@i^1498^Calico Gloves
+@i^1516^Worn Hatchet
 @i^1730^Worn Mail Belt
+@i^2287^Haunch of Meat
 @i^2589^Linen Cloth
+@i^2672^Stringy Wolf Meat
+@i^2778^Cheap Blunderbuss
+@i^2957^Journeyman's Vest
+@i^2958^Journeyman's Pants
 @i^3013^Scroll of Protection
+@i^3164^Discolored Worg Heart
+@i^3170^Large Bear Tooth
+@i^3253^Grizzled Bear Heart
 @i^3299^Fractured Canine
+@i^3300^Rabbit's Foot
 @i^3968^Thick Leather Tunic
 @i^3992^Laminated Scale Belt
 @i^4460^Ripped Wing Webbing
@@ -44,6 +67,8 @@ GoldScout-export 9^0h2mbus1i3np^15
 @i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
 @i^4814^Discolored Fang
+@i^5523^Small Barnacled Clam
+@i^6293^Dried Bat Blood
 @i^6297^Old Skull
 @i^7080^Essence of Water
 @i^7910^Star Ruby
@@ -82,12 +107,26 @@ GoldScout-export 9^0h2mbus1i3np^15
 @i^265475^Commander Haalien's Severed Head
 @i^265476^Ripped Missive
 @i^267474^Galeswept Forestshroom
+@q^730^1:7:1
+@q^818^2:7:1
+@q^1179^1:0:0
 @q^1181^1:0:0
 @q^1429^0:4:0
+@q^1498^0:4:0
+@q^1516^0:2:0
 @q^1730^0:4:0
+@q^2287^1:0:0
 @q^2589^1:7:1
+@q^2672^1:7:1
+@q^2778^0:2:0
+@q^2957^2:4:0
+@q^2958^2:4:0
 @q^3013^1:0:0
+@q^3164^1:12:0
+@q^3170^0:15:0
+@q^3253^1:12:0
 @q^3299^0:15:0
+@q^3300^0:15:0
 @q^3968^0:4:0
 @q^3992^0:4:0
 @q^4460^0:15:0
@@ -98,6 +137,8 @@ GoldScout-export 9^0h2mbus1i3np^15
 @q^4776^0:15:0
 @q^4784^0:15:0
 @q^4814^0:15:0
+@q^5523^1:7:0
+@q^6293^0:15:0
 @q^6297^0:15:0
 @q^7080^2:7:1
 @q^7910^2:7:1
@@ -137,6 +178,7 @@ GoldScout-export 9^0h2mbus1i3np^15
 @q^265476^1:12:0
 @q^267474^1:0:0
 @m^1412^Mulgore
+@m^1421^Silverpine Forest
 @m^1428^Burning Steppes
 @m^2521^Zephras Isle
 @c^2840^
@@ -663,6 +705,14 @@ GoldScout-export 9^0h2mbus1i3np^15
 @c^285279^
 @c^285280^
 @c^285281^
+@a^1765^33:1
+@a^1766^32:1,51:4,71:4
+@a^1767^71:2
+@a^1768^71:2
+@a^1769^110:3,150:1,170:2,190:2
+@a^1770^110:5
+@a^1778^149:1,150:2
+@a^1866^50:2
 @a^2957^87:1
 @a^2964^68:1
 @a^2965^68:2
@@ -689,6 +739,8 @@ GoldScout-export 9^0h2mbus1i3np^15
 @a^253511^272:1
 @a^253622^152:1
 @a^256092^151:9,152:5,171:3
+@a^277882^33:1,71:1
+@t^1765^1:14
 @t^2964^1:53
 @t^2965^2:33
 @t^3566^1:31
@@ -712,4 +764,5 @@ GoldScout-export 9^0h2mbus1i3np^15
 @t^253511^1:5
 @t^253622^1:67
 @t^256092^17:1107
+@t^277882^1:14
 @l^0^enUS
