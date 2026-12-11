@@ -1,4 +1,4 @@
-GoldScout-export 9^77xribun6jj7^53
+GoldScout-export 9^77xribun6jj7^54
 92^3^0^39^40^1418^0.1544^0.3397^3^Rock Elemental^4553:1:1,4627:3:3,4784:1:1,7912:1:1^
 123^1^0^13^13^1436^0.3594^0.3446^1^Riverpaw Mongrel^^
 205^8^0^28^29^1431^0.6291^0.7198^8^Nightbane Dark Runner^^
@@ -304,8 +304,15 @@ GoldScout-export 9^77xribun6jj7^53
 5858^12^0^47^49^1427^0.2881^0.6665^12^Searing Lava Spider^4337:1:1,4585:8:8,12205:7:7,14227:1:1,248696:1:1^
 5860^2^3^47^48^1427^0.2369^0.3948^2^Twilight Dark Shaman^4338:1:4,10552:1:1^4601:1:1
 5861^1^2^48^49^1427^0.2352^0.4063^1^Twilight Fire Guard^^
+5982^19^0^46^48^1419^0.5737^0.3885^19^Black Slayer^1464:8:8,3404:7:7,5829:5:5,8168:19:19,8396:10:10,11417:1:1,11418:4:4,12037:6:6,12207:7:7^
+5984^1^0^45^46^1419^0.4440^0.2966^1^Starving Snickerfang^12037:1:1,12203:1:1,12208:1:1^
+6004^3^1^51^52^1419^0.6250^0.4385^3^Shadowsworn Cultist^14047:2:2^5428:1:1
+6005^2^0^52^53^1419^0.6258^0.3828^2^Shadowsworn Thug^14047:1:2^
 6221^2^0^24^25^1415^0.4345^0.5330^2^Addled Leper^^
 6231^1^0^26^26^1415^0.4311^0.5281^1^Techbot^9277:1:1^
+7033^7^8^50^51^1428^0.7927^0.4288^7^Firegut Ogre^8952:1:1^4599:1:1,5428:2:2
+7034^9^11^51^52^1428^0.8222^0.4752^9^Firegut Ogre Mage^14047:5:8^8950:1:1,8952:1:1,16885:2:2
+7035^6^6^52^53^1428^0.8380^0.4013^6^Firegut Brute^8952:1:1,14047:3:3^5428:1:1
 7246^12^8^0^0^0^0.0000^0.0000^0^^1520:3:3,1645:2:2,3939:1:1,4306:1:4,4338:2:2,8750:1:1,9523:3:3,15376:1:1^5428:1:1
 7247^3^1^0^0^0^0.0000^0.0000^0^^1520:1:1,8151:1:1^
 7267^2^0^0^0^0^0.0000^0.0000^0^^9477:1:1,9478:1:1^
@@ -725,8 +732,10 @@ GoldScout-export 9^77xribun6jj7^53
 @i^8151^Flask of Mojo
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
+@i^8168^Jet Black Feather
 @i^8365^Raw Mithril Head Trout
 @i^8390^Pattern: Big Voodoo Cloak
+@i^8396^Vulture Gizzard
 @i^8397^Pattern: Tough Scorpid Bracers
 @i^8398^Pattern: Tough Scorpid Gloves
 @i^8399^Pattern: Tough Scorpid Boots
@@ -740,6 +749,8 @@ GoldScout-export 9^77xribun6jj7^53
 @i^8750^Thick Leather Hat
 @i^8751^Overlinked Coif
 @i^8836^Arthas' Tears
+@i^8950^Homemade Cherry Pie
+@i^8952^Roasted Quail
 @i^8973^Thick Yeti Hide
 @i^9234^Tiara of the Deep
 @i^9238^Uncracked Scarab Shell
@@ -800,6 +811,7 @@ GoldScout-export 9^77xribun6jj7^53
 @i^12208^Tender Wolf Meat
 @i^13029^Umbral Crystal
 @i^13422^Stonescale Eel
+@i^14047^Runecloth
 @i^14227^Ironweb Spider Silk
 @i^14252^Lunar Coronet of the Whale
 @i^14264^Bloodwoven Pants of Shadow Protection
@@ -813,6 +825,7 @@ GoldScout-export 9^77xribun6jj7^53
 @i^16882^Battered Junkbox
 @i^16883^Worn Junkbox
 @i^16884^Sturdy Junkbox
+@i^16885^Heavy Junkbox
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
 @i^17124^Syndicate Emblem
@@ -1205,8 +1218,10 @@ GoldScout-export 9^77xribun6jj7^53
 @q^8151^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8168^1:7:1
 @q^8365^1:7:1
 @q^8390^2:9:0
+@q^8396^1:12:0
 @q^8397^2:9:0
 @q^8398^2:9:0
 @q^8399^2:9:0
@@ -1220,6 +1235,8 @@ GoldScout-export 9^77xribun6jj7^53
 @q^8750^0:4:0
 @q^8751^0:4:0
 @q^8836^1:7:1
+@q^8950^1:0:0
+@q^8952^1:0:0
 @q^8973^1:12:0
 @q^9234^1:12:0
 @q^9238^1:12:0
@@ -1280,6 +1297,7 @@ GoldScout-export 9^77xribun6jj7^53
 @q^12208^1:7:1
 @q^13029^3:4:0
 @q^13422^1:7:1
+@q^14047^1:7:1
 @q^14227^1:7:1
 @q^14252^2:4:0
 @q^14264^2:4:0
@@ -1293,6 +1311,7 @@ GoldScout-export 9^77xribun6jj7^53
 @q^16882^1:15:0
 @q^16883^1:15:0
 @q^16884^1:15:0
+@q^16885^1:15:0
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^17124^1:12:0
@@ -1380,11 +1399,13 @@ GoldScout-export 9^77xribun6jj7^53
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
 @m^1418^Badlands
+@m^1419^Blasted Lands
 @m^1420^Tirisfal Glades
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1426^Dun Morogh
 @m^1427^Searing Gorge
+@m^1428^Burning Steppes
 @m^1431^Duskwood
 @m^1432^Loch Modan
 @m^1433^Redridge Mountains
@@ -2474,8 +2495,15 @@ GoldScout-export 9^77xribun6jj7^53
 @a^5858^165:1,185:1,226:1,265:1,266:1,268:1,284:1,285:2,305:3
 @a^5860^144:1,165:1
 @a^5861^164:1
+@a^5982^111:1,112:3,150:2,151:1,152:1,170:4,171:7
+@a^5984^108:1
+@a^6004^172:2,192:1
+@a^6005^132:1,172:1
 @a^6221^208:2
 @a^6231^208:1
+@a^7033^154:2,174:1,175:1,195:1,197:2
+@a^7034^154:1,174:1,176:1,197:2,216:4
+@a^7035^155:1,156:2,157:1,196:2
 @a^7327^290:1
 @a^7335^290:1
 @a^7803^212:3
@@ -2640,6 +2668,13 @@ GoldScout-export 9^77xribun6jj7^53
 @t^5854^20:756
 @t^5855^5:555
 @t^5858^7:337
+@t^5982^19:3776
+@t^5984^1:679
+@t^6004^1:315
+@t^6005^2:79
+@t^7033^5:223
+@t^7034^8:935
+@t^7035^6:254
 @t^7847^1:1
 @t^7855^24:950
 @t^7856^17:1107
