@@ -1,5 +1,6 @@
-GoldScout-export 9^xtub1agihvfa^2
+GoldScout-export 9^xtub1agihvfa^3
 4150^1^0^34^35^1441^0.8046^0.8758^1^Saltstone Gazer^1701:1:1,11386:1:1^
+4465^3^0^45^46^1425^0.6654^0.6387^3^Vilebranch Warrior^1520:1:1,4338:2:3,9259:1:1^
 5229^3^0^40^41^1444^0.7539^0.3117^3^Gordunni Ogre^4338:2:4^
 5232^3^0^42^43^1444^0.7509^0.2899^3^Gordunni Brute^3928:1:1,3962:1:1,4338:1:1^
 5237^3^0^41^42^1444^0.7539^0.2714^3^Gordunni Ogre Mage^1645:1:1,4306:1:1,4599:1:1^
@@ -40,6 +41,7 @@ GoldScout-export 9^xtub1agihvfa^2
 7858^16^0^44^45^1446^0.7482^0.4641^16^Southsea Swashbuckler^1645:1:1,4306:1:1,4338:3:4,6149:1:1,9260:1:1,9276:2:2,14261:1:1,20519:5:5,248694:1:1^
 7883^2^0^45^45^1446^0.7325^0.4723^2^Andre Firebeard^9246:1:1,20519:1:1^
 222233^1^0^43^43^1444^0.7503^0.2516^1^Ohk'zi^254692:1:1^
+@i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^1701^Curved Basilisk Claw
 @i^2449^Earthroot
@@ -60,6 +62,8 @@ GoldScout-export 9^xtub1agihvfa^2
 @i^4784^Lifeless Stone
 @i^6149^Greater Mana Potion
 @i^6358^Oily Blackmouth
+@i^6359^Firefin Snapper
+@i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
 @i^7070^Elemental Water
 @i^7912^Solid Stone
@@ -72,6 +76,7 @@ GoldScout-export 9^xtub1agihvfa^2
 @i^8723^Caliph Scorpidsting's Head
 @i^8845^Ghost Mushroom
 @i^9246^Firebeard's Head
+@i^9259^Troll Tribal Necklace
 @i^9260^Volatile Rum
 @i^9276^Pirate's Footlocker
 @i^10286^Heart of the Wild
@@ -96,6 +101,7 @@ GoldScout-export 9^xtub1agihvfa^2
 @i^254692^Staff of Ohk'zi
 @i^262889^Sealed Expert's Writ
 @i^278186^Brilliantly Polished Bangle
+@q^1520^0:15:0
 @q^1645^1:0:0
 @q^1701^0:15:0
 @q^2449^1:7:1
@@ -116,6 +122,8 @@ GoldScout-export 9^xtub1agihvfa^2
 @q^4784^0:15:0
 @q^6149^1:0:0
 @q^6358^1:7:1
+@q^6359^1:7:1
+@q^6361^1:7:1
 @q^6362^1:7:1
 @q^7070^1:7:1
 @q^7912^1:7:1
@@ -128,6 +136,7 @@ GoldScout-export 9^xtub1agihvfa^2
 @q^8723^1:12:0
 @q^8845^1:7:1
 @q^9246^1:12:0
+@q^9259^1:15:0
 @q^9260^1:0:0
 @q^9276^1:15:0
 @q^10286^1:7:1
@@ -152,8 +161,11 @@ GoldScout-export 9^xtub1agihvfa^2
 @q^254692^1:12:0
 @q^262889^3:0:0
 @q^278186^1:12:0
+@m^1425^The Hinterlands
+@m^1437^Wetlands
 @m^1441^Thousand Needles
 @m^1444^Feralas
+@m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^2548^Riverglades
 @c^2568^
@@ -709,6 +721,7 @@ GoldScout-export 9^xtub1agihvfa^2
 @c^279985^
 @c^279987^
 @a^4150^356:1
+@a^4465^253:3
 @a^5229^114:1,135:2
 @a^5232^114:1,115:1,135:1
 @a^5237^114:2,135:1
@@ -749,6 +762,9 @@ GoldScout-export 9^xtub1agihvfa^2
 @a^7858^194:8,195:8
 @a^7883^194:2
 @a^222233^115:1
+@t^4465^2:260
 @t^7726^1:40
+@f^1437^0^14^193^6358:2:2,6359:3:3,6361:9:9^220:14
+@f^1445^0^2^192^6358:1:1,6362:1:1^234:2
 @f^2548^0^4^166^6358:1:1,6362:3:3^216:4
 @l^0^enUS
