@@ -1,4 +1,4 @@
-GoldScout-export 9^vbmutokpnva7^10
+GoldScout-export 9^vbmutokpnva7^11
 61^1^0^11^11^1429^0.5060^0.8266^1^Thuros Lightfingers^3013:1:1,6202:1:1^
 99^1^0^10^10^1429^0.3085^0.6491^1^Morgaine die Verschlagene^2589:1:2,5571:1:1^
 116^3^0^8^8^1429^0.4976^0.7505^3^Banditin der Defias^2589:1:2^
@@ -7,8 +7,10 @@ GoldScout-export 9^vbmutokpnva7^10
 525^1^0^5^6^1429^0.3519^0.6987^1^Räudiger Wolf^2672:1:1^
 767^1^0^36^37^1435^0.5736^0.4372^1^Sumpfjaguar^1686:1:1^
 834^1^0^10^10^1436^0.3652^0.2651^1^Kojote^3300:1:1^
+862^1^0^38^38^1435^0.5296^0.3224^1^Forscherin von Stonard^4306:1:1^
 892^1^0^28^28^1431^0.3912^0.7532^1^Zuchtmeister der Splitterfäuste^13005:1:1^
 898^2^0^27^27^1431^0.5687^0.2952^2^Worg der Nachtheuler^^
+1084^1^0^35^36^1435^0.3505^0.4934^1^Junger Sägezahnkrokilisk^3667:1:1,12037:1:1^
 2252^1^0^34^35^1416^0.5096^0.3462^1^Crushridge-Oger^3781:1:1^
 2253^1^0^35^35^1416^0.4480^0.3291^1^Crushridge-Schläger^3771:1:1^
 2563^1^0^32^32^1417^0.6324^0.3066^1^Ebenenkrabbler^878:1:1,1074:1:1,1081:1:1^
@@ -19,6 +21,8 @@ GoldScout-export 9^vbmutokpnva7^10
 5846^4^0^47^48^1427^0.4266^0.3326^4^Zuchtmeister der Dunkeleisenzwerge^21547:1:1,251439:1:1^
 5856^1^0^45^45^1427^0.7023^0.4988^1^Glasnetzspinne^10285:1:1^
 5984^1^0^46^46^1419^0.4417^0.2885^1^Verhungernder Kicherfang^8391:1:1,12037:1:1^
+6005^1^0^53^53^1419^0.6397^0.3410^1^Rohling der Schattenanbeter^14047:1:2^
+6006^2^0^52^52^1419^0.6365^0.3319^2^Adeptin der Schattenanbeter^^
 6250^1^0^11^11^1436^0.2690^0.4881^1^Kriecher^^
 7032^3^0^56^57^1428^0.4971^0.3931^3^Großer Obsidianelementar^4784:3:3^
 7051^1^0^23^23^1436^0.6966^0.7548^1^Missgestaltete Drohne der Defias^^
@@ -92,11 +96,13 @@ GoldScout-export 9^vbmutokpnva7^10
 @i^2672^Sehniges Wolfsfleisch
 @i^3013^Rolle des Schutzes
 @i^3300^Hasenpfote
+@i^3667^Zartes Krokiliskenfleisch
 @i^3730^Großbärenfleisch
 @i^3771^Wildschweinschenkel
 @i^3781^Breites Claymore
 @i^3994^Laminierte Schuppenarmschienen
 @i^3997^Laminierte Schuppenhose
+@i^4306^Seidenstoff
 @i^4338^Magiestoff
 @i^4552^Glattes Steinbruchstück
 @i^4554^Glänzender polierter Stein
@@ -180,11 +186,13 @@ GoldScout-export 9^vbmutokpnva7^10
 @q^2672^1:7:1
 @q^3013^1:0:0
 @q^3300^0:15:0
+@q^3667^1:7:1
 @q^3730^1:7:1
 @q^3771^1:0:0
 @q^3781^0:2:0
 @q^3994^0:4:0
 @q^3997^0:4:0
+@q^4306^1:7:1
 @q^4338^1:7:1
 @q^4552^0:15:0
 @q^4554^0:15:0
@@ -914,8 +922,10 @@ GoldScout-export 9^vbmutokpnva7^10
 @a^525^267:1
 @a^767^171:1
 @a^834^107:1
+@a^862^130:1
 @a^892^307:1
 @a^898^111:2
+@a^1084^187:1
 @a^2252^130:1
 @a^2253^128:1
 @a^2563^132:1
@@ -926,6 +936,8 @@ GoldScout-export 9^vbmutokpnva7^10
 @a^5846^128:4
 @a^5856^194:1
 @a^5984^108:1
+@a^6005^132:1
+@a^6006^132:2
 @a^6250^185:1
 @a^7032^112:1,168:1,169:1
 @a^7051^313:1
@@ -967,6 +979,8 @@ GoldScout-export 9^vbmutokpnva7^10
 @t^898^1:3
 @t^2736^1:174
 @t^5856^1:1172
+@t^6005^1:22
+@t^6006^1:25
 @t^6250^1:416
 @t^7032^2:231
 @t^7430^3:207

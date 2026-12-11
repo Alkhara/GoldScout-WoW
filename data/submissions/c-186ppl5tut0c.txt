@@ -1,4 +1,4 @@
-GoldScout-export 9^186ppl5tut0c^47
+GoldScout-export 9^186ppl5tut0c^48
 3^1^0^24^25^1431^0.2345^0.4001^1^Flesh Eater^2592:1:1^
 40^10^0^6^7^1429^0.6140^0.5220^10^Kobold Miner^1389:1:1,1414:1:1,2589:1:1,2770:1:1,4565:1:1^
 43^1^0^7^7^1429^0.6067^0.4690^1^Mine Spider^1476:1:1,5465:1:2^
@@ -233,10 +233,14 @@ GoldScout-export 9^186ppl5tut0c^47
 4673^8^0^32^33^1443^0.7558^0.1993^8^Hatefury Betrayer^4306:1:1,6246:1:1,6247:4:4^
 4674^5^0^33^33^1443^0.7444^0.1917^5^Hatefury Shadowstalker^4306:2:3,6246:1:1,6247:1:1^
 4675^7^0^32^33^1443^0.7662^0.2101^7^Hatefury Hellcaller^2592:2:6,4306:2:4,6246:2:2,6247:2:2^
-4693^1^0^37^37^1443^0.7941^0.2010^1^Dread Flyer^3404:1:1,5829:1:1^
+4693^2^0^37^37^1443^0.6104^0.3105^2^Dread Flyer^1464:1:1,3404:1:1,5829:1:1^
+4700^3^0^34^34^1443^0.4394^0.3432^3^Aged Kodo^6249:3:3,12204:1:1^
+4701^1^0^36^36^1443^0.4415^0.3405^1^Dying Kodo^5122:1:1,12204:1:1^
 4723^1^0^38^38^1434^0.4252^0.1902^1^Foreman Cozzle^5851:1:1^
 4969^2^0^25^25^1453^0.7315^0.5880^2^Old Town Thug^2592:1:1^
 6412^3^0^24^25^1437^0.4470^0.4391^3^Skeleton^^
+11562^12^0^33^34^1443^0.2929^0.3556^12^Drysnap Crawler^1477:1:1,1708:1:1,6362:1:3,15878:1:1,17057:4:4^
+11563^10^0^34^35^1443^0.3049^0.3462^10^Drysnap Pincer^6362:1:1,17057:4:4,248690:1:1^
 14276^1^0^30^30^1424^0.2673^0.7181^1^Scargil^3716:1:1,5524:1:1,10406:1:1,17058:1:1^
 14425^1^0^24^24^1437^0.3221^0.3335^1^Gnawbone^2592:1:1,3770:1:1,9774:1:1^
 248463^6^0^7^7^1429^0.6131^0.5185^6^Rumbler^^
@@ -296,8 +300,10 @@ GoldScout-export 9^186ppl5tut0c^47
 @i^1429^Patchwork Cloak
 @i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
+@i^1464^Buzzard Talon
 @i^1468^Murloc Fin
 @i^1476^Snapped Spider Limb
+@i^1477^Scroll of Agility II
 @i^1478^Scroll of Protection II
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
@@ -452,6 +458,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @i^5114^Severed Talon
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
+@i^5122^Thick Kodo Hair
 @i^5134^Small Furry Paw
 @i^5135^Thin Black Claw
 @i^5136^Torn Furry Ear
@@ -491,6 +498,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @i^6211^Recipe: Elixir of Ogre's Strength
 @i^6246^Hatefury Claw
 @i^6247^Hatefury Horn
+@i^6249^Aged Kodo Hide
 @i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
 @i^6361^Raw Rainbow Fin Albacore
@@ -534,6 +542,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @i^12052^Ring of the Moon
 @i^12184^Raptor Flesh
 @i^12202^Tiger Meat
+@i^12204^Heavy Kodo Meat
 @i^12220^Intact Elemental Bracer
 @i^13106^Glowing Magical Bracelets
 @i^14367^Mystic's Gloves
@@ -544,6 +553,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @i^15496^Bloodspattered Shoulder Pads
 @i^15506^Grunt's AnkleWraps of Defense
 @i^15559^Pillager's Cloak of Intellect
+@i^15878^Rackmore's Silver Key
 @i^15932^Disciple's Stein of Shadow Protection
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
@@ -559,6 +569,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @i^248684^Waylaid Crate: Apprentice Textiles
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248689^Waylaid Crate: Journeyman Curiosities
+@i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248705^Waylaid Crate: Journeyman Fabrics
 @i^248707^Waylaid Crate: Journeyman Parts
@@ -618,8 +629,10 @@ GoldScout-export 9^186ppl5tut0c^47
 @q^1429^0:4:0
 @q^1431^0:4:0
 @q^1433^0:4:0
+@q^1464^0:15:0
 @q^1468^1:7:1
 @q^1476^0:15:0
+@q^1477^1:0:0
 @q^1478^1:0:0
 @q^1686^0:15:0
 @q^1687^0:15:0
@@ -774,6 +787,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @q^5114^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
+@q^5122^0:15:0
 @q^5134^1:12:0
 @q^5135^0:15:0
 @q^5136^0:15:0
@@ -813,6 +827,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @q^6211^1:9:0
 @q^6246^1:12:0
 @q^6247^1:12:0
+@q^6249^1:12:0
 @q^6303^1:7:1
 @q^6308^1:7:1
 @q^6361^1:7:1
@@ -856,6 +871,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @q^12052^2:4:0
 @q^12184^1:7:1
 @q^12202^1:7:1
+@q^12204^1:7:1
 @q^12220^1:12:0
 @q^13106^3:4:0
 @q^14367^2:4:0
@@ -866,6 +882,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @q^15496^1:4:0
 @q^15506^2:4:0
 @q^15559^2:4:0
+@q^15878^1:12:0
 @q^15932^2:4:0
 @q^17056^1:15:1
 @q^17057^1:15:0
@@ -881,6 +898,7 @@ GoldScout-export 9^186ppl5tut0c^47
 @q^248684^1:0:1
 @q^248688^1:0:1
 @q^248689^1:0:1
+@q^248690^1:0:1
 @q^248702^2:0:1
 @q^248705^2:0:1
 @q^248707^2:0:1
@@ -1282,10 +1300,14 @@ GoldScout-export 9^186ppl5tut0c^47
 @a^4673^74:2,75:2,95:4
 @a^4674^74:3,95:2
 @a^4675^75:3,94:2,95:2
-@a^4693^95:1
+@a^4693^95:1,168:1
+@a^4700^109:1,128:1,168:1
+@a^4701^128:1
 @a^4723^68:1
 @a^4969^234:2
 @a^6412^168:3
+@a^11562^106:3,126:2,145:3,146:1,165:3
+@a^11563^106:2,126:2,127:1,145:3,146:1,165:1
 @a^14276^285:1
 @a^14425^126:1
 @a^248463^192:3,212:3
@@ -1400,9 +1422,13 @@ GoldScout-export 9^186ppl5tut0c^47
 @t^4673^8:189
 @t^4674^5:50
 @t^4675^7:153
-@t^4693^1:12
+@t^4693^2:24
+@t^4700^2:118
+@t^4701^1:10
 @t^4723^1:2
 @t^4969^1:6
+@t^11562^12:395
+@t^11563^10:633
 @t^14276^1:2
 @t^248463^6:106
 @t^248474^1:41
