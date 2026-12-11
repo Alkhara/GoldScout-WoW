@@ -1,7 +1,17 @@
-GoldScout-export 9^dii9hrsife8s^6
+GoldScout-export 9^dii9hrsife8s^7
 1827^1^0^56^56^1422^0.4789^0.2181^1^Scarlet Sentinel^^
 1883^40^0^55^57^1422^0.4561^0.1122^40^Scarlet Worker^4425:1:1,8932:1:1,14047:10:17^
 2736^3^0^42^43^1418^0.0370^0.7796^3^Greater Rock Elemental^4784:2:2,7912:1:1,8150:1:1^
+3242^3^0^13^14^1413^0.6388^0.3207^3^Zhevra Runner^5086:2:2,5118:2:2^
+3266^10^0^12^13^1413^0.5869^0.2488^10^Razormane Defender^1501:1:1,1510:1:1,2455:1:1,2589:4:6,4537:1:1^
+3269^5^0^12^13^1413^0.5925^0.2492^5^Razormane Geomancer^818:1:1,4537:1:1^
+3271^1^0^13^13^1413^0.5874^0.2661^1^Razormane Mystic^^
+3381^12^0^12^13^1413^0.6392^0.4606^12^Southsea Brigand^1179:1:1,2589:3:7^
+3382^6^0^13^14^1413^0.6389^0.4650^6^Southsea Cannoneer^414:2:2,1179:1:1,2214:1:1,2589:1:3,4687:1:1^
+3383^1^0^14^14^1413^0.6236^0.4389^1^Southsea Cutthroat^^
+3438^1^0^15^15^1413^0.5884^0.2659^1^Kreenig Snarlsnout^2215:1:1,5063:1:1^
+3467^1^0^16^16^1413^0.6407^0.4690^1^Baron Longshore^414:1:1,2589:1:2,5084:1:1^
+3939^1^0^8^8^1413^0.5886^0.2466^1^Razormane Wolf^^
 4494^1^0^57^57^1422^0.5594^0.3389^1^Scarlet Spellbinder^8932:1:1^
 9196^1^0^0^0^0^0.0000^0.0000^0^^12534:1:1^
 9198^1^0^0^0^0^0.0000^0.0000^0^^12219:1:1^
@@ -40,15 +50,29 @@ GoldScout-export 9^dii9hrsife8s^6
 13358^1^0^0^0^1459^0.0000^0.0000^0^^14047:1:3,17326:1:1,17422:1:1^
 13617^1^0^0^0^1459^0.0000^0.0000^0^^^
 14188^1^0^0^0^1459^0.0000^0.0000^0^^^
+@i^414^Dalaran Sharp
+@i^818^Tigerseye
 @i^1074^Hard Spider Leg Tip
+@i^1179^Ice Cold Milk
+@i^1501^Calico Tunic
+@i^1510^Heavy Hammer
 @i^1794^Patched Leather Jerkin
+@i^2214^Wooden Buckler
+@i^2215^Wooden Shield
+@i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^4337^Thick Spider's Silk
 @i^4425^Scroll of Agility III
+@i^4537^Tel'Abim Banana
 @i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
 @i^4605^Red-speckled Mushroom
+@i^4687^Barbaric Cloth Belt
 @i^4784^Lifeless Stone
+@i^5063^Kreenig Snarlsnout's Tusk
+@i^5084^Baron Longshore's Head
+@i^5086^Zhevra Hooves
+@i^5118^Large Flat Tooth
 @i^5759^Thorium Lockbox
 @i^6302^Delicate Insect Wing
 @i^7912^Solid Stone
@@ -82,15 +106,29 @@ GoldScout-export 9^dii9hrsife8s^6
 @i^253910^Pattern: Filigreed Pearly Gown
 @i^272018^Overseer's License
 @i^273005^Satyrskin Cloak
+@q^414^1:0:0
+@q^818^2:7:1
 @q^1074^0:15:0
+@q^1179^1:0:0
+@q^1501^0:4:0
+@q^1510^0:2:0
 @q^1794^0:4:0
+@q^2214^0:4:0
+@q^2215^0:4:0
+@q^2455^1:0:0
 @q^2589^1:7:1
 @q^4337^1:7:1
 @q^4425^1:0:0
+@q^4537^1:0:0
 @q^4583^0:15:0
 @q^4585^0:15:0
 @q^4605^1:0:0
+@q^4687^1:4:0
 @q^4784^0:15:0
+@q^5063^1:12:0
+@q^5084^1:12:0
+@q^5086^1:12:0
+@q^5118^0:15:0
 @q^5759^2:15:0
 @q^6302^0:15:0
 @q^7912^1:7:1
@@ -124,6 +162,7 @@ GoldScout-export 9^dii9hrsife8s^6
 @q^253910^3:9:0
 @q^272018^3:12:0
 @q^273005^3:4:0
+@m^1413^The Barrens
 @m^1418^Badlands
 @m^1422^Western Plaguelands
 @m^1459^Alterac Valley
@@ -655,6 +694,26 @@ GoldScout-export 9^dii9hrsife8s^6
 @a^1827^89:1
 @a^1883^29:5,49:35
 @a^2736^300:2,301:1
+@a^3242^132:3
+@a^3266^91:7,111:3
+@a^3269^91:2,111:3
+@a^3271^111:1
+@a^3381^172:3,192:9
+@a^3382^192:6
+@a^3383^172:1
+@a^3438^111:1
+@a^3467^192:1
+@a^3939^91:1
 @a^4494^131:1
 @t^1883^30:2148
+@t^3242^3:354
+@t^3266^9:208
+@t^3269^5:161
+@t^3271^1:16
+@t^3381^12:840
+@t^3382^6:146
+@t^3383^1:49
+@t^3438^1:31
+@t^3467^1:19
+@t^3939^1:97
 @l^0^enUS

@@ -1,4 +1,4 @@
-GoldScout-export 9^jwbwjhidyfo8^96
+GoldScout-export 9^jwbwjhidyfo8^97
 92^11^0^39^40^1418^0.2074^0.4590^11^Elémentaire de roche^4552:3:3,4553:3:3,4627:3:3,4784:5:5,7067:1:1,7848:1:1,7912:4:6,8150:4:4^
 598^26^0^0^0^0^0.0000^0.0000^0^^955:1:1,1179:1:1,1768:1:1,1788:1:1,2589:4:10,2592:3:5,2770:1:4,2838:1:1,7997:1:1,211855:1:1^
 622^5^0^0^0^0^0.0000^0.0000^0^^2589:3:9^
@@ -204,6 +204,8 @@ GoldScout-export 9^jwbwjhidyfo8^96
 2928^1^0^44^45^1425^0.4459^0.4310^1^Chouettard primitif^^
 2929^30^0^46^47^1425^0.5747^0.5168^30^Chouettard sauvage^1645:1:1,4419:1:1,4599:2:2,5117:1:1,6149:1:1,8146:1:1,11417:4:4,12207:9:9^
 2944^1^0^42^42^1418^0.6179^0.6750^1^Boss Tho'grun^4640:1:1^
+3098^6^0^1^2^1411^0.4455^0.6415^6^Sanglier tacheté^1374:1:1,4865:3:3,7098:4:4^
+3281^1^0^4^4^1411^0.4013^0.6739^1^Sarkoth^4867:1:1,4905:1:1^
 3560^14^0^37^42^1418^0.4940^0.6929^7^Gardien Guérisseur^^
 3640^2^0^0^0^0^0.0000^0.0000^0^^1741:1:1,3669:1:1,3670:1:1,3674:1:1,14124:1:1^
 3670^2^0^0^0^0^0.0000^0.0000^0^^1802:1:1,2592:1:2,6472:1:1,273089:1:1^
@@ -784,6 +786,7 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @i^1207^Murphstar de l'épervier
 @i^1210^Oeil ténébreux
 @i^1368^Gants rapiécés en cuir
+@i^1374^Chaussures râpées
 @i^1414^Masse craquelée
 @i^1416^Hachette rouillée
 @i^1419^Bottes usées en cuir
@@ -1136,6 +1139,8 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @i^4791^Eau enchantée
 @i^4847^Entraves des élémentaires de Lotwil
 @i^4865^Peau détruite
+@i^4867^Patte de scorpide brisée
+@i^4905^Pince abîmée de Sarkoth
 @i^5071^Baguette de l'ombre
 @i^5116^Longue plume de queue
 @i^5117^Plume vibrante
@@ -1215,6 +1220,7 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @i^7074^Griffes émoussées
 @i^7077^Coeur de feu
 @i^7081^Souffle de vent
+@i^7098^Défense brisée
 @i^7351^Bottes de disciple
 @i^7429^Armure du crépuscule d'intelligence
 @i^7431^Pantalon du crépuscule de la baleine
@@ -1745,6 +1751,7 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @q^1207^2:2:0
 @q^1210^2:7:1
 @q^1368^0:4:0
+@q^1374^0:4:0
 @q^1414^0:2:0
 @q^1416^0:2:0
 @q^1419^0:4:0
@@ -2097,6 +2104,8 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @q^4791^1:0:0
 @q^4847^1:12:0
 @q^4865^0:15:0
+@q^4867^0:15:0
+@q^4905^1:12:0
 @q^5071^2:2:0
 @q^5116^1:7:1
 @q^5117^1:12:0
@@ -2176,6 +2185,7 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @q^7074^0:15:0
 @q^7077^1:7:1
 @q^7081^1:7:1
+@q^7098^0:15:0
 @q^7351^1:4:0
 @q^7429^2:4:0
 @q^7431^2:4:0
@@ -2681,6 +2691,7 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @q^286981^3:4:0
 @q^287020^3:4:0
 @q^287034^3:2:0
+@m^1411^Durotar
 @m^1413^Les Tarides
 @m^1414^Kalimdor
 @m^1415^Royaumes de l'est
@@ -3779,6 +3790,8 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @a^2928^168:1
 @a^2929^170:1,172:2,190:4,192:3,210:3,211:7,212:1,213:1,230:3,232:1,233:2,250:2
 @a^2944^272:1
+@a^3098^248:5,268:1
+@a^3281^268:1
 @a^3560^269:4,270:1,289:2
 @a^4063^186:1
 @a^4282^156:1
@@ -4156,6 +4169,7 @@ GoldScout-export 9^jwbwjhidyfo8^96
 @t^2926^5:809
 @t^2928^1:41
 @t^2929^24:2494
+@t^3098^4:71
 @t^3560^2:249
 @t^4323^22:1170
 @t^4324^16:1494
