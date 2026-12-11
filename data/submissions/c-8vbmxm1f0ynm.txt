@@ -1,6 +1,11 @@
-GoldScout-export 9^8vbmxm1f0ynm^43
+GoldScout-export 9^8vbmxm1f0ynm^44
 1853^8^0^0^0^0^0.0000^0.0000^0^^12843:8:8,13398:1:1,13501:1:1,13944:2:2,13953:1:1,13964:3:3,16667:1:1,16686:2:2,16693:1:1,16698:1:1,16707:1:1,16720:1:1,16727:1:1,22433:1:1^
 3560^2^0^56^57^2482^0.2844^0.6228^2^Healing Ward^^
+4294^4^0^0^0^0^0.0000^0.0000^0^^4338:2:3^
+4295^5^0^0^0^0^0.0000^0.0000^0^^3795:1:1,4043:1:1^
+4298^6^0^0^0^0^0.0000^0.0000^0^^3786:1:1,3809:1:1,4306:1:2,4338:1:2,215374:1:1,248709:1:1^
+4300^2^0^0^0^0^0.0000^0.0000^0^^4306:1:2^
+4494^1^0^58^58^1422^0.5214^0.3879^1^Scarlet Spellbinder^^
 5982^1^0^46^46^1419^0.5644^0.3819^1^Black Slayer^1464:1:1,3404:1:1,5117:1:1,8146:1:1,8168:1:1,8396:1:1^
 5991^2^0^51^52^1419^0.4820^0.4484^2^Redstone Crystalhide^4092:1:1,8394:1:1,11387:1:1^
 6206^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2,9308:1:1^
@@ -203,6 +208,9 @@ GoldScout-export 9^8vbmxm1f0ynm^43
 @i^3676^Slimy Ichor
 @i^3712^Turtle Meat
 @i^3780^Long-barreled Musket
+@i^3786^Shiny Dirk
+@i^3795^Interlaced Cloak
+@i^3809^Double Mail Boots
 @i^3944^Twill Belt
 @i^3945^Twill Boots
 @i^3946^Twill Bracers
@@ -220,9 +228,11 @@ GoldScout-export 9^8vbmxm1f0ynm^43
 @i^3993^Laminated Scale Boots
 @i^3994^Laminated Scale Bracers
 @i^3996^Laminated Scale Gloves
+@i^4043^Aurora Bracers
 @i^4092^Prismatic Basilisk Scale
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
+@i^4338^Mageweave Cloth
 @i^4371^Bronze Tube
 @i^4460^Ripped Wing Webbing
 @i^4542^Moist Cornbread
@@ -496,10 +506,12 @@ GoldScout-export 9^8vbmxm1f0ynm^43
 @i^22433^Don Mauricio's Band of Domination
 @i^23200^Totem of Sustaining
 @i^23201^Libram of Divinity
+@i^215374^Ancestral Sword
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248699^Waylaid Crate: Artisan Curiosities
+@i^248709^Waylaid Crate: Expert Ingots
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^248713^Waylaid Crate: Artisan Parts
 @i^250176^Recipe: Savory Turtle Stew
@@ -546,6 +558,9 @@ GoldScout-export 9^8vbmxm1f0ynm^43
 @q^3676^0:15:0
 @q^3712^1:7:1
 @q^3780^0:2:0
+@q^3786^0:2:0
+@q^3795^0:4:0
+@q^3809^0:4:0
 @q^3944^0:4:0
 @q^3945^0:4:0
 @q^3946^0:4:0
@@ -563,9 +578,11 @@ GoldScout-export 9^8vbmxm1f0ynm^43
 @q^3993^0:4:0
 @q^3994^0:4:0
 @q^3996^0:4:0
+@q^4043^2:4:0
 @q^4092^0:15:0
 @q^4306^1:7:1
 @q^4337^1:7:1
+@q^4338^1:7:1
 @q^4371^1:7:1
 @q^4460^0:15:0
 @q^4542^1:0:0
@@ -839,10 +856,12 @@ GoldScout-export 9^8vbmxm1f0ynm^43
 @q^22433^3:4:0
 @q^23200^3:4:0
 @q^23201^3:4:0
+@q^215374^1:2:0
 @q^248690^1:0:1
 @q^248695^1:0:1
 @q^248696^1:0:1
 @q^248699^1:0:1
+@q^248709^2:0:1
 @q^248712^2:0:1
 @q^248713^2:0:1
 @q^250176^1:9:0
@@ -878,6 +897,7 @@ GoldScout-export 9^8vbmxm1f0ynm^43
 @q^279514^4:4:0
 @q^281016^1:0:0
 @m^1419^Blasted Lands
+@m^1422^Western Plaguelands
 @m^1424^Hillsbrad Foothills
 @m^1428^Burning Steppes
 @m^1435^Swamp of Sorrows
@@ -1329,6 +1349,7 @@ GoldScout-export 9^8vbmxm1f0ynm^43
 @c^285278^
 @c^286152^
 @a^3560^245:2
+@a^4494^150:1
 @a^5982^151:1
 @a^5991^149:1,210:1
 @a^6498^86:1,113:1,151:1,191:1,194:1

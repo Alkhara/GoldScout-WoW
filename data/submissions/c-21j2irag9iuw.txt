@@ -1,4 +1,4 @@
-GoldScout-export 9^21j2irag9iuw^25
+GoldScout-export 9^21j2irag9iuw^26
 587^11^0^33^34^1434^0.3419^0.1444^11^Bloodscalp Warrior^1519:6:6,1520:2:2,4306:2:4,248693:1:1^
 588^20^0^34^35^1434^0.2489^0.1159^20^Bloodscalp Scout^1477:1:1,1708:2:2,2592:1:1,2734:1:1,2742:1:1,2751:1:1,3783:1:1,4306:10:16^
 595^13^0^34^35^1434^0.2534^0.1147^13^Bloodscalp Hunter^2592:1:2,2734:1:1,2740:1:1,3771:2:2,4306:4:6,7357:1:1,277957:1:1^
@@ -50,6 +50,7 @@ GoldScout-export 9^21j2irag9iuw^25
 1152^15^0^35^36^1434^0.3944^0.2935^15^Snapjaw Crocolisk^770:8:8,3667:7:7,4104:5:5,12037:6:6^
 1550^1^0^41^42^1434^0.3860^0.4524^1^Thrashtail Basilisk^4093:1:1^
 1555^8^0^9^10^1420^0.8545^0.4814^8^Vicious Night Web Spider^1476:6:6,2957:1:1,3328:1:1,4563:1:1,5465:4:4^
+2242^5^0^35^36^1416^0.5969^0.4412^5^Syndicate Spy^4306:2:2,5113:3:3,5775:1:1^
 2635^1^0^38^38^1434^0.2233^0.1948^1^Elder Saltwater Crocolisk^770:1:1,3667:1:1^
 2676^1^0^40^40^1434^0.3989^0.4327^1^Compact Harvest Reaper^^
 4139^3^0^33^34^1441^0.8095^0.8867^3^Scorpid Terror^5794:1:1,12037:2:2,19937:1:1^
@@ -158,12 +159,14 @@ GoldScout-export 9^21j2irag9iuw^25
 @i^4563^Billy Club
 @i^4586^Smooth Raptor Skin
 @i^5009^Mindbender Loop
+@i^5113^Mark of the Syndicate
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
 @i^5465^Small Spider Leg
 @i^5635^Sharp Claw
 @i^5637^Large Fang
+@i^5775^Pattern: Black Silk Pack
 @i^5785^Thick Murloc Scale
 @i^5794^Salty Scorpid Venom
 @i^5795^Hardened Tortoise Shell
@@ -287,12 +290,14 @@ GoldScout-export 9^21j2irag9iuw^25
 @q^4563^1:2:0
 @q^4586^0:15:0
 @q^5009^2:4:0
+@q^5113^0:15:0
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
 @q^5465^1:7:1
 @q^5635^1:7:1
 @q^5637^1:7:1
+@q^5775^2:9:0
 @q^5785^1:7:1
 @q^5794^1:12:0
 @q^5795^1:12:0
@@ -340,6 +345,7 @@ GoldScout-export 9^21j2irag9iuw^25
 @q^274291^3:4:0
 @q^277957^1:12:0
 @q^279472^1:12:0
+@m^1416^Alterac Mountains
 @m^1420^Tirisfal Glades
 @m^1434^Stranglethorn Vale
 @m^1441^Thousand Needles
@@ -1579,6 +1585,7 @@ GoldScout-export 9^21j2irag9iuw^25
 @a^1152^87:1,107:3,108:5,127:5,128:1
 @a^1550^187:1
 @a^1555^196:3,197:5
+@a^2242^171:1,172:1,191:2,192:1
 @a^2635^64:1
 @a^2676^167:1
 @a^4139^356:3
@@ -1607,6 +1614,7 @@ GoldScout-export 9^21j2irag9iuw^25
 @t^736^3:315
 @t^1150^5:806
 @t^1555^6:237
+@t^2242^4:941
 @t^4139^3:213
 @t^4140^11:1248
 @t^4142^6:1016
