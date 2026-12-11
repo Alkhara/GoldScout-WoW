@@ -1,4 +1,4 @@
-GoldScout-export 9^ynpvdn9yhl7c^6
+GoldScout-export 9^ynpvdn9yhl7c^7
 1007^6^0^20^21^1437^0.6309^0.6835^6^Mosshide Gnoll^2589:1:2,3379:1:1^
 1008^8^0^21^22^1437^0.6332^0.6570^8^Mosshide Mongrel^929:1:1,1205:1:1,1824:1:1,2592:2:4^
 1009^3^0^22^23^1437^0.5063^0.4629^3^Mosshide Mistweaver^1824:1:1,2592:2:3,4306:1:1^
@@ -29,7 +29,10 @@ GoldScout-export 9^ynpvdn9yhl7c^6
 1715^10^0^0^0^0^0.0000^0.0000^0^^1205:1:1,1780:1:1,2909:2:2,3045:1:1,4306:1:2,9803:1:1,248689:1:1^
 1716^1^0^0^0^0^0.0000^0.0000^0^^2926:1:1,273829:1:1^
 1717^1^0^0^0^0^0.0000^0.0000^0^^252818:1:1,273810:1:1^
+1908^2^0^20^20^1421^0.6713^0.4735^2^Vile Fin Oracle^5523:1:1^
+1909^10^0^18^19^1421^0.6660^0.4615^10^Vile Fin Lakestalker^730:6:6,955:1:1,4710:1:1,5523:4:4,5784:2:2^
 2091^2^0^32^32^1437^0.5363^0.5644^2^Chieftain Nek'rosh^3625:1:1,3770:1:1,3801:1:1,7416:1:1^
+2349^2^0^24^25^1421^0.6946^0.5347^2^Giant Moss Creeper^1081:1:1,4428:2:2^
 4022^2^0^23^24^1442^0.3671^0.4779^2^Bloodfury Harpy^1747:1:1,1820:1:1,5116:1:1,5635:1:1,17056:1:1^
 4027^1^0^26^26^1442^0.3011^0.7180^1^Bloodfury Storm Witch^2589:1:2,17056:1:1^
 4040^1^0^21^22^1437^0.5153^0.6300^1^Cave Stalker^3174:1:1^
@@ -96,12 +99,15 @@ GoldScout-export 9^ynpvdn9yhl7c^6
 275045^1^0^0^0^0^0.0000^0.0000^0^^6394:1:1^
 275046^1^0^0^0^0^0.0000^0.0000^0^^^
 @i^422^Dwarven Mild
+@i^730^Murloc Eye
 @i^770^Pointy Crocolisk Tooth
 @i^790^Forester's Axe of the Gorilla
 @i^814^Flask of Oil
 @i^878^Fist-sized Spinneret
 @i^929^Healing Potion
+@i^955^Scroll of Intellect
 @i^1074^Hard Spider Leg Tip
+@i^1081^Crisp Spider Meat
 @i^1205^Melon Juice
 @i^1206^Moss Agate
 @i^1210^Shadowgem
@@ -164,14 +170,18 @@ GoldScout-export 9^ynpvdn9yhl7c^6
 @i^3857^Coal
 @i^4049^Emblazoned Bracers
 @i^4306^Silk Cloth
+@i^4428^Spider Palp
 @i^4542^Moist Cornbread
 @i^4553^Jagged Piece of Stone
 @i^4606^Spongy Morel
+@i^4710^Forest Cloak
 @i^4784^Lifeless Stone
 @i^5116^Long Tail Feather
+@i^5523^Small Barnacled Clam
 @i^5635^Sharp Claw
 @i^5637^Large Fang
 @i^5741^Rock Chip
+@i^5784^Slimy Murloc Scale
 @i^6394^Silver-thread Boots
 @i^6438^Dull Elemental Bracer
 @i^6439^Broken Binding Bracer
@@ -239,12 +249,15 @@ GoldScout-export 9^ynpvdn9yhl7c^6
 @i^284845^Thicket Raptor Hide
 @i^286987^Violet Sorcerer's Sandals
 @q^422^1:0:0
+@q^730^1:7:1
 @q^770^0:15:0
 @q^790^2:2:0
 @q^814^1:7:1
 @q^878^0:7:0
 @q^929^1:0:0
+@q^955^1:0:0
 @q^1074^0:15:0
+@q^1081^1:7:1
 @q^1205^1:0:0
 @q^1206^2:7:1
 @q^1210^2:7:1
@@ -307,14 +320,18 @@ GoldScout-export 9^ynpvdn9yhl7c^6
 @q^3857^1:7:1
 @q^4049^2:4:0
 @q^4306^1:7:1
+@q^4428^0:15:0
 @q^4542^1:0:0
 @q^4553^0:15:0
 @q^4606^1:0:0
+@q^4710^2:4:0
 @q^4784^0:15:0
 @q^5116^1:7:1
+@q^5523^1:7:0
 @q^5635^1:7:1
 @q^5637^1:7:1
 @q^5741^0:15:0
+@q^5784^1:7:1
 @q^6394^2:4:0
 @q^6438^0:15:0
 @q^6439^0:15:0
@@ -382,6 +399,7 @@ GoldScout-export 9^ynpvdn9yhl7c^6
 @q^284845^1:12:0
 @q^286987^3:4:0
 @m^1416^Alterac Mountains
+@m^1421^Silverpine Forest
 @m^1437^Wetlands
 @m^1440^Ashenvale
 @m^1442^Stonetalon Mountains
@@ -594,7 +612,10 @@ GoldScout-export 9^ynpvdn9yhl7c^6
 @a^1054^69:2,112:1
 @a^1111^270:1,271:1
 @a^1400^126:1,127:1,148:1
+@a^1908^193:2
+@a^1909^193:10
 @a^2091^230:2
+@a^2349^213:1,234:1
 @a^4022^187:2
 @a^4027^286:1
 @a^4040^250:1
@@ -631,6 +652,9 @@ GoldScout-export 9^ynpvdn9yhl7c^6
 @t^1052^1:7
 @t^1053^1:109
 @t^1111^1:260
+@t^1908^2:46
+@t^1909^10:206
+@t^2349^1:66
 @t^4022^1:47
 @t^4027^1:189
 @t^4044^1:127

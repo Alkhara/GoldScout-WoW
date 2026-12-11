@@ -1,4 +1,4 @@
-GoldScout-export 9^aibagrymj0qa^74
+GoldScout-export 9^aibagrymj0qa^75
 6^15^0^1^2^1429^0.4769^0.3621^15^Kobold Vermin^755:6:6,1366:1:1,1367:2:2,1368:1:1,1372:2:2,2589:5:5,2650:1:1,2651:1:1,4536:3:3,247834:1:1,247839:4:4^
 38^26^0^3^4^1429^0.5384^0.4853^26^Defias Thug^159:1:1,752:12:12,1366:2:2,1367:1:1,1368:1:1,1376:1:1,1378:1:1,2070:2:2,2589:2:2,2649:1:1,2650:1:1,3363:1:1^
 69^4^0^2^2^1429^0.4688^0.3830^4^Timber Wolf^750:2:2,1376:1:1,2650:1:1,2672:1:1,4865:3:3,7073:1:1,7074:1:1^
@@ -86,7 +86,9 @@ GoldScout-export 9^aibagrymj0qa^74
 1196^5^0^7^8^1426^0.2957^0.4313^5^Ice Claw Bear^2555:1:1,3169:1:1,3170:2:2,4865:1:1,7073:1:1^
 1199^3^0^5^6^1426^0.3819^0.5894^3^Juvenile Snow Leopard^4814:2:2^
 1201^6^0^7^8^1426^0.3009^0.4153^6^Snow Leopard^4813:1:1,4814:5:5^
+1211^23^0^8^10^1426^0.2593^0.4394^23^Leper Gnome^159:2:2,1411:1:1,1416:1:1,1430:1:1,2589:7:9,2774:1:1,3083:8:8,3084:8:8,4540:2:2,8181:1:1^
 1388^2^0^11^11^1426^0.6398^0.4994^2^Vagash^3627:1:1^
+1397^4^0^8^9^1426^0.4183^0.4457^4^Frostmane Seer^159:1:1,1417:1:1,2589:2:2,2676:3:3,3013:1:1,249879:1:1^
 1488^2^0^43^44^1434^0.3701^0.5392^2^Zanzil Zombie^6530:1:1^
 1489^1^0^44^44^1434^0.3487^0.5163^1^Zanzil Hunter^4016:1:1^
 1490^3^0^44^44^1434^0.3905^0.5818^3^Zanzil Witch Doctor^2730:1:1,2745:1:1,4306:1:2,4338:1:2^
@@ -814,9 +816,13 @@ GoldScout-export 9^aibagrymj0qa^74
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
+@i^1411^Withered Staff
 @i^1413^Feeble Sword
 @i^1415^Carpenter's Mallet
+@i^1416^Rusty Hatchet
+@i^1417^Beaten Battle Axe
 @i^1427^Patchwork Shoes
+@i^1430^Patchwork Gloves
 @i^1464^Buzzard Talon
 @i^1465^Tigerbane
 @i^1477^Scroll of Agility II
@@ -873,6 +879,7 @@ GoldScout-export 9^aibagrymj0qa^74
 @i^2656^Flimsy Chain Vest
 @i^2671^Wendigo Mane
 @i^2672^Stringy Wolf Meat
+@i^2676^Shimmerweed
 @i^2677^Boar Ribs
 @i^2725^Green Hills of Stranglethorn - Page 1
 @i^2728^Green Hills of Stranglethorn - Page 4
@@ -889,13 +896,17 @@ GoldScout-export 9^aibagrymj0qa^74
 @i^2749^Green Hills of Stranglethorn - Page 25
 @i^2750^Green Hills of Stranglethorn - Page 26
 @i^2751^Green Hills of Stranglethorn - Page 27
+@i^2774^Rust-covered Blunderbuss
 @i^2797^Heart of Mokk
 @i^2799^Gorilla Fang
 @i^2843^Dirty Knucklebones
 @i^2886^Crag Boar Rib
 @i^2940^Bloody Bear Paw
 @i^3010^Fine Sand
+@i^3013^Scroll of Protection
 @i^3041^Mage-Eye Blunderbuss
+@i^3083^Restabilization Cog
+@i^3084^Gyromechanic Gear
 @i^3169^Chipped Bear Tooth
 @i^3170^Large Bear Tooth
 @i^3172^Boar Intestines
@@ -1041,6 +1052,7 @@ GoldScout-export 9^aibagrymj0qa^74
 @i^4482^Sealed Folder
 @i^4536^Shiny Red Apple
 @i^4539^Goldenbark Apple
+@i^4540^Tough Hunk of Bread
 @i^4544^Mulgore Spice Bread
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
@@ -1184,6 +1196,7 @@ GoldScout-export 9^aibagrymj0qa^74
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
 @i^8159^Jouster's Girdle
+@i^8181^Hunting Rifle
 @i^8260^Serpentskin Gloves
 @i^8365^Raw Mithril Head Trout
 @i^8393^Scorpok Pincer
@@ -1520,6 +1533,7 @@ GoldScout-export 9^aibagrymj0qa^74
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^248713^Waylaid Crate: Artisan Parts
 @i^249514^Formula: Enchant Bracer - Greater Agility
+@i^249879^Recipe: Peace Tea
 @i^249881^Recipe: Root Tea
 @i^251391^Plans: Hard Gold Pauldrons
 @i^251399^Plans: Sentinel's Boots
@@ -1676,9 +1690,13 @@ GoldScout-export 9^aibagrymj0qa^74
 @q^1377^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
+@q^1411^0:2:0
 @q^1413^0:2:0
 @q^1415^0:2:0
+@q^1416^0:2:0
+@q^1417^0:2:0
 @q^1427^0:4:0
+@q^1430^0:4:0
 @q^1464^0:15:0
 @q^1465^2:2:0
 @q^1477^1:0:0
@@ -1735,6 +1753,7 @@ GoldScout-export 9^aibagrymj0qa^74
 @q^2656^0:4:0
 @q^2671^1:12:0
 @q^2672^1:7:1
+@q^2676^1:12:0
 @q^2677^1:7:1
 @q^2725^1:12:0
 @q^2728^1:12:0
@@ -1751,13 +1770,17 @@ GoldScout-export 9^aibagrymj0qa^74
 @q^2749^1:12:0
 @q^2750^1:12:0
 @q^2751^1:12:0
+@q^2774^0:2:0
 @q^2797^1:12:0
 @q^2799^1:12:0
 @q^2843^1:12:0
 @q^2886^1:7:1
 @q^2940^0:15:0
 @q^3010^0:15:0
+@q^3013^1:0:0
 @q^3041^2:2:0
+@q^3083^1:12:0
+@q^3084^1:12:0
 @q^3169^0:15:0
 @q^3170^0:15:0
 @q^3172^1:7:1
@@ -1903,6 +1926,7 @@ GoldScout-export 9^aibagrymj0qa^74
 @q^4482^1:12:0
 @q^4536^1:0:0
 @q^4539^1:0:0
+@q^4540^1:0:0
 @q^4544^1:0:0
 @q^4552^0:15:0
 @q^4553^0:15:0
@@ -2046,6 +2070,7 @@ GoldScout-export 9^aibagrymj0qa^74
 @q^8152^1:7:1
 @q^8153^1:7:1
 @q^8159^2:4:0
+@q^8181^1:2:0
 @q^8260^2:4:0
 @q^8365^1:7:1
 @q^8393^1:12:0
@@ -2382,6 +2407,7 @@ GoldScout-export 9^aibagrymj0qa^74
 @q^248711^2:0:1
 @q^248713^2:0:1
 @q^249514^2:9:0
+@q^249879^1:9:0
 @q^249881^1:9:0
 @q^251391^2:9:0
 @q^251399^3:9:0
@@ -3346,7 +3372,9 @@ GoldScout-export 9^aibagrymj0qa^74
 @a^1196^165:4,166:1
 @a^1199^226:1,228:1,247:1
 @a^1201^145:1,146:1,165:3,166:1
+@a^1211^165:18,185:5
 @a^1388^192:2
+@a^1397^168:3,188:1
 @a^1488^206:1,227:1
 @a^1489^206:1
 @a^1490^227:3
@@ -3822,7 +3850,9 @@ GoldScout-export 9^aibagrymj0qa^74
 @t^1196^5:164
 @t^1199^3:169
 @t^1201^6:202
+@t^1211^23:813
 @t^1388^2:444
+@t^1397^3:79
 @t^1488^2:160
 @t^1489^1:5
 @t^1490^3:66

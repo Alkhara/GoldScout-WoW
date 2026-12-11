@@ -1,4 +1,4 @@
-GoldScout-export 9^ci959smyk2ly^14
+GoldScout-export 9^ci959smyk2ly^16
 334^1^0^26^26^1433^0.6331^0.5641^1^Gath'Ilzogg^3633:1:1^
 345^1^0^24^24^1433^0.1153^0.4836^1^Bellygrub^2296:1:1,3631:1:1^
 422^4^0^18^18^1433^0.4371^0.7013^4^Murloc Flesheater^730:2:2,1467:1:1,1468:1:1,5523:2:2,5784:1:1^
@@ -56,6 +56,8 @@ GoldScout-export 9^ci959smyk2ly^14
 1981^2^0^10^10^1432^0.5213^0.6948^2^Dark Iron Ambusher^^
 2089^1^0^26^26^1437^0.1739^0.5832^1^Giant Wetlands Crocolisk^770:1:1^
 2149^2^0^14^14^1432^0.6337^0.6594^2^Dark Iron Raider^2589:1:1^
+2248^21^0^30^31^1424^0.4332^0.3025^21^Cave Yeti^1710:1:1,1711:1:1,1803:1:1,3720:6:6,3771:2:2^
+2249^14^0^31^32^1424^0.4311^0.3042^14^Ferocious Yeti^1708:1:1,3720:4:4^
 2434^1^0^38^38^1424^0.5011^0.5733^1^Shadowy Assassin^^
 4040^8^0^21^22^1437^0.4862^0.6139^8^Cave Stalker^878:3:3,1081:4:4,2251:3:3,3174:2:2,4428:2:2,280319:1:1^
 4064^3^0^20^21^1433^0.5998^0.6138^3^Blackrock Scout^2592:1:2,3014:1:1^
@@ -118,6 +120,9 @@ GoldScout-export 9^ci959smyk2ly^14
 @i^1502^Warped Leather Belt
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
+@i^1708^Sweet Nectar
+@i^1710^Greater Healing Potion
+@i^1711^Scroll of Stamina II
 @i^1739^Laced Mail Boots
 @i^1740^Laced Mail Bracers
 @i^1742^Laced Mail Gloves
@@ -181,8 +186,10 @@ GoldScout-export 9^ci959smyk2ly^14
 @i^3676^Slimy Ichor
 @i^3685^Raptor Egg
 @i^3712^Turtle Meat
+@i^3720^Yeti Fur
 @i^3740^Decapitating Sword of Strength
 @i^3770^Mutton Chop
+@i^3771^Wild Hog Shank
 @i^3931^Poisoned Spider Fang
 @i^4048^Emblazoned Hat
 @i^4093^Large Basilisk Tail
@@ -266,6 +273,9 @@ GoldScout-export 9^ci959smyk2ly^14
 @q^1502^0:4:0
 @q^1701^0:15:0
 @q^1702^0:15:0
+@q^1708^1:0:0
+@q^1710^1:0:0
+@q^1711^1:0:0
 @q^1739^0:4:0
 @q^1740^0:4:0
 @q^1742^0:4:0
@@ -329,8 +339,10 @@ GoldScout-export 9^ci959smyk2ly^14
 @q^3676^0:15:0
 @q^3685^1:7:1
 @q^3712^1:7:1
+@q^3720^1:12:0
 @q^3740^2:2:0
 @q^3770^1:0:0
+@q^3771^1:0:0
 @q^3931^0:15:0
 @q^4048^2:4:0
 @q^4093^0:15:0
@@ -1804,6 +1816,7 @@ GoldScout-export 9^ci959smyk2ly^14
 @c^263507^
 @c^263509^
 @c^263512^
+@c^266150^
 @c^267341^
 @c^269900^
 @c^269902^
@@ -2049,6 +2062,8 @@ GoldScout-export 9^ci959smyk2ly^14
 @a^1981^270:2
 @a^2089^223:1
 @a^2149^272:2
+@a^2248^88:1,108:7,109:1,128:12
+@a^2249^108:4,109:1,128:9
 @a^2434^230:1
 @a^4040^229:1,249:5,250:2
 @a^4064^251:1,252:2
@@ -2117,6 +2132,8 @@ GoldScout-export 9^ci959smyk2ly^14
 @t^1417^5:198
 @t^1981^1:15
 @t^2089^1:136
+@t^2248^20:1160
+@t^2249^14:707
 @t^4040^8:267
 @t^4139^3:132
 @t^4140^1:110
