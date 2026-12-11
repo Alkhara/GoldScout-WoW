@@ -1,4 +1,4 @@
-GoldScout-export 9^njq6neoeomwl^9
+GoldScout-export 9^njq6neoeomwl^10
 1756^2^0^60^60^1453^0.8001^0.3775^2^Königswache von Stormwind^^
 1785^1^0^52^52^1422^0.4770^0.5205^1^Skelettschrecker^^
 1794^1^0^55^55^1422^0.3789^0.7056^1^Seelenloser Ghul^12840:1:1^
@@ -9,6 +9,7 @@ GoldScout-export 9^njq6neoeomwl^9
 1831^1^0^52^52^1422^0.4739^0.5169^1^Scharlachrote Jägerin^^
 1833^6^0^54^55^1422^0.5245^0.3551^6^Scharlachroter Ritter^14047:2:3^
 1835^1^0^53^54^1422^0.4772^0.5196^1^Scharlachroter Herbeirufer^14047:1:1^
+3560^5^0^56^57^2482^0.2850^0.6887^5^Heilungszauberschutz^^
 4472^3^0^57^58^1422^0.6204^0.5894^3^Spukvision^7972:1:1,13444:1:1,14047:2:3^
 4493^7^0^56^57^1422^0.5508^0.3123^7^Scharlachrote Rächerin^3946:1:1,14047:3:6,262890:1:1^
 4494^1^0^57^58^1422^0.5495^0.2318^1^Scharlachrote Zauberbinderin^8766:1:1^
@@ -43,6 +44,11 @@ GoldScout-export 9^njq6neoeomwl^9
 248395^28^0^55^56^2482^0.6520^0.7120^28^Besudeltes Gebüsch^2447:1:1,3971:1:1,3990:1:1,8948:2:2,10286:4:4,12803:3:3,13444:1:1,13446:1:1,13464:1:1,247892:12:12,248698:1:1,256037:1:1,262890:1:1^
 248709^1^0^56^56^2482^0.6411^0.7519^1^Rindenriss^^
 249051^1^0^57^57^2482^0.6580^0.7357^1^Celastrus der Bittere^282028:1:1^
+249974^1^0^58^58^2482^0.3565^0.6835^1^Kampferprobter Stahlschnabel^4590:1:1^
+252063^12^0^56^57^2482^0.2778^0.6830^12^Höhlenwächter der Totenwaldfelle^14047:2:4,263439:6:6^
+252096^7^0^56^57^2482^0.2458^0.6715^7^Teufelspfleger der Totenwaldfelle^8766:1:1,14047:2:3,263439:2:2^
+252116^11^0^56^57^2482^0.2601^0.6920^11^Totemiker der Totenwaldfelle^14047:3:6,263439:5:5^
+254501^1^0^60^60^2482^0.2542^0.7668^1^Ast^^
 260422^28^0^56^57^2482^0.4638^0.6993^28^Aschenakolythin^3971:1:1,3987:1:1,8952:1:1,11903:1:1,13444:1:1,13446:1:1,14047:10:20,274396:12:12^
 260439^9^0^56^56^2482^0.4540^0.7010^9^Unterworfener Assistent^^
 260440^1^0^58^58^2482^0.4944^0.6966^1^Brashann Grimdark^^
@@ -66,6 +72,7 @@ GoldScout-export 9^njq6neoeomwl^9
 @i^4583^Dicke fellige Mähne
 @i^4584^Große Trophäentatze
 @i^4585^Tropfender Spinnenunterkiefer
+@i^4590^Geschwungener gelber Schnabel
 @i^5120^Langes Schweifhaar
 @i^5471^Hirschfleisch
 @i^6303^Rohe Glitschhautmakrele
@@ -111,6 +118,7 @@ GoldScout-export 9^njq6neoeomwl^9
 @i^251641^Wildfleischstück des Hyjal
 @i^256037^Grasschnitt
 @i^262890^Versiegelte Verfügung des Fachmanns
+@i^263439^Stammesperlen der Totenwaldfelle
 @i^273008^Teufelsschleimschlamm
 @i^273290^Knochen von Fresslie Knallpfiff
 @i^273291^Knochen von Tyaeha Dunkelschwur
@@ -131,6 +139,7 @@ GoldScout-export 9^njq6neoeomwl^9
 @q^4583^0:15:0
 @q^4584^0:15:0
 @q^4585^0:15:0
+@q^4590^0:15:0
 @q^5120^0:15:0
 @q^5471^1:7:1
 @q^6303^1:7:1
@@ -176,6 +185,7 @@ GoldScout-export 9^njq6neoeomwl^9
 @q^251641^1:12:0
 @q^256037^0:15:0
 @q^262890^3:0:0
+@q^263439^1:12:0
 @q^273008^1:12:0
 @q^273290^1:12:0
 @q^273291^1:12:0
@@ -749,6 +759,7 @@ GoldScout-export 9^njq6neoeomwl^9
 @a^1831^209:1
 @a^1833^129:2,150:1,151:2,170:1
 @a^1835^209:1
+@a^3560^244:1,264:1,267:1,284:1,286:1
 @a^4472^232:3
 @a^4493^90:3,150:2,151:2
 @a^4494^90:1
@@ -783,6 +794,11 @@ GoldScout-export 9^njq6neoeomwl^9
 @a^248395^272:5,273:7,291:3,292:1,293:4,294:5,311:3
 @a^248709^312:1
 @a^249051^293:1
+@a^249974^267:1
+@a^252063^244:1,245:1,264:4,266:1,267:2,284:1,285:1,286:1
+@a^252096^244:2,264:4,286:1
+@a^252116^244:1,264:7,267:1,286:1,325:1
+@a^254501^305:1
 @a^260422^268:4,269:12,288:5,289:5,290:1,309:1
 @a^260439^268:1,269:5,288:3
 @a^260440^269:1
@@ -801,6 +817,7 @@ GoldScout-export 9^njq6neoeomwl^9
 @t^1831^1:4
 @t^1833^6:360
 @t^1835^1:11
+@t^3560^5:410
 @t^4472^3:116
 @t^4493^7:1175
 @t^4494^1:258
@@ -833,6 +850,10 @@ GoldScout-export 9^njq6neoeomwl^9
 @t^248041^3:510
 @t^248395^27:1323
 @t^249051^1:0
+@t^249974^1:40
+@t^252063^9:647
+@t^252096^4:101
+@t^252116^7:434
 @t^260422^28:1359
 @t^260439^7:323
 @t^260440^1:2

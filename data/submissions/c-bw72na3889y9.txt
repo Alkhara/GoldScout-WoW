@@ -1,4 +1,4 @@
-GoldScout-export 9^bw72na3889y9^86
+GoldScout-export 9^bw72na3889y9^87
 704^1^0^2^2^1426^0.2820^0.7606^1^Ragged Timber Wolf^7074:1:1^
 705^10^0^1^1^1426^0.2926^0.7488^10^Ragged Young Wolf^750:8:8,1374:1:1,1376:1:1,1378:1:1,3363:1:1,4865:5:5,7073:2:2,7074:4:4^
 706^25^0^3^4^1426^0.2591^0.7895^25^Frostmane Troll Whelp^117:4:4,159:3:3,1374:1:1,1376:1:1,2211:1:1,2589:7:7,2653:1:1^
@@ -404,6 +404,7 @@ GoldScout-export 9^bw72na3889y9^86
 249229^18^0^58^59^2482^0.5825^0.3612^18^Felguard Sentinel^8948:2:8,12662:2:2,13816:1:1,14047:4:6,14256:1:1^
 249230^1^0^58^59^2482^0.6399^0.3728^1^Defiling Hound^4583:1:1^
 249491^1^0^59^59^2482^0.3709^0.6751^1^Mountain Squallclimber^15420:1:3^
+249790^1^0^0^0^0^0.0000^0.0000^0^^18202:1:1,278212:1:1^
 249974^1^0^57^57^2482^0.3775^0.6656^1^Battlescarred Steelbeak^11420:1:1,15191:1:1^
 250023^6^0^0^0^0^0.0000^0.0000^0^^3949:1:1,248713:1:1,249695:1:1^
 250027^7^0^0^0^0^0.0000^0.0000^0^^3996:1:1,14445:1:1,15295:1:1,248698:1:1^
@@ -415,6 +416,7 @@ GoldScout-export 9^bw72na3889y9^86
 253215^3^0^0^0^1414^0.0000^0.0000^0^^4587:1:2,4588:1:1,20015:1:1,271972:1:1^
 255347^7^0^0^0^0^0.0000^0.0000^0^^3987:1:1,249695:1:1,249698:1:1^
 255394^1^0^0^0^0^0.0000^0.0000^0^^^
+256478^1^0^0^0^0^0.0000^0.0000^0^^^
 258152^1^0^0^0^0^0.0000^0.0000^0^^12692:1:1^
 258508^2^0^0^0^0^0.0000^0.0000^0^^5759:1:1,14506:1:1^
 258516^1^0^0^0^0^0.0000^0.0000^0^^5759:1:1^
@@ -804,8 +806,10 @@ GoldScout-export 9^bw72na3889y9^86
 @i^12969^Seeping Willow
 @i^13015^Serathil
 @i^13040^Heartseeking Crossbow
+@i^13066^Wyrmslayer Spaulders
 @i^13067^Hydralick Armor
 @i^13098^Painweaver Band
+@i^13107^Magiskull Cuffs
 @i^13141^Tooth of Gnarr
 @i^13142^Brigam Girdle
 @i^13146^Shell Launcher Shotgun
@@ -973,6 +977,7 @@ GoldScout-export 9^bw72na3889y9^86
 @i^16729^Lightforge Spaulders
 @i^16730^Breastplate of Valor
 @i^16731^Helm of Valor
+@i^17078^Sapphiron Drape
 @i^17682^Book: Gift of the Wild
 @i^17711^Elemental Rockridge Leggings
 @i^17713^Blackstone Ring
@@ -980,6 +985,8 @@ GoldScout-export 9^bw72na3889y9^86
 @i^17717^Megashot Rifle
 @i^17766^Princess Theradras' Scepter
 @i^18047^Flame Walkers
+@i^18202^Eskhandar's Left Claw
+@i^18423^Head of Onyxia
 @i^18600^Tome of Arcane Brilliance
 @i^18661^Schematic: World Enlarger
 @i^18684^Dimly Opalescent Ring of Shadow Resistance
@@ -1045,6 +1052,7 @@ GoldScout-export 9^bw72na3889y9^86
 @i^226698^Vertically Composited Patch Hampler
 @i^226699^Brass-fitted Flam-Tamp Flange
 @i^227911^Head of Rend Blackhand
+@i^228165^Dragonslayer's Javelin
 @i^235256^Severed Legashi Horn
 @i^235645^Legashi Firewater Recipe
 @i^238507^Mammoth Shark Steak
@@ -1097,6 +1105,10 @@ GoldScout-export 9^bw72na3889y9^86
 @i^276404^Masterwork Crimson Hammer
 @i^276434^Black Guard Skullcap
 @i^278091^Hailspite Frostmoss
+@i^278212^Mantle of the Greatstag
+@i^279031^Corrupted Helm of the Warden
+@i^279032^Corrupted Helm of the Sentinel
+@i^279033^Corrupted Helm of the Harbinger
 @i^280009^Titanosaur Scale Pendant
 @i^280010^Gargantuan Wristguards
 @i^280011^Deeproar Cord
@@ -1480,8 +1492,10 @@ GoldScout-export 9^bw72na3889y9^86
 @q^12969^3:2:0
 @q^13015^3:2:0
 @q^13040^3:2:0
+@q^13066^3:4:0
 @q^13067^3:4:0
 @q^13098^3:4:0
+@q^13107^3:4:0
 @q^13141^3:4:0
 @q^13142^3:4:0
 @q^13146^3:2:0
@@ -1649,6 +1663,7 @@ GoldScout-export 9^bw72na3889y9^86
 @q^16729^3:4:0
 @q^16730^3:4:0
 @q^16731^3:4:0
+@q^17078^4:4:0
 @q^17682^3:9:0
 @q^17711^3:4:0
 @q^17713^3:4:0
@@ -1656,6 +1671,8 @@ GoldScout-export 9^bw72na3889y9^86
 @q^17717^3:2:0
 @q^17766^3:2:0
 @q^18047^3:4:0
+@q^18202^4:2:0
+@q^18423^4:12:0
 @q^18600^3:9:0
 @q^18661^2:9:0
 @q^18684^3:4:0
@@ -1721,6 +1738,7 @@ GoldScout-export 9^bw72na3889y9^86
 @q^226698^1:12:0
 @q^226699^1:12:0
 @q^227911^1:12:0
+@q^228165^4:2:0
 @q^235256^1:12:0
 @q^235645^1:12:0
 @q^238507^1:12:0
@@ -1773,6 +1791,10 @@ GoldScout-export 9^bw72na3889y9^86
 @q^276404^3:2:0
 @q^276434^3:4:0
 @q^278091^1:12:0
+@q^278212^4:4:0
+@q^279031^4:15:0
+@q^279032^4:15:0
+@q^279033^4:15:0
 @q^280009^3:4:0
 @q^280010^3:4:0
 @q^280011^3:4:0
