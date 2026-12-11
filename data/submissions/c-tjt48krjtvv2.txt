@@ -1,4 +1,4 @@
-GoldScout-export 9^tjt48krjtvv2^112
+GoldScout-export 9^tjt48krjtvv2^113
 36^1^0^11^11^1436^0.3354^0.3397^1^Harvest Golem^255007:1:1^
 92^11^0^39^40^1418^0.2923^0.6149^11^Rock Elemental^4552:4:4,4553:5:5,4627:6:6,4784:6:6,7848:2:2,7912:2:3,8150:2:2,9876:1:1^
 157^6^0^14^15^1436^0.3374^0.7815^6^Goretusk^723:2:2,731:2:2,769:4:7,771:2:2,2677:3:3,3171:1:1,3172:1:1^
@@ -409,6 +409,11 @@ GoldScout-export 9^tjt48krjtvv2^112
 7843^1^0^24^25^1426^0.2461^0.3990^1^Gnomeregan Evacuee^^
 7847^1^0^46^46^1446^0.6040^0.3558^1^Caliph Scorpidsting^3928:1:1,4306:1:1,8723:1:1^
 7848^2^0^46^46^1444^0.5526^0.5398^2^Lurking Feral Scar^8973:1:1^
+7855^3^0^44^45^1446^0.7297^0.4662^3^Southsea Pirate^6149:1:1,20519:1:1,248710:1:1^
+7856^4^0^44^45^1446^0.7266^0.4746^4^Southsea Freebooter^4338:1:2,14956:1:1,20519:1:1^
+7857^5^0^44^45^1446^0.7336^0.4698^5^Southsea Dock Worker^3928:1:1,4026:1:1,4306:1:1,4338:2:3,9276:1:1,20519:1:1^
+7858^4^0^44^45^1446^0.7325^0.4733^4^Southsea Swashbuckler^4338:2:4,9276:1:1,20519:3:3^
+7883^2^0^45^45^1446^0.7334^0.4688^2^Andre Firebeard^1645:1:1,3928:1:1,9246:1:1^
 8996^12^0^42^43^1446^0.6069^0.3326^12^Voidwalker Minion^^
 9377^1^0^33^34^1441^0.7272^0.6015^1^Swirling Vortex^^
 10617^1^0^26^26^1441^0.2717^0.3404^1^Galak Messenger^2592:1:2,12564:1:1^
@@ -751,6 +756,7 @@ GoldScout-export 9^tjt48krjtvv2^112
 @i^4022^Crushing Maul
 @i^4024^Heavy War Staff
 @i^4025^Balanced Long Bow
+@i^4026^Sentinel Musket
 @i^4029^Akiris Reed
 @i^4042^Aurora Gloves
 @i^4053^Large River Crocolisk Skin
@@ -937,7 +943,9 @@ GoldScout-export 9^tjt48krjtvv2^112
 @i^8748^Double Mail Coif
 @i^8973^Thick Yeti Hide
 @i^9237^Woodpaw Gnoll Mane
+@i^9246^Firebeard's Head
 @i^9260^Volatile Rum
+@i^9276^Pirate's Footlocker
 @i^9294^Recipe: Wildvine Potion
 @i^9298^Recipe: Elixir of Giants
 @i^9299^Thermaplugg's Safe Combination
@@ -1008,6 +1016,7 @@ GoldScout-export 9^tjt48krjtvv2^112
 @i^14424^Silksand Legwraps
 @i^14435^Windchaser Cinch
 @i^14750^Slayer's Cuffs
+@i^14956^Bloodforged Bindings of the Boar
 @i^15125^Robust Gloves of the Physician
 @i^15143^Ghostwalker Bindings of the Bear
 @i^15147^Ghostwalker Cloak of Intellect
@@ -1042,6 +1051,7 @@ GoldScout-export 9^tjt48krjtvv2^112
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
 @i^20310^Flayed Demon Skin
+@i^20519^Southsea Pirate Hat
 @i^20763^Broken Weapon
 @i^211269^Primitive Drawing
 @i^211784^Scroll: WUBBA WUBBA
@@ -1342,6 +1352,7 @@ GoldScout-export 9^tjt48krjtvv2^112
 @q^4022^0:2:0
 @q^4024^0:2:0
 @q^4025^0:2:0
+@q^4026^0:2:0
 @q^4029^1:12:0
 @q^4042^2:4:0
 @q^4053^1:12:0
@@ -1528,7 +1539,9 @@ GoldScout-export 9^tjt48krjtvv2^112
 @q^8748^0:4:0
 @q^8973^1:12:0
 @q^9237^1:12:0
+@q^9246^1:12:0
 @q^9260^1:0:0
+@q^9276^1:15:0
 @q^9294^2:9:0
 @q^9298^2:9:0
 @q^9299^1:13:0
@@ -1599,6 +1612,7 @@ GoldScout-export 9^tjt48krjtvv2^112
 @q^14424^2:4:0
 @q^14435^2:4:0
 @q^14750^2:4:0
+@q^14956^2:4:0
 @q^15125^2:4:0
 @q^15143^2:4:0
 @q^15147^2:4:0
@@ -1633,6 +1647,7 @@ GoldScout-export 9^tjt48krjtvv2^112
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^20310^1:12:0
+@q^20519^1:12:0
 @q^20763^0:15:0
 @q^211269^1:12:0
 @q^211784^1:0:0
@@ -3374,6 +3389,11 @@ GoldScout-export 9^tjt48krjtvv2^112
 @a^7843^144:1
 @a^7847^152:1
 @a^7848^211:2
+@a^7855^174:1,194:2
+@a^7856^194:4
+@a^7857^194:5
+@a^7858^194:4
+@a^7883^194:2
 @a^8996^92:1,112:1,132:6,151:3,152:1
 @a^9377^254:1
 @a^10617^125:1
@@ -3716,6 +3736,10 @@ GoldScout-export 9^tjt48krjtvv2^112
 @t^7726^9:655
 @t^7727^1:42
 @t^7847^1:30
+@t^7855^1:2
+@t^7856^1:46
+@t^7858^3:109
+@t^7883^1:68
 @t^8996^11:333
 @t^10928^4:229
 @t^11562^1:408
