@@ -1,4 +1,4 @@
-GoldScout-export 9^hmuwe0edphao^60
+GoldScout-export 9^hmuwe0edphao^61
 232^2^0^23^23^1424^0.3382^0.3540^2^Farmer Ray^4538:1:1^
 1765^1^0^10^11^1421^0.4648^0.4486^1^Worg^2672:1:1^
 1779^8^0^12^13^1421^0.5659^0.4695^8^Moonrage Glutton^1179:1:1,1731:1:1,1735:1:1^
@@ -73,6 +73,8 @@ GoldScout-export 9^hmuwe0edphao^60
 2951^4^0^7^8^1412^0.3252^0.6421^4^Palemane Poacher^1415:1:1,2589:2:2^
 2958^4^0^5^6^1412^0.3954^0.5627^4^Prairie Wolf^2672:3:3,3299:2:2^
 2959^17^0^7^8^1412^0.4162^0.5091^17^Prairie Stalker^2672:15:15,3299:1:1,3300:3:3,4801:6:6^
+2962^15^0^7^8^1412^0.3385^0.4809^15^Windfury Harpy^117:3:3,1414:1:1,1429:1:1,1431:1:1,2589:2:3,4751:7:7,4775:3:3^
+2963^4^0^8^9^1412^0.3415^0.4854^4^Windfury Wind Witch^1415:1:1,2589:1:1,4751:1:1^
 2967^6^0^8^9^1412^0.5982^0.6130^6^Galak Centaur^2589:3:6,2646:1:1^
 2968^5^0^9^10^1412^0.6137^0.6161^5^Galak Outrunner^^
 2970^2^0^7^9^1412^0.3982^0.5094^2^Swoop^4775:1:1,6889:1:1^
@@ -336,9 +338,12 @@ GoldScout-export 9^hmuwe0edphao^60
 @i^1206^Moss Agate
 @i^1210^Shadowgem
 @i^1411^Withered Staff
+@i^1414^Cracked Sledge
 @i^1415^Carpenter's Mallet
 @i^1419^Worn Leather Boots
 @i^1427^Patchwork Shoes
+@i^1429^Patchwork Cloak
+@i^1431^Patchwork Pants
 @i^1478^Scroll of Protection II
 @i^1485^Pitchfork
 @i^1495^Calico Shoes
@@ -508,6 +513,7 @@ GoldScout-export 9^hmuwe0edphao^60
 @i^4687^Barbaric Cloth Belt
 @i^4702^Prospector's Pick
 @i^4713^Silver-thread Cloak
+@i^4751^Windfury Talon
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4779^Dull Kodo Tooth
@@ -761,9 +767,12 @@ GoldScout-export 9^hmuwe0edphao^60
 @q^1206^2:7:1
 @q^1210^2:7:1
 @q^1411^0:2:0
+@q^1414^0:2:0
 @q^1415^0:2:0
 @q^1419^0:4:0
 @q^1427^0:4:0
+@q^1429^0:4:0
+@q^1431^0:4:0
 @q^1478^1:0:0
 @q^1485^0:2:0
 @q^1495^0:4:0
@@ -933,6 +942,7 @@ GoldScout-export 9^hmuwe0edphao^60
 @q^4687^1:4:0
 @q^4702^1:12:0
 @q^4713^2:4:0
+@q^4751^1:12:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4779^0:15:0
@@ -1172,6 +1182,7 @@ GoldScout-export 9^hmuwe0edphao^60
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1454^Orgrimmar
+@m^1456^Thunder Bluff
 @c^118^
 @c^724^
 @c^733^
@@ -3546,6 +3557,8 @@ GoldScout-export 9^hmuwe0edphao^60
 @a^2951^246:3,266:1
 @a^2958^207:1,227:2,228:1
 @a^2959^187:2,188:8,207:2,208:3,228:2
+@a^2962^186:13,187:2
+@a^2963^186:4
 @a^2967^251:5,252:1
 @a^2968^251:1,252:4
 @a^2970^187:1,208:1
@@ -3833,6 +3846,8 @@ GoldScout-export 9^hmuwe0edphao^60
 @t^2951^4:130
 @t^2958^4:239
 @t^2959^16:1076
+@t^2962^14:587
+@t^2963^4:196
 @t^2967^5:213
 @t^2968^4:87
 @t^2970^2:101
@@ -4019,4 +4034,5 @@ GoldScout-export 9^hmuwe0edphao^60
 @t^268623^1:81
 @t^268624^6:899
 @t^275767^1:50
+@f^1456^0^1^75^6308:1:1^247:1
 @l^0^enUS
