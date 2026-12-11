@@ -1,29 +1,64 @@
-GoldScout-export 9^8jkdms9f6hm2^1
-11735^3^0^54^55^1451^0.5458^0.2337^3^Scorpide Cinglepierre^12037:1:1,14852:1:1,22381:1:1^
-11738^3^0^55^56^1451^0.5598^0.2743^3^Glisseuse du sable^1074:2:2,4337:1:1,10285:1:1,12205:2:2,20376:2:2,22381:1:1^
-11740^2^0^55^56^1451^0.5639^0.2442^2^Frappeur térébrant^3669:2:2,3676:1:1,20424:1:1^
+GoldScout-export 9^8jkdms9f6hm2^3
+3124^9^0^3^3^1411^0.4164^0.6105^9^Scorpide ouvrier^2651:1:1,3365:1:1,4862:7:7,4867:1:1,7099:6:6,7100:2:2^
+11735^13^0^54^55^1451^0.5700^0.2246^13^Scorpide Cinglepierre^12037:7:7,14852:1:1,19441:1:1,19933:3:3,19934:2:2,20373:7:7,22381:1:1,248695:1:1^
+11738^12^0^55^56^1451^0.6051^0.2651^12^Glisseuse du sable^1074:3:3,4337:3:3,4585:3:3,10285:2:2,12205:8:8,20376:6:6,22381:6:6,281015:1:1^
+11740^9^0^55^56^1451^0.5722^0.2140^9^Frappeur térébrant^3669:4:4,3676:4:4,20424:5:5,248696:1:1^
+11744^2^0^56^57^1451^0.6313^0.2610^2^Tempétueux de poussière^7069:1:1,7081:1:1^
 @i^1074^Patte d'araignée
+@i^2651^Brassards en anneaux fins
+@i^3365^Brassards râpés
 @i^3669^Bave gélatineuse
 @i^3676^Ichor visqueux
 @i^4337^Soie d'araignée épaisse
+@i^4585^Mandibule d'araignée visqueuse
+@i^4862^Queue de scorpide ouvrier
+@i^4867^Patte de scorpide brisée
+@i^7069^Air élémentaire
+@i^7081^Souffle de vent
+@i^7099^Pinces endommagées
+@i^7100^Ichor gluant
 @i^10285^Soie des ténèbres
 @i^12037^Viande mystère
 @i^12205^Viande d'araignée blanche
 @i^14852^Bouclier solécaille
+@i^19441^Enorme glande à venin
+@i^19933^Sang de scorpide luminescent
+@i^19934^Grande griffe de scorpide
+@i^20373^Dard de scorpide Cinglepierre
 @i^20376^Croc de Glisseuse du sable
 @i^20424^Chair de ver des sables
 @i^22381^Echantillon de venin de Silithus
+@i^248695^Caisse détournée : plantes terreuses d'artisan
+@i^248696^Caisse détournée : plantes à fleurs d'artisan
+@i^281015^Parchemin : STIONE DUPPLS
 @q^1074^0:15:0
+@q^2651^0:4:0
+@q^3365^0:4:0
 @q^3669^0:15:0
 @q^3676^0:15:0
 @q^4337^1:7:1
+@q^4585^0:15:0
+@q^4862^1:12:0
+@q^4867^0:15:0
+@q^7069^1:7:1
+@q^7081^1:7:1
+@q^7099^0:15:0
+@q^7100^0:15:0
 @q^10285^1:7:1
 @q^12037^1:7:1
 @q^12205^1:7:1
 @q^14852^2:4:0
+@q^19441^1:7:1
+@q^19933^1:15:0
+@q^19934^0:15:0
+@q^20373^1:12:0
 @q^20376^1:12:0
 @q^20424^1:7:1
 @q^22381^1:12:0
+@q^248695^1:0:1
+@q^248696^1:0:1
+@q^281015^1:0:0
+@m^1411^Durotar
 @m^1451^Silithus
 @c^2454^
 @c^2455^
@@ -223,10 +258,14 @@ GoldScout-export 9^8jkdms9f6hm2^1
 @c^279964^
 @c^279970^
 @c^279990^
-@a^11735^70:1,91:1,111:1
-@a^11738^91:1,111:1,131:1
-@a^11740^71:1,111:1
-@t^11735^3:222
-@t^11738^2:193
-@t^11740^2:84
+@a^3124^228:2,248:7
+@a^11735^51:2,70:1,71:1,72:1,90:1,91:2,111:2,112:1,130:1,133:1
+@a^11738^51:1,91:2,92:1,110:1,111:1,112:2,131:1,133:3
+@a^11740^50:1,51:1,71:2,91:2,110:1,111:1,133:1
+@a^11744^72:1,133:1
+@t^3124^8:160
+@t^11735^12:830
+@t^11738^11:883
+@t^11740^9:388
+@t^11744^2:101
 @l^0^frFR
