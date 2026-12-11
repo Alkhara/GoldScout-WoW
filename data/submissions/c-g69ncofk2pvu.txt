@@ -1,4 +1,4 @@
-GoldScout-export 9^g69ncofk2pvu^53
+GoldScout-export 9^g69ncofk2pvu^54
 667^3^0^39^40^1434^0.4668^0.4040^3^Skullsplitter Warrior^1520:1:1,4306:2:3,8151:2:2^
 669^6^0^41^42^1434^0.4473^0.4223^6^Skullsplitter Hunter^1520:3:3,1714:1:1,3943:1:1,4306:1:2,4338:3:4^
 670^2^0^41^42^1434^0.4603^0.4302^2^Skullsplitter Witch Doctor^2738:1:1,6149:1:1^
@@ -342,6 +342,8 @@ GoldScout-export 9^g69ncofk2pvu^53
 11732^3^0^59^60^1451^0.6116^0.7882^3^Hive'Regal Spitfire^6300:3:3^
 11733^6^0^59^60^1451^0.5906^0.8062^6^Hive'Regal Slavemaker^6300:2:2,6302:3:3,14800:1:1^
 11739^1^0^57^57^1451^0.6148^0.6910^1^Rock Stalker^1074:1:1,4337:1:1^
+11838^1^0^0^0^1459^0.0000^0.0000^0^^^
+11839^2^0^0^0^1459^0.0000^0.0000^0^^^
 11886^1^0^57^57^1423^0.2393^0.7418^1^Mercutio Filthgorger^14613:1:1^
 12127^1^0^0^0^1459^0.0000^0.0000^0^^17327:1:1,17422:1:1^
 12128^5^0^60^60^1422^0.5371^0.2468^5^Crimson Elite^^
@@ -351,6 +353,7 @@ GoldScout-export 9^g69ncofk2pvu^53
 13138^1^0^0^0^1459^0.0000^0.0000^0^^^
 13139^1^0^0^0^1459^0.0000^0.0000^0^^10261:1:1^
 13160^3^0^0^0^0^0.0000^0.0000^0^^6300:1:1,6302:2:2^
+13318^1^0^0^0^1459^0.0000^0.0000^0^^^
 13319^1^0^0^0^1459^0.0000^0.0000^0^^15257:1:1^
 13326^1^0^0^0^1459^0.0000^0.0000^0^^17326:1:1,17422:1:4^
 14321^2^0^0^0^0^0.0000^0.0000^0^^13821:1:1,18250:1:1,18451:1:1,18460:1:1^
@@ -503,6 +506,7 @@ GoldScout-export 9^g69ncofk2pvu^53
 @i^3180^Flecked Raptor Scale
 @i^3363^Frayed Belt
 @i^3377^Canvas Bracers
+@i^3385^Lesser Mana Potion
 @i^3404^Buzzard Wing
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
@@ -588,6 +592,9 @@ GoldScout-export 9^g69ncofk2pvu^53
 @i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
 @i^6309^17 Pound Catfish
+@i^6353^Small Chest
+@i^6358^Oily Blackmouth
+@i^6361^Raw Rainbow Fin Albacore
 @i^6444^Forked Tongue
 @i^6445^Brittle Molting
 @i^6449^Glowing Lizardscale Cloak
@@ -641,6 +648,7 @@ GoldScout-export 9^g69ncofk2pvu^53
 @i^8310^Hero's Pauldrons
 @i^8312^Alabaster Breastplate
 @i^8320^Alabaster Shield
+@i^8350^The 1 Ring
 @i^8396^Vulture Gizzard
 @i^8752^Laminated Scale Circlet
 @i^8753^Smooth Leather Helmet
@@ -1311,6 +1319,7 @@ GoldScout-export 9^g69ncofk2pvu^53
 @q^3180^0:15:0
 @q^3363^0:4:0
 @q^3377^0:4:0
+@q^3385^1:0:0
 @q^3404^1:7:1
 @q^3669^0:15:0
 @q^3670^0:15:0
@@ -1396,6 +1405,9 @@ GoldScout-export 9^g69ncofk2pvu^53
 @q^6303^1:7:1
 @q^6308^1:7:1
 @q^6309^1:15:0
+@q^6353^1:15:0
+@q^6358^1:7:1
+@q^6361^1:7:1
 @q^6444^0:15:0
 @q^6445^0:15:0
 @q^6449^3:4:0
@@ -1449,6 +1461,7 @@ GoldScout-export 9^g69ncofk2pvu^53
 @q^8310^2:4:0
 @q^8312^2:4:0
 @q^8320^2:4:0
+@q^8350^2:4:0
 @q^8396^1:12:0
 @q^8752^0:4:0
 @q^8753^0:4:0
@@ -2068,6 +2081,7 @@ GoldScout-export 9^g69ncofk2pvu^53
 @q^282014^2:2:0
 @m^1411^Durotar
 @m^1412^Mulgore
+@m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1417^Arathi Highlands
 @m^1419^Blasted Lands
@@ -2567,5 +2581,6 @@ GoldScout-export 9^g69ncofk2pvu^53
 @t^252116^2:110
 @t^260422^2:693
 @t^260439^1:2
-@f^1454^0^23^87^6289:12:12,6291:4:4,6308:6:6,6309:1:1^113:23
+@f^1413^0^53^108^6303:17:17,6353:2:2,6358:4:4,6361:30:30^152:17,193:36
+@f^1454^0^40^87^3385:1:1,6289:20:20,6291:4:4,6308:13:13,6309:1:1,8350:1:1^113:23,133:17
 @l^0^enUS

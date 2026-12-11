@@ -1,4 +1,5 @@
-GoldScout-export 9^kxy01g3nxp75^80
+GoldScout-export 9^kxy01g3nxp75^82
+92^8^0^39^40^1418^0.1514^0.3478^8^Rock Elemental^4552:3:3,4553:1:1,4784:5:5,7067:1:1,7848:2:2,8150:3:3^
 232^1^0^23^23^1424^0.3333^0.3474^1^Farmer Ray^4538:1:1^
 587^11^0^33^34^1434^0.2999^0.1869^11^Bloodscalp Warrior^1520:3:3,3901:4:4,3915:4:4,4306:1:2,9824:1:1^
 588^7^0^34^35^1434^0.2418^0.1191^7^Bloodscalp Scout^2749:1:1,3915:4:4,5009:1:1^
@@ -264,6 +265,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 2693^11^0^45^46^1425^0.3097^0.4614^11^Highvale Marksman^3928:1:1,3941:1:1,4306:3:5,4338:1:2,4602:1:1^
 2694^9^0^46^47^1425^0.2981^0.4635^9^Highvale Ranger^4338:4:7^
 2707^1^0^55^55^1425^0.3314^0.7287^1^Shadra^9324:1:1^
+2735^19^0^37^39^1418^0.1441^0.3815^19^Lesser Rock Elemental^4552:1:1,4553:7:7,4626:8:8,4784:12:12,7848:3:3,7912:9:16,8150:5:5^
 2783^2^0^40^40^1417^0.2872^0.6065^2^Marez Cowl^4510:1:1^
 2924^1^0^43^44^1425^0.2854^0.6089^1^Silvermane Wolf^4584:1:1^
 2925^13^0^45^46^1425^0.4692^0.5552^13^Silvermane Howler^4583:4:4,4584:1:1,12203:5:5,12208:4:4^
@@ -1501,6 +1503,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @i^4537^Tel'Abim Banana
 @i^4538^Snapvine Watermelon
 @i^4552^Smooth Stone Chip
+@i^4553^Jagged Piece of Stone
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
@@ -1526,6 +1529,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @i^4606^Spongy Morel
 @i^4607^Delicious Cave Mold
 @i^4608^Raw Black Truffle
+@i^4626^Small Stone Shard
 @i^4633^Heavy Bronze Lockbox
 @i^4634^Iron Lockbox
 @i^4637^Steel Lockbox
@@ -1677,6 +1681,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @i^6909^Strike of the Hydra
 @i^6994^Whitestone Oak Lumber
 @i^6995^Corrupted Kor Gem
+@i^7067^Elemental Earth
 @i^7068^Elemental Fire
 @i^7069^Elemental Air
 @i^7070^Elemental Water
@@ -1711,8 +1716,10 @@ GoldScout-export 9^kxy01g3nxp75^80
 @i^7719^Raging Berserker's Helm
 @i^7721^Hand of Righteousness
 @i^7756^Dog Training Gloves
+@i^7848^Rock Elemental Shard
 @i^7909^Aquamarine
 @i^7910^Star Ruby
+@i^7912^Solid Stone
 @i^7972^Ichor of Undeath
 @i^7973^Big-mouth Clam
 @i^7992^Plans: Blue Glittering Axe
@@ -1724,6 +1731,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @i^8086^Light Plate Shoulderpads
 @i^8107^Hibernal Boots
 @i^8146^Wicked Claw
+@i^8150^Deeprock Salt
 @i^8151^Flask of Mojo
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
@@ -2892,6 +2900,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @q^4537^1:0:0
 @q^4538^1:0:0
 @q^4552^0:15:0
+@q^4553^0:15:0
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
@@ -2917,6 +2926,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @q^4606^1:0:0
 @q^4607^1:0:0
 @q^4608^1:0:0
+@q^4626^1:12:0
 @q^4633^2:15:0
 @q^4634^2:15:0
 @q^4637^2:15:0
@@ -3068,6 +3078,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @q^6909^3:2:0
 @q^6994^1:12:0
 @q^6995^1:12:0
+@q^7067^1:7:1
 @q^7068^1:7:1
 @q^7069^1:7:1
 @q^7070^1:7:1
@@ -3102,8 +3113,10 @@ GoldScout-export 9^kxy01g3nxp75^80
 @q^7719^3:4:0
 @q^7721^3:2:0
 @q^7756^3:4:0
+@q^7848^1:12:0
 @q^7909^2:7:1
 @q^7910^2:7:1
+@q^7912^1:7:1
 @q^7972^1:7:1
 @q^7973^1:7:0
 @q^7992^2:9:0
@@ -3115,6 +3128,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @q^8086^0:4:0
 @q^8107^2:4:0
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8151^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
@@ -3854,6 +3868,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
+@m^1418^Badlands
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1422^Western Plaguelands
@@ -4963,6 +4978,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @c^263509^
 @c^263512^
 @c^266145^
+@c^266146^
 @c^267341^
 @c^273904^
 @c^273905^
@@ -5091,6 +5107,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @c^285280^
 @c^285281^
 @c^286152^
+@a^92^123:3,142:3,143:2
 @a^232^126:1
 @a^587^65:3,66:6,85:2
 @a^588^44:7
@@ -5337,6 +5354,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @a^2693^166:4,185:3,186:4
 @a^2694^165:2,166:1,185:3,186:3
 @a^2707^286:1
+@a^2735^142:13,143:5,162:1
 @a^2783^245:2
 @a^2924^245:1
 @a^2925^188:2,208:1,209:1,229:5,230:2,249:2
@@ -5742,6 +5760,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @a^280423^127:3
 @a^280426^107:2,127:1
 @a^280427^107:1
+@t^92^8:311
 @t^232^1:58
 @t^587^11:457
 @t^588^5:326
@@ -5845,6 +5864,7 @@ GoldScout-export 9^kxy01g3nxp75^80
 @t^2586^5:155
 @t^2587^13:389
 @t^2589^13:320
+@t^2735^18:1365
 @t^2952^17:975
 @t^2953^5:48
 @t^2954^1:51
