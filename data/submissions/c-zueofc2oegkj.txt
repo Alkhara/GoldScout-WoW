@@ -1,4 +1,4 @@
-GoldScout-export 9^zueofc2oegkj^53
+GoldScout-export 9^zueofc2oegkj^54
 36^6^0^11^12^1436^0.3532^0.4691^6^Golem des moissons^814:1:1,1274:1:1,4359:1:1,255007:2:2^
 92^8^0^39^40^1418^0.3236^0.6506^8^Elémentaire de roche^4552:1:1,4553:5:5,4627:3:3,4784:2:2,7067:1:1,7848:1:1,7912:1:2,8150:1:1^
 114^9^0^14^15^1436^0.4330^0.4028^9^Gardien des moissons^732:2:2,814:3:3,1274:5:5,1506:1:1,2777:1:1,4363:1:1,9765:1:1,255007:3:3^
@@ -221,6 +221,8 @@ GoldScout-export 9^zueofc2oegkj^53
 4627^1^0^0^0^0^0.0000^0.0000^0^^6438:1:1^
 4723^1^0^38^38^1434^0.4259^0.1837^1^Contremaître Cozzle^5851:1:1^
 4834^4^0^35^36^1445^0.3946^0.3018^4^Infiltrateur de Theramore^4306:1:1^
+4844^6^0^35^36^1418^0.4683^0.1155^6^Géomètre Ombreforge^2771:1:4,4306:2:5,4544:1:1,7666:1:1,8052:1:1^
+4846^3^0^35^36^1418^0.4827^0.1293^3^Terrassier Ombreforge^4544:1:1,8009:1:1^
 5044^1^0^36^36^1445^0.4192^0.3794^1^Tirailleur de Theramore^^
 5046^1^0^37^37^1445^0.4243^0.3793^1^Lieutenant Caldwell^4338:1:1^
 5422^1^0^40^41^1446^0.5594^0.2549^1^Scorpide chasseur^12037:1:1,19935:1:1^
@@ -405,6 +407,7 @@ GoldScout-export 9^zueofc2oegkj^53
 @i^2748^Les vertes collines de Strangleronce - Page 24
 @i^2750^Les vertes collines de Strangleronce - Page 26
 @i^2751^Les vertes collines de Strangleronce - Page 27
+@i^2771^Minerai d'étain
 @i^2777^Arc court médiocre
 @i^2799^Croc de gorille
 @i^2819^Dague croisée de brigandage
@@ -527,6 +530,7 @@ GoldScout-export 9^zueofc2oegkj^53
 @i^4538^Pastèque claquevigne
 @i^4539^Pomme dorette
 @i^4542^Pain de maïs moelleux
+@i^4544^Pain épicé de Mulgore
 @i^4551^Tête d'Or'Kalar
 @i^4552^Fragment de pierre lisse
 @i^4553^Morceau de pierre délabré
@@ -643,6 +647,7 @@ GoldScout-export 9^zueofc2oegkj^53
 @i^7475^Crispins régaliens de sorcellerie
 @i^7490^Bottes de capitaine de courroux de la nature
 @i^7610^Sphère de l'aurore
+@i^7666^Collier brisé
 @i^7683^Coup de poing sanglant en laiton
 @i^7684^Mantelet de mage de sang
 @i^7690^Cestes d'ébène
@@ -658,7 +663,9 @@ GoldScout-export 9^zueofc2oegkj^53
 @i^7972^Ichor de non-mort
 @i^7973^Palourde à large bouche
 @i^7992^Plans : Hache lumineuse bleue
+@i^8009^Pierre de puissance Dentrium
 @i^8029^Plans : Lame corrompue en mithril
+@i^8052^Pierre de puissance An'Alleum
 @i^8117^Bottes héraldiques
 @i^8120^Cape héraldique
 @i^8146^Serre cruelle
@@ -926,6 +933,7 @@ GoldScout-export 9^zueofc2oegkj^53
 @q^2748^1:12:0
 @q^2750^1:12:0
 @q^2751^1:12:0
+@q^2771^1:7:1
 @q^2777^0:2:0
 @q^2799^1:12:0
 @q^2819^2:2:0
@@ -1048,6 +1056,7 @@ GoldScout-export 9^zueofc2oegkj^53
 @q^4538^1:0:0
 @q^4539^1:0:0
 @q^4542^1:0:0
+@q^4544^1:0:0
 @q^4551^1:12:0
 @q^4552^0:15:0
 @q^4553^0:15:0
@@ -1164,6 +1173,7 @@ GoldScout-export 9^zueofc2oegkj^53
 @q^7475^2:4:0
 @q^7490^2:4:0
 @q^7610^2:4:0
+@q^7666^2:12:0
 @q^7683^3:2:0
 @q^7684^3:4:0
 @q^7690^3:4:0
@@ -1179,7 +1189,9 @@ GoldScout-export 9^zueofc2oegkj^53
 @q^7972^1:7:1
 @q^7973^1:7:0
 @q^7992^2:9:0
+@q^8009^1:12:0
 @q^8029^2:9:0
+@q^8052^1:12:0
 @q^8117^2:4:0
 @q^8120^2:4:0
 @q^8146^1:7:1
@@ -2471,6 +2483,8 @@ GoldScout-export 9^zueofc2oegkj^53
 @a^4484^145:1
 @a^4723^68:1
 @a^4834^87:1,108:1,127:1,147:1
+@a^4844^48:1,49:5
+@a^4846^49:3
 @a^5044^148:1
 @a^5046^148:1
 @a^5422^111:1
@@ -2603,6 +2617,8 @@ GoldScout-export 9^zueofc2oegkj^53
 @t^4466^3:310
 @t^4467^1:40
 @t^4484^1:5
+@t^4844^5:512
+@t^4846^3:1474
 @t^5422^1:1
 @t^5425^7:319
 @t^5428^6:332

@@ -1,4 +1,7 @@
-GoldScout-export 9^2d3vf4260iiw^13
+GoldScout-export 9^2d3vf4260iiw^14
+705^10^0^1^1^1426^0.3134^0.7024^10^Ragged Young Wolf^750:8:8,1380:1:1,2649:1:1,2650:1:1,2656:1:1,4865:5:5,7073:4:4,7074:3:3^
+706^3^0^3^4^1426^0.2553^0.7866^3^Frostmane Troll Whelp^2589:1:1^
+708^12^0^3^3^1426^0.2072^0.7210^12^Small Crag Boar^117:1:1,1366:1:1,1369:1:1,4865:6:6,7098:7:7^
 1784^2^0^51^52^1422^0.3813^0.5513^2^Skeletal Sorcerer^8766:1:1,13443:1:1^
 1785^5^0^52^54^1422^0.4753^0.5044^5^Skeletal Terror^14047:1:2^
 1787^5^0^54^55^1422^0.4730^0.6693^5^Skeletal Executioner^12840:3:3,14047:2:3^
@@ -161,11 +164,20 @@ GoldScout-export 9^2d3vf4260iiw^13
 260444^1^0^58^58^2482^0.4578^0.6744^1^Tyaeha Darkoath^273291:1:1^
 260818^1^0^58^58^2482^0.4272^0.7276^1^Frezzlie Popwhiz^273290:1:1^
 261914^1^0^55^55^2482^0.7341^0.8060^1^Tainted Hyjal Owl^15420:1:3^
+@i^117^Tough Jerky
 @i^730^Murloc Eye
+@i^750^Tough Wolf Meat
 @i^1074^Hard Spider Leg Tip
+@i^1366^Ragged Leather Pants
+@i^1369^Ragged Leather Belt
+@i^1380^Frayed Robe
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
+@i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2649^Flimsy Chain Belt
+@i^2650^Flimsy Chain Boots
+@i^2656^Flimsy Chain Vest
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
 @i^3857^Coal
@@ -190,6 +202,7 @@ GoldScout-export 9^2d3vf4260iiw^13
 @i^4584^Large Trophy Paw
 @i^4599^Cured Ham Steak
 @i^4787^Burning Pitch
+@i^4865^Ruined Pelt
 @i^5117^Vibrant Plume
 @i^5120^Long Tail Hair
 @i^5471^Stag Meat
@@ -201,7 +214,10 @@ GoldScout-export 9^2d3vf4260iiw^13
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7078^Essence of Fire
+@i^7098^Splintered Tusk
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7912^Solid Stone
@@ -344,11 +360,20 @@ GoldScout-export 9^2d3vf4260iiw^13
 @i^281241^Chillwind Chimaera Fur
 @i^281242^Winterspring Owl Feather
 @i^282028^Broken Frond of Celastrus
+@q^117^1:0:0
 @q^730^1:7:1
+@q^750^1:12:0
 @q^1074^0:15:0
+@q^1366^0:4:0
+@q^1369^0:4:0
+@q^1380^0:4:0
 @q^1520^0:15:0
 @q^1645^1:0:0
+@q^2589^1:7:1
 @q^2592^1:7:1
+@q^2649^0:4:0
+@q^2650^0:4:0
+@q^2656^0:4:0
 @q^3669^0:15:0
 @q^3676^0:15:0
 @q^3857^1:7:1
@@ -373,6 +398,7 @@ GoldScout-export 9^2d3vf4260iiw^13
 @q^4584^0:15:0
 @q^4599^1:0:0
 @q^4787^0:15:0
+@q^4865^0:15:0
 @q^5117^1:12:0
 @q^5120^0:15:0
 @q^5471^1:7:1
@@ -384,7 +410,10 @@ GoldScout-export 9^2d3vf4260iiw^13
 @q^6444^0:15:0
 @q^6530^1:0:0
 @q^6826^0:15:0
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7078^2:7:1
+@q^7098^0:15:0
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
@@ -530,6 +559,7 @@ GoldScout-export 9^2d3vf4260iiw^13
 @m^1414^Kalimdor
 @m^1422^Western Plaguelands
 @m^1425^The Hinterlands
+@m^1426^Dun Morogh
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
 @m^1452^Winterspring
@@ -991,6 +1021,9 @@ GoldScout-export 9^2d3vf4260iiw^13
 @c^285277^
 @c^285278^
 @c^286152^
+@a^705^266:3,286:7
+@a^706^305:3
+@a^708^284:12
 @a^1784^207:1,227:1
 @a^1785^209:5
 @a^1787^249:3,289:2
@@ -1074,6 +1107,9 @@ GoldScout-export 9^2d3vf4260iiw^13
 @a^260444^269:1
 @a^260818^288:1
 @a^261914^334:1
+@t^705^8:105
+@t^706^3:215
+@t^708^12:580
 @t^1784^2:6
 @t^1785^5:125
 @t^1787^5:176
