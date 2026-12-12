@@ -198,6 +198,21 @@ function ns.Money(copper)
   return text
 end
 
+-- A fraction as a whole percent: 0.384 is "38%", or "+38%" and "-12%" when signed. Shown up to 9999%: past that
+-- (a Blackwater listing at thousands of gold against a few copper here) it's ">9999%", since the game's "%d"
+-- can't format a number over about 2.1 billion ("integer overflow attempting to store 10000000000").
+ns.PERCENT_SHOWN_MAX = 9999
+function ns.Percent(fraction, signed)
+  local whole = math.floor(fraction * 100 + 0.5)
+  local sign = (signed and whole >= 0) and "+" or ""
+  if whole > ns.PERCENT_SHOWN_MAX then
+    return (">%s%d%%"):format(sign, ns.PERCENT_SHOWN_MAX)
+  elseif whole < -ns.PERCENT_SHOWN_MAX then
+    return ("<-%d%%"):format(ns.PERCENT_SHOWN_MAX)
+  end
+  return ("%s%d%%"):format(sign, whole)
+end
+
 function ns.Age(seconds)
   if not seconds then
     return L["never"]

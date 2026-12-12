@@ -114,7 +114,7 @@ local function HideTip()
 end
 
 local function Percent(chance)
-  return ("%d%%"):format(math.floor(chance * 100 + 0.5))
+  return ns.Percent(chance)
 end
 
 local function Gray(text)
@@ -1675,8 +1675,7 @@ local function AddTooltipPrices(tooltip, itemID)
     if goblinListed == 0 then
       text = text .. Gray(L[" (none listed)"])
     elseif price and price > 0 then
-      local difference = math.floor((goblin / price - 1) * 100 + 0.5)
-      text = text .. Gray((" (%s%d%%)"):format(difference >= 0 and "+" or "", difference))
+      text = text .. Gray(" (" .. ns.Percent(goblin / price - 1, true) .. ")")
     end
     tooltip:AddDoubleLine(L["GoldScout Blackwater (%s)"]:format(ns.Age(goblinAge)), text, 0.8, 0.7, 0.4, 1, 1, 1)
   end

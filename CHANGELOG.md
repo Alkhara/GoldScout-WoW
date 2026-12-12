@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **No more "integer overflow" errors from item tooltips:** when an item was listed on the Blackwater auction house for millions of times its price on yours (a listing at thousands of gold against a few copper), the comparison was too big a number for the game to show, and the tooltip lost its Blackwater and vendor price lines. Differences that big now show as ">+9999%", and the Flip tab's Margin column does the same.
+
 ## v0.12.82
 
 - **Drops no longer go missing after a kill in some zones:** if GoldScout first saw a mob where the game gave your zone but not your position (inside a dungeon, or for a moment while the map loaded), every later kill of it in that zone with a position failed with a Lua error after counting the kill but before its drops. Those kills now count their drops again.

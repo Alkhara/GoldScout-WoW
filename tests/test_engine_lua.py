@@ -354,6 +354,34 @@ class ErrorLogTests(FarmRulesTests.__bases__[0]):
         """, self.ns)
         self.assertEqual(list(calls.values()), [1, 10])
 
+    def test_huge_percentages_are_capped_instead_of_overflowing(self):
+        # A player's report (v0.12.89): a Blackwater listing 100 million times the price here gave "integer
+        # overflow attempting to store 10000000000" in the item tooltip. The game's %d refuses numbers past
+        # 32 bits, so this test's string.format does too.
+        shown = self.lua.execute("""
+          local ns = ...
+          local format = string.format
+          string.format = function(pattern, ...)
+            for _, value in ipairs({ ... }) do
+              if type(value) == "number" and math.abs(value) >= 2 ^ 31 then
+                error("integer overflow attempting to store " .. format("%.0f", value))
+              end
+            end
+            return format(pattern, ...)
+          end
+          local ok, results = pcall(function()
+            return {
+              ns.Percent(0.384), ns.Percent(0.384, true), ns.Percent(-0.12, true), ns.Percent(0, true),
+              ns.Percent(99.99), ns.Percent(100), ns.Percent(1e8, true), ns.Percent(76923076.69),
+            }
+          end)
+          string.format = format
+          assert(ok, results)
+          return results
+        """, self.ns)
+        self.assertEqual(list(shown.values()),
+                         ["38%", "+38%", "-12%", "+0%", "9999%", ">9999%", ">+9999%", ">9999%"])
+
     def test_an_error_in_a_hook_is_reported_and_the_hook_still_runs_next_time(self):
         reported = []
         # xpcall needs a Lua function as its handler, as the game's is.
