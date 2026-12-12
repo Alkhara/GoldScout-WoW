@@ -1,4 +1,4 @@
-GoldScout-export 9^mzipyaexfs9g^41
+GoldScout-export 9^mzipyaexfs9g^42
 589^1^0^14^15^1436^0.4358^0.6799^1^Defias Pillager^1497:1:1^
 1783^15^0^50^51^1422^0.4626^0.7289^15^Skeletal Flayer^4003:1:1,8948:1:1,12840:7:7,14047:6:8,14619:2:2^
 1784^3^0^51^52^1422^0.3820^0.5445^3^Skeletal Sorcerer^8766:1:1,12840:2:2,14047:1:2,14619:2:2^
@@ -104,6 +104,10 @@ GoldScout-export 9^mzipyaexfs9g^41
 6553^1^0^51^52^1449^0.4691^0.8512^1^Gorishi Reaver^6302:1:1,11976:1:1^
 6555^2^0^52^53^1449^0.4694^0.8403^2^Gorishi Tunneler^6300:1:1,6302:1:1^
 6559^1^0^53^53^1449^0.3192^0.3573^1^Glutinous Ooze^20763:1:1^
+7040^6^0^52^53^1428^0.8581^0.3529^6^Black Dragonspawn^3971:1:1,13824:1:1,14496:1:1^
+7041^8^0^53^54^1428^0.8688^0.3413^8^Black Wyrmkin^^
+7044^1^0^51^52^1428^0.8593^0.5938^1^Black Drake^^
+7047^6^0^51^52^1428^0.8866^0.3685^6^Black Broodling^4557:1:1,15291:1:1^
 7092^1^0^51^52^1448^0.4016^0.5659^1^Tainted Ooze^^
 7100^6^0^52^53^1448^0.5490^0.1740^6^Warpwood Moss Flayer^765:1:1,8839:1:1,11503:6:6^
 7101^9^0^53^54^1448^0.5502^0.1743^9^Warpwood Shredder^3818:1:1,3944:1:1,8948:1:1,10286:3:3,11503:9:9^
@@ -325,6 +329,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4557^Fiery Gland
 @i^4558^Empty Barrel
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
@@ -475,6 +480,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @i^13817^Tapered Greatsword
 @i^13821^Bulky Maul
 @i^13823^Stout War Staff
+@i^13824^Recurve Long Bow
 @i^14047^Runecloth
 @i^14246^Darkmist Wizard Hat of Fire Protection
 @i^14253^Lunar Handwraps of the Owl
@@ -482,6 +488,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @i^14264^Bloodwoven Pants of the Elder
 @i^14439^Venomshroud Armguards
 @i^14478^Pattern: Brightcloth Robe
+@i^14496^Pattern: Felcloth Hood
 @i^14619^Skeletal Fragments
 @i^14662^Keeper's Hooves
 @i^14674^Pridelord Girdle
@@ -499,6 +506,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @i^15228^Smashing Star of the Owl
 @i^15270^Gigantic War Axe of the Hierophant
 @i^15287^Crusader Bow of Fire Protection
+@i^15291^Harpy Needler of Stamina
 @i^15372^Wolf Rider's Gloves of the Whale
 @i^15373^Wolf Rider's Headgear of Power
 @i^15420^Ironfeather
@@ -651,6 +659,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4557^0:15:0
 @q^4558^0:15:0
 @q^4583^0:15:0
 @q^4584^0:15:0
@@ -801,6 +810,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @q^13817^0:2:0
 @q^13821^0:2:0
 @q^13823^0:2:0
+@q^13824^0:2:0
 @q^14047^1:7:1
 @q^14246^2:4:0
 @q^14253^2:4:0
@@ -808,6 +818,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @q^14264^2:4:0
 @q^14439^2:4:0
 @q^14478^2:9:0
+@q^14496^2:9:0
 @q^14619^1:12:0
 @q^14662^2:4:0
 @q^14674^2:4:0
@@ -825,6 +836,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @q^15228^2:2:0
 @q^15270^2:2:0
 @q^15287^2:2:0
+@q^15291^2:2:0
 @q^15372^2:4:0
 @q^15373^2:4:0
 @q^15420^1:7:1
@@ -909,6 +921,7 @@ GoldScout-export 9^mzipyaexfs9g^41
 @m^1423^Eastern Plaguelands
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
+@m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
@@ -1371,6 +1384,10 @@ GoldScout-export 9^mzipyaexfs9g^41
 @a^6553^349:1
 @a^6555^329:1,349:1
 @a^6559^146:1
+@a^7040^116:3,157:2,218:1
+@a^7041^116:4,117:2,218:1,238:1
+@a^7044^237:1
+@a^7047^116:1,137:1,138:1,158:2,218:1
 @a^7092^228:1
 @a^7100^70:4,71:2
 @a^7101^70:4,71:5
