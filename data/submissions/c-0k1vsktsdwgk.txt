@@ -1,4 +1,4 @@
-GoldScout-export 9^0k1vsktsdwgk^26
+GoldScout-export 9^0k1vsktsdwgk^27
 30^1^0^5^5^1429^0.4393^0.7677^1^Forest Spider^5465:1:2^
 40^9^0^6^7^1429^0.6202^0.5110^9^Kobold Miner^159:1:1,1411:1:1,2589:3:5,2770:2:2^
 43^2^0^7^7^1429^0.6140^0.4814^2^Mine Spider^1476:2:2,5465:1:1,8179:1:1^
@@ -36,7 +36,9 @@ GoldScout-export 9^0k1vsktsdwgk^26
 1040^15^0^24^25^1437^0.4569^0.3521^15^Fen Creeper^765:1:1,954:1:1,1772:1:1,4606:1:1^
 1042^10^0^23^24^1437^0.6201^0.4831^10^Red Whelp^3175:3:3,3176:2:2,4402:2:2,9782:1:1,279385:6:6^
 1043^5^0^24^25^1437^0.6212^0.5124^5^Lost Whelp^5635:1:1,279385:1:1^
-1052^1^0^29^29^1437^0.5079^0.1740^1^Dark Iron Saboteur^^
+1051^4^0^27^28^1437^0.4784^0.1668^4^Dark Iron Dwarf^1529:1:1,6612:1:1,7410:1:1,11150:1:1^
+1052^6^0^28^29^1437^0.4840^0.1575^6^Dark Iron Saboteur^1759:1:1,4306:3:6,9807:1:1^
+1053^6^0^29^30^1437^0.4682^0.1659^6^Dark Iron Tunneler^1830:1:1,4306:1:2,9829:1:1^
 1111^2^0^21^22^1437^0.5563^0.6152^2^Leech Stalker^878:1:1,3174:1:1^
 1121^1^0^8^8^1426^0.7011^0.3959^1^Frostmane Snowstrider^^
 1125^5^0^5^6^1426^0.4658^0.5865^5^Crag Boar^771:1:1,2886:1:1^
@@ -215,6 +217,7 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @i^1468^Murloc Fin
 @i^1470^Murloc Skin Bag
 @i^1476^Snapped Spider Limb
+@i^1529^Jade
 @i^1697^Keen Raptor Tooth
 @i^1705^Lesser Moonstone
 @i^1744^Laced Mail Shoulderpads
@@ -222,6 +225,7 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @i^1749^Linked Chain Cloak
 @i^1750^Linked Chain Gloves
 @i^1753^Linked Chain Vest
+@i^1759^Reinforced Chain Pants
 @i^1764^Canvas Shoes
 @i^1769^Canvas Shoulderpads
 @i^1772^Brocade Shoes
@@ -365,6 +369,7 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @i^6471^Perfect Deviate Scale
 @i^6473^Armor of the Fang
 @i^6513^Disciple's Sash
+@i^6612^Sage's Boots of Intellect
 @i^6627^Mutant Scale Breastplate
 @i^6630^Seedcloud Buckler
 @i^6901^Glowing Thresher Cape
@@ -375,13 +380,17 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @i^7074^Chipped Claw
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
+@i^7410^Infiltrator Bracers of the Owl
 @i^7419^Phalanx Cloak of the Wolf
 @i^8179^Cadet's Bow
 @i^9451^Bubbling Water
 @i^9782^Bandit Jerkin of the Boar
+@i^9807^Superior Shoulders of the Bandit
+@i^9829^Scaled Leather Bracers of the Whale
 @i^10412^Belt of the Fang
 @i^10441^Glowing Shard
 @i^11121^Darkwater Talwar
+@i^11150^Formula: Enchant Gloves - Mining
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^11968^Amber Hoop of Power
@@ -465,6 +474,7 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @q^1468^1:7:1
 @q^1470^1:1:0
 @q^1476^0:15:0
+@q^1529^2:7:1
 @q^1697^0:15:0
 @q^1705^2:7:1
 @q^1744^0:4:0
@@ -472,6 +482,7 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @q^1749^0:4:0
 @q^1750^0:4:0
 @q^1753^0:4:0
+@q^1759^0:4:0
 @q^1764^0:4:0
 @q^1769^0:4:0
 @q^1772^0:4:0
@@ -615,6 +626,7 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @q^6471^1:7:1
 @q^6473^3:4:0
 @q^6513^1:4:0
+@q^6612^2:4:0
 @q^6627^3:4:0
 @q^6630^3:4:0
 @q^6901^3:4:0
@@ -625,13 +637,17 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @q^7074^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
+@q^7410^2:4:0
 @q^7419^2:4:0
 @q^8179^1:2:0
 @q^9451^1:0:0
 @q^9782^2:4:0
+@q^9807^2:4:0
+@q^9829^2:4:0
 @q^10412^3:4:0
 @q^10441^1:12:0
 @q^11121^3:2:0
+@q^11150^2:9:0
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^11968^2:4:0
@@ -912,7 +928,9 @@ GoldScout-export 9^0k1vsktsdwgk^26
 @a^1040^103:1,109:1,129:2,144:1,149:4,150:6
 @a^1042^151:2,192:2,212:5,213:1
 @a^1043^192:1,212:4
-@a^1052^70:1
+@a^1051^69:4
+@a^1052^50:1,69:4,70:1
+@a^1053^69:6
 @a^1111^251:2
 @a^1121^154:1
 @a^1125^228:2,229:2,249:1
