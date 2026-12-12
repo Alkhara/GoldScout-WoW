@@ -1,4 +1,4 @@
-GoldScout-export 9^gtjxzahhemth^22
+GoldScout-export 9^gtjxzahhemth^24
 587^7^0^33^34^1434^0.3067^0.1808^7^Krieger der Bloodscalp^1477:1:1,1519:4:4,2730:1:1,3771:1:1,3901:1:1,3915:3:3,4306:2:4^
 588^13^0^34^35^1434^0.2466^0.1212^13^Späher der Bloodscalp^1519:2:2,2592:1:2,3915:1:1,4306:7:12,4634:1:1^
 595^13^0^34^35^1434^0.2451^0.1248^13^Jäger der Bloodscalp^1519:3:3,2732:1:1,2735:1:1,2742:1:1,3800:1:1,3915:5:5,4306:6:8,7111:1:1^
@@ -35,6 +35,7 @@ GoldScout-export 9^gtjxzahhemth^22
 1150^4^0^30^31^1434^0.3772^0.1060^4^Flusskrokilisk^770:3:3,3667:1:1,4053:2:2,12037:2:2^
 1151^1^0^35^36^1434^0.2948^0.2536^1^Salzwasserkrokilisk^3667:1:1^
 1152^17^0^35^36^1434^0.4049^0.1949^17^Schnappkieferkrokilisk^770:6:6,3667:6:6,4104:4:4,7417:1:1,12037:7:7^
+1522^1^0^8^8^1420^0.4695^0.2863^1^Dunkler Skelettmagier^^
 2000^2^0^8^9^1438^0.4359^0.4513^2^Waldweberseidenspinner^1476:1:1,5465:1:2^
 2027^7^0^8^9^1438^0.4272^0.4118^7^Bäumlingtrampler^785:1:1,2447:1:1,2774:1:1,4604:2:2,5170:3:3^
 2033^1^0^8^8^1438^0.4001^0.4099^1^Alter Nachtsäbler^4813:1:1^
@@ -54,8 +55,11 @@ GoldScout-export 9^gtjxzahhemth^22
 2573^9^0^37^38^1417^0.8471^0.3102^9^Feldvermesser der Trockenstoppel^4306:3:3,4435:6:6^
 2574^8^0^36^37^1417^0.8446^0.3163^8^Buddler der Trockenstoppel^3827:2:2,4306:3:7,4435:3:3,213546:1:1^
 2592^1^0^38^38^1417^0.3508^0.5638^1^Rumpelnder Verbannter^4553:1:1^
+2595^12^0^38^39^1417^0.2312^0.8731^12^Räuber der Säbelflossen^6362:1:3,7072:11:11,17057:4:4,17058:4:4,248709:1:1^
+2596^7^0^39^40^1417^0.2226^0.8601^7^Zauberhexerin der Säbelflossen^17057:1:1,17058:4:4^
 2611^1^0^42^42^1417^0.4868^0.5792^1^Fozruk^4469:1:1^
 2761^2^0^39^39^1417^0.6750^0.3083^2^Schäumender Verbannter^4481:2:2,7070:1:1^
+2776^3^0^40^40^1417^0.3402^0.8072^3^Rachsüchtige Woge^^
 2964^3^0^9^10^1412^0.3204^0.3560^3^Zauberhexerin der Windfurien^1431:1:1,4775:1:1,4776:1:1^
 2965^5^0^10^11^1412^0.3320^0.3584^5^Matriarchin der Windfurien^117:1:1,118:1:1,2589:2:2,4775:2:2,4776:1:1,17056:1:1^
 3425^14^0^14^15^1413^0.4158^0.2661^14^Savannenstreuner^3302:1:1,4813:3:3,5134:10:10,14113:1:1,15481:1:1^
@@ -263,6 +267,7 @@ GoldScout-export 9^gtjxzahhemth^22
 @i^6419^Glyphenverzierte Fäustlinge
 @i^6986^Purpurroter Lotus
 @i^7070^Elementarwasser
+@i^7072^Nagaschuppe
 @i^7111^Nachthauchrüstung
 @i^7368^Ältestenhose der Eule
 @i^7417^Phalanx-Stiefel der Ausdauer
@@ -301,9 +306,12 @@ GoldScout-export 9^gtjxzahhemth^22
 @i^15481^Gebrauchter Schienbeinschützer
 @i^17056^Leichte Feder
 @i^17057^Glänzende Fischschuppen
+@i^17058^Fischöl
 @i^19507^Schal des Hochinquisitors
 @i^19509^Verstaubte Panzerstiefel
 @i^19938^Schweres Skorpidbein
+@i^21113^Wasserdichter Koffer
+@i^21114^Dunkler Rumsey-Rum
 @i^21150^Eisenbeschlagener Koffer
 @i^21151^Schwarzer Rumsey Rum
 @i^21153^Roher großer Weisenfisch
@@ -461,6 +469,7 @@ GoldScout-export 9^gtjxzahhemth^22
 @q^6419^2:4:0
 @q^6986^0:15:0
 @q^7070^1:7:1
+@q^7072^1:7:1
 @q^7111^2:4:0
 @q^7368^2:4:0
 @q^7417^2:4:0
@@ -499,9 +508,12 @@ GoldScout-export 9^gtjxzahhemth^22
 @q^15481^1:4:0
 @q^17056^1:15:1
 @q^17057^1:15:0
+@q^17058^1:15:0
 @q^19507^3:4:0
 @q^19509^3:4:0
 @q^19938^0:15:0
+@q^21113^1:15:0
+@q^21114^1:0:0
 @q^21150^1:15:0
 @q^21151^1:0:0
 @q^21153^1:7:1
@@ -536,6 +548,7 @@ GoldScout-export 9^gtjxzahhemth^22
 @m^1417^Arathihochland
 @m^1420^Tirisfal
 @m^1434^Schlingendorntal
+@m^1437^Sumpfland
 @m^1438^Teldrassil
 @m^1443^Desolace
 @m^1445^Marschen von Dustwallow
@@ -2084,6 +2097,7 @@ GoldScout-export 9^gtjxzahhemth^22
 @a^1150^26:1,27:1,47:1,48:1
 @a^1151^105:1
 @a^1152^67:6,68:3,87:1,88:6,107:1
+@a^1522^109:1
 @a^2000^168:1,188:1
 @a^2027^148:2,168:5
 @a^2033^168:1
@@ -2103,8 +2117,11 @@ GoldScout-export 9^gtjxzahhemth^22
 @a^2573^116:2,136:4,137:3
 @a^2574^116:3,136:3,137:2
 @a^2592^227:1
+@a^2595^324:3,344:6,345:1,364:2
+@a^2596^324:4,344:2,364:1
 @a^2611^229:1
 @a^2761^133:2
+@a^2776^307:1,326:2
 @a^2964^146:3
 @a^2965^146:5
 @a^3425^88:8,108:2,128:2,148:2
@@ -2185,7 +2202,10 @@ GoldScout-export 9^gtjxzahhemth^22
 @t^2573^9:308
 @t^2574^8:545
 @t^2592^1:635
+@t^2595^12:1792
+@t^2596^6:806
 @t^2761^2:269
+@t^2776^1:48
 @t^2964^3:35
 @t^2965^4:51
 @t^3425^14:2910
@@ -2208,5 +2228,6 @@ GoldScout-export 9^gtjxzahhemth^22
 @t^11937^4:464
 @t^269175^4:189
 @f^1434^0^69^178^3820:1:1,4603:1:1,6308:2:2,6358:8:8,6359:21:21,6362:10:10,8365:4:4,21150:10:10,21151:1:2,21153:11:11^26:12,64:19,88:5,105:18,106:15
+@f^1437^0^2^225^21113:1:1,21114:1:2^46:2
 @f^1443^0^2^177^21150:2:2^284:2
 @l^0^deDE
