@@ -1,4 +1,4 @@
-GoldScout-export 9^aibagrymj0qa^80
+GoldScout-export 9^aibagrymj0qa^81
 6^15^0^1^2^1429^0.4769^0.3621^15^Kobold Vermin^755:6:6,1366:1:1,1367:2:2,1368:1:1,1372:2:2,2589:5:5,2650:1:1,2651:1:1,4536:3:3,247834:1:1,247839:4:4^
 38^26^0^3^4^1429^0.5384^0.4853^26^Defias Thug^159:1:1,752:12:12,1366:2:2,1367:1:1,1368:1:1,1376:1:1,1378:1:1,2070:2:2,2589:2:2,2649:1:1,2650:1:1,3363:1:1^
 69^4^0^2^2^1429^0.4688^0.3830^4^Timber Wolf^750:2:2,1376:1:1,2650:1:1,2672:1:1,4865:3:3,7073:1:1,7074:1:1^
@@ -96,7 +96,9 @@ GoldScout-export 9^aibagrymj0qa^80
 1176^11^0^11^12^1432^0.3544^0.1850^11^Tunnel Rat Forager^1512:1:1,2589:4:9,3110:3:3,211785:1:1^
 1186^9^0^11^12^1432^0.3094^0.2878^9^Elder Black Bear^3169:5:5,3170:1:1,3173:3:3,11406:2:2,15933:1:1^
 1190^13^0^10^11^1432^0.3514^0.3599^13^Mountain Boar^769:9:9,771:1:1,2677:2:2,3171:1:1,3172:5:5^
+1191^1^0^14^14^1432^0.6576^0.6860^1^Mangy Mountain Boar^769:1:2^
 1193^1^0^13^13^1432^0.4354^0.2380^1^Loch Frenzy^537:1:1,6317:1:1^
+1194^6^0^15^16^1432^0.7811^0.6991^6^Mountain Buzzard^556:1:1,3036:1:1,3882:1:1,4775:2:2,6889:4:4,17056:3:3^
 1195^16^0^10^11^1432^0.3260^0.3204^16^Forest Lurker^818:1:1,1081:6:6,1475:1:1,3167:6:6,3174:8:8,5465:10:15,9754:1:1^
 1196^5^0^7^8^1426^0.2957^0.4313^5^Ice Claw Bear^2555:1:1,3169:1:1,3170:2:2,4865:1:1,7073:1:1^
 1199^3^0^5^6^1426^0.3819^0.5894^3^Juvenile Snow Leopard^4814:2:2^
@@ -810,6 +812,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @i^159^Refreshing Spring Water
 @i^182^Garrick's Head
 @i^537^Dull Frenzy Scale
+@i^556^Buzzard Beak
 @i^729^Stringy Vulture Meat
 @i^750^Tough Wolf Meat
 @i^752^Red Burlap Bandana
@@ -946,6 +949,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @i^2970^Spellbinder Pants
 @i^3010^Fine Sand
 @i^3013^Scroll of Protection
+@i^3036^Heavy Shortbow
 @i^3041^Mage-Eye Blunderbuss
 @i^3083^Restabilization Cog
 @i^3084^Gyromechanic Gear
@@ -1020,6 +1024,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @i^3877^Talon of Tethis
 @i^3879^Paw of Sin'Dall
 @i^3880^Head of Bangalash
+@i^3882^Buzzard Feather
 @i^3897^Dizzy's Eye
 @i^3910^Snuff
 @i^3914^Journeyman's Backpack
@@ -1137,6 +1142,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @i^4640^Sign of the Earth
 @i^4727^Chief Brigadier Girdle
 @i^4731^Glyphed Epaulets
+@i^4775^Cracked Bill
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
@@ -1198,6 +1204,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @i^6530^Nightcrawlers
 @i^6556^Bard's Bracers of Healing
 @i^6826^Brilliant Scale
+@i^6889^Small Egg
 @i^6952^Thick Bear Fur
 @i^6986^Crimson Lotus
 @i^7067^Elemental Earth
@@ -1722,6 +1729,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @q^159^1:0:0
 @q^182^1:12:0
 @q^537^0:15:0
+@q^556^0:15:0
 @q^729^1:7:1
 @q^750^1:12:0
 @q^752^1:12:0
@@ -1858,6 +1866,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @q^2970^2:4:0
 @q^3010^0:15:0
 @q^3013^1:0:0
+@q^3036^2:2:0
 @q^3041^2:2:0
 @q^3083^1:12:0
 @q^3084^1:12:0
@@ -1932,6 +1941,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @q^3877^1:12:0
 @q^3879^1:12:0
 @q^3880^1:12:0
+@q^3882^0:15:0
 @q^3897^1:12:0
 @q^3910^1:12:0
 @q^3914^1:1:0
@@ -2049,6 +2059,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @q^4640^1:12:0
 @q^4727^2:4:0
 @q^4731^2:4:0
+@q^4775^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
@@ -2110,6 +2121,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @q^6530^1:0:0
 @q^6556^2:4:0
 @q^6826^0:15:0
+@q^6889^1:7:1
 @q^6952^1:12:0
 @q^6986^0:15:0
 @q^7067^1:7:1
@@ -3480,7 +3492,9 @@ GoldScout-export 9^aibagrymj0qa^80
 @a^1176^66:2,67:7,107:2
 @a^1186^86:2,105:3,106:1,125:1,127:1,146:1
 @a^1190^108:1,125:2,126:1,146:1,147:8
+@a^1191^273:1
 @a^1193^88:1
+@a^1194^256:1,274:1,276:1,295:3
 @a^1195^66:2,85:1,106:1,125:1,126:4,127:1,146:1,147:2,166:3
 @a^1196^165:4,166:1
 @a^1199^226:1,228:1,247:1
@@ -3979,6 +3993,7 @@ GoldScout-export 9^aibagrymj0qa^80
 @t^1186^9:214
 @t^1190^12:804
 @t^1193^1:47
+@t^1194^6:261
 @t^1195^14:522
 @t^1196^5:164
 @t^1199^3:169
