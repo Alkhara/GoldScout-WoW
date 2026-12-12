@@ -1,4 +1,4 @@
-GoldScout-export 9^zm4ny2hltnfg^89
+GoldScout-export 9^zm4ny2hltnfg^91
 114^1^0^14^15^1436^0.4000^0.5361^1^Harvest Watcher^^
 232^2^0^23^23^1424^0.3333^0.3537^2^Farmer Ray^1485:1:1,4538:1:1^
 587^18^0^33^34^1434^0.3145^0.1781^18^Bloodscalp Warrior^1519:3:3,1520:1:1,1708:2:2,2725:1:1,2750:1:1,3771:2:2,3901:3:3,3915:3:3,4306:7:9,4338:1:1^
@@ -120,6 +120,7 @@ GoldScout-export 9^zm4ny2hltnfg^89
 2667^4^0^36^37^1434^0.3747^0.3013^4^Ward of Laze^^
 2760^3^0^38^39^1417^0.2584^0.3110^3^Burning Exile^4479:2:2,4787:2:2^
 2762^2^0^38^38^1417^0.5272^0.4961^2^Thundering Exile^4480:2:2^
+2961^11^0^3^3^1412^0.5090^0.8815^11^Mountain Cougar^1366:1:1,1378:1:1,2211:1:1,4742:10:10,4865:3:3,7073:5:5,7074:5:5^
 3197^8^0^9^10^1411^0.5312^0.0978^8^Burning Blade Fanatic^117:1:1,1413:1:1,2589:3:4,2643:1:1,2645:1:1,15297:1:1,211780:1:1^
 3198^6^0^10^11^1411^0.5263^0.1006^6^Burning Blade Apprentice^159:1:1,818:1:1,1413:1:1,1495:1:1,1734:1:1,2589:1:1,14544:1:1^
 3234^2^0^14^15^1413^0.5354^0.2722^2^Lost Barrens Kodo^4780:1:1,4896:1:1,5082:1:1,5467:1:1^
@@ -524,7 +525,9 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @i^1206^Moss Agate
 @i^1210^Shadowgem
 @i^1288^Large Venom Sac
+@i^1366^Ragged Leather Pants
 @i^1374^Frayed Shoes
+@i^1378^Frayed Pants
 @i^1413^Feeble Sword
 @i^1464^Buzzard Talon
 @i^1475^Small Venom Sac
@@ -599,6 +602,7 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @i^1831^Oaken War Staff
 @i^1990^Ballast Maul of Stamina
 @i^2073^Dwarven Hatchet of the Whale
+@i^2211^Bent Large Shield
 @i^2217^Rectangular Shield
 @i^2219^Small Round Shield
 @i^2220^Box Shield
@@ -786,11 +790,13 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @i^4633^Heavy Bronze Lockbox
 @i^4709^Forest Leather Mantle
 @i^4732^Glyphed Cloak
+@i^4742^Mountain Cougar Pelt
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4780^Kodo Horn Fragment
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
+@i^4865^Ruined Pelt
 @i^4896^Kodo Liver
 @i^4897^Thunderhawk Saliva Gland
 @i^4898^Lightning Gland
@@ -911,6 +917,8 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @i^7067^Elemental Earth
 @i^7068^Elemental Fire
 @i^7072^Naga Scale
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
 @i^7437^Twilight Cuffs of Shadow Protection
@@ -1184,7 +1192,9 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @q^1206^2:7:1
 @q^1210^2:7:1
 @q^1288^1:7:1
+@q^1366^0:4:0
 @q^1374^0:4:0
+@q^1378^0:4:0
 @q^1413^0:2:0
 @q^1464^0:15:0
 @q^1475^1:7:1
@@ -1259,6 +1269,7 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @q^1831^0:2:0
 @q^1990^2:2:0
 @q^2073^2:2:0
+@q^2211^0:4:0
 @q^2217^0:4:0
 @q^2219^0:4:0
 @q^2220^0:4:0
@@ -1446,11 +1457,13 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @q^4633^2:15:0
 @q^4709^2:4:0
 @q^4732^2:4:0
+@q^4742^1:12:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4780^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
+@q^4865^0:15:0
 @q^4896^1:12:0
 @q^4897^1:12:0
 @q^4898^1:12:0
@@ -1571,6 +1584,8 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @q^7067^1:7:1
 @q^7068^1:7:1
 @q^7072^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
 @q^7437^2:4:0
@@ -2692,6 +2707,7 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @a^2667^107:2,127:2
 @a^2760^125:3
 @a^2762^190:1,210:1
+@a^2961^350:11
 @a^3197^30:5,50:3
 @a^3198^30:2,50:4
 @a^3234^50:1,170:1
@@ -2989,6 +3005,7 @@ GoldScout-export 9^zm4ny2hltnfg^89
 @t^2628^2:127
 @t^2667^4:110
 @t^2760^2:153
+@t^2961^9:210
 @t^3560^11:513
 @t^3988^5:681
 @t^3989^15:762
