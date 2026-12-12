@@ -1,4 +1,4 @@
-GoldScout-export 9^d4uj7vux7trz^28
+GoldScout-export 9^d4uj7vux7trz^29
 48^5^0^21^22^1431^0.8079^0.6866^5^Skeletal Warrior^929:1:1,1798:1:1,2592:3:3,4606:1:1^
 92^7^0^39^40^1418^0.1440^0.3511^7^Rock Elemental^4552:1:1,4553:3:3,4627:3:3,4784:4:4,7912:1:2,8150:1:1^
 202^1^0^23^24^1431^0.7959^0.6173^1^Skeletal Horror^^
@@ -179,7 +179,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 2717^7^0^41^42^1418^0.1786^0.7652^7^Dustbelcher Mauler^3928:1:1,4630:2:2^
 2718^3^0^42^43^1418^0.0984^0.7824^3^Dustbelcher Shaman^1645:1:1,4338:1:2,4630:3:3^
 2721^1^0^35^35^1417^0.6011^0.5917^1^Forsaken Bodyguard^^
-2723^3^0^38^39^1418^0.4118^0.2829^3^Stone Golem^213544:1:1^
+2723^38^0^38^39^1418^0.4099^0.2734^38^Stone Golem^4552:3:3,4553:3:3,7912:6:7,8150:8:8,213543:1:1,213544:1:1,262889:1:1^
 2725^25^0^41^43^1418^0.7553^0.5901^25^Scalding Whelp^4402:2:2,4460:17:17,4612:1:1,4637:1:1,6444:5:5,8146:1:1,9291:1:1,248691:1:1^
 2726^2^0^43^45^1418^0.8026^0.5792^2^Scorched Guardian^4460:1:1,6444:1:1^
 2727^7^0^35^36^1418^0.5041^0.3338^7^Crag Coyote^4582:2:2,4583:2:2,7846:3:6,12203:4:4^
@@ -192,8 +192,8 @@ GoldScout-export 9^d4uj7vux7trz^28
 2736^12^0^42^44^1418^0.1421^0.8674^12^Greater Rock Elemental^4552:5:5,4628:5:5,4784:5:5,7067:1:1,7848:5:5,7912:2:3,8150:2:2^
 2739^12^0^35^36^1418^0.5337^0.3213^12^Shadowforge Tunneler^1708:1:1,3779:1:1,3816:1:1,4306:5:11,4338:1:1,4544:1:1,4616:1:1,255726:1:1,278402:7:7^
 2740^1^0^37^37^1418^0.5365^0.3087^1^Shadowforge Darkweaver^4306:1:2,278402:1:1^
-2742^6^0^38^39^1418^0.4147^0.2969^6^Shadowforge Chanter^4306:3:8^
-2743^6^0^38^39^1418^0.4218^0.3011^6^Shadowforge Warrior^4306:1:3,4338:1:1,248693:1:1^
+2742^84^0^38^39^1418^0.4130^0.2784^84^Shadowforge Chanter^1710:1:1,3813:1:1,4306:29:61,4338:5:5,4544:4:4,12030:1:1,213545:1:1,248708:1:1^
+2743^85^0^38^39^1418^0.4149^0.2787^85^Shadowforge Warrior^1708:1:1,1710:1:1,2289:1:1,3782:1:1,3786:1:1,4306:23:49,4338:9:9,4424:1:1,4544:3:3,6413:1:1,9896:1:1,15214:1:1,248693:1:1,248694:1:1^
 2745^1^0^42^42^1418^0.4202^0.2890^1^Ambassador Infernus^4621:1:1^
 2760^8^0^38^39^1417^0.2492^0.3031^8^Burning Exile^4479:1:1,4787:8:8,7068:1:1^
 2761^1^0^38^38^1417^0.6723^0.2864^1^Cresting Exile^4481:1:1,4791:1:3^
@@ -329,6 +329,8 @@ GoldScout-export 9^d4uj7vux7trz^28
 7361^1^0^0^0^0^0.0000^0.0000^0^^274043:1:1^
 7603^14^0^0^0^0^0.0000^0.0000^0^^929:1:1,1205:1:1,1827:1:1,2592:1:1,2785:1:1,4306:2:3,5002:1:1,9309:3:3,11995:1:1^
 7800^1^0^0^0^0^0.0000^0.0000^0^^9461:1:1,9835:1:1^
+7855^1^0^44^44^1446^0.7244^0.4724^1^Southsea Pirate^9260:1:1^
+7858^3^0^44^45^1446^0.7579^0.4573^3^Southsea Swashbuckler^3927:1:1,4338:1:2,9260:1:1^
 7874^1^0^33^34^1413^0.4730^0.9278^1^Razorfen Thornweaver^3785:1:1^
 8567^1^0^0^0^0^0.0000^0.0000^0^^10772:1:1,254042:1:1^
 8886^7^0^0^0^0^0.0000^0.0000^0^^3306:1:1,6444:6:6,6445:1:1,6470:1:1^
@@ -675,6 +677,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @i^3778^Taut Compound Bow
 @i^3779^Hefty War Axe
 @i^3780^Long-barreled Musket
+@i^3782^Large War Club
 @i^3783^Light Scimitar
 @i^3784^Metal Stave
 @i^3785^Keen Axe
@@ -690,12 +693,14 @@ GoldScout-export 9^d4uj7vux7trz^28
 @i^3806^Hardened Leather Shoulderpads
 @i^3807^Hardened Leather Tunic
 @i^3810^Double Mail Bracers
+@i^3813^Double Mail Pants
 @i^3816^Reflective Heater
 @i^3817^Reinforced Buckler
 @i^3818^Fadeleaf
 @i^3827^Mana Potion
 @i^3874^Plans: Polished Steel Boots
 @i^3919^Mistvale Giblets
+@i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3931^Poisoned Spider Fang
 @i^3989^Blocking Targe
@@ -858,6 +863,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @i^8151^Flask of Mojo
 @i^8153^Wildvine
 @i^8387^Pattern: Big Voodoo Mask
+@i^9260^Volatile Rum
 @i^9277^Techbot's Memory Core
 @i^9279^White Punch Card
 @i^9285^Field Plate Vambraces of the Champion
@@ -890,6 +896,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @i^9840^Banded Girdle of the Whale
 @i^9876^Sorcerer Slippers of Spirit
 @i^9892^Huntsman's Gloves of Spirit
+@i^9896^Jazeraint Bracers of the Gorilla
 @i^9916^Tracker's Belt of the Bandit
 @i^10287^Greenweave Mantle of Stamina
 @i^10412^Belt of the Fang
@@ -912,6 +919,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @i^11418^Hollow Wing Bone
 @i^11965^Quartz Ring of the Gorilla
 @i^11995^Ivory Band of the Bandit
+@i^12030^Jet Chain of the Bandit
 @i^12037^Mystery Meat
 @i^12040^Forest Pendant of the Whale
 @i^12184^Raptor Flesh
@@ -929,6 +937,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @i^14766^Enduring Breeches
 @i^15210^Raider Shortsword of Spirit
 @i^15212^Fighter Broadsword of the Wolf
+@i^15214^Nobles Brand of the Owl
 @i^15222^Barbed Club of Defense
 @i^15230^Ridge Cleaver of Spirit
 @i^15231^Splitting Hatchet of the Wolf
@@ -958,6 +967,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @i^213526^Hybrid Haunch
 @i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
+@i^213545^Scroll: PEATCHY ATTAX
 @i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
 @i^216483^Witherbark Mallet
@@ -1264,6 +1274,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @q^3778^0:2:0
 @q^3779^0:2:0
 @q^3780^0:2:0
+@q^3782^0:2:0
 @q^3783^0:2:0
 @q^3784^0:2:0
 @q^3785^0:2:0
@@ -1279,12 +1290,14 @@ GoldScout-export 9^d4uj7vux7trz^28
 @q^3806^0:4:0
 @q^3807^0:4:0
 @q^3810^0:4:0
+@q^3813^0:4:0
 @q^3816^0:4:0
 @q^3817^0:4:0
 @q^3818^1:7:1
 @q^3827^1:0:0
 @q^3874^2:9:0
 @q^3919^1:12:0
+@q^3927^1:0:0
 @q^3928^1:0:0
 @q^3931^0:15:0
 @q^3989^0:4:0
@@ -1447,6 +1460,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @q^8151^1:7:1
 @q^8153^1:7:1
 @q^8387^2:9:0
+@q^9260^1:0:0
 @q^9277^1:12:0
 @q^9279^1:12:0
 @q^9285^2:4:0
@@ -1479,6 +1493,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @q^9840^2:4:0
 @q^9876^2:4:0
 @q^9892^2:4:0
+@q^9896^2:4:0
 @q^9916^2:4:0
 @q^10287^2:4:0
 @q^10412^3:4:0
@@ -1501,6 +1516,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @q^11418^0:15:0
 @q^11965^2:4:0
 @q^11995^2:4:0
+@q^12030^2:4:0
 @q^12037^1:7:1
 @q^12040^2:4:0
 @q^12184^1:7:1
@@ -1518,6 +1534,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @q^14766^2:4:0
 @q^15210^2:2:0
 @q^15212^2:2:0
+@q^15214^2:2:0
 @q^15222^2:2:0
 @q^15230^2:2:0
 @q^15231^2:2:0
@@ -1547,6 +1564,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @q^213526^1:12:0
 @q^213543^1:0:0
 @q^213544^1:0:0
+@q^213545^1:0:0
 @q^213546^1:0:0
 @q^213547^1:0:0
 @q^216483^1:0:0
@@ -1660,6 +1678,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^1453^Stormwind City
 @m^2548^Riverglades
 @c^118^
@@ -2617,7 +2636,7 @@ GoldScout-export 9^d4uj7vux7trz^28
 @a^2717^290:1,301:1,302:3,303:1,321:1
 @a^2718^301:1,302:2
 @a^2721^232:1
-@a^2723^108:3
+@a^2723^107:1,108:37
 @a^2725^136:1,155:1,214:3,234:2,236:2,254:5,255:4,256:1,274:4,275:2
 @a^2726^236:2
 @a^2727^90:1,110:1,111:1,129:2,169:2
@@ -2630,8 +2649,8 @@ GoldScout-export 9^d4uj7vux7trz^28
 @a^2736^322:4,342:3,343:3,362:2
 @a^2739^130:12
 @a^2740^130:1
-@a^2742^108:3,128:3
-@a^2743^108:2,128:4
+@a^2742^107:2,108:72,128:10
+@a^2743^108:75,128:10
 @a^2745^108:1
 @a^2760^104:3,105:1,124:2,125:2
 @a^2761^113:1
@@ -2676,6 +2695,8 @@ GoldScout-export 9^d4uj7vux7trz^28
 @a^6733^192:2
 @a^7332^290:1
 @a^7335^290:1
+@a^7855^194:1
+@a^7858^195:3
 @a^7874^369:1
 @a^217305^191:1,192:1
 @a^251096^262:1
@@ -2895,11 +2916,14 @@ GoldScout-export 9^d4uj7vux7trz^28
 @t^2619^5:211
 @t^2714^2:730
 @t^2721^1:2
+@t^2723^34:2397
 @t^2725^13:878
 @t^2727^6:523
 @t^2728^3:323
 @t^2729^2:261
 @t^2736^12:1115
+@t^2742^78:3683
+@t^2743^78:6104
 @t^2760^8:1037
 @t^2763^1:306
 @t^2775^1:85
@@ -2921,6 +2945,8 @@ GoldScout-export 9^d4uj7vux7trz^28
 @t^4969^2:144
 @t^6221^2:298
 @t^6733^2:316
+@t^7855^1:438
+@t^7858^2:350
 @t^254560^11:919
 @t^255769^10:550
 @t^255770^8:530
