@@ -1,4 +1,4 @@
-GoldScout-export 9^2nwjht3mhj3q^43
+GoldScout-export 9^2nwjht3mhj3q^44
 3^2^0^24^25^1431^0.2335^0.3493^2^Flesh Eater^2589:1:1,2592:1:1,6530:1:1^
 48^8^0^21^22^1431^0.7988^0.7074^8^Skeletal Warrior^2378:4:4,2589:1:3,2592:2:3,4306:1:1^
 202^10^0^23^24^1431^0.2104^0.4680^10^Skeletal Horror^1598:4:4,2378:2:2,2592:3:4,4606:1:1^
@@ -39,6 +39,8 @@ GoldScout-export 9^2nwjht3mhj3q^43
 681^6^0^30^31^1434^0.3361^0.1175^6^Young Stranglethorn Tiger^1686:3:3,5637:1:1,12202:3:3^
 683^4^0^30^31^1434^0.4027^0.1222^4^Young Panther^1686:3:3,1687:1:1^
 703^1^0^26^26^1433^0.7473^0.3826^1^Lieutenant Fangore^2592:1:1,3632:1:1^
+704^2^0^2^2^1426^0.2845^0.7653^2^Ragged Timber Wolf^750:1:1,4865:1:1,7074:1:1^
+705^7^0^1^1^1426^0.2929^0.7506^7^Ragged Young Wolf^750:7:7,2654:1:1,4865:2:2,7073:3:3,7074:4:4^
 785^10^0^28^29^1431^0.1598^0.3609^10^Skeletal Warder^2017:1:1,4306:2:3,6592:1:1^
 787^5^0^26^27^1431^0.1651^0.3745^5^Skeletal Healer^2378:1:1,4306:1:1^
 892^2^0^27^27^1431^0.3389^0.7249^2^Splinter Fist Taskmaster^2227:1:1,4306:1:2^
@@ -454,6 +456,7 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @i^556^Buzzard Beak
 @i^729^Stringy Vulture Meat
 @i^730^Murloc Eye
+@i^750^Tough Wolf Meat
 @i^765^Silverleaf
 @i^770^Pointy Crocolisk Tooth
 @i^790^Forester's Axe of Magic
@@ -546,6 +549,7 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @i^2608^Threshadon Ambergris
 @i^2611^Crude Flint
 @i^2629^Intrepid Strongbox Key
+@i^2654^Flimsy Chain Pants
 @i^2702^Lightforge Ingot
 @i^2785^Stiff Recurve Bow
 @i^2794^An Old History Book
@@ -668,6 +672,7 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5001^Heart Ring
 @i^5007^Band of Thorns
 @i^5113^Mark of the Syndicate
@@ -711,6 +716,8 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @i^7067^Elemental Earth
 @i^7068^Elemental Fire
 @i^7072^Naga Scale
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7075^Core of Earth
 @i^7077^Heart of Fire
 @i^7079^Globe of Water
@@ -978,6 +985,7 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @q^556^0:15:0
 @q^729^1:7:1
 @q^730^1:7:1
+@q^750^1:12:0
 @q^765^1:7:1
 @q^770^0:15:0
 @q^790^2:2:0
@@ -1070,6 +1078,7 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @q^2608^0:15:0
 @q^2611^1:12:0
 @q^2629^1:13:0
+@q^2654^0:4:0
 @q^2702^1:12:0
 @q^2785^0:2:0
 @q^2794^1:12:0
@@ -1192,6 +1201,7 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5001^2:4:0
 @q^5007^2:4:0
 @q^5113^0:15:0
@@ -1235,6 +1245,8 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @q^7067^1:7:1
 @q^7068^1:7:1
 @q^7072^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7075^1:7:1
 @q^7077^1:7:1
 @q^7079^1:7:1
@@ -1506,6 +1518,7 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1424^Hillsbrad Foothills
+@m^1426^Dun Morogh
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
 @m^1431^Duskwood
@@ -1592,6 +1605,8 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @a^681^46:6
 @a^683^28:1,46:1,48:2
 @a^703^154:1
+@a^704^305:2
+@a^705^285:3,305:3,306:1
 @a^785^122:1,123:3,143:6
 @a^787^123:1,143:3,163:1
 @a^892^286:2
@@ -1921,6 +1936,8 @@ GoldScout-export 9^2nwjht3mhj3q^43
 @t^681^5:472
 @t^683^3:381
 @t^703^1:45
+@t^704^2:23
+@t^705^6:74
 @t^785^4:97
 @t^787^2:159
 @t^909^2:220
