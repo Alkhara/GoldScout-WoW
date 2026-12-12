@@ -1,4 +1,4 @@
-GoldScout-export 9^2a7hz23rvfkl^85
+GoldScout-export 9^2a7hz23rvfkl^86
 92^3^0^39^40^1418^0.2382^0.4918^3^Rock Elemental^4552:1:1,4784:3:3,7848:1:1,7912:2:4,8150:1:1^
 193^1^0^50^50^1447^0.3938^0.7600^1^Blue Dragonspawn^^
 659^1^0^50^50^1448^0.4167^0.4478^1^El Pollo Grande^^
@@ -756,6 +756,8 @@ GoldScout-export 9^2a7hz23rvfkl^85
 250023^8^0^0^0^0^0.0000^0.0000^0^^4426:1:1,12035:1:1,15229:1:1,249695:1:1^
 250027^13^0^0^0^0^0.0000^0.0000^0^^5759:1:1,7909:1:1,8083:1:1,8766:1:1,8953:1:1,13820:1:1,15272:1:1,262890:1:1,273050:1:1^
 250034^1^0^0^0^0^0.0000^0.0000^0^^280086:1:1^
+250873^13^0^1^1^2521^0.4420^0.2713^13^Juvenile Vuldren^1364:1:1,1377:1:1,2211:1:1,2654:1:1,2672:4:4,4865:3:3,7073:8:8,7074:4:4^
+251169^7^0^1^1^2521^0.4523^0.2817^7^Pesky Cirrusfly^1377:1:1,2653:1:1,3365:1:1,251927:6:6,251928:1:1^
 251199^1^0^60^60^2482^0.3610^0.7544^1^Head Scratcher^251781:1:1^
 252063^16^0^56^57^2482^0.3537^0.7015^16^Deadwood Den Guardian^13444:1:1,14047:3:5,263439:6:6^
 252096^27^0^56^57^2482^0.3568^0.6855^27^Deadwood Fel-Tender^8080:1:1,8766:2:2,8952:1:1,13446:1:1,14047:10:21,263439:15:15^
@@ -860,6 +862,7 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @i^785^Mageroyal
 @i^864^Knightly Longsword of the Tiger
 @i^1074^Hard Spider Leg Tip
+@i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
 @i^1368^Ragged Leather Gloves
 @i^1370^Ragged Leather Bracers
@@ -880,12 +883,16 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @i^1741^Laced Cloak
 @i^2164^Gut Ripper
 @i^2210^Battered Buckler
+@i^2211^Bent Large Shield
 @i^2295^Large Boar Tusk
 @i^2447^Peacebloom
 @i^2450^Briarthorn
 @i^2452^Swiftthistle
 @i^2649^Flimsy Chain Belt
 @i^2652^Flimsy Chain Cloak
+@i^2653^Flimsy Chain Gloves
+@i^2654^Flimsy Chain Pants
+@i^2672^Stringy Wolf Meat
 @i^2725^Green Hills of Stranglethorn - Page 1
 @i^2732^Green Hills of Stranglethorn - Page 8
 @i^2738^Green Hills of Stranglethorn - Page 14
@@ -898,6 +905,7 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @i^3010^Fine Sand
 @i^3180^Flecked Raptor Scale
 @i^3358^Khadgar's Whisker
+@i^3365^Frayed Bracers
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
 @i^3667^Tender Crocolisk Meat
@@ -1566,6 +1574,8 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @i^251467^Plans: Thorium Poleaxe
 @i^251641^Hyjal Venison Cut
 @i^251781^Head Scratcher's Scratchers
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
 @i^252869^Pattern: Warden's Leather Gauntlets
 @i^252899^Pattern: Mender's Mail Boots
 @i^252921^Pattern: Mender's Mail Gauntlets
@@ -1671,6 +1681,7 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @q^785^1:7:1
 @q^864^2:2:0
 @q^1074^0:15:0
+@q^1364^0:4:0
 @q^1366^0:4:0
 @q^1368^0:4:0
 @q^1370^0:4:0
@@ -1691,12 +1702,16 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @q^1741^0:4:0
 @q^2164^4:2:0
 @q^2210^0:4:0
+@q^2211^0:4:0
 @q^2295^0:15:0
 @q^2447^1:7:1
 @q^2450^1:7:1
 @q^2452^1:7:1
 @q^2649^0:4:0
 @q^2652^0:4:0
+@q^2653^0:4:0
+@q^2654^0:4:0
+@q^2672^1:7:1
 @q^2725^1:12:0
 @q^2732^1:12:0
 @q^2738^1:12:0
@@ -1709,6 +1724,7 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @q^3010^0:15:0
 @q^3180^0:15:0
 @q^3358^1:7:1
+@q^3365^0:4:0
 @q^3403^0:15:0
 @q^3404^1:7:1
 @q^3667^1:7:1
@@ -2377,6 +2393,8 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @q^251467^3:9:0
 @q^251641^1:12:0
 @q^251781^1:12:0
+@q^251927^0:15:0
+@q^251928^0:15:0
 @q^252869^3:9:0
 @q^252899^3:9:0
 @q^252921^3:9:0
@@ -2501,6 +2519,7 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @m^1454^Orgrimmar
 @m^1459^Alterac Valley
 @m^2482^Mount Hyjal
+@m^2521^Zephras Isle
 @m^2548^Riverglades
 @c^724^
 @c^733^
@@ -3645,6 +3664,8 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @a^249551^94:2,114:1,134:3,154:3,174:3
 @a^249855^68:1
 @a^249974^267:1,286:1
+@a^250873^108:11,109:2
+@a^251169^108:2,109:5
 @a^251199^307:1
 @a^252063^266:3,267:7,286:3,287:2,325:1
 @a^252096^266:9,267:14,286:1,287:3
@@ -3883,6 +3904,8 @@ GoldScout-export 9^2a7hz23rvfkl^85
 @t^249493^5:368
 @t^249551^12:756
 @t^249974^2:33
+@t^250873^12:129
+@t^251169^7:100
 @t^252063^16:518
 @t^252096^26:973
 @t^252116^16:362
