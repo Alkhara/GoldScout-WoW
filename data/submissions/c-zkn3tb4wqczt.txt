@@ -1,4 +1,4 @@
-GoldScout-export 9^zkn3tb4wqczt^6
+GoldScout-export 9^zkn3tb4wqczt^7
 46^5^0^9^10^1429^0.7979^0.6170^5^Murloc Forager^2646:1:1^
 116^1^0^8^9^1429^0.7130^0.7774^1^Defias Bandit^2589:1:1^
 118^5^0^9^10^1429^0.8180^0.6994^5^Prowler^774:1:1,777:1:1,2672:5:5,3299:1:1,3300:1:1^
@@ -19,8 +19,16 @@ GoldScout-export 9^zkn3tb4wqczt^6
 1161^7^0^11^12^1432^0.3142^0.6884^7^Stonesplinter Trogg^1515:1:1,2287:1:1,2536:1:1,2589:1:2,5109:1:1,15932:1:1^
 1162^5^0^11^12^1432^0.2990^0.6853^5^Stonesplinter Scout^2536:1:1,2589:1:1^
 2044^1^0^25^25^1429^0.8559^0.6979^1^Forlorn Spirit^^
+2956^1^0^7^7^1412^0.5429^0.6675^1^Adult Plainstrider^4759:1:1^
+2958^2^0^5^6^1412^0.5196^0.6857^2^Prairie Wolf^2672:1:1,4758:2:2,4804:1:1^
+2959^2^0^8^8^1412^0.5480^0.6651^2^Prairie Stalker^774:1:1,2672:2:2,4758:1:1^
+2969^1^0^7^7^1412^0.5396^0.6581^1^Wiry Swoop^4769:1:1^
+2975^9^0^5^6^1412^0.5177^0.6858^9^Venture Co. Hireling^117:1:1,1377:1:1,2589:3:5^
+2976^1^0^7^7^1412^0.5197^0.6912^1^Venture Co. Laborer^^
+3035^1^0^8^8^1412^0.5423^0.7090^1^Flatland Cougar^4805:1:1,4813:1:1^
 12922^1^0^23^23^1433^0.7201^0.8513^1^Imp Minion^^
 214519^1^0^23^23^1433^0.6967^0.8332^1^Incinerator Gar'im^1261:1:1,271872:1:1^
+@i^117^Tough Jerky
 @i^723^Goretusk Liver
 @i^750^Tough Wolf Meat
 @i^774^Malachite
@@ -33,6 +41,7 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @i^1368^Ragged Leather Gloves
 @i^1369^Ragged Leather Belt
 @i^1372^Ragged Cloak
+@i^1377^Frayed Gloves
 @i^1412^Crude Bastard Sword
 @i^1417^Beaten Battle Axe
 @i^1430^Patchwork Gloves
@@ -56,7 +65,13 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @i^3631^Bellygrub's Tusk
 @i^4306^Silk Cloth
 @i^4666^Burnt Leather Belt
+@i^4758^Prairie Wolf Paw
+@i^4759^Plainstrider Talon
+@i^4769^Trophy Swoop Quill
 @i^4775^Cracked Bill
+@i^4804^Prairie Wolf Heart
+@i^4805^Flatland Cougar Femur
+@i^4813^Small Leather Collar
 @i^4865^Ruined Pelt
 @i^5109^Stonesplinter Rags
 @i^6303^Raw Slitherskin Mackerel
@@ -66,6 +81,7 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @i^7074^Chipped Claw
 @i^15932^Disciple's Stein of Shadow Wrath
 @i^271872^Broken Staff of Incinerator Gar'im
+@q^117^1:0:0
 @q^723^1:7:1
 @q^750^1:12:0
 @q^774^2:7:1
@@ -78,6 +94,7 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @q^1368^0:4:0
 @q^1369^0:4:0
 @q^1372^0:4:0
+@q^1377^0:4:0
 @q^1412^0:2:0
 @q^1417^0:2:0
 @q^1430^0:4:0
@@ -101,7 +118,13 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @q^3631^1:12:0
 @q^4306^1:7:1
 @q^4666^1:4:0
+@q^4758^1:12:0
+@q^4759^1:12:0
+@q^4769^1:12:0
 @q^4775^0:15:0
+@q^4804^1:12:0
+@q^4805^1:12:0
+@q^4813^0:15:0
 @q^4865^0:15:0
 @q^5109^1:4:0
 @q^6303^1:7:1
@@ -111,11 +134,17 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @q^7074^0:15:0
 @q^15932^2:4:0
 @q^271872^1:12:0
+@m^1412^Mulgore
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
 @m^1432^Loch Modan
 @m^1433^Redridge Mountains
+@c^118^
+@c^858^
+@c^929^
+@c^1251^
+@c^1710^
 @c^2568^
 @c^2569^
 @c^2570^
@@ -126,6 +155,7 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^2578^
 @c^2579^
 @c^2580^
+@c^2581^
 @c^2582^
 @c^2583^
 @c^2584^
@@ -133,6 +163,9 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^2587^
 @c^2996^
 @c^2997^
+@c^3530^
+@c^3531^
+@c^3928^
 @c^4238^
 @c^4240^
 @c^4241^
@@ -188,6 +221,10 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^6264^
 @c^6384^
 @c^6385^
+@c^6450^
+@c^6451^
+@c^6452^
+@c^6453^
 @c^6786^
 @c^6787^
 @c^6795^
@@ -214,6 +251,8 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^7063^
 @c^7064^
 @c^7065^
+@c^8544^
+@c^8545^
 @c^9998^
 @c^9999^
 @c^10001^
@@ -260,6 +299,7 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^10054^
 @c^10055^
 @c^10056^
+@c^13446^
 @c^13856^
 @c^13857^
 @c^13858^
@@ -308,6 +348,8 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^14155^
 @c^14156^
 @c^14342^
+@c^14529^
+@c^14530^
 @c^15802^
 @c^16979^
 @c^16980^
@@ -326,6 +368,7 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^19059^
 @c^19156^
 @c^19165^
+@c^19440^
 @c^19682^
 @c^19683^
 @c^19684^
@@ -350,6 +393,7 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^22756^
 @c^22757^
 @c^22758^
+@c^23684^
 @c^34085^
 @c^34087^
 @c^210781^
@@ -379,6 +423,7 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^227864^
 @c^228476^
 @c^228994^
+@c^232433^
 @c^233826^
 @c^233833^
 @c^233837^
@@ -539,6 +584,14 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^254135^
 @c^254137^
 @c^254139^
+@c^255715^
+@c^255716^
+@c^255717^
+@c^255718^
+@c^255719^
+@c^255720^
+@c^255721^
+@c^255722^
 @c^266150^
 @c^273904^
 @c^273905^
@@ -584,11 +637,14 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @c^279269^
 @c^279270^
 @c^279271^
+@c^279940^
 @c^279943^
 @c^279947^
+@c^279951^
 @c^279959^
 @c^279962^
 @c^279964^
+@c^279968^
 @c^279972^
 @c^279973^
 @a^46^236:4,335:1
@@ -611,6 +667,13 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @a^1161^245:1,266:3,286:3
 @a^1162^225:1,286:4
 @a^2044^277:1
+@a^2956^270:1
+@a^2958^269:1,290:1
+@a^2959^270:1,271:1
+@a^2969^270:1
+@a^2975^270:9
+@a^2976^270:1
+@a^3035^290:1
 @a^12922^354:1
 @a^214519^333:1
 @t^46^5:157
@@ -627,6 +690,13 @@ GoldScout-export 9^zkn3tb4wqczt^6
 @t^909^2:52
 @t^1161^7:352
 @t^1162^4:210
+@t^2956^1:32
+@t^2958^1:97
+@t^2959^2:124
+@t^2969^1:52
+@t^2975^9:248
+@t^2976^1:1
+@t^3035^1:20
 @t^12922^1:77
 @t^214519^1:53
 @l^0^enUS
