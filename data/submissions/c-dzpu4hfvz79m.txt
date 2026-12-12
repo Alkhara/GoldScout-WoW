@@ -1,4 +1,4 @@
-GoldScout-export 9^dzpu4hfvz79m^8
+GoldScout-export 9^dzpu4hfvz79m^9
 1853^3^0^0^0^0^0.0000^0.0000^0^^12843:3:3,13938:1:1,14514:1:1,16677:2:2,16693:1:1,22433:2:2^
 7022^1^0^0^0^0^0.0000^0.0000^0^^8158:1:1,19937:1:1^
 7032^1^0^57^57^1428^0.4464^0.4387^1^Greater Obsidian Elemental^4784:1:1,8150:1:1^
@@ -131,13 +131,20 @@ GoldScout-export 9^dzpu4hfvz79m^8
 250070^1^0^0^0^0^0.0000^0.0000^0^^278416:1:1,278420:1:1^
 256478^1^0^0^0^0^0.0000^0.0000^0^^13820:1:1,14047:1:2^
 256481^1^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
-260152^1^0^0^0^0^0.0000^0.0000^0^^17202:1:1^
+259867^1^0^0^0^0^0.0000^0.0000^0^^277172:1:1,279493:1:1^
+259907^1^0^0^0^0^0.0000^0.0000^0^^277179:1:1,278918:1:1^
+260152^13^0^0^0^0^0.0000^0.0000^0^^3947:1:1,7079:1:1,7080:6:6,14687:1:1,17202:4:4,275985:3:3^
 266592^1^0^0^0^0^0.0000^0.0000^0^^14047:1:3^
+266598^1^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
 266749^1^0^0^0^0^0.0000^0.0000^0^^14332:1:1^
+267532^2^0^0^0^0^0.0000^0.0000^0^^8766:1:1,278992:1:1^
+267533^1^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
+267834^1^0^0^0^0^0.0000^0.0000^0^^14335:1:1^
 271356^1^0^0^0^0^0.0000^0.0000^0^^7076:1:1^
 @i^1074^Hard Spider Leg Tip
 @i^3914^Journeyman's Backpack
 @i^3945^Twill Boots
+@i^3947^Twill Cloak
 @i^3948^Twill Gloves
 @i^3973^Smooth Leather Gloves
 @i^3976^Smooth Leather Armor
@@ -153,6 +160,8 @@ GoldScout-export 9^dzpu4hfvz79m^8
 @i^5759^Thorium Lockbox
 @i^6530^Nightcrawlers
 @i^7076^Essence of Earth
+@i^7079^Globe of Water
+@i^7080^Essence of Water
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7972^Ichor of Undeath
@@ -232,6 +241,7 @@ GoldScout-export 9^dzpu4hfvz79m^8
 @i^14047^Runecloth
 @i^14227^Ironweb Spider Silk
 @i^14332^Eternal Crown of Shadow Protection
+@i^14335^Eternal Spaulders of the Sorcerer
 @i^14340^Freezing Lich Robes
 @i^14487^Bonechill Hammer
 @i^14502^Frostbite Girdle
@@ -244,6 +254,7 @@ GoldScout-export 9^dzpu4hfvz79m^8
 @i^14626^Necropile Robe
 @i^14629^Necropile Cuffs
 @i^14632^Necropile Leggings
+@i^14687^Indomitable Leggings
 @i^15218^Crystal Sword of Frost Protection
 @i^15239^Felstone Reaver of the Bear
 @i^15255^Gallant Flamberge of the Monkey
@@ -294,15 +305,22 @@ GoldScout-export 9^dzpu4hfvz79m^8
 @i^273125^Lich's Index Finger
 @i^273129^Essence of Anarchy
 @i^274964^Mote of Unstable Magic
+@i^275985^Unsullied Owl Statuette
 @i^276395^Grimm's Packing Gloves
 @i^276399^Plate of the Scarlet Bastion
+@i^277172^Corrupted Chillhowl Shard
+@i^277179^Corrupted Amethrax Shard
 @i^278205^Longwatch Handguards
 @i^278416^Belt of Faded Steps
 @i^278420^Robe of Unseen Whispers
 @i^278519^Votive Ring
+@i^278918^Gemcutter's Grips
+@i^278992^Barrow Bastion
+@i^279493^Chillhowl's Dominion
 @q^1074^0:15:0
 @q^3914^1:1:0
 @q^3945^0:4:0
+@q^3947^0:4:0
 @q^3948^0:4:0
 @q^3973^0:4:0
 @q^3976^0:4:0
@@ -318,6 +336,8 @@ GoldScout-export 9^dzpu4hfvz79m^8
 @q^5759^2:15:0
 @q^6530^1:0:0
 @q^7076^2:7:1
+@q^7079^1:7:1
+@q^7080^2:7:1
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7972^1:7:1
@@ -397,6 +417,7 @@ GoldScout-export 9^dzpu4hfvz79m^8
 @q^14047^1:7:1
 @q^14227^1:7:1
 @q^14332^2:4:0
+@q^14335^2:4:0
 @q^14340^3:4:0
 @q^14487^3:2:0
 @q^14502^3:4:0
@@ -409,6 +430,7 @@ GoldScout-export 9^dzpu4hfvz79m^8
 @q^14626^3:4:0
 @q^14629^3:4:0
 @q^14632^3:4:0
+@q^14687^2:4:0
 @q^15218^2:2:0
 @q^15239^2:2:0
 @q^15255^2:2:0
@@ -459,12 +481,18 @@ GoldScout-export 9^dzpu4hfvz79m^8
 @q^273125^2:15:1
 @q^273129^2:15:1
 @q^274964^1:15:0
+@q^275985^3:15:0
 @q^276395^3:4:0
 @q^276399^3:4:0
+@q^277172^3:15:0
+@q^277179^3:15:0
 @q^278205^4:4:0
 @q^278416^4:4:0
 @q^278420^4:4:0
 @q^278519^4:4:0
+@q^278918^4:4:0
+@q^278992^4:4:0
+@q^279493^4:4:0
 @m^1423^Eastern Plaguelands
 @m^1428^Burning Steppes
 @m^1452^Winterspring
