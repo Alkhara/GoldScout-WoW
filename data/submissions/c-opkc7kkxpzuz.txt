@@ -1,4 +1,4 @@
-GoldScout-export 9^opkc7kkxpzuz^59
+GoldScout-export 9^opkc7kkxpzuz^60
 3^2^0^24^25^1431^0.2416^0.3277^2^Flesh Eater^887:1:1,1129:1:1^
 48^8^0^21^22^1431^0.7871^0.7036^8^Skeletal Warrior^1205:1:1,1798:1:1,2220:1:1,2378:2:2,2592:1:1^
 69^15^0^2^2^1429^0.4662^0.3791^15^Timber Wolf^1364:1:1,1368:1:1,2211:1:1,2672:3:3,4865:5:5,7073:5:5,7074:8:8^
@@ -193,6 +193,9 @@ GoldScout-export 9^opkc7kkxpzuz^59
 2727^2^0^35^36^1418^0.5305^0.4478^2^Crag Coyote^4582:1:1,7846:1:2,12203:2:2^
 2728^14^0^37^38^1418^0.5582^0.6221^14^Feral Crag Coyote^4582:4:4,4583:3:3,7846:6:9,8146:1:1,12203:10:10^
 2740^1^0^36^37^1418^0.5273^0.3385^1^Shadowforge Darkweaver^^
+2742^2^0^39^39^1418^0.4248^0.2769^2^Shadowforge Chanter^4306:1:2,4544:1:1^
+2743^8^0^38^39^1418^0.4261^0.2856^8^Shadowforge Warrior^2289:1:1,4306:2:2,4544:1:1^
+2745^1^0^42^42^1418^0.4123^0.2753^1^Ambassador Infernus^4621:1:1,4787:1:1,7068:1:1^
 2748^1^0^0^0^0^0.0000^0.0000^0^^7672:1:1,11118:1:1,254098:1:1^
 2830^27^0^37^39^1418^0.5685^0.5912^27^Buzzard^1464:9:9,3404:13:13,5116:6:6,5829:1:1,7847:5:5,11416:11:11,11418:2:2,12037:16:16,248691:1:1^
 2893^12^0^39^40^1418^0.5199^0.6855^12^Stonevault Bonesnapper^3771:2:2,4306:4:5,4338:1:1,211269:3:3^
@@ -987,6 +990,7 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @i^4538^Snapvine Watermelon
 @i^4539^Goldenbark Apple
 @i^4542^Moist Cornbread
+@i^4544^Mulgore Spice Bread
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
 @i^4555^Thick Scaly Tail
@@ -1010,6 +1014,7 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @i^4606^Spongy Morel
 @i^4607^Delicious Cave Mold
 @i^4614^Pendant of Myzrael
+@i^4621^Ambassador Infernus' Bracer
 @i^4635^Hammertoe's Amulet
 @i^4636^Strong Iron Lockbox
 @i^4661^Bright Mantle
@@ -1023,6 +1028,7 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @i^4736^Mistscape Sash
 @i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
+@i^4787^Burning Pitch
 @i^4865^Ruined Pelt
 @i^4874^Clean Fishbones
 @i^4999^Azora's Will
@@ -1146,6 +1152,7 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @i^6905^Reef Axe
 @i^6986^Crimson Lotus
 @i^7067^Elemental Earth
+@i^7068^Elemental Fire
 @i^7070^Elemental Water
 @i^7072^Naga Scale
 @i^7073^Broken Fang
@@ -1846,6 +1853,7 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @q^4538^1:0:0
 @q^4539^1:0:0
 @q^4542^1:0:0
+@q^4544^1:0:0
 @q^4552^0:15:0
 @q^4553^0:15:0
 @q^4555^0:15:0
@@ -1869,6 +1877,7 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @q^4606^1:0:0
 @q^4607^1:0:0
 @q^4614^2:4:0
+@q^4621^1:12:0
 @q^4635^1:12:0
 @q^4636^2:15:0
 @q^4661^2:4:0
@@ -1882,6 +1891,7 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @q^4736^2:4:0
 @q^4776^0:15:0
 @q^4784^0:15:0
+@q^4787^0:15:0
 @q^4865^0:15:0
 @q^4874^0:15:0
 @q^4999^2:4:0
@@ -2005,6 +2015,7 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @q^6905^3:2:0
 @q^6986^0:15:0
 @q^7067^1:7:1
+@q^7068^1:7:1
 @q^7070^1:7:1
 @q^7072^1:7:1
 @q^7073^0:15:0
@@ -4079,6 +4090,9 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @a^2727^169:1,191:1
 @a^2728^211:3,230:2,231:1,250:4,290:1,291:2,310:1
 @a^2740^130:1
+@a^2742^108:2
+@a^2743^108:6,128:2
+@a^2745^108:1
 @a^2830^211:5,212:2,230:4,231:2,232:2,250:4,251:4,271:2,290:1,291:1
 @a^2893^250:2,270:5,290:5
 @a^2906^92:1,93:7
@@ -4351,6 +4365,9 @@ GoldScout-export 9^opkc7kkxpzuz^59
 @t^2727^2:172
 @t^2728^14:587
 @t^2740^1:317
+@t^2742^2:96
+@t^2743^7:99
+@t^2745^1:46
 @t^2830^27:1846
 @t^2893^12:621
 @t^2906^7:358

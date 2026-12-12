@@ -1,4 +1,4 @@
-GoldScout-export 9^c5tv3gdcdxtc^8
+GoldScout-export 9^c5tv3gdcdxtc^9
 597^3^0^36^37^1434^0.2357^0.1030^3^Bloodscalp Berserker^2728:1:1,4306:2:6,248692:1:1^
 660^2^0^37^37^1434^0.2372^0.0932^2^Bloodscalp Witch Doctor^1710:1:1,2748:1:1,4306:1:2^
 667^17^0^39^40^1434^0.4678^0.3978^17^Skullsplitter Warrior^1520:3:3,1524:3:3,2748:1:1,2750:1:1,3771:1:1,3916:9:9,4306:7:14,8151:2:2,262889:1:1^
@@ -122,7 +122,10 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 260243^3^0^0^0^0^0.0000^0.0000^0^^274608:2:2,274609:1:1^
 260353^2^0^0^0^0^0.0000^0.0000^0^^4338:1:2,270333:1:1^
 263196^3^0^0^0^0^0.0000^0.0000^0^^7433:1:1^
-263343^1^0^37^37^2548^0.6828^0.4852^1^Low Plains Buzzard^1464:1:1^
+263307^1^0^37^38^2548^0.6094^0.5978^1^Glade Viper^6444:1:1^
+263343^25^0^37^38^2548^0.6336^0.5448^25^Low Plains Buzzard^1464:8:8,3404:8:8,5636:1:1,5829:3:3,7434:1:1,11418:4:4,12037:11:11,271793:6:6^
+263348^1^0^37^37^2548^0.6346^0.4460^1^Roving Tallstrider^5116:1:1,271778:1:1^
+263380^1^0^42^42^2548^0.5748^0.4135^1^Ghostmaw^770:1:1,5128:1:1,271828:1:1^
 263886^2^0^0^0^0^0.0000^0.0000^0^^274612:2:2^
 263899^4^0^0^0^0^0.0000^0.0000^0^^3864:1:1,4306:1:3,9892:1:1^
 268321^2^0^0^0^0^0.0000^0.0000^0^^3779:1:1,4791:1:1,6416:1:1^
@@ -184,6 +187,7 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3395^Recipe: Limited Invulnerability Potion
+@i^3404^Buzzard Wing
 @i^3456^Dog Whistle
 @i^3667^Tender Crocolisk Meat
 @i^3771^Wild Hog Shank
@@ -237,8 +241,12 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @i^4727^Chief Brigadier Girdle
 @i^4791^Enchanted Water
 @i^4865^Ruined Pelt
+@i^5116^Long Tail Feather
+@i^5128^Shed Lizard Skin
 @i^5569^Seaweed
+@i^5636^Delicate Feather
 @i^5637^Large Fang
+@i^5829^Razor-sharp Beak
 @i^6080^Shadow Panther Heart
 @i^6168^Sawtooth Snapper Claw
 @i^6169^Unprepared Sawtooth Flank
@@ -246,11 +254,13 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @i^6281^Rattlecage Skull
 @i^6416^Aurora Boots
 @i^6418^Aurora Sash
+@i^6444^Forked Tongue
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
 @i^7433^Twilight Gloves of the Whale
+@i^7434^Twilight Boots of the Eagle
 @i^7436^Twilight Cape of Arcane Protection
 @i^7440^Sentinel Trousers of the Gorilla
 @i^7444^Sentinel Boots of the Channeler
@@ -288,6 +298,7 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @i^10771^Deathmage Sash
 @i^10775^Carapace of Tuten'kash
 @i^11225^Formula: Enchant Bracer - Greater Stamina
+@i^11418^Hollow Wing Bone
 @i^11972^Carnelian Loop of Fire Protection
 @i^12030^Jet Chain of the Bandit
 @i^12037^Mystery Meat
@@ -327,6 +338,9 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @i^262889^Sealed Expert's Writ
 @i^267474^Galeswept Forestshroom
 @i^270333^Voodoo-Infused Artifact
+@i^271778^Intact Tallstrider Beak
+@i^271793^Plains Buzzard Feather
+@i^271828^Ghostmaw's Fang
 @i^274292^Houndmaster Boomerang
 @i^274294^Library Walkers
 @i^274380^Decaying Flesh Bands
@@ -403,6 +417,7 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3395^2:9:0
+@q^3404^1:7:1
 @q^3456^3:4:0
 @q^3667^1:7:1
 @q^3771^1:0:0
@@ -456,8 +471,12 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @q^4727^2:4:0
 @q^4791^1:0:0
 @q^4865^0:15:0
+@q^5116^1:7:1
+@q^5128^0:15:0
 @q^5569^0:15:0
+@q^5636^0:15:0
 @q^5637^1:7:1
+@q^5829^0:15:0
 @q^6080^1:12:0
 @q^6168^1:12:0
 @q^6169^1:12:0
@@ -465,11 +484,13 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @q^6281^1:12:0
 @q^6416^2:4:0
 @q^6418^2:4:0
+@q^6444^0:15:0
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
 @q^7433^2:4:0
+@q^7434^2:4:0
 @q^7436^2:4:0
 @q^7440^2:4:0
 @q^7444^2:4:0
@@ -507,6 +528,7 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @q^10771^3:4:0
 @q^10775^3:4:0
 @q^11225^2:9:0
+@q^11418^0:15:0
 @q^11972^2:4:0
 @q^12030^2:4:0
 @q^12037^1:7:1
@@ -546,6 +568,9 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @q^262889^3:0:0
 @q^267474^1:0:0
 @q^270333^1:12:0
+@q^271778^1:12:0
+@q^271793^1:12:0
+@q^271828^1:12:0
 @q^274292^3:2:0
 @q^274294^2:4:0
 @q^274380^3:4:0
@@ -984,7 +1009,10 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @a^251918^129:2,130:1,149:19,150:1
 @a^254589^208:1
 @a^255534^130:1
-@a^263343^193:1
+@a^263307^232:1
+@a^263343^193:8,212:1,213:3,231:7,232:3,252:1,273:2
+@a^263348^172:1
+@a^263380^171:1
 @a^271961^225:2,244:1,245:2
 @t^597^3:511
 @t^660^2:39
@@ -1042,5 +1070,8 @@ GoldScout-export 9^c5tv3gdcdxtc^8
 @t^251245^1:27
 @t^251918^4:189
 @t^254589^1:322
+@t^263307^1:74
+@t^263343^24:1577
+@t^263348^1:127
 @t^271961^5:69
 @l^0^enUS

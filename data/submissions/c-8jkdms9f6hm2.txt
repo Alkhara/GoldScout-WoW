@@ -1,19 +1,43 @@
-GoldScout-export 9^8jkdms9f6hm2^3
+GoldScout-export 9^8jkdms9f6hm2^5
+1501^8^0^1^1^1420^0.3237^0.6375^8^Zombie lunatique^2589:3:3,4604:1:1^
+1502^8^0^1^2^1420^0.3273^0.6381^8^Zombie décharné^159:2:2,1374:1:1,2589:4:4,2654:1:1^
+1509^6^0^2^3^1420^0.3461^0.6367^6^Charognard pouilleux^1367:1:1,1378:1:1,2652:1:1,3265:5:5,7073:1:1^
+1513^8^0^3^4^1420^0.3447^0.6306^8^Chauve-souris du crépuscule galeuse^1369:1:1,1380:1:1,2649:1:1,3264:6:6,4865:3:3,7073:3:3,7074:3:3^
+1890^12^0^2^3^1420^0.3330^0.6290^12^Squelette Cliquethorax^159:1:1,1367:1:1,1372:1:1,1377:1:1,2589:2:2,2650:1:1,2652:1:1,4604:2:2^
 3124^9^0^3^3^1411^0.4164^0.6105^9^Scorpide ouvrier^2651:1:1,3365:1:1,4862:7:7,4867:1:1,7099:6:6,7100:2:2^
 11735^13^0^54^55^1451^0.5700^0.2246^13^Scorpide Cinglepierre^12037:7:7,14852:1:1,19441:1:1,19933:3:3,19934:2:2,20373:7:7,22381:1:1,248695:1:1^
 11738^12^0^55^56^1451^0.6051^0.2651^12^Glisseuse du sable^1074:3:3,4337:3:3,4585:3:3,10285:2:2,12205:8:8,20376:6:6,22381:6:6,281015:1:1^
 11740^9^0^55^56^1451^0.5722^0.2140^9^Frappeur térébrant^3669:4:4,3676:4:4,20424:5:5,248696:1:1^
 11744^2^0^56^57^1451^0.6313^0.2610^2^Tempétueux de poussière^7069:1:1,7081:1:1^
+@i^159^Eau de source
 @i^1074^Patte d'araignée
+@i^1367^Bottes rapiécées en cuir
+@i^1369^Ceinture rapiécée en cuir
+@i^1372^Cape déchirée
+@i^1374^Chaussures râpées
+@i^1377^Gants râpés
+@i^1378^Pantalon râpé
+@i^1380^Robe râpée
+@i^2589^Etoffe de lin
+@i^2649^Ceinture en anneaux fins
+@i^2650^Bottes en anneaux fins
 @i^2651^Brassards en anneaux fins
+@i^2652^Cape en anneaux fins
+@i^2654^Pantalon en anneaux fins
+@i^3264^Aile de chauve-souris du crépuscule
+@i^3265^Patte de charognard
 @i^3365^Brassards râpés
 @i^3669^Bave gélatineuse
 @i^3676^Ichor visqueux
 @i^4337^Soie d'araignée épaisse
 @i^4585^Mandibule d'araignée visqueuse
+@i^4604^Tête de champignon sylvestre
 @i^4862^Queue de scorpide ouvrier
+@i^4865^Peau détruite
 @i^4867^Patte de scorpide brisée
 @i^7069^Air élémentaire
+@i^7073^Croc brisé
+@i^7074^Griffes émoussées
 @i^7081^Souffle de vent
 @i^7099^Pinces endommagées
 @i^7100^Ichor gluant
@@ -31,16 +55,35 @@ GoldScout-export 9^8jkdms9f6hm2^3
 @i^248695^Caisse détournée : plantes terreuses d'artisan
 @i^248696^Caisse détournée : plantes à fleurs d'artisan
 @i^281015^Parchemin : STIONE DUPPLS
+@q^159^1:0:0
 @q^1074^0:15:0
+@q^1367^0:4:0
+@q^1369^0:4:0
+@q^1372^0:4:0
+@q^1374^0:4:0
+@q^1377^0:4:0
+@q^1378^0:4:0
+@q^1380^0:4:0
+@q^2589^1:7:1
+@q^2649^0:4:0
+@q^2650^0:4:0
 @q^2651^0:4:0
+@q^2652^0:4:0
+@q^2654^0:4:0
+@q^3264^1:12:0
+@q^3265^1:12:0
 @q^3365^0:4:0
 @q^3669^0:15:0
 @q^3676^0:15:0
 @q^4337^1:7:1
 @q^4585^0:15:0
+@q^4604^1:0:0
 @q^4862^1:12:0
+@q^4865^0:15:0
 @q^4867^0:15:0
 @q^7069^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7081^1:7:1
 @q^7099^0:15:0
 @q^7100^0:15:0
@@ -59,6 +102,7 @@ GoldScout-export 9^8jkdms9f6hm2^3
 @q^248696^1:0:1
 @q^281015^1:0:0
 @m^1411^Durotar
+@m^1420^Clairières de Tirisfal
 @m^1451^Silithus
 @c^2454^
 @c^2455^
@@ -258,11 +302,21 @@ GoldScout-export 9^8jkdms9f6hm2^3
 @c^279964^
 @c^279970^
 @c^279990^
+@a^1501^246:8
+@a^1502^246:8
+@a^1509^246:5,267:1
+@a^1513^246:6,266:2
+@a^1890^246:12
 @a^3124^228:2,248:7
 @a^11735^51:2,70:1,71:1,72:1,90:1,91:2,111:2,112:1,130:1,133:1
 @a^11738^51:1,91:2,92:1,110:1,111:1,112:2,131:1,133:3
 @a^11740^50:1,51:1,71:2,91:2,110:1,111:1,133:1
 @a^11744^72:1,133:1
+@t^1501^7:104
+@t^1502^7:134
+@t^1509^6:145
+@t^1513^8:230
+@t^1890^12:334
 @t^3124^8:160
 @t^11735^12:830
 @t^11738^11:883
