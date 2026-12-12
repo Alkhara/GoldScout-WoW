@@ -1,4 +1,10 @@
-GoldScout-export 9^zt681h58f0op^10
+GoldScout-export 9^zt681h58f0op^11
+704^2^0^2^2^1426^0.2908^0.7549^2^Ragged Timber Wolf^750:1:1,1372:1:1,4865:1:1,7073:1:1^
+705^7^0^1^1^1426^0.2972^0.7520^7^Ragged Young Wolf^750:7:7,2653:1:1,3365:1:1,4865:2:2,7073:1:1,7074:5:5^
+706^9^0^3^4^1426^0.2724^0.7938^9^Frostmane Troll Whelp^117:1:1,1369:1:1,1374:1:1^
+708^3^0^3^3^1426^0.2210^0.7163^3^Small Crag Boar^2652:1:1,4865:1:1,7098:3:3^
+808^1^0^5^5^1426^0.3004^0.7924^1^Grik'nir the Cold^2004:1:1^
+946^1^0^4^4^1426^0.2995^0.7927^1^Frostmane Novice^^
 1809^1^0^52^52^1422^0.3022^0.5792^1^Carrion Vulture^3404:1:1,12037:1:1^
 1815^1^0^51^51^1422^0.3026^0.5783^1^Diseased Black Bear^11409:1:1^
 1821^14^0^52^53^1422^0.4661^0.4322^14^Carrion Lurker^1074:2:2,4585:5:5,10285:4:4,12205:4:4,19441:1:1,248696:1:1^
@@ -102,16 +108,26 @@ GoldScout-export 9^zt681h58f0op^10
 258042^4^0^0^0^1415^0.0000^0.0000^0^^248690:1:1^
 258687^5^0^0^0^1415^0.0000^0.0000^0^^4306:1:3,8750:1:1,15798:3:3^
 258966^1^0^0^0^1415^0.0000^0.0000^0^^274995:1:1^
+269075^1^0^6^6^1426^0.2732^0.6257^1^Snow Leopard Prowler^4814:1:1^
+@i^117^Tough Jerky
+@i^750^Tough Wolf Meat
 @i^812^Glowing Brightwood Staff
 @i^1074^Hard Spider Leg Tip
+@i^1369^Ragged Leather Belt
+@i^1372^Ragged Cloak
+@i^1374^Frayed Shoes
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^1702^Intact Basilisk Spine
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
+@i^2004^Grelin Whitebeard's Journal
 @i^2452^Swiftthistle
 @i^2592^Wool Cloth
+@i^2652^Flimsy Chain Cloak
+@i^2653^Flimsy Chain Gloves
+@i^3365^Frayed Bracers
 @i^3402^Soft Patch of Fur
 @i^3404^Buzzard Wing
 @i^3811^Double-Stitched Cloak
@@ -144,6 +160,8 @@ GoldScout-export 9^zt681h58f0op^10
 @i^4608^Raw Black Truffle
 @i^4784^Lifeless Stone
 @i^4791^Enchanted Water
+@i^4814^Discolored Fang
+@i^4865^Ruined Pelt
 @i^5569^Seaweed
 @i^5758^Mithril Lockbox
 @i^5759^Thorium Lockbox
@@ -151,7 +169,10 @@ GoldScout-export 9^zt681h58f0op^10
 @i^6302^Delicate Insect Wing
 @i^6530^Nightcrawlers
 @i^7067^Elemental Earth
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7075^Core of Earth
+@i^7098^Splintered Tusk
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7972^Ichor of Undeath
@@ -346,16 +367,25 @@ GoldScout-export 9^zt681h58f0op^10
 @i^276419^Lightcrest Hammer
 @i^281015^Scroll: DOST OREM
 @i^281018^Scroll: RARE SERVICHI RADAR
+@q^117^1:0:0
+@q^750^1:12:0
 @q^812^4:2:0
 @q^1074^0:15:0
+@q^1369^0:4:0
+@q^1372^0:4:0
+@q^1374^0:4:0
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^1702^0:15:0
 @q^1707^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^2004^1:12:0
 @q^2452^1:7:1
 @q^2592^1:7:1
+@q^2652^0:4:0
+@q^2653^0:4:0
+@q^3365^0:4:0
 @q^3402^0:15:0
 @q^3404^1:7:1
 @q^3811^0:4:0
@@ -388,6 +418,8 @@ GoldScout-export 9^zt681h58f0op^10
 @q^4608^1:0:0
 @q^4784^0:15:0
 @q^4791^1:0:0
+@q^4814^0:15:0
+@q^4865^0:15:0
 @q^5569^0:15:0
 @q^5758^2:15:0
 @q^5759^2:15:0
@@ -395,7 +427,10 @@ GoldScout-export 9^zt681h58f0op^10
 @q^6302^0:15:0
 @q^6530^1:0:0
 @q^7067^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7075^1:7:1
+@q^7098^0:15:0
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7972^1:7:1
@@ -593,6 +628,7 @@ GoldScout-export 9^zt681h58f0op^10
 @m^1415^Eastern Kingdoms
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
+@m^1426^Dun Morogh
 @m^1428^Burning Steppes
 @m^1447^Azshara
 @m^1448^Felwood
@@ -1291,6 +1327,12 @@ GoldScout-export 9^zt681h58f0op^10
 @c^285280^
 @c^285281^
 @c^286152^
+@a^704^285:1,305:1
+@a^705^285:3,305:3,306:1
+@a^706^305:5,306:1,325:3
+@a^708^284:3
+@a^808^306:1
+@a^946^305:1
 @a^1809^226:1
 @a^1815^226:1
 @a^1821^149:3,169:6,188:2,189:3
@@ -1331,6 +1373,13 @@ GoldScout-export 9^zt681h58f0op^10
 @a^239942^187:1
 @a^239966^117:1,137:4
 @a^239971^137:1
+@a^269075^245:1
+@t^704^2:19
+@t^705^6:85
+@t^706^5:501
+@t^708^3:238
+@t^808^1:19
+@t^946^1:21
 @t^1809^1:5
 @t^1821^12:838
 @t^6348^1:27
@@ -1362,4 +1411,5 @@ GoldScout-export 9^zt681h58f0op^10
 @t^13136^1:2
 @t^239966^4:189
 @t^239971^1:109
+@t^269075^1:212
 @l^0^enUS
