@@ -1,4 +1,4 @@
-GoldScout-export 9^gtjxzahhemth^18
+GoldScout-export 9^gtjxzahhemth^19
 587^7^0^33^34^1434^0.3067^0.1808^7^Krieger der Bloodscalp^1477:1:1,1519:4:4,2730:1:1,3771:1:1,3901:1:1,3915:3:3,4306:2:4^
 588^13^0^34^35^1434^0.2466^0.1212^13^Späher der Bloodscalp^1519:2:2,2592:1:2,3915:1:1,4306:7:12,4634:1:1^
 595^13^0^34^35^1434^0.2451^0.1248^13^Jäger der Bloodscalp^1519:3:3,2732:1:1,2735:1:1,2742:1:1,3800:1:1,3915:5:5,4306:6:8,7111:1:1^
@@ -47,7 +47,15 @@ GoldScout-export 9^gtjxzahhemth^18
 4129^2^0^18^19^1413^0.4466^0.4648^2^Fleischreißerkläffer^3301:2:2^
 4260^2^0^37^37^1434^0.4545^0.2278^2^Schredder der Venture Co.^^
 4283^3^0^30^31^1420^0.8433^0.3145^1^Scharlachroter Wachposten^^
-4285^1^0^30^30^1420^0.8397^0.3206^1^Scharlachrote Jüngerin^215373:1:1^
+4285^1^0^30^31^1420^0.8397^0.3206^1^Scharlachroter Jünger^215373:1:1^
+4294^2^0^0^0^0^0.0000^0.0000^0^^4306:1:2,4727:1:1^
+4295^1^0^0^0^0^0.0000^0.0000^0^^4338:1:3^
+4298^2^0^0^0^0^0.0000^0.0000^0^^4306:1:2,4338:1:2^
+4299^1^0^0^0^0^0.0000^0.0000^0^^4306:1:4^
+4300^3^0^0^0^0^0.0000^0.0000^0^^^
+4301^5^0^0^0^0^0.0000^0.0000^0^^4306:2:5,215373:1:1^
+4302^3^0^0^0^0^0.0000^0.0000^0^^4306:1:3,4338:1:1,9897:1:1^
+4303^2^0^0^0^0^0.0000^0.0000^0^^4614:1:1^
 4306^2^0^0^0^0^0.0000^0.0000^0^^^
 4308^8^0^0^0^0^0.0000^0.0000^0^^2592:1:2,4306:1:1,262888:1:1^
 4342^1^0^36^37^1445^0.4117^0.3770^1^Staubsuhlerzwingenkiefer^3667:1:1^
@@ -59,6 +67,8 @@ GoldScout-export 9^gtjxzahhemth^18
 4414^2^0^37^38^1445^0.4398^0.4131^2^Dunkelzahngiftspucker^4337:2:2,5959:1:1,12205:1:1^
 4458^2^0^35^35^1434^0.3483^0.2423^2^Jäger der Düsterkiemen^17057:1:1^
 4459^1^0^37^37^1434^0.3556^0.2334^1^Orakel der Düsterkiemen^17057:1:1^
+4540^4^0^0^0^0^0.0000^0.0000^0^^4338:1:2^
+4542^2^0^0^0^0^0.0000^0.0000^0^^19507:1:1,19509:1:1^
 4543^1^0^0^0^0^0.0000^0.0000^0^^7368:1:1,7685:1:1,252817:1:1^
 4644^2^0^35^36^1443^0.7137^0.7661^2^Marodeur der Magram^254432:1:1^
 4670^2^0^31^32^1443^0.7705^0.2537^2^Schurke der Zornsäer^2289:1:1^
@@ -196,8 +206,10 @@ GoldScout-export 9^gtjxzahhemth^18
 @i^4586^Glatte Raptorenhaut
 @i^4603^Roher Tüpfelgelbschwanz
 @i^4604^Waldpilzkappe
+@i^4614^Anhänger von Myzrael
 @i^4634^Eisenschließkassette
 @i^4636^Starke Eisenschließkassette
+@i^4727^Oberbrigadiergurt
 @i^4775^Gesprungener Schnabel
 @i^4776^Gesträubte Feder
 @i^4791^Verzaubertes Wasser
@@ -229,6 +241,7 @@ GoldScout-export 9^gtjxzahhemth^18
 @i^9294^Rezept: Wildrankentrank
 @i^9845^Herbeizauberer-Schuhe des frostigen Zorns
 @i^9894^Jägersmann-Schultern der Heilung
+@i^9897^Jazeraintbrustschutz des Tigers
 @i^9898^Jazeraintumhang des Affen
 @i^11386^Matschiges Basiliskenauge
 @i^12037^Eigenartiges Fleisch
@@ -248,6 +261,8 @@ GoldScout-export 9^gtjxzahhemth^18
 @i^15481^Gebrauchter Schienbeinschützer
 @i^17056^Leichte Feder
 @i^17057^Glänzende Fischschuppen
+@i^19507^Schal des Hochinquisitors
+@i^19509^Verstaubte Panzerstiefel
 @i^19938^Schweres Skorpidbein
 @i^21150^Eisenbeschlagener Koffer
 @i^21151^Schwarzer Rumsey Rum
@@ -369,8 +384,10 @@ GoldScout-export 9^gtjxzahhemth^18
 @q^4586^0:15:0
 @q^4603^1:7:1
 @q^4604^1:0:0
+@q^4614^2:4:0
 @q^4634^2:15:0
 @q^4636^2:15:0
+@q^4727^2:4:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4791^1:0:0
@@ -402,6 +419,7 @@ GoldScout-export 9^gtjxzahhemth^18
 @q^9294^2:9:0
 @q^9845^2:4:0
 @q^9894^2:4:0
+@q^9897^2:4:0
 @q^9898^2:4:0
 @q^11386^0:15:0
 @q^12037^1:7:1
@@ -421,6 +439,8 @@ GoldScout-export 9^gtjxzahhemth^18
 @q^15481^1:4:0
 @q^17056^1:15:1
 @q^17057^1:15:0
+@q^19507^3:4:0
+@q^19509^3:4:0
 @q^19938^0:15:0
 @q^21150^1:15:0
 @q^21151^1:0:0

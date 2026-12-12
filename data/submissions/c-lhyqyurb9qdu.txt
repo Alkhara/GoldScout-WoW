@@ -1,4 +1,4 @@
-GoldScout-export 9^lhyqyurb9qdu^6
+GoldScout-export 9^lhyqyurb9qdu^7
 1126^1^0^7^7^1426^0.5965^0.5420^1^Large Crag Boar^3171:1:1^
 1127^5^0^7^8^1426^0.5912^0.5425^5^Elder Crag Boar^769:1:1,2886:2:2,3171:1:1,3172:2:2^
 1196^2^0^8^8^1426^0.6011^0.5478^2^Ice Claw Bear^3169:1:1,7074:2:2^
@@ -20,6 +20,8 @@ GoldScout-export 9^lhyqyurb9qdu^6
 2597^1^0^40^40^1417^0.2606^0.6479^1^Lord Falconcrest^4517:1:1^
 2599^1^0^38^38^1417^0.2632^0.6514^1^Otto^4516:1:1^
 2760^7^0^38^39^1417^0.2500^0.3038^7^Burning Exile^3857:1:1,4479:2:2,4787:4:4,6991:2:2,248690:1:1^
+4393^1^0^41^41^1445^0.5343^0.5169^1^Acidic Swamp Ooze^^
+4415^1^0^40^41^1445^0.5389^0.5135^1^Giant Darkfang Spider^4585:1:1,5637:1:1^
 4633^1^0^30^31^1443^0.6829^0.4820^1^Kolkar Scout^^
 4663^4^0^30^31^1443^0.5718^0.2423^4^Burning Blade Augur^4306:2:3^
 4664^4^0^30^31^1443^0.5741^0.2537^4^Burning Blade Reaver^1804:1:1,4306:1:2^
@@ -36,6 +38,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 4700^3^0^34^35^1443^0.5516^0.5971^3^Aged Kodo^5122:1:1,6249:3:3,12204:1:1^
 4728^2^0^31^32^1443^0.6301^0.3271^2^Gritjaw Basilisk^1702:2:2^
 5643^1^0^36^36^1443^0.5297^0.2918^1^Tyranis Malem^6767:1:1^
+6549^1^0^40^40^1445^0.4574^0.5732^1^Demon of the Orb^^
 11559^3^0^39^40^2652^0.3301^0.1787^3^Outcast Necromancer^4306:1:1,260347:1:1^
 11561^11^0^37^39^2652^0.3298^0.2087^11^Undead Ravager^1477:1:1,3810:1:1,4306:5:8,4636:1:1^
 12922^1^0^39^39^1443^0.5343^0.7846^1^Imp Minion^^
@@ -66,6 +69,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @i^4516^Otto's Head
 @i^4517^Falconcrest's Head
 @i^4582^Soft Bushy Tail
+@i^4585^Dripping Spider Mandible
 @i^4636^Strong Iron Lockbox
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
@@ -74,6 +78,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @i^5113^Mark of the Syndicate
 @i^5122^Thick Kodo Hair
 @i^5446^Broken Elemental Bracer
+@i^5637^Large Fang
 @i^6248^Scorpashi Venom
 @i^6249^Aged Kodo Hide
 @i^6767^Tyranis' Pendant
@@ -118,6 +123,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @q^4516^1:12:0
 @q^4517^1:12:0
 @q^4582^1:12:0
+@q^4585^0:15:0
 @q^4636^2:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
@@ -126,6 +132,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @q^5113^0:15:0
 @q^5122^0:15:0
 @q^5446^0:15:0
+@q^5637^1:7:1
 @q^6248^1:12:0
 @q^6249^1:12:0
 @q^6767^1:12:0
@@ -151,6 +158,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @m^1424^Hillsbrad Foothills
 @m^1426^Dun Morogh
 @m^1443^Desolace
+@m^1445^Dustwallow Marsh
 @m^2652^Shen'dralas
 @c^724^
 @c^733^
@@ -404,6 +412,8 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @a^2597^245:1
 @a^2599^265:1
 @a^2760^104:2,105:1,124:2,125:2
+@a^4393^210:1
+@a^4415^210:1
 @a^4633^193:1
 @a^4663^91:3,111:1
 @a^4664^91:2,111:2
@@ -420,6 +430,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @a^4700^230:1,231:1,251:1
 @a^4728^91:1,173:1
 @a^5643^110:1
+@a^6549^229:1
 @a^11559^46:1,66:1,86:1
 @a^11561^26:1,46:2,86:5,87:1,106:2
 @a^12922^310:1
@@ -431,6 +442,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @t^1196^2:94
 @t^1201^4:189
 @t^2760^7:834
+@t^4415^1:162
 @t^4663^4:380
 @t^4664^4:194
 @t^4665^5:545
@@ -446,6 +458,7 @@ GoldScout-export 9^lhyqyurb9qdu^6
 @t^4700^2:405
 @t^4728^1:238
 @t^5643^1:102
+@t^6549^1:168
 @t^12922^1:53
 @t^276003^2:222
 @t^276009^1:100
