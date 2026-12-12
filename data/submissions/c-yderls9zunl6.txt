@@ -1,4 +1,4 @@
-GoldScout-export 9^yderls9zunl6^37
+GoldScout-export 9^yderls9zunl6^38
 1783^10^0^50^51^1422^0.3799^0.5503^10^Ecorcheur Squelette^14047:2:4^
 1784^6^0^51^52^1422^0.3778^0.5458^6^Ensorceleur Squelette^7972:1:1,14047:2:3^
 1785^3^0^52^54^1422^0.4657^0.5242^3^Terreur Squelette^14047:1:2^
@@ -96,6 +96,9 @@ GoldScout-export 9^yderls9zunl6^37
 7442^1^0^53^53^1452^0.4088^0.4399^1^Guide Tombe-hiver^12820:1:1^
 7443^2^0^55^56^1452^0.6000^0.4387^2^Marteleur Crocs acérés^3730:1:1,11408:2:2^
 7448^8^0^55^57^1452^0.5877^0.4358^8^Chimère Noroît^6444:1:1,6826:2:2,12444:6:6,14958:1:1^
+7451^2^0^54^56^1452^0.5837^0.3486^2^Chouettard enragé^11419:1:1,15420:2:3^
+7457^2^0^53^55^1452^0.5379^0.3672^2^Chardon de glace insoumis^12366:1:1^
+7458^1^0^55^56^1452^0.5973^0.3694^1^Yéti Chardon de glace^12366:1:1^
 7767^1^0^45^45^1425^0.3609^0.7305^1^Chasseur corrompu Witherbark^^
 7768^10^0^25^25^1425^0.3538^0.6829^10^Sanglant Witherbark^^
 7864^1^0^50^50^1447^0.3923^0.4954^1^Bien-né survivant^4338:1:2^
@@ -255,6 +258,7 @@ GoldScout-export 9^yderls9zunl6^37
 @i^11409^Flanc d'ours
 @i^11410^Griffe d'ours sauvage
 @i^11411^Grand os d'ours
+@i^11419^Oeuf mystérieux non-éclos
 @i^11420^Outil élégant d'écriture
 @i^11477^Griffe blanche de ravasaure
 @i^11478^Peau de gorille d'Un'Goro
@@ -272,6 +276,7 @@ GoldScout-export 9^yderls9zunl6^37
 @i^12203^Viande de loup rouge
 @i^12205^Viande d'araignée blanche
 @i^12208^Viande de loup tendre
+@i^12366^Fourrure épaisse de yéti
 @i^12444^Corne intacte de Noroît
 @i^12682^Plans : Armure en thorium
 @i^12697^Plans : Bottes radieuses
@@ -426,6 +431,7 @@ GoldScout-export 9^yderls9zunl6^37
 @q^11409^0:15:0
 @q^11410^0:15:0
 @q^11411^0:2:0
+@q^11419^0:15:0
 @q^11420^0:15:0
 @q^11477^1:12:0
 @q^11478^1:12:0
@@ -443,6 +449,7 @@ GoldScout-export 9^yderls9zunl6^37
 @q^12203^1:7:1
 @q^12205^1:7:1
 @q^12208^1:7:1
+@q^12366^1:12:0
 @q^12444^1:12:0
 @q^12682^2:9:0
 @q^12697^2:9:0
@@ -922,6 +929,9 @@ GoldScout-export 9^yderls9zunl6^37
 @a^7442^168:1
 @a^7443^171:1,172:1
 @a^7448^171:6,172:1,191:1
+@a^7451^131:2
+@a^7457^150:2
+@a^7458^151:1
 @a^7767^287:1
 @a^7768^247:2,267:4,286:2,287:2
 @a^7864^187:1
@@ -1027,6 +1037,8 @@ GoldScout-export 9^yderls9zunl6^37
 @t^7442^1:43
 @t^7443^2:134
 @t^7448^7:453
+@t^7451^2:122
+@t^7457^2:197
 @t^7767^1:144
 @t^7768^10:257
 @t^7864^1:125
