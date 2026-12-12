@@ -1,4 +1,4 @@
-GoldScout-export 9^uciv62foei6n^13
+GoldScout-export 9^uciv62foei6n^14
 1501^9^0^1^1^1420^0.3173^0.6379^9^Mindless Zombie^2589:1:1^
 1502^8^0^1^2^1420^0.3206^0.6334^8^Wretched Zombie^1372:1:1,2589:4:4,2656:1:1^
 1504^10^0^2^3^1420^0.2822^0.5913^10^Young Night Web Spider^1366:1:1,1367:1:1,1374:1:1,1476:4:4,7100:7:7,7101:1:1^
@@ -42,6 +42,8 @@ GoldScout-export 9^uciv62foei6n^13
 2318^2^0^35^36^1416^0.6159^0.4334^2^Argus Shadow Mage^4306:2:4^
 2319^2^0^34^34^1416^0.6112^0.4351^2^Syndicate Wizard^3827:1:1,4306:1:1^
 2431^1^0^37^37^1416^0.6202^0.4018^1^Jailor Borhuin^3704:1:1,3816:1:1^
+3197^4^0^9^10^1411^0.5358^0.0925^4^Burning Blade Fanatic^118:1:1,159:1:1,2589:2:2,2648:1:1^
+3198^3^0^10^11^1411^0.5352^0.0909^3^Burning Blade Apprentice^1730:1:1,14544:1:1^
 3241^8^0^15^16^1413^0.4427^0.1555^8^Savannah Patriarch^4813:1:1,5134:4:4,269715:6:6^
 3242^3^0^13^14^1413^0.5275^0.3449^3^Zhevra Runner^5086:2:2,5118:1:1^
 3245^5^0^16^17^1413^0.4914^0.2736^5^Ornery Plainstrider^4775:2:2,4776:1:1,5114:2:2,5115:1:1,5469:1:1,17056:3:3^
@@ -112,6 +114,7 @@ GoldScout-export 9^uciv62foei6n^13
 5831^1^0^21^21^1413^0.5945^0.3419^1^Swiftmane^5120:1:1,285330:1:1^
 6494^1^0^13^13^1413^0.6362^0.4604^1^Tazan^1732:1:1,2287:1:1^
 8886^4^0^0^0^0^0.0000^0.0000^0^^6443:1:1,6444:1:1,6445:1:1,14160:1:1^
+8996^3^0^10^11^1411^0.5353^0.0901^3^Voidwalker Minion^^
 9456^1^0^20^20^1413^0.4495^0.2728^1^Warlord Krom'zar^5030:1:1^
 9523^8^0^15^16^1413^0.4474^0.2788^8^Kolkar Stormseer^1503:1:1,2287:1:1,2589:2:4,5030:2:2^
 9524^14^0^16^17^1413^0.4477^0.2774^14^Kolkar Invader^858:1:1,2589:1:2,2592:2:2,5030:4:4^
@@ -142,6 +145,7 @@ GoldScout-export 9^uciv62foei6n^13
 267314^1^0^18^19^1413^0.5817^0.2512^1^Razormane Berserker^^
 271961^6^0^2^3^1420^0.2567^0.5958^6^Webbed Forsaken^^
 277882^1^0^13^13^1421^0.6690^0.0447^1^Foothills Duskbat^6296:1:1^
+@i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^414^Dalaran Sharp
 @i^730^Murloc Eye
@@ -196,6 +200,7 @@ GoldScout-export 9^uciv62foei6n^13
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2648^Loose Chain Vest
 @i^2649^Flimsy Chain Belt
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
@@ -331,6 +336,7 @@ GoldScout-export 9^uciv62foei6n^13
 @i^14122^Ritual Bands of Spirit
 @i^14124^Ritual Gloves of the Owl
 @i^14160^Pagan Bands of Intellect
+@i^14544^Lieutenant's Insignia
 @i^14561^Prospector's Cuffs
 @i^14565^Prospector's Woolies
 @i^14723^War Paint Bindings
@@ -364,6 +370,7 @@ GoldScout-export 9^uciv62foei6n^13
 @i^276070^Chol'aruk's Head
 @i^280438^Abominable Head
 @i^285330^Signet of the Zhevra
+@q^118^1:0:0
 @q^159^1:0:0
 @q^414^1:0:0
 @q^730^1:7:1
@@ -418,6 +425,7 @@ GoldScout-export 9^uciv62foei6n^13
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2648^0:4:0
 @q^2649^0:4:0
 @q^2654^0:4:0
 @q^2656^0:4:0
@@ -553,6 +561,7 @@ GoldScout-export 9^uciv62foei6n^13
 @q^14122^2:4:0
 @q^14124^2:4:0
 @q^14160^2:4:0
+@q^14544^1:12:0
 @q^14561^2:4:0
 @q^14565^2:4:0
 @q^14723^2:4:0
@@ -586,6 +595,7 @@ GoldScout-export 9^uciv62foei6n^13
 @q^276070^1:12:0
 @q^280438^1:15:0
 @q^285330^3:4:0
+@m^1411^Durotar
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
@@ -652,6 +662,8 @@ GoldScout-export 9^uciv62foei6n^13
 @a^2318^172:1,192:1
 @a^2319^172:2
 @a^2431^172:1
+@a^3197^30:4
+@a^3198^30:3
 @a^3241^48:1,49:1,68:5,69:1
 @a^3242^130:1,150:2
 @a^3245^48:2,49:1,190:1,191:1
@@ -701,6 +713,7 @@ GoldScout-export 9^uciv62foei6n^13
 @a^5830^68:1
 @a^5831^131:1
 @a^6494^192:1
+@a^8996^30:3
 @a^9456^108:1
 @a^9523^108:7,109:1
 @a^9524^108:13,109:1
@@ -755,6 +768,8 @@ GoldScout-export 9^uciv62foei6n^13
 @t^2318^2:28
 @t^2319^2:120
 @t^2431^1:25
+@t^3197^3:17
+@t^3198^3:31
 @t^3241^7:394
 @t^3242^2:143
 @t^3245^3:367
@@ -791,6 +806,7 @@ GoldScout-export 9^uciv62foei6n^13
 @t^3655^1:52
 @t^5831^1:148
 @t^6494^1:25
+@t^8996^3:23
 @t^9456^1:19
 @t^9523^8:634
 @t^9524^14:430
