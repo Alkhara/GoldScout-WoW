@@ -1,4 +1,4 @@
-GoldScout-export 9^w2wuw08iqbzs^7
+GoldScout-export 9^w2wuw08iqbzs^8
 1756^2^0^60^60^1453^0.8066^0.3882^2^Stormwind Royal Guard^^
 5979^5^0^45^47^1419^0.4731^0.2125^5^Wretched Lost One^4426:1:1,4599:1:1^
 5982^44^0^46^48^1419^0.4867^0.1955^44^Black Slayer^1464:20:20,3404:14:14,5117:2:2,5829:5:5,8115:1:1,8146:4:4,8168:37:37,8396:13:13,11417:4:4,11418:6:6,12037:15:15,12207:20:20^
@@ -17,6 +17,14 @@ GoldScout-export 9^w2wuw08iqbzs^7
 11882^3^0^59^60^1451^0.3978^0.4341^3^Twilight Stonecaller^20404:1:1^
 15196^1^0^59^59^1451^0.4479^0.9088^1^Deathclasp^20385:1:1^
 249229^1^0^59^59^2482^0.4860^0.3179^1^Felguard Sentinel^^
+259867^1^0^0^0^0^0.0000^0.0000^0^^277172:1:1,279493:1:1^
+260152^7^0^0^0^0^0.0000^0.0000^0^^7070:1:1,7079:1:1,7080:5:5,17202:1:1^
+260574^1^0^0^0^0^0.0000^0.0000^0^^4585:1:1^
+266586^1^0^0^0^0^0.0000^0.0000^0^^4585:1:1^
+271356^1^0^0^0^0^0.0000^0.0000^0^^7076:1:1^
+274257^1^0^62^62^1452^0.4858^0.4972^1^Ice Elemental^14685:1:1^
+274258^1^0^62^62^1452^0.4870^0.5147^1^Deepscar Brute^14047:1:3^
+274259^1^0^62^62^1452^0.4903^0.4932^1^Deepscar Yeti^14506:1:1^
 @i^1464^Buzzard Talon
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
@@ -24,10 +32,15 @@ GoldScout-export 9^w2wuw08iqbzs^7
 @i^4426^Scroll of Strength III
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
+@i^4585^Dripping Spider Mandible
 @i^4599^Cured Ham Steak
 @i^5117^Vibrant Plume
 @i^5829^Razor-sharp Beak
 @i^7069^Elemental Air
+@i^7070^Elemental Water
+@i^7076^Essence of Earth
+@i^7079^Globe of Water
+@i^7080^Essence of Water
 @i^7081^Breath of Wind
 @i^7082^Essence of Air
 @i^8115^Hibernal Cowl
@@ -49,7 +62,10 @@ GoldScout-export 9^w2wuw08iqbzs^7
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^14047^Runecloth
+@i^14506^Pattern: Felcloth Robe
+@i^14685^Indomitable Gauntlets
 @i^15323^Percussion Shotgun of Stamina
+@i^17202^Snowball
 @i^19933^Glowing Scorpid Blood
 @i^19934^Large Scorpid Claw
 @i^19935^Empty Venom Sac
@@ -61,6 +77,8 @@ GoldScout-export 9^w2wuw08iqbzs^7
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^255645^Swollen Venom Sac
+@i^277172^Corrupted Chillhowl Shard
+@i^279493^Chillhowl's Dominion
 @i^281015^Scroll: DOST OREM
 @q^1464^0:15:0
 @q^3403^0:15:0
@@ -69,10 +87,15 @@ GoldScout-export 9^w2wuw08iqbzs^7
 @q^4426^1:0:0
 @q^4583^0:15:0
 @q^4584^0:15:0
+@q^4585^0:15:0
 @q^4599^1:0:0
 @q^5117^1:12:0
 @q^5829^0:15:0
 @q^7069^1:7:1
+@q^7070^1:7:1
+@q^7076^2:7:1
+@q^7079^1:7:1
+@q^7080^2:7:1
 @q^7081^1:7:1
 @q^7082^2:7:1
 @q^8115^2:4:0
@@ -94,7 +117,10 @@ GoldScout-export 9^w2wuw08iqbzs^7
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^14047^1:7:1
+@q^14506^2:9:0
+@q^14685^2:4:0
 @q^15323^2:2:0
+@q^17202^1:15:0
 @q^19933^1:15:0
 @q^19934^0:15:0
 @q^19935^0:15:0
@@ -106,9 +132,12 @@ GoldScout-export 9^w2wuw08iqbzs^7
 @q^248697^1:0:1
 @q^248698^1:0:1
 @q^255645^1:7:1
+@q^277172^3:15:0
+@q^279493^4:4:0
 @q^281015^1:0:0
 @m^1419^Blasted Lands
 @m^1451^Silithus
+@m^1452^Winterspring
 @m^1453^Stormwind City
 @m^2482^Mount Hyjal
 @c^118^
@@ -161,6 +190,9 @@ GoldScout-export 9^w2wuw08iqbzs^7
 @a^11882^167:1,168:2
 @a^15196^368:1
 @a^249229^129:1
+@a^274257^189:1
+@a^274258^209:1
+@a^274259^189:1
 @t^1756^1:63
 @t^5979^5:667
 @t^5982^43:5734
