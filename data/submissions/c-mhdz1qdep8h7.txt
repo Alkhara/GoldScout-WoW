@@ -1,4 +1,4 @@
-GoldScout-export 9^mhdz1qdep8h7^110
+GoldScout-export 9^mhdz1qdep8h7^111
 232^1^0^23^23^1424^0.3271^0.3590^1^Ray le fermier^4538:1:1^
 598^9^0^0^0^0^0.0000^0.0000^0^^414:2:2,1179:1:1,1811:1:1,2589:1:3,2592:1:2^
 634^2^0^0^0^0^0.0000^0.0000^0^^248682:1:1^
@@ -52,6 +52,8 @@ GoldScout-export 9^mhdz1qdep8h7^110
 1973^7^0^20^21^1421^0.5856^0.7127^7^Gardien Ravenclaw^1797:1:1,1823:1:1,2589:3:7,271343:1:1^
 1974^3^0^19^20^1421^0.5874^0.7062^3^Manouvrier Ravenclaw^2592:1:2,271350:1:1^
 2244^6^0^21^22^1424^0.7782^0.4192^6^Mage de l'ombre du Syndicat^^
+2248^39^0^30^31^1424^0.4604^0.3092^39^Yéti des grottes^1708:1:1,1710:2:2,3708:1:1,3784:1:1,6603:1:1,13108:1:1^
+2249^14^0^31^32^1424^0.4472^0.2911^14^Yéti féroce^1477:1:1,1708:1:1,1711:1:1,3771:1:1,9830:1:1,213547:1:1^
 2260^10^0^21^22^1424^0.7726^0.4274^10^Voleur du Syndicat^422:1:1,2589:1:2,2592:6:7^
 2261^10^0^20^21^1424^0.7900^0.4240^10^Sentinelle du Syndicat^1740:1:1,1787:1:1,1824:1:1,2592:3:6,4710:1:1,15222:1:1^
 2265^2^0^24^24^1424^0.3265^0.4449^2^Apprenti forgeron d'Hillsbrad^929:1:1,3692:2:2^
@@ -735,6 +737,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @i^1464^Serre de busard
 @i^1475^Petite glande à venin
 @i^1476^Patte d'araignée brisée
+@i^1477^Parchemin d'Agilité II
 @i^1485^Fourche
 @i^1495^Chaussures en calicot
 @i^1497^Cape en calicot
@@ -752,6 +755,9 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @i^1639^Hache dévorante d'endurance
 @i^1645^Jus de baie lunaire
 @i^1688^Longue queue soyeuse
+@i^1708^Nectar sucré
+@i^1710^Potion de soins supérieure
+@i^1711^Parchemin d'Endurance II
 @i^1712^Parchemin d'Esprit II
 @i^1730^Ceinture usée en mailles
 @i^1732^Brassards usés en mailles
@@ -850,10 +856,13 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @i^3676^Ichor visqueux
 @i^3692^Crâne d'humain d'Hillsbrad
 @i^3702^Vésicule biliaire d'ours
+@i^3708^Bâtonnet d'Helcular
 @i^3712^Viande de tortue
 @i^3730^Viande de grand ours
 @i^3731^Viande de lion
 @i^3770^Côtelette de mouton
+@i^3771^Jarret de cochon sauvage
+@i^3784^Bâton en métal
 @i^3820^Etouffante
 @i^3821^Dorépine
 @i^3857^Charbon
@@ -1049,6 +1058,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @i^6361^Thon arc-en-ciel cru
 @i^6444^Langue fourchue
 @i^6530^Asticots
+@i^6603^Tunique de derviche de l'épervier
 @i^6826^Ecaille brillante
 @i^6903^Pantalon du rêveur
 @i^6908^Lien de Ghamoo-ra
@@ -1097,6 +1107,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @i^9589^Minerais incrustés
 @i^9592^Fragments métalliques
 @i^9745^Cape simple
+@i^9830^Bouclier écaillé d'hiérophante
 @i^9942^Pantalon d'abjurateur d'hiérophante
 @i^9974^Bouclier de suzerain de puissance
 @i^10061^Turban tissé de crépuscule de protection contre la nature
@@ -1237,6 +1248,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @i^12965^Jambières des voiles spirituels
 @i^13003^Hache de guerre du Seigneur Alexander
 @i^13056^Excitante
+@i^13108^Manteau de frappe du tigre
 @i^13146^Fusil lance-obus
 @i^13172^Tabac de Grimm
 @i^13174^Echantillon de chair pestiférée
@@ -1419,6 +1431,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @i^213543^Parchemin : BONHOMME
 @i^213545^Parchemin : CHUTE D'AGUERRI
 @i^213546^Parchemin : TAGADAAA
+@i^213547^Parchemin : ELLUQE PÉÉE
 @i^235256^Corne legashi coupée
 @i^238463^Peau de sabot-de-mousse
 @i^238503^Miel sauvage
@@ -1562,6 +1575,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @q^1464^0:15:0
 @q^1475^1:7:1
 @q^1476^0:15:0
+@q^1477^1:0:0
 @q^1485^0:2:0
 @q^1495^0:4:0
 @q^1497^0:4:0
@@ -1579,6 +1593,9 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @q^1639^2:2:0
 @q^1645^1:0:0
 @q^1688^0:15:0
+@q^1708^1:0:0
+@q^1710^1:0:0
+@q^1711^1:0:0
 @q^1712^1:0:0
 @q^1730^0:4:0
 @q^1732^0:4:0
@@ -1677,10 +1694,13 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @q^3676^0:15:0
 @q^3692^1:12:0
 @q^3702^0:15:0
+@q^3708^1:12:0
 @q^3712^1:7:1
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3770^1:0:0
+@q^3771^1:0:0
+@q^3784^0:2:0
 @q^3820^1:7:1
 @q^3821^1:7:1
 @q^3857^1:7:1
@@ -1876,6 +1896,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @q^6361^1:7:1
 @q^6444^0:15:0
 @q^6530^1:0:0
+@q^6603^2:4:0
 @q^6826^0:15:0
 @q^6903^3:4:0
 @q^6908^3:4:0
@@ -1924,6 +1945,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @q^9589^1:12:0
 @q^9592^1:12:0
 @q^9745^1:4:0
+@q^9830^2:4:0
 @q^9942^2:4:0
 @q^9974^2:4:0
 @q^10061^2:4:0
@@ -2064,6 +2086,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @q^12965^3:4:0
 @q^13003^3:2:0
 @q^13056^3:2:0
+@q^13108^3:4:0
 @q^13146^3:2:0
 @q^13172^1:12:0
 @q^13174^1:12:0
@@ -2246,6 +2269,7 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @q^213543^1:0:0
 @q^213545^1:0:0
 @q^213546^1:0:0
+@q^213547^1:0:0
 @q^235256^1:12:0
 @q^238463^1:12:0
 @q^238503^1:12:0
@@ -4048,6 +4072,8 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @a^1973^291:7
 @a^1974^271:2,292:1
 @a^2244^155:1,175:3,176:1,196:1
+@a^2248^108:4,109:3,128:3,129:29
+@a^2249^108:7,109:3,129:4
 @a^2260^175:8,176:1,195:1
 @a^2261^155:1,175:6,176:2,196:1
 @a^2265^166:2
@@ -4460,6 +4486,8 @@ GoldScout-export 9^mhdz1qdep8h7^110
 @t^1766^2:57
 @t^1889^1:85
 @t^2244^5:256
+@t^2248^38:1084
+@t^2249^14:340
 @t^2260^10:573
 @t^2261^10:436
 @t^2265^1:134
