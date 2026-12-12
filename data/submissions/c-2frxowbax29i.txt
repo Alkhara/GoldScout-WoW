@@ -1,4 +1,4 @@
-GoldScout-export 9^2frxowbax29i^12
+GoldScout-export 9^2frxowbax29i^13
 215^2^0^24^25^1431^0.3596^0.6643^2^Defias Night Runner^1776:1:1,3012:1:1,211853:1:1^
 423^16^0^15^16^1433^0.0988^0.6357^16^Redridge Mongrel^1211:1:1,1212:3:3,2287:1:1,2589:3:6,2592:2:3,2780:1:1,7289:2:2^
 712^15^0^14^15^1433^0.1064^0.6371^15^Redridge Thrasher^1212:2:2,1213:1:1,1511:1:1,2589:2:2,2592:5:9,2778:1:1,3375:1:1,280911:5:5^
@@ -31,6 +31,8 @@ GoldScout-export 9^2frxowbax29i^12
 1393^1^0^19^20^1432^0.7037^0.6348^1^Berserk Trogg^2636:1:1^
 1417^1^0^21^21^1437^0.5296^0.3748^1^Young Wetlands Crocolisk^3667:1:1^
 1693^15^0^14^15^1432^0.5595^0.3916^15^Loch Crocolisk^818:2:2,2924:7:7,2925:6:6,3181:3:3,3401:3:3^
+1984^4^0^1^2^1438^0.5901^0.4464^4^Young Thistle Boar^2211:1:1,4865:2:2,7098:3:3^
+2031^7^0^1^1^1438^0.5858^0.4538^7^Young Nightsaber^1369:1:1,1380:1:1,4865:4:4,7073:1:1,7074:2:2^
 2102^4^0^20^21^1437^0.4891^0.7274^4^Dragonmaw Grunt^^
 2103^7^0^19^20^1437^0.4890^0.7777^7^Dragonmaw Scout^2592:3:5,3770:1:1^
 4040^1^0^21^22^1437^0.5207^0.6261^1^Cave Stalker^2251:1:1,3174:1:1^
@@ -49,9 +51,12 @@ GoldScout-export 9^2frxowbax29i^12
 @i^1212^Gnoll Spittle
 @i^1213^Gnoll Kindred Bracers
 @i^1288^Large Venom Sac
+@i^1369^Ragged Leather Belt
+@i^1380^Frayed Robe
 @i^1511^Commoner's Sword
 @i^1749^Linked Chain Cloak
 @i^1776^Brocade Pants
+@i^2211^Bent Large Shield
 @i^2251^Gooey Spider Leg
 @i^2265^Stonesplinter Axe
 @i^2287^Haunch of Meat
@@ -88,11 +93,15 @@ GoldScout-export 9^2frxowbax29i^12
 @i^4306^Silk Cloth
 @i^4428^Spider Palp
 @i^4776^Ruffled Feather
+@i^4865^Ruined Pelt
 @i^5109^Stonesplinter Rags
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5465^Small Spider Leg
 @i^6889^Small Egg
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
+@i^7098^Splintered Tusk
 @i^7289^Pattern: Black Whelp Cloak
 @i^9751^Nomad Sandals
 @i^11406^Rotting Bear Carcass
@@ -113,9 +122,12 @@ GoldScout-export 9^2frxowbax29i^12
 @q^1212^0:15:0
 @q^1213^1:4:0
 @q^1288^1:7:1
+@q^1369^0:4:0
+@q^1380^0:4:0
 @q^1511^0:2:0
 @q^1749^0:4:0
 @q^1776^0:4:0
+@q^2211^0:4:0
 @q^2251^1:7:1
 @q^2265^2:2:0
 @q^2287^1:0:0
@@ -152,11 +164,15 @@ GoldScout-export 9^2frxowbax29i^12
 @q^4306^1:7:1
 @q^4428^0:15:0
 @q^4776^0:15:0
+@q^4865^0:15:0
 @q^5109^1:4:0
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5465^1:7:1
 @q^6889^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
+@q^7098^0:15:0
 @q^7289^1:9:0
 @q^9751^1:4:0
 @q^11406^0:15:0
@@ -168,6 +184,7 @@ GoldScout-export 9^2frxowbax29i^12
 @m^1432^Loch Modan
 @m^1433^Redridge Mountains
 @m^1437^Wetlands
+@m^1438^Teldrassil
 @c^724^
 @c^733^
 @c^787^
@@ -413,6 +430,8 @@ GoldScout-export 9^2frxowbax29i^12
 @a^1393^254:1
 @a^1417^150:1
 @a^1693^131:2,150:5,151:4,170:2,172:1,212:1
+@a^1984^171:2,191:2
+@a^2031^171:1,191:5,192:1
 @a^2102^269:1,290:1,309:2
 @a^2103^289:1,309:5,310:1
 @a^4040^250:1
@@ -430,6 +449,8 @@ GoldScout-export 9^2frxowbax29i^12
 @t^1185^5:315
 @t^1417^1:150
 @t^1693^1:3
+@t^1984^3:91
+@t^2031^5:149
 @t^4040^1:2
 @t^270693^1:234
 @l^0^enUS
