@@ -1,12 +1,15 @@
-GoldScout-export 9^8ipy3cypdzr0^5
+GoldScout-export 9^8ipy3cypdzr0^6
 250873^17^0^1^1^2521^0.4508^0.2299^17^Juvenile Vuldren^1368:1:1,1372:1:1,1377:1:1,2652:1:1,2654:1:1,2672:8:8,4865:8:8,7073:7:7,7074:4:4^
 250926^1^0^4^4^2521^0.4216^0.2692^1^Scrawny Ursera^7074:1:1^
+251143^9^0^2^3^2521^0.4587^0.2002^9^Roiling Winds^1369:1:1,1372:1:1,1377:1:1,251930:2:2,251931:7:7^
+251160^2^0^2^3^2521^0.4632^0.1958^2^Al'Aketh Convert^2589:1:1,3363:1:1,4540:1:1^
 251169^8^0^1^1^2521^0.4637^0.2710^8^Pesky Cirrusfly^1376:1:1,251927:4:4,251928:4:4^
 251661^3^0^5^6^2521^0.4069^0.4569^3^Galestrider^4757:1:1,5469:1:1,7096:1:1,7097:1:1^
 257532^9^0^5^6^2521^0.3916^0.4783^9^Windshaper Novice Seer^118:1:1,159:2:2,1372:1:1,1374:1:1,1376:1:1,2589:1:1,2651:1:1,4540:6:6,255663:1:1^
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^1368^Ragged Leather Gloves
+@i^1369^Ragged Leather Belt
 @i^1372^Ragged Cloak
 @i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
@@ -16,6 +19,7 @@ GoldScout-export 9^8ipy3cypdzr0^5
 @i^2652^Flimsy Chain Cloak
 @i^2654^Flimsy Chain Pants
 @i^2672^Stringy Wolf Meat
+@i^3363^Frayed Belt
 @i^4540^Tough Hunk of Bread
 @i^4757^Cracked Egg Shells
 @i^4865^Ruined Pelt
@@ -26,10 +30,13 @@ GoldScout-export 9^8ipy3cypdzr0^5
 @i^7097^Leg Meat
 @i^251927^Chipped Cirrusfly Stinger
 @i^251928^Torn Insect Wing
+@i^251930^Minor Essence of the Four Winds
+@i^251931^Depleted Windstone
 @i^255663^Windstone
 @q^118^1:0:0
 @q^159^1:0:0
 @q^1368^0:4:0
+@q^1369^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
 @q^1376^0:4:0
@@ -39,6 +46,7 @@ GoldScout-export 9^8ipy3cypdzr0^5
 @q^2652^0:4:0
 @q^2654^0:4:0
 @q^2672^1:7:1
+@q^3363^0:4:0
 @q^4540^1:0:0
 @q^4757^0:15:0
 @q^4865^0:15:0
@@ -49,14 +57,20 @@ GoldScout-export 9^8ipy3cypdzr0^5
 @q^7097^1:0:0
 @q^251927^0:15:0
 @q^251928^0:15:0
+@q^251930^0:15:0
+@q^251931^0:15:0
 @q^255663^1:0:0
 @m^2521^Zephras Isle
 @a^250873^88:8,89:9
 @a^250926^108:1
+@a^251143^69:6,88:1,89:2
+@a^251160^69:1,89:1
 @a^251169^109:8
 @a^251661^188:3
 @a^257532^187:7,188:2
 @t^250873^14:671
+@t^251143^8:975
+@t^251160^2:71
 @t^251169^7:309
 @t^251661^2:59
 @t^257532^9:300

@@ -1,4 +1,4 @@
-GoldScout-export 9^sg5iau2fw4cw^16
+GoldScout-export 9^sg5iau2fw4cw^17
 3245^14^0^16^17^1413^0.5939^0.3593^14^Ornery Plainstrider^818:1:1,4775:5:5,4776:3:3,5114:5:5,5115:1:1,5469:3:3,14119:1:1,14367:1:1,17056:6:6^
 3256^18^0^16^18^1413^0.5475^0.4464^18^Sunscale Scytheclaw^818:1:1,3180:4:4,5055:5:5,5124:4:4,5165:14:14,5635:1:1,211853:1:1^
 3272^1^0^13^13^1413^0.4908^0.3956^1^Kolkar Wrangler^^
@@ -72,6 +72,7 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @i^4537^Tel'Abim Banana
 @i^4555^Thick Scaly Tail
 @i^4580^Sabertooth Fang
+@i^4603^Raw Spotted Yellowtail
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
@@ -94,6 +95,8 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @i^6289^Raw Longjaw Mud Snapper
 @i^6291^Raw Brilliant Smallfish
 @i^6308^Raw Bristle Whisker Catfish
+@i^6359^Firefin Snapper
+@i^6362^Raw Rockscale Cod
 @i^6443^Deviate Hide
 @i^6444^Forked Tongue
 @i^6445^Brittle Molting
@@ -105,6 +108,7 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @i^6545^Soldier's Armor of the Whale
 @i^6645^Bloated Mud Snapper
 @i^6826^Brilliant Scale
+@i^7973^Big-mouth Clam
 @i^8085^Light Plate Pants
 @i^8755^Light Plate Helmet
 @i^8766^Morning Glory Dew
@@ -124,9 +128,12 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @i^12207^Giant Egg
 @i^12662^Demonic Rune
 @i^12694^Plans: Thorium Helm
+@i^13422^Stonescale Eel
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
 @i^13491^Recipe: Elixir of the Mongoose
+@i^13754^Raw Glossy Mightfish
+@i^13755^Raw Winter Squid
 @i^13757^Lightning Eel
 @i^13758^Raw Redgill
 @i^13759^Raw Nightfin Snapper
@@ -200,6 +207,7 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @q^4537^1:0:0
 @q^4555^0:15:0
 @q^4580^0:15:0
+@q^4603^1:7:1
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
@@ -222,6 +230,8 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @q^6289^1:7:1
 @q^6291^1:7:1
 @q^6308^1:7:1
+@q^6359^1:7:1
+@q^6362^1:7:1
 @q^6443^1:12:0
 @q^6444^0:15:0
 @q^6445^0:15:0
@@ -233,6 +243,7 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @q^6545^2:4:0
 @q^6645^2:15:0
 @q^6826^0:15:0
+@q^7973^1:7:0
 @q^8085^0:4:0
 @q^8755^0:4:0
 @q^8766^1:0:0
@@ -252,9 +263,12 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @q^12207^1:7:1
 @q^12662^2:7:1
 @q^12694^2:9:0
+@q^13422^1:7:1
 @q^13443^1:0:0
 @q^13446^1:0:0
 @q^13491^2:9:0
+@q^13754^1:7:1
+@q^13755^1:0:1
 @q^13757^1:7:1
 @q^13758^1:7:1
 @q^13759^1:7:1
@@ -297,6 +311,7 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @q^285330^3:4:0
 @m^1413^The Barrens
 @m^1414^Kalimdor
+@m^1446^Tanaris
 @m^1447^Azshara
 @m^1452^Winterspring
 @m^1454^Orgrimmar
@@ -1621,6 +1636,7 @@ GoldScout-export 9^sg5iau2fw4cw^16
 @t^7455^7:582
 @t^237614^1:39
 @t^249493^2:478
+@f^1446^0^35^300^4603:14:14,6359:2:2,6362:6:6,7973:3:3,13422:1:1,13754:2:2,13755:7:7^93:35
 @f^1454^0^18^300^6289:10:10,6291:2:2,6308:5:5,6645:1:1^134:18
 @f^2482^0^10^300^13757:1:1,13758:1:1,13759:1:1,13760:1:1,13889:6:6^135:10
 @l^0^enUS
