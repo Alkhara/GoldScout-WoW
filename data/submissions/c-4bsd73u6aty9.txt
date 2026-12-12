@@ -1,4 +1,4 @@
-GoldScout-export 9^4bsd73u6aty9^65
+GoldScout-export 9^4bsd73u6aty9^66
 3^5^0^24^25^1431^0.2397^0.3911^5^Flesh Eater^887:1:1,1129:2:2,2592:1:1,4306:1:1^
 46^6^0^9^10^1429^0.7968^0.6134^6^Murloc Forager^779:2:2^
 48^8^0^21^22^1431^0.7861^0.7156^8^Skeletal Warrior^929:2:2,2378:4:4,2592:1:2,3193:1:1,4306:1:1,4568:1:1,251336:1:1^
@@ -245,8 +245,8 @@ GoldScout-export 9^4bsd73u6aty9^65
 2336^8^0^16^17^1439^0.5639^0.2700^8^Dark Strand Fanatic^1179:1:1,2592:3:5,5348:4:4^
 2338^4^0^16^17^1439^0.3913^0.8735^4^Twilight Disciple^2592:2:4,279279:1:1^
 2339^16^0^17^18^1439^0.3895^0.8697^16^Twilight Thug^1179:1:1,1793:1:1,2287:1:1,2589:2:4,2592:5:6,14025:1:1,15310:1:1^
-2376^1^0^30^31^1424^0.4622^0.6314^1^Torn Fin Oracle^5524:1:1^
-2377^2^0^31^32^1424^0.4460^0.6539^2^Torn Fin Tidehunter^5524:1:1,17057:1:1^
+2376^13^0^30^31^1424^0.4208^0.6837^13^Torn Fin Oracle^929:1:1,1760:1:1,2877:1:1,3716:3:3,5524:6:6,17057:4:4,17058:2:2,262888:1:1^
+2377^19^0^31^32^1424^0.4244^0.6806^19^Torn Fin Tidehunter^1711:1:1,3716:2:2,5524:7:7,5785:2:2,6308:1:1,17057:9:9,17058:2:2^
 2462^27^0^25^25^1431^0.2435^0.3498^27^Flesh Eating Worm^^
 2529^2^0^0^0^0^0.0000^0.0000^0^^^
 2535^1^0^44^44^1434^0.3524^0.5127^1^Maury Club Foot Wilkins^3924:1:1,4016:1:1,4306:1:2^
@@ -1169,6 +1169,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @i^1705^Lesser Moonstone
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
+@i^1711^Scroll of Stamina II
 @i^1712^Scroll of Spirit II
 @i^1732^Worn Mail Bracers
 @i^1734^Worn Mail Gloves
@@ -1177,6 +1178,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @i^1751^Linked Chain Pants
 @i^1756^Reinforced Chain Bracers
 @i^1759^Reinforced Chain Pants
+@i^1760^Reinforced Chain Shoulderpads
 @i^1766^Canvas Cloak
 @i^1769^Canvas Shoulderpads
 @i^1778^Brocade Vest
@@ -1272,6 +1274,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @i^2799^Gorilla Fang
 @i^2819^Cross Dagger of the Elder
 @i^2836^Coarse Stone
+@i^2877^Combatant Claymore
 @i^2881^Plans: Runed Copper Breastplate
 @i^2886^Crag Boar Rib
 @i^2898^Mountaineer Chestpiece
@@ -1338,6 +1341,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
 @i^3685^Raptor Egg
+@i^3716^Murloc Head
 @i^3740^Decapitating Sword of Shadow Protection
 @i^3770^Mutton Chop
 @i^3771^Wild Hog Shank
@@ -1543,6 +1547,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @i^5758^Mithril Lockbox
 @i^5759^Thorium Lockbox
 @i^5784^Slimy Murloc Scale
+@i^5785^Thick Murloc Scale
 @i^5808^Pridewing Venom Sac
 @i^5829^Razor-sharp Beak
 @i^6065^Khadgar's Essays on Dimensional Convergence
@@ -2311,6 +2316,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @q^1705^2:7:1
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^1711^1:0:0
 @q^1712^1:0:0
 @q^1732^0:4:0
 @q^1734^0:4:0
@@ -2319,6 +2325,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @q^1751^0:4:0
 @q^1756^0:4:0
 @q^1759^0:4:0
+@q^1760^0:4:0
 @q^1766^0:4:0
 @q^1769^0:4:0
 @q^1778^0:4:0
@@ -2414,6 +2421,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @q^2799^1:12:0
 @q^2819^2:2:0
 @q^2836^1:7:1
+@q^2877^3:2:0
 @q^2881^2:9:0
 @q^2886^1:7:1
 @q^2898^1:4:0
@@ -2480,6 +2488,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @q^3674^0:15:0
 @q^3676^0:15:0
 @q^3685^1:7:1
+@q^3716^1:12:0
 @q^3740^2:2:0
 @q^3770^1:0:0
 @q^3771^1:0:0
@@ -2685,6 +2694,7 @@ GoldScout-export 9^4bsd73u6aty9^65
 @q^5758^2:15:0
 @q^5759^2:15:0
 @q^5784^1:7:1
+@q^5785^1:7:1
 @q^5808^1:12:0
 @q^5829^0:15:0
 @q^6065^1:12:0
@@ -4784,8 +4794,8 @@ GoldScout-export 9^4bsd73u6aty9^65
 @a^2336^111:8
 @a^2338^347:4
 @a^2339^347:16
-@a^2376^249:1
-@a^2377^249:1,268:1
+@a^2376^249:2,267:1,268:7,287:2,288:1
+@a^2377^249:2,267:1,268:12,287:2,288:2
 @a^2462^124:6,125:8,144:11,145:2
 @a^2535^207:1
 @a^2536^207:1
@@ -5353,8 +5363,8 @@ GoldScout-export 9^4bsd73u6aty9^65
 @t^2324^5:112
 @t^2338^4:229
 @t^2339^16:751
-@t^2376^1:16
-@t^2377^1:37
+@t^2376^10:239
+@t^2377^15:1331
 @t^2462^26:485
 @t^3560^1:16
 @t^3664^1:23
