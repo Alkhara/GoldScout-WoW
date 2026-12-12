@@ -1,4 +1,4 @@
-GoldScout-export 9^ckpzg703bikz^49
+GoldScout-export 9^ckpzg703bikz^50
 92^1^0^39^40^1418^0.3595^0.7635^1^Rock Elemental^4553:1:1,4784:1:1^
 587^2^0^34^34^1434^0.3063^0.1865^2^Bloodscalp Warrior^2592:1:3,4306:1:1^
 588^1^0^35^35^1434^0.2639^0.1335^1^Bloodscalp Scout^4306:1:1^
@@ -263,7 +263,7 @@ GoldScout-export 9^ckpzg703bikz^49
 6553^1^0^51^51^1449^0.4991^0.8117^1^Gorishi Reaver^6300:1:1^
 6556^1^0^48^49^1449^0.6850^0.3637^1^Muculent Ooze^^
 6557^6^0^50^52^1449^0.5612^0.5777^6^Primal Ooze^3676:1:1^
-6559^1^0^54^54^1449^0.3117^0.4827^1^Glutinous Ooze^^
+6559^1^0^53^54^1449^0.3117^0.4827^1^Glutinous Ooze^^
 7047^8^0^51^52^1428^0.8700^0.3063^8^Black Broodling^4460:1:1^
 7092^3^0^51^52^1448^0.4080^0.5402^3^Tainted Ooze^3671:1:1,20763:1:1,20768:1:1^
 7100^14^0^52^53^1448^0.5762^0.1985^14^Warpwood Moss Flayer^8752:1:1,10286:1:1,11503:10:10,12803:1:1,14844:1:1^
@@ -376,6 +376,9 @@ GoldScout-export 9^ckpzg703bikz^49
 11075^1^0^53^53^1422^0.3690^0.5756^1^Cauldron Lord Bilemaw^13194:1:1^
 11076^1^0^56^56^1422^0.5262^0.6597^1^Cauldron Lord Razarch^12841:1:1,13197:1:1^
 11077^1^0^55^55^1422^0.4605^0.5242^1^Cauldron Lord Malvinious^13195:1:1^
+11737^21^0^57^58^1451^0.2972^0.8096^21^Stonelash Flayer^12037:8:8,19441:1:1,19933:8:8,19934:7:7,22381:8:8^
+11739^20^0^57^58^1451^0.2915^0.8099^20^Rock Stalker^1074:4:4,4337:1:1,4585:8:8,10285:3:3,12205:7:7,14227:5:9,19441:1:1,22381:7:7^
+11747^1^0^58^58^1451^0.2570^0.7991^1^Desert Rager^4784:1:1,7912:1:1,8150:1:1^
 12046^1^0^49^49^1446^0.4145^0.5779^1^Gor'marok the Ravager^^
 12922^14^0^0^0^1447^0.5659^0.2635^10^Imp Minion^^
 14490^1^0^44^44^1434^0.2696^0.7609^1^Rippa^4860:1:1,9907:1:1^
@@ -1002,6 +1005,7 @@ GoldScout-export 9^ckpzg703bikz^49
 @i^13893^Large Raw Mightfish
 @i^13902^18 Pound Salmon
 @i^14047^Runecloth
+@i^14227^Ironweb Spider Silk
 @i^14256^Felcloth
 @i^14323^Resplendent Gauntlets of Frozen Wrath
 @i^14451^Highborne Gloves
@@ -1038,6 +1042,7 @@ GoldScout-export 9^ckpzg703bikz^49
 @i^18958^Water Elemental Core
 @i^18961^Zukk'ash Carapace
 @i^18962^Stinglasher's Glands
+@i^19441^Huge Venom Sac
 @i^19933^Glowing Scorpid Blood
 @i^19934^Large Scorpid Claw
 @i^20015^Elder Raptor Feathers
@@ -1053,6 +1058,7 @@ GoldScout-export 9^ckpzg703bikz^49
 @i^21153^Raw Greater Sagefish
 @i^21228^Mithril Bound Trunk
 @i^21377^Deadwood Headdress Feather
+@i^22381^Silithus Venom Sample
 @i^213127^Partial Mystical Notes
 @i^213526^Hybrid Haunch
 @i^213543^Scroll: UPDOG
@@ -1634,6 +1640,7 @@ GoldScout-export 9^ckpzg703bikz^49
 @q^13893^1:0:1
 @q^13902^1:15:0
 @q^14047^1:7:1
+@q^14227^1:7:1
 @q^14256^1:7:1
 @q^14323^2:4:0
 @q^14451^2:4:0
@@ -1670,6 +1677,7 @@ GoldScout-export 9^ckpzg703bikz^49
 @q^18958^1:12:0
 @q^18961^1:12:0
 @q^18962^1:12:0
+@q^19441^1:7:1
 @q^19933^1:15:0
 @q^19934^0:15:0
 @q^20015^0:15:0
@@ -1685,6 +1693,7 @@ GoldScout-export 9^ckpzg703bikz^49
 @q^21153^1:7:1
 @q^21228^1:15:0
 @q^21377^1:12:0
+@q^22381^1:12:0
 @q^213127^1:15:0
 @q^213526^1:12:0
 @q^213543^1:0:0
@@ -1838,6 +1847,7 @@ GoldScout-export 9^ckpzg703bikz^49
 @m^1447^Azshara
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
+@m^1451^Silithus
 @m^1452^Winterspring
 @m^2482^Mount Hyjal
 @m^2548^Riverglades
@@ -3759,6 +3769,9 @@ GoldScout-export 9^ckpzg703bikz^49
 @a^11075^227:1
 @a^11076^270:1
 @a^11077^209:1
+@a^11737^288:1,304:1,305:3,306:1,308:3,324:4,325:3,326:1,327:1,344:3
+@a^11739^288:1,304:1,305:2,306:2,324:2,325:6,326:2,327:1,344:2,346:1
+@a^11747^305:1
 @a^12046^228:1
 @a^12922^53:1,72:2,73:4,93:1,243:1,244:1
 @a^14490^305:1
@@ -4067,6 +4080,9 @@ GoldScout-export 9^ckpzg703bikz^49
 @t^10925^11:254
 @t^10979^1:20
 @t^11077^1:2
+@t^11737^20:931
+@t^11739^20:1180
+@t^11747^1:32
 @t^12922^10:714
 @t^14661^1:22
 @t^236028^6:868
