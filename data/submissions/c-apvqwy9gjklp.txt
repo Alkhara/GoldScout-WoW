@@ -1,4 +1,4 @@
-GoldScout-export 7^apvqwy9gjklp^53
+GoldScout-export 7^apvqwy9gjklp^54
 6^10^0^1^2^1429^0.4938^0.3582^10^Vermine kobold^755:4:4,1364:1:1,1368:1:1,2210:1:1,2589:2:2,3363:1:1,4536:1:1,247839:6:6^
 38^17^0^3^4^1429^0.5364^0.4975^17^Nervi défias^159:1:1,752:12:12,1369:1:1,1374:1:1,1376:1:1,2057:1:1,2070:2:2,2211:1:1,2589:6:6^
 40^85^0^6^7^1429^0.4611^0.7216^85^Mineur kobold^766:1:1,772:3:3,773:5:5,774:2:2,1389:7:7,1411:1:1,1414:1:1,1415:1:1,1418:1:1,1422:1:1,1427:2:2,1429:2:2,1431:2:2,2589:26:35,2643:2:2,2770:1:2,2835:2:4,3013:1:1,3370:1:1,4536:11:11,211785:1:1,248001:1:1^
@@ -123,6 +123,9 @@ GoldScout-export 7^apvqwy9gjklp^53
 2406^1^0^32^33^1416^0.2965^0.7349^1^Lion des montagnes^3731:1:1^
 2555^1^0^34^34^1417^0.7293^0.6452^1^Sorcier-docteur Fânécorce^4338:1:1^
 2556^2^0^34^35^1417^0.7208^0.6358^2^Chasseur de têtes Witherbark^216483:1:1^
+2572^21^0^35^36^1417^0.7895^0.3848^21^Kobold Sèche-moustache^1708:1:1,4038:1:1,4306:6:7,4435:6:6^
+2573^8^0^37^38^1417^0.8458^0.3195^8^Géomètre Sèche-moustache^4306:1:3,4435:3:3^
+2574^17^0^36^37^1417^0.8419^0.3281^17^Terrassier Sèche-moustache^3797:1:1,4306:4:9,4338:1:1,4435:3:3,4539:4:4,7446:1:1^
 2619^1^0^34^34^1417^0.5938^0.5568^1^Grunt de Trépas-d'Orgrim^^
 2635^1^0^38^38^1434^0.2594^0.1935^1^Ancien crocilisque marin^770:1:1,3667:1:1^
 2654^1^0^46^46^1425^0.3641^0.7363^1^Imploratrice Fânécorce^4306:1:1^
@@ -514,6 +517,7 @@ GoldScout-export 7^apvqwy9gjklp^53
 @i^3967^Protège-épaules en cuir épais
 @i^4006^Protège-épaules en anneaux doubliers
 @i^4025^Arc long équilibré
+@i^4038^Robe nocturne
 @i^4044^Pantalon de l'aurore
 @i^4083^Gantelets forgenoire
 @i^4093^Grande queue de basilic
@@ -531,11 +535,13 @@ GoldScout-export 7^apvqwy9gjklp^53
 @i^4417^Schéma : Grande charge d'hydroglycérine
 @i^4421^Parchemin de Protection III
 @i^4428^Palpe d'araignée
+@i^4435^Poussières de Myzrael
 @i^4459^Fragile os de dragon
 @i^4460^Palmure d'aile arrachée
 @i^4461^Peau de raptor
 @i^4480^Charme de tonnerre
 @i^4536^Pomme rouge brillante
+@i^4539^Pomme dorette
 @i^4540^Morceau de pain rassis
 @i^4544^Pain épicé de Mulgore
 @i^4552^Fragment de pierre lisse
@@ -617,6 +623,7 @@ GoldScout-export 7^apvqwy9gjklp^53
 @i^7407^Armure d'infiltrateur de protection contre le feu
 @i^7408^Epaulières d'infiltrateur de chevalerie
 @i^7431^Pantalon du crépuscule de sorcellerie
+@i^7446^Cape de sentinelle de courroux glacial
 @i^7479^Casque de forestier de l'aigle
 @i^7493^Brassards de capitaine d'endurance
 @i^7666^Collier brisé
@@ -963,6 +970,7 @@ GoldScout-export 7^apvqwy9gjklp^53
 @q^3967^0:4:0
 @q^4006^0:4:0
 @q^4025^0:2:0
+@q^4038^2:4:0
 @q^4044^2:4:0
 @q^4083^2:4:0
 @q^4093^0:15:0
@@ -980,11 +988,13 @@ GoldScout-export 7^apvqwy9gjklp^53
 @q^4417^2:9:0
 @q^4421^1:0:0
 @q^4428^0:15:0
+@q^4435^1:12:0
 @q^4459^0:15:0
 @q^4460^0:15:0
 @q^4461^1:7:1
 @q^4480^1:0:0
 @q^4536^1:0:0
+@q^4539^1:0:0
 @q^4540^1:0:0
 @q^4544^1:0:0
 @q^4552^0:15:0
@@ -1066,6 +1076,7 @@ GoldScout-export 7^apvqwy9gjklp^53
 @q^7407^2:4:0
 @q^7408^2:4:0
 @q^7431^2:4:0
+@q^7446^2:4:0
 @q^7479^2:4:0
 @q^7493^2:4:0
 @q^7666^2:12:0
@@ -3444,6 +3455,9 @@ GoldScout-export 7^apvqwy9gjklp^53
 @a^2406^285:1
 @a^2555^254:1
 @a^2556^254:2
+@a^2572^135:4,155:7,156:4,175:6
+@a^2573^116:1,136:4,137:2,156:1
+@a^2574^116:1,136:7,137:4,156:5
 @a^2619^231:1
 @a^2635^65:1
 @a^2654^287:1
@@ -3726,6 +3740,9 @@ GoldScout-export 7^apvqwy9gjklp^53
 @t^2406^1:7
 @t^2555^1:49
 @t^2556^2:175
+@t^2572^20:904
+@t^2573^8:380
+@t^2574^17:872
 @t^2619^1:89
 @t^2635^1:52
 @t^2686^2:115

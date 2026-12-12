@@ -1,4 +1,4 @@
-GoldScout-export 9^8vbmxm1f0ynm^58
+GoldScout-export 9^8vbmxm1f0ynm^59
 1520^2^0^6^7^1420^0.4915^0.4016^2^Rattlecage Soldier^159:1:1,2212:1:1,2589:1:2^
 1522^4^0^7^8^1420^0.4723^0.3531^4^Darkeye Bonecaster^1181:1:1,1422:1:1,1429:1:1,2589:2:3,2839:1:1,3163:1:1^
 1523^3^0^8^9^1420^0.4766^0.3485^3^Cracked Skull Soldier^2589:2:3,3162:1:1^
@@ -33,10 +33,11 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 1867^3^0^13^14^1421^0.4996^0.6066^3^Dalaran Apprentice^^
 1935^1^0^5^6^1420^0.3778^0.5104^1^Tirisfal Farmhand^2589:1:1^
 1971^1^0^13^13^1421^0.5157^0.1398^1^Ivar the Foul^2589:1:2,3621:1:1^
+3242^5^0^13^14^1413^0.5357^0.3583^5^Zhevra Runner^818:1:1,5086:3:3,5118:2:2,5119:1:1,15491:1:1^
 3244^8^0^11^12^1413^0.5296^0.2669^8^Greater Plainstrider^4776:1:1,5087:5:5,5114:1:1,5469:5:5,15944:1:1,17056:3:3^
 3245^1^0^16^17^1413^0.5987^0.3169^1^Ornery Plainstrider^4775:1:1,5114:1:1^
 3254^1^0^11^12^1413^0.5295^0.2702^1^Sunscale Lashtail^5062:1:1^
-3255^1^0^13^13^1413^0.5881^0.3306^1^Sunscale Screecher^5062:1:1,5165:1:1^
+3255^3^0^13^15^1413^0.5558^0.3423^3^Sunscale Screecher^5062:3:3,5165:2:2^
 3256^2^0^17^18^1413^0.5984^0.3131^2^Sunscale Scytheclaw^5062:2:2,5165:1:1^
 3381^1^0^12^13^1413^0.6395^0.4919^1^Southsea Brigand^2589:1:1^
 3382^2^0^13^14^1413^0.6381^0.4513^2^Southsea Cannoneer^^
@@ -270,6 +271,7 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^779^Shiny Seashell
+@i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^1074^Hard Spider Leg Tip
 @i^1179^Ice Cold Milk
@@ -378,9 +380,11 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 @i^4776^Ruffled Feather
 @i^5062^Raptor Head
 @i^5084^Baron Longshore's Head
+@i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
 @i^5114^Severed Talon
 @i^5117^Vibrant Plume
+@i^5118^Large Flat Tooth
 @i^5119^Fine Loose Hair
 @i^5120^Long Tail Hair
 @i^5165^Sunscale Feather
@@ -581,6 +585,7 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 @i^15276^Magus Long Staff of the Beast
 @i^15288^Blasthorn Bow of the Boar
 @i^15439^Supreme Crown of Power
+@i^15491^Bloodspattered Gloves of Defense
 @i^15667^Impenetrable Wall of the Prophet
 @i^15686^Triumphant Shoulder Pads of the Boar
 @i^15938^Mystical Orb of Spirit
@@ -719,6 +724,7 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 @q^118^1:0:0
 @q^159^1:0:0
 @q^779^0:15:0
+@q^818^2:7:1
 @q^858^1:0:0
 @q^1074^0:15:0
 @q^1179^1:0:0
@@ -827,9 +833,11 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 @q^4776^0:15:0
 @q^5062^1:12:0
 @q^5084^1:12:0
+@q^5086^1:12:0
 @q^5087^1:12:0
 @q^5114^0:15:0
 @q^5117^1:12:0
+@q^5118^0:15:0
 @q^5119^0:15:0
 @q^5120^0:15:0
 @q^5165^1:12:0
@@ -1030,6 +1038,7 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 @q^15276^2:2:0
 @q^15288^2:2:0
 @q^15439^2:4:0
+@q^15491^2:4:0
 @q^15667^2:4:0
 @q^15686^2:4:0
 @q^15938^2:4:0
@@ -2182,10 +2191,11 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 @a^1867^249:2,250:1
 @a^1935^207:1
 @a^1971^50:1
+@a^3242^130:1,150:3,151:1
 @a^3244^110:7,130:1
 @a^3245^131:1
 @a^3254^110:1
-@a^3255^131:1
+@a^3255^130:1,131:1,150:1
 @a^3256^131:2
 @a^3381^192:1
 @a^3382^172:1,192:1
@@ -2285,10 +2295,11 @@ GoldScout-export 9^8vbmxm1f0ynm^58
 @t^1867^3:223
 @t^1935^1:38
 @t^1971^1:14
+@t^3242^5:228
 @t^3244^7:222
 @t^3245^1:8
 @t^3254^1:2
-@t^3255^1:289
+@t^3255^2:327
 @t^3256^2:16
 @t^3381^1:17
 @t^3382^2:245
