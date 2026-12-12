@@ -1,5 +1,6 @@
-GoldScout-export 9^q93e7gpsc6qj^2
-6560^3^0^60^60^1449^0.6777^0.5039^3^Stone Guardian^4554:1:1,7912:1:2,12809:1:1^
+GoldScout-export 9^q93e7gpsc6qj^3
+6498^1^0^54^54^1449^0.3685^0.3213^1^Devilsaur^20015:1:1^
+6560^24^0^60^61^1449^0.6328^0.4949^24^Stone Guardian^4552:11:11,4554:6:6,7076:1:1,7912:7:11,8150:4:4,11018:2:2,12809:15:15,13818:1:1,13821:1:1,14329:1:1^
 8891^1^0^0^0^0^0.0000^0.0000^0^^4003:1:1^
 8892^1^0^0^0^0^0.0000^0.0000^0^^8950:1:1,18945:1:3^
 8898^2^0^0^0^0^0.0000^0.0000^0^^3992:1:1,11754:1:1^
@@ -68,12 +69,14 @@ GoldScout-export 9^q93e7gpsc6qj^2
 @i^3992^Laminated Scale Belt
 @i^4003^Overlinked Chain Cloak
 @i^4337^Thick Spider's Silk
+@i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
 @i^5758^Mithril Lockbox
 @i^7068^Elemental Fire
+@i^7076^Essence of Earth
 @i^7078^Essence of Fire
 @i^7912^Solid Stone
 @i^8146^Wicked Claw
@@ -87,6 +90,7 @@ GoldScout-export 9^q93e7gpsc6qj^2
 @i^10175^Mystical Headwrap of the Sorcerer
 @i^10285^Shadow Silk
 @i^10381^Commander's Girdle of the Beast
+@i^11018^Un'Goro Soil
 @i^11078^Relic Coffer Key
 @i^11754^Black Diamond
 @i^11787^Shalehusk Boots
@@ -112,8 +116,11 @@ GoldScout-export 9^q93e7gpsc6qj^2
 @i^13173^Flightblade Throwing Axe
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
+@i^13818^Jagged Axe
+@i^13821^Bulky Maul
 @i^14047^Runecloth
 @i^14227^Ironweb Spider Silk
+@i^14329^Eternal Boots of Arcane Wrath
 @i^15237^Corpse Harvester of the Beast
 @i^15276^Magus Long Staff of the Beast
 @i^16051^Schematic: Thorium Shells
@@ -122,6 +129,7 @@ GoldScout-export 9^q93e7gpsc6qj^2
 @i^16713^Shadowcraft Belt
 @i^18945^Dark Iron Residue
 @i^19934^Large Scorpid Claw
+@i^20015^Elder Raptor Feathers
 @i^22212^Golem Fitted Pauldrons
 @i^22232^Marksman's Girdle
 @i^252919^Pattern: Skycaller's Mail Gauntlets
@@ -135,12 +143,14 @@ GoldScout-export 9^q93e7gpsc6qj^2
 @q^3992^0:4:0
 @q^4003^0:4:0
 @q^4337^1:7:1
+@q^4552^0:15:0
 @q^4554^0:15:0
 @q^4583^0:15:0
 @q^4584^0:15:0
 @q^4585^0:15:0
 @q^5758^2:15:0
 @q^7068^1:7:1
+@q^7076^2:7:1
 @q^7078^2:7:1
 @q^7912^1:7:1
 @q^8146^1:7:1
@@ -154,6 +164,7 @@ GoldScout-export 9^q93e7gpsc6qj^2
 @q^10175^2:4:0
 @q^10285^1:7:1
 @q^10381^2:4:0
+@q^11018^1:12:0
 @q^11078^1:13:0
 @q^11754^2:12:1
 @q^11787^3:4:0
@@ -179,8 +190,11 @@ GoldScout-export 9^q93e7gpsc6qj^2
 @q^13173^3:2:0
 @q^13444^1:0:0
 @q^13446^1:0:0
+@q^13818^0:2:0
+@q^13821^0:2:0
 @q^14047^1:7:1
 @q^14227^1:7:1
+@q^14329^2:4:0
 @q^15237^2:2:0
 @q^15276^2:2:0
 @q^16051^2:9:0
@@ -189,11 +203,15 @@ GoldScout-export 9^q93e7gpsc6qj^2
 @q^16713^3:4:0
 @q^18945^1:12:0
 @q^19934^0:15:0
+@q^20015^0:15:0
 @q^22212^3:4:0
 @q^22232^3:4:0
 @q^252919^3:9:0
 @q^262890^3:0:0
 @q^274964^1:15:0
 @m^1449^Un'Goro Crater
-@a^6560^150:1,215:1,254:1
+@a^6498^127:1
+@a^6560^86:1,108:2,128:1,148:1,150:2,151:1,154:1,169:1,174:1,175:1,195:1,215:2,254:2,274:6,313:1
+@t^6498^1:147
+@t^6560^19:3040
 @l^0^enUS
