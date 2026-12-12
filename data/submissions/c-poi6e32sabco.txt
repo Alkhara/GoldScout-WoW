@@ -1,4 +1,4 @@
-GoldScout-export 9^poi6e32sabco^22
+GoldScout-export 9^poi6e32sabco^23
 92^3^0^39^40^1418^0.3887^0.7788^3^Felselementar^4553:1:1,4627:3:3,4784:2:2,7067:1:1,7912:1:2^
 597^2^0^36^37^1434^0.2337^0.0931^2^Berserker der Bloodscalp^3771:1:1,4306:1:3^
 660^8^0^37^37^1434^0.2338^0.0892^8^Hexendoktor der Bloodscalp^1708:1:1,2728:1:1,4306:3:8,4338:1:1,9294:1:1^
@@ -131,11 +131,12 @@ GoldScout-export 9^poi6e32sabco^22
 5308^1^0^44^44^1444^0.4611^0.4671^1^Wilder Talkreischer^6826:1:1^
 5419^26^0^42^43^1446^0.4575^0.3385^26^Glashautbasilisk^4093:6:6,8146:1:1,9437:26:26,11386:8:8^
 5420^1^0^46^46^1446^0.3973^0.3957^1^Glashautstarrer^4093:1:1,9437:1:1,11387:1:1^
-5422^1^0^40^40^1446^0.5068^0.3225^1^Skorpidjäger^9442:1:1,19937:1:1^
+5422^1^0^40^41^1446^0.5068^0.3225^1^Skorpidjäger^9442:1:1,19937:1:1^
 5423^17^0^43^44^1446^0.4627^0.3520^17^Skorpidschwanzpeitscher^7909:1:1,9442:17:17,12037:8:8,19935:5:5,19936:3:3,19937:3:3^
 5424^1^0^47^47^1446^0.3990^0.3751^1^Skorpiddünenpirscher^9442:1:1^
-5425^19^0^41^42^1446^0.4994^0.3376^19^Verhungernde Eiterpfote^4583:2:2,4584:2:2,8146:1:1,9439:16:16,12037:3:3,12203:6:6,12208:2:2^
+5425^22^0^41^42^1446^0.4990^0.3331^22^Verhungernde Eiterpfote^4583:2:2,4584:3:3,8146:1:1,9439:16:16,12037:5:5,12203:9:9,12208:2:2^
 5426^16^0^44^45^1446^0.4832^0.4248^16^Eiterpfotenhyäne^4583:5:5,4584:2:2,9439:15:15,12037:5:5,12203:7:7,12208:5:5^
+5428^1^0^43^43^1446^0.4984^0.3097^1^Roc^1464:1:1,11418:1:1^
 5459^1^0^47^47^1446^0.3902^0.2964^1^Tunnelgräber der Centipaar^6302:1:1^
 5477^1^0^39^39^1435^0.4339^0.3331^1^Noboru der Knüppler^6196:1:1^
 5615^13^0^43^44^1446^0.6081^0.3799^13^Schurkin der Wüstenläufer^3927:2:2,4338:4:7,4421:1:1,8483:5:5^
@@ -254,6 +255,7 @@ GoldScout-export 9^poi6e32sabco^22
 @i^3796^Geflochtene Handschuhe
 @i^3798^Geflochtene Schulterpolster
 @i^3805^Gehärtete Lederhose
+@i^3827^Manatrank
 @i^3838^Schattentatzenklaue
 @i^3839^Makelloser Tigerinnen-Fangzahn
 @i^3862^Sehne eines alten Gorillas
@@ -348,6 +350,7 @@ GoldScout-export 9^poi6e32sabco^22
 @i^6196^Noborus Knüppel
 @i^6300^Hüllenfragment
 @i^6302^Zierlicher Insektenflügel
+@i^6308^Roher Stoppelfühlerwels
 @i^6359^Feuerflossenschnapper
 @i^6362^Roher Steinschuppenkabeljau
 @i^6402^Gepanzerte Gefechtsgamaschen
@@ -371,6 +374,7 @@ GoldScout-export 9^poi6e32sabco^22
 @i^8151^Fläschchen Mojo
 @i^8152^Fläschchen großes Mojo
 @i^8153^Wildranke
+@i^8365^Rohe Mithrilkopfforelle
 @i^8395^Muster: Feste Skorpidbrustplatte
 @i^8398^Muster: Feste Skorpidhandschuhe
 @i^8483^Wasserbeutel eines Wüstenläufers
@@ -513,6 +517,7 @@ GoldScout-export 9^poi6e32sabco^22
 @q^3796^0:4:0
 @q^3798^0:4:0
 @q^3805^0:4:0
+@q^3827^1:0:0
 @q^3838^1:12:0
 @q^3839^1:12:0
 @q^3862^1:12:0
@@ -607,6 +612,7 @@ GoldScout-export 9^poi6e32sabco^22
 @q^6196^0:2:0
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^6308^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
 @q^6402^2:4:0
@@ -630,6 +636,7 @@ GoldScout-export 9^poi6e32sabco^22
 @q^8151^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8365^1:7:1
 @q^8395^2:9:0
 @q^8398^2:9:0
 @q^8483^1:12:0
@@ -1511,8 +1518,9 @@ GoldScout-export 9^poi6e32sabco^22
 @a^5422^130:1
 @a^5423^128:4,129:4,148:2,149:3,150:3,169:1
 @a^5424^147:1
-@a^5425^109:1,110:2,129:3,130:4,131:1,149:8
+@a^5425^109:2,110:2,129:5,130:4,131:1,149:8
 @a^5426^128:1,149:1,169:11,189:3
+@a^5428^129:1
 @a^5459^107:1
 @a^5477^128:1
 @a^5615^151:8,152:3,153:2
@@ -1716,7 +1724,7 @@ GoldScout-export 9^poi6e32sabco^22
 @t^5422^1:46
 @t^5423^17:730
 @t^5424^1:38
-@t^5425^17:855
+@t^5425^20:959
 @t^5426^16:628
 @t^5477^1:61
 @t^5615^12:367
@@ -1779,6 +1787,6 @@ GoldScout-export 9^poi6e32sabco^22
 @t^263343^11:756
 @t^263348^11:693
 @t^270667^5:273
-@f^1434^0^17^193^4603:2:2,6359:10:10,6362:3:3,21150:2:2^64:9,85:8
+@f^1434^0^26^193^3827:1:1,4603:2:2,6308:2:2,6359:10:10,6362:3:3,8365:1:1,21150:2:2,21153:5:5^47:9,64:9,85:8
 @f^2548^0^6^197^21150:1:1,21153:5:5^154:6
 @l^0^deDE

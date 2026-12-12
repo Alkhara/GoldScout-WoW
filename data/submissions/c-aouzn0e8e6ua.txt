@@ -1,4 +1,4 @@
-GoldScout-export 9^aouzn0e8e6ua^156
+GoldScout-export 9^aouzn0e8e6ua^157
 95^4^0^11^12^1436^0.4490^0.2101^4^Defias Smuggler^414:1:1,2589:1:3,7108:1:1^
 114^2^0^14^15^1436^0.3892^0.5034^2^Harvest Watcher^3375:1:1,255007:2:2^
 126^15^0^12^13^1436^0.4489^0.0866^15^Murloc Coastrunner^730:7:7,1499:2:2,1510:1:1,1732:1:1,5523:2:2,6289:1:2,254548:7:7^
@@ -157,11 +157,14 @@ GoldScout-export 9^aouzn0e8e6ua^156
 2212^5^0^12^13^1439^0.4606^0.3744^5^Deth'ryll Satyr^858:1:1,1498:1:1,2589:2:3,3283:1:1,5338:1:1^
 2231^7^0^9^10^1439^0.3598^0.4822^7^Pygmy Tide Crawler^2674:2:2,2675:4:4,4874:1:1,5385:2:2,5523:3:3^
 2234^9^0^10^11^1439^0.3611^0.5426^9^Young Reef Crawler^818:2:2,2674:3:3,4874:2:2,5385:4:4,5523:1:1^
+2248^10^0^30^31^1424^0.4631^0.3307^10^Cave Yeti^3771:1:1,3817:1:1^
 2314^1^0^5^5^1420^0.5948^0.5178^1^Sahvan Bloodshadow^^
 2351^1^0^22^22^1424^0.6626^0.1923^1^Gray Bear^^
+2354^4^0^22^23^1424^0.4175^0.4183^4^Vicious Gray Bear^2940:1:1,3730:1:1,11406:1:1,11407:1:1^
 2374^3^0^28^29^1424^0.2788^0.7247^3^Torn Fin Muckdweller^5524:1:1^
 2375^2^0^29^30^1424^0.2754^0.7247^2^Torn Fin Coastrunner^1826:1:1,17057:1:1^
 2376^1^0^30^30^1424^0.3580^0.6897^1^Torn Fin Oracle^^
+2384^3^0^23^23^1424^0.3959^0.4457^3^Starving Mountain Lion^3731:2:2,5136:1:1,5635:2:2,6588:1:1^
 2529^6^0^0^0^0^0.0000^0.0000^0^^1774:1:1,211784:1:1^
 2545^1^0^39^39^1434^0.2739^0.6947^1^Pretty Boy Duncan^4027:1:1^
 2572^2^0^35^36^1417^0.8071^0.3877^2^Drywhisker Kobold^4306:1:2^
@@ -1430,6 +1433,7 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @i^3685^Raptor Egg
 @i^3712^Turtle Meat
 @i^3730^Big Bear Meat
+@i^3731^Lion Meat
 @i^3740^Decapitating Sword of the Whale
 @i^3748^Feline Mantle
 @i^3770^Mutton Chop
@@ -1442,6 +1446,7 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @i^3801^Hardened Leather Boots
 @i^3802^Hardened Leather Bracers
 @i^3806^Hardened Leather Shoulderpads
+@i^3817^Reinforced Buckler
 @i^3818^Fadeleaf
 @i^3820^Stranglekelp
 @i^3821^Goldthorn
@@ -1583,6 +1588,7 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5134^Small Furry Paw
+@i^5136^Torn Furry Ear
 @i^5165^Sunscale Feather
 @i^5166^Webwood Venom Sac
 @i^5168^Timberling Seed
@@ -1963,6 +1969,7 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @i^11404^Evil Bat Eye
 @i^11405^Giant Silver Vein
 @i^11406^Rotting Bear Carcass
+@i^11407^Torn Bear Pelt
 @i^11408^Bear Jaw
 @i^11409^Bear Flank
 @i^11410^Savage Bear Claw
@@ -3021,6 +3028,7 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @q^3685^1:7:1
 @q^3712^1:7:1
 @q^3730^1:7:1
+@q^3731^1:7:1
 @q^3740^2:2:0
 @q^3748^3:4:0
 @q^3770^1:0:0
@@ -3033,6 +3041,7 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @q^3801^0:4:0
 @q^3802^0:4:0
 @q^3806^0:4:0
+@q^3817^0:4:0
 @q^3818^1:7:1
 @q^3820^1:7:1
 @q^3821^1:7:1
@@ -3174,6 +3183,7 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5134^1:12:0
+@q^5136^0:15:0
 @q^5165^1:12:0
 @q^5166^1:12:0
 @q^5168^1:12:0
@@ -3554,6 +3564,7 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @q^11404^1:12:0
 @q^11405^1:0:0
 @q^11406^0:15:0
+@q^11407^1:12:0
 @q^11408^0:15:0
 @q^11409^0:15:0
 @q^11410^0:15:0
@@ -6629,11 +6640,14 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @a^2212^149:5
 @a^2231^187:7
 @a^2234^207:5,227:4
+@a^2248^129:9,149:1
 @a^2314^211:1
 @a^2351^73:1
+@a^2354^149:1,167:1,168:2
 @a^2374^285:3
 @a^2375^285:2
 @a^2376^267:1
+@a^2384^167:1,168:1,187:1
 @a^2545^265:1
 @a^2572^156:1,175:1
 @a^2573^116:1,117:1,136:1
@@ -7194,10 +7208,13 @@ GoldScout-export 9^aouzn0e8e6ua^156
 @t^2042^8:793
 @t^2132^1:816
 @t^2152^15:882
+@t^2248^10:354
 @t^2314^1:14
+@t^2354^3:160
 @t^2374^3:10
 @t^2375^1:34
 @t^2376^1:308
+@t^2384^3:90
 @t^2655^1:47
 @t^3256^27:723
 @t^3445^1:8
