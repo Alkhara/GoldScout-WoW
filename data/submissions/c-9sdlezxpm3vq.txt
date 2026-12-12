@@ -1,4 +1,4 @@
-GoldScout-export 9^9sdlezxpm3vq^11
+GoldScout-export 9^9sdlezxpm3vq^12
 1007^15^0^20^21^1437^0.6196^0.7016^15^Mosshide Gnoll^1205:1:1,1820:1:1,2589:1:3,2592:3:6,3378:1:1,4568:1:1,211855:1:1^
 1008^13^0^21^22^1437^0.6158^0.6597^13^Mosshide Mongrel^1774:1:1,2589:1:1,2592:3:4,3770:1:1^
 1009^1^0^22^23^1437^0.6238^0.6923^1^Mosshide Mistweaver^^
@@ -36,6 +36,8 @@ GoldScout-export 9^9sdlezxpm3vq^11
 1716^1^0^0^0^0^0.0000^0.0000^0^^2926:1:1,273824:1:1^
 1717^1^0^0^0^0^0.0000^0.0000^0^^3201:1:1,273809:1:1^
 1754^1^0^31^31^1453^0.7259^0.3536^1^Lord Gregor Lescovar^4306:1:2^
+1984^4^0^2^2^1438^0.6178^0.4303^4^Young Thistle Boar^2653:1:1,4865:2:2,7098:3:3^
+2031^7^0^1^1^1438^0.6142^0.4338^7^Young Nightsaber^1368:1:1,2211:1:1,2650:1:1,2656:1:1,4865:1:1,7073:2:2,7074:5:5^
 2089^6^0^25^26^1437^0.2445^0.3392^6^Giant Wetlands Crocolisk^770:2:2,3348:6:6,3667:3:3^
 2575^1^0^32^32^1417^0.4542^0.8791^1^Dark Iron Supplier^4306:1:1^
 2577^1^0^32^32^1417^0.4883^0.8777^1^Dark Iron Shadowcaster^^
@@ -68,6 +70,7 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @i^1206^Moss Agate
 @i^1210^Shadowgem
 @i^1288^Large Venom Sac
+@i^1368^Ragged Leather Gloves
 @i^1697^Keen Raptor Tooth
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
@@ -80,6 +83,7 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @i^1823^Bludgeoning Cudgel
 @i^1827^Meat Cleaver
 @i^1829^Short Cutlass
+@i^2211^Bent Large Shield
 @i^2220^Box Shield
 @i^2449^Earthroot
 @i^2453^Bruiseweed
@@ -87,6 +91,9 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @i^2592^Wool Cloth
 @i^2611^Crude Flint
 @i^2629^Intrepid Strongbox Key
+@i^2650^Flimsy Chain Boots
+@i^2653^Flimsy Chain Gloves
+@i^2656^Flimsy Chain Vest
 @i^2926^Head of Bazil Thredd
 @i^3039^Short Ash Bow
 @i^3055^Forest Leather Chestpiece
@@ -123,6 +130,7 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @i^4568^Grunt Axe of Magic
 @i^4606^Spongy Morel
 @i^4633^Heavy Bronze Lockbox
+@i^4865^Ruined Pelt
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
@@ -136,6 +144,9 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @i^6362^Raw Rockscale Cod
 @i^6567^Shimmering Armor of Stamina
 @i^6605^Dervish Gloves of the Monkey
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
+@i^7098^Splintered Tusk
 @i^9792^Ivycloth Boots of Intellect
 @i^9817^Fortified Spaulders of Nature Protection
 @i^9827^Scaled Leather Belt of Intellect
@@ -180,6 +191,7 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @q^1206^2:7:1
 @q^1210^2:7:1
 @q^1288^1:7:1
+@q^1368^0:4:0
 @q^1697^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
@@ -192,6 +204,7 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @q^1823^0:2:0
 @q^1827^0:2:0
 @q^1829^0:2:0
+@q^2211^0:4:0
 @q^2220^0:4:0
 @q^2449^1:7:1
 @q^2453^1:7:1
@@ -199,6 +212,9 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @q^2592^1:7:1
 @q^2611^1:12:0
 @q^2629^1:13:0
+@q^2650^0:4:0
+@q^2653^0:4:0
+@q^2656^0:4:0
 @q^2926^1:12:0
 @q^3039^2:2:0
 @q^3055^2:4:0
@@ -235,6 +251,7 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @q^4568^2:2:0
 @q^4606^1:0:0
 @q^4633^2:15:0
+@q^4865^0:15:0
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
@@ -248,6 +265,9 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @q^6362^1:7:1
 @q^6567^2:4:0
 @q^6605^2:4:0
+@q^7073^0:15:0
+@q^7074^0:15:0
+@q^7098^0:15:0
 @q^9792^2:4:0
 @q^9817^2:4:0
 @q^9827^2:4:0
@@ -282,6 +302,7 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @q^280331^1:12:0
 @m^1417^Arathi Highlands
 @m^1437^Wetlands
+@m^1438^Teldrassil
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1453^Stormwind City
@@ -1072,6 +1093,8 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @a^1364^112:1
 @a^1417^125:1,150:1
 @a^1754^154:1
+@a^1984^172:4
+@a^2031^172:7
 @a^2089^65:2,85:2,243:2
 @a^2575^349:1
 @a^2577^349:1
@@ -1113,6 +1136,8 @@ GoldScout-export 9^9sdlezxpm3vq^11
 @t^1158^7:316
 @t^1159^1:174
 @t^1417^2:41
+@t^1984^3:85
+@t^2031^7:158
 @t^2089^5:180
 @t^2575^1:2
 @t^2577^1:72

@@ -1,4 +1,4 @@
-GoldScout-export 9^coqkx6l55vel^42
+GoldScout-export 9^coqkx6l55vel^43
 30^28^0^5^6^1429^0.4133^0.7129^28^Forest Spider^1476:20:20,2590:9:9,5465:11:20^
 40^63^0^6^7^1429^0.4052^0.7983^63^Kobold Miner^118:4:4,159:2:2,1181:1:1,1389:2:2,1416:2:2,1425:1:1,1431:2:2,2138:1:1,2212:1:1,2213:1:1,2589:19:29,4536:3:3^
 69^20^0^2^2^1429^0.4768^0.3670^20^Timber Wolf^1377:2:2,2653:1:1,2672:5:5,4865:9:9,7073:10:10,7074:4:4^
@@ -149,8 +149,12 @@ GoldScout-export 9^coqkx6l55vel^42
 252096^1^0^57^57^2482^0.3354^0.7253^1^Deadwood Fel-Tender^^
 252116^1^0^57^57^2482^0.3322^0.7247^1^Deadwood Totemic^263439:1:1^
 256809^462^0^57^58^2482^0.3398^0.4527^462^Predatory Hyjal Stag^5119:52:52,5120:151:151,5471:287:287,5566:94:94,7909:1:1,12004:1:1,14310:1:1,14314:1:1,14457:1:1,14800:1:1,14970:1:1,14973:1:1,15119:1:1,15179:1:1,15255:1:1,15985:1:1,248696:1:1,248697:2:2,248698:2:2,248711:1:1,248712:1:1,262890:2:2,281015:1:1,281016:1:1,281017:2:2,281018:1:1^
-260152^1^0^0^0^0^0.0000^0.0000^0^^7070:1:1^
+259867^1^0^0^0^0^0.0000^0.0000^0^^278555:1:1^
+260152^6^0^0^0^0^0.0000^0.0000^0^^7070:1:1,7080:3:3,15194:1:1,17202:1:1,279322:1:1^
 260157^2^0^9^10^1426^0.8091^0.5614^2^Elder Snow Leopard^2964:1:1,4814:1:1^
+266586^1^0^0^0^0^0.0000^0.0000^0^^1074:1:1^
+266607^1^0^0^0^0^0.0000^0.0000^0^^19441:1:1^
+271356^1^0^0^0^0^0.0000^0.0000^0^^4554:1:1,7067:1:1,7075:1:1^
 271530^2^0^7^8^1426^0.4233^0.4910^2^Elder Wendigo^2138:1:1,2773:1:1^
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
@@ -253,6 +257,7 @@ GoldScout-export 9^coqkx6l55vel^42
 @i^4408^Schematic: Mechanical Squirrel
 @i^4460^Ripped Wing Webbing
 @i^4536^Shiny Red Apple
+@i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
 @i^4557^Fiery Gland
@@ -282,10 +287,12 @@ GoldScout-export 9^coqkx6l55vel^42
 @i^6507^Infantry Bracers
 @i^6826^Brilliant Scale
 @i^6952^Thick Bear Fur
+@i^7067^Elemental Earth
 @i^7070^Elemental Water
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7075^Core of Earth
+@i^7080^Essence of Water
 @i^7098^Splintered Tusk
 @i^7909^Aquamarine
 @i^7910^Star Ruby
@@ -370,6 +377,7 @@ GoldScout-export 9^coqkx6l55vel^42
 @i^15119^Highborne Pants
 @i^15179^Praetorian Padded Armor of Nature's Wrath
 @i^15189^Grand Boots of the Falcon
+@i^15194^Grand Legguards of the Monkey
 @i^15238^Warlord's Axe of the Eagle
 @i^15255^Gallant Flamberge of the Bandit
 @i^15265^Painbringer of the Channeler
@@ -383,6 +391,7 @@ GoldScout-export 9^coqkx6l55vel^42
 @i^15985^Arachnidian Branch of the Channeler
 @i^16679^Beaststalker's Mantle
 @i^16696^Devout Belt
+@i^17202^Snowball
 @i^18945^Dark Iron Residue
 @i^19441^Huge Venom Sac
 @i^19933^Glowing Scorpid Blood
@@ -409,6 +418,8 @@ GoldScout-export 9^coqkx6l55vel^42
 @i^268503^Tiny Azure Whelpling
 @i^268548^Empty Powder Keg
 @i^277557^Skarr's Broken Gauntlet
+@i^278555^Deepscar Knucklebreaker
+@i^279322^Schematic: Hyper Deluxe Sniper Rifle Mk XVII
 @i^281015^Scroll: DOST OREM
 @i^281016^Scroll: FORGOT HOOF THUD
 @i^281017^Scroll: KEEP CLEF FOCI
@@ -515,6 +526,7 @@ GoldScout-export 9^coqkx6l55vel^42
 @q^4408^2:9:0
 @q^4460^0:15:0
 @q^4536^1:0:0
+@q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^4557^0:15:0
@@ -544,10 +556,12 @@ GoldScout-export 9^coqkx6l55vel^42
 @q^6507^1:4:0
 @q^6826^0:15:0
 @q^6952^1:12:0
+@q^7067^1:7:1
 @q^7070^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7075^1:7:1
+@q^7080^2:7:1
 @q^7098^0:15:0
 @q^7909^2:7:1
 @q^7910^2:7:1
@@ -632,6 +646,7 @@ GoldScout-export 9^coqkx6l55vel^42
 @q^15119^2:4:0
 @q^15179^2:4:0
 @q^15189^2:4:0
+@q^15194^2:4:0
 @q^15238^2:2:0
 @q^15255^2:2:0
 @q^15265^2:2:0
@@ -645,6 +660,7 @@ GoldScout-export 9^coqkx6l55vel^42
 @q^15985^2:4:0
 @q^16679^3:4:0
 @q^16696^3:4:0
+@q^17202^1:15:0
 @q^18945^1:12:0
 @q^19441^1:7:1
 @q^19933^1:15:0
@@ -671,6 +687,8 @@ GoldScout-export 9^coqkx6l55vel^42
 @q^268503^1:15:0
 @q^268548^1:12:0
 @q^277557^2:4:0
+@q^278555^4:2:0
+@q^279322^4:9:0
 @q^281015^1:0:0
 @q^281016^1:0:0
 @q^281017^1:0:0

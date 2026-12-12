@@ -1,4 +1,4 @@
-GoldScout-export 9^otrafbb8zf12^78
+GoldScout-export 9^otrafbb8zf12^79
 1501^1^0^1^1^1420^0.3171^0.6390^1^Mindless Zombie^^
 1502^1^0^2^2^1420^0.3161^0.6326^1^Wretched Zombie^2210:1:1^
 1793^1^0^54^55^1422^0.5327^0.6319^1^Rotting Ghoul^^
@@ -60,9 +60,16 @@ GoldScout-export 9^otrafbb8zf12^78
 3268^13^0^10^11^1413^0.5498^0.2643^13^Razormane Thornweaver^1179:1:1,1418:1:1,1514:1:1,2138:1:1,2589:4:9,4537:2:2,8180:1:1^
 3269^8^0^12^13^1413^0.5843^0.2458^8^Razormane Geomancer^1507:1:1,2589:4:5,4564:1:1^
 3271^1^0^13^13^1413^0.5887^0.2680^1^Razormane Mystic^2589:1:3^
+3272^21^0^12^13^1413^0.4439^0.2407^21^Kolkar Wrangler^858:1:1,955:1:1,1512:1:1,2589:6:12,2778:1:1,5020:1:1,5030:8:8,6527:1:1,211780:1:1^
+3273^16^0^13^14^1413^0.4433^0.2316^16^Kolkar Stormer^1179:2:2,1503:1:1,1506:2:2,2589:5:10,4564:1:1,5030:6:6,15268:1:1^
+3276^10^0^14^15^1413^0.4089^0.1788^10^Witchwing Harpy^2073:1:1,2287:2:2,2589:3:6,4776:1:1,5064:5:5,5114:4:4,17056:1:1^
+3277^8^0^15^16^1413^0.4076^0.1842^8^Witchwing Roguefeather^1811:1:1,2287:1:1,2589:3:4,3302:1:1,5064:2:2,5114:3:3,17056:3:3^
+3280^2^0^17^17^1413^0.4070^0.1739^2^Witchwing Windcaller^2455:1:1,2592:1:2,3310:1:1,5064:1:1,17056:1:1^
 3381^15^0^12^13^1413^0.6384^0.4728^15^Southsea Brigand^414:1:1,2215:1:1,2589:6:8,5069:1:1,5107:2:2^
 3382^7^0^13^14^1413^0.6399^0.4714^7^Southsea Cannoneer^2589:1:2,2778:1:1^
 3383^1^0^14^14^1413^0.6187^0.4359^1^Southsea Cutthroat^^
+3394^2^0^16^16^1413^0.4284^0.2346^2^Barak Kodobane^2592:1:2,5022:1:1,5030:1:1^
+3425^7^0^14^15^1413^0.4095^0.2331^7^Savannah Prowler^2078:1:1,4813:1:1,4893:2:2,5096:7:7,5134:1:1^
 3438^1^0^15^15^1413^0.5886^0.2680^1^Kreenig Snarlsnout^2589:1:3,5063:1:1^
 3467^1^0^16^16^1413^0.6348^0.4968^1^Baron Longshore^5084:1:1^
 3566^15^0^9^9^1412^0.4915^0.2667^15^Flatland Prowler^4563:1:1,4813:5:5,4814:9:9,5203:4:4^
@@ -232,6 +239,7 @@ GoldScout-export 9^otrafbb8zf12^78
 @i^774^Malachite
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
+@i^955^Scroll of Intellect
 @i^1074^Hard Spider Leg Tip
 @i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
@@ -254,18 +262,25 @@ GoldScout-export 9^otrafbb8zf12^78
 @i^1427^Patchwork Shoes
 @i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
+@i^1503^Warped Leather Boots
 @i^1506^Warped Leather Gloves
 @i^1507^Warped Leather Pants
 @i^1510^Heavy Hammer
+@i^1512^Crude Battle Axe
 @i^1514^Rusty Warhammer
+@i^1811^Blunt Claymore
+@i^2073^Dwarven Hatchet of the Falcon
+@i^2078^Northern Shortsword of the Falcon
 @i^2138^Sharpened Letter Opener
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
 @i^2212^Cracked Buckler
 @i^2213^Worn Large Shield
 @i^2215^Wooden Shield
+@i^2287^Haunch of Meat
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
+@i^2592^Wool Cloth
 @i^2635^Loose Chain Belt
 @i^2644^Loose Chain Cloak
 @i^2645^Loose Chain Gloves
@@ -286,6 +301,8 @@ GoldScout-export 9^otrafbb8zf12^78
 @i^3280^Battle Chain Bracers
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
+@i^3302^Brackwater Boots
+@i^3310^Barbaric Cloth Vest
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3370^Patchwork Belt
@@ -346,14 +363,20 @@ GoldScout-export 9^otrafbb8zf12^78
 @i^4849^Battleboar Flank
 @i^4865^Ruined Pelt
 @i^4878^Broken Bloodstained Bow
+@i^4893^Savannah Lion Tusk
 @i^4894^Plainstrider Kidney
+@i^5020^Kolkar Booty Key
+@i^5022^Kodobane's Head
+@i^5030^Centaur Bracers
 @i^5062^Raptor Head
 @i^5063^Kreenig Snarlsnout's Tusk
+@i^5064^Witchwing Talon
 @i^5069^Fire Wand
 @i^5082^Thin Kodo Leather
 @i^5084^Baron Longshore's Head
 @i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
+@i^5096^Prowler Claws
 @i^5107^Deckhand's Shirt
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
@@ -361,6 +384,7 @@ GoldScout-export 9^otrafbb8zf12^78
 @i^5119^Fine Loose Hair
 @i^5120^Long Tail Hair
 @i^5123^Steel Arrowhead
+@i^5134^Small Furry Paw
 @i^5165^Sunscale Feather
 @i^5203^Flatland Prowler Claw
 @i^5469^Strider Meat
@@ -511,6 +535,7 @@ GoldScout-export 9^otrafbb8zf12^78
 @i^15189^Grand Boots of the Prophet
 @i^15217^Widow Blade of Holy Wrath
 @i^15253^Beheading Blade of the Eagle
+@i^15268^Twin-bladed Axe of Healing
 @i^15276^Magus Long Staff of Power
 @i^15295^Quillfire Bow of the Bandit
 @i^15302^Grizzly Belt
@@ -610,6 +635,7 @@ GoldScout-export 9^otrafbb8zf12^78
 @q^774^2:7:1
 @q^818^2:7:1
 @q^858^1:0:0
+@q^955^1:0:0
 @q^1074^0:15:0
 @q^1179^1:0:0
 @q^1181^1:0:0
@@ -632,18 +658,25 @@ GoldScout-export 9^otrafbb8zf12^78
 @q^1427^0:4:0
 @q^1431^0:4:0
 @q^1433^0:4:0
+@q^1503^0:4:0
 @q^1506^0:4:0
 @q^1507^0:4:0
 @q^1510^0:2:0
+@q^1512^0:2:0
 @q^1514^0:2:0
+@q^1811^0:2:0
+@q^2073^2:2:0
+@q^2078^2:2:0
 @q^2138^0:2:0
 @q^2210^0:4:0
 @q^2211^0:4:0
 @q^2212^0:4:0
 @q^2213^0:4:0
 @q^2215^0:4:0
+@q^2287^1:0:0
 @q^2455^1:0:0
 @q^2589^1:7:1
+@q^2592^1:7:1
 @q^2635^0:4:0
 @q^2644^0:4:0
 @q^2645^0:4:0
@@ -664,6 +697,8 @@ GoldScout-export 9^otrafbb8zf12^78
 @q^3280^1:4:0
 @q^3299^0:15:0
 @q^3300^0:15:0
+@q^3302^2:4:0
+@q^3310^2:4:0
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3370^0:4:0
@@ -724,14 +759,20 @@ GoldScout-export 9^otrafbb8zf12^78
 @q^4849^1:12:0
 @q^4865^0:15:0
 @q^4878^0:15:0
+@q^4893^1:12:0
 @q^4894^1:12:0
+@q^5020^1:13:0
+@q^5022^1:12:0
+@q^5030^1:12:0
 @q^5062^1:12:0
 @q^5063^1:12:0
+@q^5064^1:12:0
 @q^5069^2:2:0
 @q^5082^1:7:1
 @q^5084^1:12:0
 @q^5086^1:12:0
 @q^5087^1:12:0
+@q^5096^1:12:0
 @q^5107^1:4:0
 @q^5114^0:15:0
 @q^5115^0:15:0
@@ -739,6 +780,7 @@ GoldScout-export 9^otrafbb8zf12^78
 @q^5119^0:15:0
 @q^5120^0:15:0
 @q^5123^0:15:0
+@q^5134^1:12:0
 @q^5165^1:12:0
 @q^5203^1:12:0
 @q^5469^1:7:1
@@ -889,6 +931,7 @@ GoldScout-export 9^otrafbb8zf12^78
 @q^15189^2:4:0
 @q^15217^2:2:0
 @q^15253^2:2:0
+@q^15268^2:2:0
 @q^15276^2:2:0
 @q^15295^2:2:0
 @q^15302^1:4:0
@@ -1416,9 +1459,16 @@ GoldScout-export 9^otrafbb8zf12^78
 @a^3268^90:1,110:5,111:7
 @a^3269^91:7,111:1
 @a^3271^111:1
+@a^3272^88:12,108:3,109:6
+@a^3273^88:12,89:2,108:1,109:1
+@a^3276^48:1,68:9
+@a^3277^68:7,88:1
+@a^3280^68:2
 @a^3381^172:5,192:10
 @a^3382^172:2,192:5
 @a^3383^172:1
+@a^3394^88:2
+@a^3425^88:7
 @a^3438^111:1
 @a^3467^192:1
 @a^3566^88:6,89:2,90:4,131:2,252:1
@@ -1521,9 +1571,16 @@ GoldScout-export 9^otrafbb8zf12^78
 @t^3267^10:390
 @t^3268^13:282
 @t^3269^8:460
+@t^3272^20:937
+@t^3273^16:799
+@t^3276^10:515
+@t^3277^8:443
+@t^3280^2:199
 @t^3381^14:768
 @t^3382^7:574
 @t^3383^1:149
+@t^3394^2:68
+@t^3425^7:611
 @t^3467^1:74
 @t^3566^15:1082
 @t^3939^5:304
