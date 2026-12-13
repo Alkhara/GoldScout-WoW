@@ -27,7 +27,9 @@ local ITEM_SLOT = (Enum.LootSlotType and Enum.LootSlotType.Item) or 1
 -- to HUNT_GAP in one zone), timed since FreshPace started them over.
 -- Version 10 adds what you skinned (@s^npcID^skins^items, see RecordSkin): a mob's skins are kept apart
 -- from its kills, in GoldScoutDB.skins.
-local EXPORT_VERSION = 10
+-- Version 11 adds which mobs the game calls rare spawns (@r^npcID^rare or rareelite, see NoteRank), so the
+-- Farm tab can leave out mobs nobody can farm on a schedule.
+local EXPORT_VERSION = 11
 local COMPANION_FOR_V5 = { 0, 10, 0 }
 
 local function ExportVersion()
@@ -165,6 +167,30 @@ end
 -- Mobs a player puts down with an item (Engineering's target dummies): where and how often they're killed says
 -- nothing about farming, and their loot is the parts they're made from. tools/submission.py leaves them out too.
 ns.PLAYER_DEPLOYED = { [2673] = true, [2674] = true, [12426] = true }
+
+-- Rare spawns players have confirmed, until enough exports flag them (ns.COMMUNITY_RARE): 7:XT.
+-- tools/merge_data.py's RARE_SPAWNS has the same list.
+ns.RARE_SPAWNS = { [14224] = true }
+local RANKS = { rare = true, rareelite = true }
+
+-- A rare spawn: one you can't farm on a schedule, since it shows up now and then.
+function Learn.IsRare(npcID)
+  return npcID ~= nil and (ns.RARE_SPAWNS[npcID] or (ns.COMMUNITY_RARE and ns.COMMUNITY_RARE[npcID])
+    or (ns.db and ns.db.rares and ns.db.rares[npcID])) and true or false
+end
+
+-- Notes a mob's rank when it's a rare spawn, whenever we get a look at it (looting, its death, a tooltip).
+function Learn:NoteRank(npcID, unit)
+  local db = ns.db
+  if not db or not db.rares or not npcID or type(unit) ~= "string" or not UnitClassification
+      or not db.settings.learnDrops or ns.PLAYER_DEPLOYED[npcID] then
+    return
+  end
+  local rank = ns.Plain(UnitClassification(unit))
+  if RANKS[rank] then
+    db.rares[npcID] = rank
+  end
+end
 
 -- "Creature-0-server-instance-zone-npcID-spawn" -> "Creature", npcID
 function ns.ParseGUID(guid)
@@ -551,6 +577,15 @@ local function ExportBody()
   for _, line in ipairs(skinLines) do
     lines[#lines + 1] = line
   end
+  -- Rare spawns you've seen ("@r^npcID^rare"), version 11.
+  if ExportVersion() >= 11 then
+    local rares = (ns.db and ns.db.rares) or {}
+    for _, npcID in ipairs(SortedKeys(rares)) do
+      if RANKS[rares[npcID]] then
+        lines[#lines + 1] = ("@r^%d^%s"):format(npcID, rares[npcID])
+      end
+    end
+  end
   return table.concat(lines, "\n"), mobs, #fishLines, #skinLines
 end
 
@@ -658,7 +693,9 @@ ns.Listen("DB_READY", function()
   db.names.meta = db.names.meta or {}
   db.fish = db.fish or {}
   db.skins = db.skins or {}
+  db.rares = db.rares or {}
   ns.COMMUNITY_SKIN = ns.COMMUNITY_SKIN or {}
+  ns.COMMUNITY_RARE = ns.COMMUNITY_RARE or {}
   Learn.FreshDungeons(db)
   Learn.FreshPace(db)
   ns.COMMUNITY_FISH = ns.COMMUNITY_FISH or {}
@@ -1100,6 +1137,7 @@ local function OnLootReady()
         end
         if source.isTarget then
           Learn:NoteUnit(source.id, UnitName("target"), UnitLevel("target"))
+          Learn:NoteRank(source.id, "target")
         elseif UnitNameFromGUID then
           -- Looted without targeting it (a group's kill, or a mouseover): the name may still be known by its
           -- GUID. Inside instances the game may keep it secret, and then nothing is noted.
@@ -1317,6 +1355,7 @@ ns.On("UNIT_HEALTH", function(unit)
   if not UnitIsTapDenied or ns.Plain(UnitIsTapDenied(unit)) ~= false then
     return
   end
+  Learn:NoteRank(npcID, unit)
   local name, level, diedAt = UnitName(unit), UnitLevel(unit), GetTime()
   C_Timer.After(1.5, function()
     JudgeDeath(guid, npcID, name, level, diedAt)

@@ -361,6 +361,9 @@ class ServerTests(unittest.TestCase):
             with self.subTest(bad):
                 self.assertEqual(upload(10, [bad])[0], 400)
         self.assertEqual(upload(1, [LINE])[0], 400)            # version 1 had no install ID
+        status, reply = upload(11, [LINE, "@r^14224^rare", "@r^8447^rareelite", "@l^0^enUS"])
+        self.assertEqual((status, reply.get("status")), (201, "registered"))
+        self.assertEqual(upload(11, [LINE, "@r^14224^rare^again"])[0], 400)
 
     def report(self, reporter, errors, ip=None):
         """An error report, from its own network unless ip says (new reporters are limited per network)."""

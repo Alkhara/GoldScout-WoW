@@ -122,6 +122,14 @@ local function InDungeon(mapID)
 end
 Engine.InDungeon = InDungeon
 
+-- Left out of the Farm list: mobs inside dungeons (unless Show dungeon drops is on) and rare spawns (unless
+-- Show rare spawns is on), which turn up now and then and can't be farmed on a schedule.
+local function LeftOut(npcID, mapID, settings)
+  return (not settings.showDungeons and InDungeon(mapID))
+    or (not settings.showRareSpawns and ns.Learn.IsRare(npcID))
+end
+Engine.LeftOut = LeftOut
+
 -- Rough kills per hour: mobs well below your level die much faster.
 local function KillsPerHour(playerLevel, mobLevel, base)
   return base * ns.Learn.PaceFactor(playerLevel, mobLevel)   -- the same scale timed kills are stored at
@@ -908,7 +916,8 @@ local function BuildFarms(self)
   -- Specific mobs with valuable drops
   for _, drop in ipairs(ns.MOB_DROPS) do
     Yield()
-    if InWindow(drop.min, drop.max) and (not drop.faction or drop.faction == faction) then
+    if InWindow(drop.min, drop.max) and (not drop.faction or drop.faction == faction)
+        and (settings.showRareSpawns or not ns.Learn.IsRare(drop.npc)) then
       local net, listed, age = NetPrice(drop.item)
       local chance, seenRate, seenTrials = BlendedChance(drop.chance, drop.npc, drop.item, false)
       local each = net and net * chance
@@ -987,7 +996,7 @@ local function BuildFarms(self)
       local maxLevel = (own and own.lmax) or (shared and shared.lmax) or minLevel
       local zoneMap = (shared and shared.m) or (own and own.m)
       local inWindow = knownLevel and InWindow(minLevel, maxLevel) or (not knownLevel and settings.showAllLevels)
-      if inWindow and (settings.showDungeons or not InDungeon(zoneMap)) then
+      if inWindow and not LeftOut(npcID, zoneMap, settings) then
         local zone = MapName(zoneMap) or L["where players loot it"]
         local mob = ns.MobName(npcID, own and own.n, shared and shared.n)
         local items = {}
@@ -1136,7 +1145,7 @@ local function BuildFarms(self)
       local zoneMap = (shared and shared.m) or (own and own.m)
       local inWindow = (knownLevel and minLevel <= MaxSkinnableLevel(rank) and InWindow(minLevel, maxLevel))
         or (not knownLevel and settings.showAllLevels)
-      if skins >= LEARNED_MIN_KILLS and inWindow and (settings.showDungeons or not InDungeon(zoneMap)) then
+      if skins >= LEARNED_MIN_KILLS and inWindow and not LeftOut(npcID, zoneMap, settings) then
         local zone = MapName(zoneMap) or L["where players loot it"]
         local mob = ns.MobName(npcID, own and own.n, shared and shared.n)
         local found = {}
@@ -1223,10 +1232,10 @@ local function BuildFarms(self)
                 hunt = LootHunt("Market:" .. itemID, "kill", itemID, L["Any source"], L["Wherever it drops"]),
               }
               local npcID, drops, kills = BestSighting(itemID)
-              if npcID and not settings.showDungeons then
+              if npcID then
                 local own, shared = ns.Learn:Entry(npcID), ns.COMMUNITY[npcID]
-                if InDungeon((shared and shared.m) or (own and own.m)) then
-                  npcID = nil     -- best seen in a dungeon: listed by price, without its source
+                if LeftOut(npcID, (shared and shared.m) or (own and own.m), settings) then
+                  npcID = nil     -- best seen in a dungeon or on a rare: listed by price, without its source
                 end
               end
               if npcID then
@@ -1368,7 +1377,7 @@ function Engine:WantedMobs()
     local map = (shared and shared.m) or (own and own.m)
     local zone = MapName(map)
     if kills > 0 and kills < WANTED_KILLS and minLevel and minLevel > 0 and zone
-        and (settings.showDungeons or not InDungeon(map))
+        and not LeftOut(npcID, map, settings)
         and (settings.showAllLevels or minLevel <= level + WANTED_ABOVE) then
       -- Its most common drop that isn't vendor trash: what the hunt tracks.
       local top, topDrops = nil, 0

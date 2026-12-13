@@ -260,6 +260,23 @@ class FarmRulesTests(unittest.TestCase):
         self.fake.level = 30
         self.assertNotIn(("Skin", 15419), self.rows())             # far above you
 
+    # -- Rare spawns ------------------------------------------------------------
+    def test_rare_spawns_are_left_out_unless_asked(self):
+        # 7:XT's Fused Wiring: five drops in five kills, from a mob that turns up now and then.
+        self.item(7191, price=80000, ilvl=40, name="Fused Wiring")
+        self.drops(14224, kills=5, items={7191: 5}, name="7:XT", levels=(24, 25))
+        self.drops(4260, kills=40, items={7191: 3}, name="Venture Co. Shredder", levels=(24, 25))
+        self.drops(3000, kills=5, items={7191: 5}, name="Clunk", levels=(24, 25))
+
+        def sources():
+            farms = self.ns.Engine.Farms(self.ns.Engine)
+            return sorted(row.source for row in farms.values() if row.item == 7191 and row.kind == "Learned")
+        self.assertEqual(sources(), ["Clunk", "Venture Co. Shredder"])
+        self.ns.COMMUNITY_RARE[3000] = True                       # flagged by players
+        self.assertEqual(sources(), ["Venture Co. Shredder"])
+        self.settings.showRareSpawns = True
+        self.assertEqual(sources(), ["7:XT", "Clunk", "Venture Co. Shredder"])
+
     def test_hunting_an_item_marks_every_mob_dropping_it_in_the_zone(self):
         self.item(2673, price=30000, ilvl=12, name="Coyote Meat")
         self.drops(833, kills=40, items={2673: 16}, name="Coyote Packleader", levels=(11, 12))
@@ -991,6 +1008,12 @@ class WantedMobsTests(unittest.TestCase):
         self.assertAlmostEqual(row.chance, 15 / 32)
         self.assertEqual(row.hunt.key, "Wanted:3000")
         self.assertTrue(row.hunt.npcs[3000])
+
+    def test_rare_spawns_arent_wanted(self):
+        self.shared(3000, 20, {})
+        self.shared(3001, 20, {})
+        self.ns.COMMUNITY_RARE[3001] = True
+        self.assertEqual([row.npc for row in self.wanted()], [3000])
 
     def test_solid_mobs_are_left_out(self):
         self.shared(3000, 50, {})

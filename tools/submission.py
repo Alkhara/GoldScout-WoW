@@ -54,6 +54,9 @@ Version 10 adds what players skinned, one line per mob:
                            what came off them as "itemID:times:quantity". A
                            mob's skins needn't be its kills (a group's corpses
                            can be skinned too), so the mob needn't have a line.
+Version 11 adds which mobs the game calls rare spawns:
+  @r^npcID^rank            rank is "rare" or "rareelite". The mob needn't
+                           have a line: hovering one is enough to see it.
 Versions 2 (no @ lines) and 3 are still accepted; version 1 (no install ID)
 isn't.
 """
@@ -67,9 +70,11 @@ HEADER_RE = re.compile(r"^GoldScout-export ([2-9]|[1-9][0-9])\^([a-z0-9]{12})\^(
 LOCALE_RE = re.compile(r"^[a-z]{2}[A-Z]{2}$")
 AREA_RE = re.compile(r"^\d{1,3}:\d{1,6}(?:,\d{1,3}:\d{1,6})*$")
 AREA_CELLS = 400            # a 20x20 grid
-KNOWN_VERSION = 10          # the newest export version this copy understands
-KNOWN_EXTRA = ("@i", "@m", "@c", "@q", "@l", "@a", "@f", "@t", "@s")
+KNOWN_VERSION = 11          # the newest export version this copy understands
+KNOWN_EXTRA = ("@i", "@m", "@c", "@q", "@l", "@a", "@f", "@t", "@s", "@r")
 SKINNING = 10               # from this version, @s lines: what players skinned
+RARES = 11                  # from this version, @r lines: which mobs are rare spawns
+RANKS = ("rare", "rareelite")
 NEWER_HEADER_RE = re.compile(r"^GoldScout-export (\d+)\^[a-z0-9]{12}\^[1-9][0-9]{0,8}$")
 ITEM_META_RE = re.compile(r"^([0-9]):([0-9]{1,2}):([01x])$")
 PACE_RE = re.compile(r"^([0-9]{1,6}):([0-9]{1,9})$")
@@ -199,6 +204,7 @@ class Result:
         self.overfull = []   # NPC IDs whose line was left out: more loot than its corpses could hold (OVERFULL)
         self.fishing = []    # Fish from @f lines
         self.skins = []      # Skin from @s lines (version 10)
+        self.rares = {}      # npcID -> "rare" or "rareelite" from @r lines (version 11)
         # Names keep_english_names() took out of a non-English export, kept apart for the website's
         # pages in that language: {"items": {itemID: name}, "maps": {...}, "mobs": {npcID: name}}.
         self.local_names = {}
@@ -217,6 +223,7 @@ class Result:
         lines += ["@t^%d^%d:%d" % (mob.npc, mob.t, mob.s) for mob in self.mobs if mob.t]
         lines += [fish.to_line() for fish in sorted(self.fishing, key=lambda f: (f.m, f.spot))]
         lines += [skin.to_line() for skin in sorted(self.skins, key=lambda s: s.npc)]
+        lines += ["@r^%d^%s" % (npc, rank) for npc, rank in sorted(self.rares.items())]
         if self.locale:
             lines.append("@l^0^%s" % self.locale)
         return "\n".join(lines) + "\n"
@@ -417,6 +424,25 @@ def _parse_skin(fields, line_no, result):
         result.skins.append(Skin(npc, skins, items))
 
 
+def _parse_rare(fields, line_no, result):
+    """One @r line: a mob the game calls a rare spawn."""
+    if result.version < RARES:
+        result.errors.append("Line %d: rare spawn lines need a version %d export." % (line_no, RARES))
+        return
+    if len(fields) != 3:
+        result.errors.append("Line %d: a rare spawn line has 3 fields separated by ^, found %d." % (line_no, len(fields)))
+        return
+    npc = _int(fields[1], "NPC ID", line_no, result, low=1)
+    if npc is None:
+        return
+    if fields[2] not in RANKS:
+        result.errors.append("Line %d: a rare spawn's rank is rare or rareelite, not %r." % (line_no, fields[2][:20]))
+    elif npc in result.rares:
+        result.errors.append("Line %d: NPC %d has more than one rare spawn line." % (line_no, npc))
+    elif npc not in PLAYER_DEPLOYED:
+        result.rares[npc] = fields[2]
+
+
 def _parse_pace(fields, line_no, result):
     """One @t line: how many kills of a mob were timed, and how long they took."""
     if result.version < 7:
@@ -450,6 +476,9 @@ def _parse_extra(line, line_no, result):
         return
     if fields[0] == "@s":
         _parse_skin(fields, line_no, result)
+        return
+    if fields[0] == "@r":
+        _parse_rare(fields, line_no, result)
         return
     if len(fields) != 3 or fields[0] not in ("@i", "@m", "@c", "@q", "@l", "@a"):
         result.errors.append("Line %d: expected @i, @q, @m, @c, @l or @a followed by an ID and a value." % line_no)

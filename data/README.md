@@ -74,6 +74,13 @@ skins, `i` items as above (chance per skin is `d / n`). A mob's skins aren't
 its kills: a group's corpses can be skinned too. Each player counts for at
 most `ns.COMMUNITY_CAP` skins of one mob.
 
+### `ns.COMMUNITY_RARE[npcID]`: rare spawns
+
+Mobs the game calls rare spawns (export version 11 and later), `true` once at
+least two players' games have said so, plus a short list players confirmed by
+hand. They're left out of farm rankings: a rare turns up only now and then,
+however good its drops look.
+
 ### Other tables
 
 - `ns.COMMUNITY_CRAFTED`: item IDs players' professions can make.

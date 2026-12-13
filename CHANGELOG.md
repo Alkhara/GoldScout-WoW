@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **Rare spawns are no longer farms:** mobs that only turn up now and then, like 7:XT, are left out of the Farm tab and Data wanted, however good their drops look. GoldScout now notes which mobs the game marks rare as you loot them, see them die or hover over them, and shares it, so the list of rares grows as players play. Turn on **Show rare spawns** in Settings (or `/gscout set rarespawns on`) to list them anyway. Their tooltips say they're rare, and the website no longer ranks them as anyone's best farm.
+
 ## v0.12.96
 
 - **Rare skins per mob:** GoldScout now records what you skin from each mob, so skins like Warbear Leather, Devilsaur Leather and scales show up on the Farm tab as their own rows (with Skinning, or **Other profs** ticked), at their real chance per skin from that mob. The website's mob and item pages show them too. Shared data starts with this version, so rates fill in as skinners share. Skins also no longer count as a kill when GoldScout misses the Skinning cast, which had made some rare skins look like rare drops.
