@@ -1,4 +1,4 @@
-GoldScout-export 9^fvbqfr6lxhkm^99
+GoldScout-export 9^fvbqfr6lxhkm^101
 3^5^0^24^25^1431^0.2455^0.3680^5^Flesh Eater^1129:1:1,2589:1:1,2592:2:2,4306:1:1^
 6^12^0^1^2^1429^0.4814^0.3630^12^Kobold Vermin^159:2:2,755:1:1,1380:1:1,2210:1:1,2589:3:3,2650:1:1,247834:1:1,247839:5:5^
 30^2^0^5^6^1429^0.3839^0.6321^2^Forest Spider^2590:1:1,5465:1:2^
@@ -75,7 +75,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 589^1^0^14^14^1436^0.4350^0.6880^1^Defias Pillager^^
 590^3^0^13^14^1436^0.4646^0.5189^3^Defias Looter^2589:1:3,7997:1:1^
 594^1^0^15^16^1415^0.4116^0.7927^1^Defias Henchman^915:1:1,2589:1:5^
-598^8^0^0^0^0^0.0000^0.0000^0^^858:1:1,915:5:5,1739:1:1,1789:1:1,1792:1:1,2589:1:2,2592:1:2^
+598^14^0^0^0^0^0.0000^0.0000^0^^858:1:1,915:5:5,1739:1:1,1789:1:1,1792:1:1,2589:3:7,2592:3:5^
 604^2^0^27^28^1431^0.2065^0.3537^2^Plague Spreader^1129:1:1,4306:1:2^
 615^11^0^23^24^1433^0.2937^0.1034^11^Blackrock Tracker^1445:1:1,2589:1:3,2592:4:7,4306:1:1^
 622^2^0^0^0^0^0.0000^0.0000^0^^1206:1:1^
@@ -86,7 +86,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 639^1^0^0^0^0^0.0000^0.0000^0^^1824:1:1,2874:1:1,3637:1:1^
 641^2^0^0^0^0^0.0000^0.0000^0^^1739:1:1^
 642^1^0^0^0^0^0.0000^0.0000^0^^7365:1:1,285292:1:1^
-644^1^0^0^0^0^0.0000^0.0000^0^^872:1:1^
+644^2^1^0^0^0^0.0000^0.0000^0^^872:1:1,273289:1:1^
 645^1^0^0^0^0^0.0000^0.0000^0^^5198:1:1^
 657^3^0^0^0^0^0.0000^0.0000^0^^1814:1:1,2592:1:4^
 712^1^0^14^15^1433^0.1188^0.6755^1^Redridge Thrasher^^
@@ -321,16 +321,17 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 256040^1^0^0^0^0^0.0000^0.0000^0^^818:1:1,4569:1:1^
 256097^1^0^0^0^0^0.0000^0.0000^0^^271217:1:1^
 260157^1^0^10^10^1426^0.7348^0.5499^1^Elder Snow Leopard^4813:1:1^
-261311^1^0^0^0^0^0.0000^0.0000^0^^270228:1:1^
-261316^1^0^0^0^0^0.0000^0.0000^0^^270230:1:1^
-261319^1^0^0^0^0^0.0000^0.0000^0^^274286:1:1^
-263389^3^0^0^0^0^0.0000^0.0000^0^^1505:1:1,2589:2:4,2970:1:1,6337:1:1^
-263390^3^0^0^0^0^0.0000^0.0000^0^^1506:1:1,1733:1:1,3651:1:1,248685:1:1^
-263396^6^0^0^0^0^0.0000^0.0000^0^^818:1:1,1502:1:1,1515:1:1,3651:1:1,4569:1:1,6347:1:1,6542:1:1,9763:1:1^
-263397^2^0^0^0^0^0.0000^0.0000^0^^1501:1:1,2589:2:8,6555:1:1,275891:1:1,275893:1:1^
-263438^3^0^0^0^0^0.0000^0.0000^0^^1514:1:1,2215:1:1,2632:1:1,5574:1:1,6550:1:1,275891:1:1^
-263466^2^0^0^0^0^0.0000^0.0000^0^^6543:1:1,248685:1:1^
-263470^1^0^0^0^0^0.0000^0.0000^0^^1511:1:1,3299:1:1^
+261306^2^0^0^0^0^0.0000^0.0000^0^^271096:2:2^
+261311^3^0^0^0^0^0.0000^0.0000^0^^270228:1:1,270229:1:1,271098:1:1^
+261316^3^0^0^0^0^0.0000^0.0000^0^^270230:2:2,270231:1:1^
+261319^3^0^0^0^0^0.0000^0.0000^0^^270256:1:1,270261:1:1,274286:1:1^
+263389^13^0^0^0^0^0.0000^0.0000^0^^1495:1:1,1499:1:1,1505:1:1,1733:1:1,2589:6:14,2778:1:1,2970:1:1,3375:1:1,6337:1:1,6541:1:1,211785:1:1,275895:1:1^
+263390^12^0^0^0^0^0.0000^0.0000^0^^818:1:1,1497:1:1,1506:1:1,1510:1:1,1516:1:1,1733:1:1,2589:2:5,3651:1:1,4678:1:1,9747:1:1,248685:1:1,275895:2:2^
+263396^14^0^0^0^0^0.0000^0.0000^0^^818:1:1,1210:2:2,1502:2:2,1515:1:1,1730:1:1,1733:1:1,2589:4:17,2777:1:1,2778:1:1,3651:1:1,4569:1:1,6347:1:1,6542:1:1,9763:2:2^
+263397^4^0^0^0^0^0.0000^0.0000^0^^1179:1:1,1501:2:2,2589:3:13,6555:1:1,275891:1:1,275893:1:1^
+263438^9^0^0^0^0^0.0000^0.0000^0^^774:1:1,1497:1:1,1514:1:1,1515:1:1,1731:1:1,2215:1:1,2589:3:9,2632:1:1,4541:1:1,4570:1:1,5574:1:1,6550:1:1,275891:1:1,275893:1:1^
+263466^9^0^0^0^0^0.0000^0.0000^0^^1511:1:1,1514:1:1,1516:1:1,1733:1:1,1734:1:1,2770:1:1,2970:1:1,5741:1:1,6543:1:1,248685:1:1^
+263470^3^0^0^0^0^0.0000^0.0000^0^^1511:2:2,1513:1:1,3299:2:2,211780:2:2^
 270196^1^0^12^12^1439^0.4533^0.5872^1^Jai'vhanel^5115:1:1,281038:1:1^
 270589^1^0^32^32^1437^0.4986^0.3620^1^Nightveiled Rotheap^279537:1:1^
 271898^2^0^18^19^1433^0.4947^0.4444^2^Greater Tarantula^1081:1:1,3174:1:1,3931:1:1^
@@ -442,6 +443,8 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^1598^Rot Blossom
 @i^1697^Keen Raptor Tooth
 @i^1712^Scroll of Spirit II
+@i^1730^Worn Mail Belt
+@i^1731^Worn Mail Boots
 @i^1733^Worn Cloak
 @i^1734^Worn Mail Gloves
 @i^1739^Laced Mail Boots
@@ -531,6 +534,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^2770^Copper Ore
 @i^2774^Rust-covered Blunderbuss
 @i^2777^Feeble Shortbow
+@i^2778^Cheap Blunderbuss
 @i^2781^Dirty Blunderbuss
 @i^2783^Shoddy Blunderbuss
 @i^2786^Oiled Blunderbuss
@@ -619,15 +623,17 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^4536^Shiny Red Apple
 @i^4538^Snapvine Watermelon
 @i^4540^Tough Hunk of Bread
+@i^4541^Freshly Baked Bread
 @i^4542^Moist Cornbread
 @i^4561^Scalping Tomahawk of the Boar
 @i^4569^Staunch Hammer of Strength
-@i^4570^Birchwood Maul of the Falcon
+@i^4570^Birchwood Maul of Nature Protection
 @i^4577^Compact Shotgun
 @i^4603^Raw Spotted Yellowtail
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
 @i^4666^Burnt Leather Belt
+@i^4678^Veteran Girdle
 @i^4684^Spellbinder Belt
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
@@ -673,6 +679,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^5574^White Leather Bag
 @i^5635^Sharp Claw
 @i^5637^Large Fang
+@i^5741^Rock Chip
 @i^5784^Slimy Murloc Scale
 @i^5808^Pridewing Venom Sac
 @i^6148^Web-covered Boots
@@ -695,6 +702,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^6538^Willow Robe of Defense
 @i^6539^Willow Belt of the Eagle
 @i^6540^Willow Pants of Frost Protection
+@i^6541^Willow Gloves of Stamina
 @i^6542^Willow Cape of the Falcon
 @i^6543^Willow Bracers of the Sorcerer
 @i^6550^Soldier's Wristguards of Intellect
@@ -716,9 +724,10 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^8186^Dire Wand
 @i^8365^Raw Mithril Head Trout
 @i^9451^Bubbling Water
+@i^9747^Simple Britches of Intellect
 @i^9751^Nomad Sandals
 @i^9757^Nomad Tunic of Shadow Protection
-@i^9763^Cadet Leggings of Frost Protection
+@i^9763^Cadet Leggings of the Tiger
 @i^9792^Ivycloth Boots of Stamina
 @i^9801^Superior Belt of Arcane Protection
 @i^9805^Superior Cloak of Nature's Wrath
@@ -757,6 +766,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^21151^Rumsey Rum Black Label
 @i^21153^Raw Greater Sagefish
 @i^21228^Mithril Bound Trunk
+@i^211780^Scroll: KWYJIBO
 @i^211784^Scroll: WUBBA WUBBA
 @i^211785^Scroll: CWAL
 @i^211786^Scroll: CHAP BALK WELLES
@@ -795,11 +805,18 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^268540^Bloodied Insignia
 @i^268548^Empty Powder Keg
 @i^270228^Golemheart Stave
+@i^270229^Treads of the Protector Golem
 @i^270230^Kindlegem Girdle
+@i^270231^Flamefist Grips
+@i^270256^Durgen's Crescent Axe
+@i^270261^Robes of the Disgraced Thane
+@i^271096^Aetherwisp Bracers
+@i^271098^Golemguard Chest
 @i^271203^Segmented Spider Leg
 @i^271211^Vilewalkers
 @i^271216^Scepter of the Abandoned
 @i^271217^Corpse Chopper
+@i^273289^Ogre Loincloth
 @i^273806^Dark Horde Band
 @i^273809^Hamhock's Cleaver
 @i^273811^Repurposed Rack
@@ -810,6 +827,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @i^274286^Durgen Dirgehammer's Head
 @i^275891^Dwarven Skull
 @i^275893^Searing Gourd
+@i^275895^Fading Echo
 @i^277213^Dro'zem's Tunic
 @i^277917^Stonetalon Supply Bundle
 @i^279537^Rotheap Innards
@@ -924,6 +942,8 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^1598^1:12:0
 @q^1697^0:15:0
 @q^1712^1:0:0
+@q^1730^0:4:0
+@q^1731^0:4:0
 @q^1733^0:4:0
 @q^1734^0:4:0
 @q^1739^0:4:0
@@ -1013,6 +1033,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^2770^1:7:1
 @q^2774^0:2:0
 @q^2777^0:2:0
+@q^2778^0:2:0
 @q^2781^0:2:0
 @q^2783^0:2:0
 @q^2786^0:2:0
@@ -1101,6 +1122,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^4536^1:0:0
 @q^4538^1:0:0
 @q^4540^1:0:0
+@q^4541^1:0:0
 @q^4542^1:0:0
 @q^4561^2:2:0
 @q^4569^2:2:0
@@ -1110,6 +1132,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^4605^1:0:0
 @q^4606^1:0:0
 @q^4666^1:4:0
+@q^4678^1:4:0
 @q^4684^1:4:0
 @q^4775^0:15:0
 @q^4776^0:15:0
@@ -1155,6 +1178,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^5574^1:1:0
 @q^5635^1:7:1
 @q^5637^1:7:1
+@q^5741^0:15:0
 @q^5784^1:7:1
 @q^5808^1:12:0
 @q^6148^1:4:0
@@ -1177,6 +1201,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^6538^2:4:0
 @q^6539^2:4:0
 @q^6540^2:4:0
+@q^6541^2:4:0
 @q^6542^2:4:0
 @q^6543^2:4:0
 @q^6550^2:4:0
@@ -1198,6 +1223,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^8186^2:2:0
 @q^8365^1:7:1
 @q^9451^1:0:0
+@q^9747^2:4:0
 @q^9751^1:4:0
 @q^9757^2:4:0
 @q^9763^2:4:0
@@ -1239,6 +1265,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^21151^1:0:0
 @q^21153^1:7:1
 @q^21228^1:15:0
+@q^211780^1:0:0
 @q^211784^1:0:0
 @q^211785^1:0:0
 @q^211786^1:0:0
@@ -1277,11 +1304,18 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^268540^1:12:0
 @q^268548^1:12:0
 @q^270228^3:2:0
+@q^270229^3:4:0
 @q^270230^3:4:0
+@q^270231^3:4:0
+@q^270256^3:2:0
+@q^270261^3:4:0
+@q^271096^3:4:0
+@q^271098^3:4:0
 @q^271203^3:2:0
 @q^271211^3:4:0
 @q^271216^3:2:0
 @q^271217^3:2:0
+@q^273289^3:4:0
 @q^273806^3:4:0
 @q^273809^3:2:0
 @q^273811^3:4:0
@@ -1292,6 +1326,7 @@ GoldScout-export 9^fvbqfr6lxhkm^99
 @q^274286^1:12:0
 @q^275891^0:15:0
 @q^275893^1:15:0
+@q^275895^0:15:0
 @q^277213^3:4:0
 @q^277917^1:12:0
 @q^279537^1:15:0
