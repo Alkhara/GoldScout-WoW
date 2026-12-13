@@ -1,4 +1,4 @@
-GoldScout-export 9^r2c3izokiqey^3
+GoldScout-export 9^r2c3izokiqey^4
 587^2^0^33^34^1434^0.3012^0.1902^2^Bloodscalp Warrior^^
 588^1^0^34^34^1434^0.2307^0.1360^1^Bloodscalp Scout^4306:1:2^
 595^1^0^35^35^1434^0.2453^0.1126^1^Bloodscalp Hunter^4306:1:1^
@@ -31,6 +31,10 @@ GoldScout-export 9^r2c3izokiqey^3
 2240^4^0^32^33^1416^0.5778^0.6962^4^Syndicate Footpad^1707:1:1,1708:1:1,4306:1:2^
 2241^5^0^33^34^1416^0.5800^0.6902^5^Syndicate Thief^1708:1:1,4306:1:2,5113:1:1^
 2319^1^0^35^35^1416^0.5821^0.6867^1^Syndicate Wizard^2592:1:1,3785:1:1,213421:1:1^
+2572^34^0^35^36^1417^0.7760^0.3972^34^Drywhisker Kobold^1708:1:1,3782:1:1,3786:1:1,3795:1:1,4306:9:12,4435:12:12,4479:1:1,4480:1:1,4539:2:2,8748:1:1^
+2586^10^0^30^31^1417^0.3244^0.2811^10^Syndicate Highwayman^1707:1:1,4306:5:8,5113:1:1^
+2587^8^0^32^33^1417^0.3184^0.2767^8^Syndicate Pathstalker^1710:1:1,2592:1:1,3385:1:1,4306:1:2,6986:1:1^
+2589^12^0^31^32^1417^0.3217^0.2875^12^Syndicate Mercenary^1710:1:1,2592:1:2,4306:3:6,5113:1:1^
 5622^1^0^37^37^1435^0.6191^0.2219^1^Ongeku^3385:1:1^
 14281^1^0^34^34^1416^0.5783^0.6924^1^Jimmy the Bleeder^282713:1:1^
 @i^770^Pointy Crocolisk Tooth
@@ -62,7 +66,10 @@ GoldScout-export 9^r2c3izokiqey^3
 @i^3667^Tender Crocolisk Meat
 @i^3771^Wild Hog Shank
 @i^3780^Long-barreled Musket
+@i^3782^Large War Club
 @i^3785^Keen Axe
+@i^3786^Shiny Dirk
+@i^3795^Interlaced Cloak
 @i^3798^Interlaced Shoulderpads
 @i^3815^Double Mail Vest
 @i^3864^Citrine
@@ -70,12 +77,18 @@ GoldScout-export 9^r2c3izokiqey^3
 @i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
+@i^4435^Mote of Myzrael
+@i^4479^Burning Charm
+@i^4480^Thundering Charm
+@i^4539^Goldenbark Apple
 @i^4585^Dripping Spider Mandible
 @i^4634^Iron Lockbox
 @i^4791^Enchanted Water
 @i^5113^Mark of the Syndicate
 @i^5637^Large Fang
+@i^6986^Crimson Lotus
 @i^8146^Wicked Claw
+@i^8748^Double Mail Coif
 @i^9860^Archer's Cloak of the Bear
 @i^11164^Formula: Enchant Weapon - Lesser Beastslayer
 @i^11386^Squishy Basilisk Eye
@@ -120,7 +133,10 @@ GoldScout-export 9^r2c3izokiqey^3
 @q^3667^1:7:1
 @q^3771^1:0:0
 @q^3780^0:2:0
+@q^3782^0:2:0
 @q^3785^0:2:0
+@q^3786^0:2:0
+@q^3795^0:4:0
 @q^3798^0:4:0
 @q^3815^0:4:0
 @q^3864^2:7:1
@@ -128,12 +144,18 @@ GoldScout-export 9^r2c3izokiqey^3
 @q^4093^0:15:0
 @q^4306^1:7:1
 @q^4338^1:7:1
+@q^4435^1:12:0
+@q^4479^1:0:0
+@q^4480^1:0:0
+@q^4539^1:0:0
 @q^4585^0:15:0
 @q^4634^2:15:0
 @q^4791^1:0:0
 @q^5113^0:15:0
 @q^5637^1:7:1
+@q^6986^0:15:0
 @q^8146^1:7:1
+@q^8748^0:4:0
 @q^9860^2:4:0
 @q^11164^2:9:0
 @q^11386^0:15:0
@@ -150,6 +172,7 @@ GoldScout-export 9^r2c3izokiqey^3
 @q^274045^1:12:0
 @q^282713^2:4:0
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @c^2454^
@@ -382,6 +405,10 @@ GoldScout-export 9^r2c3izokiqey^3
 @a^2240^271:4
 @a^2241^271:5
 @a^2319^271:1
+@a^2572^135:2,155:15,175:16,195:1
+@a^2586^105:2,106:6,126:2
+@a^2587^106:7,126:1
+@a^2589^106:9,126:3
 @a^5622^92:1
 @a^14281^271:1
 @t^587^2:3
@@ -415,6 +442,10 @@ GoldScout-export 9^r2c3izokiqey^3
 @t^2240^4:60
 @t^2241^4:75
 @t^2319^1:1
+@t^2572^22:1933
+@t^2586^9:359
+@t^2587^8:377
+@t^2589^10:321
 @t^5622^1:36
 @t^14281^1:2
 @l^0^enUS
