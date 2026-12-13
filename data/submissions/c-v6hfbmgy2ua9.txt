@@ -1,4 +1,4 @@
-GoldScout-export 9^v6hfbmgy2ua9^28
+GoldScout-export 9^v6hfbmgy2ua9^29
 684^1^0^37^37^1434^0.5071^0.2075^1^Shadowmaw Panther^1688:1:1^
 750^3^0^42^43^1435^0.6519^0.7898^3^Marsh Inkspewer^7973:1:1,17058:2:2^
 751^5^0^43^44^1435^0.6265^0.8330^5^Marsh Flesheater^3928:1:1,4603:1:2,7973:2:2,17058:3:3,248694:1:1^
@@ -21,8 +21,12 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 2952^14^0^3^4^1412^0.5938^0.7989^14^Bristleback Quilboar^1369:1:1,1378:2:2,2589:3:3,2651:1:1,2653:1:1,4536:3:3,4770:10:10^
 2953^5^0^3^4^1412^0.6010^0.8096^5^Bristleback Shaman^1380:1:1,2589:2:2,4770:2:2^
 2955^10^0^1^2^1412^0.4761^0.8159^10^Plainstrider^2649:1:1,2650:1:1,4739:7:7,4740:7:7,4757:8:8,7096:2:2,7097:1:1^
+2956^1^0^7^7^1412^0.5045^0.6788^1^Adult Plainstrider^4759:1:1,7096:1:1,287505:1:1^
+2958^3^0^5^6^1412^0.4854^0.6823^3^Prairie Wolf^2672:1:1,4758:2:2^
 2961^13^0^3^3^1412^0.4444^0.8630^13^Mountain Cougar^1364:1:1,1369:1:1,1376:1:1,2210:1:1,2652:1:1,3363:1:1,4742:10:10,4865:4:4,7073:7:7,7074:3:3^
 2966^2^0^3^4^1412^0.5560^0.8655^2^Battleboar^117:1:1,7098:1:1^
+2970^1^0^8^8^1412^0.4149^0.5227^1^Swoop^4769:1:1,4775:1:1,4807:1:1,6889:1:1^
+2975^2^0^5^5^1412^0.5162^0.6948^2^Venture Co. Hireling^2589:1:1,2649:1:1^
 3098^11^0^1^2^1411^0.4315^0.6398^11^Mottled Boar^117:2:2,1364:1:1,1378:1:1,2652:1:1,4865:5:5,7098:5:5^
 3101^22^0^3^4^1411^0.4468^0.5537^22^Vile Familiar^117:5:5,159:2:2,1364:2:2,1368:1:1,1376:1:1,1378:1:1,2589:5:5,2649:1:1,2650:1:1,2653:1:1,3363:1:1^
 3102^10^0^3^4^1411^0.4413^0.5386^10^Felstalker^4865:3:3,7073:3:3,7074:5:5^
@@ -305,6 +309,7 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @i^2651^Flimsy Chain Bracers
 @i^2652^Flimsy Chain Cloak
 @i^2653^Flimsy Chain Gloves
+@i^2672^Stringy Wolf Meat
 @i^2777^Feeble Shortbow
 @i^3013^Scroll of Protection
 @i^3281^Battle Chain Gloves
@@ -355,12 +360,16 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @i^4740^Plainstrider Feather
 @i^4742^Mountain Cougar Pelt
 @i^4757^Cracked Egg Shells
+@i^4758^Prairie Wolf Paw
+@i^4759^Plainstrider Talon
+@i^4769^Trophy Swoop Quill
 @i^4770^Bristleback Belt
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4807^Swoop Gizzard
 @i^4813^Small Leather Collar
 @i^4814^Discolored Fang
 @i^4859^Burning Blade Medallion
@@ -401,6 +410,7 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
+@i^6889^Small Egg
 @i^7067^Elemental Earth
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
@@ -586,6 +596,7 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @i^282028^Broken Frond of Celastrus
 @i^284286^Battleguard Captain's Sticker
 @i^286008^Naga Spinefin
+@i^287505^Tender Strider Meat
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
@@ -624,6 +635,7 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @q^2651^0:4:0
 @q^2652^0:4:0
 @q^2653^0:4:0
+@q^2672^1:7:1
 @q^2777^0:2:0
 @q^3013^1:0:0
 @q^3281^1:4:0
@@ -674,12 +686,16 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @q^4740^1:12:0
 @q^4742^1:12:0
 @q^4757^0:15:0
+@q^4758^1:12:0
+@q^4759^1:12:0
+@q^4769^1:12:0
 @q^4770^1:12:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4807^1:12:0
 @q^4813^0:15:0
 @q^4814^0:15:0
 @q^4859^1:12:0
@@ -720,6 +736,7 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @q^6444^0:15:0
 @q^6530^1:0:0
 @q^6826^0:15:0
+@q^6889^1:7:1
 @q^7067^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
@@ -905,6 +922,7 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @q^282028^1:12:0
 @q^284286^2:2:0
 @q^286008^1:12:0
+@q^287505^1:12:0
 @m^1411^Durotar
 @m^1412^Mulgore
 @m^1419^Blasted Lands
@@ -2499,8 +2517,12 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @a^2952^311:3,312:6,331:4,332:1
 @a^2953^312:1,331:2,332:2
 @a^2955^328:2,329:8
+@a^2956^270:1
+@a^2958^269:2,270:1
 @a^2961^328:5,348:3,349:5
 @a^2966^330:1,351:1
+@a^2970^208:1
+@a^2975^270:2
 @a^3098^248:11
 @a^3101^208:11,228:4,229:7
 @a^3102^208:7,228:3
@@ -2707,8 +2729,11 @@ GoldScout-export 9^v6hfbmgy2ua9^28
 @t^2952^14:360
 @t^2953^5:141
 @t^2955^9:347
+@t^2958^2:111
 @t^2961^13:469
 @t^2966^2:246
+@t^2970^1:224
+@t^2975^2:57
 @t^3098^9:322
 @t^3101^18:408
 @t^3102^9:144

@@ -1,5 +1,5 @@
-GoldScout-export 9^xzbc7i8rwg67^3
-30^1^0^5^5^1429^0.4177^0.6710^1^Waldspinne^^
+GoldScout-export 9^xzbc7i8rwg67^7
+30^1^0^5^6^1429^0.4177^0.6710^1^Waldspinne^^
 95^1^0^12^12^1436^0.4076^0.4087^1^Schmugglerin der Defias^1737:1:1^
 123^18^0^13^14^1436^0.3620^0.3044^18^Bastard der Flusspfoten^1510:1:1,1511:1:1,1730:1:1,2589:5:8,6549:1:1,9747:1:1,211785:1:1^
 213^8^0^19^20^1431^0.3503^0.2333^8^Ausgehungerter Terrorwolf^893:1:1,1015:3:3,3199:1:1,3402:1:1,5635:2:2,6344:1:1^
@@ -62,6 +62,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @i^1777^Brokatschulterpolster
 @i^1813^Gesplitterter Bauernstecken
 @i^2079^Sergeants Kriegshammer der Heilung
+@i^2140^Schnitzmesser des Schattenschutzes
 @i^2203^Geiferkralles Hackbeil
 @i^2204^Geiferkralles Bratspieß
 @i^2251^Klebriges Spinnenbein
@@ -70,6 +71,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @i^2589^Leinenstoff
 @i^2592^Wollstoff
 @i^2677^Eberrippchen
+@i^2962^Brandlederbundhosen
 @i^2982^Seherhose
 @i^3172^Ebergedärme
 @i^3174^Spinnensekret
@@ -96,6 +98,8 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @i^6295^15-pfündiger Matschschnapper
 @i^6303^Rohe Glitschhautmakrele
 @i^6308^Roher Stoppelfühlerwels
+@i^6309^17-pfündiger Wels
+@i^6311^22-pfündiger Wels
 @i^6344^Formel: Armschiene - Schwache Willenskraft
 @i^6355^Stabile verschlossene Truhe
 @i^6357^Versiegelte Kiste
@@ -105,6 +109,8 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @i^6362^Roher Steinschuppenkabeljau
 @i^6508^Infanterieumhang
 @i^6549^Soldatenumhang
+@i^6643^Aufgedunsener glänzender Kleinfisch
+@i^6645^Aufgedunsener Matschschnapper
 @i^6889^Kleines Ei
 @i^8177^Übungsschwert
 @i^8365^Rohe Mithrilkopfforelle
@@ -152,6 +158,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @q^1777^0:4:0
 @q^1813^0:2:0
 @q^2079^2:2:0
+@q^2140^2:2:0
 @q^2203^2:2:0
 @q^2204^2:2:0
 @q^2251^1:7:1
@@ -160,6 +167,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2677^1:7:1
+@q^2962^2:4:0
 @q^2982^2:4:0
 @q^3172^1:7:1
 @q^3174^1:7:1
@@ -186,6 +194,8 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @q^6295^1:15:0
 @q^6303^1:7:1
 @q^6308^1:7:1
+@q^6309^1:15:0
+@q^6311^1:15:0
 @q^6344^2:9:0
 @q^6355^1:15:0
 @q^6357^1:15:0
@@ -195,6 +205,8 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @q^6362^1:7:1
 @q^6508^1:4:0
 @q^6549^1:4:0
+@q^6643^2:15:0
+@q^6645^2:15:0
 @q^6889^1:7:1
 @q^8177^1:2:0
 @q^8365^1:7:1
@@ -217,12 +229,19 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @m^1431^Dämmerwald
 @m^1433^Rotkammgebirge
 @m^1436^Westfall
+@m^1453^Stormwind
 @m^2548^Flusslande
+@c^118^
 @c^724^
 @c^733^
 @c^787^
+@c^858^
+@c^929^
 @c^1017^
 @c^1082^
+@c^1251^
+@c^1710^
+@c^2581^
 @c^2679^
 @c^2680^
 @c^2681^
@@ -280,6 +299,8 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^3490^
 @c^3491^
 @c^3492^
+@c^3530^
+@c^3531^
 @c^3575^
 @c^3576^
 @c^3577^
@@ -314,6 +335,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^3856^
 @c^3859^
 @c^3860^
+@c^3928^
 @c^4457^
 @c^4592^
 @c^4593^
@@ -344,6 +366,10 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^6316^
 @c^6338^
 @c^6350^
+@c^6450^
+@c^6451^
+@c^6452^
+@c^6453^
 @c^6657^
 @c^6730^
 @c^6731^
@@ -402,6 +428,8 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^7967^
 @c^7969^
 @c^8364^
+@c^8544^
+@c^8545^
 @c^8957^
 @c^9060^
 @c^9366^
@@ -487,6 +515,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^12797^
 @c^12798^
 @c^12802^
+@c^13446^
 @c^13851^
 @c^13927^
 @c^13928^
@@ -497,6 +526,8 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^13933^
 @c^13934^
 @c^13935^
+@c^14529^
+@c^14530^
 @c^15869^
 @c^15870^
 @c^15871^
@@ -527,6 +558,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^19168^
 @c^19169^
 @c^19170^
+@c^19440^
 @c^19690^
 @c^19691^
 @c^19692^
@@ -557,6 +589,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^22762^
 @c^22763^
 @c^22764^
+@c^23684^
 @c^210773^
 @c^210794^
 @c^211845^
@@ -590,6 +623,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^227887^
 @c^228125^
 @c^228230^
+@c^232433^
 @c^232436^
 @c^232438^
 @c^233490^
@@ -803,6 +837,14 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^251291^
 @c^251525^
 @c^252683^
+@c^255715^
+@c^255716^
+@c^255717^
+@c^255718^
+@c^255719^
+@c^255720^
+@c^255721^
+@c^255722^
 @c^263507^
 @c^263509^
 @c^263512^
@@ -860,8 +902,10 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^279263^
 @c^279264^
 @c^279265^
+@c^279940^
 @c^279944^
 @c^279948^
+@c^279951^
 @c^279952^
 @c^279955^
 @c^279957^
@@ -870,6 +914,7 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @c^279965^
 @c^279966^
 @c^279967^
+@c^279968^
 @c^279974^
 @c^279981^
 @c^279982^
@@ -942,7 +987,8 @@ GoldScout-export 9^xzbc7i8rwg67^3
 @t^14273^1:104
 @t^214456^1:49
 @t^272260^1:78
-@f^1429^0^594^225^118:1:1,2455:3:3,3200:1:1,6289:251:251,6291:331:331,6292:2:2,6294:2:2,6295:1:1,6508:1:1,8177:1:1^247:446,267:105,268:43
+@f^1429^0^1390^225^118:2:2,2455:9:9,2962:1:1,3200:1:1,6289:542:542,6291:813:813,6292:11:11,6294:6:6,6295:2:2,6508:1:1,6643:9:9,8177:1:1^247:1059,248:183,267:105,268:43
 @f^1436^0^18^225^6303:7:7,6358:4:4,6361:7:7^86:18
-@f^2548^0^470^225^3827:1:1,4603:89:89,6308:2:2,6355:2:2,6357:5:5,6358:65:65,6359:64:64,6362:230:230,8365:6:6,13422:3:6,21153:2:2,21228:1:1^187:1,207:10,215:220,255:3,274:1,312:153,313:11,353:71
+@f^1453^0^1191^225^858:6:6,2140:1:1,3385:1:1,6289:730:730,6291:189:189,6308:258:258,6309:3:3,6311:1:1,6645:2:2^232:480,233:618,355:93
+@f^2548^0^724^225^3827:1:1,4603:137:137,6308:2:2,6355:3:3,6357:6:6,6358:97:97,6359:99:99,6362:366:366,8365:6:6,13422:3:6,21153:2:2,21228:2:2^187:1,207:10,215:344,255:3,274:1,312:283,313:11,353:71
 @l^0^deDE
