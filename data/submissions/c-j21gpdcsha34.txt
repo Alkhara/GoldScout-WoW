@@ -1,39 +1,76 @@
-GoldScout-export 10^j21gpdcsha34^2
+GoldScout-export 10^j21gpdcsha34^3
+5232^1^0^42^43^1444^0.6110^0.5648^1^Schläger der Gordunni^4338:1:2^
+5234^5^0^43^44^1444^0.6020^0.5956^5^Raufer der Gordunni^3928:1:1,4338:2:3^
+5236^10^0^44^45^1444^0.5987^0.6866^10^Schamane der Gordunni^4018:1:1,4338:3:4,4637:1:1,213547:1:1^
+5238^1^0^45^46^1444^0.6089^0.6766^1^Kampfmeister der Gordunni^1645:1:1^
+5239^9^0^45^46^1444^0.5958^0.6997^9^Magierlord der Gordunni^1645:1:1,4338:3:4,9371:1:1^
+5240^11^0^43^44^1444^0.5993^0.6187^11^Hexenmeister der Gordunni^4306:2:2,4338:3:4^
+5245^13^0^44^45^1444^0.7464^0.6140^13^Wespe der Zukk'ash^6302:3:3,12031:1:1,18961:13:13,262889:1:1^
+5246^6^0^44^45^1444^0.7436^0.6126^6^Arbeiter der Zukk'ash^18961:6:6^
 5254^9^0^42^43^1444^0.7212^0.5538^9^Mystiker der Waldpfoten^4338:3:3,4599:1:1,248690:1:1,249882:1:1^
 5255^7^0^42^43^1444^0.7231^0.5584^7^Häscher der Waldpfoten^3962:1:1,4306:1:2,4338:3:5,4599:1:1^
 5258^8^0^43^44^1444^0.7247^0.5566^8^Alpha der Waldpfoten^4306:1:1,4338:3:5,6149:1:1^
 5278^17^0^43^45^1444^0.6876^0.4753^17^Grimmlingflitzer^4402:3:3,4460:5:5,9369:7:10,11474:1:1,14652:1:1^
+5300^7^0^43^44^1444^0.5588^0.6192^7^Fransenfederhippogryph^4589:1:1,5829:1:1,11417:1:1,11418:4:4^
 7725^7^0^42^43^1444^0.6930^0.4060^7^Räuberin der Grimmtotem^4338:2:3,4422:1:1,9460:5:6^
 7726^7^0^41^42^1444^0.6910^0.4157^7^Naturalist der Grimmtotem^4338:4:5,9460:6:10^
 7727^4^0^43^44^1444^0.6898^0.4160^4^Schamanin der Grimmtotem^4306:1:2,4338:1:1,9460:4:4^
+@i^1645^Mondbeerensaft
+@i^3928^Überragender Heiltrank
 @i^3962^Dicke Lederstiefel
+@i^4018^Gewetztes Claymore
 @i^4306^Seidenstoff
 @i^4338^Magiestoff
 @i^4402^Kleiner Flammenbeutel
 @i^4422^Rolle der Ausdauer III
 @i^4460^Zerfetztes Flügelnetz
+@i^4589^Lange elegante Feder
 @i^4599^Räucherschinkensteak
+@i^4637^Stahlschließkassette
+@i^5829^Rasiermesserscharfer Schnabel
 @i^6149^Großer Manatrank
+@i^6302^Zierlicher Insektenflügel
 @i^9369^Schillernder Grimmlingflitzerflügel
+@i^9371^Gordunnikugel
 @i^9460^Grimmtotemhorn
+@i^11417^Gefiederter Flügel
+@i^11418^Hohler Flügelknochen
 @i^11474^Grimmlingflitzerei
+@i^12031^Leitsteinhalskette des Naturschutzes
 @i^14652^Skorpashischärpe
+@i^18961^Zukk'ashknochenpanzer
+@i^213547^Schriftrolle: WELCH SCHWESTER
 @i^248690^Abgefangene Kiste: Weltliche Kräuter des Experten
 @i^249882^Rezept: Triagetee
+@i^262889^Versiegelte Verfügung des Experten
+@q^1645^1:0:0
+@q^3928^1:0:0
 @q^3962^0:4:0
+@q^4018^0:2:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4402^1:7:1
 @q^4422^1:0:0
 @q^4460^0:15:0
+@q^4589^1:7:1
 @q^4599^1:0:0
+@q^4637^2:15:0
+@q^5829^0:15:0
 @q^6149^1:0:0
+@q^6302^0:15:0
 @q^9369^1:12:0
+@q^9371^1:12:0
 @q^9460^1:12:0
+@q^11417^0:15:0
+@q^11418^0:15:0
 @q^11474^1:15:0
+@q^12031^2:4:0
 @q^14652^2:4:0
+@q^18961^1:12:0
+@q^213547^1:0:0
 @q^248690^1:0:1
 @q^249882^1:9:0
+@q^262889^3:0:0
 @m^1444^Feralas
 @c^724^
 @c^733^
@@ -764,17 +801,35 @@ GoldScout-export 10^j21gpdcsha34^2
 @c^279981^
 @c^279982^
 @c^286152^
+@a^5232^232:1
+@a^5234^232:3,251:2
+@a^5236^271:4,272:4,291:1,292:1
+@a^5238^272:1
+@a^5239^271:3,272:2,291:3,292:1
+@a^5240^232:4,251:4,271:3
+@a^5245^235:2,254:8,255:3
+@a^5246^235:1,254:4,255:1
 @a^5254^213:2,214:1,233:2,234:3,235:1
 @a^5255^213:1,214:1,233:1,234:3,235:1
 @a^5258^213:1,214:2,233:1,234:3,235:1
 @a^5278^173:1,193:16
+@a^5300^251:7
 @a^7725^153:4,154:1,173:1,193:1
 @a^7726^153:4,173:1,193:2
 @a^7727^153:2,173:1,193:1
+@t^5232^1:39
+@t^5234^5:123
+@t^5236^10:408
+@t^5238^1:52
+@t^5239^9:265
+@t^5240^11:384
+@t^5245^13:455
+@t^5246^5:93
 @t^5254^8:169
 @t^5255^7:622
 @t^5258^8:244
 @t^5278^14:267
+@t^5300^7:428
 @t^7725^7:645
 @t^7726^7:209
 @t^7727^4:90
