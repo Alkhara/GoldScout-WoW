@@ -18,7 +18,7 @@
 export const PAGE = /^[0-9a-f]{12}$/;
 const SUBMISSIONS = "https://raw.githubusercontent.com/Alkhara/GoldScout-WoW/main/data/submissions/";
 const CACHE_SECONDS = 600;        // accepted data changes at most hourly
-const HEADER = /^GoldScout-export ([2-9])\^[a-z0-9]{12}\^([1-9][0-9]{0,8})$/;
+const HEADER = /^GoldScout-export ([2-9]|[1-9][0-9])\^[a-z0-9]{12}\^([1-9][0-9]{0,8})$/;
 const ID = /^[1-9][0-9]{0,8}$/;
 // As tools/submission.py reads exports, so the page counts what the community data counts: items that come only
 // from picking pockets leave kill loot (PICKPOCKET_ONLY), and from an export older than FRESH_ROGUE_DUNGEONS of an

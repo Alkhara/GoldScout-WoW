@@ -147,7 +147,8 @@ local PER = { kill = L["kill"], pick = L["pick"], node = L["node"], skin = L["sk
 
 -- What a row's attempts are called in its tooltip.
 local function Attempts(per)
-  return (per == "pick" and L["picks"]) or (per == "catch" and L["catches"]) or L["kills"]
+  return (per == "pick" and L["picks"]) or (per == "catch" and L["catches"]) or (per == "skin" and L["skins"])
+    or L["kills"]
 end
 local function Per(per)
   return PER[per or "try"] or per
@@ -208,6 +209,8 @@ local function MobCellText(key, row)
     local text = row.source or ""
     if row.per == "pick" then
       text = text .. Gray(" (" .. L["Pickpocket"] .. ")")
+    elseif row.per == "skin" and row.npc then
+      text = text .. Gray(" (" .. L["Skinning"] .. ")")
     end
     return row.needsProfession and Gray(text) or text
   elseif key == "zone" then
@@ -445,7 +448,7 @@ local function FarmTooltip(row)
     end
     GameTooltip:AddLine(" ")
   end
-  if row.kind ~= "Learned" and row.kind ~= "Fish" and row.seenTrials and row.seenTrials > 0 then
+  if row.kind ~= "Learned" and row.kind ~= "Fish" and not row.confidence and row.seenTrials and row.seenTrials > 0 then
     GameTooltip:AddDoubleLine((L["Player data (%d %s)"]):format(row.seenTrials, Attempts(row.per)),
       Percent(row.seenRate or 0), 0.8, 0.8, 0.8, 1, 1, 1)
     if row.baseChance then

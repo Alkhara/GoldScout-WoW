@@ -230,7 +230,7 @@ def main():
     print("\nUpload server (companion), live")
     try:
         columns = "install_id, created_at, installs.updated_at AS updated_at, uploads, body, " \
-                  "substr(body, 18, 1) AS version"
+                  "substr(body, 18, instr(substr(body, 18), '^') - 1) AS version"   # "9", or "10"
         try:
             rows = wrangler_sql("SELECT %s, client, os, region FROM installs "
                                 "LEFT JOIN install_clients USING (install_id) LEFT JOIN install_os USING (install_id) "

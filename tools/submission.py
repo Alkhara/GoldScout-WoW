@@ -49,6 +49,11 @@ kills stay in a player's saved data. On an account that pickpockets, version 8
 shares only the dungeon loot recorded since that version started them over
 (Learn.lua FreshDungeons). From older exports of such an account, dungeon mobs
 are left out (fresh_rogue_dungeons).
+Version 10 adds what players skinned, one line per mob:
+  @s^npcID^skins^items     how many of that mob's corpses were skinned, and
+                           what came off them as "itemID:times:quantity". A
+                           mob's skins needn't be its kills (a group's corpses
+                           can be skinned too), so the mob needn't have a line.
 Versions 2 (no @ lines) and 3 are still accepted; version 1 (no install ID)
 isn't.
 """
@@ -58,12 +63,13 @@ import unicodedata
 from collections import defaultdict
 
 HEADER = "GoldScout-export"
-HEADER_RE = re.compile(r"^GoldScout-export ([2-9])\^([a-z0-9]{12})\^([1-9][0-9]{0,8})$")
+HEADER_RE = re.compile(r"^GoldScout-export ([2-9]|[1-9][0-9])\^([a-z0-9]{12})\^([1-9][0-9]{0,8})$")
 LOCALE_RE = re.compile(r"^[a-z]{2}[A-Z]{2}$")
 AREA_RE = re.compile(r"^\d{1,3}:\d{1,6}(?:,\d{1,3}:\d{1,6})*$")
 AREA_CELLS = 400            # a 20x20 grid
-KNOWN_VERSION = 9           # the newest export version this copy understands
-KNOWN_EXTRA = ("@i", "@m", "@c", "@q", "@l", "@a", "@f", "@t")
+KNOWN_VERSION = 10          # the newest export version this copy understands
+KNOWN_EXTRA = ("@i", "@m", "@c", "@q", "@l", "@a", "@f", "@t", "@s")
+SKINNING = 10               # from this version, @s lines: what players skinned
 NEWER_HEADER_RE = re.compile(r"^GoldScout-export (\d+)\^[a-z0-9]{12}\^[1-9][0-9]{0,8}$")
 ITEM_META_RE = re.compile(r"^([0-9]):([0-9]{1,2}):([01x])$")
 PACE_RE = re.compile(r"^([0-9]{1,6}):([0-9]{1,9})$")
@@ -159,6 +165,18 @@ class Fish:
                          ",".join("%d:%d" % pair for pair in sorted(self.a.items()))])
 
 
+class Skin:
+    """What came off one mob's corpses when players skinned them (version 10)."""
+    __slots__ = ("npc", "n", "i")
+
+    def __init__(self, npc, n, i):
+        self.npc, self.n, self.i = npc, n, i
+
+    def to_line(self):
+        return "^".join(["@s", str(self.npc), str(self.n),
+                         ",".join("%d:%d:%d" % (item, d, q) for item, (d, q) in sorted(self.i.items()))])
+
+
 class Result:
     def __init__(self):
         self.mobs = []
@@ -180,6 +198,7 @@ class Result:
         self.left_out = 0    # dungeon mobs fresh_rogue_dungeons() took out
         self.overfull = []   # NPC IDs whose line was left out: more loot than its corpses could hold (OVERFULL)
         self.fishing = []    # Fish from @f lines
+        self.skins = []      # Skin from @s lines (version 10)
         # Names keep_english_names() took out of a non-English export, kept apart for the website's
         # pages in that language: {"items": {itemID: name}, "maps": {...}, "mobs": {npcID: name}}.
         self.local_names = {}
@@ -197,6 +216,7 @@ class Result:
                 lines.append("@a^%d^%s" % (mob.npc, ",".join("%d:%d" % pair for pair in sorted(mob.a.items()))))
         lines += ["@t^%d^%d:%d" % (mob.npc, mob.t, mob.s) for mob in self.mobs if mob.t]
         lines += [fish.to_line() for fish in sorted(self.fishing, key=lambda f: (f.m, f.spot))]
+        lines += [skin.to_line() for skin in sorted(self.skins, key=lambda s: s.npc)]
         if self.locale:
             lines.append("@l^0^%s" % self.locale)
         return "\n".join(lines) + "\n"
@@ -375,6 +395,28 @@ def _parse_fish(line, line_no, result):
     result.fishing.append(Fish(map_id, spot, catches, skill, items, cells))
 
 
+def _parse_skin(fields, line_no, result):
+    """One @s line: how many of a mob's corpses were skinned, and what came off them."""
+    if result.version < SKINNING:
+        result.errors.append("Line %d: skinning lines need a version %d export." % (line_no, SKINNING))
+        return
+    if len(fields) != 4:
+        result.errors.append("Line %d: a skinning line has 4 fields separated by ^, found %d." % (line_no, len(fields)))
+        return
+    npc = _int(fields[1], "NPC ID", line_no, result, low=1)
+    skins = _int(fields[2], "skin count", line_no, result, low=1, high=MAX_ATTEMPTS)
+    if npc is None or skins is None:
+        return
+    items = _items(fields[3], "skinned items", skins, line_no, result)
+    if items is None or items is OVERFULL:
+        return      # OVERFULL: more than a corpse holds, so only this line is left out, as for a mob's
+    if any(skin.npc == npc for skin in result.skins):
+        result.errors.append("Line %d: NPC %d has more than one skinning line." % (line_no, npc))
+        return
+    if npc not in PLAYER_DEPLOYED:
+        result.skins.append(Skin(npc, skins, items))
+
+
 def _parse_pace(fields, line_no, result):
     """One @t line: how many kills of a mob were timed, and how long they took."""
     if result.version < 7:
@@ -405,6 +447,9 @@ def _parse_extra(line, line_no, result):
         return
     if fields[0] == "@t" and len(fields) == 3:
         _parse_pace(fields, line_no, result)
+        return
+    if fields[0] == "@s":
+        _parse_skin(fields, line_no, result)
         return
     if len(fields) != 3 or fields[0] not in ("@i", "@m", "@c", "@q", "@l", "@a"):
         result.errors.append("Line %d: expected @i, @q, @m, @c, @l or @a followed by an ID and a value." % line_no)
@@ -520,8 +565,8 @@ def parse(text):
     result.version, result.install_id, result.seq = int(match.group(1)), match.group(2), int(match.group(3))
     mob_lines = [(n, line) for n, line in enumerate(lines[1:], start=2) if not line.startswith("@")]
     extra_lines = [(n, line) for n, line in enumerate(lines[1:], start=2) if line.startswith("@")]
-    if not mob_lines and not any(line.startswith("@f^") for _, line in extra_lines):
-        result.errors.append("The export has no mobs or fishing in it.")
+    if not mob_lines and not any(line.startswith(("@f^", "@s^")) for _, line in extra_lines):
+        result.errors.append("The export has no mobs, fishing or skinning in it.")
         return result
     if len(mob_lines) > MAX_MOBS:
         result.errors.append("The export has more than %d mobs." % MAX_MOBS)

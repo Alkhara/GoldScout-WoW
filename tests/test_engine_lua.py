@@ -220,6 +220,46 @@ class FarmRulesTests(unittest.TestCase):
         self.assertIsNone(own.paceTimed)
         self.assertAlmostEqual(own.perHour, default.perHour * 90 / 70)
 
+    # -- Skinning per mob ------------------------------------------------------
+    def skinner(self, rank=300):
+        self.ns.Professions.Skills = self.lua.eval("function() return { [393] = { rank = %d } } end" % rank)
+
+    def test_a_rare_skin_is_a_skin_row_for_its_mob(self):
+        # Warbear Leather off Shardtooth Maulers: one row for the mob, at its chance per skin. The level's
+        # regular leather (Rugged Leather) keeps its band row and isn't repeated per mob.
+        self.skinner()
+        self.fake.level = 55
+        self.item(15419, price=50000, ilvl=55, name="Warbear Leather")
+        self.item(8170, price=2000, ilvl=50, name="Rugged Leather")
+        self.drops(7443, kills=20, items={}, name="Shardtooth Mauler", levels=(55, 56))
+        self.ns.db.skins[7443] = self.lua.eval("{ n = 20, i = { [8170] = { d = 20, q = 40 }, [15419] = { d = 2, q = 2 } } }")
+        self.ns.COMMUNITY_SKIN[7443] = self.lua.eval("{ n = 80, i = { [8170] = { d = 80, q = 160 }, [15419] = { d = 6, q = 6 } } }")
+        farms = self.ns.Engine.Farms(self.ns.Engine)
+        skins = [row for row in farms.values() if row.kind == "Skin" and row.npc]
+        self.assertEqual([(row.item, row.npc, row.per) for row in skins], [(15419, 7443, "skin")])
+        row = skins[0]
+        self.assertEqual((row.source, row.seenTrials), ("Shardtooth Mauler", 100))
+        self.assertAlmostEqual(row.chance, 0.08)
+        self.assertAlmostEqual(row.each, 50000 * 0.95 * 8 / 102)   # skinned / (skins + 2), less the AH cut
+        self.assertAlmostEqual(row.hour, row.each * row.perHour)
+        self.assertEqual(row.hunt.per, "skin")
+        self.assertIn(("Skin", 8170), self.rows())                 # the band row is still there
+        mob = next(m for m in self.ns.Engine.MobFarms(self.ns.Engine, farms).values() if m.npc == 7443)
+        self.assertEqual(mob.per, "skin")                          # By mob: apart from the mob's drops
+
+    def test_skin_rows_follow_skill_and_levels(self):
+        self.item(15419, price=50000, ilvl=55, name="Warbear Leather")
+        self.drops(7443, kills=20, items={}, name="Shardtooth Mauler", levels=(55, 56))
+        self.ns.db.skins[7443] = self.lua.eval("{ n = 20, i = { [15419] = { d = 2, q = 2 } } }")
+        self.fake.level = 55
+        self.assertNotIn(("Skin", 15419), self.rows())             # no Skinning, Other professions off
+        self.skinner(rank=150)
+        self.assertNotIn(("Skin", 15419), self.rows())             # too low to skin a level 55
+        self.skinner(rank=300)
+        self.assertIn(("Skin", 15419), self.rows())
+        self.fake.level = 30
+        self.assertNotIn(("Skin", 15419), self.rows())             # far above you
+
     def test_hunting_an_item_marks_every_mob_dropping_it_in_the_zone(self):
         self.item(2673, price=30000, ilvl=12, name="Coyote Meat")
         self.drops(833, kills=40, items={2673: 16}, name="Coyote Packleader", levels=(11, 12))

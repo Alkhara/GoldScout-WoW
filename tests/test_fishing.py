@@ -106,7 +106,7 @@ class CatchTests(unittest.TestCase):
         self.assertEqual(result.fishing[1].i, {6358: (1, 2)})
         self.assertEqual(result.map_names, {1413: "Zone 1413"})
         self.assertEqual(submission.parse(result.text()).text(), result.text())   # rebuilds identically
-        _, _, mobs_back, fishing = self.ns.Community.ParseExport(text)
+        _, _, mobs_back, fishing, _ = self.ns.Community.ParseExport(text)
         self.assertEqual(fishing[1413][180683].i[6358].q, 2)
 
     def test_long_sessions_export_within_the_limit(self):
@@ -159,7 +159,7 @@ class SubmissionTests(unittest.TestCase):
         self.assertIn("need a version 5 export", " ".join(old.errors))
 
     def test_an_export_needs_mobs_or_fishing(self):
-        self.assertIn("no mobs or fishing", " ".join(self.parse("@l^0^enUS").errors))
+        self.assertIn("no mobs, fishing or skinning", " ".join(self.parse("@l^0^enUS").errors))
 
 
 class MergeTests(unittest.TestCase):

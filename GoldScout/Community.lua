@@ -11,7 +11,8 @@ local _, ns = ...
 local Community = {}
 ns.Community = Community
 
-Community.HEADER_PATTERN = "^GoldScout%-export [2-9]%^(%w+)%^(%d+)$"
+-- Versions 2 and later; ParseExport turns down version 1, which had no install ID.
+Community.HEADER_PATTERN = "^GoldScout%-export (%d+)%^(%w+)%^(%d+)$"
 Community.DEFAULT_CAP = 1000
 
 local function Round(value)
@@ -47,19 +48,20 @@ local function Cells(text)
   return cells
 end
 
--- Export text -> install ID, snapshot number, { [npcID] = mob }, and what was
--- fished up: { [uiMapID] = { [spot] = { n, s, i, a } } } from its @f lines.
+-- Export text -> install ID, snapshot number, { [npcID] = mob }, what was
+-- fished up: { [uiMapID] = { [spot] = { n, s, i, a } } } from its @f lines,
+-- and what was skinned: { [npcID] = { n, i } } from its @s lines.
 -- Returns nil for anything that isn't a version 2 or later export.
 function Community.ParseExport(text)
   local lines = {}
   for line in tostring(text or ""):gmatch("[^\r\n]+") do
     lines[#lines + 1] = line
   end
-  local install, seq = (lines[1] or ""):match(Community.HEADER_PATTERN)
-  if not install then
+  local version, install, seq = (lines[1] or ""):match(Community.HEADER_PATTERN)
+  if not install or tonumber(version) < 2 then
     return nil
   end
-  local mobs, fishing = {}, {}
+  local mobs, fishing, skins = {}, {}, {}
   for i = 2, #lines do
     local f = Split(lines[i])
     local npcID = tonumber(f[1])
@@ -67,6 +69,8 @@ function Community.ParseExport(text)
       local map, spot = tonumber(f[2]), tonumber(f[3])
       fishing[map] = fishing[map] or {}
       fishing[map][spot] = { n = tonumber(f[4]) or 0, s = tonumber(f[5]) or 0, i = Items(f[6]), a = Cells(f[7]) }
+    elseif #f == 4 and f[1] == "@s" and tonumber(f[2]) then
+      skins[tonumber(f[2])] = { n = tonumber(f[3]) or 0, i = Items(f[4]) }
     elseif #f == 12 and npcID then
       mobs[npcID] = {
         k = tonumber(f[2]) or 0, p = tonumber(f[3]) or 0, m = tonumber(f[6]) or 0,
@@ -75,7 +79,7 @@ function Community.ParseExport(text)
       }
     end
   end
-  return install, tonumber(seq), mobs, fishing
+  return install, tonumber(seq), mobs, fishing, skins
 end
 
 -- What one player's mob counts add to the community data, after the same
@@ -177,6 +181,22 @@ function Community.SubtractFish(community, fishing, cap)
   end
 end
 
+-- Takes one player's skinning back out of ns.COMMUNITY_SKIN, in place, after
+-- the same per-player cap tools/merge_data.py applies.
+function Community.SubtractSkins(community, skins, cap)
+  cap = cap or Community.DEFAULT_CAP
+  for npcID, own in pairs(skins or {}) do
+    local entry = community and community[npcID]
+    if entry and (own.n or 0) > 0 then
+      entry.n = math.max(0, (entry.n or 0) - math.min(own.n, cap))
+      SubtractItems(entry.i, Scaled(own.i, math.min(1, cap / own.n)))
+      if entry.n == 0 then
+        community[npcID] = nil
+      end
+    end
+  end
+end
+
 -- Every item recorded from one mob, for its drop rates window: one or more
 -- drop records for it (your own, the community's; either may be nil), corpse
 -- loot or, with pick, pickpocketing. Returns the kills (or picks) behind it and
@@ -263,16 +283,17 @@ end
 
 -- Removes your own shared loot (and fishing) from ns.COMMUNITY and
 -- ns.COMMUNITY_FISH. exports is GoldScoutDB.exports; drops and fish are
--- GoldScoutDB.drops and .fish for the fallback. Returns "snapshot", "estimate"
--- or nil (nothing of yours is in the community data).
-function Community.RemoveOwn(community, sources, cap, install, exports, drops, fishCommunity, fish)
+-- GoldScoutDB.drops and .fish for the fallback, and skinCommunity and skins
+-- the same for skinning. Returns "snapshot", "estimate" or nil (nothing of
+-- yours is in the community data).
+function Community.RemoveOwn(community, sources, cap, install, exports, drops, fishCommunity, fish, skinCommunity, skins)
   local included = install and sources and sources[install]
   if not included then
     return nil
   end
   local text = exports and exports.list and exports.list[included]
   if text then
-    local _, _, mobs, fishing = Community.ParseExport(text)
+    local _, _, mobs, fishing, skinned = Community.ParseExport(text)
     if mobs and (tonumber(text:match("^GoldScout%-export (%d+)")) or 0) < 8 then
       -- As tools/submission.py fresh_rogue_dungeons: from an older export of an account that pickpockets, the
       -- community data has no dungeon mobs, so there's nothing of yours to take back out of theirs.
@@ -289,6 +310,7 @@ function Community.RemoveOwn(community, sources, cap, install, exports, drops, f
     if mobs then
       Community.Subtract(community, mobs, cap)
       Community.SubtractFish(fishCommunity, fishing, cap)
+      Community.SubtractSkins(skinCommunity, skinned, cap)
       return "snapshot"
     end
   end
@@ -296,5 +318,6 @@ function Community.RemoveOwn(community, sources, cap, install, exports, drops, f
   -- everything you've looted, which can only undercount your newest loot.
   Community.Subtract(community, Community.MobsFromDrops(drops), cap)
   Community.SubtractFish(fishCommunity, fish, cap)
+  Community.SubtractSkins(skinCommunity, skins, cap)
   return "estimate"
 end

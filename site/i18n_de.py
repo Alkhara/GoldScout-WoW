@@ -396,4 +396,33 @@ DE = {
         "Das Ziel jedes Gebiets: jeder dort erfasste Gegner mit verlässlichen Dropraten (%d+ Kills), mit "
         "Meilensteinen bei 10%%, 25%%, 50%% und 75%%. %d von %d Gebieten geschafft, %d über einem Meilenstein. Am "
         "wenigsten erfasste zuerst; Gebiete, in denen noch niemand gelootet hat, fehlen.",
+    # -- skinning (export version 10) ---------------------------------------------------------
+    "Per skin":
+        "Pro Häutung",
+    "Skinning":
+        "Kürschnerei",
+    "Chance per skin, over %d skins. Skinning comes on top of the drops.":
+        "Chance pro Häutung, aus %d Häutungen. Kürschnerei kommt zur Beute hinzu.",
+    "Skinned from":
+        "Gehäutet von",
+    "Skins":
+        "Häutungen",
+    "Gold per skin":
+        "Gold pro Häutung",
+    "One skin per kill, at how fast GoldScout players kill each mob, or %d kills an hour until enough kills are timed. In game, GoldScout works it out for your character and level.":
+        "Eine Häutung pro Kill, so schnell, wie GoldScout-Spieler jeden Gegner töten, oder %d Kills pro Stunde, bis genug Kills gemessen sind. Im Spiel rechnet GoldScout das für deinen Charakter und deine Stufe aus.",
+    "skins":
+        "Häutungen",
+    "GoldScout players have skinned it from %d mob;":
+        "GoldScout-Spieler haben es von %d Gegner gehäutet;",
+    "GoldScout players have skinned it from %d mobs;":
+        "GoldScout-Spieler haben es von %d Gegnern gehäutet;",
+    "the best farm is %s%s, which gave it on %s of %s skins":
+        "die beste Farm ist %s%s, mit dem Gegenstand bei %s von %s Häutungen",
+    "%s is skinned from %s (%s)%s in WoW Forever. Rates counted from GoldScout players' skinning.":
+        "%s wird von %s (%s)%s in WoW Forever gehäutet. Raten aus der Kürschnerei von GoldScout-Spielern gezählt.",
+    "It's also skinned from %d mob.":
+        "Gehäutet wird es außerdem von %d Gegner.",
+    "It's also skinned from %d mobs.":
+        "Gehäutet wird es außerdem von %d Gegnern.",
 }

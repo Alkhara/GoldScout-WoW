@@ -400,7 +400,10 @@ def build(now, api, admin, mine):
         if "body" not in upload:
             upload["body"] = stored_export(upload.get("install_id", ""))
     installs = [u for u in uploads if "created_at" in u]
-    rows = [dict(u, version=(u.get("body") or "")[17:18]) for u in installs]
+    def export_version(body):
+        match = re.match(r"GoldScout-export (\d+)\^", body or "")
+        return match.group(1) if match else ""
+    rows = [dict(u, version=export_version(u.get("body"))) for u in installs]
     players = stats.player_rows(rows, mine)
     snapshot["players"] = players
     snapshot["growth"] = growth(installs, now)

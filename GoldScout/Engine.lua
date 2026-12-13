@@ -22,6 +22,8 @@ local SORT_HOUR = 1e12   -- copper: 100 million gold
 -- Gold per hour from player data uses drops / (attempts + this), so a lucky
 -- first drop doesn't top the list; it fades out as attempts add up.
 local CAUTION_ATTEMPTS = 2
+-- Gray junk that comes with skinning: never a row of its own.
+local RUINED_LEATHER_SCRAPS = 2934
 -- How far above your level Market rows still show (dimmed past the usual window).
 local MARKET_ABOVE_LEVELS = 10
 
@@ -1112,6 +1114,65 @@ local function BuildFarms(self)
         }
       end
     end
+
+    -- Mobs players have skinned something else from (Warbear Leather, Devilsaur Leather, scales): a row for
+    -- each such item and mob, at its chance per skin, from your skinning and the community's. The level's
+    -- regular leather and hides have the rows above. One skin per kill, at the mob's kill pace.
+    local skinned = {}
+    for npcID in pairs(ns.db.skins or {}) do
+      skinned[npcID] = true
+    end
+    for npcID in pairs(ns.COMMUNITY_SKIN or {}) do
+      skinned[npcID] = true
+    end
+    for npcID in pairs(skinned) do
+      Yield()
+      local ownSkins, sharedSkins = ns.Learn:SkinEntry(npcID), ns.COMMUNITY_SKIN and ns.COMMUNITY_SKIN[npcID]
+      local skins = ((ownSkins and ownSkins.n) or 0) + ((sharedSkins and sharedSkins.n) or 0)
+      local own, shared = ns.Learn:Entry(npcID), ns.COMMUNITY[npcID]
+      local knownLevel = (own and own.lmin) or (shared and shared.lmin)
+      local minLevel = knownLevel or level
+      local maxLevel = (own and own.lmax) or (shared and shared.lmax) or minLevel
+      local zoneMap = (shared and shared.m) or (own and own.m)
+      local inWindow = (knownLevel and minLevel <= MaxSkinnableLevel(rank) and InWindow(minLevel, maxLevel))
+        or (not knownLevel and settings.showAllLevels)
+      if skins >= LEARNED_MIN_KILLS and inWindow and (settings.showDungeons or not InDungeon(zoneMap)) then
+        local zone = MapName(zoneMap) or L["where players loot it"]
+        local mob = ns.MobName(npcID, own and own.n, shared and shared.n)
+        local found = {}
+        for _, entry in ipairs({ ownSkins or {}, sharedSkins or {} }) do
+          for itemID, stat in pairs(entry.i or {}) do
+            if not gathered[itemID] and itemID ~= RUINED_LEATHER_SCRAPS then
+              local item = found[itemID] or { d = 0, q = 0 }
+              item.d, item.q = item.d + (stat.d or 0), item.q + (stat.q or 0)
+              found[itemID] = item
+            end
+          end
+        end
+        for itemID, stat in pairs(found) do
+          local net, listed, age = NetPrice(itemID)
+          if net and stat.d >= 1 then
+            local rate = math.min(1, stat.d / skins)
+            local each = net * (stat.d / (skins + CAUTION_ATTEMPTS)) * math.max(1, stat.q / stat.d)
+            local confidence = Engine.Confidence(skins)
+            local note = (L["Skinned %d times in %d skins by GoldScout players. It comes on top of the mob's "
+              .. "drops and its regular leather."]):format(stat.d, skins)
+            if confidence.min < 15 then
+              note = note .. L[" Gold per hour uses a cautious rate until more skins are recorded."]
+            end
+            local kills, timed = Kills((minLevel + maxLevel) / 2, npcID)
+            rows[#rows + 1] = {
+              kind = "Skin", item = itemID, source = mob, zone = zone,
+              lvl = knownLevel and LevelText(minLevel, maxLevel) or nil, chance = rate, per = "skin",
+              seenRate = rate, seenTrials = skins, confidence = confidence,
+              each = each, hour = each * kills, npc = npcID, perHour = kills, paceTimed = timed,
+              listed = listed, age = age, needsProfession = not skinning, note = note,
+              hunt = MobHunt("Skin:" .. npcID .. ":" .. itemID, "skin", itemID, rate, mob, zone, npcID, nil),
+            }
+          end
+        end
+      end
+    end
   end
 
   FishRows(rows, settings, skills)
@@ -1346,7 +1407,7 @@ function Engine:MobFarms(rows)
   for _, row in ipairs(rows) do
     local key
     if row.npc then
-      key = (row.per == "pick" and "Pick:" or "Mob:") .. row.npc
+      key = ((row.per == "pick" and "Pick:") or (row.per == "skin" and "Skin:") or "Mob:") .. row.npc
     elseif row.kind ~= "Market" then
       key = row
     end

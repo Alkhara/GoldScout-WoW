@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **Rare skins per mob:** GoldScout now records what you skin from each mob, so skins like Warbear Leather, Devilsaur Leather and scales show up on the Farm tab as their own rows (with Skinning, or **Other profs** ticked), at their real chance per skin from that mob. The website's mob and item pages show them too. Shared data starts with this version, so rates fill in as skinners share. Skins also no longer count as a kill when GoldScout misses the Skinning cast, which had made some rare skins look like rare drops.
+
 ## v0.12.94
 
 - **Target dummies are no longer farms:** Engineering's target dummies are put down by players, and looting one gives back some of the parts it's made from, so the Advanced Target Dummy could show up as a top place to farm Fused Wiring. GoldScout no longer records them, clears any you've already looted, and the community data and website leave them out.

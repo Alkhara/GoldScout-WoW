@@ -385,7 +385,7 @@ def collect_uploads(uploads_path):
             print("reject upload %s" % install[:12])
             continue
         path = SUBMISSIONS / ("c-%s.txt" % install)
-        if not result.mobs and not result.fishing:
+        if not result.mobs and not result.fishing and not result.skins:
             # Only a pickpocketer's dungeon mobs from before export version 8, which aren't shared.
             print("skip upload %s: nothing to share yet" % install[:12])
             continue

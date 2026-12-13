@@ -120,7 +120,7 @@ class CommunityLuaTests(unittest.TestCase):
 
     def test_parse_export_matches_python(self):
         lua, ns = self.load(OTHER)
-        install, seq, mobs, _ = ns.Community.ParseExport(OTHER)
+        install, seq, mobs, _, _ = ns.Community.ParseExport(OTHER)
         self.assertEqual((install, seq), ("otherotherot", 2))
         self.assertEqual(mobs[3812].k, 40)
         self.assertEqual((mobs[3812].i[3010].d, mobs[3812].i[3010].q), (25, 26))
@@ -223,7 +223,7 @@ class SnapshotLuaTests(unittest.TestCase):
         learn = self.ns.Learn
         text, count, _ = learn.ExportString(learn)
         self.assertEqual(count, 2)
-        self.assertTrue(text.startswith("GoldScout-export 9^"))   # no old companion here
+        self.assertTrue(text.startswith("GoldScout-export 10^"))   # no old companion here
         result = submission.parse(text)
         self.assertEqual(result.errors, [])
         self.assertEqual(result.item_meta, {3010: (1, 7, True)})
@@ -231,7 +231,7 @@ class SnapshotLuaTests(unittest.TestCase):
         self.assertEqual(result.map_names, {1440: "Ashenvale"})
         self.assertEqual(result.crafted, {2996})
         # The client's own parser skips the @ lines and still reads both mobs.
-        install, seq, mobs, _ = self.ns.Community.ParseExport(text)
+        install, seq, mobs, _, _ = self.ns.Community.ParseExport(text)
         self.assertEqual((install, seq), (self.ns.db.installID, result.seq))
         self.assertEqual(sorted(mobs.keys()), [3812, 3814])
 
@@ -409,6 +409,64 @@ class LootCountingLuaTests(unittest.TestCase):
         self.ns.events["UNIT_SPELLCAST_SUCCEEDED"]("player", None, 1752)   # Sinister Strike
         self.loot(BEAR, 3730)
         self.assertEqual(self.bear(), (1, {3730: 1}))
+
+    # -- Skinning, per mob (export version 10) ------------------------------------------------------------
+    WARBEAR = 15419   # Warbear Leather: a rare skin, not a level band's leather
+
+    def skin_cast(self):
+        self.ns.events["UNIT_SPELLCAST_SUCCEEDED"]("player", None, 8613)
+
+    def skins(self, npc=3809):
+        entry = self.ns.db.skins[npc]
+        return (entry.n, {item: (stat.d, stat.q) for item, stat in entry.i.items()}) if entry else None
+
+    def test_skinning_is_recorded_per_mob_apart_from_its_kills(self):
+        self.loot(BEAR, 3730)
+        self.skin_cast()
+        self.loot(BEAR, 2318, self.WARBEAR)          # the same corpse, skinned
+        self.assertEqual(self.bear(), (1, {3730: 1}))
+        self.assertEqual(self.skins(), (1, {2318: (1, 1), self.WARBEAR: (1, 1)}))
+        self.loot(BEAR, 2318, self.WARBEAR)          # its window again: still one skin
+        self.assertEqual(self.skins(), (1, {2318: (1, 1), self.WARBEAR: (1, 1)}))
+        self.assertIn("LOOT_ACTION", list(self.ns.fired.values()))
+
+    def test_herbs_or_ore_from_a_corpse_arent_skins(self):
+        self.ns.events["UNIT_SPELLCAST_SUCCEEDED"]("player", None, 2366)   # Herb Gathering
+        self.loot(BEAR, 2447)
+        self.assertIsNone(self.skins())
+        self.assertEqual(self.bear(), (None, {}))
+
+    def test_a_rare_skin_without_the_cast_is_a_skin_once_players_have_skinned_it(self):
+        self.game.now = 500
+        self.loot(BEAR, self.WARBEAR)                # nobody has skinned it yet: a kill that dropped it
+        self.assertEqual(self.bear(), (1, {self.WARBEAR: 1}))
+        self.ns.COMMUNITY_SKIN[7443] = self.lua.eval("{ n = 10, i = { [15419] = { d = 1, q = 1 } } }")
+        self.ns.handlers["DB_READY"]()
+        self.game.now = 600
+        self.loot(BEAR2, self.WARBEAR)               # now a skin, not a second kill
+        self.assertEqual(self.bear(), (1, {self.WARBEAR: 1}))
+        self.assertEqual(self.skins(), (1, {self.WARBEAR: (1, 1)}))
+
+    def test_skinning_goes_out_in_the_export(self):
+        self.skin_cast()
+        self.loot(BEAR, 2318, self.WARBEAR)          # skinned someone else's kill: no kill of yours
+        text = self.ns.Learn.Snapshot(self.ns.Learn)[0]
+        self.assertTrue(text.startswith("GoldScout-export 10^"))
+        result = submission.parse(text)
+        self.assertEqual(result.errors, [])
+        self.assertEqual(result.mobs, [])
+        self.assertEqual([(s.npc, s.n, s.i) for s in result.skins], [(3809, 1, {2318: (1, 1), self.WARBEAR: (1, 1)})])
+        install, _, _, _, skins = self.ns.Community.ParseExport(text)
+        self.assertEqual(skins[3809].n, 1)
+
+    def test_your_own_skinning_comes_back_out_of_the_community_data(self):
+        community = self.lua.eval("{ [7443] = { n = 50, i = { [15419] = { d = 5, q = 5 } } },"
+                                  " [7444] = { n = 3, i = { [15419] = { d = 1, q = 1 } } } }")
+        own = self.lua.eval("{ [7443] = { n = 10, i = { [15419] = { d = 2, q = 2 } } },"
+                            " [7444] = { n = 3, i = { [15419] = { d = 1, q = 1 } } } }")
+        self.ns.Community.SubtractSkins(community, own, 1000)
+        self.assertEqual((community[7443].n, community[7443].i[15419].d), (40, 3))
+        self.assertIsNone(community[7444])
 
     def test_a_target_dummy_isnt_a_kill(self):
         # Put down by a player and looted for the parts it's made from: not a mob to farm.
