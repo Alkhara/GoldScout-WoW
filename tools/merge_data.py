@@ -249,6 +249,22 @@ def merge_skins(submissions, max_per_player):
     return merged
 
 
+# Rare spawns players have confirmed, flagged before enough exports say so: 7:XT. GoldScout/Learn.lua's
+# ns.RARE_SPAWNS has the same list.
+RARE_SPAWNS = frozenset((14224,))
+RARE_MIN_PLAYERS = 2        # players whose game called a mob rare before it's left out of farms for everyone
+
+
+def merge_rares(rares):
+    """The mobs at least RARE_MIN_PLAYERS players' games called rare spawns, plus RARE_SPAWNS: one player
+    can't hide a mob from everyone's Farm tab."""
+    seen = defaultdict(int)
+    for found in rares:
+        for npc in found:
+            seen[npc] += 1
+    return set(RARE_SPAWNS) | {npc for npc, players in seen.items() if players >= RARE_MIN_PLAYERS}
+
+
 def lua_items(items):
     parts = ["[%d] = { d = %d, q = %d }" % (item_id, d, q) for item_id, (d, q) in sorted(items.items())]
     return "{ " + ", ".join(parts) + " }" if parts else "{}"
@@ -258,7 +274,8 @@ def lua_string(text):
     return '"' + text.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def write_lua(merged, min_attempts, path, contributors, sources=None, cap=1000, crafted=(), fish=None, skins=None):
+def write_lua(merged, min_attempts, path, contributors, sources=None, cap=1000, crafted=(), fish=None, skins=None,
+              rares=()):
     out = [
         "-- GoldScout community data: drop rates and spawn spots collected by players",
         "-- with /gscout export and combined by tools/merge_data.py. Generated file;",
@@ -327,6 +344,12 @@ def write_lua(merged, min_attempts, path, contributors, sources=None, cap=1000, 
             out.append("  [%d] = { n = %d, i = %s }," % (npc, entry["n"], lua_items(entry["i"])))
     out.append("}")
     out.append("")
+    out.append("-- Rare spawns (NPC IDs): left out of the Farm tab unless Show rare spawns is on.")
+    out.append("ns.COMMUNITY_RARE = {")
+    for npc in sorted(rares):
+        out.append("  [%d] = true," % npc)
+    out.append("}")
+    out.append("")
     out.append("-- The export snapshot of each install included above, so a player's own")
     out.append("-- client can take its shared loot back out (see Community.lua).")
     out.append("ns.COMMUNITY_SOURCES = {")
@@ -363,11 +386,12 @@ def main():
     crafted = set().union(*(result.crafted for result in submissions)) if submissions else set()
     fish = merge_fish([result.fishing for result in submissions], args.max_per_player)
     skins = merge_skins([result.skins for result in submissions], args.max_per_player)
+    rares = merge_rares([getattr(result, "rares", {}) for result in submissions])
     kept = write_lua(merged, args.min_attempts, TARGET, len(submissions), sources_of(submissions),
-                     args.max_per_player, crafted, fish, skins)
-    print("Wrote %s: %d mobs, %d fishing spots and %d skinned mobs from %d submission(s)."
+                     args.max_per_player, crafted, fish, skins, rares)
+    print("Wrote %s: %d mobs, %d fishing spots, %d skinned mobs and %d rare spawns from %d submission(s)."
           % (TARGET, kept, sum(1 for entry in fish.values() if entry["n"] >= args.min_attempts),
-             sum(1 for entry in skins.values() if entry["n"] >= args.min_attempts), len(submissions)))
+             sum(1 for entry in skins.values() if entry["n"] >= args.min_attempts), len(rares), len(submissions)))
 
 
 if __name__ == "__main__":

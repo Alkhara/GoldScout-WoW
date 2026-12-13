@@ -53,8 +53,8 @@
 const MAX_BYTES = 250000;
 const MAX_LINES = 1 + 1500 + 20000; // header, mobs, @ lines (names, item details, crafted items, areas, fishing)
 const HEADER = /^GoldScout-export (?:[2-9]|[1-9][0-9])\^([a-z0-9]{12})\^([1-9][0-9]{0,8})$/;
-// @t (version 7): kill times, @t^npcID^kills:seconds.
-const EXTRA_LINE = /^@[imcqlat]\^[0-9]{1,9}\^[^^]*$/;
+// @t (version 7): kill times, @t^npcID^kills:seconds. @r (version 11): a rare spawn, @r^npcID^rank.
+const EXTRA_LINE = /^@[imcqlatr]\^[0-9]{1,9}\^[^^]*$/;
 // Fishing: @f^uiMapID^spot^catches^skill^items^cells (tools/submission.py checks the rest).
 const FISH_LINE = /^@f\^[0-9]{1,9}\^[0-9]{1,9}\^[0-9]{1,9}\^[0-9]{1,3}\^[0-9:,]*\^[0-9:,]*$/;
 // Skinning (version 10): @s^npcID^skins^items (tools/submission.py checks the rest).

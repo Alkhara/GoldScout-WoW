@@ -775,6 +775,9 @@ function Hunt:UnitLines(npcID)
   if session and session.target.npcs[npcID] then
     lines[#lines + 1] = L["|cff40ff40You're hunting this mob.|r"]
   end
+  if ns.Learn.IsRare(npcID) then
+    lines[#lines + 1] = L["Rare spawn: left out of the Farm tab"]
+  end
   local _, class = UnitClass("player")
   for _, farm in ipairs(ns.FARMS_BY_NPC[npcID] or {}) do
     local entry = farm.entry
@@ -826,15 +829,21 @@ if TooltipDataProcessor and TooltipDataProcessor.AddTooltipPostCall and Enum.Too
     if tooltip ~= GameTooltip or (tooltip.IsForbidden and tooltip:IsForbidden()) then
       return
     end
-    if not ns.db or not ns.db.settings.unitTooltips then
+    if not ns.db then
       return
     end
-    local _, npcID = ns.ParseGUID(data and data.guid)
+    local kind, npcID = ns.ParseGUID(data and data.guid)
     if not npcID then
       return
     end
     local _, unit = tooltip:GetUnit()
     unit = ns.Plain(unit)
+    if kind == "Creature" and type(unit) == "string" then
+      ns.Learn:NoteRank(npcID, unit)       -- even with GoldScout's tooltip lines off
+    end
+    if not ns.db.settings.unitTooltips then
+      return
+    end
     if type(unit) == "string" then
       ns.Learn:NoteUnit(npcID, UnitName(unit), UnitLevel(unit))
     end

@@ -65,7 +65,7 @@ class SubmissionTests(unittest.TestCase):
         self.assertEqual(result.errors, [])
         self.assertEqual([s.npc for s in result.skins], [1216])
 
-    def test_the_server_and_share_page_take_version_10(self):
+    def test_the_server_and_share_page_take_two_digit_versions(self):
         for path, pattern in (("server/src/index.js", "const HEADER = /^GoldScout-export (?:[2-9]|[1-9][0-9])"),
                               ("server/src/players.js", "const HEADER = /^GoldScout-export ([2-9]|[1-9][0-9])"),
                               ("site/share.js", "var HEADER = /^GoldScout-export (?:[2-9]|[1-9][0-9])")):
@@ -73,7 +73,7 @@ class SubmissionTests(unittest.TestCase):
                 self.assertIn(pattern, (ROOT / path).read_text(encoding="utf-8"))
         server = (ROOT / "server" / "src" / "index.js").read_text(encoding="utf-8")
         self.assertIn(r"const SKIN_LINE = /^@s\^[0-9]{1,9}\^[0-9]{1,9}\^[0-9:,]*$/;", server)
-        self.assertTrue(submission.newer_format("GoldScout-export 11^abcdefghijkl^1\n@s^1^1^\n"))
+        self.assertTrue(submission.newer_format("GoldScout-export 12^abcdefghijkl^1\n@s^1^1^\n"))
         self.assertFalse(submission.newer_format(HEADER + "\n@s^1^1^\n"))   # this copy knows version 10
 
 

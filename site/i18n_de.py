@@ -425,4 +425,6 @@ DE = {
         "Gehäutet wird es außerdem von %d Gegner.",
     "It's also skinned from %d mobs.":
         "Gehäutet wird es außerdem von %d Gegnern.",
+    "%s is a rare spawn: it turns up only now and then, so it isn't ranked among the farms.":
+        "%s ist ein seltener Gegner: Er taucht nur ab und zu auf und wird deshalb nicht unter den Farmen gelistet.",
 }

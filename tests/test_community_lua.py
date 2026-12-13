@@ -223,7 +223,7 @@ class SnapshotLuaTests(unittest.TestCase):
         learn = self.ns.Learn
         text, count, _ = learn.ExportString(learn)
         self.assertEqual(count, 2)
-        self.assertTrue(text.startswith("GoldScout-export 10^"))   # no old companion here
+        self.assertTrue(text.startswith("GoldScout-export 11^"))   # no old companion here
         result = submission.parse(text)
         self.assertEqual(result.errors, [])
         self.assertEqual(result.item_meta, {3010: (1, 7, True)})
@@ -451,7 +451,7 @@ class LootCountingLuaTests(unittest.TestCase):
         self.skin_cast()
         self.loot(BEAR, 2318, self.WARBEAR)          # skinned someone else's kill: no kill of yours
         text = self.ns.Learn.Snapshot(self.ns.Learn)[0]
-        self.assertTrue(text.startswith("GoldScout-export 10^"))
+        self.assertTrue(text.startswith("GoldScout-export 11^"))
         result = submission.parse(text)
         self.assertEqual(result.errors, [])
         self.assertEqual(result.mobs, [])
@@ -467,6 +467,45 @@ class LootCountingLuaTests(unittest.TestCase):
         self.ns.Community.SubtractSkins(community, own, 1000)
         self.assertEqual((community[7443].n, community[7443].i[15419].d), (40, 3))
         self.assertIsNone(community[7444])
+
+    # -- Rare spawns (export version 11) ---------------------------------------------------------------
+    def ranked(self, unit, guid, rank, dead=False):
+        self.lua.execute("UnitClassification = function(unit) return GAME.units[unit] and GAME.units[unit].rank end")
+        self.game.units[unit] = self.lua.table_from({"guid": guid, "rank": rank, "dead": dead, "tapDenied": False})
+
+    def test_a_rare_spawn_is_noted_when_looted_or_seen_dying(self):
+        self.ranked("target", BEAR, "rare")
+        self.loot(BEAR, 3730)
+        self.assertEqual(self.ns.db.rares[3809], "rare")
+        self.ranked("nameplate1", BEAR2, "rareelite", dead=True)
+        self.ns.events["UNIT_HEALTH"]("nameplate1")
+        self.assertEqual(self.ns.db.rares[3809], "rareelite")
+        self.assertTrue(self.ns.Learn.IsRare(3809))
+
+    def test_ordinary_and_elite_mobs_arent_noted(self):
+        for rank in ("normal", "elite", "worldboss", None):
+            with self.subTest(rank):
+                self.ranked("target", BEAR, rank)
+                self.ns.Learn.NoteRank(self.ns.Learn, 3809, "target")
+                self.assertIsNone(self.ns.db.rares[3809])
+        self.ns.db.settings.learnDrops = False                 # learning off: nothing noted
+        self.ranked("target", BEAR, "rare")
+        self.ns.Learn.NoteRank(self.ns.Learn, 3809, "target")
+        self.assertIsNone(self.ns.db.rares[3809])
+
+    def test_rare_spawns_go_out_in_the_export(self):
+        self.ranked("target", BEAR, "rare")
+        self.loot(BEAR, 3730)
+        text = self.ns.Learn.Snapshot(self.ns.Learn)[0]
+        self.assertIn("\n@r^3809^rare", text)
+        result = submission.parse(text)
+        self.assertEqual((result.errors, result.rares), ([], {3809: "rare"}))
+
+    def test_known_rare_spawns_without_a_sighting(self):
+        self.assertTrue(self.ns.Learn.IsRare(14224))           # 7:XT, confirmed by hand
+        self.ns.COMMUNITY_RARE[8447] = True
+        self.assertTrue(self.ns.Learn.IsRare(8447))
+        self.assertFalse(self.ns.Learn.IsRare(3809))
 
     def test_a_target_dummy_isnt_a_kill(self):
         # Put down by a player and looted for the parts it's made from: not a mob to farm.

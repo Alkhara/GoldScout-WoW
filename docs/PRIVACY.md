@@ -160,6 +160,7 @@ pickpocket counts, item drops, the average map position where you looted
 each creature, how many of your solo kills of it were timed and how many seconds
 they took in all (a total per creature, never when you played), what you
 fished up in each zone, how many creatures you skinned and what came off them,
+which creatures the game showed you as rare spawns,
 the names of those items and zones as your game shows them, and
 the IDs of items your characters' professions can make. It doesn't include
 character names, account names, realm names, prices, skill levels or settings.

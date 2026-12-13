@@ -222,8 +222,9 @@ def vote(names):
 
 
 class Dataset:
-    def __init__(self, results, merged, fish=None, skins=None):
+    def __init__(self, results, merged, fish=None, skins=None, rares=()):
         self.mobs = {npc: entry for npc, entry in merged.items() if entry["k"] + entry["p"] >= MIN_ATTEMPTS}
+        self.rares = set(rares)     # rare spawns (merge_data.merge_rares): not farms, whatever they drop
         self.contributors = len(results)
         self.kills = sum(entry["k"] for entry in merged.values())   # every kill, as on the home page
         item_votes, map_votes, meta_votes = defaultdict(Counter), defaultdict(Counter), defaultdict(Counter)
@@ -464,6 +465,10 @@ class Dataset:
         npcs = [npc for npc in self.mobs if self.bracket(npc) == bracket]
         npcs.sort(key=lambda npc: (-(self.best_drops(npc)[0][1] if self.best_drops(npc) else 0), npc))
         return npcs
+
+    def farm_mobs(self, bracket):
+        """bracket_mobs() without rare spawns: the mobs to farm (and to fill in) at those levels."""
+        return [npc for npc in self.bracket_mobs(bracket) if npc not in self.rares]
 
     def best_drops(self, npc):
         """A mob's crafting reagent drops (every drop until items have kinds), best first."""
@@ -816,6 +821,9 @@ def mob_page(data, npc, links):
     name = data.mob_name(npc)
     drops = data.drops(npc)
     sections = []
+    if npc in data.rares:
+        sections.append("<p class=sub>%s</p>" % (T("%s is a rare spawn: it turns up only now and then, so it isn't "
+                                                    "ranked among the farms.") % name_html(name)))
     if data.has_kinds:
         reagents = [row for row in drops if data.kind(row[0]) == "reagent"]
         others = [row for row in drops if data.kind(row[0]) in ("other", "unknown", "rare")]
@@ -953,7 +961,9 @@ def source_pace(data, source):
 def best_farm(data, sources):
     """The source to farm an item from: the most of it an hour at the low end of its chance's range, among
     sources with solid rates (SOLID+ kills) when there are any. The table ranks by chance per kill, where a rare
-    spawn with a lucky few dozen kills can come first (Ursius: 92% of 38 kills), but nobody farms a rare spawn."""
+    spawn with a lucky few dozen kills can come first (Ursius: 92% of 38 kills), but nobody farms a rare spawn:
+    known rare spawns come last."""
+    sources = [source for source in sources if source[0] not in data.rares] or sources
     solid = [source for source in sources if source[3] >= SOLID] or sources
     return max(solid, key=lambda source: (data.cautious(source) * source_pace(data, source), -source[0]))
 
@@ -1232,7 +1242,7 @@ def farms_page(data, links):
     """The overview: each level range's top mobs, linking to its own page."""
     sections = []
     for bracket in BRACKETS:
-        npcs = data.bracket_mobs(bracket)
+        npcs = data.farm_mobs(bracket)
         if not npcs:
             continue
         sections.append('<h2 id="%s"><a href="%s">%s</a></h2>%s<p><a href="%s">%s</a></p>'
@@ -1267,7 +1277,7 @@ def farms_page(data, links):
 
 def bracket_page(data, bracket, links):
     """Every mob in one level range, ranked by gold per hour at the visitor's prices."""
-    npcs = data.bracket_mobs(bracket)
+    npcs = data.farm_mobs(bracket)
     kills = sum(data.mobs[npc]["k"] for npc in npcs)
     zones = sorted({data.zone_id(npc) for npc in npcs} - {None}, key=lambda map_id: data.map_name(map_id))
     summary = (T("%d mobs at %s that GoldScout players have recorded, from %s kills, ranked by what their crafting "
@@ -1277,7 +1287,7 @@ def bracket_page(data, bracket, links):
     if zones:
         sections.append("<h2>%s</h2>" % T("Zones at these levels") + link_list(
             '<a href="%s">%s</a>' % (P("/zone/%d" % map_id), zone_html(data, map_id)) for map_id in zones))
-    others = [other for other in BRACKETS if other != bracket and data.bracket_mobs(other)]
+    others = [other for other in BRACKETS if other != bracket and data.farm_mobs(other)]
     if others:
         sections.append("<h2>%s</h2>" % T("Other levels") + link_list(
             '<a href="%s">%s</a>' % (P(bracket_path(other)), bracket_label(other)) for other in others))
@@ -1487,9 +1497,9 @@ def data_wanted_page(data, links):
             % (T("Levels"), T("Mobs"), T("Kills"), T("%d+ kills") % INDEX_MIN, T("%d+ kills") % SOLID,
                T("Recorded")))
     by_level = "".join(coverage_row(('<a href="%s">%s</a>' % (P(bracket_path(bracket)), bracket_label(bracket))
-                                     if data.bracket_mobs(bracket) else bracket_label(bracket)),
-                                    data.bracket_mobs(bracket), data) for bracket in BRACKETS)
-    brackets = [bracket for bracket in BRACKETS if data.bracket_mobs(bracket)]
+                                     if data.farm_mobs(bracket) else bracket_label(bracket)),
+                                    data.farm_mobs(bracket), data) for bracket in BRACKETS)
+    brackets = [bracket for bracket in BRACKETS if data.farm_mobs(bracket)]
     zones = sorted(data.zones, key=lambda map_id: (coverage(data, data.zones[map_id])[1], data.map_names[map_id]))
     goals = {map_id: zone_goal(data, map_id) for map_id in zones}
     by_zone = "".join(
@@ -1504,7 +1514,7 @@ def data_wanted_page(data, links):
     started = sum(1 for goal in goals.values() if goal["reached"])
     almost = []
     for bracket in brackets:
-        npcs = [npc for npc in data.bracket_mobs(bracket) if data.mobs[npc]["k"] < SOLID]
+        npcs = [npc for npc in data.farm_mobs(bracket) if data.mobs[npc]["k"] < SOLID]
         npcs.sort(key=lambda npc: (-data.mobs[npc]["k"], npc))
         if npcs:
             almost.append("<h3>%s</h3>%s" % (bracket_label(bracket), link_list(
@@ -1631,7 +1641,7 @@ def build(data, links, write):
             paths.append("/" + path)
 
     for bracket in BRACKETS:
-        if data.bracket_mobs(bracket):
+        if data.farm_mobs(bracket):
             page(bracket_path(bracket)[1:], bracket_page(data, bracket, links))
     for npc in sorted(data.mobs):
         page("mob/%d" % npc, mob_page(data, npc, links), indexed_in(data, "/mob/%d" % npc, LANG))
@@ -1732,7 +1742,7 @@ def search_index(data):
             entries.append([english, P(path), detail, weight])
 
     for bracket in BRACKETS:
-        npcs = data.bracket_mobs(bracket)
+        npcs = data.farm_mobs(bracket)
         if npcs:
             add(T("Gold farms for %s") % bracket_phrase(bracket), None, bracket_path(bracket),
                 T("Farms by level · %d mobs") % len(npcs), sum(data.mobs[npc]["k"] for npc in npcs))
