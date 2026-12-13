@@ -1,4 +1,4 @@
-GoldScout-export 9^zodmaj0oh6d2^9
+GoldScout-export 9^zodmaj0oh6d2^10
 1783^28^0^50^51^1422^0.4903^0.7786^28^Skeletal Flayer^3963:1:1,3994:1:1,4007:1:1,7972:1:1,8246:1:1,9296:1:1,13819:1:1,14047:6:9,14619:10:10,281015:1:1^
 1784^14^0^51^52^1422^0.5417^0.7976^14^Skeletal Sorcerer^7972:1:1,14047:3:4,14619:4:4,252930:1:1^
 1785^3^0^52^54^1422^0.4705^0.5107^3^Skeletal Terror^14047:1:1^
@@ -60,9 +60,13 @@ GoldScout-export 9^zodmaj0oh6d2^9
 7440^7^0^55^56^1452^0.3536^0.3965^7^Winterfall Den Watcher^12820:2:2,20742:2:2^
 7441^9^0^54^55^1452^0.3324^0.3830^9^Winterfall Totemic^8953:1:1,12771:1:1,13818:1:1,14047:2:2,20742:2:2^
 7442^5^0^53^54^1452^0.3520^0.3914^5^Winterfall Pathfinder^14047:1:1^
+7443^1^0^55^56^1452^0.5818^0.4468^1^Shardtooth Mauler^11411:1:1^
+7449^6^0^57^59^1452^0.6123^0.2203^6^Chillwind Ravager^6444:1:1,6826:2:2,281241:5:5^
 7452^5^0^56^57^1452^0.6378^0.6057^5^Crazed Owlbeast^5636:1:1,11419:1:1,12207:3:3,12524:1:1,15420:2:4^
 7453^2^0^58^58^1452^0.6540^0.6088^2^Moontouched Owlbeast^11420:1:1,12207:1:1^
 7454^5^0^58^59^1452^0.6432^0.6051^5^Berserk Owlbeast^2099:1:1,8952:1:1,11419:1:1,12207:3:3,15420:2:3^
+7455^10^0^54^56^1452^0.6102^0.3460^10^Winterspring Owl^5117:3:3,11417:3:3,12207:6:6,15420:4:8,281242:2:2^
+7456^11^0^57^59^1452^0.5924^0.2352^11^Winterspring Screecher^5117:1:1,11417:6:6,12207:4:4,15420:6:12,281242:3:3^
 7523^3^0^54^55^1452^0.5197^0.4234^3^Suffering Highborne^3993:1:1,14047:1:1,262890:1:1^
 7524^4^0^55^56^1452^0.5343^0.4280^4^Anguished Highborne^14047:1:2^
 7885^2^0^53^54^1447^0.6881^0.8603^2^Spitelash Battlemaster^4426:1:1,7973:2:2^
@@ -129,12 +133,15 @@ GoldScout-export 9^zodmaj0oh6d2^9
 @i^4625^Firebloom
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5636^Delicate Feather
 @i^6149^Greater Mana Potion
 @i^6300^Husk Fragment
+@i^6444^Forked Tongue
 @i^6530^Nightcrawlers
+@i^6826^Brilliant Scale
 @i^7077^Heart of Fire
 @i^7909^Aquamarine
 @i^7972^Ichor of Undeath
@@ -170,6 +177,7 @@ GoldScout-export 9^zodmaj0oh6d2^9
 @i^11404^Evil Bat Eye
 @i^11409^Bear Flank
 @i^11410^Savage Bear Claw
+@i^11411^Large Bear Bone
 @i^11417^Feathery Wing
 @i^11419^Mysterious Unhatched Egg
 @i^11420^Elegant Writing Tool
@@ -238,6 +246,8 @@ GoldScout-export 9^zodmaj0oh6d2^9
 @i^281015^Scroll: DOST OREM
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
+@i^281241^Chillwind Chimaera Fur
+@i^281242^Winterspring Owl Feather
 @q^2099^4:2:0
 @q^2799^1:12:0
 @q^3669^0:15:0
@@ -265,12 +275,15 @@ GoldScout-export 9^zodmaj0oh6d2^9
 @q^4625^1:7:1
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^5117^1:12:0
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5636^0:15:0
 @q^6149^1:0:0
 @q^6300^0:15:0
+@q^6444^0:15:0
 @q^6530^1:0:0
+@q^6826^0:15:0
 @q^7077^1:7:1
 @q^7909^2:7:1
 @q^7972^1:7:1
@@ -306,6 +319,7 @@ GoldScout-export 9^zodmaj0oh6d2^9
 @q^11404^1:12:0
 @q^11409^0:15:0
 @q^11410^0:15:0
+@q^11411^0:2:0
 @q^11417^0:15:0
 @q^11419^0:15:0
 @q^11420^0:15:0
@@ -374,6 +388,8 @@ GoldScout-export 9^zodmaj0oh6d2^9
 @q^281015^1:0:0
 @q^281017^1:0:0
 @q^281018^1:0:0
+@q^281241^1:12:0
+@q^281242^1:12:0
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1428^Burning Steppes
@@ -899,9 +915,13 @@ GoldScout-export 9^zodmaj0oh6d2^9
 @a^7440^146:4,168:3
 @a^7441^145:1,146:6,168:2
 @a^7442^145:1,146:2,168:2
+@a^7443^171:1
+@a^7449^92:6
 @a^7452^231:1,232:2,253:2
 @a^7453^233:1,253:1
 @a^7454^231:1,233:1,252:1,253:2
+@a^7455^111:1,112:2,113:1,131:1,132:1,151:1,152:1,171:1,191:1
+@a^7456^71:1,91:3,92:3,111:3,112:1
 @a^7523^170:3
 @a^7524^170:3,171:1
 @a^7885^333:1,373:1
