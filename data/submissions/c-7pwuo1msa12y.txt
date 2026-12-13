@@ -1,4 +1,7 @@
-GoldScout-export 9^7pwuo1msa12y^16
+GoldScout-export 9^7pwuo1msa12y^18
+1984^4^0^1^2^1438^0.5753^0.4474^4^Young Thistle Boar^1364:1:1,1378:1:1,4865:2:2,7098:2:2^
+1988^12^0^2^3^1438^0.5617^0.4525^12^Grell^159:3:3,1376:1:1,2211:1:1,2589:1:1,2652:1:1,3297:8:8^
+2031^7^0^1^1^1438^0.5983^0.4434^7^Young Nightsaber^1367:1:1,1370:1:1,4865:3:3,7073:5:5^
 3974^2^0^0^0^0^0.0000^0.0000^0^^9833:1:1,252819:1:1,274292:2:2^
 3975^1^0^0^0^0^0.0000^0.0000^0^^7719:1:1^
 3976^2^0^0^0^0^0.0000^0.0000^0^^7470:1:1,7723:1:1,7724:1:1,251399:1:1^
@@ -59,7 +62,13 @@ GoldScout-export 9^7pwuo1msa12y^16
 262473^20^0^39^40^2548^0.2971^0.7245^20^Cinderscale Whelp^4402:1:1,4460:10:10,6444:6:6,7909:1:1,7993:1:1,248693:1:1^
 262477^18^0^41^42^2548^0.2962^0.7354^18^Cinderscale Warrior^1645:1:1,3986:1:1,4422:1:1,14243:1:1^
 263681^2^0^41^42^2652^0.5169^0.5673^2^Bear^11408:2:2,260351:1:1,260353:1:1^
+@i^159^Refreshing Spring Water
 @i^770^Pointy Crocolisk Tooth
+@i^1364^Ragged Leather Vest
+@i^1367^Ragged Leather Boots
+@i^1370^Ragged Leather Bracers
+@i^1376^Frayed Cloak
+@i^1378^Frayed Pants
 @i^1477^Scroll of Agility II
 @i^1645^Moonberry Juice
 @i^1686^Bristly Whisker
@@ -67,7 +76,11 @@ GoldScout-export 9^7pwuo1msa12y^16
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
+@i^2211^Bent Large Shield
+@i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2652^Flimsy Chain Cloak
+@i^3297^Fel Moss
 @i^3402^Soft Patch of Fur
 @i^3671^Lifeless Skull
 @i^3778^Taut Compound Bow
@@ -91,11 +104,14 @@ GoldScout-export 9^7pwuo1msa12y^16
 @i^4552^Smooth Stone Chip
 @i^4599^Cured Ham Steak
 @i^4636^Strong Iron Lockbox
+@i^4865^Ruined Pelt
 @i^5128^Shed Lizard Skin
 @i^5213^Scorching Wand
 @i^5637^Large Fang
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
+@i^7073^Broken Fang
+@i^7098^Splintered Tusk
 @i^7414^Infiltrator Pants of the Bandit
 @i^7418^Phalanx Breastplate of the Falcon
 @i^7436^Twilight Cape of the Eagle
@@ -147,7 +163,13 @@ GoldScout-export 9^7pwuo1msa12y^16
 @i^265821^Twilight Key
 @i^274292^Houndmaster Boomerang
 @i^274293^Spellsever Crossbow
+@q^159^1:0:0
 @q^770^0:15:0
+@q^1364^0:4:0
+@q^1367^0:4:0
+@q^1370^0:4:0
+@q^1376^0:4:0
+@q^1378^0:4:0
 @q^1477^1:0:0
 @q^1645^1:0:0
 @q^1686^0:15:0
@@ -155,7 +177,11 @@ GoldScout-export 9^7pwuo1msa12y^16
 @q^1707^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^2211^0:4:0
+@q^2589^1:7:1
 @q^2592^1:7:1
+@q^2652^0:4:0
+@q^3297^1:12:0
 @q^3402^0:15:0
 @q^3671^0:15:0
 @q^3778^0:2:0
@@ -179,11 +205,14 @@ GoldScout-export 9^7pwuo1msa12y^16
 @q^4552^0:15:0
 @q^4599^1:0:0
 @q^4636^2:15:0
+@q^4865^0:15:0
 @q^5128^0:15:0
 @q^5213^2:2:0
 @q^5637^1:7:1
 @q^6438^0:15:0
 @q^6444^0:15:0
+@q^7073^0:15:0
+@q^7098^0:15:0
 @q^7414^2:4:0
 @q^7418^2:4:0
 @q^7436^2:4:0
@@ -235,6 +264,7 @@ GoldScout-export 9^7pwuo1msa12y^16
 @q^265821^1:12:0
 @q^274292^3:2:0
 @q^274293^3:2:0
+@m^1438^Teldrassil
 @m^1443^Desolace
 @m^1446^Tanaris
 @m^2548^Riverglades
@@ -1342,6 +1372,9 @@ GoldScout-export 9^7pwuo1msa12y^16
 @c^285279^
 @c^285280^
 @c^285281^
+@a^1984^171:2,191:2
+@a^1988^171:2,191:10
+@a^2031^171:1,172:3,191:2,192:1
 @a^4632^173:1
 @a^4633^194:1
 @a^4634^194:1,214:1
@@ -1377,6 +1410,9 @@ GoldScout-export 9^7pwuo1msa12y^16
 @a^262473^285:9,286:8,305:2,306:1
 @a^262477^285:9,286:4,305:5
 @a^263681^230:2
+@t^1984^3:38
+@t^1988^11:202
+@t^2031^7:122
 @t^4633^1:13
 @t^4634^2:28
 @t^4635^3:76
