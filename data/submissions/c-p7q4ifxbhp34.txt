@@ -1,4 +1,4 @@
-GoldScout-export 5^p7q4ifxbhp34^104
+GoldScout-export 5^p7q4ifxbhp34^106
 3^8^0^24^25^1431^0.2411^0.3637^8^Flesh Eater^884:1:1,1129:2:2,1205:1:1,1705:1:1,2592:3:3,6530:1:1^
 30^1^0^5^5^1429^0.3842^0.7465^1^Forest Spider^1476:1:1,5465:1:1^
 38^32^0^3^4^1429^0.5322^0.4786^32^Defias Thug^159:3:3,752:12:12,1366:1:1,1367:1:1,1368:2:2,1369:1:1,1374:1:1,1376:1:1,1378:1:1,2070:3:3,2211:1:1,2589:6:6,2650:1:1,2656:1:1^
@@ -274,6 +274,13 @@ GoldScout-export 5^p7q4ifxbhp34^104
 2406^7^0^32^33^1416^0.3687^0.8564^7^Mountain Lion^1686:1:1,1687:1:1,3731:4:4,7414:1:1^
 2407^9^0^33^34^1416^0.3807^0.8736^9^Hulking Mountain Lion^1686:3:3,1687:1:1,1705:1:1,3731:4:4,5637:1:1,7609:1:1^
 2462^26^0^25^25^1431^0.2423^0.3571^26^Flesh Eating Worm^^
+2559^2^0^30^31^1417^0.4783^0.4558^2^Highland Strider^3685:2:2,4461:1:1^
+2560^1^0^33^34^1417^0.3553^0.3501^1^Highland Thrasher^^
+2586^5^0^30^31^1417^0.3255^0.2893^5^Syndicate Highwayman^4306:1:2,5113:2:2^
+2587^2^0^32^33^1417^0.3164^0.2654^2^Syndicate Pathstalker^^
+2589^5^0^31^32^1417^0.3247^0.2833^5^Syndicate Mercenary^1711:1:1,4306:1:2,7416:1:1,255723:3:3^
+2600^1^0^34^34^1417^0.3239^0.2678^1^Singer^7368:1:1^
+2762^1^0^38^38^1417^0.5042^0.5250^1^Thundering Exile^^
 2946^3^0^44^44^1424^0.5064^0.5306^3^Puppet of Helcular^^
 3560^14^0^56^57^2482^0.2908^0.6459^14^Healing Ward^^
 4463^4^0^22^23^1433^0.2423^0.1469^4^Blackrock Summoner^^
@@ -1038,7 +1045,9 @@ GoldScout-export 5^p7q4ifxbhp34^104
 @i^7098^Splintered Tusk
 @i^7307^Flesh Eating Worm
 @i^7365^Gnoam Sprecklesprocket
+@i^7368^Elder's Pants of the Whale
 @i^7414^Infiltrator Pants of Stamina
+@i^7416^Phalanx Bracers of the Knight
 @i^7419^Phalanx Cloak of the Whale
 @i^7538^Champion's Armor of Healing
 @i^7554^Willow Branch of Stamina
@@ -1659,6 +1668,7 @@ GoldScout-export 5^p7q4ifxbhp34^104
 @i^254548^Longshore Murloc Gill
 @i^255007^Golem Isospring
 @i^255010^Harvester Gyrostabilizer
+@i^255723^Manual: Greater Healing Potion
 @i^258323^Missing Mail
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
@@ -2337,7 +2347,9 @@ GoldScout-export 5^p7q4ifxbhp34^104
 @q^7098^0:15:0
 @q^7307^1:0:0
 @q^7365^1:12:0
+@q^7368^2:4:0
 @q^7414^2:4:0
+@q^7416^2:4:0
 @q^7419^2:4:0
 @q^7538^2:4:0
 @q^7554^2:4:0
@@ -2958,6 +2970,7 @@ GoldScout-export 5^p7q4ifxbhp34^104
 @q^254548^1:12:0
 @q^255007^1:7:1
 @q^255010^1:12:0
+@q^255723^2:9:0
 @q^258323^1:12:0
 @q^262888^3:0:0
 @q^262889^3:0:0
@@ -3095,6 +3108,7 @@ GoldScout-export 5^p7q4ifxbhp34^104
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1419^Blasted Lands
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
@@ -4856,6 +4870,13 @@ GoldScout-export 5^p7q4ifxbhp34^104
 @a^2406^308:1,326:3,368:3
 @a^2407^308:1,326:2,347:2,367:3,368:1
 @a^2462^124:4,125:8,144:8,145:6
+@a^2559^167:1,191:1
+@a^2560^147:1
+@a^2586^106:4,126:1
+@a^2587^106:2
+@a^2589^106:4,126:1
+@a^2600^106:1
+@a^2762^210:1
 @a^2946^210:3
 @a^3560^225:6,245:3,267:2,284:1,285:1,326:1
 @a^4463^44:1,45:1,64:2
