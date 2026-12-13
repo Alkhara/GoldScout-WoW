@@ -192,7 +192,7 @@ class ServerTests(unittest.TestCase):
         status, reply = raw("/v1/uploads", body, {"X-GoldScout-Terms": uploader.TERMS_VERSION,
                                                   "CF-Connecting-IP": fake_ip()}, "POST")
         self.assertEqual((status, reply.get("status")), (201, "registered"))
-        status, _ = raw("/v1/uploads", body.replace("export 6^", "export 10^"),
+        status, _ = raw("/v1/uploads", body.replace("export 6^", "export 100^"),
                         {"X-GoldScout-Terms": uploader.TERMS_VERSION, "CF-Connecting-IP": fake_ip()}, "POST")
         self.assertEqual(status, 400)
 
