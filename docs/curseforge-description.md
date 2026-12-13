@@ -12,7 +12,7 @@ Prices are kept per realm and faction and show on item tooltips. In your bags, a
 Farms ranked by estimated gold per hour for your character:
 - mobs with valuable drops, using real drop rates from players
 - cloth from humanoids up to your level
-- herbs, ore and leather your Herbalism, Mining or Skinning skill can gather
+- herbs, ore and leather your Herbalism, Mining or Skinning skill can gather, plus rare skins like Warbear Leather and Devilsaur Leather from the mobs players have skinned them from
 - fishing, zone by zone, for open water and each kind of fishing pool, from what players actually fish up
 - valuable crafting reagents, the mob-dropped materials professions always need, selling on your auction house right now, even before anyone has learned where they drop
 
