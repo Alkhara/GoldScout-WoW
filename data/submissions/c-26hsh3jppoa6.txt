@@ -1,4 +1,4 @@
-GoldScout-export 9^26hsh3jppoa6^43
+GoldScout-export 9^26hsh3jppoa6^44
 232^1^0^23^23^1424^0.3382^0.3510^1^Farmer Ray^1485:1:1^
 1674^1^0^6^7^1420^0.5897^0.4057^1^Rot Hide Gnoll^2589:1:1^
 1765^1^0^11^11^1421^0.4629^0.4463^1^Worg^2672:1:1^
@@ -184,6 +184,9 @@ GoldScout-export 9^26hsh3jppoa6^43
 4202^2^0^27^27^1442^0.6361^0.4006^2^Gerenzo Wrenchwhistle^1205:1:1,1805:1:1,5736:1:1^
 4263^2^0^14^14^1442^0.4577^0.4328^2^Deepmoss Hatchling^^
 4264^1^0^22^22^1442^0.4577^0.4326^1^Deepmoss Matriarch^1081:1:1,4428:1:1^
+4788^1^0^20^20^1414^0.4393^0.3457^1^Fallenroot Satyr^^
+4802^5^0^20^21^1414^0.4388^0.3490^5^Blackfathom Tide Priestess^1764:1:1,1788:1:1,2781:1:1,5524:2:2,16790:1:1,17057:1:1,248703:1:1^
+4803^2^0^21^22^1414^0.4388^0.3458^2^Blackfathom Oracle^6995:1:1,17057:1:1^
 5806^1^0^24^25^1442^0.3824^0.1237^1^Treant Ally^^
 5836^1^0^19^19^1413^0.5628^0.0876^1^Engineer Whirleygig^9767:1:1^
 6020^1^0^19^19^1413^0.6402^0.5018^1^Slimeshell Makrura^15019:1:1^
@@ -282,6 +285,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @i^1767^Canvas Gloves
 @i^1769^Canvas Shoulderpads
 @i^1770^Canvas Vest
+@i^1788^Patched Leather Boots
 @i^1790^Patched Cloak
 @i^1792^Patched Leather Pants
 @i^1793^Patched Leather Shoulderpads
@@ -458,6 +462,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @i^5498^Small Lustrous Pearl
 @i^5516^Threshadon Fang
 @i^5523^Small Barnacled Clam
+@i^5524^Thick-shelled Clam
 @i^5566^Broken Antler
 @i^5569^Seaweed
 @i^5582^Stonetalon Sap
@@ -478,6 +483,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @i^6518^Pioneer Boots
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
+@i^6995^Corrupted Kor Gem
 @i^7108^Infantry Shield of Strength
 @i^8180^Hunting Bow
 @i^9742^Simple Cord
@@ -518,6 +524,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @i^16312^Incendrites
 @i^16651^Shredder Operating Manual - Page 7
 @i^16655^Shredder Operating Manual - Page 11
+@i^16790^Damp Note
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^211784^Scroll: WUBBA WUBBA
@@ -597,6 +604,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @q^1767^0:4:0
 @q^1769^0:4:0
 @q^1770^0:4:0
+@q^1788^0:4:0
 @q^1790^0:4:0
 @q^1792^0:4:0
 @q^1793^0:4:0
@@ -773,6 +781,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @q^5498^2:7:1
 @q^5516^0:2:0
 @q^5523^1:7:0
+@q^5524^1:7:0
 @q^5566^0:15:0
 @q^5569^0:15:0
 @q^5582^1:12:0
@@ -793,6 +802,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @q^6518^1:4:0
 @q^6530^1:0:0
 @q^6826^0:15:0
+@q^6995^1:12:0
 @q^7108^2:4:0
 @q^8180^2:2:0
 @q^9742^1:4:0
@@ -833,6 +843,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @q^16312^1:12:0
 @q^16651^1:12:0
 @q^16655^1:12:0
+@q^16790^1:15:0
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^211784^1:0:0
@@ -859,6 +870,7 @@ GoldScout-export 9^26hsh3jppoa6^43
 @m^1411^Durotar
 @m^1412^Mulgore
 @m^1413^The Barrens
+@m^1414^Kalimdor
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
@@ -1738,6 +1750,9 @@ GoldScout-export 9^26hsh3jppoa6^43
 @a^4202^152:1,172:1
 @a^4263^169:2
 @a^4264^169:1
+@a^4788^128:1
+@a^4802^128:3,148:2
+@a^4803^128:2
 @a^5806^47:1
 @a^5836^31:1
 @a^6020^212:1
@@ -1924,6 +1939,9 @@ GoldScout-export 9^26hsh3jppoa6^43
 @t^4202^1:0
 @t^4263^2:701
 @t^4264^1:0
+@t^4788^1:78
+@t^4802^4:246
+@t^4803^2:171
 @t^5806^1:55
 @t^5836^1:4
 @t^6606^1:44

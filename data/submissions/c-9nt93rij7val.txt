@@ -1,4 +1,4 @@
-GoldScout-export 9^9nt93rij7val^31
+GoldScout-export 9^9nt93rij7val^32
 587^5^0^33^34^1434^0.3033^0.1918^5^Bloodscalp Warrior^3771:1:1,4306:1:1^
 588^2^0^34^35^1434^0.2266^0.1357^2^Bloodscalp Scout^4306:1:2,262889:1:1^
 595^3^0^34^35^1434^0.2391^0.1185^3^Bloodscalp Hunter^3787:1:1,4306:2:2^
@@ -40,7 +40,9 @@ GoldScout-export 9^9nt93rij7val^31
 946^1^4^3^4^1426^0.3007^0.8238^1^Frostmane Novice^^5367:2:2
 1085^8^0^34^35^1434^0.3381^0.1883^8^Elder Stranglethorn Tiger^1686:5:5,1687:2:2,5637:1:1,12202:1:1,213543:1:1^
 1120^1^0^8^8^1426^0.7016^0.3944^1^Frostmane Troll^^
+1125^11^0^5^6^1426^0.4169^0.5791^11^Crag Boar^769:7:7,771:2:2,2886:6:6,3171:2:2^
 1196^1^0^7^7^1426^0.4652^0.6338^1^Ice Claw Bear^7073:1:1^
+1199^1^0^5^6^1426^0.4025^0.5798^1^Juvenile Snow Leopard^4814:1:1^
 1201^1^0^8^8^1426^0.4992^0.6035^1^Snow Leopard^4814:1:1^
 1211^1^0^9^9^1426^0.2448^0.3985^1^Leper Gnome^159:1:1,1425:1:1,2589:1:2^
 1380^1^0^10^10^1432^0.5314^0.6975^1^Saean^^
@@ -196,6 +198,8 @@ GoldScout-export 9^9nt93rij7val^31
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^765^Silverleaf
+@i^769^Chunk of Boar Meat
+@i^771^Chipped Boar Tusk
 @i^1210^Shadowgem
 @i^1367^Ragged Leather Boots
 @i^1368^Ragged Leather Gloves
@@ -244,6 +248,8 @@ GoldScout-export 9^9nt93rij7val^31
 @i^2764^Small Dagger
 @i^2780^Light Hunting Bow
 @i^2836^Coarse Stone
+@i^2886^Crag Boar Rib
+@i^3171^Broken Boar Tusk
 @i^3180^Flecked Raptor Scale
 @i^3184^Hook Dagger of Defense
 @i^3357^Liferoot
@@ -450,6 +456,8 @@ GoldScout-export 9^9nt93rij7val^31
 @q^118^1:0:0
 @q^159^1:0:0
 @q^765^1:7:1
+@q^769^1:7:1
+@q^771^0:15:0
 @q^1210^2:7:1
 @q^1367^0:4:0
 @q^1368^0:4:0
@@ -498,6 +506,8 @@ GoldScout-export 9^9nt93rij7val^31
 @q^2764^0:2:0
 @q^2780^0:2:0
 @q^2836^1:7:1
+@q^2886^1:7:1
+@q^3171^0:15:0
 @q^3180^0:15:0
 @q^3184^2:2:0
 @q^3357^1:7:1
@@ -1477,7 +1487,9 @@ GoldScout-export 9^9nt93rij7val^31
 @a^946^326:1
 @a^1085^66:6,67:2
 @a^1120^154:1
+@a^1125^227:2,228:7,248:2
 @a^1196^249:1
+@a^1199^228:1
 @a^1201^249:1
 @a^1211^144:1
 @a^1380^270:1
@@ -1599,7 +1611,9 @@ GoldScout-export 9^9nt93rij7val^31
 @t^941^4:128
 @t^946^1:162
 @t^1085^8:410
+@t^1125^10:549
 @t^1196^1:161
+@t^1199^1:30
 @t^1201^1:54
 @t^1718^1:47
 @t^2554^13:832
