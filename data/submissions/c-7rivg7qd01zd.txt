@@ -1,4 +1,4 @@
-GoldScout-export 9^7rivg7qd01zd^6
+GoldScout-export 9^7rivg7qd01zd^7
 205^1^0^28^28^1431^0.6513^0.7994^1^Messager Plaie-de-nuit^^
 206^6^0^29^30^1431^0.6176^0.8201^6^Croc noir Plaie-de-nuit^929:1:1,1206:1:1,1785:1:1,3770:1:1,5635:2:2^
 667^14^0^39^40^1434^0.4382^0.3429^14^Guerrier Skullsplitter^1520:5:5,1524:7:7,2732:1:1,3771:1:1,4306:3:4,4338:2:2,8151:1:1,8153:1:1,9294:1:1^
@@ -57,7 +57,14 @@ GoldScout-export 9^7rivg7qd01zd^6
 6575^8^0^0^0^0^0.0000^0.0000^0^^1707:1:1,2592:2:6,4306:1:2^
 11562^11^0^33^34^1443^0.2287^0.7847^11^Rampant Claquesec^1710:1:1,3787:1:1,17057:7:7^
 11563^1^0^34^35^1443^0.2410^0.7662^1^Pinceur Claquesec^1708:1:1^
+254560^3^0^39^40^2548^0.4957^0.4648^3^Ténébromancienne du Crépuscule^4306:1:2,6438:1:1,266425:3:4,266427:1:1^
+256798^11^0^37^38^2548^0.4847^0.4739^11^Néophyte du Crépuscule^3671:1:1,4306:3:8,5431:1:1,6438:1:1,266425:11:23^
+256952^8^0^39^40^2548^0.4925^0.5059^8^Ecumeuse du Crépuscule^4306:3:5,6438:1:1,213546:1:1^
+260931^1^0^35^35^2548^0.4984^0.4684^1^Frappe-orteils^4306:1:2^
+261710^2^0^39^39^2548^0.4891^0.4867^2^Brute du Crépuscule^^
+261711^8^0^38^39^2548^0.4807^0.4971^8^Brute surpuissante^4306:3:7,4338:1:1^
 262037^2^0^37^38^2548^0.6026^0.8469^2^Chauve-souris de la pénombre nichée^11394:2:2^
+262169^12^0^39^40^2548^0.4817^0.4942^12^Ritualiste du Crépuscule^4306:1:2,213547:1:1^
 @i^770^Croc pointu de crocilisque
 @i^929^Potion de soins
 @i^1206^Agate mousse
@@ -87,6 +94,7 @@ GoldScout-export 9^7rivg7qd01zd^6
 @i^3402^Touffe de fourrure douce
 @i^3615^Tête de Kurzen
 @i^3667^Viande de crocilisque tendre
+@i^3671^Crâne pourrissant
 @i^3685^Oeuf de raptor
 @i^3770^Côtelette de mouton
 @i^3771^Jarret de cochon sauvage
@@ -116,6 +124,7 @@ GoldScout-export 9^7rivg7qd01zd^6
 @i^4603^Jaune-queue tacheté cru
 @i^4607^Délicieux humus des grottes
 @i^4636^Solide coffret en fer
+@i^5431^Flasque vide
 @i^5635^Griffe aiguisée
 @i^5637^Grand croc
 @i^5756^Lame de taille
@@ -128,6 +137,7 @@ GoldScout-export 9^7rivg7qd01zd^6
 @i^6362^Morue rochécaille crue
 @i^6387^Brassards en mailles rougeoyantes
 @i^6408^Gants à insigne
+@i^6438^Bracelet élémentaire terne
 @i^6645^Lutjan boursouflé
 @i^7433^Gants du crépuscule de colère des arcanes
 @i^7434^Bottes du crépuscule de protection contre l'ombre
@@ -166,10 +176,14 @@ GoldScout-export 9^7rivg7qd01zd^6
 @i^21153^Grande sagerelle crue
 @i^21228^Malle cerclée de mithril
 @i^213127^Notes mystiques partielles
+@i^213546^Parchemin : TAGADAAA
+@i^213547^Parchemin : ELLUQE PÉÉE
 @i^215374^Épée ancestrale
 @i^215375^Bâton de tacticienne
 @i^248693^Caisse détournée : textiles d'expert
 @i^262889^Commission d'expert scellée
+@i^266425^Charme du Crépuscule
+@i^266427^Registre du grand maréchal
 @i^274292^Boomerang de maître-chien
 @i^274293^Arbalète de tranchesort
 @i^274294^Brodequins de bibliothèque
@@ -202,6 +216,7 @@ GoldScout-export 9^7rivg7qd01zd^6
 @q^3402^0:15:0
 @q^3615^1:12:0
 @q^3667^1:7:1
+@q^3671^0:15:0
 @q^3685^1:7:1
 @q^3770^1:0:0
 @q^3771^1:0:0
@@ -231,6 +246,7 @@ GoldScout-export 9^7rivg7qd01zd^6
 @q^4603^1:7:1
 @q^4607^1:0:0
 @q^4636^2:15:0
+@q^5431^0:15:0
 @q^5635^1:7:1
 @q^5637^1:7:1
 @q^5756^3:2:0
@@ -243,6 +259,7 @@ GoldScout-export 9^7rivg7qd01zd^6
 @q^6362^1:7:1
 @q^6387^2:4:0
 @q^6408^2:4:0
+@q^6438^0:15:0
 @q^6645^2:15:0
 @q^7433^2:4:0
 @q^7434^2:4:0
@@ -281,10 +298,14 @@ GoldScout-export 9^7rivg7qd01zd^6
 @q^21153^1:7:1
 @q^21228^1:15:0
 @q^213127^1:15:0
+@q^213546^1:0:0
+@q^213547^1:0:0
 @q^215374^1:2:0
 @q^215375^1:2:0
 @q^248693^1:0:1
 @q^262889^3:0:0
+@q^266425^1:12:0
+@q^266427^1:12:0
 @q^274292^3:2:0
 @q^274293^3:2:0
 @q^274294^2:4:0
@@ -762,7 +783,14 @@ GoldScout-export 9^7rivg7qd01zd^6
 @a^4725^305:1
 @a^11562^284:1,304:5,324:5
 @a^11563^304:1
+@a^254560^189:3
+@a^256798^169:1,188:1,189:6,190:3
+@a^256952^188:1,189:2,190:3,230:2
+@a^260931^189:1
+@a^261710^189:2
+@a^261711^189:3,209:5
 @a^262037^332:2
+@a^262169^189:7,209:5
 @t^206^6:212
 @t^674^3:76
 @t^684^3:281
@@ -780,7 +808,14 @@ GoldScout-export 9^7rivg7qd01zd^6
 @t^4725^1:47
 @t^11562^10:1155
 @t^11563^1:92
+@t^254560^3:68
+@t^256798^11:558
+@t^256952^7:152
+@t^260931^1:76
+@t^261710^2:62
+@t^261711^8:302
 @t^262037^1:17
+@t^262169^12:203
 @f^1426^0^35^2^6289:13:13,6291:21:21,6294:1:1^167:35
 @f^1429^0^40^37^6289:11:11,6291:27:27,6294:1:1,8177:1:1^246:40
 @f^1434^0^75^150^3820:4:9,4603:4:4,6308:9:9,6358:6:6,6359:6:6,6362:12:12,8365:8:8,21150:5:5,21151:2:2,21153:18:18,21228:1:1^46:11,47:13,48:14,64:2,67:3,85:11,165:4,185:17

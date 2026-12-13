@@ -1,4 +1,4 @@
-GoldScout-export 9^i3thu45pcp3n^20
+GoldScout-export 9^i3thu45pcp3n^21
 36^97^0^11^12^1436^0.4447^0.3634^97^Harvest Golem^732:35:35,814:40:40,816:2:2,818:1:1,1274:26:26,1498:1:1,1499:1:1,1505:1:1,1510:1:1,1513:1:1,2961:1:1,4359:1:1,4361:1:1,4363:2:2,4577:1:1,9743:1:1,211787:1:1,255007:37:37^
 114^98^0^14^15^1436^0.4977^0.2875^98^Harvest Watcher^732:33:33,814:31:31,856:1:1,1274:36:36,1504:1:1,1510:1:1,2214:1:1,2763:2:2,2777:1:1,2976:1:1,4359:3:3,4361:4:4,4363:1:1,9746:1:1,9765:1:1,248682:1:1,248683:1:1,248684:1:1,255007:34:34^
 126^11^0^12^13^1436^0.5173^0.1017^11^Murloc Coastrunner^730:2:2,858:1:1,1511:1:1,1732:1:1,5523:4:4,6558:1:1^
@@ -183,6 +183,11 @@ GoldScout-export 9^i3thu45pcp3n^20
 12876^1^0^0^0^0^0.0000^0.0000^0^^16782:1:1^
 12897^2^0^21^22^1440^0.6467^0.7538^2^Silverwing Warrior^2589:1:1^
 12902^1^0^0^0^0^0.0000^0.0000^0^^273841:1:1^
+264079^2^0^27^28^1412^0.3306^0.0920^2^Gloomrise Hatchling^3167:2:2^
+264081^6^0^28^28^1412^0.3280^0.1003^6^Gloomrise Spinner^878:2:2,1081:2:2,3931:1:1,211854:1:1,273181:3:3^
+264082^1^0^30^30^1412^0.3369^0.0679^1^Broodmother Valraxx^273658:1:1^
+264083^5^0^28^29^1412^0.3396^0.1057^5^Gloomrise Soldier^1081:1:1,3167:2:2,3174:2:2,5465:2:2^
+264096^3^0^28^29^1412^0.3350^0.1077^3^Gnawed Corpse^273001:3:3^
 270094^2^0^30^30^1441^0.5808^0.5273^2^Stormheart^5133:1:1,279186:1:1^
 @i^422^Dwarven Mild
 @i^555^Rough Vulture Feathers
@@ -312,8 +317,10 @@ GoldScout-export 9^i3thu45pcp3n^20
 @i^2986^Inscribed Leather Pants
 @i^3010^Fine Sand
 @i^3012^Scroll of Agility
+@i^3167^Thick Spider Hair
 @i^3171^Broken Boar Tusk
 @i^3172^Boar Intestines
+@i^3174^Spider Ichor
 @i^3182^Spider's Silk
 @i^3196^Edged Bastard Sword of the Monkey
 @i^3213^Veteran Bracers
@@ -342,6 +349,7 @@ GoldScout-export 9^i3thu45pcp3n^20
 @i^3802^Hardened Leather Bracers
 @i^3805^Hardened Leather Pants
 @i^3857^Coal
+@i^3931^Poisoned Spider Fang
 @i^4290^Dust Bowl
 @i^4293^Pattern: Hillman's Leather Vest
 @i^4306^Silk Cloth
@@ -385,6 +393,7 @@ GoldScout-export 9^i3thu45pcp3n^20
 @i^5446^Broken Elemental Bracer
 @i^5447^Damaged Elemental Bracer
 @i^5448^Fractured Elemental Bracer
+@i^5465^Small Spider Leg
 @i^5481^Satyr Horns
 @i^5516^Threshadon Fang
 @i^5523^Small Barnacled Clam
@@ -557,6 +566,9 @@ GoldScout-export 9^i3thu45pcp3n^20
 @i^255154^Ruined Gyrostabilizer
 @i^255723^Manual: Greater Healing Potion
 @i^262888^Sealed Journeyman's Writ
+@i^273001^Gloomrise Toxin Sample
+@i^273181^Crystalline Silk
+@i^273658^Bloody Parchment
 @i^273841^Twilight Maul
 @i^277936^Glittering Sunstone
 @i^278225^Surgical Spidersilk
@@ -689,8 +701,10 @@ GoldScout-export 9^i3thu45pcp3n^20
 @q^2986^2:4:0
 @q^3010^0:15:0
 @q^3012^1:0:0
+@q^3167^0:15:0
 @q^3171^0:15:0
 @q^3172^1:7:1
+@q^3174^1:7:1
 @q^3182^1:7:1
 @q^3196^2:2:0
 @q^3213^1:4:0
@@ -719,6 +733,7 @@ GoldScout-export 9^i3thu45pcp3n^20
 @q^3802^0:4:0
 @q^3805^0:4:0
 @q^3857^1:7:1
+@q^3931^0:15:0
 @q^4290^2:4:0
 @q^4293^2:9:0
 @q^4306^1:7:1
@@ -762,6 +777,7 @@ GoldScout-export 9^i3thu45pcp3n^20
 @q^5446^0:15:0
 @q^5447^0:15:0
 @q^5448^0:15:0
+@q^5465^1:7:1
 @q^5481^1:12:0
 @q^5516^0:2:0
 @q^5523^1:7:0
@@ -934,10 +950,14 @@ GoldScout-export 9^i3thu45pcp3n^20
 @q^255154^0:15:0
 @q^255723^2:9:0
 @q^262888^3:0:0
+@q^273001^1:12:0
+@q^273181^1:12:0
+@q^273658^1:15:0
 @q^273841^3:2:0
 @q^277936^1:12:0
 @q^278225^1:12:0
 @q^279186^1:12:0
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
@@ -1826,6 +1846,11 @@ GoldScout-export 9^i3thu45pcp3n^20
 @a^12759^289:1
 @a^12856^294:7,295:2
 @a^12897^312:2
+@a^264079^26:1,46:1
+@a^264081^26:5,46:1
+@a^264082^26:1
+@a^264083^26:1,46:3,47:1
+@a^264096^26:1,46:2
 @a^270094^190:1,232:1
 @t^36^97:3009
 @t^114^98:2526
@@ -1953,5 +1978,9 @@ GoldScout-export 9^i3thu45pcp3n^20
 @t^10992^1:63
 @t^12677^1:352
 @t^12856^9:710
+@t^264079^2:224
+@t^264081^5:317
+@t^264083^5:322
+@t^264096^3:215
 @t^270094^1:218
 @l^0^enUS
