@@ -1,4 +1,4 @@
-GoldScout-export 9^p8dyx7lrl9u0^38
+GoldScout-export 9^p8dyx7lrl9u0^39
 92^19^0^39^40^1418^0.4285^0.8088^19^Rock Elemental^4552:3:3,4553:5:5,4784:7:7,7067:1:1,7848:5:5,7912:1:1,8150:7:7,9891:1:1,248694:1:1^
 314^2^0^31^31^1431^0.2885^0.3087^2^Eliza^887:1:1,2382:1:1,4306:1:1^
 522^1^0^35^35^1431^0.1746^0.4009^1^Mor'Ladim^3514:1:1^
@@ -85,7 +85,11 @@ GoldScout-export 9^p8dyx7lrl9u0^38
 2354^2^0^22^23^1424^0.4826^0.4694^2^Vicious Gray Bear^11407:1:1^
 2406^6^0^32^33^1416^0.3888^0.9031^6^Mountain Lion^1687:1:1,3731:4:4^
 2407^8^0^33^34^1416^0.4200^0.8438^8^Hulking Mountain Lion^1686:3:3,1687:1:1,3731:4:4^
+2408^1^0^31^31^1424^0.5532^0.5424^1^Snapjaw^4556:1:1,5524:1:1^
 2545^5^0^39^39^1434^0.2768^0.6937^5^Pretty Boy Duncan^1710:1:1,3910:3:3,4027:1:1,4306:1:1,4338:1:1^
+2559^3^0^30^31^1417^0.5651^0.3894^3^Highland Strider^3685:2:2,4461:1:1,5007:1:1,12184:2:2^
+2572^1^0^35^36^1417^0.7921^0.3951^1^Drywhisker Kobold^^
+2574^3^0^36^37^1417^0.8269^0.3542^3^Drywhisker Digger^4306:2:5,4435:2:2^
 2624^1^0^40^40^1434^0.2505^0.2376^1^Gazban^4034:1:1^
 2635^2^0^38^38^1434^0.2954^0.2612^2^Elder Saltwater Crocolisk^770:2:2,4105:2:2,12037:1:1^
 2651^1^0^42^43^1425^0.3244^0.5717^1^Witherbark Hideskinner^9259:1:1^
@@ -684,6 +688,7 @@ GoldScout-export 9^p8dyx7lrl9u0^38
 @i^4425^Scroll of Agility III
 @i^4426^Scroll of Strength III
 @i^4428^Spider Palp
+@i^4435^Mote of Myzrael
 @i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
 @i^4539^Goldenbark Apple
@@ -716,6 +721,7 @@ GoldScout-export 9^p8dyx7lrl9u0^38
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
 @i^5001^Heart Ring
+@i^5007^Band of Thorns
 @i^5113^Mark of the Syndicate
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
@@ -1218,6 +1224,7 @@ GoldScout-export 9^p8dyx7lrl9u0^38
 @q^4425^1:0:0
 @q^4426^1:0:0
 @q^4428^0:15:0
+@q^4435^1:12:0
 @q^4460^0:15:0
 @q^4461^1:7:1
 @q^4539^1:0:0
@@ -1250,6 +1257,7 @@ GoldScout-export 9^p8dyx7lrl9u0^38
 @q^4787^0:15:0
 @q^4791^1:0:0
 @q^5001^2:4:0
+@q^5007^2:4:0
 @q^5113^0:15:0
 @q^5114^0:15:0
 @q^5115^0:15:0
@@ -1592,6 +1600,7 @@ GoldScout-export 9^p8dyx7lrl9u0^38
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1418^Badlands
 @m^1419^Blasted Lands
 @m^1422^Western Plaguelands
@@ -3021,7 +3030,11 @@ GoldScout-export 9^p8dyx7lrl9u0^38
 @a^2354^189:2
 @a^2406^347:1,367:5
 @a^2407^309:2,329:1,347:5
+@a^2408^211:1
 @a^2545^265:5
+@a^2559^150:1,153:1,170:1
+@a^2572^155:1
+@a^2574^136:1,156:2
 @a^2624^85:1
 @a^2635^65:1,126:1
 @a^2651^226:1
@@ -3389,6 +3402,9 @@ GoldScout-export 9^p8dyx7lrl9u0^38
 @t^1562^25:1311
 @t^1564^1:143
 @t^2545^4:316
+@t^2559^2:174
+@t^2572^1:95
+@t^2574^3:262
 @t^2992^4:289
 @t^4341^1:60
 @t^4342^4:597

@@ -1,12 +1,14 @@
-GoldScout-export 9^n6zjbqyabb2q^28
+GoldScout-export 9^n6zjbqyabb2q^29
 6^19^0^1^2^1429^0.4970^0.3676^19^Vermine kobold^159:1:1,755:7:7,1370:1:1,1372:2:2,1374:2:2,1376:1:1,1378:1:1,2589:3:3,2653:1:1,2656:1:1,4536:1:1,247834:2:2,247839:3:3^
 38^32^0^3^4^1429^0.5266^0.4801^32^Nervi défias^159:2:2,752:12:12,1367:1:1,1368:1:1,1370:1:1,1374:1:1,1377:1:1,1378:1:1,1380:2:2,2070:1:1,2210:1:1,2589:8:8,2649:1:1,2651:1:1,2652:1:1,3363:1:1,4496:1:1^
+40^1^0^6^6^1429^0.3955^0.8026^1^Mineur kobold^4536:1:1^
 80^11^0^3^4^1429^0.4774^0.3138^11^Travailleur kobold^755:4:4,1368:1:1,1370:1:1,1377:1:1,2211:1:1,2589:4:4,2651:1:1,2656:1:1,4536:4:4^
 95^2^0^11^12^1436^0.5173^0.4628^2^Contrebandière défias^829:2:2,2589:1:2^
 103^1^0^5^5^1429^0.5695^0.4921^1^Garrick Padfoot^182:1:1^
 212^1^0^29^30^1431^0.3695^0.8211^1^Guerrier Brisepoing^^
 257^21^0^3^3^1429^0.5115^0.3769^21^Ouvrier kobold^159:2:2,755:6:6,1372:2:2,2210:1:1,2589:6:6,2650:1:1,2651:1:1,2652:1:1,2656:1:1,4536:2:2,247839:5:5^
 299^10^0^1^1^1429^0.4749^0.3986^10^Jeune loup^750:8:8,1369:1:1,1380:1:1,2210:1:1,2672:2:2,3363:1:1,4865:7:7,7073:2:2,7074:3:3^
+475^23^0^5^6^1429^0.3863^0.8269^23^Tunnelier kobold^118:1:1,159:1:1,772:8:8,773:10:10,1195:1:1,1416:1:1,1421:1:1,1431:1:1,2589:7:13,2835:1:3,3013:1:1,3365:2:2,4496:1:1,4536:1:1^
 889^1^0^25^26^1431^0.3846^0.7350^1^Ogre Brisepoing^2786:1:1^
 1251^1^0^28^29^1431^0.3466^0.7788^1^Incendiaire Brisepoing^2592:1:2^
 1663^2^0^0^0^0^0.0000^0.0000^0^^3628:1:1,273819:1:1,273820:1:1^
@@ -145,15 +147,19 @@ GoldScout-export 9^n6zjbqyabb2q^28
 272386^2^0^60^60^1419^0.5660^0.4523^2^Matriarche raillecroc^4583:1:1,8146:1:1,8391:2:2,12037:2:2,12203:2:2,12208:1:1^
 276138^5^0^56^57^2482^0.4623^0.6993^5^Assistant subjugué^^
 278137^8^0^55^56^2482^0.6587^0.7296^8^Floraison fongique^^
+@i^118^Potion de soins mineure
 @i^159^Eau de source
 @i^182^Tête de Garrick
 @i^422^Caprice des nains
 @i^750^Viande de loup coriace
 @i^752^Masque rouge
 @i^755^Bougie fondue
+@i^772^Grande bougie
+@i^773^Poussière d'or
 @i^829^Masque en cuir rouge
 @i^929^Potion de soins
 @i^1074^Patte d'araignée
+@i^1195^Pelle de kobold
 @i^1205^Jus de melon
 @i^1367^Bottes rapiécées en cuir
 @i^1368^Gants rapiécés en cuir
@@ -165,6 +171,9 @@ GoldScout-export 9^n6zjbqyabb2q^28
 @i^1377^Gants râpés
 @i^1378^Pantalon râpé
 @i^1380^Robe râpée
+@i^1416^Hachette rouillée
+@i^1421^Cape usée en peau
+@i^1431^Pantalon en patchwork
 @i^1464^Serre de busard
 @i^1688^Longue queue soyeuse
 @i^1705^Pierre de lune inférieure
@@ -194,9 +203,12 @@ GoldScout-export 9^n6zjbqyabb2q^28
 @i^2765^Couteau de chasse
 @i^2783^Tromblon de mauvaise qualité
 @i^2786^Tromblon huilé
+@i^2835^Pierre brute
 @i^2909^Foulard en laine rouge
 @i^3010^Sable fin
+@i^3013^Parchemin de Protection
 @i^3363^Ceinture râpée
+@i^3365^Brassards râpés
 @i^3385^Potion de mana inférieure
 @i^3404^Aile de busard
 @i^3628^Main de Dextren Ward
@@ -388,15 +400,19 @@ GoldScout-export 9^n6zjbqyabb2q^28
 @i^281016^Parchemin : RIÉLFÉCH RIATF AC
 @i^281018^Parchemin : RANSTOR TEULÀ TRES
 @i^282028^Fronde brisée de Celastrus
+@q^118^1:0:0
 @q^159^1:0:0
 @q^182^1:12:0
 @q^422^1:0:0
 @q^750^1:12:0
 @q^752^1:12:0
 @q^755^0:15:0
+@q^772^1:12:0
+@q^773^1:12:0
 @q^829^1:12:0
 @q^929^1:0:0
 @q^1074^0:15:0
+@q^1195^1:2:0
 @q^1205^1:0:0
 @q^1367^0:4:0
 @q^1368^0:4:0
@@ -408,6 +424,9 @@ GoldScout-export 9^n6zjbqyabb2q^28
 @q^1377^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
+@q^1416^0:2:0
+@q^1421^0:4:0
+@q^1431^0:4:0
 @q^1464^0:15:0
 @q^1688^0:15:0
 @q^1705^2:7:1
@@ -437,9 +456,12 @@ GoldScout-export 9^n6zjbqyabb2q^28
 @q^2765^0:2:0
 @q^2783^0:2:0
 @q^2786^0:2:0
+@q^2835^1:7:1
 @q^2909^1:12:0
 @q^3010^0:15:0
+@q^3013^1:0:0
 @q^3363^0:4:0
+@q^3365^0:4:0
 @q^3385^1:0:0
 @q^3404^1:7:1
 @q^3628^1:12:0
@@ -1025,12 +1047,14 @@ GoldScout-export 9^n6zjbqyabb2q^28
 @c^286152^
 @a^6^149:10,150:9
 @a^38^170:1,171:4,189:2,190:19,210:6
+@a^40^327:1
 @a^80^129:11
 @a^95^190:2
 @a^103^191:1
 @a^212^327:1
 @a^257^150:21
 @a^299^149:6,169:4
+@a^475^327:23
 @a^889^287:1
 @a^1251^306:1
 @a^1783^310:2
@@ -1162,11 +1186,13 @@ GoldScout-export 9^n6zjbqyabb2q^28
 @a^278137^293:8
 @t^6^19:985
 @t^38^31:1630
+@t^40^1:75
 @t^80^11:483
 @t^95^1:259
 @t^103^1:98
 @t^257^20:547
 @t^299^9:615
+@t^475^22:810
 @t^1783^1:59
 @t^1784^11:584
 @t^1787^6:759
