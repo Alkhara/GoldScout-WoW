@@ -33,7 +33,8 @@ class NewerFormatTests(unittest.TestCase):
         self.assertFalse(submission.newer_format(V5.replace("export 5^", "export 8^")))   # version 8 too
         self.assertFalse(submission.newer_format(V5.replace("export 5^", "export 7^") + "@t^3809^1:60\n"))
         self.assertFalse(submission.newer_format(V5.replace("export 5^", "export 9^")))   # and version 9
-        self.assertTrue(submission.newer_format(V5.replace("export 5^", "export 10^")))
+        self.assertFalse(submission.newer_format(V5.replace("export 5^", "export 10^") + "@s^3809^2^\n"))   # and 10
+        self.assertTrue(submission.newer_format(V5.replace("export 5^", "export 11^")))
         self.assertTrue(submission.newer_format(V5 + "@z^1^something new\n"))
         self.assertFalse(submission.newer_format("not an export"))
         self.assertFalse(submission.newer_format(V5.replace("abcdefghijkl", "BAD")))   # a broken header isn't "newer"

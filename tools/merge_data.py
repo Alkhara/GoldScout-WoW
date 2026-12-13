@@ -15,7 +15,8 @@ has ever looted, so keep only one file per player, or their loot counts twice.
 No single player can outweigh the rest: their kills (and pickpockets) of any
 one mob count up to --max-per-player, with their drops scaled to match. The
 same goes for fishing: each player's catches at one spot (open water or a kind
-of fishing pool, per zone) count up to --max-per-player.
+of fishing pool, per zone) count up to --max-per-player, and for skinning: each
+player's skins of one mob.
 """
 import argparse
 import hashlib
@@ -51,7 +52,7 @@ def install_dates(path):
 
 
 def probation(results, dates, now):
-    """Leaves out a new install's mobs (and fishing spots) that no established install has recorded, until
+    """Leaves out a new install's mobs (and fishing spots and skinned mobs) that no established install has recorded, until
     it's PROBATION old, so a made-up upload can't add drop rates on its own the moment it arrives. Installs
     without a date (from before dates were kept, and form submissions, which need a GitHub account) are
     established. Leaving whole mobs out keeps the addon's own-loot subtraction exact (Community.lua
@@ -62,15 +63,20 @@ def probation(results, dates, now):
     established = [result for result in results if result.install_id not in new]
     mobs = {mob.npc for result in established for mob in result.mobs if mob.k or mob.p}
     spots = {(fish.m, fish.spot) for result in established for fish in result.fishing}
+    skinned = {skin.npc for result in established for skin in getattr(result, "skins", ())}
     for result in results:
         if result.install_id in new:
             kept = [mob for mob in result.mobs if mob.npc in mobs]
             kept_fish = [fish for fish in result.fishing if (fish.m, fish.spot) in spots]
-            waiting = len(result.mobs) - len(kept), len(result.fishing) - len(kept_fish)
+            skins = getattr(result, "skins", [])
+            kept_skins = [skin for skin in skins if skin.npc in skinned]
+            waiting = len(result.mobs) - len(kept), len(result.fishing) - len(kept_fish), len(skins) - len(kept_skins)
             if any(waiting):
-                print("wait %s: %d mobs and %d fishing spots only new installs have recorded join after %d days"
-                      % (result.install_id, waiting[0], waiting[1], PROBATION // 86400))
+                print("wait %s: %d mobs, %d fishing spots and %d skinned mobs only new installs have recorded join "
+                      "after %d days" % (result.install_id, waiting[0], waiting[1], waiting[2], PROBATION // 86400))
             result.mobs, result.fishing = kept, kept_fish
+            if skins:
+                result.skins = kept_skins
     return results
 
 
@@ -230,6 +236,19 @@ def merge_fish(submissions, max_per_player):
     return merged
 
 
+def merge_skins(submissions, max_per_player):
+    """Every player's skinning, per mob: {npc: {"n": skins, "i": {item: [times, quantity]}}}."""
+    merged = {}
+    for skins in submissions:
+        for skin in skins:
+            entry = merged.setdefault(skin.npc, {"n": 0, "i": defaultdict(lambda: [0, 0])})
+            entry["n"] += min(skin.n, max_per_player)
+            for item, (d, q) in _scaled(skin.i, min(1.0, max_per_player / skin.n)).items():
+                entry["i"][item][0] += d
+                entry["i"][item][1] += q
+    return merged
+
+
 def lua_items(items):
     parts = ["[%d] = { d = %d, q = %d }" % (item_id, d, q) for item_id, (d, q) in sorted(items.items())]
     return "{ " + ", ".join(parts) + " }" if parts else "{}"
@@ -239,7 +258,7 @@ def lua_string(text):
     return '"' + text.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def write_lua(merged, min_attempts, path, contributors, sources=None, cap=1000, crafted=(), fish=None):
+def write_lua(merged, min_attempts, path, contributors, sources=None, cap=1000, crafted=(), fish=None, skins=None):
     out = [
         "-- GoldScout community data: drop rates and spawn spots collected by players",
         "-- with /gscout export and combined by tools/merge_data.py. Generated file;",
@@ -301,6 +320,13 @@ def write_lua(merged, min_attempts, path, contributors, sources=None, cap=1000, 
         out.append("  },")
     out.append("}")
     out.append("")
+    out.append("-- What players skinned, by mob (NPC ID): n skins, i items.")
+    out.append("ns.COMMUNITY_SKIN = {")
+    for npc, entry in sorted((skins or {}).items()):
+        if entry["n"] >= min_attempts:
+            out.append("  [%d] = { n = %d, i = %s }," % (npc, entry["n"], lua_items(entry["i"])))
+    out.append("}")
+    out.append("")
     out.append("-- The export snapshot of each install included above, so a player's own")
     out.append("-- client can take its shared loot back out (see Community.lua).")
     out.append("ns.COMMUNITY_SOURCES = {")
@@ -336,10 +362,12 @@ def main():
     merged = merge([result.mobs for result in submissions], args.max_per_player)
     crafted = set().union(*(result.crafted for result in submissions)) if submissions else set()
     fish = merge_fish([result.fishing for result in submissions], args.max_per_player)
+    skins = merge_skins([result.skins for result in submissions], args.max_per_player)
     kept = write_lua(merged, args.min_attempts, TARGET, len(submissions), sources_of(submissions),
-                     args.max_per_player, crafted, fish)
-    print("Wrote %s: %d mobs and %d fishing spots from %d submission(s)."
-          % (TARGET, kept, sum(1 for entry in fish.values() if entry["n"] >= args.min_attempts), len(submissions)))
+                     args.max_per_player, crafted, fish, skins)
+    print("Wrote %s: %d mobs, %d fishing spots and %d skinned mobs from %d submission(s)."
+          % (TARGET, kept, sum(1 for entry in fish.values() if entry["n"] >= args.min_attempts),
+             sum(1 for entry in skins.values() if entry["n"] >= args.min_attempts), len(submissions)))
 
 
 if __name__ == "__main__":

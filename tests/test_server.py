@@ -349,6 +349,19 @@ class ServerTests(unittest.TestCase):
             with self.subTest(bad):
                 self.assertEqual(upload([bad])[0], 400)
 
+    def test_version_ten_exports_with_skinning_are_accepted(self):
+        def upload(version, lines):
+            text = "GoldScout-export %d^%s^1\n%s\n" % (version, new_install(), "\n".join(lines))
+            return raw("/v1/uploads", text, {"X-GoldScout-Terms": uploader.TERMS_VERSION,
+                                             "CF-Connecting-IP": fake_ip()}, "POST")
+
+        status, reply = upload(10, [LINE, "@s^7443^40^8170:40:80,15419:6:6", "@s^1216^3^", "@l^0^enUS"])
+        self.assertEqual((status, reply.get("status")), (201, "registered"))
+        for bad in ("@s^7443^40", "@s^7443^40^Warbear Leather", "@s^x^40^"):
+            with self.subTest(bad):
+                self.assertEqual(upload(10, [bad])[0], 400)
+        self.assertEqual(upload(1, [LINE])[0], 400)            # version 1 had no install ID
+
     def report(self, reporter, errors, ip=None):
         """An error report, from its own network unless ip says (new reporters are limited per network)."""
         body = json.dumps({"reporter": reporter, "errors": errors})

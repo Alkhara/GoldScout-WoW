@@ -143,11 +143,11 @@ class VersionFiveExportTests(unittest.TestCase):
 
     def test_versions_follow_the_players_companion(self):
         cases = {
-            None: 9,                                                         # no companion here, or prices off
+            None: 10,                                                        # no companion here, or prices off
             "{ markets = {} }": 4,                                           # a companion before 0.10.0
             '{ markets = {}, companion = "0.9.0" }': 4,
-            '{ markets = {}, companion = "0.10.0" }': 9,
-            '{ markets = {}, companion = "1.2.0" }': 9,
+            '{ markets = {}, companion = "0.10.0" }': 10,
+            '{ markets = {}, companion = "1.2.0" }': 10,
         }
         for prices_data, version in cases.items():
             with self.subTest(prices_data):
@@ -160,9 +160,9 @@ class VersionFiveExportTests(unittest.TestCase):
         ns, text = self.export()
         result = submission.parse(text)
         self.assertEqual(result.errors, [])
-        self.assertEqual((result.version, result.locale), (9, "deDE"))
+        self.assertEqual((result.version, result.locale), (10, "deDE"))
         self.assertEqual(result.mobs[0].a, {205: 9, 206: 2})
-        install, _, mobs, _ = ns.Community.ParseExport(text)         # the addon's own parser skips @ lines
+        install, _, mobs, _, _ = ns.Community.ParseExport(text)         # the addon's own parser skips @ lines
         self.assertEqual(sorted(mobs.keys()), [3812])
 
 

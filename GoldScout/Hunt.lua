@@ -431,12 +431,12 @@ end
 
 local ItemValue = ns.LootValue   -- Core.lua
 
-local ACTION_FIELD = { kill = "kills", pick = "picks", node = "nodes", catch = "catches" }
+local ACTION_FIELD = { kill = "kills", pick = "picks", node = "nodes", catch = "catches", skin = "skins" }
 
 ns.Listen("LOOT_ACTION", function(role)
   local field = ACTION_FIELD[role]
   if session and field then
-    session[field] = session[field] + 1
+    session[field] = (session[field] or 0) + 1
     Hunt:UpdatePanel()
   end
 end)
@@ -515,7 +515,7 @@ function Hunt:Start(target)
     target = target,
     started = time(),
     startMoney = GetMoney(),
-    kills = 0, picks = 0, nodes = 0, catches = 0, hits = 0,
+    kills = 0, picks = 0, nodes = 0, catches = 0, skins = 0, hits = 0,
     gained = {},
   }
   local placed = false
@@ -720,6 +720,8 @@ function Hunt:UpdatePanel()
     actions, noun = s.nodes, L["Nodes"]
   elseif target.per == "catch" then
     actions, noun = s.catches, L["Catches"]
+  elseif target.per == "skin" then
+    actions, noun = s.skins or 0, L["Skins"]
   end
 
   local lines = {
@@ -727,7 +729,8 @@ function Hunt:UpdatePanel()
     (L["Time %s   ·   %s %d"]):format(Clock(summary.duration), noun, actions),
   }
   local targetLine = ("%s: %d"):format(ns.ItemName(target.item), summary.count)
-  if target.chance and actions > 0 and (target.per == "kill" or target.per == "pick" or target.per == "catch") then
+  if target.chance and actions > 0
+      and (target.per == "kill" or target.per == "pick" or target.per == "catch" or target.per == "skin") then
     targetLine = targetLine .. (L["   ·   %d%% per %s (expected %d%%)"]):format(
       math.floor(s.hits / actions * 100 + 0.5), target.per, math.floor(target.chance * 100 + 0.5))
   end

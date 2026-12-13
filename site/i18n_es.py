@@ -400,4 +400,33 @@ ES = {
         "La meta de cada zona: cada enemigo registrado allí con tasas de botín fiables (%d+ muertes), con hitos en el "
         "10%%, 25%%, 50%% y 75%%. %d de %d zonas completadas, %d han pasado un hito. Primero las menos registradas; "
         "las zonas donde nadie ha despojado aún no aparecen.",
+    # -- skinning (export version 10) ---------------------------------------------------------
+    "Per skin":
+        "Por desuello",
+    "Skinning":
+        "Desuello",
+    "Chance per skin, over %d skins. Skinning comes on top of the drops.":
+        "Probabilidad por desuello, sobre %d desuellos. El desuello se suma al botín.",
+    "Skinned from":
+        "Desollado de",
+    "Skins":
+        "Desuellos",
+    "Gold per skin":
+        "Oro por desuello",
+    "One skin per kill, at how fast GoldScout players kill each mob, or %d kills an hour until enough kills are timed. In game, GoldScout works it out for your character and level.":
+        "Un desuello por muerte, al ritmo al que los jugadores de GoldScout matan a cada enemigo, o %d muertes por hora hasta que haya suficientes muertes cronometradas. En el juego, GoldScout lo calcula para tu personaje y tu nivel.",
+    "skins":
+        "desuellos",
+    "GoldScout players have skinned it from %d mob;":
+        "Los jugadores de GoldScout lo han desollado de %d enemigo;",
+    "GoldScout players have skinned it from %d mobs;":
+        "Los jugadores de GoldScout lo han desollado de %d enemigos;",
+    "the best farm is %s%s, which gave it on %s of %s skins":
+        "la mejor opción es %s%s, que lo dio en %s de %s desuellos",
+    "%s is skinned from %s (%s)%s in WoW Forever. Rates counted from GoldScout players' skinning.":
+        "%s se obtiene desollando a %s (%s)%s en WoW Forever. Tasas contadas a partir del desuello de los jugadores de GoldScout.",
+    "It's also skinned from %d mob.":
+        "También se obtiene desollando %d enemigo.",
+    "It's also skinned from %d mobs.":
+        "También se obtiene desollando %d enemigos.",
 }

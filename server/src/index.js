@@ -52,11 +52,13 @@
 // player's export passes 60 KB, the share form's limit, which only GitHub issues need.
 const MAX_BYTES = 250000;
 const MAX_LINES = 1 + 1500 + 20000; // header, mobs, @ lines (names, item details, crafted items, areas, fishing)
-const HEADER = /^GoldScout-export [2-9]\^([a-z0-9]{12})\^([1-9][0-9]{0,8})$/;
+const HEADER = /^GoldScout-export (?:[2-9]|[1-9][0-9])\^([a-z0-9]{12})\^([1-9][0-9]{0,8})$/;
 // @t (version 7): kill times, @t^npcID^kills:seconds.
 const EXTRA_LINE = /^@[imcqlat]\^[0-9]{1,9}\^[^^]*$/;
 // Fishing: @f^uiMapID^spot^catches^skill^items^cells (tools/submission.py checks the rest).
 const FISH_LINE = /^@f\^[0-9]{1,9}\^[0-9]{1,9}\^[0-9]{1,9}\^[0-9]{1,3}\^[0-9:,]*\^[0-9:,]*$/;
+// Skinning (version 10): @s^npcID^skins^items (tools/submission.py checks the rest).
+const SKIN_LINE = /^@s\^[0-9]{1,9}\^[0-9]{1,9}\^[0-9:,]*$/;
 const TERMS_VERSIONS = new Set(["2026-11-07"]);
 const NEW_INSTALLS_PER_IP_PER_DAY = 5;
 // GoldScout's recovery secret for an install: 32 random letters and digits from its saved data.
@@ -356,7 +358,7 @@ async function receive(request, env) {
   if (!match) {
     return json({ error: "This isn't a GoldScout export. Update GoldScout and the companion." }, 400);
   }
-  const malformed = (line) => (line.startsWith("@") ? !(EXTRA_LINE.test(line) || FISH_LINE.test(line))
+  const malformed = (line) => (line.startsWith("@") ? !(EXTRA_LINE.test(line) || FISH_LINE.test(line) || SKIN_LINE.test(line))
     : line.split("^").length !== 12);
   if (lines.length < 2 || lines.length > MAX_LINES || lines.slice(1).some(malformed)) {
     return json({ error: "The export is malformed." }, 400);

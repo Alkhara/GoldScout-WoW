@@ -21,7 +21,9 @@ based on your level, class, faction and professions.
     one lucky drop doesn't inflate it, and pricing an item at no more than 3 times its regional price;
     the tooltip lists what the other loot is (coin isn't recorded, so it isn't counted)
   - cloth from humanoids up to your level (off by default; `/gscout set cloth on`)
-  - herbs, ore and leather you can gather with your Herbalism, Mining or Skinning skill
+  - herbs, ore and leather you can gather with your Herbalism, Mining or Skinning skill, plus a row
+    for each mob players have skinned something rarer from (Warbear Leather, Devilsaur Leather,
+    scales), at its chance per skin
   - fishing: one row per zone for open water and for each kind of fishing pool, valued from what
     players have actually fished up there (the tooltip lists the catch); pools count half your time,
     since you have to find the next one

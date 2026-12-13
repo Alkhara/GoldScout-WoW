@@ -67,6 +67,13 @@ any one mob. A player over that has their item counts scaled down to match, so
 `s` the lowest Fishing skill seen, `i` items as above (chance per catch is
 `d / n`), and `a` where on the map, on the same grid.
 
+### `ns.COMMUNITY_SKIN[npcID]`: skinning
+
+What players skinned from each mob (export version 10 and later): `n` is
+skins, `i` items as above (chance per skin is `d / n`). A mob's skins aren't
+its kills: a group's corpses can be skinned too. Each player counts for at
+most `ns.COMMUNITY_CAP` skins of one mob.
+
 ### Other tables
 
 - `ns.COMMUNITY_CRAFTED`: item IDs players' professions can make.

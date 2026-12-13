@@ -1,6 +1,6 @@
 # GoldScout Privacy Policy
 
-*Last updated: November 29, 2026*
+*Last updated: December 13, 2026*
 
 This policy covers the GoldScout addon and the drop data players share with it.
 GoldScout is maintained by GitHub user Alkhara ("we" below).
@@ -158,8 +158,9 @@ Nothing leaves your computer unless you choose to share it. `/gscout export`
 shows only your loot records: creature IDs, names and levels, kill and
 pickpocket counts, item drops, the average map position where you looted
 each creature, how many of your solo kills of it were timed and how many seconds
-they took in all (a total per creature, never when you played), the names of
-those items and zones as your game shows them, and
+they took in all (a total per creature, never when you played), what you
+fished up in each zone, how many creatures you skinned and what came off them,
+the names of those items and zones as your game shows them, and
 the IDs of items your characters' professions can make. It doesn't include
 character names, account names, realm names, prices, skill levels or settings.
 

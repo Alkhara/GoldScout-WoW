@@ -25,7 +25,9 @@ local ITEM_SLOT = (Enum.LootSlotType and Enum.LootSlotType.Item) or 1
 -- only what was recorded since FreshDungeons started them over.
 -- Version 9 changes no line, only what @t times: the hunt between kills too (up
 -- to HUNT_GAP in one zone), timed since FreshPace started them over.
-local EXPORT_VERSION = 9
+-- Version 10 adds what you skinned (@s^npcID^skins^items, see RecordSkin): a mob's skins are kept apart
+-- from its kills, in GoldScoutDB.skins.
+local EXPORT_VERSION = 10
 local COMPANION_FOR_V5 = { 0, 10, 0 }
 
 local function ExportVersion()
@@ -60,7 +62,7 @@ end
 -- and spot in GoldScoutDB.fish, with what came up and where you stood.
 local FISHING_BOBBER = 35591
 local OPEN_WATER = 0
-local MAX_EXPORT_CATCHES = 5000   -- tools/submission.py's limit per spot
+local MAX_EXPORT_CATCHES = 5000   -- tools/submission.py's limit per spot, and per mob's skins
 
 -- GUIDs stay stable for a play session, so each corpse, pickpocket or node is
 -- counted once even if you reopen its loot (or skin it afterwards).
@@ -78,11 +80,12 @@ local lastBlindWindow
 
 -- When you last cast Skinning, Herb Gathering or Mining: a corpse's loot
 -- window that opens right after is gathering, not the mob's drops. (Some
--- creatures can be herb-gathered or mined, not only skinned.)
+-- creatures can be herb-gathered or mined, not only skinned.) Skinning is
+-- recorded per mob (RecordSkin); herbs and ore from a corpse aren't.
 local GATHER_SPELLS = {
-  [8613] = true,  -- Skinning
-  [2366] = true,  -- Herb Gathering
-  [2575] = true,  -- Mining
+  [8613] = "skin",    -- Skinning
+  [2366] = "gather",  -- Herb Gathering
+  [2575] = "gather",  -- Mining
 }
 local GATHER_SECONDS = 3
 -- A gap between kills longer than PACE_GAP is a break, and the kill after it isn't timed (NotePace), unless
@@ -91,6 +94,7 @@ local GATHER_SECONDS = 3
 local PACE_GAP = 180
 local HUNT_GAP = 600
 local lastGatherCast = -math.huge
+local lastGatherKind -- "skin" or "gather", from GATHER_SPELLS
 
 -- Pick Pocket, cast at a mob: [guid] = { at = GetTime() of the cast, window = a pickpocket loot window was
 -- read, leftover = that window closed with loot still in it }. Rogues often macro Pick Pocket with Cheap Shot
@@ -131,7 +135,31 @@ local function IsGatherProduct(itemID)
       end
     end
   end
-  return gatherProducts[itemID] == true
+  return gatherProducts[itemID] == true or Learn.IsSkinProduct(itemID)
+end
+
+-- What skinning gives: leather, hides and scraps, and anything players have skinned (Warbear Leather,
+-- Devilsaur Leather, scales...). A creature loot window holding only these is a skin, even if the cast went
+-- unseen; before GoldScout knew the rarer ones, such a window counted as a kill that dropped them.
+local skinProducts
+function Learn.IsSkinProduct(itemID)
+  if not skinProducts then
+    skinProducts = { [2934] = true } -- Ruined Leather Scraps
+    for _, band in ipairs(ns.SKINNING or {}) do
+      skinProducts[band.leather] = true
+      if band.hide then
+        skinProducts[band.hide] = true
+      end
+    end
+    for _, list in ipairs({ ns.COMMUNITY_SKIN or {}, (ns.db and ns.db.skins) or {} }) do
+      for _, entry in pairs(list) do
+        for skinned in pairs(entry.i or {}) do
+          skinProducts[skinned] = true
+        end
+      end
+    end
+  end
+  return skinProducts[itemID] == true
 end
 
 -- Mobs a player puts down with an item (Engineering's target dummies): where and how often they're killed says
@@ -394,6 +422,34 @@ local function FishLines(items, maps)
   return lines
 end
 
+-- What you skinned, one line per mob ("@s^npcID^skins^items"), for version 10 exports. A mob skinned
+-- more than MAX_EXPORT_CATCHES times is scaled down to that, like a fishing spot.
+local function SkinLines(items)
+  local lines = {}
+  local skins = (ns.db and ns.db.skins) or {}
+  for _, npcID in ipairs(SortedKeys(skins)) do
+    local entry = skins[npcID]
+    local count = math.floor(entry.n or 0)
+    if count > 0 and not ns.PLAYER_DEPLOYED[npcID] then
+      local factor = math.min(1, MAX_EXPORT_CATCHES / count)
+      local scaled = {}
+      for itemID, stat in pairs(entry.i or {}) do
+        local times = math.floor(stat.d * factor + 0.5)
+        if times > 0 then
+          scaled[itemID] = { d = times, q = math.max(times, math.floor(stat.q * factor + 0.5)) }
+        end
+      end
+      count = math.min(count, MAX_EXPORT_CATCHES)
+      local itemList = ItemList(scaled, count)
+      lines[#lines + 1] = ("@s^%d^%d^%s"):format(npcID, count, itemList)
+      for itemID in itemList:gmatch("(%d+):%d+:%d+") do
+        items[tonumber(itemID)] = true
+      end
+    end
+  end
+  return lines
+end
+
 local function ExportBody()
   local drops = (ns.db and ns.db.drops) or {}
   local zoneOnly = ExportVersion() >= 6
@@ -446,6 +502,7 @@ local function ExportBody()
   end
   local mobs = #lines
   local fishLines = ExportVersion() >= 5 and FishLines(items, maps) or {}
+  local skinLines = ExportVersion() >= 10 and SkinLines(items) or {}
   for _, itemID in ipairs(SortedKeys(items)) do
     if not names.items[itemID] then
       NoteItemName(itemID)
@@ -491,7 +548,10 @@ local function ExportBody()
       lines[#lines + 1] = line
     end
   end
-  return table.concat(lines, "\n"), mobs, #fishLines
+  for _, line in ipairs(skinLines) do
+    lines[#lines + 1] = line
+  end
+  return table.concat(lines, "\n"), mobs, #fishLines, #skinLines
 end
 
 -- Saves the current export as a numbered snapshot (a new number only when the
@@ -503,8 +563,8 @@ function Learn:Snapshot()
   if not db then
     return nil, 0, 0
   end
-  local body, count, spots = ExportBody()
-  if count + spots == 0 then
+  local body, count, spots, skinned = ExportBody()
+  if count + spots + skinned == 0 then
     return nil, 0, 0
   end
   db.recoverySecret = db.recoverySecret or NewRecoverySecret()
@@ -597,11 +657,14 @@ ns.Listen("DB_READY", function()
   db.names.maps = db.names.maps or {}
   db.names.meta = db.names.meta or {}
   db.fish = db.fish or {}
+  db.skins = db.skins or {}
+  ns.COMMUNITY_SKIN = ns.COMMUNITY_SKIN or {}
   Learn.FreshDungeons(db)
   Learn.FreshPace(db)
   ns.COMMUNITY_FISH = ns.COMMUNITY_FISH or {}
   Learn.ownShared = ns.Community.RemoveOwn(ns.COMMUNITY, ns.COMMUNITY_SOURCES, ns.COMMUNITY_CAP,
-    db.installID, db.exports, db.drops, ns.COMMUNITY_FISH, db.fish)
+    db.installID, db.exports, db.drops, ns.COMMUNITY_FISH, db.fish, ns.COMMUNITY_SKIN, db.skins)
+  skinProducts = nil   -- built again from the data as it is now
   -- Recorded before GoldScout knew to leave them out.
   for npcID in pairs(ns.PLAYER_DEPLOYED) do
     if db.drops then
@@ -788,7 +851,50 @@ local function RecordCatch(spot, slots)
   NoteMapName(map)
 end
 
+-- Your skinning of one mob (GoldScoutDB.skins): n skins, i = { [itemID] = { d, q } }.
+local function SkinEntry(npcID, create)
+  local skins = ns.db and ns.db.skins
+  if not skins or not npcID then
+    return nil
+  end
+  local entry = skins[npcID]
+  if not entry and create then
+    entry = { n = 0, i = {} }
+    skins[npcID] = entry
+  end
+  return entry
+end
+
+function Learn:SkinEntry(npcID)
+  return SkinEntry(npcID, false)
+end
+
+-- Counts a corpse you skinned. What came off it is recorded by RecordWindowDrops, like a kill's drops.
+local function RecordSkin(npcID)
+  local entry = SkinEntry(npcID, true)
+  if entry then
+    entry.n = entry.n + 1
+  end
+end
+
 local function RecordDrop(npcID, role, itemID, quantity)
+  if role == "skin" then
+    local entry = SkinEntry(npcID, true)
+    if not entry then
+      return
+    end
+    local stat = entry.i[itemID]
+    if not stat then
+      stat = { d = 0, q = 0 }
+      entry.i[itemID] = stat
+    end
+    stat.d = stat.d + 1
+    stat.q = stat.q + quantity
+    if skinProducts then
+      skinProducts[itemID] = true
+    end
+    return
+  end
   local entry = Entry(npcID, true)
   local items = (role == "pick") and entry.pi or entry.i
   local stat = items[itemID]
@@ -811,7 +917,8 @@ local function RecordWindowDrops(window)
     if slotInfo.item then
       for _, slotSource in ipairs(slotInfo.sources) do
         local source = window.sources[slotSource.guid]
-        if source and source.records and source.id and (source.role == "kill" or source.role == "pick") then
+        if source and source.records and source.id
+            and (source.role == "kill" or source.role == "pick" or source.role == "skin") then
           found[source] = found[source] or {}
           found[source][slotInfo.item] = (found[source][slotInfo.item] or 0) + (slotSource.quantity or slotInfo.quantity)
           NoteItemName(slotInfo.item, slotInfo.name)
@@ -845,7 +952,7 @@ local function SourceRole(kind, guid, targetGUID, targetAlive, fishing, gatherin
       return "pick"
     end
     if gathering then
-      return "gather"
+      return gathering   -- "skin" or "gather"
     end
     return "kill"
   elseif kind == "GameObject" then
@@ -859,19 +966,24 @@ local function ReadWindow()
   -- If the game hides whether the target is dead, assume it's a corpse.
   local targetAlive = targetGUID ~= nil and ns.Plain(UnitIsDead("target")) == false
   local fishing = (IsFishingLoot and IsFishingLoot()) or false
-  local gathering = GetTime() - lastGatherCast <= GATHER_SECONDS
+  local gathering = GetTime() - lastGatherCast <= GATHER_SECONDS and lastGatherKind or nil
   local result = { slots = {}, sources = {}, fishing = fishing, spot = OPEN_WATER }
 
-  -- A window holding only gathering products is gathering as well.
-  local count, allGathered = GetNumLootItems() or 0, true
+  -- A window holding only gathering products is gathering as well: skinning if they're all skins.
+  local count, allGathered, allSkins = GetNumLootItems() or 0, true, true
   for slot = 1, count do
     local link = GetLootSlotType(slot) == ITEM_SLOT and GetLootSlotLink(slot)
     local itemID = link and tonumber(link:match("item:(%d+)"))
     if not itemID or not IsGatherProduct(itemID) then
       allGathered = false
     end
+    if not itemID or not Learn.IsSkinProduct(itemID) then
+      allSkins = false
+    end
   end
-  gathering = gathering or (count > 0 and allGathered)
+  if not gathering and count > 0 and allGathered then
+    gathering = allSkins and "skin" or "gather"
+  end
 
   for slot = 1, count do
     local slotInfo = { sources = {} }
@@ -997,6 +1109,8 @@ local function OnLootReady()
         if killed then
           NotePace(entry)
         end
+      elseif source.role == "skin" and source.id and learn then
+        RecordSkin(source.id)
       end
       ns.Fire("LOOT_ACTION", source.role, source.id)
     end
@@ -1018,7 +1132,8 @@ local function OnSlotCleared(slot)
   ns.Fire("LOOT_GAINED", slotInfo.item, slotInfo.quantity)
   for _, slotSource in ipairs(slotInfo.sources) do
     local source = window.sources[slotSource.guid]
-    if source and (source.records or source.mixed) and source.id and (source.role == "kill" or source.role == "pick") then
+    if source and (source.records or source.mixed) and source.id
+        and (source.role == "kill" or source.role == "pick" or source.role == "skin") then
       ns.Fire("LOOT_DROP", source.role, source.id, slotInfo.item, slotSource.quantity or slotInfo.quantity)
     end
   end
@@ -1058,22 +1173,23 @@ end
 
 -- The gathering spells' names in this client's language, so higher ranks and
 -- this client's own spell IDs match too.
+-- Returns the spell's kind ("skin" or "gather"), or nil for any other spell.
 local gatherNames
-local function IsGatherSpell(spellID)
+local function GatherKind(spellID)
   if GATHER_SPELLS[spellID] then
-    return true
+    return GATHER_SPELLS[spellID]
   end
   if not gatherNames then
     gatherNames = {}
-    for id in pairs(GATHER_SPELLS) do
+    for id, kind in pairs(GATHER_SPELLS) do
       local name = SpellName(id)
       if type(name) == "string" then
-        gatherNames[name] = true
+        gatherNames[name] = kind
       end
     end
   end
   local name = SpellName(spellID)
-  return type(name) == "string" and gatherNames[name] == true
+  return type(name) == "string" and gatherNames[name] or nil
 end
 
 -- Pick Pocket casts. The cast names its mob only by name (UNIT_SPELLCAST_SENT), so the mob is whichever unit
@@ -1127,8 +1243,9 @@ ns.On("UNIT_SPELLCAST_SUCCEEDED", function(unit, castGUID, spellID)
   if type(spellID) ~= "number" then
     return
   end
-  if IsGatherSpell(spellID) then
-    lastGatherCast = GetTime()
+  local kind = GatherKind(spellID)
+  if kind then
+    lastGatherCast, lastGatherKind = GetTime(), kind
   end
   local cast = ns.Plain(castGUID)
   if pickCast and (pickCast.cast == nil or pickCast.cast == cast) and IsPickPocket(spellID) then

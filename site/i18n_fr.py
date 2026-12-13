@@ -409,4 +409,33 @@ FR = {
         "L'objectif de chaque zone : chaque monstre qui y est enregistré avec des taux de butin fiables (%d+ "
         "victimes), avec des étapes à 10 %%, 25 %%, 50 %% et 75 %%. %d sur %d zones terminées, %d ont passé une "
         "étape. Les moins enregistrées d'abord ; les zones où personne n'a encore ramassé de butin n'apparaissent pas.",
+    # -- skinning (export version 10) ---------------------------------------------------------
+    "Per skin":
+        "Par dépeçage",
+    "Skinning":
+        "Dépeçage",
+    "Chance per skin, over %d skins. Skinning comes on top of the drops.":
+        "Chance par dépeçage, sur %d dépeçages. Le dépeçage s'ajoute au butin.",
+    "Skinned from":
+        "Dépecé sur",
+    "Skins":
+        "Dépeçages",
+    "Gold per skin":
+        "Or par dépeçage",
+    "One skin per kill, at how fast GoldScout players kill each mob, or %d kills an hour until enough kills are timed. In game, GoldScout works it out for your character and level.":
+        "Un dépeçage par victime, au rythme où les joueurs de GoldScout tuent chaque monstre, ou %d victimes par heure tant que trop peu sont chronométrées. En jeu, GoldScout le calcule pour votre personnage et votre niveau.",
+    "skins":
+        "dépeçages",
+    "GoldScout players have skinned it from %d mob;":
+        "Les joueurs de GoldScout l'ont dépecé sur %d monstre ;",
+    "GoldScout players have skinned it from %d mobs;":
+        "Les joueurs de GoldScout l'ont dépecé sur %d monstres ;",
+    "the best farm is %s%s, which gave it on %s of %s skins":
+        "le meilleur choix est %s%s, qui l'a donné dans %s des %s dépeçages",
+    "%s is skinned from %s (%s)%s in WoW Forever. Rates counted from GoldScout players' skinning.":
+        "%s se dépèce sur %s (%s)%s dans WoW Forever. Taux calculés d'après le dépeçage des joueurs de GoldScout.",
+    "It's also skinned from %d mob.":
+        "On le dépèce aussi sur %d monstre.",
+    "It's also skinned from %d mobs.":
+        "On le dépèce aussi sur %d monstres.",
 }

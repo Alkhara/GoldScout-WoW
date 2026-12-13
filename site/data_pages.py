@@ -222,7 +222,7 @@ def vote(names):
 
 
 class Dataset:
-    def __init__(self, results, merged, fish=None):
+    def __init__(self, results, merged, fish=None, skins=None):
         self.mobs = {npc: entry for npc, entry in merged.items() if entry["k"] + entry["p"] >= MIN_ATTEMPTS}
         self.contributors = len(results)
         self.kills = sum(entry["k"] for entry in merged.values())   # every kill, as on the home page
@@ -280,7 +280,18 @@ class Dataset:
         for sources in self.fish_sources.values():
             sources.sort(key=lambda source: (source[4] < INDEX_MIN, -self.cautious(
                 (None, source[2], source[3], source[4], None)), source[0], source[1]))
-        self.items = sorted(set(self.sources) | set(self.fish_sources))
+        # Skinning (tools/merge_data.py merge_skins), for mobs with a page and enough skins:
+        # item: [(npc, rate, stack, skins, "skin")], sorted like the other sources.
+        self.skins = {npc: entry for npc, entry in (skins or {}).items()
+                      if entry["n"] >= MIN_ATTEMPTS and npc in self.mobs}
+        self.skin_sources = defaultdict(list)
+        for npc, entry in self.skins.items():
+            for item, rate, stack in self.skinned(npc):
+                if self.kind(item) != "gray":
+                    self.skin_sources[item].append((npc, rate, stack, entry["n"], "skin"))
+        for sources in self.skin_sources.values():
+            sources.sort(key=lambda source: (source[3] < INDEX_MIN, -self.cautious(source), source[0]))
+        self.items = sorted(set(self.sources) | set(self.fish_sources) | set(self.skin_sources))
         # Every square anyone has looted or fished in, per map: a rough outline of each zone for the page maps.
         self.ground = defaultdict(set)
         for entry in self.mobs.values():
@@ -375,6 +386,14 @@ class Dataset:
         rows = [(item, d / attempts, q / d if d else 1) for item, (d, q) in entry[key].items() if d]
         return sorted(rows, key=lambda row: -row[1])
 
+    def skinned(self, npc):
+        """(item, rate per skin, average stack) for what players skinned from a mob, best first."""
+        entry = self.skins.get(npc)
+        if not entry:
+            return []
+        rows = [(item, d / entry["n"], q / d) for item, (d, q) in entry["i"].items() if d]
+        return sorted(rows, key=lambda row: (-row[1], row[0]))
+
     @staticmethod
     def cautious(source):
         """Items per kill (or pickpocket) at the low end of the drop chance's range. Sources are ranked by it,
@@ -392,16 +411,18 @@ class Dataset:
     def item_drops(self, item):
         """How many times players have looted, pickpocketed or fished up the item."""
         return (sum(round(rate * attempts) for _, rate, _, attempts, _ in self.sources.get(item, ()))
-                + sum(round(rate * catches) for _, _, rate, _, catches in self.fish_sources.get(item, ())))
+                + sum(round(rate * catches) for _, _, rate, _, catches in self.fish_sources.get(item, ()))
+                + sum(round(rate * skins) for _, rate, _, skins, _ in self.skin_sources.get(item, ())))
 
     def item_indexed(self, item):
         """Whether the item's page in the language being built is offered to search engines."""
         recorded = (any(attempts >= INDEX_MIN for _, _, _, attempts, _ in self.sources.get(item, ()))
-                    or any(catches >= INDEX_MIN for _, _, _, _, catches in self.fish_sources.get(item, ())))
+                    or any(catches >= INDEX_MIN for _, _, _, _, catches in self.fish_sources.get(item, ()))
+                    or any(skins >= INDEX_MIN for _, _, _, skins, _ in self.skin_sources.get(item, ())))
         return recorded and self.item_drops(item) >= INDEX_ITEM_DROPS and self.is_local("items", item)
 
     def has_page(self, item):
-        return item in self.sources or item in self.fish_sources
+        return item in self.sources or item in self.fish_sources or item in self.skin_sources
 
     def catches(self, map_id, spot):
         """(item, rate per catch, average stack) for one fishing spot, best first."""
@@ -583,7 +604,7 @@ def drop_table(data, rows, attempts, per="kill"):
     return ("<table><thead><tr><th>%s</th><th class=num>%s</th><th class=num>%s</th>"
             "<th class=num>%s</th><th class=num>%s</th></tr></thead><tbody>%s</tbody></table>"
             % (T("Item"), T("Chance"), T("Avg. stack"), T("Price"),
-               T("Per kill") if per == "kill" else T("Per pickpocket"), body))
+               {"kill": T("Per kill"), "skin": T("Per skin")}.get(per) or T("Per pickpocket"), body))
 
 
 def stack_text(stack):
@@ -809,6 +830,12 @@ def mob_page(data, npc, links):
         sections.append("<h2>%s</h2><p class=sub>%s</p>" % (
             T("Pickpocketing"), T("Chance per pickpocket, over %d attempts.") % entry["p"])
             + drop_table(data, picks, entry["p"], per="pickpocket"))
+    skinned = data.skinned(npc)
+    if skinned:
+        skins = data.skins[npc]["n"]
+        sections.append("<h2>%s</h2><p class=sub>%s</p>" % (
+            T("Skinning"), T("Chance per skin, over %d skins. Skinning comes on top of the drops.") % skins)
+            + drop_table(data, skinned, skins, per="skin"))
     if sections:
         sections.append(legend())
     else:
@@ -875,7 +902,7 @@ def source_where(data, npc):
 def source_table(data, item, sources, per):
     """Where an item comes from, best first, with gold per kill and per hour at the visitor's prices."""
     def pace(npc):
-        return data.kills_per_hour(npc)[0] if per == "kill" else PICKS_PER_HOUR
+        return data.kills_per_hour(npc)[0] if per in ("kill", "skin") else PICKS_PER_HOUR
 
     rows = "".join(
         "<tr><td>%s</td><td class=nowrap>%s</td><td>%s</td><td class=num>%s</td><td class=num>%s %s</td>%s%s</tr>"
@@ -887,6 +914,10 @@ def source_table(data, item, sources, per):
         head = (T("Dropped by"), T("Kills"), T("Gold per kill"))
         note = T("At how fast GoldScout players kill each mob, or %d kills an hour until enough kills are timed. "
                  "In game, GoldScout works it out for your character and level.") % KILLS_PER_HOUR
+    elif per == "skin":
+        head = (T("Skinned from"), T("Skins"), T("Gold per skin"))
+        note = T("One skin per kill, at how fast GoldScout players kill each mob, or %d kills an hour until enough "
+                 "kills are timed. In game, GoldScout works it out for your character and level.") % KILLS_PER_HOUR
     else:
         head = (T("Pickpocketed from"), T("Pickpockets"), T("Gold per pickpocket"))
         note = T("At %d pickpockets an hour. In game, GoldScout works it out for your character, at your own pace "
@@ -916,7 +947,7 @@ def fish_source_table(data, item, sources):
 def source_pace(data, source):
     """Kills (or pickpockets) an hour for one of an item's sources."""
     npc, _, _, _, per = source
-    return data.kills_per_hour(npc)[0] if per == "kill" else PICKS_PER_HOUR
+    return data.kills_per_hour(npc)[0] if per in ("kill", "skin") else PICKS_PER_HOUR
 
 
 def best_farm(data, sources):
@@ -940,13 +971,28 @@ def per_hour_text(count):
 def item_need(data, item):
     """cta() sentence for an item whose best farm is still thin."""
     sources, fishing = data.sources.get(item, []), data.fish_sources.get(item, [])
-    if sources:
-        npc, _, _, attempts, per = best_farm(data, sources)
+    skinning = data.skin_sources.get(item, [])
+    if sources or skinning:
+        npc, _, _, attempts, per = best_farm(data, skinning if skin_first(data, item) else sources)
         return kills_needed(T("Its best source, %s,") % data.mob_name(npc), attempts,
-                            "kills" if per == "kill" else "pickpockets")
+                            {"kill": "kills", "skin": "skins"}.get(per, "pickpockets"))
     map_id, spot, _, _, catches = fishing[0]
     return kills_needed(T("Its best spot, %s in %s,") % (spot_phrase(data, map_id, spot), data.map_name(map_id)),
                         catches, "catches")
+
+
+def skin_first(data, item):
+    """Whether skinning is the way to farm an item: its only mob source, or a better one than any mob that
+    dropped it. A rare skin can turn up in kill loot when a skinning window was taken for a kill (Warbear Leather,
+    about once in a thousand kills), which would otherwise pass for its best farm."""
+    skinning, sources = data.skin_sources.get(item, []), data.sources.get(item, [])
+    if not skinning:
+        return False
+    if not sources:
+        return True
+    def value(source):
+        return data.cautious(source) * source_pace(data, source)
+    return value(best_farm(data, skinning)) >= value(best_farm(data, sources))
 
 
 def spot_phrase(data, map_id, spot):
@@ -961,12 +1007,35 @@ def item_page(data, item, links):
     name = data.item_name(item)
     sources = data.sources.get(item, [])
     fishing = data.fish_sources.get(item, [])
+    skinning = data.skin_sources.get(item, [])
     kills = [source for source in sources if source[4] == "kill"]
     picks = [source for source in sources if source[4] == "pickpocket"]
     kind = T(KIND_TEXT[data.kind(item)])
     fish_zones = len({source[0] for source in fishing})
     facts = []
-    if sources:
+    top_npc = None
+    if skin_first(data, item):
+        best = best_farm(data, skinning)
+        top_npc, top_rate, top_stack, top_attempts, _ = best
+        where = source_where(data, top_npc)
+        count = len({source[0] for source in skinning})
+        timed = data.kills_per_hour(top_npc)[1]
+        hourly = per_hour_text(top_rate * top_stack * source_pace(data, best)) if timed else ""
+        summary = (T("%s is %s in WoW Forever.") % (name, kind) + " "
+                   + plural(count, "GoldScout players have skinned it from %d mob;",
+                            "GoldScout players have skinned it from %d mobs;") + " "
+                   + T("the best farm is %s%s, which gave it on %s of %s skins")
+                   % (data.mob_name(top_npc), " (%s)" % where if where else "", percent(top_rate), num(top_attempts))
+                   + (", " + hourly if hourly else "") + ".")
+        facts.append(T("Best farm: %s") % mob_link(data, top_npc))
+        if data.zone_id(top_npc) is not None:
+            facts.append(zone_link(data, top_npc))
+        others = count - 1
+        description = (T("%s is skinned from %s (%s)%s in WoW Forever. Rates counted from GoldScout players' "
+                         "skinning.")
+                       % (name, data.mob_name(top_npc), percent(top_rate),
+                          plural(others, " and %d other mob", " and %d other mobs") if others else ""))
+    elif sources:
         best = best_farm(data, sources)
         top_npc, top_rate, top_stack, top_attempts, top_per = best
         where = source_where(data, top_npc)
@@ -990,6 +1059,9 @@ def item_page(data, item, links):
             facts.append(zone_link(data, top_npc))
         if fishing:
             summary += " " + plural(fish_zones, "It's also fished up in %d zone.", "It's also fished up in %d zones.")
+        if skinning:
+            summary += " " + plural(len({source[0] for source in skinning}), "It's also skinned from %d mob.",
+                                    "It's also skinned from %d mobs.")
         others = count - 1
         description = ((T("%s drops from %s (%s)%s in WoW Forever. Drop rates counted from GoldScout players' loot.")
                         if top_per == "kill" else
@@ -1010,16 +1082,21 @@ def item_page(data, item, links):
             name, spot, data.map_name(top_map), percent(top_rate),
             plural(fish_zones - 1, ", and %d other zone", ", and %d other zones") if fish_zones > 1 else "")
     sections = []
+    if skinning and skin_first(data, item):
+        sections.append("<h2>%s</h2>" % T("Skinning") + source_table(data, item, skinning, "skin"))
     if kills:
         sections.append("<h2>%s</h2>" % T("Where it drops") + source_table(data, item, kills, "kill"))
     if picks:
         sections.append("<h2>%s</h2>" % T("Pickpocketing") + source_table(data, item, picks, "pickpocket"))
+    if skinning and not skin_first(data, item):
+        sections.append("<h2>%s</h2>" % T("Skinning") + source_table(data, item, skinning, "skin"))
     if fishing:
         sections.append("<h2>%s</h2>" % T("Fishing") + fish_source_table(data, item, fishing))
     sections.append(legend())
     sections.append(item_area_section(data, item))
     related, seen = [], {item}
     nearby = [row for npc, _, _, _, _ in sources for row in data.drops(npc)]
+    nearby += [row for npc, _, _, _, _ in skinning for row in data.skinned(npc)]
     nearby += [row for map_id, spot, _, _, _ in fishing for row in data.catches(map_id, spot)]
     for other, _, _ in nearby:
         if other not in seen and data.has_page(other):
@@ -1031,7 +1108,7 @@ def item_page(data, item, links):
             T("Farm these at the same time"), T("Other items from the same mobs and fishing spots."),
             link_list(item_link(data, other) for other in related[:RELATED])))
     # Up to the best farm's level range (or Fishing), so the page sits under the overview pages that rank it.
-    trail = ((farms_trail(data, top_npc) if sources else [("/", T("Home")), ("/fishing", T("Fishing"))])
+    trail = ((farms_trail(data, top_npc) if top_npc is not None else [("/", T("Home")), ("/fishing", T("Fishing"))])
              + [("/item/%d" % item, name)])
     if UPDATED:
         facts.append(updated_text())
@@ -1041,7 +1118,7 @@ def item_page(data, item, links):
             % (crumbs(trail), item_html(data, item),
                "<p class=facts>%s</p>" % " &middot; ".join(facts) if facts else "", e(summary), price_bar(), price,
                "".join(sections), cta(links, item_need(data, item))))
-    title = (T("Where to farm %s (WoW Forever)") if sources else T("Where to fish %s (WoW Forever)")) % name
+    title = (T("Where to farm %s (WoW Forever)") if top_npc is not None else T("Where to fish %s (WoW Forever)")) % name
     return title, description, body
 
 
