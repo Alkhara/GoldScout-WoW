@@ -1,4 +1,4 @@
-GoldScout-export 9^vbzf69ibfayn^53
+GoldScout-export 9^vbzf69ibfayn^54
 6^24^0^1^2^1429^0.4844^0.3665^24^Kobold Vermin^755:10:10,1370:2:2,1380:1:1,2210:1:1,2589:6:6,2653:2:2,3365:1:1,247834:1:1,247839:3:3^
 36^11^0^11^12^1436^0.5330^0.3440^11^Harvest Golem^732:6:6,814:3:3,1274:5:5,1504:1:1,3374:1:1,4361:1:1,6515:1:1,255007:1:1^
 38^23^0^3^4^1429^0.5306^0.4828^23^Defias Thug^159:4:4,752:12:12,1366:2:2,1372:1:1,1376:2:2,2070:2:2,2210:1:1,2211:1:1,2589:7:7,2653:1:1,2656:2:2^
@@ -462,6 +462,13 @@ GoldScout-export 9^vbzf69ibfayn^53
 7022^1^0^0^0^0^0.0000^0.0000^0^^19938:1:1^
 7023^3^0^0^0^0^0.0000^0.0000^0^^7481:1:1,274430:3:3^
 7030^1^0^0^0^0^0.0000^0.0000^0^^1708:1:1,4306:1:1^
+7033^14^0^50^51^1428^0.8064^0.4547^14^Firegut Ogre^10084:1:1,14047:2:4^
+7034^11^0^51^52^1428^0.8260^0.4551^11^Firegut Ogre Mage^8952:1:1,14047:3:6^
+7035^15^0^52^53^1428^0.8229^0.4449^15^Firegut Brute^8952:2:2,13446:1:1,14047:3:4,15732:1:1^
+7040^3^0^52^53^1428^0.8627^0.3136^3^Black Dragonspawn^^
+7041^5^0^53^54^1428^0.8306^0.4546^5^Black Wyrmkin^10128:1:1^
+7044^1^0^50^52^1428^0.8330^0.2863^1^Black Drake^^
+7047^7^0^51^52^1428^0.8654^0.3162^7^Black Broodling^4460:1:1^
 7076^3^0^0^0^0^0.0000^0.0000^0^^4338:1:1^
 7078^2^0^0^0^0^0.0000^0.0000^0^^9868:1:1,19937:1:1^
 7091^3^0^0^0^0^0.0000^0.0000^0^^4338:1:3,6431:1:1,8009:2:2^
@@ -549,6 +556,7 @@ GoldScout-export 9^vbzf69ibfayn^53
 9622^1^0^55^55^1449^0.6830^0.1274^1^U'cha^11476:1:1^
 9683^2^0^50^50^1449^0.6788^0.5752^2^Lar'korwi Mate^11018:1:1,11509:2:2,12184:2:2^
 9684^1^0^56^56^1449^0.7913^0.4971^1^Lar'korwi^11510:1:1^
+9691^3^0^52^53^1428^0.9093^0.3552^3^Venomtip Scorpid^12037:2:2,19935:1:1^
 10082^2^0^0^0^0^0.0000^0.0000^0^^12470:2:2^
 10323^1^0^19^19^1439^0.3593^0.7722^1^Murkdeep^730:1:1,5523:1:1^
 10928^8^0^42^43^1434^0.2919^0.7775^8^Succubus Minion^^
@@ -1385,6 +1393,7 @@ GoldScout-export 9^vbzf69ibfayn^53
 @i^8838^Sungrass
 @i^8845^Ghost Mushroom
 @i^8948^Dried King Bolete
+@i^8952^Roasted Quail
 @i^8973^Thick Yeti Hide
 @i^9234^Tiara of the Deep
 @i^9238^Uncracked Scarab Shell
@@ -1465,6 +1474,8 @@ GoldScout-export 9^vbzf69ibfayn^53
 @i^9932^Brigade Circlet of the Knight
 @i^9970^Embossed Plate Leggings of the Bear
 @i^10075^Righteous Spaulders of the Monkey
+@i^10084^Lord's Legguards of the Bandit
+@i^10128^Revenant Chestplate of Strength
 @i^10285^Shadow Silk
 @i^10286^Heart of the Wild
 @i^10306^Scroll of Spirit IV
@@ -1535,9 +1546,11 @@ GoldScout-export 9^vbzf69ibfayn^53
 @i^12803^Living Essence
 @i^13145^Enormous Ogre Belt
 @i^13422^Stonescale Eel
+@i^13446^Major Healing Potion
 @i^13463^Dreamfoil
 @i^13754^Raw Glossy Mightfish
 @i^13755^Raw Winter Squid
+@i^14047^Runecloth
 @i^14120^Aboriginal Robe of Holy Wrath
 @i^14157^Pagan Mantle
 @i^14159^Pagan Shoes of Fiery Wrath
@@ -1626,6 +1639,7 @@ GoldScout-export 9^vbzf69ibfayn^53
 @i^15627^Gryphon Mail Legguards of the Tiger
 @i^15631^Formidable Chestpiece of Intellect
 @i^15636^Formidable Belt of Intellect
+@i^15732^Pattern: Volcanic Leggings
 @i^15750^Sceptre of Light
 @i^15798^Chipped Ogre Teeth
 @i^15803^Book of the Ancients
@@ -2545,6 +2559,7 @@ GoldScout-export 9^vbzf69ibfayn^53
 @q^8838^1:7:1
 @q^8845^1:7:1
 @q^8948^1:0:0
+@q^8952^1:0:0
 @q^8973^1:12:0
 @q^9234^1:12:0
 @q^9238^1:12:0
@@ -2625,6 +2640,8 @@ GoldScout-export 9^vbzf69ibfayn^53
 @q^9932^2:4:0
 @q^9970^2:4:0
 @q^10075^2:4:0
+@q^10084^2:4:0
+@q^10128^2:4:0
 @q^10285^1:7:1
 @q^10286^1:7:1
 @q^10306^1:0:0
@@ -2695,9 +2712,11 @@ GoldScout-export 9^vbzf69ibfayn^53
 @q^12803^2:7:1
 @q^13145^3:4:0
 @q^13422^1:7:1
+@q^13446^1:0:0
 @q^13463^1:7:1
 @q^13754^1:7:1
 @q^13755^1:0:1
+@q^14047^1:7:1
 @q^14120^2:4:0
 @q^14157^1:4:0
 @q^14159^2:4:0
@@ -2786,6 +2805,7 @@ GoldScout-export 9^vbzf69ibfayn^53
 @q^15627^2:4:0
 @q^15631^2:4:0
 @q^15636^2:4:0
+@q^15732^2:9:0
 @q^15750^1:12:0
 @q^15798^0:15:0
 @q^15803^1:12:0
@@ -3067,6 +3087,7 @@ GoldScout-export 9^vbzf69ibfayn^53
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1426^Dun Morogh
+@m^1428^Burning Steppes
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
 @m^1433^Redridge Mountains
@@ -4669,6 +4690,13 @@ GoldScout-export 9^vbzf69ibfayn^53
 @a^6519^49:3,68:1,69:7,89:1,90:1
 @a^6551^308:1,309:2,310:3,328:3,329:1,330:2
 @a^6554^328:1,329:4,349:2
+@a^7033^135:2,154:1,174:1,176:1,195:2,196:1,197:3,216:3
+@a^7034^175:1,176:3,196:5,197:1,216:1
+@a^7035^155:1,156:2,176:2,196:9,216:1
+@a^7040^116:1,117:1,157:1
+@a^7041^116:1,157:2,255:2
+@a^7044^116:1
+@a^7047^116:2,136:1,137:2,138:1,158:1
 @a^7332^290:1
 @a^7335^290:1
 @a^7725^193:2
@@ -4693,6 +4721,7 @@ GoldScout-export 9^vbzf69ibfayn^53
 @a^9622^53:1
 @a^9683^233:1,253:1
 @a^9684^195:1
+@a^9691^117:1,138:1,177:1
 @a^10323^307:1
 @a^10928^224:1,325:5,326:2
 @a^11521^230:1
@@ -4917,6 +4946,11 @@ GoldScout-export 9^vbzf69ibfayn^53
 @t^6519^12:770
 @t^6551^11:623
 @t^6554^7:601
+@t^7033^5:169
+@t^7034^2:42
+@t^7035^2:43
+@t^7040^1:64
+@t^7041^1:46
 @t^7725^2:9
 @t^7726^1:348
 @t^7848^1:140
@@ -4929,6 +4963,7 @@ GoldScout-export 9^vbzf69ibfayn^53
 @t^9167^19:777
 @t^9622^1:37
 @t^9683^2:249
+@t^9691^1:134
 @t^10928^8:355
 @t^11777^3:423
 @t^11778^7:1262

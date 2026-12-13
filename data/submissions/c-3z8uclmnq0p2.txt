@@ -1,5 +1,8 @@
-GoldScout-export 9^3z8uclmnq0p2^19
-6^5^0^1^2^1429^0.4851^0.3752^5^Kobold Vermin^159:1:1,755:2:2,1370:1:1,1376:1:1,2589:1:1,4536:2:2,247834:2:2^
+GoldScout-export 9^3z8uclmnq0p2^20
+6^18^0^1^2^1429^0.4920^0.3599^18^Kobold Vermin^159:4:4,755:5:5,1367:1:1,1368:1:1,1370:1:1,1374:1:1,1376:1:1,1378:1:1,2589:7:7,2652:1:1,4536:4:4,247834:2:2,247839:3:3^
+38^19^0^3^4^1429^0.5427^0.4445^19^Defias Thug^752:12:12,1364:2:2,1367:1:1,1369:1:1,1380:1:1,2070:2:2,2589:5:5,2651:1:1,2652:1:1,3363:1:1^
+80^1^0^4^4^1429^0.4900^0.2903^1^Kobold Laborer^755:1:1,2589:1:1^
+257^30^0^3^3^1429^0.4924^0.3550^30^Kobold Worker^159:2:2,755:8:8,1364:2:2,1368:1:1,1372:1:1,1378:2:2,2589:7:7,2652:1:1,2653:1:1,4536:1:1,247839:5:5^
 299^2^0^1^1^1429^0.4779^0.4101^2^Young Wolf^750:2:2,2211:1:1,2672:1:1,4865:1:1,7073:1:1^
 334^1^0^26^26^1433^0.6363^0.5639^1^Gath'Ilzogg^4306:1:3^
 335^1^0^24^24^1433^0.6443^0.5602^1^Singe^3039:1:1^
@@ -153,6 +156,7 @@ GoldScout-export 9^3z8uclmnq0p2^19
 12922^2^0^39^39^1443^0.5417^0.8034^2^Imp Minion^^
 218908^2^0^40^40^1415^0.4193^0.5893^2^Scarlet Crusade Assassin^215468:2:2^
 221575^1^0^45^45^1445^0.6594^0.4529^1^Elrick^^
+248362^1^0^3^3^1429^0.4884^0.2814^1^Shinyfinder Narf^755:1:1,1368:1:1,247886:1:1^
 253272^2^0^42^43^2652^0.3331^0.2198^2^Magram Necromancer^^
 263681^1^0^42^42^2652^0.4706^0.6216^1^Bear^^
 268624^2^0^17^18^1413^0.5076^0.5471^2^Razormane Raider^^
@@ -160,6 +164,7 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @i^159^Refreshing Spring Water
 @i^422^Dwarven Mild
 @i^750^Tough Wolf Meat
+@i^752^Red Burlap Bandana
 @i^755^Melted Candle
 @i^858^Lesser Healing Potion
 @i^863^Gloom Reaper of the Bandit
@@ -170,8 +175,16 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @i^1180^Scroll of Stamina
 @i^1205^Melon Juice
 @i^1206^Moss Agate
+@i^1364^Ragged Leather Vest
+@i^1367^Ragged Leather Boots
+@i^1368^Ragged Leather Gloves
+@i^1369^Ragged Leather Belt
 @i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
+@i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
+@i^1378^Frayed Pants
+@i^1380^Frayed Robe
 @i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1478^Scroll of Protection II
@@ -194,12 +207,16 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @i^1818^Standard Claymore
 @i^1821^Warped Blade
 @i^1822^Cedar Walking Stick
+@i^2070^Darnassian Bleu
 @i^2211^Bent Large Shield
 @i^2276^Swampwalker Boots
 @i^2290^Scroll of Intellect II
 @i^2295^Large Boar Tusk
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2651^Flimsy Chain Bracers
+@i^2652^Flimsy Chain Cloak
+@i^2653^Flimsy Chain Gloves
 @i^2672^Stringy Wolf Meat
 @i^2677^Boar Ribs
 @i^2765^Hunting Knife
@@ -213,6 +230,7 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @i^3172^Boar Intestines
 @i^3206^Cavalier Two-hander of the Owl
 @i^3301^Sharp Canine
+@i^3363^Frayed Belt
 @i^3385^Lesser Mana Potion
 @i^3402^Soft Patch of Fur
 @i^3403^Ivory Boar Tusk
@@ -312,6 +330,8 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @i^215468^Orders from the Grand Crusader
 @i^216956^Torn Letter
 @i^247834^Nibbled-On Book
+@i^247839^Stolen Book
+@i^247886^Sack of Picture Books
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248687^Waylaid Crate: Journeyman Ore
@@ -331,6 +351,7 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @q^159^1:0:0
 @q^422^1:0:0
 @q^750^1:12:0
+@q^752^1:12:0
 @q^755^0:15:0
 @q^858^1:0:0
 @q^863^2:2:0
@@ -341,8 +362,16 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @q^1180^1:0:0
 @q^1205^1:0:0
 @q^1206^2:7:1
+@q^1364^0:4:0
+@q^1367^0:4:0
+@q^1368^0:4:0
+@q^1369^0:4:0
 @q^1370^0:4:0
+@q^1372^0:4:0
+@q^1374^0:4:0
 @q^1376^0:4:0
+@q^1378^0:4:0
+@q^1380^0:4:0
 @q^1464^0:15:0
 @q^1477^1:0:0
 @q^1478^1:0:0
@@ -365,12 +394,16 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @q^1818^0:2:0
 @q^1821^0:2:0
 @q^1822^0:2:0
+@q^2070^1:0:0
 @q^2211^0:4:0
 @q^2276^3:4:0
 @q^2290^1:0:0
 @q^2295^0:15:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2651^0:4:0
+@q^2652^0:4:0
+@q^2653^0:4:0
 @q^2672^1:7:1
 @q^2677^1:7:1
 @q^2765^0:2:0
@@ -384,6 +417,7 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @q^3172^1:7:1
 @q^3206^2:2:0
 @q^3301^0:15:0
+@q^3363^0:4:0
 @q^3385^1:0:0
 @q^3402^0:15:0
 @q^3403^0:15:0
@@ -483,6 +517,8 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @q^215468^1:12:0
 @q^216956^1:12:0
 @q^247834^1:15:0
+@q^247839^1:12:0
+@q^247886^1:12:0
 @q^248683^1:0:1
 @q^248686^1:0:1
 @q^248687^1:0:1
@@ -1186,6 +1222,7 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @c^279265^
 @c^279940^
 @c^279944^
+@c^279947^
 @c^279948^
 @c^279951^
 @c^279952^
@@ -1193,6 +1230,8 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @c^279957^
 @c^279960^
 @c^279961^
+@c^279962^
+@c^279964^
 @c^279965^
 @c^279966^
 @c^279967^
@@ -1205,7 +1244,10 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @c^285280^
 @c^285281^
 @c^286152^
-@a^6^149:5
+@a^6^129:7,149:11
+@a^38^170:5,171:4,190:8,191:2
+@a^80^109:1
+@a^257^129:15,130:2,149:6,150:7
 @a^299^169:2
 @a^334^232:1
 @a^335^232:1
@@ -1290,11 +1332,15 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @a^12922^311:1,330:1
 @a^218908^228:2
 @a^221575^193:1
+@a^248362^109:1
 @a^253272^46:1,126:1
 @a^263681^249:1
 @a^268624^210:1,230:1
 @a^270094^232:1
-@t^6^5:242
+@t^6^17:451
+@t^38^19:1173
+@t^80^1:63
+@t^257^30:1211
 @t^299^1:16
 @t^334^1:10
 @t^335^1:217
@@ -1356,6 +1402,7 @@ GoldScout-export 9^3z8uclmnq0p2^19
 @t^11697^11:432
 @t^12922^1:110
 @t^218908^1:56
+@t^248362^1:61
 @t^263681^1:139
 @t^268624^2:115
 @t^270094^1:171
