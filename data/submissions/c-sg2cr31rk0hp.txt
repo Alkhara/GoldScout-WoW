@@ -1,4 +1,4 @@
-GoldScout-export 9^sg2cr31rk0hp^47
+GoldScout-export 9^sg2cr31rk0hp^50
 3^3^0^24^25^1431^0.2265^0.3677^3^Dévoreur^1129:1:1,1205:1:1,2592:1:2^
 48^12^0^21^22^1431^0.8062^0.7123^12^Guerrier squelette^1205:1:1,2378:5:5,2589:2:2,2592:3:3^
 202^15^0^23^24^1431^0.2656^0.4596^15^Squelette infernal^1598:5:5,2589:3:6,2592:1:2,3199:1:1,4306:1:1^
@@ -57,7 +57,8 @@ GoldScout-export 9^sg2cr31rk0hp^47
 703^1^0^26^26^1433^0.7398^0.3561^1^Lieutenant Fangore^1075:1:1,3632:1:1^
 704^1^0^2^2^1426^0.2959^0.7428^1^Loup des bois décharné^750:1:1,7073:1:1^
 705^8^0^1^1^1426^0.2906^0.7363^8^Jeune loup décharné^750:7:7,1364:1:1,1377:1:1,4865:4:4,7073:3:3,7074:2:2^
-708^8^0^3^3^1426^0.2190^0.7152^8^Petit sanglier des rochers^1368:1:1,2210:2:2,3365:1:1,4865:3:3,7098:6:6^
+706^15^0^3^4^1426^0.2395^0.7833^15^Jeune troll Frostmane^117:4:4,1364:1:1,1367:2:2,1372:2:2,2589:8:8,2656:1:1,3363:1:1^
+708^12^0^3^3^1426^0.2153^0.7171^12^Petit sanglier des rochers^1368:1:1,2210:2:2,2211:1:1,3365:1:1,4865:6:6,7098:8:8^
 724^1^0^2^2^1426^0.2926^0.7364^1^Trogg Mâcheroc forcené^2589:1:1^
 729^1^0^37^37^1434^0.3274^0.1621^1^Sin'Dall^3879:1:1^
 736^8^0^32^33^1434^0.2887^0.1132^8^Panthère^1686:7:7,1687:1:1,5637:1:1,8146:1:1^
@@ -294,6 +295,7 @@ GoldScout-export 9^sg2cr31rk0hp^47
 274715^2^0^0^0^0^0.0000^0.0000^0^^770:1:1,2221:1:1,3667:1:1^
 275044^5^0^0^0^0^0.0000^0.0000^0^^4306:2:3,248706:1:1^
 275046^1^0^0^0^0^0.0000^0.0000^0^^1826:1:1,2592:1:1^
+@i^117^Viande séchée coriace
 @i^422^Caprice des nains
 @i^730^Oeil de murloc
 @i^750^Viande de loup coriace
@@ -321,7 +323,9 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @i^1261^Orbe de minuit
 @i^1288^Grande glande à venin
 @i^1364^Gilet rapiécé en cuir
+@i^1367^Bottes rapiécées en cuir
 @i^1368^Gants rapiécés en cuir
+@i^1372^Cape déchirée
 @i^1377^Gants râpés
 @i^1455^Hache du champion rochenoire
 @i^1458^Marteau sombrepoil
@@ -387,6 +391,7 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @i^2015^Hache de guerre en métal noir
 @i^2072^Bâton des mages nains de sorcellerie
 @i^2210^Targe endommagée
+@i^2211^Grand bouclier endommagé
 @i^2219^Petit bouclier rond
 @i^2221^Petite targe
 @i^2251^Patte d'araignée fondante
@@ -400,6 +405,7 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @i^2611^Silex brut
 @i^2629^Clé du coffre de l'Intrépide
 @i^2633^Remède tropical
+@i^2656^Lorica fine
 @i^2702^Lingot de sancteforge
 @i^2725^Les vertes collines de Strangleronce - Page 1
 @i^2728^Les vertes collines de Strangleronce - Page 4
@@ -432,6 +438,7 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @i^3349^Sac de Sidonie
 @i^3358^Moustache de Khadgar
 @i^3360^Fémur de Balafré
+@i^3363^Ceinture râpée
 @i^3365^Brassards râpés
 @i^3378^Ceinture en brocart
 @i^3381^Brassards à couture croisée
@@ -692,6 +699,7 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @i^281143^Dague d'Ira
 @i^281145^Épée de Silvia
 @i^284845^Peau de raptor des fourrés
+@q^117^1:0:0
 @q^422^1:0:0
 @q^730^1:7:1
 @q^750^1:12:0
@@ -719,7 +727,9 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @q^1261^1:12:0
 @q^1288^1:7:1
 @q^1364^0:4:0
+@q^1367^0:4:0
 @q^1368^0:4:0
+@q^1372^0:4:0
 @q^1377^0:4:0
 @q^1455^2:2:0
 @q^1458^2:2:0
@@ -785,6 +795,7 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @q^2015^2:2:0
 @q^2072^2:2:0
 @q^2210^0:4:0
+@q^2211^0:4:0
 @q^2219^0:4:0
 @q^2221^0:4:0
 @q^2251^1:7:1
@@ -798,6 +809,7 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @q^2611^1:12:0
 @q^2629^1:13:0
 @q^2633^1:0:0
+@q^2656^0:4:0
 @q^2702^1:12:0
 @q^2725^1:12:0
 @q^2728^1:12:0
@@ -830,6 +842,7 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @q^3349^1:12:0
 @q^3358^1:7:1
 @q^3360^1:4:0
+@q^3363^0:4:0
 @q^3365^0:4:0
 @q^3378^0:4:0
 @q^3381^0:4:0
@@ -2016,7 +2029,8 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @a^703^154:1
 @a^704^285:1
 @a^705^285:8
-@a^708^284:8
+@a^706^304:9,305:6
+@a^708^284:12
 @a^724^285:1
 @a^729^66:1
 @a^736^25:2,26:1,45:5
@@ -2204,7 +2218,8 @@ GoldScout-export 9^sg2cr31rk0hp^47
 @t^689^5:489
 @t^704^1:18
 @t^705^7:109
-@t^708^6:254
+@t^706^13:1275
+@t^708^9:663
 @t^724^1:22
 @t^736^5:608
 @t^785^3:111
