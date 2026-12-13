@@ -1,6 +1,13 @@
-GoldScout-export 9^kbiukgs0gxyz^1
+GoldScout-export 9^kbiukgs0gxyz^2
 6505^1^0^48^49^1449^0.6874^0.6745^1^Ravasaure^11116:1:1,12184:1:1^
 6506^1^0^49^50^1449^0.6755^0.7112^1^Ravasaure coureur^12184:1:1,280459:1:1^
+6514^1^0^50^51^1449^0.6296^0.1801^1^Gorille d'Un'Goro^4099:1:1,11478:1:1^
+6517^2^0^50^50^1449^0.6117^0.2677^2^Bête du goudron^4419:1:1,11834:1:1^
+6518^9^0^52^54^1449^0.4607^0.1867^9^Rôdeur du goudron^8845:1:1,8948:2:2,10286:4:4,11018:2:2,11834:2:2,12803:1:1,13820:1:1^
+6519^5^0^53^54^1449^0.4791^0.1840^5^Seigneur du goudron^10286:1:1,11834:1:1,13816:1:1^
+6527^2^0^51^51^1449^0.6234^0.2583^2^Rampeur du goudron^3819:1:1,11018:1:1^
+6559^1^0^52^52^1449^0.3765^0.2005^1^Limon gluant^20768:1:1^
+9163^4^0^51^52^1449^0.4508^0.1792^4^Dimeurtrodon^5128:1:1,5133:3:3,11018:2:2,11830:1:1^
 9683^2^0^49^50^1449^0.6676^0.6488^2^Compagne de Lar'korwi^4587:1:1,11018:1:1,11509:2:2,12184:1:1^
 9684^1^0^56^56^1449^0.7955^0.4980^1^Lar'korwi^11510:1:1,20015:1:1^
 255262^2^10^0^0^0^0.0000^0.0000^0^^3928:1:1,13018:1:1^3928:1:1,4603:3:3,16884:1:1
@@ -17,23 +24,38 @@ GoldScout-export 9^kbiukgs0gxyz^1
 255997^1^0^0^0^0^0.0000^0.0000^0^^276736:1:1^
 271780^1^3^0^0^0^0.0000^0.0000^0^^^16884:1:1
 271784^0^2^0^0^0^0.0000^0.0000^0^^^
+@i^3819^Hivernale
 @i^3928^Potion de soins excellente
+@i^4099^Touffe de poils de gorille
 @i^4338^Etoffe de tisse-mage
+@i^4419^Parchemin d'intelligence III
 @i^4583^Epaisse crinière
 @i^4587^Plumes de raptor tribales
 @i^4599^Jambonneau traité
 @i^4603^Jaune-queue tacheté cru
+@i^5128^Peau de lézard dépouillée
+@i^5133^Gésier suintant
 @i^5430^Bijoux de pacotille
 @i^5435^Zirgouflex brillant
 @i^8751^Camail en anneaux doubliers
+@i^8845^Champignon fantôme
+@i^8948^Cèpe des rois séché
+@i^10286^Coeur de fauve
 @i^11018^Humus d'Un'Goro
 @i^11116^Un journal abîmé
+@i^11478^Peau de gorille d'Un'Goro
 @i^11509^Glande de phéromone de ravasaure
 @i^11510^Tête de Lar'korwi
+@i^11830^Ecaille étoilée de dimeurtrodon
+@i^11834^Goudron ultra collant
 @i^12184^Chair de raptor
+@i^12803^Essence de vie
 @i^13018^Fendoir de l'Exécuteur
+@i^13816^Epée longue fine
+@i^13820^Masse récalcitrante
 @i^16884^Coffret solide
 @i^20015^Plumes d'Ancien raptor
+@i^20768^Sac vaseux
 @i^213547^Parchemin : ELLUQE PÉÉE
 @i^263992^Porte-clés de surveillant
 @i^276732^Alcaz Brisespoir
@@ -41,23 +63,38 @@ GoldScout-export 9^kbiukgs0gxyz^1
 @i^276736^Brassards écaille-marine
 @i^276746^Garde-jambes de massacreur défias
 @i^280459^Écaille imprégnée de cristaux
+@q^3819^1:7:1
 @q^3928^1:0:0
+@q^4099^0:15:0
 @q^4338^1:7:1
+@q^4419^1:0:0
 @q^4583^0:15:0
 @q^4587^0:15:0
 @q^4599^1:0:0
 @q^4603^1:7:1
+@q^5128^0:15:0
+@q^5133^0:15:0
 @q^5430^0:15:0
 @q^5435^0:15:0
 @q^8751^0:4:0
+@q^8845^1:7:1
+@q^8948^1:0:0
+@q^10286^1:7:1
 @q^11018^1:12:0
 @q^11116^2:15:0
+@q^11478^1:12:0
 @q^11509^1:12:0
 @q^11510^1:12:0
+@q^11830^1:12:0
+@q^11834^1:12:0
 @q^12184^1:7:1
+@q^12803^2:7:1
 @q^13018^3:2:0
+@q^13816^0:2:0
+@q^13820^0:2:0
 @q^16884^1:15:0
 @q^20015^0:15:0
+@q^20768^1:15:0
 @q^213547^1:0:0
 @q^263992^1:13:0
 @q^276732^3:2:0
@@ -858,9 +895,23 @@ GoldScout-export 9^kbiukgs0gxyz^1
 @c^286152^
 @a^6505^273:1
 @a^6506^293:1
+@a^6514^72:1
+@a^6517^92:1,112:1
+@a^6518^68:3,69:3,89:3
+@a^6519^68:1,69:3,70:1
+@a^6527^92:1,112:1
+@a^6559^87:1
+@a^9163^67:2,70:2
 @a^9683^253:1,273:1
 @a^9684^195:1
 @t^6505^1:379
+@t^6514^1:28
+@t^6517^1:37
+@t^6518^9:343
+@t^6519^5:392
+@t^6527^2:54
+@t^6559^1:43
+@t^9163^2:62
 @t^9683^2:134
 @t^9684^1:145
 @l^0^frFR

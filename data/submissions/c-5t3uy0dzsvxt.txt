@@ -1,5 +1,5 @@
-GoldScout-export 9^5t3uy0dzsvxt^7
-1016^1^0^24^24^1437^0.6164^0.2335^1^Hochlandschmetterschwanz^3685:1:1^
+GoldScout-export 9^5t3uy0dzsvxt^9
+1016^1^0^24^25^1437^0.6164^0.2335^1^Hochlandschmetterschwanz^3685:1:1^
 1052^3^0^28^29^1437^0.6142^0.2548^3^Saboteur der Dunkeleisenzwerge^1805:1:1,4542:1:1^
 1053^2^0^29^30^1437^0.6151^0.2538^2^Tunnelgräber der Dunkeleisenzwerge^2290:1:1,4306:1:2,5007:1:1^
 1054^2^0^30^31^1437^0.6136^0.2583^2^Demolierer der Dunkeleisenzwerge^3792:1:1^
@@ -11,6 +11,9 @@ GoldScout-export 9^5t3uy0dzsvxt^7
 2406^5^0^32^33^1416^0.3199^0.8423^5^Berglöwe^1686:1:1,1687:1:1,3731:4:4^
 2407^5^0^33^34^1416^0.3763^0.8770^5^Titanischer Berglöwe^1686:3:3,3731:4:4^
 2408^7^0^30^31^1424^0.5878^0.4688^7^Schnappkiefer^3712:1:1,4555:1:1,4556:3:3,5524:2:2,6308:3:4^
+2563^1^0^32^33^1417^0.4395^0.7083^1^Ebenenkrabbler^1081:1:1,3182:1:1^
+2575^1^0^32^32^1417^0.4874^0.8794^1^Lieferant der Dunkeleisenzwerge^4544:1:1^
+4062^4^0^30^31^1417^0.4834^0.8810^4^Bombenschütze der Dunkeleisenzwerge^4306:2:2^
 @i^929^Heiltrank
 @i^1081^Knuspriges Spinnenfleisch
 @i^1686^Gesträubtes Schnurrbarthaar
@@ -19,6 +22,7 @@ GoldScout-export 9^5t3uy0dzsvxt^7
 @i^1805^Feste Lederarmschienen
 @i^2251^Klebriges Spinnenbein
 @i^2290^Rolle der Intelligenz II
+@i^3182^Spinnenseide
 @i^3685^Raptorei
 @i^3712^Schildkrötenfleisch
 @i^3720^Yetifell
@@ -30,6 +34,7 @@ GoldScout-export 9^5t3uy0dzsvxt^7
 @i^4306^Seidenstoff
 @i^4428^Spinnentaster
 @i^4542^Saftiges Maisbrot
+@i^4544^Gewürzbrot aus Mulgore
 @i^4555^Dicker geschuppter Schwanz
 @i^4556^Getupftes Muschelschalenfragment
 @i^5007^Band der Dornen
@@ -55,6 +60,7 @@ GoldScout-export 9^5t3uy0dzsvxt^7
 @q^1805^0:4:0
 @q^2251^1:7:1
 @q^2290^1:0:0
+@q^3182^1:7:1
 @q^3685^1:7:1
 @q^3712^1:7:1
 @q^3720^1:12:0
@@ -66,6 +72,7 @@ GoldScout-export 9^5t3uy0dzsvxt^7
 @q^4306^1:7:1
 @q^4428^0:15:0
 @q^4542^1:0:0
+@q^4544^1:0:0
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^5007^2:4:0
@@ -349,6 +356,9 @@ GoldScout-export 9^5t3uy0dzsvxt^7
 @a^2406^326:3,346:2
 @a^2407^326:1,347:3,367:1
 @a^2408^113:1,172:1,191:2,211:2,230:1
+@a^2563^288:1
+@a^2575^349:1
+@a^4062^349:4
 @t^1016^1:122
 @t^2248^17:437
 @t^2249^20:498
@@ -357,6 +367,9 @@ GoldScout-export 9^5t3uy0dzsvxt^7
 @t^2406^4:143
 @t^2407^5:405
 @t^2408^5:396
+@t^2563^1:328
+@t^2575^1:15
+@t^4062^3:62
 @f^1416^0^1^118^6308:1:1^
 @f^1417^0^3^96^6308:1:1,8365:2:2^205:3
 @f^1424^0^51^98^929:1:1,6289:6:6,6308:10:10,6358:3:3,6359:3:3,6361:7:7,21071:20:20,21114:1:2^113:2,131:7,132:16,153:2,211:11,251:4,270:6,290:3
