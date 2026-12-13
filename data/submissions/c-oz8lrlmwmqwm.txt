@@ -1,4 +1,4 @@
-GoldScout-export 9^oz8lrlmwmqwm^54
+GoldScout-export 9^oz8lrlmwmqwm^55
 92^1^0^39^40^1418^0.4229^0.7765^1^Rock Elemental^4784:1:1,7912:1:2^
 588^18^0^34^35^1434^0.2538^0.1214^18^Bloodscalp Scout^1710:1:1,2592:1:2,2735:1:1,2749:1:1,3385:1:1,3771:3:3,3901:5:5,4306:2:2,7357:1:1^
 595^18^0^34^35^1434^0.2561^0.1188^18^Bloodscalp Hunter^1708:1:1,2592:1:2,2725:1:1,3771:2:2,3901:3:3,4306:5:7,7457:1:1^
@@ -13,6 +13,8 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 1114^2^0^37^38^1434^0.4327^0.2986^2^Jungle Thunderer^2799:1:1^
 1120^1^0^7^7^1426^0.7017^0.3940^1^Frostmane Troll^^
 1380^1^0^10^10^1432^0.5284^0.7009^1^Saean^^
+1783^15^0^50^51^1422^0.4964^0.7876^15^Skeletal Flayer^7972:1:1,9296:1:1,10306:1:1,12840:6:6,13446:1:1,14047:6:8^
+1791^10^0^50^52^1422^0.5016^0.7790^10^Slavering Ghoul^3992:1:1,6530:2:2,12840:2:2,14047:5:8^
 2254^2^0^36^37^1416^0.4167^0.4646^2^Crushridge Mauler^4306:1:4,7909:1:1^
 2256^2^0^38^39^1416^0.3897^0.5361^2^Crushridge Enforcer^4306:1:4^
 2287^9^0^39^40^1416^0.3703^0.5448^9^Crushridge Warmonger^1708:1:1,3817:1:1,4306:4:11,4338:1:1,8747:1:1^
@@ -503,6 +505,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @i^3968^Thick Leather Tunic
 @i^3989^Blocking Targe
 @i^3990^Crested Buckler
+@i^3992^Laminated Scale Belt
 @i^3993^Laminated Scale Boots
 @i^3999^Laminated Scale Armor
 @i^4006^Overlinked Chain Shoulderpads
@@ -598,6 +601,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @i^6433^Imperial Leather Helm
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
+@i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
 @i^6894^Whirlwind Heart
 @i^6986^Crimson Lotus
@@ -625,6 +629,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7912^Solid Stone
+@i^7972^Ichor of Undeath
 @i^7973^Big-mouth Clam
 @i^8009^Dentrium Power Stone
 @i^8052^An'Alleum Power Stone
@@ -660,6 +665,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @i^9259^Troll Tribal Necklace
 @i^9288^Field Plate Girdle of Power
 @i^9294^Recipe: Wildvine Potion
+@i^9296^Recipe: Gift of Arthas
 @i^9379^Sang'thraze the Deflector
 @i^9410^Cragfists of the Champion
 @i^9413^The Rockpounder
@@ -701,6 +707,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @i^10206^Overlord's Girdle of Holy Wrath
 @i^10285^Shadow Silk
 @i^10286^Heart of the Wild
+@i^10306^Scroll of Spirit IV
 @i^10446^Heart of Obsidion
 @i^10447^Head of Lathoric the Black
 @i^10458^Prayer to Elune
@@ -755,6 +762,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12662^Demonic Rune
+@i^12840^Minion's Scourgestone
 @i^13019^Harpyclaw Short Bow
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
@@ -999,6 +1007,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @q^3968^0:4:0
 @q^3989^0:4:0
 @q^3990^0:4:0
+@q^3992^0:4:0
 @q^3993^0:4:0
 @q^3999^0:4:0
 @q^4006^0:4:0
@@ -1094,6 +1103,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @q^6433^2:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
+@q^6530^1:0:0
 @q^6826^0:15:0
 @q^6894^1:12:0
 @q^6986^0:15:0
@@ -1121,6 +1131,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
+@q^7972^1:7:1
 @q^7973^1:7:0
 @q^8009^1:12:0
 @q^8052^1:12:0
@@ -1156,6 +1167,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @q^9259^1:15:0
 @q^9288^2:4:0
 @q^9294^2:9:0
+@q^9296^2:9:0
 @q^9379^3:2:0
 @q^9410^3:4:0
 @q^9413^3:2:0
@@ -1197,6 +1209,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @q^10206^2:4:0
 @q^10285^1:7:1
 @q^10286^1:7:1
+@q^10306^1:0:0
 @q^10446^1:12:0
 @q^10447^1:12:0
 @q^10458^1:12:0
@@ -1251,6 +1264,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12662^2:7:1
+@q^12840^1:12:0
 @q^13019^3:2:0
 @q^13443^1:0:0
 @q^13446^1:0:0
@@ -1420,6 +1434,7 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @m^1417^Arathi Highlands
 @m^1418^Badlands
 @m^1419^Blasted Lands
+@m^1422^Western Plaguelands
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1426^Dun Morogh
@@ -2138,6 +2153,8 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @a^1114^108:1,128:1
 @a^1120^154:1
 @a^1380^290:1
+@a^1783^309:3,310:6,329:5,330:1
+@a^1791^309:4,310:4,330:2
 @a^2254^168:1,188:1
 @a^2256^207:1,227:1
 @a^2287^207:7,227:2
@@ -2389,6 +2406,8 @@ GoldScout-export 9^oz8lrlmwmqwm^54
 @a^269254^131:1,291:1,331:1
 @t^92^1:186
 @t^752^1:5
+@t^1783^14:660
+@t^1791^10:440
 @t^2639^10:710
 @t^2649^2:135
 @t^2650^1:2
