@@ -23,7 +23,9 @@ const ID = /^[1-9][0-9]{0,8}$/;
 // As tools/submission.py reads exports, so the page counts what the community data counts: items that come only
 // from picking pockets leave kill loot (PICKPOCKET_ONLY), and from an export older than FRESH_ROGUE_DUNGEONS of an
 // account that pickpockets, dungeon kills (no position) are left out (fresh_rogue_dungeons()). Files stored before
-// those rules still have them until the player shares again.
+// those rules still have them until the player shares again. Mobs a player puts down with an item (PLAYER_DEPLOYED,
+// Engineering's target dummies) are left out.
+const PLAYER_DEPLOYED = new Set([2673, 2674, 12426]);
 const PICKPOCKET_ONLY = new Set([16882, 16883, 16884, 16885, 5373, 5374, 5379, 5430, 5428, 5432, 10457, 17124]);
 const FRESH_ROGUE_DUNGEONS = 8;
 
@@ -140,7 +142,7 @@ export function parseExport(text) {
       if (caught) {
         fishing.push([Number(f[1]), Number(f[2]), Number(f[3]), caught]);
       }
-    } else if (!line.startsWith("@") && f.length === 12 && ID.test(f[0])) {
+    } else if (!line.startsWith("@") && f.length === 12 && ID.test(f[0]) && !PLAYER_DEPLOYED.has(Number(f[0]))) {
       let drops = loot(f[10]);
       const picks = loot(f[11]);
       const numbers = [f[1], f[2], f[3], f[4], f[5], f[8]].map(Number);

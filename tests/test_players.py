@@ -36,6 +36,8 @@ class ParserTests(unittest.TestCase):
     def test_same_rules_as_the_python_reader(self):
         constants = re.search(r"const PICKPOCKET_ONLY = new Set\(\[([0-9, ]+)\]\);", SERVER).group(1)
         self.assertEqual({int(n) for n in constants.split(",")}, set(submission.PICKPOCKET_ONLY))
+        deployed = re.search(r"const PLAYER_DEPLOYED = new Set\(\[([0-9, ]+)\]\);", SERVER).group(1)
+        self.assertEqual({int(n) for n in deployed.split(",")}, set(submission.PLAYER_DEPLOYED))
         self.assertIn("const FRESH_ROGUE_DUNGEONS = %d;" % submission.FRESH_ROGUE_DUNGEONS, SERVER)
 
     @unittest.skipUnless(NODE, "node isn't installed")
