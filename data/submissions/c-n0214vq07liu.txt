@@ -1,4 +1,4 @@
-GoldScout-export 9^n0214vq07liu^40
+GoldScout-export 9^n0214vq07liu^42
 92^52^0^39^40^1418^0.3574^0.7100^52^Felselementar^4552:9:9,4553:17:17,4627:3:3,4784:35:35,7067:6:6,7912:13:18,8150:13:13,248692:1:1^
 215^1^0^25^25^1431^0.5255^0.7740^1^Nachtläufer der Defias^8186:1:1^
 755^22^0^34^35^1435^0.4175^0.3406^22^Matschlauerer der Verirrten^3771:2:2,4306:9:22,4338:3:3^
@@ -73,6 +73,8 @@ GoldScout-export 9^n0214vq07liu^40
 4147^1^0^30^31^1441^0.6895^0.6170^1^Salzsteinbasilisk^1701:1:1^
 4248^1^0^26^27^1441^0.2124^0.4062^1^Pestfleckenhyäne^3301:1:1^
 4249^1^0^28^29^1441^0.1961^0.3878^1^Pestfleckenkläffer^3301:1:1^
+4389^1^0^43^43^1445^0.6188^0.6325^1^Düsterdrescher^5516:1:1^
+4390^3^0^43^45^1445^0.6659^0.6437^3^Alter Düsterdrescher^5516:1:1,7973:3:3^
 5268^5^0^41^42^1444^0.8550^0.4153^5^Eisenfellbär^11408:3:3,11409:2:2^
 5286^7^0^40^41^1444^0.8056^0.3927^7^Langzahnläufer^4583:4:4,4584:2:2,8146:1:1,12203:3:3,12208:3:3^
 5419^5^0^42^43^1446^0.5923^0.2400^5^Glashautbasilisk^4092:1:1,4093:1:1,8146:1:1,11386:2:2^
@@ -279,6 +281,7 @@ GoldScout-export 9^n0214vq07liu^40
 @i^5136^Zerrissenes pelziges Ohr
 @i^5137^Heller Augapfel
 @i^5383^Athrikus Narassins Kopf
+@i^5516^Dreschadonfangzahn
 @i^5524^Dickschalige Muschel
 @i^5569^Seetang
 @i^5572^Kleiner grüner Beutel
@@ -296,6 +299,7 @@ GoldScout-export 9^n0214vq07liu^40
 @i^6308^Roher Stoppelfühlerwels
 @i^6358^Öliges Schwarzmaul
 @i^6359^Feuerflossenschnapper
+@i^6361^Roher Regenbogenflossenthunfisch
 @i^6362^Roher Steinschuppenkabeljau
 @i^6416^Aurorastiefel
 @i^6422^Glyphenverzierter Helm
@@ -343,6 +347,7 @@ GoldScout-export 9^n0214vq07liu^40
 @i^12206^Zartes Krebsfleisch
 @i^12208^Zartes Wolfsfleisch
 @i^13422^Steinschuppenaal
+@i^13760^Roher Sonnenschuppenlachs
 @i^14093^Perlenkordel
 @i^14098^Eingeborenenumhang
 @i^14102^Eingeborenenhandlappen
@@ -550,6 +555,7 @@ GoldScout-export 9^n0214vq07liu^40
 @q^5136^0:15:0
 @q^5137^0:15:0
 @q^5383^1:12:0
+@q^5516^0:2:0
 @q^5524^1:7:0
 @q^5569^0:15:0
 @q^5572^1:1:0
@@ -567,6 +573,7 @@ GoldScout-export 9^n0214vq07liu^40
 @q^6308^1:7:1
 @q^6358^1:7:1
 @q^6359^1:7:1
+@q^6361^1:7:1
 @q^6362^1:7:1
 @q^6416^2:4:0
 @q^6422^2:4:0
@@ -614,6 +621,7 @@ GoldScout-export 9^n0214vq07liu^40
 @q^12206^1:7:1
 @q^12208^1:7:1
 @q^13422^1:7:1
+@q^13760^1:7:1
 @q^14093^1:4:0
 @q^14098^1:4:0
 @q^14102^1:4:0
@@ -693,9 +701,11 @@ GoldScout-export 9^n0214vq07liu^40
 @m^1425^Hinterland
 @m^1431^Dämmerwald
 @m^1435^Sümpfe des Elends
+@m^1437^Sumpfland
 @m^1439^Dunkelküste
 @m^1441^Tausend Nadeln
 @m^1444^Feralas
+@m^1445^Marschen von Dustwallow
 @m^1446^Tanaris
 @m^2521^Insel Zephras
 @m^2548^Flusslande
@@ -964,6 +974,8 @@ GoldScout-export 9^n0214vq07liu^40
 @a^4147^253:1
 @a^4248^164:1
 @a^4249^143:1
+@a^4389^252:1
+@a^4390^252:1,253:1,273:1
 @a^5268^156:2,177:3
 @a^5286^155:4,156:2,177:1
 @a^5419^72:1,92:1,111:3
@@ -1109,6 +1121,8 @@ GoldScout-export 9^n0214vq07liu^40
 @t^4147^1:500
 @t^4248^1:61
 @t^4249^1:202
+@t^4389^1:49
+@t^4390^2:138
 @t^5268^4:244
 @t^5286^7:666
 @t^5419^5:257
@@ -1181,6 +1195,8 @@ GoldScout-export 9^n0214vq07liu^40
 @t^276415^6:371
 @t^276416^3:82
 @f^1416^0^55^225^3820:3:6,6308:9:9,8365:11:11,21150:8:8,21151:2:2,21153:22:22^47:3,67:16,106:9,126:5,146:11,165:11
+@f^1437^0^12^225^6359:2:2,6361:10:10^240:3,241:9
+@f^1444^0^1^225^13760:1:1^212:1
 @f^2521^0^166^1^2455:1:1,6289:71:71,6291:93:93,6294:1:1^189:11,312:155
 @f^2548^0^35^207^3820:2:3,6358:9:9,6359:6:6,6362:9:9,13422:5:10,21151:2:4,21228:2:2^196:7,311:7,312:11,313:10
 @l^0^deDE

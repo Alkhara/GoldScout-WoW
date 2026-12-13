@@ -1,4 +1,4 @@
-GoldScout-export 9^o6j43jc0v4fq^22
+GoldScout-export 9^o6j43jc0v4fq^24
 587^10^0^33^34^1434^0.3160^0.1774^10^Bloodscalp Warrior^1520:1:1,2734:2:2,2748:1:1,3901:2:2,3915:4:4,4306:3:3^
 588^4^0^34^35^1434^0.2590^0.1084^4^Bloodscalp Scout^2725:1:1,2751:1:1,3915:2:2,4306:2:2^
 595^1^0^34^34^1434^0.2756^0.1173^1^Bloodscalp Hunter^1529:1:1^
@@ -133,6 +133,9 @@ GoldScout-export 9^o6j43jc0v4fq^22
 4715^1^0^35^35^1443^0.3067^0.0995^1^Slitherblade Razortail^17058:1:1^
 4725^1^0^37^37^1443^0.3185^0.7728^1^Crazed Sandstrider^5116:1:1^
 4727^1^0^37^38^1443^0.5519^0.8803^1^Elder Thunder Lizard^248693:1:1^
+5229^7^0^40^41^1444^0.7979^0.3478^7^Gordunni Ogre^4306:2:3,4338:2:3,213546:1:1^
+5232^2^0^42^42^1444^0.7979^0.3454^2^Gordunni Brute^4338:2:3^
+5237^7^0^41^42^1444^0.8036^0.3509^7^Gordunni Ogre Mage^4306:2:4,4338:3:4,4599:1:1,8705:1:1^
 6426^1^0^0^0^0^0.0000^0.0000^0^^1708:1:1^
 6487^1^0^0^0^0^0.0000^0.0000^0^^7712:1:1,254038:1:1^
 6490^1^0^0^0^0^0.0000^0.0000^0^^7708:1:1^
@@ -284,6 +287,7 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
+@i^4599^Cured Ham Steak
 @i^4669^Battle Chain Girdle
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
@@ -316,10 +320,12 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @i^6166^Coyote Jawbone
 @i^6297^Old Skull
 @i^6303^Raw Slitherskin Mackerel
+@i^6307^Message in a Bottle
 @i^6355^Sturdy Locked Chest
 @i^6356^Battered Chest
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
+@i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
 @i^6378^Seer's Cape
 @i^6405^Nightsky Trousers
@@ -342,6 +348,7 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
 @i^8188^Explosive Shotgun
+@i^8705^OOX-22 FE Distress Beacon
 @i^8746^Interlaced Cowl
 @i^9260^Volatile Rum
 @i^9451^Bubbling Water
@@ -523,6 +530,7 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @q^4583^0:15:0
 @q^4585^0:15:0
 @q^4586^0:15:0
+@q^4599^1:0:0
 @q^4669^1:4:0
 @q^4775^0:15:0
 @q^4776^0:15:0
@@ -555,10 +563,12 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @q^6166^1:12:0
 @q^6297^0:15:0
 @q^6303^1:7:1
+@q^6307^1:15:0
 @q^6355^1:15:0
 @q^6356^1:15:0
 @q^6358^1:7:1
 @q^6359^1:7:1
+@q^6361^1:7:1
 @q^6362^1:7:1
 @q^6378^2:4:0
 @q^6405^2:4:0
@@ -581,6 +591,7 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8188^2:2:0
+@q^8705^2:12:0
 @q^8746^0:4:0
 @q^9260^1:0:0
 @q^9451^1:0:0
@@ -664,6 +675,7 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @m^1435^Swamp of Sorrows
 @m^1441^Thousand Needles
 @m^1443^Desolace
+@m^1444^Feralas
 @m^2521^Zephras Isle
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -2601,6 +2613,9 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @a^4715^26:1
 @a^4725^306:1
 @a^4727^351:1
+@a^5229^135:2,136:3,156:2
+@a^5232^135:2
+@a^5237^135:1,136:2,156:4
 @a^10756^126:1
 @a^10928^325:1,345:4,346:2
 @a^11561^67:1
@@ -2711,6 +2726,9 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @t^4715^1:110
 @t^4725^1:418
 @t^4727^1:65
+@t^5229^6:198
+@t^5232^2:71
+@t^5237^7:385
 @t^10756^1:59
 @t^10928^7:854
 @t^11561^1:108
@@ -2748,5 +2766,6 @@ GoldScout-export 9^o6j43jc0v4fq^22
 @t^269175^5:481
 @t^270094^1:1
 @f^1411^0^138^125^6303:132:132,6356:6:6^291:108,311:30
-@f^1434^0^12^160^6355:1:1,6358:1:1,6359:3:3,6362:7:7^305:7,345:4,346:1
+@f^1413^0^7^164^6307:2:2,6361:5:5^152:7
+@f^1434^0^14^160^6355:1:1,6358:1:1,6359:3:3,6362:9:9^285:2,305:7,345:4,346:1
 @l^0^enUS
