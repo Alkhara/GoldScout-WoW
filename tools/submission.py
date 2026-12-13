@@ -175,6 +175,7 @@ class Result:
         self.locale = None   # the client's language (version 5+); None for older exports
         self.areas = {}      # npcID -> {cell: count} from @a lines, attached to the mobs
         self.paces = {}      # npcID -> (timed kills, seconds) from @t lines, attached to the mobs
+        self.deployed = []         # PLAYER_DEPLOYED mobs left out, with their area and kill time lines
         self.pocket_loot = False   # PICKPOCKET_ONLY items were taken out of kill loot: this account pickpockets
         self.left_out = 0    # dungeon mobs fresh_rogue_dungeons() took out
         self.overfull = []   # NPC IDs whose line was left out: more loot than its corpses could hold (OVERFULL)
@@ -275,6 +276,9 @@ def _parse_line(line, line_no, result):
         result.errors.append("Line %d: expected 12 fields separated by ^, found %d." % (line_no, len(fields)))
         return None
     npc = _int(fields[0], "NPC ID", line_no, result, low=1)
+    if npc in PLAYER_DEPLOYED:
+        result.deployed.append(npc)
+        return None
     kills = _int(fields[1], "kill count", line_no, result, high=MAX_ATTEMPTS)
     picks = _int(fields[2], "pickpocket count", line_no, result, high=MAX_ATTEMPTS)
     lmin = _int(fields[3], "minimum level", line_no, result, high=MAX_LEVEL)
@@ -546,7 +550,7 @@ def parse(text):
             continue
         seen.add(mob.npc)
         result.mobs.append(mob)
-    for npc in result.overfull:
+    for npc in result.overfull + result.deployed:
         result.areas.pop(npc, None)
         result.paces.pop(npc, None)
     for npc in result.areas:
@@ -606,6 +610,15 @@ PICKPOCKET_ONLY = frozenset((
     5373, 5374, 5379, 5430,       # Lucky Charm, Small Pocket Watch, Boot Knife, Intricate Bauble
     5428, 5432,                   # An Exotic Cookbook, Hickory Pipe
     10457, 17124,                 # Empty Sea Snail Shell, Syndicate Emblem (a rogue quest's pickpocket)
+))
+
+
+# Mobs a player puts down with an item, so where and how often they're "killed" says nothing about farming,
+# and their loot is the parts they're made from. Engineering's target dummies: every kill in the community data
+# was in Thunder Bluff, and the Advanced Target Dummy topped the farms of the week for the Fused Wiring it gives
+# back (checked 2026-12-13). Their lines are left out as an export is read; GoldScout no longer records them.
+PLAYER_DEPLOYED = frozenset((
+    2673, 2674, 12426,            # Target Dummy, Advanced Target Dummy, Masterwork Target Dummy
 ))
 
 

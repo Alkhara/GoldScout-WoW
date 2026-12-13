@@ -410,6 +410,22 @@ class LootCountingLuaTests(unittest.TestCase):
         self.loot(BEAR, 3730)
         self.assertEqual(self.bear(), (1, {3730: 1}))
 
+    def test_a_target_dummy_isnt_a_kill(self):
+        # Put down by a player and looted for the parts it's made from: not a mob to farm.
+        self.loot("Creature-0-1-2-3-2674-0000000001", 7191, 4234)
+        self.lua.globals().CanLootUnit = lambda guid: False
+        self.dies("Creature-0-1-2-3-2674-0000000002")
+        self.assertIsNone(self.ns.db.drops[2674])
+        self.loot(BEAR, 3730)
+        self.assertEqual(self.bear(), (1, {3730: 1}))
+
+    def test_target_dummies_already_saved_are_cleared_on_load(self):
+        self.loot(BEAR, 3730)
+        self.ns.db.drops[2674] = self.lua.eval("{ k = 3, p = 0, i = { [7191] = { d = 1, q = 1 } }, pi = {} }")
+        self.ns.handlers["DB_READY"]()
+        self.assertIsNone(self.ns.db.drops[2674])
+        self.assertEqual(self.bear(), (1, {3730: 1}))
+
     def test_corpse_without_loot_counts_the_kill(self):
         self.lua.globals().CanLootUnit = lambda guid: False
         self.dies(BEAR)

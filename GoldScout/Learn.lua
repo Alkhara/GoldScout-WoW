@@ -134,6 +134,10 @@ local function IsGatherProduct(itemID)
   return gatherProducts[itemID] == true
 end
 
+-- Mobs a player puts down with an item (Engineering's target dummies): where and how often they're killed says
+-- nothing about farming, and their loot is the parts they're made from. tools/submission.py leaves them out too.
+ns.PLAYER_DEPLOYED = { [2673] = true, [2674] = true, [12426] = true }
+
 -- "Creature-0-server-instance-zone-npcID-spawn" -> "Creature", npcID
 function ns.ParseGUID(guid)
   guid = ns.Plain(guid)
@@ -598,6 +602,12 @@ ns.Listen("DB_READY", function()
   ns.COMMUNITY_FISH = ns.COMMUNITY_FISH or {}
   Learn.ownShared = ns.Community.RemoveOwn(ns.COMMUNITY, ns.COMMUNITY_SOURCES, ns.COMMUNITY_CAP,
     db.installID, db.exports, db.drops, ns.COMMUNITY_FISH, db.fish)
+  -- Recorded before GoldScout knew to leave them out.
+  for npcID in pairs(ns.PLAYER_DEPLOYED) do
+    if db.drops then
+      db.drops[npcID] = nil
+    end
+  end
 end)
 
 -- Keep the latest snapshot current for the companion app, which reads it
@@ -884,7 +894,8 @@ local function ReadWindow()
           if fishing and kind == "GameObject" and id and id ~= FISHING_BOBBER then
             result.spot = id   -- the bobber landed in a fishing pool
           end
-          local role = SourceRole(kind, guid, targetGUID, targetAlive, fishing, gathering)
+          local role = (kind == "Creature" and ns.PLAYER_DEPLOYED[id]) and "other"
+            or SourceRole(kind, guid, targetGUID, targetAlive, fishing, gathering)
           local key = guid .. ":" .. role
           result.sources[guid] = {
             id = id, role = role, key = key, new = not counted[key], isTarget = (guid == targetGUID),
@@ -1182,7 +1193,7 @@ ns.On("UNIT_HEALTH", function(unit)
   end
   judgedDeaths[guid] = true
   local kind, npcID = ns.ParseGUID(guid)
-  if kind ~= "Creature" or not npcID or (IsInGroup and IsInGroup()) then
+  if kind ~= "Creature" or not npcID or ns.PLAYER_DEPLOYED[npcID] or (IsInGroup and IsInGroup()) then
     return
   end
   -- Only mobs you tagged: their loot is yours.

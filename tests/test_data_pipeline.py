@@ -133,6 +133,17 @@ class ValidatorTests(unittest.TestCase):
         pocket = GOOD.replace("3814^7^0^", "3814^7^1^").rstrip("\n").rstrip("^") + "^" + pockets + "\n"
         self.assertEqual([mob.npc for mob in submission.parse(pocket).mobs], [3812])   # pockets too
 
+    def test_a_target_dummy_is_left_out(self):
+        # Put down by a player and looted for the parts it's made from: not a farm.
+        dummy = "2674^5^0^37^37^1456^0.3964^0.5503^5^Advanced Target Dummy^7191:1:1,4234:5:8^\n"
+        text = (GOOD.replace("GoldScout-export 2^", "GoldScout-export 9^") + dummy
+                + "@a^2674^227:5\n@t^2674^5:300\n")
+        result = submission.parse(text)
+        self.assertEqual(result.errors, [])
+        self.assertEqual([mob.npc for mob in result.mobs], [3812, 3814])
+        self.assertEqual(result.deployed, [2674])
+        self.assertNotIn("2674^", result.text())
+
     def test_a_boss_dropping_a_full_stack_of_ammo_is_fine(self):
         # Lord Roccor drops Rockshard Pellets 200 at a time: 3 kills, 3 drops, 600 pellets.
         self.assertEqual(errors(GOOD.replace("4874:2:2", "4874:2:400")), [])

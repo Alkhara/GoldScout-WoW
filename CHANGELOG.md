@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **Target dummies are no longer farms:** Engineering's target dummies are put down by players, and looting one gives back some of the parts it's made from, so the Advanced Target Dummy could show up as a top place to farm Fused Wiring. GoldScout no longer records them, clears any you've already looted, and the community data and website leave them out.
+
 ## v0.12.93
 
 - **No more "integer overflow" errors from item tooltips:** when an item was listed on the Blackwater auction house for millions of times its price on yours (a listing at thousands of gold against a few copper), the comparison was too big a number for the game to show, and the tooltip lost its Blackwater and vendor price lines. Differences that big now show as ">+9999%", and the Flip tab's Margin column does the same.
