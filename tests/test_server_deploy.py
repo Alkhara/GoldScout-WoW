@@ -128,8 +128,21 @@ class ServerDeployTests(unittest.TestCase):
     def test_check_reports_a_refused_export_version(self):
         def refuses(url):
             sys.exit(1)
-        problem = server_deploy.check(sleep=lambda s: None, healthy=lambda url: True, accepts=refuses)
+        waits = []
+        problem = server_deploy.check(sleep=waits.append, healthy=lambda url: True, accepts=refuses)
         self.assertIn("export version", problem)
+        self.assertEqual(len(waits), server_deploy.TRIES - 1)
+
+    def test_the_export_check_waits_for_the_new_version_to_spread(self):
+        # /health answers from the old version too; only the export check tells the new one is live.
+        answers, waits = iter([False, False, True]), []
+
+        def accepts(url):
+            if not next(answers):
+                sys.exit(1)
+        problem = server_deploy.check(sleep=waits.append, healthy=lambda url: True, accepts=accepts)
+        self.assertIsNone(problem)
+        self.assertEqual(len(waits), 2)
 
 
 class ConsoleTests(unittest.TestCase):

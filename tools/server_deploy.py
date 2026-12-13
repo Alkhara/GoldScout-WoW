@@ -93,11 +93,17 @@ def check(sleep=time.sleep, healthy=health, accepts=None):
                 sleep(WAIT)
         else:
             return "%s/health didn't answer ok after %d tries" % (url, TRIES)
-    try:
-        (accepts or verify_release.check_server)(ADDRESSES[0])
-    except (SystemExit, Exception):   # check_server exits with its reason printed
-        return "the live server doesn't accept this build's export version"
-    return None
+    # Retried like /health: an edge still serving the old version answers /health too, so the export check is
+    # the first to see a deploy that changes the export format, and it can land before the new version has
+    # spread (2026-12-13: version 10's first deploy was rolled back this way).
+    for attempt in range(TRIES):
+        try:
+            (accepts or verify_release.check_server)(ADDRESSES[0])
+            return None
+        except (SystemExit, Exception):   # check_server exits with its reason printed
+            if attempt < TRIES - 1:
+                sleep(WAIT)
+    return "the live server doesn't accept this build's export version"
 
 
 def summary(text):
