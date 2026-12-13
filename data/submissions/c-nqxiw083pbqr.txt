@@ -1,4 +1,4 @@
-GoldScout-export 9^nqxiw083pbqr^21
+GoldScout-export 9^nqxiw083pbqr^22
 92^5^0^39^40^1418^0.4209^0.8004^5^Rock Elemental^4552:1:1,4553:1:1,4784:3:3,7067:1:1,7912:1:2,8150:1:1^
 232^2^0^23^23^1424^0.3408^0.3428^2^Farmer Ray^4538:1:1^
 588^3^0^34^35^1434^0.2334^0.1210^3^Bloodscalp Scout^2592:1:2,2740:1:1,4306:1:2,213546:1:1^
@@ -99,9 +99,13 @@ GoldScout-export 9^nqxiw083pbqr^21
 2830^1^0^38^38^1418^0.4974^0.7710^1^Buzzard^11416:1:1^
 3099^1^0^6^7^1411^0.4855^0.4054^1^Dire Mottled Boar^769:1:1^
 3100^7^0^8^9^1411^0.4408^0.2676^7^Elder Mottled Boar^769:4:4,771:2:2,774:1:1,3171:4:4^
-3122^1^0^7^8^1411^0.4550^0.2483^1^Bloodtalon Taillasher^4877:1:1^
+3117^6^0^9^10^1411^0.5326^0.2294^6^Dustwind Savage^2589:2:3,4775:1:1^
+3118^3^0^10^11^1411^0.5204^0.2072^3^Dustwind Storm Witch^117:1:1,1506:1:1,2589:1:2,4775:1:1,15478:1:1,277661:1:1^
+3122^2^0^7^8^1411^0.5111^0.2511^2^Bloodtalon Taillasher^4877:2:2^
 3130^2^0^9^10^1411^0.4035^0.2433^2^Thunder Lizard^275720:2:2^
 3131^10^0^10^11^1411^0.4212^0.2449^10^Lightning Hide^4669:1:1,4879:7:7,4880:1:1,275720:3:3^
+3195^6^0^8^9^1411^0.5300^0.2848^6^Burning Blade Thug^118:1:1,2589:1:1,4871:5:5^
+3196^2^0^10^10^1411^0.5298^0.2808^2^Burning Blade Neophyte^4871:2:2^
 3197^1^0^9^9^1411^0.4212^0.2630^1^Burning Blade Fanatic^^
 3203^1^0^12^12^1411^0.4236^0.2660^1^Fizzle Darkstorm^2589:1:2,3653:1:1,4869:1:1^
 3560^1^0^37^37^1434^0.2436^0.1060^1^Healing Ward^^
@@ -248,6 +252,8 @@ GoldScout-export 9^nqxiw083pbqr^21
 264773^1^0^0^0^1415^0.0000^0.0000^0^^286430:1:1^
 268831^6^0^39^40^2548^0.7170^0.3744^6^Plains Prowler^4582:1:1,4583:2:2,12203:3:3^
 270667^6^0^38^39^2548^0.4690^0.6600^6^Farholde Priest^3798:1:1,4306:3:6^
+@i^117^Tough Jerky
+@i^118^Minor Healing Potion
 @i^414^Dalaran Sharp
 @i^422^Dwarven Mild
 @i^769^Chunk of Boar Meat
@@ -262,6 +268,7 @@ GoldScout-export 9^nqxiw083pbqr^21
 @i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1485^Pitchfork
+@i^1506^Warped Leather Gloves
 @i^1520^Troll Sweat
 @i^1524^Skullsplitter Tusk
 @i^1625^Exquisite Flamberge of Stamina
@@ -394,8 +401,10 @@ GoldScout-export 9^nqxiw083pbqr^21
 @i^4636^Strong Iron Lockbox
 @i^4637^Steel Lockbox
 @i^4669^Battle Chain Girdle
+@i^4775^Cracked Bill
 @i^4784^Lifeless Stone
 @i^4869^Fizzle's Claw
+@i^4871^Searing Collar
 @i^4877^Stone Arrowhead
 @i^4879^Squashed Rabbit Carcass
 @i^4880^Broken Spear
@@ -480,6 +489,7 @@ GoldScout-export 9^nqxiw083pbqr^21
 @i^14257^Lunar Leggings of the Eagle
 @i^14765^Enduring Circlet
 @i^15214^Nobles Brand of the Gorilla
+@i^15478^Charger's Shield
 @i^15611^Bonelink Cape of the Monkey
 @i^15798^Chipped Ogre Teeth
 @i^15849^Ghost-o-plasm
@@ -534,11 +544,14 @@ GoldScout-export 9^nqxiw083pbqr^21
 @i^275007^Mugg's Jabber
 @i^275010^Strongly Scented Hood
 @i^275720^Rough Lizard Hide
+@i^277661^Dull Storm Orb
 @i^279601^Intact Raptor Hide
 @i^279934^Shed Dark Dragonscale
 @i^281052^Ombassa's Hide
 @i^286430^Toofbreaker
 @i^287013^Krol'dok Warplate Legplates
+@q^117^1:0:0
+@q^118^1:0:0
 @q^414^1:0:0
 @q^422^1:0:0
 @q^769^1:7:1
@@ -553,6 +566,7 @@ GoldScout-export 9^nqxiw083pbqr^21
 @q^1464^0:15:0
 @q^1477^1:0:0
 @q^1485^0:2:0
+@q^1506^0:4:0
 @q^1520^0:15:0
 @q^1524^1:12:0
 @q^1625^2:2:0
@@ -685,8 +699,10 @@ GoldScout-export 9^nqxiw083pbqr^21
 @q^4636^2:15:0
 @q^4637^2:15:0
 @q^4669^1:4:0
+@q^4775^0:15:0
 @q^4784^0:15:0
 @q^4869^1:12:0
+@q^4871^1:12:0
 @q^4877^0:15:0
 @q^4879^0:15:0
 @q^4880^0:15:0
@@ -771,6 +787,7 @@ GoldScout-export 9^nqxiw083pbqr^21
 @q^14257^2:4:0
 @q^14765^2:4:0
 @q^15214^2:2:0
+@q^15478^1:4:0
 @q^15611^2:4:0
 @q^15798^0:15:0
 @q^15849^1:12:0
@@ -825,6 +842,7 @@ GoldScout-export 9^nqxiw083pbqr^21
 @q^275007^3:2:0
 @q^275010^3:4:0
 @q^275720^1:12:0
+@q^277661^1:12:0
 @q^279601^1:12:0
 @q^279934^1:12:0
 @q^281052^1:12:0
@@ -2193,9 +2211,13 @@ GoldScout-export 9^nqxiw083pbqr^21
 @a^2830^309:1
 @a^3099^169:1
 @a^3100^89:1,108:6
-@a^3122^89:1
+@a^3117^90:5,110:1
+@a^3118^90:3
+@a^3122^89:1,111:1
 @a^3130^88:2
 @a^3131^87:1,88:8,107:1
+@a^3195^110:6
+@a^3196^110:2
 @a^3197^108:1
 @a^3203^108:1
 @a^3560^44:1
@@ -2375,8 +2397,12 @@ GoldScout-export 9^nqxiw083pbqr^21
 @t^2830^1:48
 @t^3099^1:587
 @t^3100^7:220
+@t^3117^6:175
+@t^3118^3:116
 @t^3130^2:94
 @t^3131^10:1325
+@t^3195^6:173
+@t^3196^2:50
 @t^3197^1:64
 @t^3203^1:18
 @t^3560^1:20
