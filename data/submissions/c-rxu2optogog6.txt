@@ -1,4 +1,4 @@
-GoldScout-export 9^rxu2optogog6^42
+GoldScout-export 9^rxu2optogog6^43
 667^12^0^39^40^1434^0.4492^0.3548^12^Skullsplitter Warrior^1520:6:6,1524:2:2,2734:1:1,2742:1:1,3771:3:3,3787:1:1,4306:3:5,8156:1:1^
 669^3^0^41^42^1434^0.4513^0.4304^3^Skullsplitter Hunter^2740:1:1,8153:1:3^
 670^2^0^41^41^1434^0.4501^0.4068^2^Skullsplitter Witch Doctor^1520:1:1,1524:1:1^
@@ -43,6 +43,8 @@ GoldScout-export 9^rxu2optogog6^42
 2536^1^0^43^43^1434^0.3452^0.5217^1^Jon-Jon the Crow^3925:1:1,4422:1:1^
 2537^1^0^43^43^1434^0.4043^0.5841^1^Chucky Ten Thumbs^3926:1:1,4016:1:1^
 2635^1^0^38^38^1434^0.2243^0.1542^1^Elder Saltwater Crocolisk^770:1:1,3667:1:1,4105:1:1,12037:1:1^
+2649^1^0^40^40^1425^0.2156^0.5527^1^Witherbark Scalper^8153:1:2^
+2923^11^0^41^42^1425^0.1820^0.5294^11^Mangy Silvermane^4583:4:4,4584:2:2,12203:4:4,12208:5:5^
 4196^2^0^49^50^1446^0.3501^0.4051^2^Silithid Swarm^^
 4355^5^0^37^38^1445^0.4341^0.5142^5^Bloodfen Scytheclaw^4461:5:5,4587:1:1,12184:2:2^
 4392^6^0^38^40^1445^0.5102^0.5316^6^Corrosive Swamp Ooze^3676:1:1,3779:1:1,3794:1:1,11986:1:1,14773:1:1,20763:1:1^
@@ -260,6 +262,8 @@ GoldScout-export 9^rxu2optogog6^42
 @i^4422^Scroll of Stamina III
 @i^4461^Raptor Hide
 @i^4581^Patch of Fine Fur
+@i^4583^Thick Furry Mane
+@i^4584^Large Trophy Paw
 @i^4586^Smooth Raptor Skin
 @i^4587^Tribal Raptor Feathers
 @i^4589^Long Elegant Feather
@@ -342,6 +346,7 @@ GoldScout-export 9^rxu2optogog6^42
 @i^12203^Red Wolf Meat
 @i^12205^White Spider Meat
 @i^12206^Tender Crab Meat
+@i^12208^Tender Wolf Meat
 @i^12470^Sandstalker Ankleguards
 @i^13138^The Silencer
 @i^13822^Spiked Dagger
@@ -484,6 +489,8 @@ GoldScout-export 9^rxu2optogog6^42
 @q^4422^1:0:0
 @q^4461^1:7:1
 @q^4581^0:15:0
+@q^4583^0:15:0
+@q^4584^0:15:0
 @q^4586^0:15:0
 @q^4587^0:15:0
 @q^4589^1:7:1
@@ -566,6 +573,7 @@ GoldScout-export 9^rxu2optogog6^42
 @q^12203^1:7:1
 @q^12205^1:7:1
 @q^12206^1:7:1
+@q^12208^1:7:1
 @q^12470^3:4:0
 @q^13138^3:2:0
 @q^13822^0:2:0
@@ -629,6 +637,7 @@ GoldScout-export 9^rxu2optogog6^42
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1424^Hillsbrad Foothills
+@m^1425^The Hinterlands
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1443^Desolace
@@ -875,6 +884,8 @@ GoldScout-export 9^rxu2optogog6^42
 @a^2536^206:1
 @a^2537^228:1
 @a^2635^64:1
+@a^2649^224:1
+@a^2923^183:2,203:5,204:1,223:2,224:1
 @a^4196^166:1,167:1
 @a^4355^188:1,189:1,208:1,209:1,227:1
 @a^4392^189:1,210:2,230:3
@@ -1006,6 +1017,8 @@ GoldScout-export 9^rxu2optogog6^42
 @t^2536^1:61
 @t^2537^1:99
 @t^2635^1:472
+@t^2649^1:8
+@t^2923^10:843
 @t^4196^1:28
 @t^4355^5:733
 @t^4392^6:232
