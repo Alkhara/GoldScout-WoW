@@ -1,4 +1,4 @@
-GoldScout-export 9^4bsd73u6aty9^79
+GoldScout-export 9^4bsd73u6aty9^80
 3^5^0^24^25^1431^0.2397^0.3911^5^Flesh Eater^887:1:1,1129:2:2,2592:1:1,4306:1:1^
 46^6^0^9^10^1429^0.7968^0.6134^6^Murloc Forager^779:2:2^
 48^8^0^21^22^1431^0.7861^0.7156^8^Skeletal Warrior^929:2:2,2378:4:4,2592:1:2,3193:1:1,4306:1:1,4568:1:1,251336:1:1^
@@ -751,6 +751,7 @@ GoldScout-export 9^4bsd73u6aty9^79
 10043^1^0^0^0^0^0.0000^0.0000^0^^^
 10083^2^0^0^0^0^0.0000^0.0000^0^^3974:1:1,16673:1:1,248697:1:1^
 10177^5^0^0^0^0^0.0000^0.0000^0^^6300:1:1,6302:4:4^
+10184^1^0^0^0^0^0.0000^0.0000^0^^17078:1:1,17682:1:1,17966:1:1,18423:1:1,228165:1:1,279031:1:1,279032:1:1,279033:1:2^
 10220^5^0^0^0^0^0.0000^0.0000^0^^13211:3:3^
 10221^4^0^0^0^0^0.0000^0.0000^0^^4583:2:2,4584:1:1,12203:3:3^
 10258^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -2090,9 +2091,11 @@ GoldScout-export 9^4bsd73u6aty9^79
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^17078^Sapphiron Drape
 @i^17202^Snowball
 @i^17413^Codex: Prayer of Fortitude
 @i^17414^Codex: Prayer of Fortitude II
+@i^17682^Book: Gift of the Wild
 @i^17683^Book: Gift of the Wild II
 @i^17684^Theradric Crystal Carving
 @i^17702^Celebrian Rod
@@ -2111,10 +2114,12 @@ GoldScout-export 9^4bsd73u6aty9^79
 @i^17763^Gem of the Third Khan
 @i^17764^Gem of the Fourth Khan
 @i^17765^Gem of the Fifth Khan
+@i^17966^Onyxia Hide Backpack
 @i^18048^Mastersmith's Hammer
 @i^18103^Band of Rumination
 @i^18104^Feralsurge Girdle
 @i^18335^Pristine Black Diamond
+@i^18423^Head of Onyxia
 @i^18600^Tome of Arcane Brilliance
 @i^18684^Dimly Opalescent Ring of Fire Resistance
 @i^18686^Bone Golem Shoulders
@@ -2162,6 +2167,7 @@ GoldScout-export 9^4bsd73u6aty9^79
 @i^213547^Scroll: THAW WORDS
 @i^217161^Torn Mystical Scroll
 @i^227911^Head of Rend Blackhand
+@i^228165^Dragonslayer's Javelin
 @i^247826^Croaky's Head
 @i^247892^Verdant Leaves
 @i^248682^Waylaid Crate: Apprentice Herbs
@@ -2321,6 +2327,9 @@ GoldScout-export 9^4bsd73u6aty9^79
 @i^278663^Cabochon-Stitched Leggings
 @i^278929^Moonmist Mask
 @i^278963^Totem of Elders
+@i^279031^Corrupted Helm of the Warden
+@i^279032^Corrupted Helm of the Sentinel
+@i^279033^Corrupted Helm of the Harbinger
 @i^279279^Peerless Eye
 @i^279385^Pristine Crimson Scale
 @i^280009^Titanosaur Scale Pendant
@@ -3316,9 +3325,11 @@ GoldScout-export 9^4bsd73u6aty9^79
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^17078^4:4:0
 @q^17202^1:15:0
 @q^17413^3:9:0
 @q^17414^3:9:0
+@q^17682^3:9:0
 @q^17683^3:9:0
 @q^17684^1:12:0
 @q^17702^1:12:0
@@ -3337,10 +3348,12 @@ GoldScout-export 9^4bsd73u6aty9^79
 @q^17763^1:12:0
 @q^17764^1:12:0
 @q^17765^1:12:0
+@q^17966^2:1:0
 @q^18048^3:2:0
 @q^18103^3:4:0
 @q^18104^3:4:0
 @q^18335^3:12:1
+@q^18423^4:12:0
 @q^18600^3:9:0
 @q^18684^3:4:0
 @q^18686^3:4:0
@@ -3388,6 +3401,7 @@ GoldScout-export 9^4bsd73u6aty9^79
 @q^213547^1:0:0
 @q^217161^1:15:0
 @q^227911^1:12:0
+@q^228165^4:2:0
 @q^247826^1:12:0
 @q^247892^1:12:0
 @q^248682^1:0:1
@@ -3547,6 +3561,9 @@ GoldScout-export 9^4bsd73u6aty9^79
 @q^278663^4:4:0
 @q^278929^4:4:0
 @q^278963^4:4:0
+@q^279031^4:15:0
+@q^279032^4:15:0
+@q^279033^4:15:0
 @q^279279^1:12:0
 @q^279385^1:12:0
 @q^280009^3:4:0

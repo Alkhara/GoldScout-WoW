@@ -1,4 +1,4 @@
-GoldScout-export 9^7y3d2w0hx3nj^2
+GoldScout-export 9^7y3d2w0hx3nj^3
 2956^2^0^6^7^1412^0.5664^0.6000^2^Adult Plainstrider^4757:1:1,4775:1:1^
 2957^1^0^8^8^1412^0.4189^0.4943^1^Elder Plainstrider^7096:1:1^
 2967^5^0^8^9^1412^0.5940^0.5986^5^Galak Centaur^117:1:1,159:1:1,1412:1:1,2589:1:1^
@@ -13,17 +13,35 @@ GoldScout-export 9^7y3d2w0hx3nj^2
 3255^11^0^13^15^1413^0.5096^0.3899^11^Sunscale Screecher^3291:1:1,5062:10:10,5123:1:1,5165:3:3^
 3272^1^0^12^13^1413^0.4577^0.3838^1^Kolkar Wrangler^1179:1:1,2589:1:3^
 3273^1^0^13^14^1413^0.4798^0.3845^1^Kolkar Stormer^^
+3381^21^0^12^13^1413^0.6379^0.4607^21^Southsea Brigand^414:1:1,774:1:1,1498:1:1,1513:1:1,1733:1:1,2589:7:15,5107:1:1^
+3382^11^0^13^14^1413^0.6361^0.4766^11^Southsea Cannoneer^858:1:1,2589:5:10^
+3385^37^0^15^16^1413^0.6183^0.5417^37^Theramore Marine^818:1:1,1503:1:1,1767:1:1,2078:1:1,2589:14:33,5078:10:10,5498:1:1,5786:1:1,14115:1:1,14161:1:1^
+3386^7^0^16^17^1413^0.6149^0.5415^7^Theramore Preserver^414:1:1,1179:1:1,2589:1:2,2592:2:3,5078:1:1,15508:1:1^
+3393^1^0^20^20^1413^0.6177^0.5473^1^Captain Fairmount^^
 3425^16^0^14^15^1413^0.5011^0.3657^16^Savannah Prowler^4813:3:3,4893:5:5,5096:7:7,5134:2:2^
 3461^2^0^16^16^1413^0.4647^0.3889^2^Oasis Snapjaw^5523:2:2^
+3467^2^0^16^16^1413^0.6377^0.4823^2^Baron Longshore^5084:1:1^
+209797^1^0^20^20^1413^0.6437^0.3914^1^Bruuz^253710:1:1^
 275767^1^0^11^11^1412^0.6051^0.5977^1^Herak the Pillager^286075:1:1^
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^414^Dalaran Sharp
+@i^774^Malachite
+@i^818^Tigerseye
+@i^858^Lesser Healing Potion
 @i^1179^Ice Cold Milk
 @i^1412^Crude Bastard Sword
 @i^1417^Beaten Battle Axe
 @i^1423^Worn Leather Pants
+@i^1498^Calico Gloves
+@i^1503^Warped Leather Boots
+@i^1513^Old Greatsword
+@i^1733^Worn Cloak
+@i^1767^Canvas Gloves
+@i^2078^Northern Shortsword of the Boar
 @i^2589^Linen Cloth
+@i^2592^Wool Cloth
 @i^3291^Ancestral Woollies
 @i^4577^Compact Shotgun
 @i^4757^Cracked Egg Shells
@@ -34,29 +52,49 @@ GoldScout-export 9^7y3d2w0hx3nj^2
 @i^4893^Savannah Lion Tusk
 @i^4894^Plainstrider Kidney
 @i^5062^Raptor Head
+@i^5078^Theramore Medal
+@i^5084^Baron Longshore's Head
 @i^5086^Zhevra Hooves
 @i^5096^Prowler Claws
+@i^5107^Deckhand's Shirt
 @i^5114^Severed Talon
 @i^5118^Large Flat Tooth
 @i^5123^Steel Arrowhead
 @i^5134^Small Furry Paw
 @i^5165^Sunscale Feather
 @i^5469^Strider Meat
+@i^5498^Small Lustrous Pearl
 @i^5523^Small Barnacled Clam
+@i^5786^Pattern: Murloc Scale Belt
 @i^6889^Small Egg
 @i^7096^Plucked Feather
 @i^7097^Leg Meat
+@i^14115^Aboriginal Bands
+@i^14161^Pagan Cape of Intellect
 @i^15006^Primal Buckler
+@i^15508^Grunt's Cape of the Bear
 @i^17056^Light Feather
+@i^253710^Bruuz's Dorsal Fin
 @i^286075^Herak's Head
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^414^1:0:0
+@q^774^2:7:1
+@q^818^2:7:1
+@q^858^1:0:0
 @q^1179^1:0:0
 @q^1412^0:2:0
 @q^1417^0:2:0
 @q^1423^0:4:0
+@q^1498^0:4:0
+@q^1503^0:4:0
+@q^1513^0:2:0
+@q^1733^0:4:0
+@q^1767^0:4:0
+@q^2078^2:2:0
 @q^2589^1:7:1
+@q^2592^1:7:1
 @q^3291^2:4:0
 @q^4577^2:2:0
 @q^4757^0:15:0
@@ -67,20 +105,29 @@ GoldScout-export 9^7y3d2w0hx3nj^2
 @q^4893^1:12:0
 @q^4894^1:12:0
 @q^5062^1:12:0
+@q^5078^1:12:0
+@q^5084^1:12:0
 @q^5086^1:12:0
 @q^5096^1:12:0
+@q^5107^1:4:0
 @q^5114^0:15:0
 @q^5118^0:15:0
 @q^5123^0:15:0
 @q^5134^1:12:0
 @q^5165^1:12:0
 @q^5469^1:7:1
+@q^5498^2:7:1
 @q^5523^1:7:0
+@q^5786^1:9:0
 @q^6889^1:7:1
 @q^7096^0:15:0
 @q^7097^1:0:0
+@q^14115^1:4:0
+@q^14161^2:4:0
 @q^15006^1:4:0
+@q^15508^2:4:0
 @q^17056^1:15:1
+@q^253710^1:12:0
 @q^286075^1:12:0
 @m^1412^Mulgore
 @m^1413^The Barrens
@@ -877,8 +924,15 @@ GoldScout-export 9^7y3d2w0hx3nj^2
 @a^3255^128:3,149:1,150:2,151:1,170:3,191:1
 @a^3272^149:1
 @a^3273^149:1
+@a^3381^172:8,192:13
+@a^3382^172:1,192:10
+@a^3385^212:29,232:8
+@a^3386^212:7
+@a^3393^212:1
 @a^3425^128:9,171:7
 @a^3461^149:2
+@a^3467^192:2
+@a^209797^152:1
 @a^275767^232:1
 @t^2956^2:25
 @t^2957^1:438
@@ -893,7 +947,13 @@ GoldScout-export 9^7y3d2w0hx3nj^2
 @t^3255^11:1088
 @t^3272^1:133
 @t^3273^1:60
+@t^3381^20:656
+@t^3382^11:196
+@t^3385^37:986
+@t^3386^7:148
+@t^3393^1:35
 @t^3425^16:658
 @t^3461^2:356
+@t^3467^2:45
 @t^275767^1:17
 @l^0^enUS
