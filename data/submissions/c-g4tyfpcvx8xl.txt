@@ -1,6 +1,6 @@
-GoldScout-export 9^g4tyfpcvx8xl^6
+GoldScout-export 9^g4tyfpcvx8xl^7
 4692^1^0^33^33^1443^0.6152^0.1656^1^Dread Swoop^1464:1:1,3404:1:1,11416:1:1^
-6560^34^0^60^61^1449^0.5942^0.4538^34^Stone Guardian^3995:1:1,3999:1:1,4552:10:10,4554:5:5,7076:2:2,7909:1:1,7912:4:5,8150:5:5,11018:9:9,12809:12:12,248711:1:1^
+6560^77^0^60^61^1449^0.6073^0.4572^77^Stone Guardian^3973:1:1,3995:2:2,3999:1:1,4552:23:23,4554:9:9,5759:1:1,7076:4:4,7909:1:1,7912:10:16,8150:9:9,8754:1:1,11018:16:16,12809:28:28,13822:1:1,15433:1:1,248698:1:1,248711:1:1,262890:1:1^
 7100^33^0^52^53^1448^0.5798^0.2073^33^Warpwood Moss Flayer^8766:1:1,8836:1:1,10286:8:8,12803:1:1,13443:1:1,13446:1:1^
 7101^43^0^53^54^1448^0.5816^0.2055^43^Warpwood Shredder^2453:1:1,3357:1:1,3358:1:1,3818:1:1,3821:1:1,3987:1:1,8766:1:1,8831:1:1,8948:3:3,10286:7:7,12803:3:3,13446:1:1,13820:2:2^
 7132^18^0^53^54^1448^0.4936^0.2581^18^Toxic Horror^4791:11:22,7070:6:6,7079:3:3,7080:2:2^
@@ -25,6 +25,7 @@ GoldScout-export 9^g4tyfpcvx8xl^6
 @i^3404^Buzzard Wing
 @i^3818^Fadeleaf
 @i^3821^Goldthorn
+@i^3973^Smooth Leather Gloves
 @i^3987^Deflecting Tower
 @i^3990^Crested Buckler
 @i^3995^Laminated Scale Cloak
@@ -34,6 +35,7 @@ GoldScout-export 9^g4tyfpcvx8xl^6
 @i^4554^Shiny Polished Stone
 @i^4585^Dripping Spider Mandible
 @i^4791^Enchanted Water
+@i^5759^Thorium Lockbox
 @i^7070^Elemental Water
 @i^7076^Essence of Earth
 @i^7079^Globe of Water
@@ -41,6 +43,7 @@ GoldScout-export 9^g4tyfpcvx8xl^6
 @i^7909^Aquamarine
 @i^7912^Solid Stone
 @i^8150^Deeprock Salt
+@i^8754^Twill Cover
 @i^8766^Morning Glory Dew
 @i^8831^Purple Lotus
 @i^8836^Arthas' Tears
@@ -55,12 +58,16 @@ GoldScout-export 9^g4tyfpcvx8xl^6
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
 @i^13820^Clout Mace
+@i^13822^Spiked Dagger
 @i^14047^Runecloth
 @i^14256^Felcloth
+@i^15433^Peerless Armor of Healing
 @i^17719^Inventor's Focal Sword
 @i^17728^Albino Crocscale Boots
 @i^229056^Pumice Chunk
+@i^248698^Waylaid Crate: Artisan Textiles
 @i^248711^Waylaid Crate: Artisan Fabrics
+@i^262890^Sealed Artisan's Writ
 @i^278611^Legguards of Bitter Cold
 @i^279496^Broodweaver's Sabatons
 @q^770^0:15:0
@@ -71,6 +78,7 @@ GoldScout-export 9^g4tyfpcvx8xl^6
 @q^3404^1:7:1
 @q^3818^1:7:1
 @q^3821^1:7:1
+@q^3973^0:4:0
 @q^3987^0:4:0
 @q^3990^0:4:0
 @q^3995^0:4:0
@@ -80,6 +88,7 @@ GoldScout-export 9^g4tyfpcvx8xl^6
 @q^4554^0:15:0
 @q^4585^0:15:0
 @q^4791^1:0:0
+@q^5759^2:15:0
 @q^7070^1:7:1
 @q^7076^2:7:1
 @q^7079^1:7:1
@@ -87,6 +96,7 @@ GoldScout-export 9^g4tyfpcvx8xl^6
 @q^7909^2:7:1
 @q^7912^1:7:1
 @q^8150^1:7:1
+@q^8754^0:4:0
 @q^8766^1:0:0
 @q^8831^1:7:1
 @q^8836^1:7:1
@@ -101,23 +111,27 @@ GoldScout-export 9^g4tyfpcvx8xl^6
 @q^13443^1:0:0
 @q^13446^1:0:0
 @q^13820^0:2:0
+@q^13822^0:2:0
 @q^14047^1:7:1
 @q^14256^1:7:1
+@q^15433^2:4:0
 @q^17719^3:2:0
 @q^17728^3:4:0
 @q^229056^0:15:0
+@q^248698^1:0:1
 @q^248711^2:0:1
+@q^262890^3:0:0
 @q^278611^4:4:0
 @q^279496^4:4:0
 @m^1443^Desolace
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
 @a^4692^72:1
-@a^6560^87:4,108:1,128:1,131:1,148:1,149:1,150:4,152:1,153:3,154:1,169:2,171:2,215:2,235:2,274:7,294:1
+@a^6560^87:4,88:4,108:3,128:5,131:2,148:2,149:2,150:6,151:1,152:4,153:5,154:3,168:1,169:2,171:2,174:1,195:2,215:6,235:4,274:14,294:4
 @a^7100^70:1,71:10,91:22
 @a^7101^70:1,71:13,91:29
 @a^7132^89:5,90:1,109:8,110:4
-@t^6560^21:4565
+@t^6560^53:10207
 @t^7100^29:1286
 @t^7101^33:1948
 @t^7132^17:3392
