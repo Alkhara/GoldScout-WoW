@@ -1,6 +1,9 @@
-GoldScout-export 9^9kq1cqro9ifv^19
+GoldScout-export 9^9kq1cqro9ifv^20
 3100^1^0^9^9^1411^0.4803^0.1563^1^Elder Mottled Boar^771:1:1^
 3125^1^0^6^6^1411^0.5578^0.7450^1^Clattering Scorpid^^
+3712^1^0^19^19^1440^0.1169^0.2478^1^Wrathtail Razortail^5490:1:1,5523:1:1^
+3713^8^0^18^19^1440^0.1253^0.2579^8^Wrathtail Wave Rider^3040:1:1,3306:1:1,5490:8:8,5523:4:4,6308:1:1,15945:1:1,16648:1:1,16649:1:1^
+3717^4^0^18^19^1440^0.1324^0.2498^4^Wrathtail Sorceress^3196:1:1,5490:4:4,5523:1:1,16652:1:1^
 4389^1^0^41^43^1445^0.5869^0.6099^1^Murk Thresher^5516:1:1^
 6466^1^0^12^12^1454^0.5403^0.6834^1^Gamon^^
 11559^13^0^39^40^2652^0.3390^0.5016^13^Outcast Necromancer^1710:1:1,3771:1:1,4306:4:7,4338:1:1^
@@ -30,6 +33,9 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @i^934^Stalvan's Reaper
 @i^1645^Moonberry Juice
 @i^1710^Greater Healing Potion
+@i^3040^Hunter's Muzzle Loader
+@i^3196^Edged Bastard Sword of the Monkey
+@i^3306^Brackwater Vest
 @i^3771^Wild Hog Shank
 @i^3820^Stranglekelp
 @i^3864^Citrine
@@ -37,7 +43,9 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @i^4338^Mageweave Cloth
 @i^4599^Cured Ham Steak
 @i^4603^Raw Spotted Yellowtail
+@i^5490^Wrathtail Head
 @i^5516^Threshadon Fang
+@i^5523^Small Barnacled Clam
 @i^6149^Greater Mana Potion
 @i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
@@ -54,6 +62,10 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @i^13760^Raw Sunscale Salmon
 @i^15226^Giant Club of Stamina
 @i^15260^Stone Hammer of Spirit
+@i^15945^Runic Stave
+@i^16648^Shredder Operating Manual - Page 4
+@i^16649^Shredder Operating Manual - Page 5
+@i^16652^Shredder Operating Manual - Page 8
 @i^16967^Feralas Ahi
 @i^16968^Sar'theris Striker
 @i^16969^Savage Coast Blue Sailfin
@@ -78,6 +90,9 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @q^934^3:2:0
 @q^1645^1:0:0
 @q^1710^1:0:0
+@q^3040^2:2:0
+@q^3196^2:2:0
+@q^3306^2:4:0
 @q^3771^1:0:0
 @q^3820^1:7:1
 @q^3864^2:7:1
@@ -85,7 +100,9 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @q^4338^1:7:1
 @q^4599^1:0:0
 @q^4603^1:7:1
+@q^5490^1:12:0
 @q^5516^0:2:0
+@q^5523^1:7:0
 @q^6149^1:0:0
 @q^6303^1:7:1
 @q^6308^1:7:1
@@ -102,6 +119,10 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @q^13760^1:7:1
 @q^15226^2:2:0
 @q^15260^2:2:0
+@q^15945^2:4:0
+@q^16648^1:12:0
+@q^16649^1:12:0
+@q^16652^1:12:0
 @q^16967^1:15:0
 @q^16968^1:12:0
 @q^16969^1:12:0
@@ -126,6 +147,7 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @m^1413^The Barrens
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
+@m^1440^Ashenvale
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
@@ -2437,6 +2459,9 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @c^286152^
 @a^3100^69:1
 @a^3125^291:1
+@a^3712^82:1
+@a^3713^82:2,102:6
+@a^3717^82:2,102:2
 @a^4389^251:1
 @a^6466^270:1
 @a^11559^66:2,86:3,246:1,247:2,266:1,267:1,286:2,287:1
@@ -2449,6 +2474,9 @@ GoldScout-export 9^9kq1cqro9ifv^19
 @a^253526^71:6
 @a^254283^267:1,307:1
 @a^254284^207:1,227:2,247:1,306:1,307:1
+@t^3712^1:62
+@t^3713^7:384
+@t^3717^4:240
 @t^11559^13:850
 @t^11561^7:464
 @t^251314^4:108
