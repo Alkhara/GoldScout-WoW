@@ -1,4 +1,4 @@
-GoldScout-export 9^q3xa3hbduhsq^19
+GoldScout-export 10^q3xa3hbduhsq^20
 1045^1^0^58^58^1437^0.8031^0.4739^1^Red Dragonspawn^^
 1047^1^0^60^60^1437^0.8274^0.4789^1^Red Scalebane^^
 1824^1^0^54^54^1422^0.5511^0.4692^1^Plague Lurker^12205:1:1^
@@ -184,7 +184,14 @@ GoldScout-export 9^q3xa3hbduhsq^19
 255394^1^0^0^0^0^0.0000^0.0000^0^^273050:1:1^
 258264^1^0^0^0^0^0.0000^0.0000^0^^11420:1:1,273050:1:1^
 258516^1^0^0^0^0^0.0000^0.0000^0^^274964:1:1^
+259867^1^0^0^0^0^0.0000^0.0000^0^^18204:1:1,277172:1:1^
+260151^1^0^0^0^0^0.0000^0.0000^0^^275985:1:1^
+260152^2^0^0^0^0^0.0000^0.0000^0^^7080:1:1,279511:1:1^
+266598^1^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
+266749^1^0^0^0^0^0.0000^0.0000^0^^275985:1:1^
+271356^1^0^0^0^0^0.0000^0.0000^0^^4554:1:1,7067:1:1,7076:1:1^
 272342^1^0^60^60^1423^0.2586^0.5973^1^Gargantuan Plaguebat^11404:1:1,12223:1:1^
+274259^1^0^62^62^1452^0.4958^0.5208^1^Deepscar Yeti^^
 280424^1^0^55^55^1447^0.3772^0.3063^1^Blackmaw Headhunter^^
 280427^1^0^55^55^1447^0.3599^0.2617^1^Legashi Satyr^^
 @i^1074^Hard Spider Leg Tip
@@ -227,7 +234,10 @@ GoldScout-export 9^q3xa3hbduhsq^19
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6530^Nightcrawlers
+@i^7067^Elemental Earth
+@i^7076^Essence of Earth
 @i^7078^Essence of Fire
+@i^7080^Essence of Water
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7972^Ichor of Undeath
@@ -462,6 +472,7 @@ GoldScout-export 9^q3xa3hbduhsq^19
 @i^18047^Flame Walkers
 @i^18048^Mastersmith's Hammer
 @i^18104^Feralsurge Girdle
+@i^18204^Eskhandar's Pelt
 @i^18335^Pristine Black Diamond
 @i^18512^Larval Acid
 @i^18680^Ancient Bone Bow
@@ -520,8 +531,11 @@ GoldScout-export 9^q3xa3hbduhsq^19
 @i^273125^Lich's Index Finger
 @i^273131^Bottled Screams
 @i^274964^Mote of Unstable Magic
+@i^275985^Unsullied Owl Statuette
 @i^276397^Hand of the Zealous
 @i^276403^Scarlet Bonebreaker
+@i^277172^Corrupted Chillhowl Shard
+@i^279511^Rootsilk Cuffs
 @i^280056^Flameslash Crescent
 @i^280059^Tuskblade Halberd
 @i^280064^Withering Grips
@@ -569,7 +583,10 @@ GoldScout-export 9^q3xa3hbduhsq^19
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6530^1:0:0
+@q^7067^1:7:1
+@q^7076^2:7:1
 @q^7078^2:7:1
+@q^7080^2:7:1
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7972^1:7:1
@@ -804,6 +821,7 @@ GoldScout-export 9^q3xa3hbduhsq^19
 @q^18047^3:4:0
 @q^18048^3:2:0
 @q^18104^3:4:0
+@q^18204^4:4:0
 @q^18335^3:12:1
 @q^18512^1:7:1
 @q^18680^3:2:0
@@ -862,8 +880,11 @@ GoldScout-export 9^q3xa3hbduhsq^19
 @q^273125^2:15:1
 @q^273131^2:15:1
 @q^274964^1:15:0
+@q^275985^3:15:0
 @q^276397^3:2:0
 @q^276403^3:2:0
+@q^277172^3:15:0
+@q^279511^4:4:0
 @q^280056^3:2:0
 @q^280059^3:2:0
 @q^280064^3:4:0
@@ -1812,6 +1833,7 @@ GoldScout-export 9^q3xa3hbduhsq^19
 @a^12899^196:1
 @a^12900^196:1
 @a^272342^225:1
+@a^274259^209:1
 @a^280424^127:1
 @a^280427^107:1
 @t^8522^1:122

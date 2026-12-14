@@ -1,4 +1,4 @@
-GoldScout-export 9^dbaq2r4b7y1s^11
+GoldScout-export 9^dbaq2r4b7y1s^12
 3^3^0^24^25^1431^0.2477^0.3524^3^Flesh Eater^2592:2:3,5529:2:2^
 40^3^0^6^7^1429^0.4119^0.8115^3^Kobold Miner^2589:2:2,4536:1:1^
 95^2^0^11^11^1436^0.4703^0.3803^2^Defias Smuggler^2589:1:3^
@@ -24,6 +24,7 @@ GoldScout-export 9^dbaq2r4b7y1s^11
 517^7^0^17^18^1436^0.2856^0.6840^7^Murloc Oracle^730:3:3,5523:1:1,6562:1:1,6564:1:1^
 604^5^0^27^28^1431^0.2279^0.3448^5^Plague Spreader^887:1:1,1205:1:1,4306:1:2,6530:2:2^
 681^10^0^30^31^1434^0.3518^0.1201^10^Young Stranglethorn Tiger^1686:3:3,1687:2:2,12202:5:5^
+683^2^0^30^31^1434^0.3949^0.1125^2^Young Panther^1686:2:2^
 787^1^0^27^27^1431^0.1657^0.3719^1^Skeletal Healer^^
 833^1^0^12^12^1436^0.5115^0.3476^1^Coyote Packleader^2673:1:1,3300:1:1^
 834^1^0^10^10^1436^0.6016^0.1248^1^Coyote^3299:1:1^
@@ -134,10 +135,13 @@ GoldScout-export 9^dbaq2r4b7y1s^11
 @i^6564^Shimmering Cloak of the Owl
 @i^6604^Dervish Cape of the Beast
 @i^6889^Small Egg
+@i^8365^Raw Mithril Head Trout
 @i^9747^Simple Britches of the Owl
 @i^9786^Raider's Cloak of Healing
 @i^12202^Tiger Meat
 @i^21071^Raw Sagefish
+@i^21150^Iron Bound Trunk
+@i^21153^Raw Greater Sagefish
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^211854^Scroll: OMIT KESA
 @i^248683^Waylaid Crate: Apprentice Ore
@@ -220,10 +224,13 @@ GoldScout-export 9^dbaq2r4b7y1s^11
 @q^6564^2:4:0
 @q^6604^2:4:0
 @q^6889^1:7:1
+@q^8365^1:7:1
 @q^9747^2:4:0
 @q^9786^2:4:0
 @q^12202^1:7:1
 @q^21071^1:7:1
+@q^21150^1:15:0
+@q^21153^1:7:1
 @q^211787^1:0:0
 @q^211854^1:0:0
 @q^248683^1:0:1
@@ -955,6 +962,7 @@ GoldScout-export 9^dbaq2r4b7y1s^11
 @a^517^205:2,265:1,285:2,305:1,347:1
 @a^604^123:1,124:2,144:2
 @a^681^46:4,47:6
+@a^683^28:1,47:1
 @a^787^143:1
 @a^833^130:1
 @a^834^52:1
@@ -1014,6 +1022,7 @@ GoldScout-export 9^dbaq2r4b7y1s^11
 @t^517^7:374
 @t^604^4:82
 @t^681^9:1230
+@t^683^1:410
 @t^787^1:20
 @t^833^1:35
 @t^930^1:797
@@ -1041,4 +1050,5 @@ GoldScout-export 9^dbaq2r4b7y1s^11
 @t^6250^6:195
 @t^6412^6:251
 @f^1432^0^7^150^3820:1:1,6308:1:1,21071:5:5^48:7
+@f^1434^0^10^150^6308:1:1,8365:4:4,21150:1:1,21153:4:4^27:10
 @l^0^enUS
