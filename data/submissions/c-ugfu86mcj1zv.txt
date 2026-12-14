@@ -1,4 +1,4 @@
-GoldScout-export 9^ugfu86mcj1zv^58
+GoldScout-export 9^ugfu86mcj1zv^59
 48^10^0^21^22^1431^0.8063^0.6995^10^Skeletal Warrior^1205:1:1,2378:4:4,2592:4:5^
 115^2^0^17^17^1436^0.6191^0.6064^2^Harvest Reaper^732:1:1,814:2:2,255007:1:1^
 121^2^0^15^16^1436^0.5133^0.7421^2^Defias Pathstalker^^
@@ -147,6 +147,10 @@ GoldScout-export 9^ugfu86mcj1zv^58
 4070^2^0^20^21^1442^0.6365^0.4029^2^Venture Co. Builder^2589:1:1,2592:1:2^
 4073^2^0^23^23^1442^0.6573^0.4711^2^XT 4^2592:2:4^
 4074^2^0^23^23^1442^0.6421^0.5463^2^XT 9^2592:1:2^
+4093^14^0^25^26^1441^0.4190^0.3837^14^Galak Wrangler^929:1:1,3770:1:1,4306:7:11^
+4094^12^0^24^25^1441^0.4406^0.3968^12^Galak Scout^1205:1:1,2592:1:2,4306:3:5,15515:1:1^
+4096^27^0^24^25^1441^0.4343^0.3917^27^Galak Windchaser^1749:1:1,1776:1:1,1801:1:1,2592:4:5,3385:1:1,3612:1:1,3770:2:2,4306:5:7,248686:1:1^
+4117^1^0^25^26^1441^0.5267^0.5492^1^Cloud Serpent^6444:1:1,17056:1:1^
 4128^1^0^22^23^1413^0.4953^0.7635^1^Hecklefang Stalker^3301:1:1^
 4202^2^0^27^27^1442^0.6365^0.4020^2^Gerenzo Wrenchwhistle^3385:1:1,4306:1:1,5736:1:1^
 6466^0^1^12^12^0^0.0000^0.0000^0^Gamon^^
@@ -201,6 +205,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @i^1734^Worn Mail Gloves
 @i^1735^Worn Mail Pants
 @i^1737^Worn Mail Vest
+@i^1749^Linked Chain Cloak
 @i^1776^Brocade Pants
 @i^1796^Rawhide Boots
 @i^1799^Rawhide Gloves
@@ -259,6 +264,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @i^3476^Gray Bear Tongue
 @i^3477^Creeper Ichor
 @i^3496^Mountain Lion Blood
+@i^3612^Plans: Green Iron Gauntlets
 @i^3667^Tender Crocolisk Meat
 @i^3670^Large Slimy Bone
 @i^3671^Lifeless Skull
@@ -268,6 +274,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @i^3702^Bear Gall Bladder
 @i^3730^Big Bear Meat
 @i^3731^Lion Meat
+@i^3770^Mutton Chop
 @i^3820^Stranglekelp
 @i^3827^Mana Potion
 @i^3931^Poisoned Spider Fang
@@ -391,6 +398,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @i^15481^War Torn Greaves
 @i^15484^War Torn Handgrips
 @i^15489^Bloodspattered Sabatons of Arcane Protection
+@i^15515^Spiked Chain Belt of Strength
 @i^15517^Spiked Chain Wristbands of Power
 @i^15945^Runic Stave
 @i^16882^Battered Junkbox
@@ -458,6 +466,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @q^1734^0:4:0
 @q^1735^0:4:0
 @q^1737^0:4:0
+@q^1749^0:4:0
 @q^1776^0:4:0
 @q^1796^0:4:0
 @q^1799^0:4:0
@@ -516,6 +525,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @q^3476^1:12:0
 @q^3477^1:12:0
 @q^3496^1:12:0
+@q^3612^2:9:0
 @q^3667^1:7:1
 @q^3670^0:15:0
 @q^3671^0:15:0
@@ -525,6 +535,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @q^3702^0:15:0
 @q^3730^1:7:1
 @q^3731^1:7:1
+@q^3770^1:0:0
 @q^3820^1:7:1
 @q^3827^1:0:0
 @q^3931^0:15:0
@@ -648,6 +659,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @q^15481^1:4:0
 @q^15484^1:4:0
 @q^15489^2:4:0
+@q^15515^2:4:0
 @q^15517^2:4:0
 @q^15945^2:4:0
 @q^16882^1:15:0
@@ -682,6 +694,7 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @m^1437^Wetlands
 @m^1439^Darkshore
 @m^1440^Ashenvale
+@m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1454^Orgrimmar
 @c^118^
@@ -1594,6 +1607,10 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @a^4070^152:1,172:1
 @a^4073^192:1,193:1
 @a^4074^211:1,233:1
+@a^4093^127:1,147:2,148:8,168:1,169:2
+@a^4094^148:6,168:3,169:3
+@a^4096^147:1,148:14,149:2,168:4,169:6
+@a^4117^210:1
 @a^4128^309:1
 @a^4202^172:2
 @a^6494^172:1,192:1
@@ -1743,6 +1760,9 @@ GoldScout-export 9^ugfu86mcj1zv^58
 @t^4070^2:121
 @t^4073^2:728
 @t^4074^2:216
+@t^4093^14:535
+@t^4094^11:317
+@t^4096^27:873
 @t^4128^1:318
 @t^4202^2:108
 @t^6494^1:65
