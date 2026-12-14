@@ -1,4 +1,4 @@
-GoldScout-export 11^1j7h6yxu9xbb^9
+GoldScout-export 11^1j7h6yxu9xbb^10
 1783^10^0^50^51^1422^0.5033^0.7827^10^Skeletal Flayer^4002:1:1,7972:1:1,8948:2:2,12840:4:4,14047:2:3^
 1791^10^0^50^52^1422^0.5018^0.7849^10^Slavering Ghoul^4023:1:1,6530:5:5,7972:1:1,12840:7:7,14047:2:4,281015:1:1^
 5833^1^0^48^48^1427^0.7073^0.7371^1^Margol the Rager^10000:1:1,248711:1:1^
@@ -27,9 +27,20 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 8566^5^0^47^48^1427^0.3514^0.5565^5^Dark Iron Lookout^4022:1:1,4338:3:7,4601:1:1,18960:1:1^
 8637^1^0^44^45^1427^0.6986^0.3479^1^Dark Iron Watchman^^
 9318^10^0^47^49^1427^0.4899^0.2841^10^Incendosaur^5128:3:3,5133:7:7,213545:1:1,213546:1:1^
+250873^7^0^1^1^2521^0.4482^0.2493^7^Juvenile Vuldren^1369:1:1,1372:1:1,1377:1:1,2656:1:1,2672:1:1,4865:2:2,7073:2:2,7074:2:2^
+251169^12^0^1^1^2521^0.4655^0.2608^12^Pesky Cirrusfly^1364:2:2,1366:1:1,1370:1:1,1374:1:1,251927:7:7,251928:5:5^
+@i^1364^Ragged Leather Vest
+@i^1366^Ragged Leather Pants
+@i^1369^Ragged Leather Belt
+@i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
+@i^1374^Frayed Shoes
+@i^1377^Frayed Gloves
 @i^1464^Buzzard Talon
 @i^1645^Moonberry Juice
 @i^2295^Large Boar Tusk
+@i^2656^Flimsy Chain Vest
+@i^2672^Stringy Wolf Meat
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
 @i^3857^Coal
@@ -48,6 +59,7 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 @i^4585^Dripping Spider Mandible
 @i^4601^Soft Banana Bread
 @i^4787^Burning Pitch
+@i^4865^Ruined Pelt
 @i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
@@ -55,6 +67,8 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 @i^6149^Greater Mana Potion
 @i^6530^Nightcrawlers
 @i^7068^Elemental Fire
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7077^Heart of Fire
 @i^7912^Solid Stone
 @i^7972^Ichor of Undeath
@@ -102,11 +116,22 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 @i^213546^Scroll: SHOOBEEDOOP
 @i^213547^Scroll: THAW WORDS
 @i^248711^Waylaid Crate: Artisan Fabrics
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
 @i^281015^Scroll: DOST OREM
 @i^281018^Scroll: RARE SERVICHI RADAR
+@q^1364^0:4:0
+@q^1366^0:4:0
+@q^1369^0:4:0
+@q^1370^0:4:0
+@q^1372^0:4:0
+@q^1374^0:4:0
+@q^1377^0:4:0
 @q^1464^0:15:0
 @q^1645^1:0:0
 @q^2295^0:15:0
+@q^2656^0:4:0
+@q^2672^1:7:1
 @q^3403^0:15:0
 @q^3404^1:7:1
 @q^3857^1:7:1
@@ -125,6 +150,7 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 @q^4585^0:15:0
 @q^4601^1:0:0
 @q^4787^0:15:0
+@q^4865^0:15:0
 @q^5117^1:12:0
 @q^5128^0:15:0
 @q^5133^0:15:0
@@ -132,6 +158,8 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 @q^6149^1:0:0
 @q^6530^1:0:0
 @q^7068^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7077^1:7:1
 @q^7912^1:7:1
 @q^7972^1:7:1
@@ -179,12 +207,15 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 @q^213546^1:0:0
 @q^213547^1:0:0
 @q^248711^2:0:1
+@q^251927^0:15:0
+@q^251928^0:15:0
 @q^281015^1:0:0
 @q^281018^1:0:0
 @m^1419^Blasted Lands
 @m^1422^Western Plaguelands
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@m^2521^Zephras Isle
 @c^2568^
 @c^2569^
 @c^2570^
@@ -767,6 +798,8 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 @a^8566^206:3,226:1,248:1
 @a^8637^133:1
 @a^9318^89:2,108:1,109:3,110:1,130:1,150:2
+@a^250873^88:1,89:3,108:3
+@a^251169^89:1,109:11
 @t^1783^10:372
 @t^1791^9:423
 @t^5839^2:362
@@ -793,4 +826,7 @@ GoldScout-export 11^1j7h6yxu9xbb^9
 @t^8566^4:283
 @t^8637^1:31
 @t^9318^10:591
+@t^250873^6:110
+@t^251169^12:172
+@s^250873^5^1374:1:1,2672:1:1,4865:2:2,7074:3:3
 @l^0^enUS
