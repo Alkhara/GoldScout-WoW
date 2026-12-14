@@ -1,5 +1,7 @@
-GoldScout-export 9^gsabek0r5wpa^33
+GoldScout-export 9^gsabek0r5wpa^35
 1048^1^0^61^61^1437^0.8871^0.5527^1^Scalebane Lieutenant^^
+1508^3^0^1^1^1420^0.2942^0.6772^3^Young Scavenger^7073:2:2,7074:1:1^
+1512^5^0^1^2^1420^0.2960^0.6844^5^Duskbat^1366:1:1,4865:4:4,7073:1:1^
 1802^1^0^58^58^1422^0.6270^0.5891^1^Hungering Wraith^13446:1:1^
 1806^8^0^54^55^1422^0.6480^0.3865^8^Vile Slime^3671:1:1,20763:1:1,20768:1:1,20770:2:2^
 1808^5^0^55^56^1422^0.6315^0.3422^5^Devouring Ooze^3992:1:1,20763:2:2,20770:2:2^
@@ -321,6 +323,7 @@ GoldScout-export 9^gsabek0r5wpa^33
 @i^812^Glowing Brightwood Staff
 @i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
+@i^1366^Ragged Leather Pants
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^1688^Long Soft Tail
@@ -378,6 +381,7 @@ GoldScout-export 9^gsabek0r5wpa^33
 @i^4608^Raw Black Truffle
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5133^Seeping Gizzard
 @i^5524^Thick-shelled Clam
 @i^5758^Mithril Lockbox
@@ -394,6 +398,8 @@ GoldScout-export 9^gsabek0r5wpa^33
 @i^6362^Raw Rockscale Cod
 @i^6530^Nightcrawlers
 @i^7070^Elemental Water
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7076^Essence of Earth
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
@@ -840,6 +846,7 @@ GoldScout-export 9^gsabek0r5wpa^33
 @q^812^4:2:0
 @q^1074^0:15:0
 @q^1081^1:7:1
+@q^1366^0:4:0
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^1688^0:15:0
@@ -897,6 +904,7 @@ GoldScout-export 9^gsabek0r5wpa^33
 @q^4608^1:0:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5133^0:15:0
 @q^5524^1:7:0
 @q^5758^2:15:0
@@ -913,6 +921,8 @@ GoldScout-export 9^gsabek0r5wpa^33
 @q^6362^1:7:1
 @q^6530^1:0:0
 @q^7070^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7076^2:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
@@ -1358,6 +1368,7 @@ GoldScout-export 9^gsabek0r5wpa^33
 @q^287031^3:4:0
 @m^1413^The Barrens
 @m^1414^Kalimdor
+@m^1420^Tirisfal Glades
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1424^Hillsbrad Foothills
@@ -2141,6 +2152,8 @@ GoldScout-export 9^gsabek0r5wpa^33
 @c^279982^
 @c^286152^
 @a^1048^237:1
+@a^1508^265:3
+@a^1512^265:4,286:1
 @a^1802^232:1
 @a^1806^152:4,153:3,173:1
 @a^1808^132:3,152:2
@@ -2208,6 +2221,8 @@ GoldScout-export 9^gsabek0r5wpa^33
 @a^275173^136:1
 @a^280422^127:1
 @t^1048^1:127
+@t^1508^2:42
+@t^1512^3:58
 @t^1802^1:63
 @t^1806^7:246
 @t^1808^5:35
