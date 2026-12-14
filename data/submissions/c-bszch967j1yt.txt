@@ -1,4 +1,4 @@
-GoldScout-export 9^bszch967j1yt^10
+GoldScout-export 11^bszch967j1yt^11
 3^5^0^24^25^1431^0.2260^0.3703^5^Flesh Eater^1129:3:3,5529:1:1,248686:1:1^
 48^7^0^21^22^1431^0.7795^0.7203^7^Skeletal Warrior^2592:5:8,4306:1:1,6563:1:1,251336:1:1^
 124^1^0^16^16^1436^0.5102^0.6164^1^Riverpaw Brute^^
@@ -50,6 +50,8 @@ GoldScout-export 9^bszch967j1yt^10
 2244^3^0^21^22^1424^0.7947^0.4488^3^Syndicate Shadow Mage^2592:1:2^
 2248^13^0^30^31^1424^0.4381^0.3037^13^Cave Yeti^1477:1:1,1710:1:1,3720:7:7,6407:1:1^
 2249^5^0^31^32^1424^0.4346^0.2912^5^Ferocious Yeti^3720:2:2^
+2252^15^11^34^35^1416^0.4723^0.6020^15^Crushridge Ogre^2289:1:1,2843:4:4,3658:4:4,4306:6:11^4544:1:1,5427:1:1,16883:1:1
+2253^4^3^35^36^1416^0.4803^0.5872^4^Crushridge Brute^2843:2:2,4306:1:2^5427:1:1,16883:3:3
 2260^3^0^21^22^1424^0.8102^0.4541^3^Syndicate Rogue^422:1:1,2592:3:6^
 2261^3^0^20^21^1424^0.7839^0.4402^3^Syndicate Watchman^2592:1:1^
 2333^1^0^30^30^1416^0.5713^0.6973^1^Henchman Valik^^
@@ -119,6 +121,8 @@ GoldScout-export 9^bszch967j1yt^10
 @i^1825^Bulky Bludgeon
 @i^2219^Small Round Shield
 @i^2251^Gooey Spider Leg
+@i^2289^Scroll of Strength II
+@i^2318^Light Leather
 @i^2378^Skeleton Finger
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
@@ -126,6 +130,7 @@ GoldScout-export 9^bszch967j1yt^10
 @i^2782^Mishandled Recurve Bow
 @i^2783^Shoddy Blunderbuss
 @i^2794^An Old History Book
+@i^2843^Dirty Knucklebones
 @i^2909^Red Wool Bandana
 @i^2940^Bloody Bear Paw
 @i^3042^BKP Sparrow Smallbore
@@ -137,6 +142,7 @@ GoldScout-export 9^bszch967j1yt^10
 @i^3614^Yowler's Paw
 @i^3628^Hand of Dextren Ward
 @i^3633^Head of Gath'Ilzogg
+@i^3658^Recovered Tome
 @i^3702^Bear Gall Bladder
 @i^3703^Southshore Stout
 @i^3712^Turtle Meat
@@ -149,12 +155,14 @@ GoldScout-export 9^bszch967j1yt^10
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4428^Spider Palp
+@i^4544^Mulgore Spice Bread
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
 @i^4606^Spongy Morel
 @i^4705^Lambent Scale Pauldrons
 @i^5113^Mark of the Syndicate
 @i^5136^Torn Furry Ear
+@i^5427^Crude Pocket Watch
 @i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5529^Tomb Dust
@@ -182,6 +190,7 @@ GoldScout-export 9^bszch967j1yt^10
 @i^12006^Meadow Ring of Strength
 @i^14171^Buccaneer's Pants of Spirit
 @i^15259^Hefty Battlehammer of Magic
+@i^16883^Worn Junkbox
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
 @i^211784^Scroll: WUBBA WUBBA
@@ -239,6 +248,8 @@ GoldScout-export 9^bszch967j1yt^10
 @q^1825^0:2:0
 @q^2219^0:4:0
 @q^2251^1:7:1
+@q^2289^1:0:0
+@q^2318^1:7:1
 @q^2378^1:12:0
 @q^2589^1:7:1
 @q^2592^1:7:1
@@ -246,6 +257,7 @@ GoldScout-export 9^bszch967j1yt^10
 @q^2782^0:2:0
 @q^2783^0:2:0
 @q^2794^1:12:0
+@q^2843^1:12:0
 @q^2909^1:12:0
 @q^2940^0:15:0
 @q^3042^2:2:0
@@ -257,6 +269,7 @@ GoldScout-export 9^bszch967j1yt^10
 @q^3614^1:12:0
 @q^3628^1:12:0
 @q^3633^1:12:0
+@q^3658^1:12:0
 @q^3702^0:15:0
 @q^3703^1:0:0
 @q^3712^1:7:1
@@ -269,12 +282,14 @@ GoldScout-export 9^bszch967j1yt^10
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4428^0:15:0
+@q^4544^1:0:0
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^4606^1:0:0
 @q^4705^2:4:0
 @q^5113^0:15:0
 @q^5136^0:15:0
+@q^5427^0:15:0
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5529^0:15:0
@@ -302,6 +317,7 @@ GoldScout-export 9^bszch967j1yt^10
 @q^12006^2:4:0
 @q^14171^2:4:0
 @q^15259^2:2:0
+@q^16883^1:15:0
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^211784^1:0:0
@@ -1162,6 +1178,8 @@ GoldScout-export 9^bszch967j1yt^10
 @a^2244^175:1,196:2
 @a^2248^108:5,128:6,129:2
 @a^2249^108:4,128:1
+@a^2252^209:1,210:1,228:1,229:3,249:9
+@a^2253^229:4
 @a^2260^176:1,196:2
 @a^2261^175:2,195:1
 @a^2333^271:1
@@ -1226,6 +1244,8 @@ GoldScout-export 9^bszch967j1yt^10
 @t^2244^3:101
 @t^2248^12:488
 @t^2249^5:169
+@t^2252^13:897
+@t^2253^4:249
 @t^2260^3:397
 @t^2261^2:435
 @t^2333^1:34
@@ -1252,4 +1272,5 @@ GoldScout-export 9^bszch967j1yt^10
 @t^272260^1:33
 @t^272291^1:16
 @f^1424^0^2^144^6359:2:2^251:2
+@s^2384^2^2318:2:3
 @l^0^enUS

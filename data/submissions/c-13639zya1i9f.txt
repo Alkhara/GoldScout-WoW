@@ -1,4 +1,4 @@
-GoldScout-export 11^13639zya1i9f^38
+GoldScout-export 11^13639zya1i9f^40
 598^3^0^0^0^0^0.0000^0.0000^0^^1210:1:1,7997:1:1^
 634^1^0^0^0^0^0.0000^0.0000^0^^414:1:1^
 636^3^0^0^0^0^0.0000^0.0000^0^^414:1:1,2589:1:5,2592:1:4,6581:1:1^
@@ -186,12 +186,18 @@ GoldScout-export 11^13639zya1i9f^38
 252096^13^0^56^57^2482^0.3394^0.7012^13^Deadwood Fel-Tender^14047:2:4,263439:5:5^
 252116^13^0^56^57^2482^0.3297^0.7092^13^Deadwood Totemic^8766:1:1,8952:1:1,14047:6:10,263439:5:5^
 252457^1^0^60^60^2482^0.5054^0.3976^1^Mazzogore the Weak^14047:1:1^
+259867^1^0^0^0^0^0.0000^0.0000^0^^277172:1:1,278657:1:1^
+260152^3^0^0^0^0^0.0000^0.0000^0^^7080:1:1,15665:1:1,17202:1:1^
+260154^1^0^0^0^0^0.0000^0.0000^0^^7076:1:1^
 260422^2^0^56^57^2482^0.4971^0.7110^2^Ashen Acolyte^^
 260822^1^0^56^57^2482^0.4543^0.8111^1^Tainted Grovewalker^^
 263394^1^0^60^60^2482^0.5885^0.3303^1^Bethra'zel the Feeble^3995:1:1^
 264570^6^0^60^60^2482^0.7560^0.3749^6^Blackthorne Adept^13007:1:1,13446:1:1,273828:1:1^
 267439^1^0^61^61^2482^0.6139^0.3140^1^Doomguard Xarkul^274949:1:1^
+267530^1^0^0^0^0^0.0000^0.0000^0^^8766:1:1^
+267532^1^0^0^0^0^0.0000^0.0000^0^^^
 271961^6^0^2^3^1420^0.2562^0.5984^6^Webbed Forsaken^^
+274259^1^0^62^62^1452^0.4901^0.5162^1^Deepscar Yeti^^
 @i^159^Refreshing Spring Water
 @i^414^Dalaran Sharp
 @i^1074^Hard Spider Leg Tip
@@ -275,8 +281,10 @@ GoldScout-export 11^13639zya1i9f^38
 @i^7068^Elemental Fire
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7076^Essence of Earth
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
+@i^7080^Essence of Water
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
 @i^7230^Smite's Mighty Hammer
@@ -389,6 +397,7 @@ GoldScout-export 11^13639zya1i9f^38
 @i^15240^Demon's Claw of the Bandit
 @i^15265^Painbringer of the Whale
 @i^15420^Ironfeather
+@i^15665^Impenetrable Legguards of Strength
 @i^15666^Impenetrable Pauldrons of the Wolf
 @i^15683^Triumphant Girdle of Fire Protection
 @i^15765^Pattern: Runic Leather Pants
@@ -410,6 +419,7 @@ GoldScout-export 11^13639zya1i9f^38
 @i^16970^Misty Reed Mahi Mahi
 @i^17058^Fish Oil
 @i^17064^Shard of the Scale
+@i^17202^Snowball
 @i^17413^Codex: Prayer of Fortitude
 @i^17414^Codex: Prayer of Fortitude II
 @i^17966^Onyxia Hide Backpack
@@ -470,7 +480,9 @@ GoldScout-export 11^13639zya1i9f^38
 @i^274949^Scrap of Horde Heraldry
 @i^274964^Mote of Unstable Magic
 @i^276100^Felhound Spike
+@i^277172^Corrupted Chillhowl Shard
 @i^278548^Sash of the Broodmother
+@i^278657^Deepwell Armguards
 @i^279032^Corrupted Helm of the Sentinel
 @i^279033^Corrupted Helm of the Harbinger
 @i^281016^Scroll: FORGOT HOOF THUD
@@ -559,8 +571,10 @@ GoldScout-export 11^13639zya1i9f^38
 @q^7068^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7076^2:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
+@q^7080^2:7:1
 @q^7100^0:15:0
 @q^7101^0:15:0
 @q^7230^3:2:0
@@ -673,6 +687,7 @@ GoldScout-export 11^13639zya1i9f^38
 @q^15240^2:2:0
 @q^15265^2:2:0
 @q^15420^1:7:1
+@q^15665^2:4:0
 @q^15666^2:4:0
 @q^15683^2:4:0
 @q^15765^2:9:0
@@ -694,6 +709,7 @@ GoldScout-export 11^13639zya1i9f^38
 @q^16970^1:12:0
 @q^17058^1:15:0
 @q^17064^4:4:0
+@q^17202^1:15:0
 @q^17413^3:9:0
 @q^17414^3:9:0
 @q^17966^2:1:0
@@ -754,7 +770,9 @@ GoldScout-export 11^13639zya1i9f^38
 @q^274949^1:12:0
 @q^274964^1:15:0
 @q^276100^1:12:0
+@q^277172^3:15:0
 @q^278548^4:4:0
+@q^278657^4:4:0
 @q^279032^4:15:0
 @q^279033^4:15:0
 @q^281016^1:0:0
@@ -772,6 +790,7 @@ GoldScout-export 11^13639zya1i9f^38
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
+@m^1452^Winterspring
 @m^1454^Orgrimmar
 @m^1461^Arathi Basin
 @m^2482^Mount Hyjal
@@ -1211,6 +1230,7 @@ GoldScout-export 11^13639zya1i9f^38
 @a^264570^134:1,135:1,154:2,156:1,195:1
 @a^267439^132:1
 @a^271961^225:4,244:2
+@a^274259^209:1
 @t^747^2:794
 @t^1501^17:826
 @t^1502^14:641

@@ -1,4 +1,4 @@
-GoldScout-export 9^2d3vf4260iiw^23
+GoldScout-export 11^2d3vf4260iiw^24
 6^9^0^1^2^1429^0.4852^0.3616^9^Kobold Vermin^159:1:1,755:1:1,1364:1:1,1378:1:1,4536:2:2,247834:2:2,247839:1:1^
 30^1^0^5^5^1429^0.3869^0.5876^1^Forest Spider^2590:1:1,5465:1:2^
 38^28^0^3^4^1429^0.5388^0.4884^28^Defias Thug^159:3:3,752:12:12,1364:2:2,1366:1:1,1367:1:1,1374:1:1,1378:1:1,2070:2:2,2589:7:7^
@@ -37,6 +37,9 @@ GoldScout-export 9^2d3vf4260iiw^23
 1831^1^0^52^52^1422^0.4041^0.5124^1^Scarlet Hunter^^
 1833^5^0^54^55^1422^0.5196^0.3558^5^Scarlet Knight^14047:3:4^
 1922^1^0^7^8^1429^0.7365^0.7011^1^Gray Forest Wolf^2672:1:1^
+1995^1^0^6^6^1438^0.6278^0.6336^1^Strigid Owl^4775:1:1,6889:1:1^
+1998^2^0^6^6^1438^0.6365^0.6342^2^Webwood Lurker^1476:1:1,3412:1:1,5465:1:2^
+2022^20^0^5^6^1438^0.5871^0.6614^20^Timberling^159:1:1,1366:1:1,1368:1:1,1431:1:1,2449:1:1,2645:1:1,2650:1:1,4604:1:1,5168:8:8^
 2923^1^0^42^42^1425^0.2379^0.5226^1^Mangy Silvermane^12208:1:1^
 3560^1^0^56^57^2482^0.3357^0.8284^1^Healing Ward^^
 4472^2^0^57^58^1422^0.6178^0.5933^2^Haunting Vision^14047:1:3^
@@ -233,6 +236,7 @@ GoldScout-export 9^2d3vf4260iiw^23
 @i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
 @i^1367^Ragged Leather Boots
+@i^1368^Ragged Leather Gloves
 @i^1369^Ragged Leather Belt
 @i^1372^Ragged Cloak
 @i^1374^Frayed Shoes
@@ -247,12 +251,15 @@ GoldScout-export 9^2d3vf4260iiw^23
 @i^1423^Worn Leather Pants
 @i^1427^Patchwork Shoes
 @i^1429^Patchwork Cloak
+@i^1431^Patchwork Pants
+@i^1476^Snapped Spider Limb
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^2070^Darnassian Bleu
 @i^2210^Battered Buckler
 @i^2211^Bent Large Shield
 @i^2212^Cracked Buckler
+@i^2449^Earthroot
 @i^2589^Linen Cloth
 @i^2590^Forest Spider Webbing
 @i^2592^Wool Cloth
@@ -274,6 +281,7 @@ GoldScout-export 9^2d3vf4260iiw^23
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3370^Patchwork Belt
+@i^3412^Webwood Spider Silk
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
 @i^3857^Coal
@@ -305,11 +313,14 @@ GoldScout-export 9^2d3vf4260iiw^23
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
 @i^4599^Cured Ham Steak
+@i^4604^Forest Mushroom Cap
 @i^4638^Reinforced Steel Lockbox
+@i^4775^Cracked Bill
 @i^4787^Burning Pitch
 @i^4865^Ruined Pelt
 @i^5117^Vibrant Plume
 @i^5120^Long Tail Hair
+@i^5168^Timberling Seed
 @i^5465^Small Spider Leg
 @i^5471^Stag Meat
 @i^5524^Thick-shelled Clam
@@ -321,6 +332,7 @@ GoldScout-export 9^2d3vf4260iiw^23
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
+@i^6889^Small Egg
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7077^Heart of Fire
@@ -536,6 +548,7 @@ GoldScout-export 9^2d3vf4260iiw^23
 @q^1364^0:4:0
 @q^1366^0:4:0
 @q^1367^0:4:0
+@q^1368^0:4:0
 @q^1369^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
@@ -550,12 +563,15 @@ GoldScout-export 9^2d3vf4260iiw^23
 @q^1423^0:4:0
 @q^1427^0:4:0
 @q^1429^0:4:0
+@q^1431^0:4:0
+@q^1476^0:15:0
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^2070^1:0:0
 @q^2210^0:4:0
 @q^2211^0:4:0
 @q^2212^0:4:0
+@q^2449^1:7:1
 @q^2589^1:7:1
 @q^2590^0:15:0
 @q^2592^1:7:1
@@ -577,6 +593,7 @@ GoldScout-export 9^2d3vf4260iiw^23
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3370^0:4:0
+@q^3412^1:12:0
 @q^3669^0:15:0
 @q^3676^0:15:0
 @q^3857^1:7:1
@@ -608,11 +625,14 @@ GoldScout-export 9^2d3vf4260iiw^23
 @q^4583^0:15:0
 @q^4584^0:15:0
 @q^4599^1:0:0
+@q^4604^1:0:0
 @q^4638^2:15:0
+@q^4775^0:15:0
 @q^4787^0:15:0
 @q^4865^0:15:0
 @q^5117^1:12:0
 @q^5120^0:15:0
+@q^5168^1:12:0
 @q^5465^1:7:1
 @q^5471^1:7:1
 @q^5524^1:7:0
@@ -624,6 +644,7 @@ GoldScout-export 9^2d3vf4260iiw^23
 @q^6444^0:15:0
 @q^6530^1:0:0
 @q^6826^0:15:0
+@q^6889^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7077^1:7:1
@@ -823,6 +844,7 @@ GoldScout-export 9^2d3vf4260iiw^23
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
 @m^1429^Elwynn Forest
+@m^1438^Teldrassil
 @m^1452^Winterspring
 @m^1459^Alterac Valley
 @m^2482^Mount Hyjal
@@ -2108,6 +2130,9 @@ GoldScout-export 9^2d3vf4260iiw^23
 @a^1831^208:1
 @a^1833^129:2,150:2,151:1
 @a^1922^294:1
+@a^1995^252:1
+@a^1998^252:2
+@a^2022^251:3,271:9,272:8
 @a^2923^204:1
 @a^3560^326:1
 @a^4472^232:2
@@ -2217,6 +2242,9 @@ GoldScout-export 9^2d3vf4260iiw^23
 @t^1826^1:80
 @t^1831^1:12
 @t^1833^5:657
+@t^1995^1:23
+@t^1998^2:125
+@t^2022^19:483
 @t^3560^1:6
 @t^4472^2:98
 @t^4474^13:516

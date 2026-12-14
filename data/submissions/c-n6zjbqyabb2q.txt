@@ -1,4 +1,4 @@
-GoldScout-export 11^n6zjbqyabb2q^38
+GoldScout-export 11^n6zjbqyabb2q^39
 6^19^0^1^2^1429^0.4970^0.3676^19^Vermine kobold^159:1:1,755:7:7,1370:1:1,1372:2:2,1374:2:2,1376:1:1,1378:1:1,2589:3:3,2653:1:1,2656:1:1,4536:1:1,247834:2:2,247839:3:3^
 36^14^0^11^12^1436^0.3974^0.4287^14^Golem des moissons^732:4:4,814:3:3,1274:4:4,1505:1:1,4361:2:2,4677:1:1,255007:3:3,255010:4:4^
 38^32^0^3^4^1429^0.5266^0.4801^32^Nervi défias^159:2:2,752:12:12,1367:1:1,1368:1:1,1370:1:1,1374:1:1,1377:1:1,1378:1:1,1380:2:2,2070:1:1,2210:1:1,2589:8:8,2649:1:1,2651:1:1,2652:1:1,3363:1:1,4496:1:1^
@@ -74,6 +74,7 @@ GoldScout-export 11^n6zjbqyabb2q^38
 1835^4^0^53^54^1422^0.4319^0.5032^4^Invocatrice écarlate^14047:2:3^
 1845^1^0^59^59^1422^0.4671^0.3318^1^Haut Protecteur Tarsen^^
 1884^4^0^54^55^1422^0.4718^0.3337^4^Bûcheronne écarlate^14047:1:1^
+2231^4^0^9^10^1439^0.3599^0.4929^4^Clampant des marées pygmée^2674:2:2,2675:1:1,4563:1:1,5385:2:2,5523:4:4^
 3560^6^0^56^57^2482^0.2655^0.6897^6^Gardien Guérisseur^^
 4472^1^0^57^57^1422^0.6030^0.5853^1^Vision cauchemardesque^14047:1:1^
 4474^1^0^53^53^1422^0.4595^0.5234^1^Cadavre pourrissant^12840:1:1^
@@ -290,6 +291,8 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @i^2656^Lorica fine
 @i^2672^Viande de loup maigre
 @i^2673^Viande de coyote
+@i^2674^Chair de clampant
+@i^2675^Pince de clampant
 @i^2677^Côtes de sanglier
 @i^2698^Recette : Pince de crabe farcie
 @i^2765^Couteau de chasse
@@ -342,6 +345,7 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @i^4536^Pomme rouge brillante
 @i^4552^Fragment de pierre lisse
 @i^4554^Pierre polie brillante
+@i^4563^Gourdin de Billy
 @i^4580^Croc de Dents de sabre
 @i^4581^Touffe de fourrure fine
 @i^4583^Epaisse crinière
@@ -356,6 +360,7 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @i^5117^Plume vibrante
 @i^5119^Fin cheveu flottant
 @i^5120^Long poil de queue
+@i^5385^Patte de clampant
 @i^5471^Viande de cerf
 @i^5523^Petite palourde spiralée
 @i^5566^Ramure brisée
@@ -635,6 +640,8 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @q^2656^0:4:0
 @q^2672^1:7:1
 @q^2673^1:7:1
+@q^2674^1:7:1
+@q^2675^1:7:1
 @q^2677^1:7:1
 @q^2698^1:9:0
 @q^2765^0:2:0
@@ -687,6 +694,7 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @q^4536^1:0:0
 @q^4552^0:15:0
 @q^4554^0:15:0
+@q^4563^1:2:0
 @q^4580^0:15:0
 @q^4581^0:15:0
 @q^4583^0:15:0
@@ -701,6 +709,7 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @q^5117^1:12:0
 @q^5119^0:15:0
 @q^5120^0:15:0
+@q^5385^1:12:0
 @q^5471^1:7:1
 @q^5523^1:7:0
 @q^5566^0:15:0
@@ -883,6 +892,7 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @m^1429^Forêt d'Elwynn
 @m^1431^Bois de la Pénombre
 @m^1436^Marche de l'Ouest
+@m^1439^Sombrivage
 @m^1444^Féralas
 @m^1447^Azshara
 @m^1451^Silithus
@@ -1335,6 +1345,7 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @a^1835^170:1,208:3
 @a^1845^129:1
 @a^1884^129:4
+@a^2231^187:4
 @a^3560^225:1,245:1,284:2,285:2
 @a^4472^232:1
 @a^4474^209:1
@@ -1508,6 +1519,7 @@ GoldScout-export 11^n6zjbqyabb2q^38
 @t^1835^4:278
 @t^1845^1:1
 @t^1884^4:185
+@t^2231^3:177
 @t^3560^5:386
 @t^4474^1:265
 @t^4493^2:674
