@@ -1,4 +1,4 @@
-GoldScout-export 9^rhdpp0c5lmm7^95
+GoldScout-export 11^rhdpp0c5lmm7^97
 6^42^0^1^2^1429^0.4933^0.3669^42^Vermine kobold^159:4:4,755:13:13,1364:1:1,1369:2:2,1372:1:1,1374:2:2,1377:1:1,1380:2:2,2210:1:1,2589:16:16,2650:1:1,3365:1:1,4536:7:7,247834:2:2,247839:8:8^
 30^1^0^5^6^1429^0.3331^0.5690^1^Araignée forestière^1476:1:1,5465:1:1^
 38^43^0^3^4^1429^0.5438^0.4457^43^Nervi défias^159:3:3,752:24:24,1367:2:2,1374:1:1,1377:1:1,2070:4:4,2210:1:1,2589:12:12,2650:1:1,2651:2:2,2654:2:2,3363:2:2,4496:1:1^
@@ -6,7 +6,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 46^6^0^9^10^1429^0.7928^0.6567^6^Fourrageur murloc^779:1:1,1181:1:1,6303:1:1,211786:1:1^
 69^3^0^2^2^1429^0.4879^0.3825^3^Loup des bois^750:2:2,4865:1:1,7073:1:1,7074:2:2^
 80^31^0^3^4^1429^0.4825^0.2949^31^Travailleur kobold^159:3:3,755:10:10,1372:2:2,1377:2:2,1378:2:2,1380:2:2,2210:1:1,2589:9:9,2651:1:1,2652:1:1,2654:1:1,4536:4:4^
-92^342^0^39^40^1418^0.4146^0.8096^342^Elémentaire de roche^3864:2:2,4552:78:78,4553:133:133,4731:1:1,4784:216:216,7067:42:42,7912:84:128,8150:55:55,9892:1:1,9899:1:1,12030:1:1,213543:2:2,213545:1:1,248690:1:1^
+92^502^0^39^40^1418^0.4148^0.8091^502^Elémentaire de roche^1207:1:1,3864:2:2,4087:1:1,4552:108:108,4553:201:201,4731:1:1,4784:318:318,5011:1:1,7067:67:67,7912:125:190,8150:87:87,8163:1:1,8194:1:1,9892:1:1,9899:1:1,12030:1:1,213543:2:2,213545:1:1,248690:1:1,262889:2:2^
 94^1^0^5^5^1429^0.3961^0.5693^1^Vide-gousset défias^^
 97^3^0^8^9^1429^0.5527^0.5617^3^Rivepatte chétif^^
 99^1^0^10^10^1429^0.3145^0.6547^1^Morgaine la rusée^1917:1:1,2589:1:1,2961:1:1,3013:1:1^
@@ -469,6 +469,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @i^1181^Parchemin d'esprit
 @i^1195^Pelle de kobold
 @i^1205^Jus de melon
+@i^1207^Murphstar du tigre
 @i^1256^Feuille de Varech cristallin
 @i^1364^Gilet rapiécé en cuir
 @i^1366^Pantalon rapiécé en cuir
@@ -563,6 +564,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @i^3998^Protège-épaules en écailles laminées
 @i^3999^Broigne laminée
 @i^4017^Epée courte tranchante
+@i^4087^Arc de précision de brigandage
 @i^4306^Etoffe de soie
 @i^4337^Soie d'araignée épaisse
 @i^4338^Etoffe de tisse-mage
@@ -589,6 +591,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @i^4784^Pierre morte
 @i^4787^Poix ardente
 @i^4865^Peau détruite
+@i^5011^Anneau de Welken
 @i^5117^Plume vibrante
 @i^5128^Peau de lézard dépouillée
 @i^5133^Gésier suintant
@@ -626,7 +629,9 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @i^8150^Sel de Fonderoc
 @i^8152^Flacon de grand mojo
 @i^8153^Sauvageonne
+@i^8163^Espauliers de jouteur
 @i^8181^Carabine de chasse
+@i^8194^Casse-noisettes gobelin de la baleine
 @i^8258^Armure en peau de serpent
 @i^8263^Spallières en peau de serpent
 @i^8283^Armure des arcanes
@@ -1092,6 +1097,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @i^258323^Courrier manquant
 @i^262803^Morceaux de hanneton fouisseur
 @i^262816^Corps de chouette en parfait état
+@i^262889^Commission d'expert scellée
 @i^262890^Commission d'artisan scellée
 @i^263439^Perles tribales mort-bois
 @i^264229^Schéma : transporteur de terrain Ev-Lan vers Gadgetzan
@@ -1181,6 +1187,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @q^1181^1:0:0
 @q^1195^1:2:0
 @q^1205^1:0:0
+@q^1207^2:2:0
 @q^1256^1:12:0
 @q^1364^0:4:0
 @q^1366^0:4:0
@@ -1275,6 +1282,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @q^3998^0:4:0
 @q^3999^0:4:0
 @q^4017^0:2:0
+@q^4087^2:2:0
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
@@ -1301,6 +1309,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4865^0:15:0
+@q^5011^2:4:0
 @q^5117^1:12:0
 @q^5128^0:15:0
 @q^5133^0:15:0
@@ -1338,7 +1347,9 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @q^8150^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8163^2:4:0
 @q^8181^1:2:0
+@q^8194^2:2:0
 @q^8258^2:4:0
 @q^8263^2:4:0
 @q^8283^2:4:0
@@ -1804,6 +1815,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @q^258323^1:12:0
 @q^262803^1:12:0
 @q^262816^1:12:0
+@q^262889^3:0:0
 @q^262890^3:0:0
 @q^263439^1:12:0
 @q^264229^1:9:0
@@ -2816,7 +2828,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @a^46^236:4,335:1,355:1
 @a^69^149:3
 @a^80^109:19,129:12
-@a^92^307:89,308:52,309:4,328:141,348:56
+@a^92^307:129,308:77,309:6,328:199,329:5,348:86
 @a^94^227:1
 @a^97^173:1,193:1,326:1
 @a^99^266:1
@@ -3012,7 +3024,7 @@ GoldScout-export 9^rhdpp0c5lmm7^95
 @t^46^6:116
 @t^69^3:33
 @t^80^31:990
-@t^92^307:18426
+@t^92^465:27847
 @t^94^1:621
 @t^97^2:30
 @t^99^1:44

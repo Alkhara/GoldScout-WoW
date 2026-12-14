@@ -1,4 +1,4 @@
-GoldScout-export 10^npy6bq132in6^51
+GoldScout-export 10^npy6bq132in6^52
 36^1^0^11^12^1436^0.4903^0.3351^1^Harvest Golem^814:1:1,255010:1:1^
 95^4^0^11^12^1436^0.4519^0.2903^4^Defias Smuggler^2589:1:2,211787:1:1^
 114^27^0^14^15^1436^0.4953^0.2805^27^Harvest Watcher^732:9:9,814:6:6,1274:7:7,1497:1:1,3374:1:1,4361:1:1,211780:2:2,255007:10:10,255010:4:4^
@@ -52,7 +52,7 @@ GoldScout-export 10^npy6bq132in6^51
 683^2^0^30^31^1434^0.4282^0.1127^2^Young Panther^1686:1:1,5637:1:1^
 685^9^0^33^34^1434^0.2764^0.1541^9^Stranglethorn Raptor^1696:5:5,3685:4:4,4461:1:1,12184:5:5,213546:1:1^
 688^1^0^31^31^1434^0.3569^0.0728^1^Stone Maw Basilisk^1701:1:1^
-689^5^0^34^35^1434^0.2677^0.1829^5^Crystal Spine Basilisk^1701:3:3,1702:1:1,2080:1:1,3918:1:1,7367:1:1^
+689^27^0^34^35^1434^0.2518^0.1789^27^Crystal Spine Basilisk^1701:12:12,1702:5:5,1703:3:3,1990:1:1,2080:1:1,3918:10:10,4093:2:2,5637:1:1,7367:1:1,8146:1:1,11386:6:6^
 694^13^0^33^34^1434^0.3043^0.1928^13^Bloodscalp Axe Thrower^1519:2:2,1708:1:1,2738:1:1,2740:1:1,3771:1:1,4306:2:3^
 697^7^0^33^34^1434^0.3054^0.1831^7^Bloodscalp Shaman^1519:5:5,2592:1:1,2725:1:1,3037:1:1,3782:1:1,4306:1:2^
 701^4^0^34^35^1434^0.2401^0.1371^4^Bloodscalp Mystic^1519:2:2,1708:1:1,4306:1:1^
@@ -335,6 +335,7 @@ GoldScout-export 10^npy6bq132in6^51
 @i^1697^Keen Raptor Tooth
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
+@i^1703^Crystal Basilisk Spine
 @i^1705^Lesser Moonstone
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
@@ -382,6 +383,7 @@ GoldScout-export 10^npy6bq132in6^51
 @i^1830^Long Bastard Sword
 @i^1831^Oaken War Staff
 @i^1962^Glowing Shadowhide Pendant
+@i^1990^Ballast Maul of Agility
 @i^2070^Darnassian Bleu
 @i^2080^Hillborne Axe of Defense
 @i^2138^Sharpened Letter Opener
@@ -509,6 +511,7 @@ GoldScout-export 10^npy6bq132in6^51
 @i^3931^Poisoned Spider Fang
 @i^4050^Emblazoned Leggings
 @i^4053^Large River Crocolisk Skin
+@i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4361^Copper Tube
@@ -612,6 +615,7 @@ GoldScout-export 10^npy6bq132in6^51
 @i^9855^Archer's Belt of Shadow Protection
 @i^9859^Archer's Cap of the Bandit
 @i^9879^Sorcerer Bracelets of the Elder
+@i^11386^Squishy Basilisk Eye
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^11984^Cobalt Ring of the Eagle
@@ -799,6 +803,7 @@ GoldScout-export 10^npy6bq132in6^51
 @q^1697^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
+@q^1703^1:0:0
 @q^1705^2:7:1
 @q^1707^1:0:0
 @q^1708^1:0:0
@@ -846,6 +851,7 @@ GoldScout-export 10^npy6bq132in6^51
 @q^1830^0:2:0
 @q^1831^0:2:0
 @q^1962^1:12:0
+@q^1990^2:2:0
 @q^2070^1:0:0
 @q^2080^2:2:0
 @q^2138^0:2:0
@@ -973,6 +979,7 @@ GoldScout-export 10^npy6bq132in6^51
 @q^3931^0:15:0
 @q^4050^2:4:0
 @q^4053^1:12:0
+@q^4093^0:15:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4361^1:7:1
@@ -1076,6 +1083,7 @@ GoldScout-export 10^npy6bq132in6^51
 @q^9855^2:4:0
 @q^9859^2:4:0
 @q^9879^2:4:0
+@q^11386^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^11984^2:4:0
@@ -2766,7 +2774,7 @@ GoldScout-export 10^npy6bq132in6^51
 @a^683^48:2
 @a^685^45:3,65:6
 @a^688^27:1
-@a^689^65:5
+@a^689^64:14,65:13
 @a^694^46:1,65:2,66:3,85:4,86:3
 @a^697^65:2,66:5
 @a^701^44:3,45:1
@@ -2977,7 +2985,7 @@ GoldScout-export 10^npy6bq132in6^51
 @t^683^2:137
 @t^685^9:709
 @t^688^1:531
-@t^689^5:421
+@t^689^26:1541
 @t^694^12:828
 @t^697^7:404
 @t^701^4:566
