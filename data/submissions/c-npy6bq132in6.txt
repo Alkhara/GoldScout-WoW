@@ -1,4 +1,4 @@
-GoldScout-export 10^npy6bq132in6^50
+GoldScout-export 10^npy6bq132in6^51
 36^1^0^11^12^1436^0.4903^0.3351^1^Harvest Golem^814:1:1,255010:1:1^
 95^4^0^11^12^1436^0.4519^0.2903^4^Defias Smuggler^2589:1:2,211787:1:1^
 114^27^0^14^15^1436^0.4953^0.2805^27^Harvest Watcher^732:9:9,814:6:6,1274:7:7,1497:1:1,3374:1:1,4361:1:1,211780:2:2,255007:10:10,255010:4:4^
@@ -41,8 +41,8 @@ GoldScout-export 10^npy6bq132in6^50
 547^10^0^16^17^1433^0.2867^0.6527^10^Great Goretusk^723:4:4,769:7:12,2296:5:5,2677:4:4,3172:3:3,211853:1:1,211854:1:1^
 548^1^0^17^17^1433^0.4479^0.7203^1^Murloc Minor Tidecaller^^
 579^2^0^24^24^1433^0.7510^0.4881^2^Shadowhide Assassin^211784:1:1^
-587^1^0^33^34^1434^0.3397^0.1646^1^Bloodscalp Warrior^4306:1:1^
-588^8^0^34^35^1434^0.2457^0.1343^8^Bloodscalp Scout^1519:4:4,2735:1:1,3771:1:1,4306:2:2,213544:1:1^
+587^2^0^33^34^1434^0.3133^0.1799^2^Bloodscalp Warrior^1519:1:1,4306:1:1^
+588^11^0^34^35^1434^0.2454^0.1344^11^Bloodscalp Scout^1519:4:4,1710:1:1,2735:1:1,3771:1:1,3785:1:1,4306:4:4,4338:1:1,213544:1:1^
 589^9^0^14^15^1436^0.3268^0.5286^9^Defias Pillager^1179:1:1,2589:5:13,211787:1:1,248685:1:1^
 590^14^0^13^14^1436^0.3309^0.5241^14^Defias Looter^858:1:1,2589:6:11,4683:1:1,7997:2:2^
 595^5^0^34^35^1434^0.2418^0.1336^5^Bloodscalp Hunter^1519:1:1,1725:1:1,2592:1:3,2745:1:1,3771:1:1,213545:1:1,277957:1:1^
@@ -51,9 +51,11 @@ GoldScout-export 10^npy6bq132in6^50
 682^6^0^32^33^1434^0.4256^0.1440^6^Stranglethorn Tiger^1686:3:3,1687:1:1,12202:3:3^
 683^2^0^30^31^1434^0.4282^0.1127^2^Young Panther^1686:1:1,5637:1:1^
 685^9^0^33^34^1434^0.2764^0.1541^9^Stranglethorn Raptor^1696:5:5,3685:4:4,4461:1:1,12184:5:5,213546:1:1^
-694^2^0^34^34^1434^0.3367^0.1517^2^Bloodscalp Axe Thrower^3771:1:1,4306:1:1^
-697^1^0^34^34^1434^0.3321^0.1529^1^Bloodscalp Shaman^3782:1:1^
-701^3^0^34^35^1434^0.2425^0.1371^3^Bloodscalp Mystic^1519:2:2,1708:1:1^
+688^1^0^31^31^1434^0.3569^0.0728^1^Stone Maw Basilisk^1701:1:1^
+689^5^0^34^35^1434^0.2677^0.1829^5^Crystal Spine Basilisk^1701:3:3,1702:1:1,2080:1:1,3918:1:1,7367:1:1^
+694^13^0^33^34^1434^0.3043^0.1928^13^Bloodscalp Axe Thrower^1519:2:2,1708:1:1,2738:1:1,2740:1:1,3771:1:1,4306:2:3^
+697^7^0^33^34^1434^0.3054^0.1831^7^Bloodscalp Shaman^1519:5:5,2592:1:1,2725:1:1,3037:1:1,3782:1:1,4306:1:2^
+701^4^0^34^35^1434^0.2401^0.1371^4^Bloodscalp Mystic^1519:2:2,1708:1:1,4306:1:1^
 712^10^0^14^15^1433^0.1853^0.7385^10^Redridge Thrasher^818:1:1,1179:1:1,1516:1:1,2589:1:2,2592:3:4,6556:1:1,280911:5:5^
 736^2^0^32^33^1434^0.2918^0.1622^2^Panther^1687:1:1,248707:1:1^
 819^2^0^24^25^1433^0.7407^0.4920^2^Servant of Ilgalar^3724:2:2^
@@ -331,6 +333,8 @@ GoldScout-export 10^npy6bq132in6^50
 @i^1687^Retractable Claw
 @i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
+@i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^1705^Lesser Moonstone
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
@@ -379,6 +383,7 @@ GoldScout-export 10^npy6bq132in6^50
 @i^1831^Oaken War Staff
 @i^1962^Glowing Shadowhide Pendant
 @i^2070^Darnassian Bleu
+@i^2080^Hillborne Axe of Defense
 @i^2138^Sharpened Letter Opener
 @i^2210^Battered Buckler
 @i^2212^Cracked Buckler
@@ -411,8 +416,11 @@ GoldScout-export 10^npy6bq132in6^50
 @i^2672^Stringy Wolf Meat
 @i^2675^Crawler Claw
 @i^2677^Boar Ribs
+@i^2725^Green Hills of Stranglethorn - Page 1
 @i^2728^Green Hills of Stranglethorn - Page 4
 @i^2735^Green Hills of Stranglethorn - Page 11
+@i^2738^Green Hills of Stranglethorn - Page 14
+@i^2740^Green Hills of Stranglethorn - Page 16
 @i^2745^Green Hills of Stranglethorn - Page 21
 @i^2750^Green Hills of Stranglethorn - Page 26
 @i^2763^Fisherman Knife
@@ -429,6 +437,7 @@ GoldScout-export 10^npy6bq132in6^50
 @i^2940^Bloody Bear Paw
 @i^3013^Scroll of Protection
 @i^3014^Battleworn Axe
+@i^3037^Whipwood Recurve Bow
 @i^3041^Mage-Eye Blunderbuss
 @i^3047^Lambent Scale Gloves
 @i^3048^Lambent Scale Legguards
@@ -496,6 +505,7 @@ GoldScout-export 10^npy6bq132in6^50
 @i^3807^Hardened Leather Tunic
 @i^3818^Fadeleaf
 @i^3827^Mana Potion
+@i^3918^Singing Crystal Shard
 @i^3931^Poisoned Spider Fang
 @i^4050^Emblazoned Leggings
 @i^4053^Large River Crocolisk Skin
@@ -576,6 +586,7 @@ GoldScout-export 10^npy6bq132in6^50
 @i^7353^Elder's Padded Armor of Healing
 @i^7355^Elder's Bracers of Stamina
 @i^7356^Elder's Cloak of the Channeler
+@i^7367^Elder's Mantle of the Owl
 @i^7418^Phalanx Breastplate of Power
 @i^7458^Knight's Boots of the Champion
 @i^7683^Bloody Brass Knuckles
@@ -786,6 +797,8 @@ GoldScout-export 10^npy6bq132in6^50
 @q^1687^0:15:0
 @q^1696^0:15:0
 @q^1697^0:15:0
+@q^1701^0:15:0
+@q^1702^0:15:0
 @q^1705^2:7:1
 @q^1707^1:0:0
 @q^1708^1:0:0
@@ -834,6 +847,7 @@ GoldScout-export 10^npy6bq132in6^50
 @q^1831^0:2:0
 @q^1962^1:12:0
 @q^2070^1:0:0
+@q^2080^2:2:0
 @q^2138^0:2:0
 @q^2210^0:4:0
 @q^2212^0:4:0
@@ -866,8 +880,11 @@ GoldScout-export 10^npy6bq132in6^50
 @q^2672^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
+@q^2725^1:12:0
 @q^2728^1:12:0
 @q^2735^1:12:0
+@q^2738^1:12:0
+@q^2740^1:12:0
 @q^2745^1:12:0
 @q^2750^1:12:0
 @q^2763^0:2:0
@@ -884,6 +901,7 @@ GoldScout-export 10^npy6bq132in6^50
 @q^2940^0:15:0
 @q^3013^1:0:0
 @q^3014^1:12:0
+@q^3037^2:2:0
 @q^3041^2:2:0
 @q^3047^2:4:0
 @q^3048^2:4:0
@@ -951,6 +969,7 @@ GoldScout-export 10^npy6bq132in6^50
 @q^3807^0:4:0
 @q^3818^1:7:1
 @q^3827^1:0:0
+@q^3918^1:12:0
 @q^3931^0:15:0
 @q^4050^2:4:0
 @q^4053^1:12:0
@@ -1031,6 +1050,7 @@ GoldScout-export 10^npy6bq132in6^50
 @q^7353^2:4:0
 @q^7355^2:4:0
 @q^7356^2:4:0
+@q^7367^2:4:0
 @q^7418^2:4:0
 @q^7458^2:4:0
 @q^7683^3:2:0
@@ -2735,8 +2755,8 @@ GoldScout-export 10^npy6bq132in6^50
 @a^547^225:1,245:3,246:1,265:2,285:3
 @a^548^288:1
 @a^579^195:2
-@a^587^66:1
-@a^588^44:5,45:3
+@a^587^65:1,66:1
+@a^588^44:7,45:4
 @a^589^185:4,186:2,205:1,268:2
 @a^590^166:1,186:4,205:6,268:3
 @a^595^44:3,45:2
@@ -2745,9 +2765,11 @@ GoldScout-export 10^npy6bq132in6^50
 @a^682^48:4,49:1,66:1
 @a^683^48:2
 @a^685^45:3,65:6
-@a^694^46:1,66:1
-@a^697^66:1
-@a^701^44:2,45:1
+@a^688^27:1
+@a^689^65:5
+@a^694^46:1,65:2,66:3,85:4,86:3
+@a^697^65:2,66:5
+@a^701^44:3,45:1
 @a^712^262:5,304:1,305:1,324:1,325:2
 @a^736^65:2
 @a^819^194:2
@@ -2944,8 +2966,8 @@ GoldScout-export 10^npy6bq132in6^50
 @t^547^8:620
 @t^548^1:120
 @t^579^1:44
-@t^587^1:386
-@t^588^8:629
+@t^587^2:453
+@t^588^10:774
 @t^589^2:144
 @t^590^6:654
 @t^595^5:380
@@ -2954,9 +2976,11 @@ GoldScout-export 10^npy6bq132in6^50
 @t^682^6:458
 @t^683^2:137
 @t^685^9:709
-@t^694^1:51
-@t^697^1:35
-@t^701^3:388
+@t^688^1:531
+@t^689^5:421
+@t^694^12:828
+@t^697^7:404
+@t^701^4:566
 @t^712^9:448
 @t^736^2:222
 @t^819^2:82
