@@ -1,4 +1,4 @@
-GoldScout-export 10^ttava1hqurd3^22
+GoldScout-export 10^ttava1hqurd3^23
 1047^1^0^60^60^1437^0.8140^0.4827^1^Red Scalebane^^
 1520^7^0^6^7^1420^0.4616^0.4061^7^Rattlecage Soldier^1181:1:1,2589:2:3,2839:1:1,3162:3:3,4604:1:1^
 1522^7^0^7^8^1420^0.4691^0.3939^7^Darkeye Bonecaster^1417:1:1,2589:4:5,2774:1:1,3163:3:3,211787:1:1^
@@ -85,8 +85,12 @@ GoldScout-export 10^ttava1hqurd3^22
 3467^2^0^16^16^1413^0.6380^0.4834^2^Baron Longshore^414:1:1,5084:1:1^
 3475^1^0^16^16^1413^0.5566^0.1723^1^Echeyakee^5100:1:1,5135:1:1^
 3939^2^0^7^8^1413^0.5630^0.2626^2^Razormane Wolf^^
+3988^4^0^19^20^1442^0.6235^0.5361^4^Venture Co. Operator^2592:2:3,5734:1:1^
+3989^7^0^18^19^1442^0.6427^0.5258^7^Venture Co. Logger^858:1:1,1768:1:1,2589:1:2,15504:1:1^
+3991^1^0^19^20^1442^0.6363^0.5563^1^Venture Co. Deforester^^
 4005^9^0^16^17^1442^0.5858^0.7860^9^Deepmoss Creeper^1081:5:5,1475:4:4,3174:4:4,3931:4:4,211854:1:1^
 4006^1^0^20^20^1442^0.5433^0.7292^1^Deepmoss Webspinner^1081:1:1,3174:1:1,3182:1:1^
+4007^3^0^17^18^1442^0.6062^0.6246^3^Deepmoss Venomspitter^1081:1:1,3931:2:2^
 4316^3^0^13^13^1413^0.5179^0.4000^3^Kolkar Packhound^3192:1:1,3299:2:2,3300:1:1^
 6606^1^0^16^16^1413^0.5660^0.0743^1^Overseer Glibby^2589:1:1,15945:1:1^
 7436^1^0^56^57^1452^0.5663^0.5000^1^Cobalt Scalebane^13446:1:1^
@@ -256,6 +260,7 @@ GoldScout-export 10^ttava1hqurd3^22
 @i^1515^Rough Wooden Staff
 @i^1516^Worn Hatchet
 @i^1730^Worn Mail Belt
+@i^1768^Canvas Pants
 @i^2070^Darnassian Bleu
 @i^2075^Priest's Mace of Stamina
 @i^2140^Carving Knife of Magic
@@ -371,6 +376,7 @@ GoldScout-export 10^ttava1hqurd3^22
 @i^5469^Strider Meat
 @i^5523^Small Barnacled Clam
 @i^5635^Sharp Claw
+@i^5734^Super Reaper 6000 Blueprints
 @i^5759^Thorium Lockbox
 @i^6293^Dried Bat Blood
 @i^6300^Husk Fragment
@@ -464,6 +470,7 @@ GoldScout-export 10^ttava1hqurd3^22
 @i^15300^Grizzly Gloves
 @i^15309^Feral Cloak of Spirit
 @i^15324^Burnside Rifle of the Bandit
+@i^15504^Outrunner's Shield of the Wolf
 @i^15665^Impenetrable Legguards of Shadow Protection
 @i^15890^Vanguard Shield
 @i^15930^Imperial Red Scepter
@@ -579,6 +586,7 @@ GoldScout-export 10^ttava1hqurd3^22
 @q^1515^0:2:0
 @q^1516^0:2:0
 @q^1730^0:4:0
+@q^1768^0:4:0
 @q^2070^1:0:0
 @q^2075^2:2:0
 @q^2140^2:2:0
@@ -694,6 +702,7 @@ GoldScout-export 10^ttava1hqurd3^22
 @q^5469^1:7:1
 @q^5523^1:7:0
 @q^5635^1:7:1
+@q^5734^1:12:0
 @q^5759^2:15:0
 @q^6293^0:15:0
 @q^6300^0:15:0
@@ -787,6 +796,7 @@ GoldScout-export 10^ttava1hqurd3^22
 @q^15300^1:4:0
 @q^15309^2:4:0
 @q^15324^2:2:0
+@q^15504^2:4:0
 @q^15665^2:4:0
 @q^15890^2:4:0
 @q^15930^2:4:0
@@ -1349,8 +1359,12 @@ GoldScout-export 10^ttava1hqurd3^22
 @a^3467^192:2
 @a^3475^71:1
 @a^3939^111:2
+@a^3988^212:4
+@a^3989^193:3,213:1,232:3
+@a^3991^232:1
 @a^4005^310:2,311:4,332:2,333:1
 @a^4006^290:1
+@a^4007^251:1,252:2
 @a^4316^149:1,170:2
 @a^6606^31:1
 @a^7436^211:1
@@ -1466,8 +1480,12 @@ GoldScout-export 10^ttava1hqurd3^22
 @t^3467^2:593
 @t^3475^1:132
 @t^3939^2:36
+@t^3988^4:404
+@t^3989^7:291
+@t^3991^1:72
 @t^4005^9:453
 @t^4006^1:78
+@t^4007^2:46
 @t^4316^3:36
 @t^7523^3:152
 @t^7524^9:317

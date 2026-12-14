@@ -1,10 +1,11 @@
-GoldScout-export 11^0nbcokvo3nxs^2
+GoldScout-export 11^0nbcokvo3nxs^3
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13398:1:1,16693:1:1^
 6505^4^0^48^49^1449^0.6744^0.6483^4^Ravasaur^4587:1:1,4588:2:2,11018:1:1,12184:2:2^
 6506^1^0^49^50^1449^0.6704^0.6032^1^Ravasaur Runner^4587:1:1,8146:1:1,12184:1:1^
 6507^3^0^49^50^1449^0.7112^0.5362^3^Ravasaur Hunter^4587:2:2,11018:1:1,12184:3:3,248696:1:1^
 6508^7^0^50^51^1449^0.7163^0.5406^7^Venomhide Ravasaur^4587:5:5,4588:1:1,8146:1:1,11018:1:1,12184:2:2,248711:1:1^
 6557^1^0^51^52^1449^0.5299^0.6585^1^Primal Ooze^3676:1:1^
+7023^5^0^0^0^0^0.0000^0.0000^0^^4552:1:1,8150:2:2,254048:1:1,274425:2:2,274428:2:2,274430:1:1^
 9162^5^0^49^50^1449^0.6531^0.4225^5^Young Diemetradon^5128:1:1,5133:2:2,11018:1:1,14450:1:1^
 9163^8^0^51^52^1449^0.5082^0.6739^8^Diemetradon^5128:1:1,5133:6:6,11018:3:3,264360:2:2^
 9164^6^0^54^55^1449^0.3991^0.7351^6^Elder Diemetradon^5128:2:2,5133:2:2,11018:2:2,14856:1:1,264360:3:3^
@@ -89,6 +90,8 @@ GoldScout-export 11^0nbcokvo3nxs^2
 @i^3970^Smooth Leather Boots
 @i^3972^Smooth Cloak
 @i^4005^Overlinked Chain Pants
+@i^4232^Medium Hide
+@i^4304^Thick Leather
 @i^4337^Thick Spider's Silk
 @i^4500^Traveler's Backpack
 @i^4552^Smooth Stone Chip
@@ -104,6 +107,7 @@ GoldScout-export 11^0nbcokvo3nxs^2
 @i^7079^Globe of Water
 @i^7909^Aquamarine
 @i^8146^Wicked Claw
+@i^8150^Deeprock Salt
 @i^8295^Traveler's Bracers
 @i^8302^Hero's Bracers
 @i^8753^Smooth Leather Helmet
@@ -172,11 +176,15 @@ GoldScout-export 11^0nbcokvo3nxs^2
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^248713^Waylaid Crate: Artisan Parts
+@i^254048^Pattern: Radiant Cord
 @i^262890^Sealed Artisan's Writ
 @i^264360^Diemetradon Meat
 @i^264361^Pterrordax Meat
 @i^273050^Blackmaw Pouch
 @i^273131^Bottled Screams
+@i^274425^White Obsidian Wand
+@i^274428^Dark Golem Breastplate
+@i^274430^Rock Sentinel Slicer
 @i^275985^Unsullied Owl Statuette
 @i^276455^Swordsmith Mitts
 @i^277172^Corrupted Chillhowl Shard
@@ -195,6 +203,8 @@ GoldScout-export 11^0nbcokvo3nxs^2
 @q^3970^0:4:0
 @q^3972^0:4:0
 @q^4005^0:4:0
+@q^4232^1:7:1
+@q^4304^1:7:1
 @q^4337^1:7:1
 @q^4500^2:1:0
 @q^4552^0:15:0
@@ -210,6 +220,7 @@ GoldScout-export 11^0nbcokvo3nxs^2
 @q^7079^1:7:1
 @q^7909^2:7:1
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8295^2:4:0
 @q^8302^2:4:0
 @q^8753^0:4:0
@@ -278,11 +289,15 @@ GoldScout-export 11^0nbcokvo3nxs^2
 @q^248698^1:0:1
 @q^248711^2:0:1
 @q^248713^2:0:1
+@q^254048^3:9:0
 @q^262890^3:0:0
 @q^264360^1:12:0
 @q^264361^1:12:0
 @q^273050^1:15:0
 @q^273131^2:15:1
+@q^274425^3:2:0
+@q^274428^3:4:0
+@q^274430^3:2:0
 @q^275985^3:15:0
 @q^276455^3:4:0
 @q^277172^3:15:0
@@ -365,4 +380,6 @@ GoldScout-export 11^0nbcokvo3nxs^2
 @t^6508^7:602
 @t^9162^5:289
 @t^9165^1:194
+@s^2727^1^4232:1:1
+@s^2729^1^4304:1:1
 @l^0^enUS
