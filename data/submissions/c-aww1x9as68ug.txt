@@ -1,4 +1,4 @@
-GoldScout-export 11^aww1x9as68ug^56
+GoldScout-export 11^aww1x9as68ug^57
 92^17^0^39^40^1418^0.1426^0.3427^17^Rock Elemental^4552:2:2,4553:4:4,4784:15:15,7067:2:2,7848:2:2,7912:4:7,8150:3:3,9897:1:1^
 587^2^0^34^34^1434^0.2983^0.1971^2^Bloodscalp Warrior^2735:1:1^
 588^7^0^34^35^1434^0.2553^0.1241^7^Bloodscalp Scout^1519:3:3,2290:1:1,3771:1:1,3779:1:1,4306:2:3^
@@ -337,6 +337,12 @@ GoldScout-export 11^aww1x9as68ug^56
 5992^12^0^48^49^1419^0.5896^0.2977^12^Ashmane Boar^2295:3:3,3403:6:6,8392:5:5^
 5993^2^0^52^53^1419^0.5139^0.3803^2^Helboar^3403:1:1,8392:2:2^
 6487^1^0^0^0^0^0.0000^0.0000^0^^7711:1:1,7714:1:1^
+6506^2^0^49^49^1449^0.6136^0.8132^2^Ravasaur Runner^4588:1:1^
+6510^1^0^51^52^1449^0.5238^0.1324^1^Bloodpetal Flayer^10286:1:1^
+6511^1^0^49^50^1449^0.6898^0.2935^1^Bloodpetal Thresher^10286:1:1,11018:1:1^
+6513^1^0^51^52^1449^0.6251^0.1798^1^Un'Goro Stomper^4099:1:1,11479:1:1^
+6514^4^0^50^51^1449^0.6659^0.1620^4^Un'Goro Gorilla^2799:1:1,4096:1:1,4099:2:2,11018:1:1,11116:1:1,11478:2:2^
+6516^8^0^52^53^1449^0.6610^0.1552^8^Un'Goro Thunderer^2799:2:2,4099:5:5,4558:1:1,11018:3:3,11480:2:2^
 6575^5^0^0^0^0^0.0000^0.0000^0^^2592:2:4,4306:2:3^
 6910^3^0^0^0^0^0.0000^0.0000^0^^9389:1:1,9390:2:2^
 7011^9^0^0^0^0^0.0000^0.0000^0^^4018:1:1,4338:1:2^
@@ -652,6 +658,7 @@ GoldScout-export 11^aww1x9as68ug^56
 @i^4093^Large Basilisk Tail
 @i^4096^Coarse Gorilla Hair
 @i^4097^Chipped Gorilla Tooth
+@i^4099^Tuft of Gorilla Hair
 @i^4106^Tumbled Crystal
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
@@ -679,6 +686,7 @@ GoldScout-export 11^aww1x9as68ug^56
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4558^Empty Barrel
 @i^4580^Sabertooth Fang
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
@@ -869,6 +877,8 @@ GoldScout-export 11^aww1x9as68ug^56
 @i^10771^Deathmage Sash
 @i^10772^Glutton's Cleaver
 @i^10776^Silky Spider Cape
+@i^11018^Un'Goro Soil
+@i^11116^A Mangled Journal
 @i^11118^Archaedic Stone of the Owl
 @i^11167^Formula: Enchant Boots - Lesser Spirit
 @i^11203^Formula: Enchant Gloves - Advanced Mining
@@ -879,6 +889,9 @@ GoldScout-export 11^aww1x9as68ug^56
 @i^11409^Bear Flank
 @i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
+@i^11478^Un'Goro Gorilla Pelt
+@i^11479^Un'Goro Stomper Pelt
+@i^11480^Un'Goro Thunderer Pelt
 @i^11971^Amethyst Band of Stamina
 @i^11986^Thallium Hoop of Nature Protection
 @i^12032^Onyx Choker of Regeneration
@@ -1210,6 +1223,7 @@ GoldScout-export 11^aww1x9as68ug^56
 @q^4093^0:15:0
 @q^4096^1:15:0
 @q^4097^0:15:0
+@q^4099^0:15:0
 @q^4106^1:12:0
 @q^4306^1:7:1
 @q^4337^1:7:1
@@ -1237,6 +1251,7 @@ GoldScout-export 11^aww1x9as68ug^56
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4558^0:15:0
 @q^4580^0:15:0
 @q^4582^1:12:0
 @q^4583^0:15:0
@@ -1427,6 +1442,8 @@ GoldScout-export 11^aww1x9as68ug^56
 @q^10771^3:4:0
 @q^10772^3:2:0
 @q^10776^3:4:0
+@q^11018^1:12:0
+@q^11116^2:15:0
 @q^11118^3:4:0
 @q^11167^2:9:0
 @q^11203^2:9:0
@@ -1437,6 +1454,9 @@ GoldScout-export 11^aww1x9as68ug^56
 @q^11409^0:15:0
 @q^11416^0:15:0
 @q^11418^0:15:0
+@q^11478^1:12:0
+@q^11479^1:12:0
+@q^11480^1:12:0
 @q^11971^2:4:0
 @q^11986^2:4:0
 @q^12032^2:4:0
@@ -1623,6 +1643,7 @@ GoldScout-export 11^aww1x9as68ug^56
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
+@m^1449^Un'Goro Crater
 @m^2652^Shen'dralas
 @c^118^
 @c^724^
@@ -2612,6 +2633,12 @@ GoldScout-export 11^aww1x9as68ug^56
 @a^5991^128:2,150:3
 @a^5992^111:1,112:4,131:5,132:2
 @a^5993^150:2
+@a^6506^332:2
+@a^6510^50:1
+@a^6511^113:1
+@a^6513^72:1
+@a^6514^53:1,72:1,73:2
+@a^6516^53:4,72:2,73:2
 @a^7327^290:1
 @a^7768^267:2,285:2
 @a^7769^290:2,291:6
@@ -2849,6 +2876,11 @@ GoldScout-export 11^aww1x9as68ug^56
 @t^5991^5:616
 @t^5992^10:888
 @t^5993^2:116
+@t^6506^1:18
+@t^6511^1:90
+@t^6513^1:91
+@t^6514^2:84
+@t^6516^5:634
 @t^7768^4:1
 @t^7769^8:73
 @t^7803^2:106
@@ -2871,4 +2903,5 @@ GoldScout-export 11^aww1x9as68ug^56
 @t^12922^12:123
 @t^13718^1:42
 @s^5990^4^4093:2:2,11386:2:2
+@s^6506^1^4587:1:1
 @l^0^enUS

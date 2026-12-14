@@ -1,4 +1,5 @@
-GoldScout-export 11^g4tyfpcvx8xl^9
+GoldScout-export 11^g4tyfpcvx8xl^11
+731^1^0^43^43^1434^0.3781^0.3562^1^King Bangalash^12202:1:1^
 4692^1^0^33^33^1443^0.6152^0.1656^1^Dread Swoop^1464:1:1,3404:1:1,11416:1:1^
 6560^93^0^60^61^1449^0.6151^0.4687^93^Stone Guardian^3948:1:1,3973:1:1,3995:2:2,3999:1:1,4552:26:26,4554:10:10,5759:1:1,7076:5:5,7909:1:1,7912:15:21,8150:12:12,8754:1:1,11018:19:19,12016:1:1,12809:32:32,13822:1:1,15433:1:1,15746:1:1,248698:2:2,248711:1:1,262890:1:1^
 7100^33^0^52^53^1448^0.5798^0.2073^33^Warpwood Moss Flayer^8766:1:1,8836:1:1,10286:8:8,12803:1:1,13443:1:1,13446:1:1^
@@ -6,6 +7,8 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 7132^18^0^53^54^1448^0.4936^0.2581^18^Toxic Horror^4791:11:22,7070:6:6,7079:3:3,7080:2:2^
 13596^1^0^0^0^0^0.0000^0.0000^0^^770:1:1,17728:1:1^
 13601^1^0^0^0^0^0.0000^0.0000^0^^17719:1:1^
+249490^1^0^59^59^2482^0.2721^0.4348^1^Wildbreath Chimaerok^274288:1:1^
+249491^1^0^59^59^2482^0.3501^0.5410^1^Mountain Squallclimber^15420:1:1,274287:1:1^
 259867^1^0^0^0^0^0.0000^0.0000^0^^278611:1:1^
 259902^1^0^0^0^0^0.0000^0.0000^0^^279496:1:1^
 260154^1^0^0^0^0^0.0000^0.0000^0^^7080:1:1^
@@ -31,11 +34,13 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 @i^3990^Crested Buckler
 @i^3995^Laminated Scale Cloak
 @i^3999^Laminated Scale Armor
+@i^4304^Thick Leather
 @i^4337^Thick Spider's Silk
 @i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4585^Dripping Spider Mandible
 @i^4791^Enchanted Water
+@i^5119^Fine Loose Hair
 @i^5759^Thorium Lockbox
 @i^7070^Elemental Water
 @i^7076^Essence of Earth
@@ -55,6 +60,7 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 @i^11409^Bear Flank
 @i^11416^Delicate Ribcage
 @i^12016^Jungle Ring of the Elder
+@i^12202^Tiger Meat
 @i^12662^Demonic Rune
 @i^12803^Living Essence
 @i^12809^Guardian Stone
@@ -64,6 +70,7 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 @i^13822^Spiked Dagger
 @i^14047^Runecloth
 @i^14256^Felcloth
+@i^15420^Ironfeather
 @i^15433^Peerless Armor of Healing
 @i^15746^Pattern: Chimeric Leggings
 @i^17719^Inventor's Focal Sword
@@ -71,7 +78,10 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 @i^229056^Pumice Chunk
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248711^Waylaid Crate: Artisan Fabrics
+@i^248825^Fel Leather
 @i^262890^Sealed Artisan's Writ
+@i^274287^Grand Hippogryph Feather
+@i^274288^Oily Chimaera Hair
 @i^278611^Legguards of Bitter Cold
 @i^279496^Broodweaver's Sabatons
 @q^770^0:15:0
@@ -88,11 +98,13 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 @q^3990^0:4:0
 @q^3995^0:4:0
 @q^3999^0:4:0
+@q^4304^1:7:1
 @q^4337^1:7:1
 @q^4552^0:15:0
 @q^4554^0:15:0
 @q^4585^0:15:0
 @q^4791^1:0:0
+@q^5119^0:15:0
 @q^5759^2:15:0
 @q^7070^1:7:1
 @q^7076^2:7:1
@@ -112,6 +124,7 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 @q^11409^0:15:0
 @q^11416^0:15:0
 @q^12016^2:4:0
+@q^12202^1:7:1
 @q^12662^2:7:1
 @q^12803^2:7:1
 @q^12809^2:7:1
@@ -121,6 +134,7 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 @q^13822^0:2:0
 @q^14047^1:7:1
 @q^14256^1:7:1
+@q^15420^1:7:1
 @q^15433^2:4:0
 @q^15746^2:9:0
 @q^17719^3:2:0
@@ -128,20 +142,32 @@ GoldScout-export 11^g4tyfpcvx8xl^9
 @q^229056^0:15:0
 @q^248698^1:0:1
 @q^248711^2:0:1
+@q^248825^1:7:1
 @q^262890^3:0:0
+@q^274287^1:12:0
+@q^274288^1:12:0
 @q^278611^4:4:0
 @q^279496^4:4:0
+@m^1434^Stranglethorn Vale
 @m^1443^Desolace
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
+@m^2482^Mount Hyjal
+@a^731^147:1
 @a^4692^72:1
 @a^6560^87:4,88:4,108:6,128:5,131:2,148:2,149:2,150:7,151:1,152:4,153:8,154:3,168:1,169:2,171:2,174:1,195:3,215:6,235:4,254:1,255:1,274:16,294:7,314:1
 @a^7100^70:1,71:10,91:22
 @a^7101^70:1,71:13,91:29
 @a^7132^89:5,90:1,109:8,110:4
+@a^249490^165:1
+@a^249491^207:1
 @t^6560^65:12071
 @t^7100^29:1286
 @t^7101^33:1948
 @t^7132^17:3392
+@t^249491^1:164
+@s^731^1^4304:1:1
 @s^7443^1^11409:1:1
+@s^248041^1^248825:1:1
+@s^256809^1^5119:1:1
 @l^0^enUS
