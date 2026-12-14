@@ -1,4 +1,4 @@
-GoldScout-export 11^2a8aa5i6pv19^40
+GoldScout-export 11^2a8aa5i6pv19^41
 92^15^0^39^40^1418^0.3920^0.7774^15^Rock Elemental^4552:5:5,4553:6:6,4784:9:9,7067:1:1,7848:5:5,7912:2:3,8150:7:7^
 589^1^0^15^15^1436^0.4354^0.6794^1^Defias Pillager^^
 590^1^0^14^14^1436^0.4372^0.6777^1^Defias Looter^^
@@ -110,8 +110,14 @@ GoldScout-export 11^2a8aa5i6pv19^40
 3560^5^0^40^41^1418^0.4902^0.7009^5^Healing Ward^^
 3947^1^0^0^0^0^0.0000^0.0000^0^^^
 4112^1^0^26^26^1441^0.3664^0.2944^1^Gravelsnout Vermin^4306:1:2^
+4139^2^0^34^34^1441^0.8398^0.7179^2^Scorpid Terror^5794:2:2,19938:1:1^
+4140^4^0^31^32^1441^0.8434^0.6582^4^Scorpid Reaver^1288:2:2,5794:3:3,19938:2:2^
+4142^3^0^31^31^1441^0.8252^0.5465^3^Sparkleshell Tortoise^3712:1:1,5795:2:2^
+4143^10^0^34^35^1441^0.8252^0.5533^10^Sparkleshell Snapper^3712:2:2,4555:2:2,4556:3:3,5795:7:7,6362:1:2,213546:1:1^
+4147^1^0^31^31^1441^0.7987^0.5972^1^Saltstone Basilisk^11385:1:1^
 4150^4^0^34^35^1441^0.7686^0.8923^4^Saltstone Gazer^1701:3:3,11386:1:1^
-4151^3^0^32^33^1441^0.7661^0.8898^3^Saltstone Crystalhide^1701:1:1,4093:1:1,11386:2:2^
+4151^8^0^32^33^1441^0.8078^0.7128^8^Saltstone Crystalhide^1701:2:2,4093:2:2,11386:2:2,15555:1:1,251457:1:1^
+4158^1^0^34^34^1441^0.8477^0.7865^1^Salt Flats Vulture^3399:1:1,5848:1:1^
 4196^2^0^49^50^1446^0.5492^0.7123^2^Silithid Swarm^^
 4416^1^0^0^0^0^0.0000^0.0000^0^^^
 4418^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -438,6 +444,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @i^929^Healing Potion
 @i^1081^Crisp Spider Meat
 @i^1181^Scroll of Spirit
+@i^1288^Large Venom Sac
 @i^1412^Crude Bastard Sword
 @i^1427^Patchwork Shoes
 @i^1433^Patchwork Armor
@@ -511,6 +518,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @i^3357^Liferoot
 @i^3376^Canvas Belt
 @i^3385^Lesser Mana Potion
+@i^3399^Vulture Talon
 @i^3402^Soft Patch of Fur
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
@@ -571,6 +579,8 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @i^4096^Coarse Gorilla Hair
 @i^4097^Chipped Gorilla Tooth
 @i^4103^Shackle Key
+@i^4232^Medium Hide
+@i^4234^Heavy Leather
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
@@ -637,9 +647,12 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5793^Razorflank's Heart
+@i^5794^Salty Scorpid Venom
+@i^5795^Hardened Tortoise Shell
 @i^5797^Indurium Flake
 @i^5801^Kraul Guano
 @i^5829^Razor-sharp Beak
+@i^5848^Hollow Vulture Bone
 @i^6149^Greater Mana Potion
 @i^6166^Coyote Jawbone
 @i^6296^Patch of Bat Hair
@@ -755,6 +768,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @i^11204^Formula: Enchant Bracer - Greater Spirit
 @i^11310^Flameseer Mantle
 @i^11311^Emberscale Cape
+@i^11385^Basilisk Scale
 @i^11386^Squishy Basilisk Eye
 @i^11391^Spined Bat Wing
 @i^11392^Severed Bat Claw
@@ -810,6 +824,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @i^15383^Rageclaw Gloves of the Beast
 @i^15520^Spiked Chain Gauntlets of the Beast
 @i^15552^Thick Scale Shield of the Falcon
+@i^15555^Pillager's Boots of Fire Protection
 @i^15575^Sparkleshell Belt of the Monkey
 @i^15601^Ancient Chestpiece of Agility
 @i^15798^Chipped Ogre Teeth
@@ -836,6 +851,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @i^19025^Skylord Plume
 @i^19034^Lard's Lunch
 @i^19937^Small Scorpid Claw
+@i^19938^Heavy Scorpid Leg
 @i^20015^Elder Raptor Feathers
 @i^20519^Southsea Pirate Hat
 @i^20763^Broken Weapon
@@ -857,9 +873,11 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @i^248706^Waylaid Crate: Journeyman Ingots
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248713^Waylaid Crate: Artisan Parts
+@i^249428^Pristine Hide
 @i^251353^Plans: Acolyte's Chain Helm
 @i^251394^Plans: Shining Mithril Boots
 @i^251405^Plans: Warder's Gloves
+@i^251457^Plans: Steel Spear
 @i^251462^Plans: Mithril Claymore
 @i^252793^Pattern: Trapper's Leather Pants
 @i^252816^Pattern: Defender's Leather Helm
@@ -959,6 +977,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @q^929^1:0:0
 @q^1081^1:7:1
 @q^1181^1:0:0
+@q^1288^1:7:1
 @q^1412^0:2:0
 @q^1427^0:4:0
 @q^1433^0:4:0
@@ -1032,6 +1051,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @q^3357^1:7:1
 @q^3376^0:4:0
 @q^3385^1:0:0
+@q^3399^0:15:0
 @q^3402^0:15:0
 @q^3403^0:15:0
 @q^3404^1:7:1
@@ -1092,6 +1112,8 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @q^4096^1:15:0
 @q^4097^0:15:0
 @q^4103^1:13:0
+@q^4232^1:7:1
+@q^4234^1:7:1
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
@@ -1158,9 +1180,12 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @q^5636^0:15:0
 @q^5637^1:7:1
 @q^5793^1:12:0
+@q^5794^1:12:0
+@q^5795^1:12:0
 @q^5797^1:12:0
 @q^5801^1:12:0
 @q^5829^0:15:0
+@q^5848^1:12:0
 @q^6149^1:0:0
 @q^6166^1:12:0
 @q^6296^0:15:0
@@ -1276,6 +1301,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @q^11204^2:9:0
 @q^11310^3:4:0
 @q^11311^3:4:0
+@q^11385^0:15:0
 @q^11386^0:15:0
 @q^11391^0:15:0
 @q^11392^0:15:0
@@ -1331,6 +1357,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @q^15383^2:4:0
 @q^15520^2:4:0
 @q^15552^2:4:0
+@q^15555^2:4:0
 @q^15575^2:4:0
 @q^15601^2:4:0
 @q^15798^0:15:0
@@ -1357,6 +1384,7 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @q^19025^1:12:0
 @q^19034^1:12:0
 @q^19937^0:15:0
+@q^19938^0:15:0
 @q^20015^0:15:0
 @q^20519^1:12:0
 @q^20763^0:15:0
@@ -1378,9 +1406,11 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @q^248706^2:0:1
 @q^248708^2:0:1
 @q^248713^2:0:1
+@q^249428^2:7:1
 @q^251353^3:9:0
 @q^251394^2:9:0
 @q^251405^3:9:0
+@q^251457^2:9:0
 @q^251462^2:9:0
 @q^252793^3:9:0
 @q^252816^3:9:0
@@ -3592,8 +3622,14 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @a^2926^193:1,214:1,234:4,254:1
 @a^3560^269:2,289:3
 @a^4112^107:1
+@a^4139^276:1,296:1
+@a^4140^257:1,276:3
+@a^4142^216:2,236:1
+@a^4143^216:7,236:2,256:1
+@a^4147^235:1
 @a^4150^355:3,375:1
-@a^4151^355:3
+@a^4151^235:1,236:1,237:1,257:1,296:1,355:3
+@a^4158^316:1
 @a^4196^271:1,290:1
 @a^4465^273:1
 @a^4466^173:1,194:2
@@ -3821,8 +3857,13 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @t^2894^9:213
 @t^2926^7:434
 @t^3560^5:52
+@t^4139^2:207
+@t^4140^4:191
+@t^4142^3:67
+@t^4143^10:316
+@t^4147^1:43
 @t^4150^4:123
-@t^4151^2:73
+@t^4151^7:457
 @t^4196^2:27
 @t^4466^3:170
 @t^4467^1:106
@@ -3950,6 +3991,13 @@ GoldScout-export 11^2a8aa5i6pv19^40
 @t^270807^3:261
 @t^275437^2:34
 @s^4126^2^2318:1:1,5137:1:1
+@s^4139^4^2319:2:2,4234:2:2
+@s^4140^6^2319:2:2,4234:3:3,249428:1:3
+@s^4142^3^2319:2:2,4556:1:1
+@s^4143^15^2319:6:6,3712:1:1,4232:1:1,4234:4:4,4555:3:3,4556:2:2
+@s^4144^1^2319:1:1
+@s^4147^1^4234:1:1
+@s^4151^8^1701:3:3,1702:1:1,2319:2:2,4234:1:1,11386:1:1
 @s^4248^1^2319:1:1
 @s^4511^1^2319:1:2
 @s^4538^2^2319:2:3

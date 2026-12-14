@@ -1,4 +1,4 @@
-GoldScout-export 9^0c7qdiyp1uib^46
+GoldScout-export 9^0c7qdiyp1uib^47
 36^12^0^11^12^1436^0.3471^0.4642^12^Golem Colheiteiro^732:2:2,814:5:5,1274:2:2,1511:1:1,1512:1:1,3374:1:1,255007:4:4^
 114^9^0^14^15^1436^0.3819^0.5054^9^Guarda-colheitas^732:1:1,814:4:4,1274:3:3,1503:1:1,4361:1:1,9765:1:1,255007:1:1^
 126^38^0^12^13^1436^0.5455^0.0947^38^Murloc Correcosta^730:13:13,1179:1:1,1734:1:1,3013:2:2,5069:1:1,5523:15:15,6289:1:1,9743:1:1^
@@ -346,6 +346,11 @@ GoldScout-export 9^0c7qdiyp1uib^46
 6193^8^0^47^48^1447^0.2936^0.5241^8^Urrador Iralisca^4426:1:1,7973:2:2^
 6194^11^0^48^49^1447^0.3630^0.5543^11^Serpente Guarda Iralisca^3942:1:1,4603:1:2,7973:3:3,280608:8:8^
 6195^12^0^51^52^1447^0.3691^0.5855^12^Sirena Iralisca^7973:4:4,13446:1:1,252932:1:1,280608:4:4^
+6198^8^0^51^52^1447^0.5844^0.2871^8^Topógrafo Sanguinélfico^7910:1:1,8953:3:3,14047:2:3,274966:1:1^
+6199^6^0^52^53^1447^0.5772^0.3018^6^Recuperador Sanguinélfico^8953:1:1,14047:1:1,251441:1:1,274966:3:3^
+6200^5^0^51^52^1447^0.5626^0.2077^5^Sátiro Legashi^8766:1:1,14047:2:4,235256:2:2^
+6201^5^0^51^53^1447^0.5659^0.2024^5^Ladino Legashi^14047:1:2,235256:2:2^
+6202^5^0^52^53^1447^0.5734^0.2086^5^Infernarauto Legashi^13446:1:1,14047:1:2^
 6375^1^0^45^45^1447^0.2132^0.5711^1^Hipogrifo Cabeça-de-trovão^5829:1:1^
 6379^1^0^52^52^1447^0.6520^0.8774^1^Patriarca Cabeça-de-trovão^4590:1:1,10450:1:1^
 6412^1^0^24^25^1437^0.4461^0.4205^1^Esqueleto^^
@@ -967,6 +972,8 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @i^8747^Elmo de Couro Endurecido
 @i^8750^Chapéu de Couro Grosso
 @i^8751^Coifa Entretecida
+@i^8766^Orvalho da Glória Matinal
+@i^8953^Plátanos Fritos
 @i^8959^Halibute Espinhapina Cru
 @i^9234^Tiara das Profundezas
 @i^9238^Couraça de Escaravelho Fechada
@@ -1052,6 +1059,7 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @i^12238^Garoupa da Costa Negra
 @i^12803^Essência Viva
 @i^13446^Poção Elevada de Cura
+@i^14047^Runatrama
 @i^14254^Traje Lunar do Ancião
 @i^14262^Luvas Tecidas em Sangue da Ira Gélida
 @i^14286^Cinto Opulento da Proteção contra o Gelo
@@ -1111,6 +1119,7 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @i^216483^Marreta Cascasseca
 @i^216616^Chave da Jaula Composta
 @i^217161^Pergaminho Místico Rasgado
+@i^235256^Chifre Legashi Decepado
 @i^238463^Pelego de Cascomusgo
 @i^238503^Mel Silvestre
 @i^248684^Caixote Extraviado: Têxteis de Aprendiz
@@ -1130,6 +1139,7 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @i^251395^Instruções: Elmo de Mithril Rutilante
 @i^251400^Instruções: Botas do Guardador
 @i^251403^Instruções: Luvas do Oficial
+@i^251441^Instruções: Manoplas de Placa Imperial
 @i^251461^Instruções: Garras de Mithril
 @i^252843^Molde: Sapatos de Couro do Predador
 @i^252918^Molde: Manoplas de Malha do Espreitador
@@ -1197,6 +1207,7 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @i^274652^Muro de Água
 @i^274653^Cinturão Ritual Profundo
 @i^274654^Guilhotina Zangareia
+@i^274966^Vinholume de Luaprata
 @i^276732^Esmaga-vontades de Alcaz
 @i^276735^Varinha Marecanto
 @i^276741^Ombreiras do Impositor Défias
@@ -1635,6 +1646,8 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @q^8747^0:4:0
 @q^8750^0:4:0
 @q^8751^0:4:0
+@q^8766^1:0:0
+@q^8953^1:0:0
 @q^8959^1:7:1
 @q^9234^1:12:0
 @q^9238^1:12:0
@@ -1720,6 +1733,7 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @q^12238^1:0:0
 @q^12803^2:7:1
 @q^13446^1:0:0
+@q^14047^1:7:1
 @q^14254^2:4:0
 @q^14262^2:4:0
 @q^14286^2:4:0
@@ -1779,6 +1793,7 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @q^216483^1:0:0
 @q^216616^1:12:0
 @q^217161^1:15:0
+@q^235256^1:12:0
 @q^238463^1:12:0
 @q^238503^1:12:0
 @q^248684^1:0:1
@@ -1798,6 +1813,7 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @q^251395^3:9:0
 @q^251400^3:9:0
 @q^251403^3:9:0
+@q^251441^2:9:0
 @q^251461^2:9:0
 @q^252843^3:9:0
 @q^252918^3:9:0
@@ -1865,6 +1881,7 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @q^274652^3:4:0
 @q^274653^3:4:0
 @q^274654^3:2:0
+@q^274966^1:12:0
 @q^276732^3:2:0
 @q^276735^3:2:0
 @q^276741^3:4:0
@@ -2974,6 +2991,11 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @a^6193^186:1,205:5,206:1,225:1
 @a^6194^187:1,206:2,207:3,226:1,227:1,247:3
 @a^6195^207:1,226:1,227:5,247:5
+@a^6198^111:6,131:2
+@a^6199^111:2,131:4
+@a^6200^70:1,91:4
+@a^6201^70:1,91:4
+@a^6202^91:5
 @a^6375^224:1
 @a^6379^353:1
 @a^6412^168:1
@@ -3309,6 +3331,11 @@ GoldScout-export 9^0c7qdiyp1uib^46
 @t^6193^8:950
 @t^6194^10:370
 @t^6195^12:364
+@t^6198^8:511
+@t^6199^6:340
+@t^6200^4:103
+@t^6201^5:193
+@t^6202^5:438
 @t^6375^1:3
 @t^6379^1:75
 @t^6412^1:12
