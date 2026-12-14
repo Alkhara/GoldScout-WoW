@@ -1,4 +1,4 @@
-GoldScout-export 9^qptcv4yiinvr^23
+GoldScout-export 9^qptcv4yiinvr^24
 1525^20^0^5^6^1420^0.5306^0.5338^20^Rotting Dead^1364:1:1,1420:1:1,1422:1:1,2589:4:6,2652:1:1,2855:11:11,3365:1:1,4604:2:2,5572:1:1^
 1526^11^0^6^7^1420^0.5232^0.5492^11^Ravaged Corpse^118:1:1,159:2:2,1411:1:1,1431:1:1,2589:5:8,2855:3:3,4604:1:1^
 1527^6^0^7^8^1420^0.6796^0.4325^6^Hungering Dead^2589:1:1^
@@ -18,6 +18,8 @@ GoldScout-export 9^qptcv4yiinvr^23
 1555^7^0^9^10^1420^0.8493^0.5297^7^Vicious Night Web Spider^1476:6:6,2872:4:4^
 1660^1^0^8^8^1420^0.7930^0.2661^1^Scarlet Bodyguard^^
 1665^1^0^12^12^1420^0.7947^0.2609^1^Captain Melrache^2778:1:1^
+1765^1^0^10^10^1421^0.5802^0.0952^1^Worg^2672:1:1^
+1766^15^0^11^12^1421^0.5611^0.1186^15^Mottled Worg^2672:14:14,3164:2:2,3299:3:3,4690:1:1^
 1811^1^0^56^58^1422^0.5385^0.7454^1^Plaguewing Vulture^3404:1:2,11419:1:1,12037:1:1,12207:1:1,15420:1:2^
 1816^1^0^55^55^1422^0.6556^0.5090^1^Diseased Grizzly^11409:1:1^
 1835^3^0^53^54^1422^0.4118^0.5167^3^Scarlet Invoker^8932:1:1,14047:1:1^
@@ -295,6 +297,7 @@ GoldScout-export 9^qptcv4yiinvr^23
 @i^2855^Putrid Claw
 @i^2858^Darkhound Blood
 @i^2872^Vicious Night Web Spider Venom
+@i^3164^Discolored Worg Heart
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3319^Short Sabre
@@ -328,6 +331,7 @@ GoldScout-export 9^qptcv4yiinvr^23
 @i^4585^Dripping Spider Mandible
 @i^4604^Forest Mushroom Cap
 @i^4608^Raw Black Truffle
+@i^4690^Hunting Belt
 @i^4742^Mountain Cougar Pelt
 @i^4757^Cracked Egg Shells
 @i^4770^Bristleback Belt
@@ -670,6 +674,7 @@ GoldScout-export 9^qptcv4yiinvr^23
 @q^2855^1:12:0
 @q^2858^1:12:0
 @q^2872^1:12:0
+@q^3164^1:12:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3319^1:2:0
@@ -703,6 +708,7 @@ GoldScout-export 9^qptcv4yiinvr^23
 @q^4585^0:15:0
 @q^4604^1:0:0
 @q^4608^1:0:0
+@q^4690^1:4:0
 @q^4742^1:12:0
 @q^4757^0:15:0
 @q^4770^1:12:0
@@ -1011,6 +1017,7 @@ GoldScout-export 9^qptcv4yiinvr^23
 @q^286326^1:12:0
 @m^1412^Mulgore
 @m^1420^Tirisfal Glades
+@m^1421^Silverpine Forest
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1427^Searing Gorge
@@ -2564,6 +2571,8 @@ GoldScout-export 9^qptcv4yiinvr^23
 @a^1555^216:3,217:4
 @a^1660^115:1
 @a^1665^115:1
+@a^1765^31:1
+@a^1766^31:1,50:4,51:10
 @a^1811^290:1
 @a^1816^213:1
 @a^1835^208:3
@@ -2625,6 +2634,8 @@ GoldScout-export 9^qptcv4yiinvr^23
 @t^1553^13:441
 @t^1554^6:177
 @t^1555^7:168
+@t^1765^1:15
+@t^1766^14:421
 @t^1835^3:51
 @t^1934^2:181
 @t^1935^2:53
