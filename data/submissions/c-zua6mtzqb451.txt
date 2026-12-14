@@ -1,4 +1,4 @@
-GoldScout-export 11^zua6mtzqb451^6
+GoldScout-export 11^zua6mtzqb451^7
 206^2^0^29^30^1431^0.7362^0.7268^2^Nightbane Vile Fang^1827:1:1^
 314^1^0^31^31^1431^0.2830^0.3182^1^Eliza^2382:1:1^
 315^1^0^0^0^1431^0.7733^0.3660^1^Stalvan Mistmantle^3629:1:1^
@@ -12,6 +12,10 @@ GoldScout-export 11^zua6mtzqb451^6
 701^1^0^34^35^1434^0.2610^0.0963^1^Bloodscalp Mystic^1519:1:1^
 920^1^0^30^31^1431^0.7333^0.7677^1^Nightbane Tainted One^^
 940^1^0^32^33^1434^0.4371^0.0991^1^Kurzen Medicine Man^2592:1:3,2633:1:1^
+2240^1^0^32^33^1416^0.4859^0.8231^1^Syndicate Footpad^^
+2241^1^0^33^34^1416^0.4830^0.8187^1^Syndicate Thief^2592:1:1,5113:1:1^
+2250^1^0^32^32^1416^0.3103^0.6258^1^Mountain Yeti^^
+2256^1^0^38^38^1416^0.3770^0.6155^1^Crushridge Enforcer^^
 2371^1^0^31^32^1424^0.5665^0.6645^1^Daggerspine Siren^17058:1:1^
 2376^5^0^30^31^1424^0.4604^0.6465^5^Torn Fin Oracle^1827:1:1,3716:1:1^
 2377^2^0^31^32^1424^0.4436^0.6699^2^Torn Fin Tidehunter^3716:1:1,5524:1:1^
@@ -54,6 +58,7 @@ GoldScout-export 11^zua6mtzqb451^6
 @i^4235^Heavy Hide
 @i^4306^Silk Cloth
 @i^4720^Nightsky Sash
+@i^5113^Mark of the Syndicate
 @i^5524^Thick-shelled Clam
 @i^6361^Raw Rainbow Fin Albacore
 @i^7682^Torturing Poker
@@ -61,6 +66,7 @@ GoldScout-export 11^zua6mtzqb451^6
 @i^15250^Glimmering Flamberge of the Gorilla
 @i^17058^Fish Oil
 @i^248708^Waylaid Crate: Expert Fabrics
+@i^249428^Pristine Hide
 @i^274292^Houndmaster Boomerang
 @q^1205^1:0:0
 @q^1207^2:2:0
@@ -83,6 +89,7 @@ GoldScout-export 11^zua6mtzqb451^6
 @q^4235^1:7:1
 @q^4306^1:7:1
 @q^4720^2:4:0
+@q^5113^0:15:0
 @q^5524^1:7:0
 @q^6361^1:7:1
 @q^7682^3:2:0
@@ -90,8 +97,10 @@ GoldScout-export 11^zua6mtzqb451^6
 @q^15250^2:2:0
 @q^17058^1:15:0
 @q^248708^2:0:1
+@q^249428^2:7:1
 @q^274292^3:2:0
 @m^1413^The Barrens
+@m^1416^Alterac Mountains
 @m^1420^Tirisfal Glades
 @m^1424^Hillsbrad Foothills
 @m^1429^Elwynn Forest
@@ -243,6 +252,10 @@ GoldScout-export 11^zua6mtzqb451^6
 @a^701^25:1
 @a^920^314:1
 @a^940^28:1
+@a^2240^329:1
+@a^2241^329:1
+@a^2250^246:1
+@a^2256^247:1
 @a^2371^271:1
 @a^2376^249:4,268:1
 @a^2377^249:1,268:1
@@ -257,6 +270,7 @@ GoldScout-export 11^zua6mtzqb451^6
 @t^604^2:621
 @t^698^1:469
 @t^701^1:73
+@t^2240^1:15
 @t^2376^4:838
 @t^2377^2:484
 @t^3560^1:30
@@ -265,7 +279,9 @@ GoldScout-export 11^zua6mtzqb451^6
 @s^681^5^2319:4:4,4232:1:1
 @s^683^7^2319:6:6,4234:1:1
 @s^920^7^2319:6:6,4234:1:1
-@s^2406^9^2319:2:2,4232:1:1,4234:5:5,4235:1:1
-@s^2407^5^4234:5:5
+@s^2250^18^2319:6:6,4232:1:1,4234:9:9,4235:1:1,249428:1:2
+@s^2251^22^2319:8:8,4232:2:2,4234:11:11,249428:1:3
+@s^2406^12^2319:3:3,4232:2:2,4234:6:6,4235:1:1
+@s^2407^9^2319:2:2,4234:7:7
 @s^6170^4^2319:4:4
 @l^0^enUS
