@@ -1,4 +1,4 @@
-GoldScout-export 9^8srx75xenj6p^25
+GoldScout-export 11^8srx75xenj6p^27
 3^3^0^24^25^1431^0.2380^0.3836^3^Comecarnes^887:1:1,2592:2:3,4606:2:2^
 202^10^0^23^24^1431^0.2079^0.4447^10^Horror esquelético^929:1:1,2592:1:1,4606:1:1^
 210^1^0^26^27^1431^0.2280^0.3373^1^Masticahuesos Oseral^^
@@ -121,6 +121,9 @@ GoldScout-export 9^8srx75xenj6p^25
 5286^6^0^40^41^1444^0.7538^0.4257^6^Corredor Dientelargo^4583:3:3,8705:1:1,12203:4:4,12208:2:2^
 5292^5^0^43^44^1444^0.5501^0.5636^5^Yeti Fierescara^4422:1:1^
 5295^1^0^45^45^1444^0.5339^0.5566^1^Fierescara enfurecido^8973:1:1^
+5615^1^1^43^43^1446^0.6113^0.3251^1^Pícaro Deambulador^4306:1:2^
+5616^2^2^40^41^1446^0.6322^0.2992^2^Ladrona Deambuladora^4338:1:1,8483:1:1^
+5618^1^1^41^42^1446^0.6295^0.3304^1^Bandida Deambuladora^8483:1:1^
 7328^6^1^0^0^0^0.0000^0.0000^0^^1710:1:1,4306:1:4,4539:1:1^
 7329^2^1^0^0^0^0.0000^0.0000^0^^4306:1:1,213546:1:1^5429:1:1
 7332^2^1^0^0^0^0.0000^0.0000^0^^4306:1:2^3771:1:1
@@ -142,6 +145,7 @@ GoldScout-export 9^8srx75xenj6p^25
 7727^7^0^43^44^1444^0.6761^0.4113^7^Chamán Tótem Siniestro^4338:1:2,4601:1:1,9460:2:3^
 7848^1^0^46^46^1444^0.5530^0.5387^1^Fierescara acechante^^
 8567^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2,10774:1:1^
+9396^1^0^43^43^1446^0.5988^0.3037^1^Aporreador de tierra^4784:1:1,7912:1:2^
 222233^1^1^43^43^1444^0.7487^0.2498^1^Ohk'zi^^
 222286^1^0^43^43^1444^0.6702^0.3837^1^Namida Tótem Siniestro^254877:1:1^
 254560^13^8^39^40^2548^0.4729^0.5032^13^Sombramántica Crepuscular^4306:6:14,6438:2:2,265745:2:2,267073:1:1^1710:1:1,5427:1:1,16883:1:1
@@ -325,6 +329,7 @@ GoldScout-export 9^8srx75xenj6p^25
 @i^4634^Arcón de hierro
 @i^4636^Arcón de hierro fuerte
 @i^4637^Arcón de acero
+@i^4784^Piedra inerte
 @i^4791^Agua encantada
 @i^4860^Escama de furia brillante
 @i^5028^Cetro de Lord Sakrasis
@@ -361,11 +366,13 @@ GoldScout-export 9^8srx75xenj6p^25
 @i^7407^Armadura de infiltrador de aguante
 @i^7429^Armadura del Crepúsculo del hechicero
 @i^7456^Protegecabezas de caballero de cólera Sagrada
+@i^7912^Piedra sólida
 @i^7973^Almeja de boca grande
 @i^8146^Garra maligna
 @i^8151^Frasco de mojo
 @i^8153^Atriplex salvaje
 @i^8188^Escopeta explosiva
+@i^8483^Faltriquera de agua de Deambulador
 @i^8705^Localizador de emergencia OOX-22 FE
 @i^8746^Capucha entrelazada
 @i^8747^Yelmo de cuero endurecido
@@ -585,6 +592,7 @@ GoldScout-export 9^8srx75xenj6p^25
 @q^4634^2:15:0
 @q^4636^2:15:0
 @q^4637^2:15:0
+@q^4784^0:15:0
 @q^4791^1:0:0
 @q^4860^0:15:0
 @q^5028^2:4:0
@@ -621,11 +629,13 @@ GoldScout-export 9^8srx75xenj6p^25
 @q^7407^2:4:0
 @q^7429^2:4:0
 @q^7456^2:4:0
+@q^7912^1:7:1
 @q^7973^1:7:0
 @q^8146^1:7:1
 @q^8151^1:7:1
 @q^8153^1:7:1
 @q^8188^2:2:0
+@q^8483^1:12:0
 @q^8705^2:12:0
 @q^8746^0:4:0
 @q^8747^0:4:0
@@ -712,6 +722,7 @@ GoldScout-export 9^8srx75xenj6p^25
 @m^1441^Las Mil Agujas
 @m^1444^Feralas
 @m^1445^Marjal Revolcafango
+@m^1446^Tanaris
 @m^1454^Orgrimmar
 @m^2548^Clarofluvial
 @c^118^
@@ -1575,6 +1586,7 @@ GoldScout-export 9^8srx75xenj6p^25
 @c^263509^
 @c^263512^
 @c^266144^
+@c^266150^
 @c^267341^
 @c^273904^
 @c^273905^
@@ -1768,10 +1780,14 @@ GoldScout-export 9^8srx75xenj6p^25
 @a^5286^157:2,173:1,174:2,193:1
 @a^5292^230:2,231:3
 @a^5295^230:1
+@a^5615^132:1
+@a^5616^112:1,132:1
+@a^5618^132:1
 @a^7725^153:7,173:1,193:1
 @a^7726^153:9
 @a^7727^153:5,193:2
 @a^7848^211:1
+@a^9396^131:1
 @a^222233^94:1
 @a^222286^153:1
 @a^254560^189:5,209:8
@@ -1896,9 +1912,13 @@ GoldScout-export 9^8srx75xenj6p^25
 @t^5255^5:230
 @t^5278^10:244
 @t^5286^2:245
+@t^5615^1:51
+@t^5616^1:43
+@t^5618^1:46
 @t^7725^4:238
 @t^7726^4:217
 @t^7727^1:13
+@t^9396^1:563
 @t^254560^13:443
 @t^255769^10:488
 @t^255770^7:271
@@ -1936,4 +1956,5 @@ GoldScout-export 9^8srx75xenj6p^25
 @t^270667^3:212
 @f^1411^0^8^50^6303:8:8^71:8
 @f^1454^0^49^1^6289:30:30,6291:10:10,6308:9:9^133:49
+@s^5425^3^4583:1:1,12203:3:3,12208:1:1
 @l^0^esES
