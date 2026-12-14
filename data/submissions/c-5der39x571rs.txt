@@ -1,5 +1,6 @@
-GoldScout-export 9^5der39x571rs^3
+GoldScout-export 9^5der39x571rs^4
 36^1^0^11^11^1436^0.5716^0.3633^1^Harvest Golem^814:1:1,255010:1:1^
+1418^38^0^28^29^1437^0.0947^0.7085^38^Bluegill Raider^730:20:20,1468:12:12,1756:1:1,1803:1:1,1830:1:1,5524:19:19,6308:2:4,6395:1:1,6598:1:1,17057:13:13,17058:16:16,248686:1:1^
 2069^5^0^14^15^1439^0.3938^0.6082^5^Moonstalker^4813:1:1,5134:3:3,5413:3:3^
 2070^1^0^10^10^1439^0.4359^0.5565^1^Moonstalker Runt^4813:1:1^
 2163^4^0^11^12^1439^0.4383^0.4092^4^Thistle Bear^3169:1:1,3170:1:1,3173:2:2^
@@ -21,12 +22,16 @@ GoldScout-export 9^5der39x571rs^3
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^1210^Shadowgem
+@i^1468^Murloc Fin
 @i^1498^Calico Gloves
 @i^1504^Warped Leather Bracers
 @i^1510^Heavy Hammer
 @i^1513^Old Greatsword
 @i^1516^Worn Hatchet
 @i^1731^Worn Mail Boots
+@i^1756^Reinforced Chain Bracers
+@i^1803^Tough Leather Belt
+@i^1830^Long Bastard Sword
 @i^2140^Carving Knife of the Tiger
 @i^2287^Haunch of Meat
 @i^2455^Minor Mana Potion
@@ -52,9 +57,16 @@ GoldScout-export 9^5der39x571rs^3
 @i^5413^Moonstalker Fang
 @i^5506^Beady Eye Stalk
 @i^5523^Small Barnacled Clam
+@i^5524^Thick-shelled Clam
+@i^6308^Raw Bristle Whisker Catfish
+@i^6395^Silver-thread Amice
+@i^6598^Dervish Buckler of the Hierophant
 @i^6889^Small Egg
 @i^14099^Native Sash
 @i^17056^Light Feather
+@i^17057^Shiny Fish Scales
+@i^17058^Fish Oil
+@i^248686^Waylaid Crate: Journeyman Herbs
 @i^255010^Harvester Gyrostabilizer
 @q^730^1:7:1
 @q^774^2:7:1
@@ -62,12 +74,16 @@ GoldScout-export 9^5der39x571rs^3
 @q^818^2:7:1
 @q^858^1:0:0
 @q^1210^2:7:1
+@q^1468^1:7:1
 @q^1498^0:4:0
 @q^1504^0:4:0
 @q^1510^0:2:0
 @q^1513^0:2:0
 @q^1516^0:2:0
 @q^1731^0:4:0
+@q^1756^0:4:0
+@q^1803^0:4:0
+@q^1830^0:2:0
 @q^2140^2:2:0
 @q^2287^1:0:0
 @q^2455^1:0:0
@@ -93,11 +109,19 @@ GoldScout-export 9^5der39x571rs^3
 @q^5413^1:12:0
 @q^5506^0:15:0
 @q^5523^1:7:0
+@q^5524^1:7:0
+@q^6308^1:7:1
+@q^6395^2:4:0
+@q^6598^2:4:0
 @q^6889^1:7:1
 @q^14099^1:4:0
 @q^17056^1:15:1
+@q^17057^1:15:0
+@q^17058^1:15:0
+@q^248686^1:0:1
 @q^255010^1:12:0
 @m^1436^Westfall
+@m^1437^Wetlands
 @m^1439^Darkshore
 @c^724^
 @c^733^
@@ -232,6 +256,7 @@ GoldScout-export 9^5der39x571rs^3
 @c^279982^
 @c^286152^
 @a^36^151:1
+@a^1418^242:1,261:1,262:3,281:24,282:9
 @a^2069^227:2,247:2,248:1
 @a^2070^228:1
 @a^2163^148:1,168:2,169:1
@@ -247,6 +272,7 @@ GoldScout-export 9^5der39x571rs^3
 @a^2324^207:2,208:1
 @a^10158^188:1,189:1,209:2
 @a^10160^188:1
+@t^1418^36:1315
 @t^2069^5:477
 @t^2070^1:289
 @t^2163^4:402
