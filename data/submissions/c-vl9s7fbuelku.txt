@@ -1,4 +1,4 @@
-GoldScout-export 10^vl9s7fbuelku^2
+GoldScout-export 10^vl9s7fbuelku^3
 206^4^0^29^30^1431^0.7220^0.6773^4^Nightbane Vile Fang^3770:1:1,5635:1:1,6610:1:1^
 1035^1^0^27^27^1437^0.4959^0.4301^1^Dragonmaw Swamprunner^4306:1:1^
 1036^1^0^29^29^1437^0.5280^0.5436^1^Dragonmaw Centurion^1712:1:1,4306:1:1^
@@ -8,11 +8,14 @@ GoldScout-export 10^vl9s7fbuelku^2
 1053^5^0^29^30^1437^0.4724^0.1634^5^Dark Iron Tunneler^756:1:1,4306:1:3,248687:1:1^
 1054^1^0^30^31^1437^0.4660^0.1865^1^Dark Iron Demolitionist^^
 2091^1^0^32^32^1437^0.5272^0.5414^1^Chieftain Nek'rosh^3625:1:1^
+2369^10^0^30^31^1424^0.5724^0.6864^10^Daggerspine Shorehunter^5524:5:5,17057:6:6,17058:5:5^
+2371^11^0^31^32^1424^0.5715^0.6476^11^Daggerspine Siren^1205:1:1,7072:1:1,13024:1:1,17057:3:3,17058:4:4^
 2376^18^0^30^31^1424^0.4241^0.6718^18^Torn Fin Oracle^1780:1:1,3716:6:6,5214:1:1,5524:3:3,5785:2:2,17057:4:4,17058:10:10^
 2377^22^0^31^32^1424^0.4286^0.6759^22^Torn Fin Tidehunter^1711:1:1,3385:1:1,3716:4:4,3804:1:1,5524:7:7,17057:7:7,17058:7:7,262888:1:1^
 6523^1^0^27^28^1437^0.4901^0.1634^1^Dark Iron Rifleman^1830:1:1^
 271351^1^0^29^29^1437^0.5966^0.4646^1^Dragonmaw Reclaimer^3770:1:1^
 @i^756^Tunnel Pick
+@i^1205^Melon Juice
 @i^1711^Scroll of Stamina II
 @i^1712^Scroll of Spirit II
 @i^1780^Cross-stitched Sandals
@@ -31,12 +34,15 @@ GoldScout-export 10^vl9s7fbuelku^2
 @i^5635^Sharp Claw
 @i^5785^Thick Murloc Scale
 @i^6610^Sage's Robe of Stamina
+@i^7072^Naga Scale
 @i^9809^Superior Tunic of the Bandit
+@i^13024^Beazel's Basher
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
 @i^248687^Waylaid Crate: Journeyman Ore
 @i^262888^Sealed Journeyman's Writ
 @q^756^2:2:0
+@q^1205^1:0:0
 @q^1711^1:0:0
 @q^1712^1:0:0
 @q^1780^0:4:0
@@ -55,7 +61,9 @@ GoldScout-export 10^vl9s7fbuelku^2
 @q^5635^1:7:1
 @q^5785^1:7:1
 @q^6610^2:4:0
+@q^7072^1:7:1
 @q^9809^2:4:0
+@q^13024^3:2:0
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^248687^1:0:1
@@ -666,12 +674,16 @@ GoldScout-export 10^vl9s7fbuelku^2
 @a^1053^69:5
 @a^1054^69:1
 @a^2091^210:1
+@a^2369^250:1,251:2,271:3,291:3,292:1
+@a^2371^250:1,251:4,271:6
 @a^2376^249:2,267:2,268:13,269:1
 @a^2377^267:1,268:20,269:1
 @a^6523^69:1
 @a^271351^191:1
 @t^206^2:133
 @t^1035^1:112
+@t^2369^9:271
+@t^2371^11:238
 @t^2376^18:951
 @t^2377^21:578
 @t^271351^1:742
