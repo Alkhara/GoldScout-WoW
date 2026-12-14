@@ -1,7 +1,7 @@
-GoldScout-export 9^3kizbl6r7amm^11
+GoldScout-export 9^3kizbl6r7amm^12
 285^1^0^7^7^1429^0.5288^0.6487^1^Murloc^^
 735^1^0^6^7^1429^0.5288^0.6487^1^Murloc Streamrunner^^
-1561^1^0^41^41^1434^0.2561^0.6671^1^Bloodsail Raider^^
+1561^1^0^40^41^1434^0.2561^0.6671^1^Bloodsail Raider^^
 2287^2^0^39^40^1416^0.3687^0.5291^2^Crushridge Warmonger^3782:1:1^
 2417^1^0^39^39^1416^0.3704^0.5332^1^Grel'borg the Miser^3684:1:1,4306:1:4,4646:1:1^
 2640^1^0^46^46^1425^0.6506^0.6850^1^Vilebranch Witch Doctor^1520:1:1^
@@ -66,11 +66,15 @@ GoldScout-export 9^3kizbl6r7amm^11
 8095^2^0^0^0^0^0.0000^0.0000^0^^1701:1:1,4092:1:1,8146:2:2,248697:1:1^
 8120^1^0^0^0^0^0.0000^0.0000^0^^11387:1:1^
 8127^2^0^0^0^0^0.0000^0.0000^0^^9639:2:2,12691:1:1^
+11562^1^0^33^33^1443^0.2629^0.7666^1^Drysnap Crawler^^
 252711^5^0^42^43^2652^0.4417^0.3515^5^Decrepit Pylon Protector^260348:1:1,260350:1:1,260351:1:1,260352:1:1,260354:1:1^
-255174^1^0^42^42^2652^0.4650^0.4594^1^Blind Screecher^260353:1:1^
+255174^1^0^41^42^2652^0.4650^0.4594^1^Blind Screecher^260353:1:1^
+255207^1^0^43^43^2652^0.4683^0.6069^1^Prowler^1686:1:1,12202:1:1,259461:1:1^
+263681^1^0^42^42^2652^0.4679^0.6064^1^Bear^8146:1:1^
 276401^1^0^43^43^2652^0.4580^0.3889^1^Nascent Pylon Protector^260349:1:1^
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
+@i^1686^Bristly Whisker
 @i^1701^Curved Basilisk Claw
 @i^2164^Gut Ripper
 @i^2455^Minor Mana Potion
@@ -153,10 +157,13 @@ GoldScout-export 9^3kizbl6r7amm^11
 @i^11418^Hollow Wing Bone
 @i^11973^Hematite Link of Arcane Protection
 @i^12037^Mystery Meat
+@i^12202^Tiger Meat
 @i^12203^Red Wolf Meat
 @i^12208^Tender Wolf Meat
 @i^12691^Pattern: Wildthorn Mail
 @i^13422^Stonescale Eel
+@i^13758^Raw Redgill
+@i^13759^Raw Nightfin Snapper
 @i^14259^Bloodwoven Boots of Spirit
 @i^14262^Bloodwoven Mitts of Shadow Wrath
 @i^14263^Bloodwoven Mask of the Owl
@@ -166,6 +173,9 @@ GoldScout-export 9^3kizbl6r7amm^11
 @i^14842^Tyrant's Shield
 @i^15612^Bonelink Gauntlets of Power
 @i^16043^Schematic: Thorium Rifle
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris Striker
+@i^16969^Savage Coast Blue Sailfin
 @i^16970^Misty Reed Mahi Mahi
 @i^17057^Shiny Fish Scales
 @i^18082^Zum'rah's Vexing Cane
@@ -186,6 +196,7 @@ GoldScout-export 9^3kizbl6r7amm^11
 @i^251404^Plans: Sentinel's Gloves
 @i^252909^Pattern: Charged Scorpid Belt
 @i^254096^Pattern: Gilded Gloves
+@i^259461^Partially Digested Collar
 @i^260348^Barely Legible Journal Entry, Page I
 @i^260349^Barely Legible Journal Entry, Page II
 @i^260350^Barely Legible Journal Entry, Page III
@@ -204,6 +215,7 @@ GoldScout-export 9^3kizbl6r7amm^11
 @i^279225^Vilebranch Totem
 @q^1520^0:15:0
 @q^1645^1:0:0
+@q^1686^0:15:0
 @q^1701^0:15:0
 @q^2164^4:2:0
 @q^2455^1:0:0
@@ -286,10 +298,13 @@ GoldScout-export 9^3kizbl6r7amm^11
 @q^11418^0:15:0
 @q^11973^2:4:0
 @q^12037^1:7:1
+@q^12202^1:7:1
 @q^12203^1:7:1
 @q^12208^1:7:1
 @q^12691^2:9:0
 @q^13422^1:7:1
+@q^13758^1:7:1
+@q^13759^1:7:1
 @q^14259^2:4:0
 @q^14262^2:4:0
 @q^14263^2:4:0
@@ -299,6 +314,9 @@ GoldScout-export 9^3kizbl6r7amm^11
 @q^14842^2:4:0
 @q^15612^2:4:0
 @q^16043^2:9:0
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
 @q^16970^1:12:0
 @q^17057^1:15:0
 @q^18082^3:2:0
@@ -319,6 +337,7 @@ GoldScout-export 9^3kizbl6r7amm^11
 @q^251404^3:9:0
 @q^252909^2:9:0
 @q^254096^3:9:0
+@q^259461^1:15:0
 @q^260348^1:15:0
 @q^260349^1:15:0
 @q^260350^1:15:0
@@ -341,6 +360,7 @@ GoldScout-export 9^3kizbl6r7amm^11
 @m^1429^Elwynn Forest
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
+@m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
@@ -1114,8 +1134,11 @@ GoldScout-export 9^3kizbl6r7amm^11
 @a^7858^194:3,195:1
 @a^7883^194:1
 @a^7996^269:1
+@a^11562^305:1
 @a^252711^128:3,148:1,149:1
 @a^255174^189:1
+@a^255207^249:1
+@a^263681^249:1
 @a^276401^149:1
 @t^285^1:155
 @t^2287^1:59
@@ -1147,11 +1170,14 @@ GoldScout-export 9^3kizbl6r7amm^11
 @t^7855^1:499
 @t^252711^4:242
 @t^255174^1:296
+@t^255207^1:2
 @t^276401^1:98
 @f^1413^0^20^204^3820:4:8,6303:4:4,6307:1:1,6358:3:3,6359:3:3,6361:2:2,21150:2:2,21151:1:1^232:20
 @f^1429^0^75^2^2455:1:1,6289:31:31,6291:41:41,6292:2:2^250:14,269:56,270:5
-@f^1434^0^9^150^6359:3:3,6362:1:1,8365:1:1,13422:3:5,21151:1:2^43:2,146:5,265:2
+@f^1434^0^12^150^6359:3:3,6362:2:2,8365:1:1,13422:5:9,16969:1:1,21151:1:2^43:2,146:5,265:5
 @f^1435^0^1^225^6362:1:1,16970:1:1^36:1
+@f^1443^0^18^225^4603:3:3,6358:2:2,6362:13:13,16968:1:1^305:18
+@f^1444^0^3^225^13758:2:2,13759:1:1,16967:1:1^212:3
 @f^1445^0^352^152^3820:4:7,4603:66:66,6355:2:2,6357:3:3,6358:53:53,6359:55:55,6362:161:161,21150:6:6,21151:2:3^50:11,70:10,71:4,72:19,92:32,112:17,132:8,152:9,172:242
 @f^1453^0^170^75^3385:1:1,6289:99:99,6291:25:25,6308:44:44,6310:1:1^271:170
 @l^0^enUS
