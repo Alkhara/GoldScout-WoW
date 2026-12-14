@@ -1,4 +1,4 @@
-GoldScout-export 10^npy6bq132in6^47
+GoldScout-export 10^npy6bq132in6^48
 36^1^0^11^12^1436^0.4903^0.3351^1^Harvest Golem^814:1:1,255010:1:1^
 95^4^0^11^12^1436^0.4519^0.2903^4^Defias Smuggler^2589:1:2,211787:1:1^
 114^27^0^14^15^1436^0.4953^0.2805^27^Harvest Watcher^732:9:9,814:6:6,1274:7:7,1497:1:1,3374:1:1,4361:1:1,211780:2:2,255007:10:10,255010:4:4^
@@ -139,8 +139,14 @@ GoldScout-export 10^npy6bq132in6^47
 2618^1^0^34^34^1417^0.5941^0.5967^1^Hammerfall Peon^4306:1:1^
 2619^1^0^34^35^1417^0.5965^0.5960^1^Hammerfall Grunt^^
 3560^5^0^33^34^1417^0.6844^0.6579^5^Healing Ward^^
-3752^3^0^29^30^1440^0.7868^0.4497^3^Xavian Rogue^2592:1:1,3770:1:1^
+3752^13^0^29^30^1440^0.7838^0.4522^13^Xavian Rogue^929:1:1,1780:1:1,2592:3:5,3770:1:1,4306:1:2^
+3754^5^0^28^29^1440^0.7867^0.4625^5^Xavian Betrayer^2592:1:1,3770:1:1,4306:1:1^
+3755^5^0^28^29^1440^0.7875^0.4618^5^Xavian Felsworn^1830:1:1,1831:1:1,4306:2:2,211853:1:1^
+3757^5^0^29^30^1440^0.7810^0.4540^5^Xavian Hellcaller^3770:1:1,4306:2:3^
+3767^2^0^27^28^1440^0.8110^0.5058^2^Bleakheart Trickster^1804:1:1^
 3791^1^0^29^30^1440^0.5054^0.3942^1^Terrowulf Shadow Weaver^^
+3807^1^0^30^30^1440^0.7564^0.7160^1^Forsaken Assassin^^
+4619^1^0^32^32^1440^0.7828^0.4292^1^Geltharis^4306:1:1,5461:1:1^
 6170^1^0^32^32^1431^0.7250^0.7370^1^Gutspill^3770:1:1^
 6412^1^0^24^25^1437^0.4969^0.5035^1^Skeleton^^
 14269^1^0^21^21^1433^0.5855^0.6369^1^Seeker Aqualon^6581:1:1,7070:1:1^
@@ -284,6 +290,7 @@ GoldScout-export 10^npy6bq132in6^47
 @i^1758^Reinforced Chain Gloves
 @i^1766^Canvas Cloak
 @i^1774^Brocade Cloak
+@i^1780^Cross-stitched Sandals
 @i^1783^Cross-stitched Gloves
 @i^1785^Cross-stitched Shoulderpads
 @i^1787^Patched Leather Belt
@@ -296,6 +303,7 @@ GoldScout-export 10^npy6bq132in6^47
 @i^1801^Rawhide Shoulderpads
 @i^1802^Rawhide Tunic
 @i^1803^Tough Leather Belt
+@i^1804^Tough Leather Boots
 @i^1805^Tough Leather Bracers
 @i^1807^Tough Leather Gloves
 @i^1809^Tough Leather Shoulderpads
@@ -309,6 +317,7 @@ GoldScout-export 10^npy6bq132in6^47
 @i^1822^Cedar Walking Stick
 @i^1824^Shiny War Axe
 @i^1828^Stone War Axe
+@i^1830^Long Bastard Sword
 @i^1831^Oaken War Staff
 @i^1962^Glowing Shadowhide Pendant
 @i^2070^Darnassian Bleu
@@ -452,6 +461,7 @@ GoldScout-export 10^npy6bq132in6^47
 @i^5135^Thin Black Claw
 @i^5136^Torn Furry Ear
 @i^5207^Opaque Wand
+@i^5461^Branch of Cenarius
 @i^5469^Strider Meat
 @i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
@@ -689,6 +699,7 @@ GoldScout-export 10^npy6bq132in6^47
 @q^1758^0:4:0
 @q^1766^0:4:0
 @q^1774^0:4:0
+@q^1780^0:4:0
 @q^1783^0:4:0
 @q^1785^0:4:0
 @q^1787^0:4:0
@@ -701,6 +712,7 @@ GoldScout-export 10^npy6bq132in6^47
 @q^1801^0:4:0
 @q^1802^0:4:0
 @q^1803^0:4:0
+@q^1804^0:4:0
 @q^1805^0:4:0
 @q^1807^0:4:0
 @q^1809^0:4:0
@@ -714,6 +726,7 @@ GoldScout-export 10^npy6bq132in6^47
 @q^1822^0:2:0
 @q^1824^0:2:0
 @q^1828^0:2:0
+@q^1830^0:2:0
 @q^1831^0:2:0
 @q^1962^1:12:0
 @q^2070^1:0:0
@@ -857,6 +870,7 @@ GoldScout-export 10^npy6bq132in6^47
 @q^5135^0:15:0
 @q^5136^0:15:0
 @q^5207^2:2:0
+@q^5461^1:12:0
 @q^5469^1:7:1
 @q^5523^1:7:0
 @q^5524^1:7:0
@@ -2664,8 +2678,14 @@ GoldScout-export 10^npy6bq132in6^47
 @a^2618^231:1
 @a^2619^231:1
 @a^3560^253:1,273:3,293:1
-@a^3752^175:2,195:1
+@a^3752^175:5,195:8
+@a^3754^195:5
+@a^3755^195:4,196:1
+@a^3757^175:1,195:4
+@a^3767^216:2
 @a^3791^150:1
+@a^3807^295:1
+@a^4619^175:1
 @a^6170^294:1
 @a^6412^209:1
 @a^14269^251:1
@@ -2816,7 +2836,13 @@ GoldScout-export 10^npy6bq132in6^47
 @t^2589^25:1563
 @t^2619^1:56
 @t^3560^5:247
-@t^3752^2:59
+@t^3752^12:627
+@t^3754^5:181
+@t^3755^5:810
+@t^3757^5:227
+@t^3767^1:1
+@t^3807^1:186
+@t^4619^1:21
 @t^6170^1:30
 @t^6412^1:75
 @t^14269^1:108
