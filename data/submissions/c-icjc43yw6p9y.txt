@@ -1,4 +1,4 @@
-GoldScout-export 9^icjc43yw6p9y^2
+GoldScout-export 9^icjc43yw6p9y^3
 40^6^0^6^7^1429^0.6149^0.5392^6^Kobold Miner^118:1:1,1415:1:1,2589:2:3,2645:1:1,211787:1:1^
 46^4^0^9^10^1429^0.8004^0.4692^4^Murloc Forager^779:2:2,1412:1:1,250366:1:1^
 61^1^0^11^11^1429^0.2873^0.5896^1^Thuros Lightfingers^2589:1:1,6202:1:1,8180:1:1^
@@ -15,6 +15,9 @@ GoldScout-export 9^icjc43yw6p9y^2
 478^26^0^9^10^1429^0.4470^0.6779^26^Riverpaw Outrunner^117:2:2,159:1:1,781:2:2,782:5:5,1307:1:1,1411:1:1,2589:10:15,4561:1:1,6267:1:1,7350:1:1,9742:1:1^
 732^2^0^9^10^1429^0.8016^0.5659^2^Murloc Lurker^4663:1:1,6303:1:2^
 822^4^0^8^9^1429^0.6912^0.7305^4^Young Forest Bear^7073:2:2,7074:2:2,211786:1:1^
+1984^4^0^1^2^1438^0.5654^0.4458^4^Young Thistle Boar^1368:1:1,1372:1:1,1378:1:1,4865:3:3,7098:2:2^
+1988^15^0^2^3^1438^0.5612^0.4534^15^Grell^117:5:5,159:2:2,1366:2:2,1367:1:1,1368:1:1,1370:1:1,1380:1:1,2589:3:3,2653:2:2,3297:8:8^
+2031^7^0^1^1^1438^0.6042^0.4300^7^Young Nightsaber^1374:1:1,1378:1:1,4865:3:3,7073:2:2,7074:3:3^
 248278^1^0^11^11^1429^0.7651^0.8644^1^Croaky^159:1:1,247826:1:1^
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
@@ -29,6 +32,14 @@ GoldScout-export 9^icjc43yw6p9y^2
 @i^1006^Brass Collar
 @i^1019^Red Linen Bandana
 @i^1307^Gold Pickup Schedule
+@i^1366^Ragged Leather Pants
+@i^1367^Ragged Leather Boots
+@i^1368^Ragged Leather Gloves
+@i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
+@i^1374^Frayed Shoes
+@i^1378^Frayed Pants
+@i^1380^Frayed Robe
 @i^1411^Withered Staff
 @i^1412^Crude Bastard Sword
 @i^1414^Cracked Sledge
@@ -44,18 +55,22 @@ GoldScout-export 9^icjc43yw6p9y^2
 @i^2589^Linen Cloth
 @i^2645^Loose Chain Gloves
 @i^2646^Loose Chain Pants
+@i^2653^Flimsy Chain Gloves
 @i^2672^Stringy Wolf Meat
 @i^3013^Scroll of Protection
+@i^3297^Fel Moss
 @i^3299^Fractured Canine
 @i^3370^Patchwork Belt
 @i^4561^Scalping Tomahawk of the Whale
 @i^4659^Warrior's Girdle
 @i^4663^Journeyman's Belt
+@i^4865^Ruined Pelt
 @i^6202^Fingerless Gloves
 @i^6267^Disciple's Pants of the Owl
 @i^6303^Raw Slitherskin Mackerel
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7098^Splintered Tusk
 @i^7350^Disciple's Bracers
 @i^8180^Hunting Bow
 @i^9742^Simple Cord
@@ -77,6 +92,14 @@ GoldScout-export 9^icjc43yw6p9y^2
 @q^1006^1:12:0
 @q^1019^1:12:0
 @q^1307^1:12:0
+@q^1366^0:4:0
+@q^1367^0:4:0
+@q^1368^0:4:0
+@q^1370^0:4:0
+@q^1372^0:4:0
+@q^1374^0:4:0
+@q^1378^0:4:0
+@q^1380^0:4:0
 @q^1411^0:2:0
 @q^1412^0:2:0
 @q^1414^0:2:0
@@ -92,18 +115,22 @@ GoldScout-export 9^icjc43yw6p9y^2
 @q^2589^1:7:1
 @q^2645^0:4:0
 @q^2646^0:4:0
+@q^2653^0:4:0
 @q^2672^1:7:1
 @q^3013^1:0:0
+@q^3297^1:12:0
 @q^3299^0:15:0
 @q^3370^0:4:0
 @q^4561^2:2:0
 @q^4659^1:4:0
 @q^4663^1:4:0
+@q^4865^0:15:0
 @q^6202^2:4:0
 @q^6267^2:4:0
 @q^6303^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7098^0:15:0
 @q^7350^1:4:0
 @q^8180^2:2:0
 @q^9742^1:4:0
@@ -113,6 +140,7 @@ GoldScout-export 9^icjc43yw6p9y^2
 @q^250366^1:9:0
 @q^281993^2:4:0
 @m^1429^Elwynn Forest
+@m^1438^Teldrassil
 @c^724^
 @c^733^
 @c^787^
@@ -456,6 +484,9 @@ GoldScout-export 9^icjc43yw6p9y^2
 @a^478^154:1,173:5,175:1,193:3,213:1,325:5,345:10
 @a^732^235:1,236:1
 @a^822^255:1,312:2,314:1
+@a^1984^171:3,191:1
+@a^1988^171:3,191:12
+@a^2031^171:2,172:4,191:1
 @a^248278^355:1
 @t^40^6:161
 @t^46^4:87
@@ -472,5 +503,8 @@ GoldScout-export 9^icjc43yw6p9y^2
 @t^478^25:1037
 @t^732^2:118
 @t^822^4:172
+@t^1984^3:77
+@t^1988^15:266
+@t^2031^7:519
 @t^248278^1:412
 @l^0^enUS
