@@ -1,4 +1,4 @@
-GoldScout-export 9^2crdir5pykiq^65
+GoldScout-export 9^2crdir5pykiq^66
 92^5^0^39^40^1418^0.1468^0.3485^5^Felselementar^4552:1:1,4627:3:3,4784:1:1^
 154^2^0^16^17^1436^0.6002^0.5260^2^Großer Fleischreißer^729:2:2,3399:1:1,4775:1:1,4776:1:1,6889:1:1,17056:1:1^
 299^1^0^1^1^1429^0.4406^0.5970^1^Junger Wolf^4865:1:1^
@@ -137,12 +137,14 @@ GoldScout-export 9^2crdir5pykiq^65
 4378^11^0^36^37^1445^0.3481^0.2184^11^Graunebelremit^1074:1:1,4585:2:2,5884:8:11,10285:1:1,12205:4:4^
 4379^8^0^38^39^1445^0.3145^0.2231^8^Graunebelseidenspinner^1074:1:1,4337:1:1,4585:3:3,5884:1:3,12205:3:3^
 4382^1^0^35^36^1445^0.4989^0.2288^1^Moderrankenkrabbler^^
-4389^2^0^41^42^1445^0.5966^0.5507^2^Düsterdrescher^2608:1:1,7973:1:1^
+4389^28^0^41^43^1445^0.6021^0.5832^28^Düsterdrescher^2608:7:7,5516:10:10,5637:1:1,6362:7:12,7973:8:8,213545:2:2^
+4390^1^0^43^43^1445^0.6446^0.5886^1^Alter Düsterdrescher^7973:1:1^
 4392^1^0^39^39^1445^0.5074^0.5565^1^Ätzender Sumpfbrühschlammer^3671:1:1,20766:1:1,280203:1:1^
 4393^2^0^39^41^1445^0.5097^0.5716^2^Säurehaltiger Sumpfbrühschlammer^3676:1:1^
 4396^2^0^36^37^1445^0.6470^0.4154^2^Schlammpanzerschildkröte^3712:2:2,4556:1:1,5883:1:1^
 4397^3^0^37^38^1445^0.6453^0.4092^3^Dornenschlammpanzer^3712:2:2,4555:3:3^
-4402^1^0^41^41^1445^0.5373^0.3831^1^Matschpanzerschnappklaue^^
+4399^1^0^43^43^1445^0.6002^0.5816^1^Schlammpanzerbohrer^4556:1:1,7973:1:1^
+4402^1^0^40^41^1445^0.5373^0.3831^1^Matschpanzerschnappklaue^^
 4411^2^0^36^37^1445^0.4770^0.2671^2^Dunkelzahnlauerer^213543:1:1,213547:1:1^
 4413^9^0^35^36^1445^0.5217^0.2827^9^Dunkelzahnspinne^1074:1:1,4337:1:1,4585:4:4,10285:1:1,12205:5:5^
 4415^16^0^40^41^1445^0.5199^0.5312^16^Riesige Dunkelzahnspinne^1074:3:3,4337:3:3,4585:9:9,5637:2:2,10285:3:3,12205:6:6^
@@ -474,6 +476,7 @@ GoldScout-export 9^2crdir5pykiq^65
 @i^5207^Undurchsichtiger Zauberstab
 @i^5427^Kunstlose Taschenuhr
 @i^5431^Leerer Flachmann
+@i^5516^Dreschadonfangzahn
 @i^5523^Kleine rankenfüßige Muschel
 @i^5524^Dickschalige Muschel
 @i^5566^Zerbrochenes Geweih
@@ -496,6 +499,7 @@ GoldScout-export 9^2crdir5pykiq^65
 @i^6300^Hüllenfragment
 @i^6302^Zierlicher Insektenflügel
 @i^6308^Roher Stoppelfühlerwels
+@i^6362^Roher Steinschuppenkabeljau
 @i^6382^Waldleder-Gürtel
 @i^6410^Insignien-Armschienen
 @i^6438^Glanzlose Elementararmschiene
@@ -847,6 +851,7 @@ GoldScout-export 9^2crdir5pykiq^65
 @q^5207^2:2:0
 @q^5427^0:15:0
 @q^5431^0:15:0
+@q^5516^0:2:0
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5566^0:15:0
@@ -869,6 +874,7 @@ GoldScout-export 9^2crdir5pykiq^65
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6308^1:7:1
+@q^6362^1:7:1
 @q^6382^2:4:0
 @q^6410^2:4:0
 @q^6438^0:15:0
@@ -1910,11 +1916,13 @@ GoldScout-export 9^2crdir5pykiq^65
 @a^4378^86:9,87:2
 @a^4379^86:8
 @a^4382^89:1
-@a^4389^211:1,231:1
+@a^4389^211:4,212:4,231:3,232:8,251:4,252:2,272:3
+@a^4390^232:1
 @a^4392^230:1
 @a^4393^229:1,230:1
 @a^4396^172:2
 @a^4397^152:1,172:2
+@a^4399^232:1
 @a^4402^150:1
 @a^4411^88:1,130:1
 @a^4413^67:1,71:1,109:1,110:2,130:1,131:2,151:1
@@ -2042,11 +2050,13 @@ GoldScout-export 9^2crdir5pykiq^65
 @t^3282^2:3
 @t^3284^1:4
 @t^3445^1:83
-@t^4389^1:124
+@t^4389^25:2293
+@t^4390^1:233
 @t^4392^1:59
 @t^4393^2:581
 @t^4396^1:22
 @t^4397^2:64
+@t^4399^1:85
 @t^4402^1:42
 @t^4413^2:252
 @t^4415^15:941
