@@ -1,4 +1,4 @@
-GoldScout-export 11^jol4ey2gho8m^17
+GoldScout-export 11^jol4ey2gho8m^19
 1806^8^0^54^55^1422^0.6431^0.3831^8^Vile Slime^3671:1:1,3949:1:1,3973:1:1,20763:2:2^
 1812^3^0^55^56^1422^0.6411^0.3821^3^Rotting Behemoth^^
 1816^5^0^55^56^1422^0.6568^0.4830^5^Diseased Grizzly^11408:2:2,11409:3:3,11410:2:2^
@@ -12,8 +12,8 @@ GoldScout-export 11^jol4ey2gho8m^17
 6527^30^0^51^52^1449^0.5725^0.2931^30^Tar Creeper^2447:1:1,3996:1:1,8948:3:3,10286:4:4,11018:7:7,12803:1:1,262890:1:1^
 6556^2^0^48^50^1449^0.7357^0.3969^2^Muculent Ooze^^
 6560^51^0^60^61^1449^0.5561^0.3561^51^Stone Guardian^3947:1:1,3972:1:1,3976:1:1,4552:12:12,4554:6:6,7076:3:3,7912:17:25,8081:1:1,8150:13:13,11018:5:5,12809:18:18,13819:1:1,13821:2:2,248695:1:1,248698:1:1^
-7105^8^0^49^50^1448^0.4195^0.8694^8^Jadefire Satyr^4338:3:8^
-7109^4^0^50^51^1448^0.4219^0.8705^4^Jadefire Felsworn^4338:3:9^
+7105^33^0^49^50^1448^0.4205^0.8669^33^Jadefire Satyr^1645:1:1,3928:1:1,4338:10:21,12662:1:1,14913:1:1^
+7109^28^0^50^51^1448^0.4226^0.8668^28^Jadefire Felsworn^4338:9:21,4419:1:1,4599:1:1,6149:2:2,12662:3:3,14256:2:4^
 8257^3^0^40^40^1422^0.6237^0.3747^3^Oozeling^^
 9162^1^0^49^50^1449^0.7389^0.3756^1^Young Diemetradon^5133:1:1^
 9165^2^0^48^49^1449^0.7092^0.3458^2^Fledgling Pterrordax^5128:1:1,5133:1:1^
@@ -47,6 +47,7 @@ GoldScout-export 11^jol4ey2gho8m^17
 @i^765^Silverleaf
 @i^785^Mageroyal
 @i^1074^Hard Spider Leg Tip
+@i^1645^Moonberry Juice
 @i^2447^Peacebloom
 @i^2450^Briarthorn
 @i^2452^Swiftthistle
@@ -65,10 +66,12 @@ GoldScout-export 11^jol4ey2gho8m^17
 @i^3996^Laminated Scale Gloves
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
+@i^4419^Scroll of Intellect III
 @i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4585^Dripping Spider Mandible
 @i^4587^Tribal Raptor Feathers
+@i^4599^Cured Ham Steak
 @i^4606^Spongy Morel
 @i^4607^Delicious Cave Mold
 @i^4608^Raw Black Truffle
@@ -101,6 +104,7 @@ GoldScout-export 11^jol4ey2gho8m^17
 @i^11977^Serpentine Loop of the Channeler
 @i^12184^Raptor Flesh
 @i^12205^White Spider Meat
+@i^12662^Demonic Rune
 @i^12803^Living Essence
 @i^12809^Guardian Stone
 @i^13443^Superior Mana Potion
@@ -113,7 +117,9 @@ GoldScout-export 11^jol4ey2gho8m^17
 @i^13823^Stout War Staff
 @i^13824^Recurve Long Bow
 @i^14227^Ironweb Spider Silk
+@i^14256^Felcloth
 @i^14787^Khan's Mantle
+@i^14913^Jade Greaves of Agility
 @i^15175^Potent Helmet of the Beast
 @i^15271^Colossal Great Axe of the Physician
 @i^15420^Ironfeather
@@ -130,6 +136,7 @@ GoldScout-export 11^jol4ey2gho8m^17
 @q^765^1:7:1
 @q^785^1:7:1
 @q^1074^0:15:0
+@q^1645^1:0:0
 @q^2447^1:7:1
 @q^2450^1:7:1
 @q^2452^1:7:1
@@ -148,10 +155,12 @@ GoldScout-export 11^jol4ey2gho8m^17
 @q^3996^0:4:0
 @q^4337^1:7:1
 @q^4338^1:7:1
+@q^4419^1:0:0
 @q^4552^0:15:0
 @q^4554^0:15:0
 @q^4585^0:15:0
 @q^4587^0:15:0
+@q^4599^1:0:0
 @q^4606^1:0:0
 @q^4607^1:0:0
 @q^4608^1:0:0
@@ -184,6 +193,7 @@ GoldScout-export 11^jol4ey2gho8m^17
 @q^11977^2:4:0
 @q^12184^1:7:1
 @q^12205^1:7:1
+@q^12662^2:7:1
 @q^12803^2:7:1
 @q^12809^2:7:1
 @q^13443^1:0:0
@@ -196,7 +206,9 @@ GoldScout-export 11^jol4ey2gho8m^17
 @q^13823^0:2:0
 @q^13824^0:2:0
 @q^14227^1:7:1
+@q^14256^1:7:1
 @q^14787^2:4:0
+@q^14913^2:4:0
 @q^15175^2:4:0
 @q^15271^2:2:0
 @q^15420^1:7:1
@@ -1231,8 +1243,8 @@ GoldScout-export 11^jol4ey2gho8m^17
 @a^6527^91:3,92:4,93:2,111:4,112:2,129:5,131:4,132:3,149:3
 @a^6556^154:2
 @a^6560^87:1,88:2,91:1,107:1,108:3,128:2,129:2,131:3,133:1,148:2,149:7,150:3,151:7,152:3,153:1,154:8,172:1,173:2,194:1
-@a^7105^348:8
-@a^7109^348:4
+@a^7105^328:4,347:2,348:27
+@a^7109^328:3,347:1,348:24
 @a^8257^152:3
 @a^9162^154:1
 @a^9165^133:1,134:1
@@ -1261,8 +1273,8 @@ GoldScout-export 11^jol4ey2gho8m^17
 @t^6527^29:1788
 @t^6556^2:305
 @t^6560^43:8206
-@t^7105^7:219
-@t^7109^4:60
+@t^7105^32:1058
+@t^7109^26:866
 @t^8257^3:220
 @t^9162^1:42
 @t^9165^2:301
