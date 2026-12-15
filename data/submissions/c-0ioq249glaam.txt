@@ -1,4 +1,4 @@
-GoldScout-export 9^0ioq249glaam^7
+GoldScout-export 9^0ioq249glaam^8
 667^5^0^39^40^1434^0.4620^0.3834^5^Skullsplitter Warrior^1477:1:1,1520:1:1,2749:1:1,3784:1:1,8151:1:1,8153:1:3^
 670^1^0^42^42^1434^0.4585^0.4096^1^Skullsplitter Witch Doctor^3942:1:1,4338:1:2^
 674^21^0^40^41^1434^0.4144^0.4362^21^Venture Co. Strip Miner^1630:9:9,1708:2:2,2730:1:1,2836:1:4,3771:1:1,3917:6:6,4306:9:22,9909:1:1^
@@ -33,6 +33,8 @@ GoldScout-export 9^0ioq249glaam^7
 3825^5^0^27^28^1440^0.5727^0.3969^5^Ghostpaw Alpha^1015:4:4,5635:1:1,5637:1:1^
 3834^4^0^27^28^1440^0.5740^0.3942^4^Crazed Ancient^^
 3919^4^0^26^27^1440^0.5929^0.4132^4^Withered Ancient^765:1:1^
+255898^8^0^38^39^2548^0.7312^0.6733^8^Murloc Oracle^5524:2:2^
+256801^12^0^40^41^2548^0.7324^0.6588^12^Murloc Warrior^3928:2:2,4424:1:1,4637:1:1,5524:6:6^
 @i^765^Silverleaf
 @i^770^Pointy Crocolisk Tooth
 @i^1015^Lean Wolf Flank
@@ -67,6 +69,7 @@ GoldScout-export 9^0ioq249glaam^7
 @i^3794^Interlaced Bracers
 @i^3917^Singing Blue Crystal
 @i^3919^Mistvale Giblets
+@i^3928^Superior Healing Potion
 @i^3942^Crochet Shoulderpads
 @i^3986^Protective Pavise
 @i^4027^Catelyn's Blade
@@ -76,10 +79,12 @@ GoldScout-export 9^0ioq249glaam^7
 @i^4097^Chipped Gorilla Tooth
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
+@i^4424^Scroll of Spirit III
 @i^4461^Raptor Hide
 @i^4586^Smooth Raptor Skin
 @i^4587^Tribal Raptor Feathers
 @i^4634^Iron Lockbox
+@i^4637^Steel Lockbox
 @i^4726^Chief Brigadier Cloak
 @i^5079^Cold Basilisk Eye
 @i^5119^Fine Loose Hair
@@ -87,6 +92,7 @@ GoldScout-export 9^0ioq249glaam^7
 @i^5213^Scorching Wand
 @i^5469^Strider Meat
 @i^5471^Stag Meat
+@i^5524^Thick-shelled Clam
 @i^5566^Broken Antler
 @i^5635^Sharp Claw
 @i^5637^Large Fang
@@ -159,6 +165,7 @@ GoldScout-export 9^0ioq249glaam^7
 @q^3794^0:4:0
 @q^3917^1:12:0
 @q^3919^1:12:0
+@q^3928^1:0:0
 @q^3942^0:4:0
 @q^3986^0:4:0
 @q^4027^1:12:0
@@ -168,10 +175,12 @@ GoldScout-export 9^0ioq249glaam^7
 @q^4097^0:15:0
 @q^4306^1:7:1
 @q^4338^1:7:1
+@q^4424^1:0:0
 @q^4461^1:7:1
 @q^4586^0:15:0
 @q^4587^0:15:0
 @q^4634^2:15:0
+@q^4637^2:15:0
 @q^4726^2:4:0
 @q^5079^2:4:0
 @q^5119^0:15:0
@@ -179,6 +188,7 @@ GoldScout-export 9^0ioq249glaam^7
 @q^5213^2:2:0
 @q^5469^1:7:1
 @q^5471^1:7:1
+@q^5524^1:7:0
 @q^5566^0:15:0
 @q^5635^1:7:1
 @q^5637^1:7:1
@@ -220,6 +230,7 @@ GoldScout-export 9^0ioq249glaam^7
 @m^1434^Stranglethorn Vale
 @m^1439^Darkshore
 @m^1440^Ashenvale
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -1015,6 +1026,8 @@ GoldScout-export 9^0ioq249glaam^7
 @a^3825^151:2,170:1,171:2
 @a^3834^151:3,171:1
 @a^3919^152:1,171:2,172:1
+@a^255898^254:1,274:6,294:1
+@a^256801^254:3,274:9
 @t^667^5:248
 @t^670^1:32
 @t^674^21:1000
@@ -1047,4 +1060,6 @@ GoldScout-export 9^0ioq249glaam^7
 @t^3825^5:288
 @t^3834^4:252
 @t^3919^4:564
+@t^255898^7:319
+@t^256801^12:694
 @l^0^enUS
