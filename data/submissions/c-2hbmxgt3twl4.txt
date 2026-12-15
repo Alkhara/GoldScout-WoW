@@ -1,4 +1,4 @@
-GoldScout-export 9^2hbmxgt3twl4^19
+GoldScout-export 9^2hbmxgt3twl4^20
 1120^1^0^7^7^1426^0.7083^0.3735^1^Frostmane Troll^^
 1501^8^0^1^1^1420^0.3357^0.6426^8^Mindless Zombie^1377:1:1,1378:1:1,3363:1:1,4604:1:1^
 1502^9^0^1^2^1420^0.3319^0.6390^9^Wretched Zombie^159:1:1,1380:1:1,2211:1:1,2589:3:3,4604:1:1^
@@ -8,6 +8,10 @@ GoldScout-export 9^2hbmxgt3twl4^19
 1507^3^0^3^4^1420^0.3710^0.6952^3^Scarlet Initiate^2070:1:1,2589:1:1,3266:3:3,3363:1:1^
 1508^7^0^1^1^1420^0.3083^0.6105^7^Young Scavenger^2652:1:1,2653:1:1,3265:6:6,3365:1:1,4865:3:3,7073:5:5,7074:1:1^
 1512^8^0^1^2^1420^0.3021^0.6336^8^Duskbat^1376:1:1,1380:1:1,3264:6:6,4865:2:2,7073:5:5,7074:2:2^
+1525^1^1^6^6^1420^0.5500^0.5054^1^Rotting Dead^2589:1:2,2855:1:1^
+1526^2^1^6^7^1420^0.5465^0.5411^2^Ravaged Corpse^1412:1:1,2855:1:1,3373:1:1^
+1547^2^0^5^6^1420^0.5936^0.5511^2^Decrepit Darkhound^2672:1:1,2858:1:1,278243:1:1^
+1553^3^0^6^7^1420^0.5725^0.5387^3^Greater Duskbat^4865:1:1,6293:2:2,12223:1:1,278242:2:2^
 1667^1^1^5^5^1420^0.3653^0.6899^1^Meven Korgal^2211:1:1,3266:1:1^4540:1:1
 1890^12^0^2^3^1420^0.3263^0.6008^12^Rattlecage Skeleton^159:1:1,1364:1:1,2211:1:1,2589:3:3,2652:2:2,4604:2:2^
 1919^1^1^5^5^1420^0.3663^0.6134^1^Samuel Fipps^1378:1:1,2589:1:1,16333:1:1^
@@ -135,6 +139,7 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
+@i^1412^Crude Bastard Sword
 @i^1476^Snapped Spider Limb
 @i^2070^Darnassian Bleu
 @i^2211^Bent Large Shield
@@ -145,11 +150,15 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @i^2652^Flimsy Chain Cloak
 @i^2653^Flimsy Chain Gloves
 @i^2656^Flimsy Chain Vest
+@i^2672^Stringy Wolf Meat
+@i^2855^Putrid Claw
+@i^2858^Darkhound Blood
 @i^3264^Duskbat Wing
 @i^3265^Scavenger Paw
 @i^3266^Scarlet Armband
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
+@i^3373^Patchwork Bracers
 @i^3944^Twill Belt
 @i^3946^Twill Bracers
 @i^3947^Twill Cloak
@@ -181,6 +190,7 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @i^4865^Ruined Pelt
 @i^5758^Mithril Lockbox
 @i^5759^Thorium Lockbox
+@i^6293^Dried Bat Blood
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6530^Nightcrawlers
@@ -239,6 +249,7 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @i^12205^White Spider Meat
 @i^12208^Tender Wolf Meat
 @i^12219^Unadorned Seal of Ascension
+@i^12223^Meaty Bat Wing
 @i^12335^Gemstone of Smolderthorn
 @i^12337^Gemstone of Bloodaxe
 @i^12382^Key to the City
@@ -320,6 +331,8 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @i^262890^Sealed Artisan's Writ
 @i^278204^Wildkeeper's Cord
 @i^278212^Mantle of the Greatstag
+@i^278242^Duskbat Wing Membrane
+@i^278243^Darkhound Hide
 @i^281017^Scroll: KEEP CLEF FOCI
 @q^159^1:0:0
 @q^1074^0:15:0
@@ -333,6 +346,7 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @q^1377^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
+@q^1412^0:2:0
 @q^1476^0:15:0
 @q^2070^1:0:0
 @q^2211^0:4:0
@@ -343,11 +357,15 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @q^2652^0:4:0
 @q^2653^0:4:0
 @q^2656^0:4:0
+@q^2672^1:7:1
+@q^2855^1:12:0
+@q^2858^1:12:0
 @q^3264^1:12:0
 @q^3265^1:12:0
 @q^3266^1:12:0
 @q^3363^0:4:0
 @q^3365^0:4:0
+@q^3373^0:4:0
 @q^3944^0:4:0
 @q^3946^0:4:0
 @q^3947^0:4:0
@@ -379,6 +397,7 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @q^4865^0:15:0
 @q^5758^2:15:0
 @q^5759^2:15:0
+@q^6293^0:15:0
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6530^1:0:0
@@ -437,6 +456,7 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @q^12205^1:7:1
 @q^12208^1:7:1
 @q^12219^1:12:0
+@q^12223^1:7:1
 @q^12335^2:12:0
 @q^12337^2:12:0
 @q^12382^2:13:0
@@ -518,6 +538,8 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @q^262890^3:0:0
 @q^278204^4:4:0
 @q^278212^4:4:0
+@q^278242^1:12:0
+@q^278243^1:12:0
 @q^281017^1:0:0
 @m^1419^Blasted Lands
 @m^1420^Tirisfal Glades
@@ -568,6 +590,10 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @a^1507^267:3
 @a^1508^225:1,226:3,246:2,265:1
 @a^1512^226:2,245:1,246:1,265:3,266:1
+@a^1525^211:1
+@a^1526^210:1,231:1
+@a^1547^211:1,232:1
+@a^1553^211:2,231:1
 @a^1667^267:1
 @a^1890^226:4,246:8
 @a^1919^247:1
@@ -606,6 +632,10 @@ GoldScout-export 9^2hbmxgt3twl4^19
 @t^1507^3:376
 @t^1508^7:110
 @t^1512^8:250
+@t^1525^1:25
+@t^1526^1:64
+@t^1547^2:607
+@t^1553^3:278
 @t^1667^1:22
 @t^1890^12:211
 @t^1919^1:58
