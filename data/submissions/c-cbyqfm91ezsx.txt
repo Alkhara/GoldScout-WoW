@@ -1,4 +1,4 @@
-GoldScout-export 9^cbyqfm91ezsx^55
+GoldScout-export 9^cbyqfm91ezsx^56
 3^23^0^24^25^1431^0.2370^0.3849^23^Flesh Eater^884:1:1,887:4:4,1129:8:8,1205:2:2,1777:1:1,2589:1:1,2592:5:8,3065:1:1,4306:1:1,4606:1:1,5529:2:2,6530:5:5^
 48^20^0^21^22^1431^0.7983^0.7008^20^Skeletal Warrior^929:1:1,2378:5:5,2592:9:12,3379:1:1,3385:1:1,4568:1:1,4606:1:1^
 154^1^0^17^17^1436^0.6139^0.5477^1^Greater Fleshripper^729:1:1,4775:1:1,6889:1:1^
@@ -261,7 +261,10 @@ GoldScout-export 9^cbyqfm91ezsx^55
 255068^1^0^0^0^1416^0.0000^0.0000^0^^1205:1:1,1759:1:1^
 255069^3^0^0^0^1416^0.0000^0.0000^0^^1809:1:1,1825:1:1,2592:1:2^
 255072^1^0^0^0^1416^0.0000^0.0000^0^^^
-255770^1^0^37^37^2548^0.1986^0.6826^1^Redridge Mystic^^
+255769^2^0^37^38^2548^0.1752^0.7181^2^Redridge Brute^^
+255770^10^0^36^37^2548^0.1829^0.7044^10^Redridge Mystic^3402:2:2,3778:1:1,3799:1:1,4338:1:1,7447:1:1^
+255772^9^0^36^37^2548^0.1796^0.7090^9^Redridge Trapper^4306:3:8,4338:1:1,9355:1:1,20763:1:1^
+255906^1^0^40^40^2548^0.1652^0.7274^1^Snargl^265357:1:1^
 256798^14^0^37^38^2548^0.4615^0.4846^14^Twilight Neophyte^4306:4:7,5429:1:1,6438:2:2,266425:5:11,267073:5:8^
 256952^16^0^39^40^2548^0.4873^0.5324^16^Twilight Raider^3671:1:1,4306:7:13,4338:1:1,5429:1:1,5431:1:1^
 257017^1^0^37^38^2548^0.4455^0.4707^1^Twilight Worg^4582:1:1^
@@ -489,6 +492,7 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @i^3716^Murloc Head
 @i^3770^Mutton Chop
 @i^3771^Wild Hog Shank
+@i^3778^Taut Compound Bow
 @i^3783^Light Scimitar
 @i^3787^Stone Club
 @i^3793^Interlaced Boots
@@ -601,12 +605,14 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @i^7365^Gnoam Sprecklesprocket
 @i^7419^Phalanx Cloak of the Eagle
 @i^7439^Sentinel Breastplate of the Channeler
+@i^7447^Sentinel Bracers of the Channeler
 @i^8146^Wicked Claw
 @i^8183^Precision Bow
 @i^8184^Firestarter
 @i^8186^Dire Wand
 @i^9293^Recipe: Magic Resistance Potion
 @i^9308^Grime-Encrusted Object
+@i^9355^Hoop Earring
 @i^9435^Reticulated Bone Gauntlets
 @i^9751^Nomad Sandals
 @i^9782^Bandit Jerkin of the Falcon
@@ -644,6 +650,7 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^20763^Broken Weapon
 @i^211784^Scroll: WUBBA WUBBA
 @i^211853^Scroll: VOCE WELL
 @i^211854^Scroll: OMIT KESA
@@ -673,6 +680,7 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @i^254432^Carved Centaur Totem
 @i^255723^Manual: Greater Healing Potion
 @i^262888^Sealed Journeyman's Writ
+@i^265357^Snargl's Snout
 @i^265738^Sootfur's Pelt
 @i^266157^Jumbo Crawfish Shell
 @i^266425^Twilight Charm
@@ -891,6 +899,7 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @q^3716^1:12:0
 @q^3770^1:0:0
 @q^3771^1:0:0
+@q^3778^0:2:0
 @q^3783^0:2:0
 @q^3787^0:2:0
 @q^3793^0:4:0
@@ -1003,12 +1012,14 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @q^7365^1:12:0
 @q^7419^2:4:0
 @q^7439^2:4:0
+@q^7447^2:4:0
 @q^8146^1:7:1
 @q^8183^2:2:0
 @q^8184^2:2:0
 @q^8186^2:2:0
 @q^9293^2:9:0
 @q^9308^1:12:0
+@q^9355^0:15:0
 @q^9435^3:4:0
 @q^9751^1:4:0
 @q^9782^2:4:0
@@ -1046,6 +1057,7 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^20763^0:15:0
 @q^211784^1:0:0
 @q^211853^1:0:0
 @q^211854^1:0:0
@@ -1075,6 +1087,7 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @q^254432^2:15:0
 @q^255723^2:9:0
 @q^262888^3:0:0
+@q^265357^1:12:0
 @q^265738^1:12:0
 @q^266157^1:12:0
 @q^266425^1:12:0
@@ -1508,7 +1521,10 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @a^14270^206:1
 @a^185335^327:1
 @a^254560^169:1,189:7,208:1,209:4
-@a^255770^263:1
+@a^255769^283:2
+@a^255770^263:2,283:7,284:1
+@a^255772^263:2,283:6,284:1
+@a^255906^283:1
 @a^256798^169:4,188:1,189:4,208:2,209:3
 @a^256952^189:6,209:2,229:4,230:4
 @a^257017^188:1
@@ -1610,6 +1626,8 @@ GoldScout-export 9^cbyqfm91ezsx^55
 @t^6208^1:234
 @t^6221^5:372
 @t^254560^9:456
+@t^255770^1:30
+@t^255772^1:50
 @t^256798^10:915
 @t^256952^12:943
 @t^258522^1:204

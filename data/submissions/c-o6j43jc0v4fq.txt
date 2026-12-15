@@ -1,4 +1,4 @@
-GoldScout-export 11^o6j43jc0v4fq^30
+GoldScout-export 11^o6j43jc0v4fq^31
 587^10^0^33^34^1434^0.3160^0.1774^10^Bloodscalp Warrior^1520:1:1,2734:2:2,2748:1:1,3901:2:2,3915:4:4,4306:3:3^
 588^4^0^34^35^1434^0.2590^0.1084^4^Bloodscalp Scout^2725:1:1,2751:1:1,3915:2:2,4306:2:2^
 595^1^0^34^34^1434^0.2756^0.1173^1^Bloodscalp Hunter^1529:1:1^
@@ -141,6 +141,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 5249^17^0^40^41^1444^0.7315^0.3650^17^Woodpaw Mongrel^3782:1:1,4306:2:3,4338:3:4,4599:1:1,4637:1:1,9237:2:2^
 5251^16^0^41^42^1444^0.7324^0.3705^16^Woodpaw Trapper^4306:4:6,4338:6:8,4421:1:1,9237:4:4,262889:1:1^
 5253^9^0^41^42^1444^0.7305^0.3587^9^Woodpaw Brute^3928:1:1,3936:1:1,4306:2:3,4338:2:3,9237:2:2^
+5278^10^0^43^45^1444^0.6982^0.4646^10^Sprite Darter^4460:3:3,9369:6:10,11474:2:2^
 5286^6^0^40^41^1444^0.7840^0.3938^6^Longtooth Runner^4583:2:2,4584:1:1,8146:1:1,12203:3:3,12208:3:3,14600:1:1^
 5292^3^0^43^44^1444^0.5547^0.5589^3^Feral Scar Yeti^4599:1:1^
 5295^1^0^44^45^1444^0.5417^0.5567^1^Enraged Feral Scar^4599:1:1^
@@ -296,6 +297,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 @i^4338^Mageweave Cloth
 @i^4359^Handful of Copper Bolts
 @i^4421^Scroll of Protection III
+@i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
 @i^4495^Bloodstone Amulet
 @i^4512^Highland Raptor Eye
@@ -373,6 +375,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 @i^8746^Interlaced Cowl
 @i^9237^Woodpaw Gnoll Mane
 @i^9260^Volatile Rum
+@i^9369^Iridescent Sprite Darter Wing
 @i^9451^Bubbling Water
 @i^9784^Raider's Boots of Agility
 @i^9787^Raider's Gauntlets of Holy Wrath
@@ -386,6 +389,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 @i^10603^Schematic: Catseye Ultra Goggles
 @i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
+@i^11474^Sprite Darter Egg
 @i^11969^Jacinth Circle of the Elder
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
@@ -556,6 +560,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 @q^4338^1:7:1
 @q^4359^1:7:1
 @q^4421^1:0:0
+@q^4460^0:15:0
 @q^4461^1:7:1
 @q^4495^1:12:0
 @q^4512^1:12:0
@@ -633,6 +638,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 @q^8746^0:4:0
 @q^9237^1:12:0
 @q^9260^1:0:0
+@q^9369^1:12:0
 @q^9451^1:0:0
 @q^9784^2:4:0
 @q^9787^2:4:0
@@ -646,6 +652,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 @q^10603^2:9:0
 @q^11416^0:15:0
 @q^11418^0:15:0
+@q^11474^1:15:0
 @q^11969^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
@@ -2665,6 +2672,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 @a^5249^154:17
 @a^5251^154:16
 @a^5253^154:9
+@a^5278^173:1,193:5,194:4
 @a^5286^154:1,156:3,175:2
 @a^5292^211:1,231:2
 @a^5295^230:1
@@ -2787,6 +2795,7 @@ GoldScout-export 11^o6j43jc0v4fq^30
 @t^5249^14:901
 @t^5251^14:1146
 @t^5253^8:470
+@t^5278^8:442
 @t^5286^4:418
 @t^5292^2:91
 @t^5295^1:55
