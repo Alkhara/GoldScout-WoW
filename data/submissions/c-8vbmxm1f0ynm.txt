@@ -1,4 +1,4 @@
-GoldScout-export 9^8vbmxm1f0ynm^75
+GoldScout-export 11^8vbmxm1f0ynm^77
 684^1^0^37^37^1434^0.4983^0.2400^1^Shadowmaw Panther^^
 1520^2^0^6^7^1420^0.4915^0.4016^2^Rattlecage Soldier^159:1:1,2212:1:1,2589:1:2^
 1522^4^0^7^8^1420^0.4723^0.3531^4^Darkeye Bonecaster^1181:1:1,1422:1:1,1429:1:1,2589:2:3,2839:1:1,3163:1:1^
@@ -315,6 +315,11 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 250076^1^0^0^0^0^0.0000^0.0000^0^^278238:1:1,278511:1:1^
 250282^4^0^9^10^1420^0.1396^0.5580^4^Vile Fin Seer^779:1:1,2960:1:1,4663:1:1^
 250283^4^0^9^11^1420^0.1391^0.5495^4^Vile Fin Attacker^779:3:3,3374:1:1^
+250873^2^0^1^1^2521^0.4414^0.2579^2^Juvenile Vuldren^^
+251143^1^0^2^3^2521^0.4757^0.2099^1^Roiling Winds^251930:1:1^
+251160^3^0^2^3^2521^0.4746^0.1997^3^Al'Aketh Convert^1364:1:1,1377:1:1,2589:1:1^
+251169^3^0^1^1^2521^0.4545^0.2611^3^Pesky Cirrusfly^1369:1:1,251927:2:2,251928:1:1^
+251402^1^0^2^2^2521^0.4761^0.2714^1^Cirrusfly Soldier^251927:1:1^
 252063^19^0^56^57^2482^0.2703^0.6274^19^Deadwood Den Guardian^8952:1:1,13111:1:1,14047:10:27,263439:10:10^
 252096^25^0^56^57^2482^0.2775^0.6155^25^Deadwood Fel-Tender^8753:1:1,8952:4:4,13446:1:1,14047:7:16,263439:13:13^
 252116^25^0^56^57^2482^0.2844^0.6124^25^Deadwood Totemic^8766:3:3,8952:2:2,14047:12:22,263439:13:13^
@@ -379,6 +384,9 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @i^1180^Scroll of Stamina
 @i^1181^Scroll of Spirit
 @i^1205^Melon Juice
+@i^1364^Ragged Leather Vest
+@i^1369^Ragged Leather Belt
+@i^1377^Frayed Gloves
 @i^1414^Cracked Sledge
 @i^1417^Beaten Battle Axe
 @i^1422^Worn Leather Gloves
@@ -520,6 +528,7 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4813^Small Leather Collar
+@i^4865^Ruined Pelt
 @i^5020^Kolkar Booty Key
 @i^5030^Centaur Bracers
 @i^5050^Ignition Key
@@ -858,6 +867,9 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^248713^Waylaid Crate: Artisan Parts
 @i^250176^Recipe: Savory Turtle Stew
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
+@i^251930^Minor Essence of the Four Winds
 @i^252939^Pattern: Black Dragonscale Helm
 @i^253710^Bruuz's Dorsal Fin
 @i^262888^Sealed Journeyman's Writ
@@ -922,6 +934,9 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @q^1180^1:0:0
 @q^1181^1:0:0
 @q^1205^1:0:0
+@q^1364^0:4:0
+@q^1369^0:4:0
+@q^1377^0:4:0
 @q^1414^0:2:0
 @q^1417^0:2:0
 @q^1422^0:4:0
@@ -1063,6 +1078,7 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4813^0:15:0
+@q^4865^0:15:0
 @q^5020^1:13:0
 @q^5030^1:12:0
 @q^5050^1:13:0
@@ -1401,6 +1417,9 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @q^248712^2:0:1
 @q^248713^2:0:1
 @q^250176^1:9:0
+@q^251927^0:15:0
+@q^251928^0:15:0
+@q^251930^0:15:0
 @q^252939^4:9:0
 @q^253710^1:12:0
 @q^262888^3:0:0
@@ -1471,6 +1490,7 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @m^1451^Silithus
 @m^1452^Winterspring
 @m^2482^Mount Hyjal
+@m^2521^Zephras Isle
 @c^118^
 @c^724^
 @c^733^
@@ -2620,6 +2640,11 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @a^249474^166:1
 @a^250282^202:2,222:2
 @a^250283^202:1,222:3
+@a^250873^108:2
+@a^251143^89:1
+@a^251160^69:1,89:2
+@a^251169^108:1,109:2
+@a^251402^109:1
 @a^252063^225:4,244:6,245:6,246:2,326:1
 @a^252096^225:5,244:5,245:11,246:4
 @a^252116^225:7,226:5,244:3,245:8,246:1,326:1
@@ -2791,6 +2816,10 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @t^249474^1:50
 @t^250282^4:83
 @t^250283^3:59
+@t^250873^1:9
+@t^251143^1:109
+@t^251160^3:143
+@t^251169^3:73
 @t^252063^5:72
 @t^252096^7:227
 @t^252116^2:62
@@ -2808,4 +2837,5 @@ GoldScout-export 9^8vbmxm1f0ynm^75
 @t^267006^5:567
 @t^268624^2:251
 @t^275437^3:160
+@s^250873^3^2672:1:1,4865:3:3,7074:1:1
 @l^0^enUS
