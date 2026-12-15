@@ -1,7 +1,15 @@
-GoldScout-export 11^1j7h6yxu9xbb^13
+GoldScout-export 11^1j7h6yxu9xbb^14
 1783^14^0^50^51^1422^0.4665^0.7198^14^Skeletal Flayer^4002:1:1,7972:2:2,8948:2:2,12840:6:6,14047:3:5^
 1784^5^0^51^52^1422^0.3717^0.5657^5^Skeletal Sorcerer^8948:1:1,12840:2:2,14047:1:1^
 1791^15^0^50^52^1422^0.4599^0.7100^15^Slavering Ghoul^3942:1:1,4023:1:1,6530:5:5,7972:1:1,10305:1:1,12840:9:9,14047:3:5,281015:1:1^
+5292^2^0^43^44^1444^0.5410^0.5629^2^Feral Scar Yeti^^
+5359^4^0^48^49^1444^0.4449^0.5585^4^Zapped Shore Strider^1645:1:1,4338:3:6,4603:1:2,7973:1:1,18956:4:4^
+5360^4^0^47^49^1444^0.4652^0.6107^4^Zapped Deep Strider^4338:2:4,4419:1:1,18956:4:4^
+5361^10^0^47^48^1444^0.4197^0.4675^10^Zapped Wave Strider^3963:1:1,4338:5:11,4603:1:3,7973:7:7,18956:7:7^
+5364^1^0^49^49^1444^0.3915^0.1333^1^Northspring Slayer^4338:1:3^
+5366^3^0^49^50^1444^0.3908^0.1255^3^Northspring Windcaller^4338:1:2,4599:1:1,5117:1:1^
+5461^6^0^48^49^1444^0.4466^0.5726^6^Sea Elemental^4791:4:11,7079:1:1,18958:4:4^
+5462^7^0^47^48^1444^0.4632^0.6016^7^Sea Spray^4791:3:11,7079:1:1,18958:6:6^
 5833^1^0^48^48^1427^0.7073^0.7371^1^Margol the Rager^10000:1:1,248711:1:1^
 5839^7^0^43^44^1427^0.6507^0.5317^7^Dark Iron Geologist^4306:1:2,4338:2:4,8749:1:1^
 5843^5^0^45^47^1427^0.4564^0.4538^5^Slave Worker^1645:1:1,4338:2:3,9923:1:1,10551:2:2^
@@ -71,6 +79,7 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @i^3857^Coal
 @i^3942^Crochet Shoulderpads
 @i^3950^Twill Shoulderpads
+@i^3963^Thick Leather Bracers
 @i^3974^Smooth Leather Pants
 @i^4002^Overlinked Chain Bracers
 @i^4022^Crushing Maul
@@ -79,6 +88,7 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
+@i^4419^Scroll of Intellect III
 @i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4583^Thick Furry Mane
@@ -87,7 +97,9 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @i^4599^Cured Ham Steak
 @i^4601^Soft Banana Bread
 @i^4602^Moon Harvest Pumpkin
+@i^4603^Raw Spotted Yellowtail
 @i^4787^Burning Pitch
+@i^4791^Enchanted Water
 @i^4865^Ruined Pelt
 @i^5117^Vibrant Plume
 @i^5128^Shed Lizard Skin
@@ -99,8 +111,10 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7077^Heart of Fire
+@i^7079^Globe of Water
 @i^7912^Solid Stone
 @i^7972^Ichor of Undeath
+@i^7973^Big-mouth Clam
 @i^8084^Light Plate Gloves
 @i^8126^Myrmidon's Breastplate
 @i^8146^Wicked Claw
@@ -148,6 +162,8 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @i^15227^Diamond-Tip Bludgeon of the Defender
 @i^15245^Vorpal Dagger of the Wolf
 @i^15739^Pattern: Runic Leather Bracers
+@i^18956^Miniaturization Residue
+@i^18958^Water Elemental Core
 @i^18960^Lookout's Spyglass
 @i^19934^Large Scorpid Claw
 @i^19935^Empty Venom Sac
@@ -185,6 +201,7 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @q^3857^1:7:1
 @q^3942^0:4:0
 @q^3950^0:4:0
+@q^3963^0:4:0
 @q^3974^0:4:0
 @q^4002^0:4:0
 @q^4022^0:2:0
@@ -193,6 +210,7 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @q^4093^0:15:0
 @q^4306^1:7:1
 @q^4338^1:7:1
+@q^4419^1:0:0
 @q^4552^0:15:0
 @q^4554^0:15:0
 @q^4583^0:15:0
@@ -201,7 +219,9 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @q^4599^1:0:0
 @q^4601^1:0:0
 @q^4602^1:0:0
+@q^4603^1:7:1
 @q^4787^0:15:0
+@q^4791^1:0:0
 @q^4865^0:15:0
 @q^5117^1:12:0
 @q^5128^0:15:0
@@ -213,8 +233,10 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7077^1:7:1
+@q^7079^1:7:1
 @q^7912^1:7:1
 @q^7972^1:7:1
+@q^7973^1:7:0
 @q^8084^0:4:0
 @q^8126^2:4:0
 @q^8146^1:7:1
@@ -262,6 +284,8 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @q^15227^2:2:0
 @q^15245^2:2:0
 @q^15739^2:9:0
+@q^18956^1:12:0
+@q^18958^1:12:0
 @q^18960^1:12:0
 @q^19934^0:15:0
 @q^19935^0:15:0
@@ -285,6 +309,7 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @m^1422^Western Plaguelands
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@m^1444^Feralas
 @m^1448^Felwood
 @m^2521^Zephras Isle
 @c^724^
@@ -976,6 +1001,14 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @a^1783^227:4,309:3,310:5,330:2
 @a^1784^207:1,227:4
 @a^1791^227:5,309:4,310:5,329:1
+@a^5292^230:1,231:1
+@a^5359^148:1,248:1,249:2
+@a^5360^229:2,249:2
+@a^5361^127:2,147:3,188:1,229:2,249:1,269:1
+@a^5364^47:1
+@a^5366^47:3
+@a^5461^127:1,229:1,249:3,268:1
+@a^5462^229:3,249:3,269:1
 @a^5833^294:1
 @a^5839^133:1,153:1,232:1,252:4
 @a^5843^169:2,189:2,207:1
@@ -1030,6 +1063,13 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @t^1783^14:437
 @t^1784^4:170
 @t^1791^14:519
+@t^5359^3:313
+@t^5360^4:460
+@t^5361^3:208
+@t^5364^1:29
+@t^5366^2:275
+@t^5461^5:861
+@t^5462^7:1105
 @t^5839^2:362
 @t^5843^4:425
 @t^5844^7:355
@@ -1074,6 +1114,7 @@ GoldScout-export 11^1j7h6yxu9xbb^13
 @t^11075^1:1
 @t^250873^6:110
 @t^251169^12:172
+@s^5288^1^4583:1:1
 @s^7107^1^14047:1:2
 @s^7125^1^4583:1:1
 @s^250873^5^1374:1:1,2672:1:1,4865:2:2,7074:3:3
