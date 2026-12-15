@@ -1,4 +1,4 @@
-GoldScout-export 11^hxskagpneve1^9
+GoldScout-export 11^hxskagpneve1^10
 587^2^0^34^34^1434^0.2986^0.1923^2^Krieger der Bloodscalp^2592:1:2,4306:1:2^
 588^2^0^35^35^1434^0.2341^0.1240^2^Späher der Bloodscalp^4306:1:1^
 595^1^0^35^35^1434^0.2320^0.1251^1^Jäger der Bloodscalp^3771:1:1,4338:1:1^
@@ -25,11 +25,12 @@ GoldScout-export 11^hxskagpneve1^9
 251918^17^0^7^7^2521^0.4880^0.3733^17^Hochlandbandit^1423:1:1,2589:6:6,3370:1:1,252028:2:3,252030:2:3,252031:7:8,252032:3:3,257945:9:9,267474:3:4^
 254560^2^0^39^40^2548^0.4581^0.4839^2^Twilight-Schattenbeschwörer^^
 255769^1^0^37^38^2548^0.3191^0.5377^1^Schläger der Rotkammgnolle^^
-256795^14^0^42^43^2548^0.2870^0.4347^14^Twilight-Fanatiker^4026:1:1,4338:1:1,5431:1:1^
-256797^6^0^42^43^2548^0.2718^0.4536^6^Zwielichtverderber^4338:2:4^
+256795^15^0^42^43^2548^0.2869^0.4357^15^Twilight-Fanatikerin^4026:1:1,4338:1:1,5431:1:1^
+256797^10^0^42^43^2548^0.2694^0.4528^10^Zwielichtverderber^4338:3:5,6438:2:2^
 256798^2^0^37^38^2548^0.4805^0.5114^2^Twilight-Neophyt^^
-256799^6^0^43^44^2548^0.2881^0.4354^6^Twilight-Champion^4338:1:1,265821:3:3^
+256799^11^0^43^44^2548^0.2827^0.4477^11^Twilight-Champion^4338:1:1,265821:3:3^
 256800^2^0^45^45^2548^0.2859^0.4446^2^Twilight-Vollstrecker^4306:1:2,4338:1:2^
+256881^1^0^46^46^2548^0.2614^0.4452^1^Oberanführer Kilgar^265837:1:1^
 256952^2^0^40^40^2548^0.4814^0.5398^2^Twilight-Räuber^4338:2:2^
 258032^1^0^46^46^2548^0.2947^0.4399^1^Twilight-Schmiedemeister^3671:1:1,4083:1:1,4338:1:2^
 258652^1^0^44^44^2548^0.2662^0.4775^1^Twilight-Knecht^^
@@ -94,6 +95,7 @@ GoldScout-export 11^hxskagpneve1^9
 @i^5567^Silberhaken
 @i^5569^Seetang
 @i^6416^Aurorastiefel
+@i^6438^Glanzlose Elementararmschiene
 @i^6889^Kleines Ei
 @i^7096^Ausgezupfte Feder
 @i^7441^Schildwachenkappe des Naturzorns
@@ -120,6 +122,7 @@ GoldScout-export 11^hxskagpneve1^9
 @i^257945^Gestohlener Windstein
 @i^262889^Versiegelte Verfügung des Experten
 @i^265821^Twilightschlüssel
+@i^265837^Kilgars Kopf
 @i^267474^Sturmgepeitschter Waldpilz
 @i^270333^Voodooerfülltes Artefakt
 @i^270343^Fetisch von I'lalai
@@ -176,6 +179,7 @@ GoldScout-export 11^hxskagpneve1^9
 @q^5567^0:15:0
 @q^5569^0:15:0
 @q^6416^2:4:0
+@q^6438^0:15:0
 @q^6889^1:7:1
 @q^7096^0:15:0
 @q^7441^2:4:0
@@ -202,6 +206,7 @@ GoldScout-export 11^hxskagpneve1^9
 @q^257945^1:12:0
 @q^262889^3:0:0
 @q^265821^1:12:0
+@q^265837^1:12:0
 @q^267474^1:0:0
 @q^270333^1:12:0
 @q^270343^1:12:0
@@ -700,11 +705,12 @@ GoldScout-export 11^hxskagpneve1^9
 @a^251918^129:1,130:2,149:14
 @a^254560^189:2
 @a^255769^206:1
-@a^256795^165:12,185:2
-@a^256797^165:3,185:3
+@a^256795^165:12,185:3
+@a^256797^165:6,185:4
 @a^256798^189:1,210:1
-@a^256799^145:1,165:2,166:2,185:1
+@a^256799^145:1,165:4,166:2,185:4
 @a^256800^165:1,185:1
+@a^256881^165:1
 @a^256952^189:1,230:1
 @a^258032^165:1
 @a^258652^185:1
@@ -731,7 +737,7 @@ GoldScout-export 11^hxskagpneve1^9
 @t^254560^2:96
 @t^255769^1:596
 @t^256795^4:283
-@t^256797^3:100
+@t^256797^4:101
 @t^256798^2:49
 @t^256799^2:33
 @t^256800^1:85
