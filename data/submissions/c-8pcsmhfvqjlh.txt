@@ -1,6 +1,8 @@
-GoldScout-export 11^8pcsmhfvqjlh^30
+GoldScout-export 11^8pcsmhfvqjlh^31
 686^1^0^35^36^1434^0.3598^0.2483^1^Lashtail Raptor^3685:1:1^
 1096^9^0^35^36^1434^0.4458^0.2048^9^Venture Co. Geologist^4106:4:4,4306:5:7^
+1501^7^0^1^1^1420^0.3183^0.6374^7^Mindless Zombie^1372:1:1,4604:1:1^
+1502^4^0^1^2^1420^0.3181^0.6395^4^Wretched Zombie^1377:1:1,2589:1:1,2649:1:1,4604:1:1^
 2250^2^0^32^33^1416^0.3803^0.6990^2^Mountain Yeti^1705:1:1^
 2251^4^0^33^34^1416^0.3708^0.6732^4^Giant Yeti^1708:1:1,2290:1:1^
 2252^5^0^34^35^1416^0.5173^0.4098^5^Crushridge Ogre^2592:2:5,4306:1:2^
@@ -217,6 +219,8 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
 @i^1207^Murphstar of Holy Wrath
+@i^1372^Ragged Cloak
+@i^1377^Frayed Gloves
 @i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1520^Troll Sweat
@@ -233,7 +237,9 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @i^2251^Gooey Spider Leg
 @i^2289^Scroll of Strength II
 @i^2290^Scroll of Intellect II
+@i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2649^Flimsy Chain Belt
 @i^2674^Crawler Meat
 @i^2732^Green Hills of Stranglethorn - Page 8
 @i^2838^Heavy Stone
@@ -309,6 +315,7 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @i^4599^Cured Ham Steak
 @i^4601^Soft Banana Bread
 @i^4603^Raw Spotted Yellowtail
+@i^4604^Forest Mushroom Cap
 @i^4636^Strong Iron Lockbox
 @i^4637^Steel Lockbox
 @i^4638^Reinforced Steel Lockbox
@@ -530,6 +537,8 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @q^1074^0:15:0
 @q^1081^1:7:1
 @q^1207^2:2:0
+@q^1372^0:4:0
+@q^1377^0:4:0
 @q^1464^0:15:0
 @q^1477^1:0:0
 @q^1520^0:15:0
@@ -546,7 +555,9 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @q^2251^1:7:1
 @q^2289^1:0:0
 @q^2290^1:0:0
+@q^2589^1:7:1
 @q^2592^1:7:1
+@q^2649^0:4:0
 @q^2674^1:7:1
 @q^2732^1:12:0
 @q^2838^1:7:1
@@ -622,6 +633,7 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @q^4599^1:0:0
 @q^4601^1:0:0
 @q^4603^1:7:1
+@q^4604^1:0:0
 @q^4636^2:15:0
 @q^4637^2:15:0
 @q^4638^2:15:0
@@ -843,6 +855,7 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
 @m^1418^Badlands
+@m^1420^Tirisfal Glades
 @m^1425^The Hinterlands
 @m^1434^Stranglethorn Vale
 @m^1443^Desolace
@@ -1992,6 +2005,8 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @c^286152^
 @a^686^87:1
 @a^1096^68:2,69:1,88:4,89:2
+@a^1501^246:7
+@a^1502^246:4
 @a^2250^267:1,287:1
 @a^2251^267:4
 @a^2252^150:1,170:4
@@ -2134,6 +2149,8 @@ GoldScout-export 11^8pcsmhfvqjlh^30
 @a^270664^227:1,228:1
 @a^270667^268:1,269:3
 @t^1096^9:574
+@t^1501^6:67
+@t^1502^4:80
 @t^2250^2:242
 @t^2251^4:349
 @t^2252^4:203
