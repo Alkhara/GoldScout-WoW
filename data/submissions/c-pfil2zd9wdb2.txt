@@ -1,4 +1,4 @@
-GoldScout-export 11^pfil2zd9wdb2^39
+GoldScout-export 11^pfil2zd9wdb2^40
 1045^1^0^58^58^1437^0.7845^0.4785^1^Red Dragonspawn^15272:1:1^
 1827^11^0^55^56^1422^0.4448^0.1759^11^Scarlet Sentinel^14047:2:8^
 1834^3^0^55^56^1422^0.4463^0.1727^3^Scarlet Paladin^^
@@ -20,7 +20,11 @@ GoldScout-export 11^pfil2zd9wdb2^39
 2554^1^0^32^32^1417^0.7323^0.6686^1^Witherbark Axe Thrower^4306:1:1^
 2929^1^0^46^47^1425^0.5827^0.4709^1^Savage Owlbeast^12207:1:1^
 3126^1^0^7^7^1411^0.3610^0.3714^1^Armored Scorpid^5466:1:1^
+3130^7^0^9^10^1411^0.4021^0.2897^7^Thunder Lizard^4879:2:2,4880:2:2,6486:5:5^
+3238^4^0^22^23^1413^0.4814^0.7457^4^Stormhide^5133:3:3,5470:2:2^
+3239^1^0^20^21^1413^0.4460^0.6319^1^Thunderhead^5470:1:1^
 3252^1^0^21^22^1413^0.4466^0.7197^1^Silithid Swarmer^5268:1:1^
+3456^2^0^20^21^1413^0.4462^0.8058^2^Razormane Pathfinder^1179:1:1,2592:1:1^
 3560^1^0^57^57^2482^0.3310^0.7249^1^Healing Ward^^
 3851^2^0^0^0^0^0.0000^0.0000^0^^1787:1:1,248683:1:1^
 3853^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -32,6 +36,7 @@ GoldScout-export 11^pfil2zd9wdb2^39
 3877^3^0^0^0^0^0.0000^0.0000^0^^929:1:1,2589:1:5,211784:1:1^
 3914^1^0^0^0^0^0.0000^0.0000^0^^273457:1:1^
 3927^1^0^0^0^0^0.0000^0.0000^0^^9801:1:1,273647:1:1^
+4128^2^0^22^23^1413^0.4729^0.7581^2^Hecklefang Stalker^3301:2:2^
 4196^10^0^21^22^1413^0.4522^0.7107^10^Silithid Swarm^^
 4274^1^0^0^0^0^0.0000^0.0000^0^^3230:1:1,5635:1:1,252793:1:1^
 4275^1^0^0^0^0^0.0000^0.0000^0^^5442:1:1,6220:1:1^
@@ -295,9 +300,11 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @i^2592^Wool Cloth
 @i^3230^Black Wolf Bracers
 @i^3233^Gnoll Hide Sack
+@i^3301^Sharp Canine
 @i^3354^Dalaran Pendant
 @i^3358^Khadgar's Whisker
 @i^3374^Calico Belt
+@i^3402^Soft Patch of Fur
 @i^3613^Valdred's Hands
 @i^3712^Turtle Meat
 @i^3730^Big Bear Meat
@@ -330,12 +337,15 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @i^4603^Raw Spotted Yellowtail
 @i^4605^Red-speckled Mushroom
 @i^4791^Enchanted Water
+@i^4879^Squashed Rabbit Carcass
+@i^4880^Broken Spear
 @i^5120^Long Tail Hair
 @i^5133^Seeping Gizzard
 @i^5135^Thin Black Claw
 @i^5268^Cracked Silithid Shell
 @i^5442^Head of Arugal
 @i^5466^Scorpid Stinger
+@i^5470^Thunder Lizard Tail
 @i^5471^Stag Meat
 @i^5566^Broken Antler
 @i^5635^Sharp Claw
@@ -349,6 +359,7 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @i^6359^Firefin Snapper
 @i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
+@i^6486^Singed Scale
 @i^6530^Nightcrawlers
 @i^6568^Shimmering Trousers of the Eagle
 @i^7070^Elemental Water
@@ -679,9 +690,11 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @q^2592^1:7:1
 @q^3230^3:4:0
 @q^3233^1:1:0
+@q^3301^0:15:0
 @q^3354^1:12:0
 @q^3358^1:7:1
 @q^3374^0:4:0
+@q^3402^0:15:0
 @q^3613^1:12:0
 @q^3712^1:7:1
 @q^3730^1:7:1
@@ -714,12 +727,15 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @q^4603^1:7:1
 @q^4605^1:0:0
 @q^4791^1:0:0
+@q^4879^0:15:0
+@q^4880^0:15:0
 @q^5120^0:15:0
 @q^5133^0:15:0
 @q^5135^0:15:0
 @q^5268^0:15:0
 @q^5442^1:12:0
 @q^5466^1:7:1
+@q^5470^1:7:1
 @q^5471^1:7:1
 @q^5566^0:15:0
 @q^5635^1:7:1
@@ -733,6 +749,7 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @q^6359^1:7:1
 @q^6361^1:7:1
 @q^6362^1:7:1
+@q^6486^1:0:0
 @q^6530^1:0:0
 @q^6568^2:4:0
 @q^7070^1:7:1
@@ -2276,8 +2293,13 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @a^2554^274:1
 @a^2929^191:1
 @a^3126^147:1
+@a^3130^107:2,108:5
+@a^3238^289:2,309:2
+@a^3239^248:1
 @a^3252^288:1
+@a^3456^328:1,329:1
 @a^3560^286:1
+@a^4128^289:1,309:1
 @a^4196^288:5,289:5
 @a^4328^310:1
 @a^5419^127:1
@@ -2337,8 +2359,12 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @t^2054^1:3
 @t^2332^1:68
 @t^2540^4:199
+@t^3130^6:146
+@t^3238^4:341
 @t^3252^1:6
+@t^3456^2:227
 @t^3560^1:157
+@t^4128^2:405
 @t^4196^9:60
 @t^7132^6:432
 @t^7138^4:130
@@ -2377,6 +2403,7 @@ GoldScout-export 11^pfil2zd9wdb2^39
 @s^3864^2^2318:2:4
 @s^3865^1^2318:1:1
 @s^3866^1^2319:1:2
+@s^4128^2^3402:2:2
 @s^4274^1^2319:1:2
 @s^4279^1^2319:1:2
 @s^5431^2^3712:1:1,4555:2:2,4556:1:1,7973:1:1
