@@ -1,4 +1,4 @@
-GoldScout-export 9^ammsl2z2kh20^94
+GoldScout-export 9^ammsl2z2kh20^95
 1085^2^0^35^35^1434^0.3197^0.1575^2^Elder Stranglethorn Tiger^12202:2:2^
 1151^1^0^35^36^1434^0.2965^0.2563^1^Saltwater Crocolisk^^
 1492^1^0^47^47^1434^0.3565^0.7152^1^Gorlash^11974:1:1^
@@ -69,7 +69,12 @@ GoldScout-export 9^ammsl2z2kh20^94
 3197^8^0^9^10^1411^0.5248^0.0851^8^Burning Blade Fanatic^117:1:1,1411:1:1,1415:1:1,1417:1:1,1420:1:1,2589:2:4^
 3198^5^0^10^11^1411^0.5266^0.0848^5^Burning Blade Apprentice^117:1:1,159:1:1,818:1:1,2589:2:3,2774:1:1,14544:1:1^
 3204^1^0^14^14^1411^0.5189^0.0957^1^Gazz'uz^4903:1:1^
+3244^6^0^11^12^1413^0.5376^0.2635^6^Greater Plainstrider^4776:1:1,5087:2:2,5114:1:1,14095:1:1,17056:2:2^
+3265^1^0^12^12^1413^0.5470^0.2545^1^Razormane Hunter^^
+3267^1^0^11^11^1413^0.5409^0.2582^1^Razormane Water Seeker^2589:1:1^
+3268^5^0^10^11^1413^0.5441^0.2542^5^Razormane Thornweaver^1412:1:1,1433:1:1^
 3560^3^0^56^57^2482^0.3610^0.6892^3^Healing Ward^^
+3939^1^0^8^8^1413^0.5472^0.2524^1^Razormane Wolf^^
 4493^2^0^56^57^1422^0.5479^0.2951^2^Scarlet Avenger^^
 4494^4^0^57^58^1422^0.5529^0.3215^4^Scarlet Spellbinder^3974:1:1,8766:1:1,14047:2:4^
 5431^96^0^48^50^1446^0.6752^0.5925^96^Surf Glider^3712:41:41,4555:60:60,4556:65:65,4603:11:16,7973:33:33,16215:1:1^
@@ -463,6 +468,7 @@ GoldScout-export 9^ammsl2z2kh20^94
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
 @i^1411^Withered Staff
+@i^1412^Crude Bastard Sword
 @i^1413^Feeble Sword
 @i^1414^Cracked Sledge
 @i^1415^Carpenter's Mallet
@@ -472,6 +478,7 @@ GoldScout-export 9^ammsl2z2kh20^94
 @i^1427^Patchwork Shoes
 @i^1429^Patchwork Cloak
 @i^1430^Patchwork Gloves
+@i^1433^Patchwork Armor
 @i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1499^Calico Pants
@@ -632,10 +639,13 @@ GoldScout-export 9^ammsl2z2kh20^94
 @i^4666^Burnt Leather Belt
 @i^4680^Brackwater Cloak
 @i^4689^Hunting Cloak
+@i^4776^Ruffled Feather
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
 @i^4865^Ruined Pelt
 @i^4903^Eye of Burning Shadow
+@i^5087^Plainstrider Beak
+@i^5114^Severed Talon
 @i^5117^Vibrant Plume
 @i^5119^Fine Loose Hair
 @i^5120^Long Tail Hair
@@ -859,6 +869,7 @@ GoldScout-export 9^ammsl2z2kh20^94
 @i^13955^Stoneform Shoulders
 @i^13960^Heart of the Fiend
 @i^14047^Runecloth
+@i^14095^Native Bands
 @i^14117^Aboriginal Gloves of Arcane Wrath
 @i^14123^Ritual Cape of Agility
 @i^14145^Cursed Felblade
@@ -939,6 +950,7 @@ GoldScout-export 9^ammsl2z2kh20^94
 @i^16718^Wildheart Spaulders
 @i^16723^Lightforge Belt
 @i^16725^Lightforge Boots
+@i^17056^Light Feather
 @i^17306^Stormpike Soldier's Blood
 @i^17326^Stormpike Soldier's Flesh
 @i^17328^Stormpike Commander's Flesh
@@ -1153,6 +1165,7 @@ GoldScout-export 9^ammsl2z2kh20^94
 @q^1378^0:4:0
 @q^1380^0:4:0
 @q^1411^0:2:0
+@q^1412^0:2:0
 @q^1413^0:2:0
 @q^1414^0:2:0
 @q^1415^0:2:0
@@ -1162,6 +1175,7 @@ GoldScout-export 9^ammsl2z2kh20^94
 @q^1427^0:4:0
 @q^1429^0:4:0
 @q^1430^0:4:0
+@q^1433^0:4:0
 @q^1475^1:7:1
 @q^1476^0:15:0
 @q^1499^0:4:0
@@ -1322,10 +1336,13 @@ GoldScout-export 9^ammsl2z2kh20^94
 @q^4666^1:4:0
 @q^4680^1:4:0
 @q^4689^1:4:0
+@q^4776^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
 @q^4865^0:15:0
 @q^4903^1:12:0
+@q^5087^1:12:0
+@q^5114^0:15:0
 @q^5117^1:12:0
 @q^5119^0:15:0
 @q^5120^0:15:0
@@ -1549,6 +1566,7 @@ GoldScout-export 9^ammsl2z2kh20^94
 @q^13955^3:4:0
 @q^13960^3:4:0
 @q^14047^1:7:1
+@q^14095^1:4:0
 @q^14117^2:4:0
 @q^14123^2:4:0
 @q^14145^3:2:0
@@ -1629,6 +1647,7 @@ GoldScout-export 9^ammsl2z2kh20^94
 @q^16718^3:4:0
 @q^16723^3:4:0
 @q^16725^3:4:0
+@q^17056^1:15:1
 @q^17306^1:12:0
 @q^17326^1:12:0
 @q^17328^1:12:0
@@ -3226,7 +3245,12 @@ GoldScout-export 9^ammsl2z2kh20^94
 @a^3197^30:8
 @a^3198^30:5
 @a^3204^30:1
+@a^3244^90:2,110:4
+@a^3265^110:1
+@a^3267^110:1
+@a^3268^90:1,110:4
 @a^3560^267:2,286:1
+@a^3939^110:1
 @a^4493^90:1,131:1
 @a^4494^110:1,130:1,131:2
 @a^5431^214:14,233:51,234:6,252:14,253:5,332:4,352:2
@@ -3376,7 +3400,12 @@ GoldScout-export 9^ammsl2z2kh20^94
 @t^3197^7:73
 @t^3198^5:56
 @t^3204^1:27
+@t^3244^5:100
+@t^3265^1:4
+@t^3267^1:16
+@t^3268^5:108
 @t^3560^3:92
+@t^3939^1:59
 @t^4493^2:81
 @t^4494^2:797
 @t^5431^43:4743
