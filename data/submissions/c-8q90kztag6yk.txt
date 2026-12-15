@@ -1,4 +1,4 @@
-GoldScout-export 9^8q90kztag6yk^50
+GoldScout-export 9^8q90kztag6yk^51
 114^1^0^14^14^1436^0.3716^0.5229^1^Harvest Watcher^814:1:1,818:1:1^
 124^1^0^15^15^1436^0.3475^0.8758^1^Riverpaw Brute^^
 501^1^0^14^14^1436^0.3498^0.8763^1^Riverpaw Herbalist^2589:1:3,5071:1:1^
@@ -114,6 +114,9 @@ GoldScout-export 9^8q90kztag6yk^50
 2211^1^0^9^9^1420^0.6190^0.5134^1^Captured Mountaineer^^
 2230^12^0^1^1^1424^0.6165^0.1997^12^Umpi^^
 2244^31^0^21^22^1424^0.7836^0.4251^31^Syndicate Shadow Mage^422:3:3,1205:2:2,1750:1:1,1799:1:1,1818:1:1,2589:2:6,2592:6:10,2782:1:1,3379:1:1,3385:1:1,6575:1:1,248707:1:1^
+2250^18^0^32^33^1416^0.3859^0.7041^18^Mountain Yeti^3771:3:3,3782:1:1,3786:1:1,3794:1:1,3868:1:1,7422:1:1^
+2251^26^0^33^34^1416^0.4000^0.6679^26^Giant Yeti^1708:1:1,2289:1:1,3771:1:1,5637:1:1^
+2252^1^0^34^34^1416^0.4545^0.6277^1^Crushridge Ogre^^
 2260^12^0^21^22^1424^0.7937^0.4299^12^Syndicate Rogue^422:1:1,1205:1:1,1802:1:1,2592:1:1^
 2261^39^0^20^21^1424^0.7839^0.4286^39^Syndicate Watchman^929:1:1,1205:1:1,1801:1:1,2589:3:5,2592:10:17,4306:4:4,6576:1:1,7608:1:1^
 2265^7^0^24^25^1424^0.3243^0.4544^7^Hillsbrad Apprentice Blacksmith^2592:2:3,3692:2:2,248688:1:1^
@@ -471,6 +474,7 @@ GoldScout-export 9^8q90kztag6yk^50
 @i^2217^Rectangular Shield
 @i^2251^Gooey Spider Leg
 @i^2287^Haunch of Meat
+@i^2289^Scroll of Strength II
 @i^2406^Pattern: Fine Leather Boots
 @i^2449^Earthroot
 @i^2450^Briarthorn
@@ -605,10 +609,14 @@ GoldScout-export 9^8q90kztag6yk^50
 @i^3730^Big Bear Meat
 @i^3731^Lion Meat
 @i^3770^Mutton Chop
+@i^3771^Wild Hog Shank
+@i^3782^Large War Club
 @i^3786^Shiny Dirk
 @i^3793^Interlaced Boots
+@i^3794^Interlaced Bracers
 @i^3797^Interlaced Pants
 @i^3809^Double Mail Boots
+@i^3868^Plans: Frost Tiger Blade
 @i^3931^Poisoned Spider Fang
 @i^4292^Pattern: Green Woolen Bag
 @i^4293^Pattern: Hillman's Leather Vest
@@ -722,6 +730,7 @@ GoldScout-export 9^8q90kztag6yk^50
 @i^7351^Disciple's Boots
 @i^7355^Elder's Bracers of the Elder
 @i^7418^Phalanx Breastplate of the Hierophant
+@i^7422^Phalanx Girdle of the Champion
 @i^7608^Seer's Fine Stein
 @i^8178^Training Sword of Agility
 @i^8181^Hunting Rifle
@@ -1007,6 +1016,7 @@ GoldScout-export 9^8q90kztag6yk^50
 @q^2217^0:4:0
 @q^2251^1:7:1
 @q^2287^1:0:0
+@q^2289^1:0:0
 @q^2406^2:9:0
 @q^2449^1:7:1
 @q^2450^1:7:1
@@ -1141,10 +1151,14 @@ GoldScout-export 9^8q90kztag6yk^50
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3770^1:0:0
+@q^3771^1:0:0
+@q^3782^0:2:0
 @q^3786^0:2:0
 @q^3793^0:4:0
+@q^3794^0:4:0
 @q^3797^0:4:0
 @q^3809^0:4:0
+@q^3868^2:9:0
 @q^3931^0:15:0
 @q^4292^2:9:0
 @q^4293^2:9:0
@@ -1258,6 +1272,7 @@ GoldScout-export 9^8q90kztag6yk^50
 @q^7351^1:4:0
 @q^7355^2:4:0
 @q^7418^2:4:0
+@q^7422^2:4:0
 @q^7608^2:4:0
 @q^8178^2:2:0
 @q^8181^1:2:0
@@ -2234,6 +2249,9 @@ GoldScout-export 9^8q90kztag6yk^50
 @a^2211^212:1
 @a^2230^72:4,92:8
 @a^2244^155:2,156:1,175:20,176:2,195:2,196:4
+@a^2250^267:5,268:3,287:10
+@a^2251^248:8,267:6,268:8,287:4
+@a^2252^249:1
 @a^2260^155:2,175:4,176:2,195:1,196:3
 @a^2261^155:6,175:19,176:5,195:4,196:5
 @a^2265^166:2,186:5
@@ -2440,6 +2458,8 @@ GoldScout-export 9^8q90kztag6yk^50
 @t^2211^1:536
 @t^2230^7:3092
 @t^2244^31:540
+@t^2250^18:377
+@t^2251^26:449
 @t^2260^12:165
 @t^2261^39:879
 @t^2265^7:8
