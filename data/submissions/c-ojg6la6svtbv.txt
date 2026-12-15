@@ -1,4 +1,4 @@
-GoldScout-export 9^ojg6la6svtbv^9
+GoldScout-export 9^ojg6la6svtbv^10
 3^9^0^24^25^1431^0.2353^0.3834^9^Fleischfresser^1129:3:3,1205:1:1,2592:2:4,4306:1:1,4606:1:1,5529:1:1,6530:1:1^
 48^8^0^21^22^1431^0.7989^0.6993^8^Skelettkrieger^2378:2:2,2592:2:2,2794:1:1^
 122^3^0^17^18^1436^0.6073^0.5828^3^Straßenräuber der Defias^1817:1:1^
@@ -33,7 +33,12 @@ GoldScout-export 9^ojg6la6svtbv^9
 580^14^0^20^21^1433^0.1565^0.2023^14^Zwangsarbeiter der Rotkammgnolle^858:1:1,1212:3:3,1741:1:1,2287:2:2,2455:1:1,2589:1:2,2592:4:6,2798:5:5,2986:1:1,248683:1:1^
 604^26^0^27^28^1431^0.2367^0.3474^26^Seuchenverbreiter^884:3:3,887:3:3,1827:1:1,2290:1:1,2592:2:3,4306:8:13,5529:3:3,6530:1:1,211855:1:1^
 615^8^0^23^24^1433^0.2775^0.1024^8^Fährtenleser der Blackrock^1445:2:2,2592:1:1,3770:1:1^
+681^5^0^30^31^1434^0.3699^0.1271^5^Junger Schlingendorntiger^1686:3:3,4633:1:1,12202:3:3^
+682^6^0^32^33^1434^0.3008^0.1059^6^Schlingendorntiger^1686:5:5,12202:1:1^
+683^3^0^30^31^1434^0.4033^0.1256^3^Junger Panther^1686:2:2,248686:1:1^
+685^4^0^33^34^1434^0.2792^0.1511^4^Schlingendornraptor^1696:1:1,3685:2:2,4461:2:2,12184:1:1^
 703^1^0^26^26^1433^0.7486^0.3750^1^Lieutenant Fangor^2592:1:2^
+736^7^0^32^33^1434^0.2876^0.1340^7^Panther^1686:3:3,1687:1:1,5637:1:1,248686:1:1,248690:1:1^
 785^6^0^28^29^1431^0.1622^0.3391^6^Skelettwärter^4306:1:1,211784:1:1^
 787^9^0^26^27^1431^0.1643^0.3911^9^Skelettheiler^2592:2:2,4306:3:5,4606:1:1,281146:1:1^
 891^3^0^26^27^1431^0.3509^0.7125^3^Feuerwirker der Splitterfäuste^4306:1:1^
@@ -131,6 +136,8 @@ GoldScout-export 9^ojg6la6svtbv^9
 @i^1445^Blackrockschulterstücke
 @i^1468^Murlocflosse
 @i^1598^Faulblüte
+@i^1686^Gesträubtes Schnurrbarthaar
+@i^1687^Einziehbare Klaue
 @i^1696^Geschwungene Raptorkralle
 @i^1697^Beißender Raptorzahn
 @i^1711^Rolle der Ausdauer II
@@ -202,9 +209,11 @@ GoldScout-export 9^ojg6la6svtbv^9
 @i^4338^Magiestoff
 @i^4402^Kleiner Flammenbeutel
 @i^4428^Spinnentaster
+@i^4461^Raptorbalg
 @i^4542^Saftiges Maisbrot
 @i^4553^Gezacktes Steinstück
 @i^4606^Schwammerl
+@i^4633^Schwere bronzene Schließkassette
 @i^4707^Züngelnder Schuppengurt
 @i^4708^Heller Gürtel
 @i^5524^Dickschalige Muschel
@@ -225,6 +234,8 @@ GoldScout-export 9^ojg6la6svtbv^9
 @i^9797^Efeustoffhose des Wals
 @i^9801^Überragender Gürtel der Verteidigung
 @i^9837^Bebänderte Armschienen des Tigers
+@i^12184^Raptorfleisch
+@i^12202^Tigerfleisch
 @i^15223^Gezackter Stern der Magie
 @i^15241^Kampfmesser des Heilers
 @i^17057^Glänzende Fischschuppen
@@ -235,7 +246,9 @@ GoldScout-export 9^ojg6la6svtbv^9
 @i^215369^Muster: Kordel des Herbeirufers
 @i^248683^Abgefangene Kiste: Erz des Lehrlings
 @i^248684^Abgefangene Kiste: Textilien des Lehrlings
+@i^248686^Abgefangene Kiste: Kräuter des Gesellen
 @i^248687^Abgefangene Kiste: Erz des Gesellen
+@i^248690^Abgefangene Kiste: Weltliche Kräuter des Experten
 @i^248705^Abgefangene Kiste: Stoffe des Gesellen
 @i^262888^Versiegelte Verfügung des Gesellen
 @i^273804^Henkermantel
@@ -276,6 +289,8 @@ GoldScout-export 9^ojg6la6svtbv^9
 @q^1445^1:4:0
 @q^1468^1:7:1
 @q^1598^1:12:0
+@q^1686^0:15:0
+@q^1687^0:15:0
 @q^1696^0:15:0
 @q^1697^0:15:0
 @q^1711^1:0:0
@@ -347,9 +362,11 @@ GoldScout-export 9^ojg6la6svtbv^9
 @q^4338^1:7:1
 @q^4402^1:7:1
 @q^4428^0:15:0
+@q^4461^1:7:1
 @q^4542^1:0:0
 @q^4553^0:15:0
 @q^4606^1:0:0
+@q^4633^2:15:0
 @q^4707^2:4:0
 @q^4708^2:4:0
 @q^5524^1:7:0
@@ -370,6 +387,8 @@ GoldScout-export 9^ojg6la6svtbv^9
 @q^9797^2:4:0
 @q^9801^2:4:0
 @q^9837^2:4:0
+@q^12184^1:7:1
+@q^12202^1:7:1
 @q^15223^2:2:0
 @q^15241^2:2:0
 @q^17057^1:15:0
@@ -380,7 +399,9 @@ GoldScout-export 9^ojg6la6svtbv^9
 @q^215369^2:9:0
 @q^248683^1:0:1
 @q^248684^1:0:1
+@q^248686^1:0:1
 @q^248687^1:0:1
+@q^248690^1:0:1
 @q^248705^2:0:1
 @q^262888^3:0:0
 @q^273804^3:4:0
@@ -402,6 +423,7 @@ GoldScout-export 9^ojg6la6svtbv^9
 @m^1429^Wald von Elwynn
 @m^1431^Dämmerwald
 @m^1433^Rotkammgebirge
+@m^1434^Schlingendorntal
 @m^1436^Westfall
 @m^1437^Sumpfland
 @m^1453^Stormwind
@@ -1200,7 +1222,12 @@ GoldScout-export 9^ojg6la6svtbv^9
 @a^580^62:1,63:5,82:3,83:4,102:1
 @a^604^105:1,123:3,124:3,125:7,144:10,145:2
 @a^615^24:1,25:3,44:2,46:2
+@a^681^47:5
+@a^682^25:3,26:1,45:1,47:1
+@a^683^48:2,67:1
+@a^685^45:1,65:3
 @a^703^154:1
+@a^736^25:1,45:4,65:2
 @a^785^103:1,123:2,143:3
 @a^787^143:4,162:1,163:4
 @a^891^287:3
@@ -1284,6 +1311,11 @@ GoldScout-export 9^ojg6la6svtbv^9
 @t^580^14:555
 @t^604^22:557
 @t^615^8:134
+@t^681^5:420
+@t^682^5:364
+@t^683^3:285
+@t^685^4:192
+@t^736^7:316
 @t^785^3:73
 @t^787^5:144
 @t^891^3:72
