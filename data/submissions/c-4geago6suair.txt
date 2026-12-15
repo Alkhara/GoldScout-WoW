@@ -1,4 +1,4 @@
-GoldScout-export 11^4geago6suair^15
+GoldScout-export 11^4geago6suair^16
 6^13^0^1^2^1429^0.4900^0.3621^13^Kobold Vermin^159:1:1,755:4:4,1366:1:1,1374:1:1,1378:1:1,2211:1:1,2589:6:6,4536:3:3,247834:1:1,247839:2:2^
 38^38^0^3^4^1429^0.5450^0.4631^38^Defias Thug^159:4:4,752:15:15,1364:1:1,1366:1:1,1367:1:1,1368:1:1,1369:1:1,1378:1:1,1380:1:1,2070:6:6,2210:2:2,2589:12:12,2651:2:2,2653:1:1,2656:1:1,3363:2:2^
 40^28^0^6^7^1429^0.4871^0.6944^28^Kobold Miner^159:5:5,772:2:2,773:5:5,1181:1:1,1389:1:1,1427:1:1,1429:1:1,1433:1:1,2589:11:13,2770:1:1,3013:2:2,4536:1:1,248001:8:8^
@@ -248,8 +248,19 @@ GoldScout-export 11^4geago6suair^15
 258329^2^0^0^0^0^0.0000^0.0000^0^^11414:1:1,15432:1:1^
 258508^2^0^0^0^0^0.0000^0.0000^0^^14967:1:1,249695:1:1^
 258668^1^0^0^0^0^0.0000^0.0000^0^^^
+259867^1^0^0^0^0^0.0000^0.0000^0^^277172:1:1,278656:1:1^
+260151^1^0^0^0^0^0.0000^0.0000^0^^7070:1:1,7080:1:1,17202:1:1^
+260152^3^0^0^0^0^0.0000^0.0000^0^^7080:1:1,17202:1:1,275985:1:1^
+266590^1^0^0^0^0^0.0000^0.0000^0^^^
+266592^2^0^0^0^0^0.0000^0.0000^0^^275985:1:1,279512:1:1^
+267527^1^0^0^0^0^0.0000^0.0000^0^^^
+267528^1^0^0^0^0^0.0000^0.0000^0^^8766:1:1^
+267532^1^0^0^0^0^0.0000^0.0000^0^^275985:1:1^
+267533^1^0^0^0^0^0.0000^0.0000^0^^275985:1:1^
 268864^1^0^0^0^0^0.0000^0.0000^0^^^
 269104^1^0^0^0^0^0.0000^0.0000^0^^280080:1:1^
+271412^1^0^0^0^0^0.0000^0.0000^0^^278992:1:1^
+271413^1^0^0^0^0^0.0000^0.0000^0^^3971:1:1,229056:1:1^
 280423^3^0^55^56^1447^0.3730^0.2959^3^Blackmaw Thrall^14321:1:1,249695:1:1^
 280424^1^0^57^57^1447^0.3662^0.2955^1^Blackmaw Headhunter^^
 280427^1^0^55^55^1447^0.3588^0.2699^1^Legashi Satyr^3974:1:1,287036:1:1^
@@ -352,10 +363,12 @@ GoldScout-export 11^4geago6suair^15
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
+@i^7070^Elemental Water
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
+@i^7080^Essence of Water
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7972^Ichor of Undeath
@@ -570,6 +583,7 @@ GoldScout-export 11^4geago6suair^15
 @i^16736^Belt of Valor
 @i^16737^Gauntlets of Valor
 @i^17067^Ancient Cornerstone Grimoire
+@i^17202^Snowball
 @i^17414^Codex: Prayer of Fortitude II
 @i^17683^Book: Gift of the Wild II
 @i^17966^Onyxia Hide Backpack
@@ -628,6 +642,7 @@ GoldScout-export 11^4geago6suair^15
 @i^22412^Thuzadin Mantle
 @i^23198^Idol of Brutality
 @i^23203^Libram of Fervor
+@i^229056^Pumice Chunk
 @i^247834^Nibbled-On Book
 @i^247839^Stolen Book
 @i^247886^Sack of Picture Books
@@ -650,16 +665,21 @@ GoldScout-export 11^4geago6suair^15
 @i^273125^Lich's Index Finger
 @i^273130^Undeath Engine
 @i^273131^Bottled Screams
+@i^275985^Unsullied Owl Statuette
 @i^276397^Hand of the Zealous
 @i^276399^Plate of the Scarlet Bastion
 @i^276403^Scarlet Bonebreaker
 @i^276404^Masterwork Crimson Hammer
 @i^276434^Black Guard Skullcap
 @i^276455^Swordsmith Mitts
+@i^277172^Corrupted Chillhowl Shard
 @i^277556^Razza's Heart
 @i^278552^Grips of Influence
+@i^278656^Snowrunners
+@i^278992^Barrow Bastion
 @i^279032^Corrupted Helm of the Sentinel
 @i^279033^Corrupted Helm of the Harbinger
+@i^279512^Ring of Feral Hunger
 @i^280057^Robes of Dark Summons
 @i^280059^Tuskblade Halberd
 @i^280064^Withering Grips
@@ -772,10 +792,12 @@ GoldScout-export 11^4geago6suair^15
 @q^6444^0:15:0
 @q^6530^1:0:0
 @q^6826^0:15:0
+@q^7070^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7077^1:7:1
 @q^7078^2:7:1
+@q^7080^2:7:1
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7972^1:7:1
@@ -990,6 +1012,7 @@ GoldScout-export 11^4geago6suair^15
 @q^16736^3:4:0
 @q^16737^3:4:0
 @q^17067^4:4:0
+@q^17202^1:15:0
 @q^17414^3:9:0
 @q^17683^3:9:0
 @q^17966^2:1:0
@@ -1048,6 +1071,7 @@ GoldScout-export 11^4geago6suair^15
 @q^22412^3:4:0
 @q^23198^3:4:0
 @q^23203^3:4:0
+@q^229056^0:15:0
 @q^247834^1:15:0
 @q^247839^1:12:0
 @q^247886^1:12:0
@@ -1070,16 +1094,21 @@ GoldScout-export 11^4geago6suair^15
 @q^273125^2:15:1
 @q^273130^2:15:1
 @q^273131^2:15:1
+@q^275985^3:15:0
 @q^276397^3:2:0
 @q^276399^3:4:0
 @q^276403^3:2:0
 @q^276404^3:2:0
 @q^276434^3:4:0
 @q^276455^3:4:0
+@q^277172^3:15:0
 @q^277556^2:4:0
 @q^278552^4:4:0
+@q^278656^4:4:0
+@q^278992^4:4:0
 @q^279032^4:15:0
 @q^279033^4:15:0
+@q^279512^4:4:0
 @q^280057^3:4:0
 @q^280059^3:2:0
 @q^280064^3:4:0
