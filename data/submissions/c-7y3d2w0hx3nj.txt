@@ -1,4 +1,8 @@
-GoldScout-export 9^7y3d2w0hx3nj^3
+GoldScout-export 11^7y3d2w0hx3nj^5
+1529^9^0^9^10^1420^0.7629^0.5991^9^Bleeding Horror^2589:7:10,2644:1:1,4604:3:3^
+1532^8^0^10^11^1420^0.7701^0.6024^8^Wandering Spirit^118:1:1,1181:1:1,2214:1:1,2589:2:4,6337:1:1^
+1549^1^0^9^9^1420^0.8126^0.5249^1^Ravenous Darkhound^^
+1769^1^0^10^11^1421^0.5113^0.2628^1^Moonrage Whitescalp^^
 2956^2^0^6^7^1412^0.5664^0.6000^2^Adult Plainstrider^4757:1:1,4775:1:1^
 2957^1^0^8^8^1412^0.4189^0.4943^1^Elder Plainstrider^7096:1:1^
 2967^5^0^8^9^1412^0.5940^0.5986^5^Galak Centaur^117:1:1,159:1:1,1412:1:1,2589:1:1^
@@ -23,6 +27,7 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 3467^2^0^16^16^1413^0.6377^0.4823^2^Baron Longshore^5084:1:1^
 209797^1^0^20^20^1413^0.6437^0.3914^1^Bruuz^253710:1:1^
 275767^1^0^11^11^1412^0.6051^0.5977^1^Herak the Pillager^286075:1:1^
+276020^1^0^13^13^1420^0.8396^0.4416^1^Riptear^286326:1:1^
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
@@ -31,6 +36,7 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^1179^Ice Cold Milk
+@i^1181^Scroll of Spirit
 @i^1412^Crude Bastard Sword
 @i^1417^Beaten Battle Axe
 @i^1423^Worn Leather Pants
@@ -40,10 +46,15 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @i^1733^Worn Cloak
 @i^1767^Canvas Gloves
 @i^2078^Northern Shortsword of the Boar
+@i^2214^Wooden Buckler
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2644^Loose Chain Cloak
+@i^2672^Stringy Wolf Meat
 @i^3291^Ancestral Woollies
+@i^3299^Fractured Canine
 @i^4577^Compact Shotgun
+@i^4604^Forest Mushroom Cap
 @i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
@@ -66,6 +77,7 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @i^5498^Small Lustrous Pearl
 @i^5523^Small Barnacled Clam
 @i^5786^Pattern: Murloc Scale Belt
+@i^6337^Infantry Leggings of Stamina
 @i^6889^Small Egg
 @i^7096^Plucked Feather
 @i^7097^Leg Meat
@@ -76,6 +88,7 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @i^17056^Light Feather
 @i^253710^Bruuz's Dorsal Fin
 @i^286075^Herak's Head
+@i^286326^Riptear's Heart
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
@@ -84,6 +97,7 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @q^818^2:7:1
 @q^858^1:0:0
 @q^1179^1:0:0
+@q^1181^1:0:0
 @q^1412^0:2:0
 @q^1417^0:2:0
 @q^1423^0:4:0
@@ -93,10 +107,15 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @q^1733^0:4:0
 @q^1767^0:4:0
 @q^2078^2:2:0
+@q^2214^0:4:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2644^0:4:0
+@q^2672^1:7:1
 @q^3291^2:4:0
+@q^3299^0:15:0
 @q^4577^2:2:0
+@q^4604^1:0:0
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
@@ -119,6 +138,7 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @q^5498^2:7:1
 @q^5523^1:7:0
 @q^5786^1:9:0
+@q^6337^2:4:0
 @q^6889^1:7:1
 @q^7096^0:15:0
 @q^7097^1:0:0
@@ -129,8 +149,11 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @q^17056^1:15:1
 @q^253710^1:12:0
 @q^286075^1:12:0
+@q^286326^1:12:0
 @m^1412^Mulgore
 @m^1413^The Barrens
+@m^1420^Tirisfal Glades
+@m^1421^Silverpine Forest
 @c^118^
 @c^724^
 @c^733^
@@ -910,6 +933,10 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @c^279981^
 @c^279982^
 @c^286152^
+@a^1529^234:1,235:6,255:2
+@a^1532^234:1,235:3,255:4
+@a^1549^216:1
+@a^1769^110:1
 @a^2956^231:1,251:1
 @a^2957^188:1
 @a^2967^231:3,251:1,252:1
@@ -934,6 +961,10 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @a^3467^192:2
 @a^209797^152:1
 @a^275767^232:1
+@a^276020^176:1
+@t^1529^8:137
+@t^1532^8:220
+@t^1549^1:155
 @t^2956^2:25
 @t^2957^1:438
 @t^2967^5:210
@@ -956,4 +987,5 @@ GoldScout-export 9^7y3d2w0hx3nj^3
 @t^3461^2:356
 @t^3467^2:45
 @t^275767^1:17
+@s^1549^1^2672:1:1,3299:1:1
 @l^0^enUS
