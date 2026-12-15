@@ -1,4 +1,4 @@
-GoldScout-export 11^19hy8r86a3wx^137
+GoldScout-export 11^19hy8r86a3wx^139
 3^5^0^24^25^1431^0.2327^0.3718^5^Flesh Eater^884:1:1,887:2:2,1129:2:2,2592:1:1,5529:1:1,211855:1:1^
 6^9^0^1^2^1429^0.4832^0.3608^9^Kobold Vermin^159:1:1,755:2:2,1378:1:1,2589:2:2,4536:1:1,247834:1:1,247839:3:3^
 36^11^0^11^12^1436^0.5522^0.3518^11^Harvest Golem^732:2:2,814:4:4,1274:1:1,1501:1:1,255007:1:1,255010:2:2^
@@ -408,6 +408,10 @@ GoldScout-export 11^19hy8r86a3wx^137
 4719^2^0^35^36^1443^0.2924^0.1004^2^Slitherblade Sea Witch^6245:1:1,17057:1:1,17058:1:1^
 4723^1^0^38^38^1434^0.4248^0.1850^1^Foreman Cozzle^5851:1:1^
 4969^2^0^25^26^1453^0.7384^0.5907^2^Old Town Thug^2592:1:1^
+5331^8^0^42^43^1444^0.2633^0.5279^8^Hatecrest Warrior^4421:1:1,7973:2:2,9247:1:1,17058:2:2,248693:1:1^
+5332^5^0^41^42^1444^0.2659^0.5355^5^Hatecrest Wave Rider^1640:1:1,1645:1:1,7973:2:2,9247:2:2,17058:1:1^
+5335^8^0^41^42^1444^0.2616^0.5304^8^Hatecrest Screamer^7973:1:1,9247:1:1,17058:1:1^
+5337^4^0^42^43^1444^0.2630^0.5374^4^Hatecrest Siren^7973:2:2,9247:2:2,15168:1:1^
 5428^1^0^43^43^1446^0.5660^0.2500^1^Roc^1464:1:1,5829:1:1,6257:1:1^
 5615^2^0^43^43^1446^0.6199^0.3786^2^Wastewander Rogue^4306:1:1^
 5643^1^0^36^36^1443^0.5300^0.2902^1^Tyranis Malem^1708:1:1,4306:1:1,6767:1:1^
@@ -622,6 +626,7 @@ GoldScout-export 11^19hy8r86a3wx^137
 @i^1524^Skullsplitter Tusk
 @i^1529^Jade
 @i^1630^Broken Electro-lantern
+@i^1640^Monstrous War Axe of the Beast
 @i^1645^Moonberry Juice
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
@@ -904,6 +909,7 @@ GoldScout-export 11^19hy8r86a3wx^137
 @i^4359^Handful of Copper Bolts
 @i^4361^Copper Tube
 @i^4402^Small Flame Sac
+@i^4421^Scroll of Protection III
 @i^4422^Scroll of Stamina III
 @i^4424^Scroll of Spirit III
 @i^4428^Spider Palp
@@ -1104,6 +1110,7 @@ GoldScout-export 11^19hy8r86a3wx^137
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
 @i^8839^Blindweed
+@i^9247^Hatecrest Naga Scale
 @i^9260^Volatile Rum
 @i^9277^Techbot's Memory Core
 @i^9294^Recipe: Wildvine Potion
@@ -1165,6 +1172,7 @@ GoldScout-export 11^19hy8r86a3wx^137
 @i^15009^Primal Leggings of Fire Protection
 @i^15018^Lupine Vest of Shadow Protection
 @i^15110^Rigid Belt of Spirit
+@i^15168^Imposing Pants of Intellect
 @i^15210^Raider Shortsword of the Whale
 @i^15222^Barbed Club of Stamina
 @i^15268^Twin-bladed Axe of Shadow Protection
@@ -1415,6 +1423,7 @@ GoldScout-export 11^19hy8r86a3wx^137
 @q^1524^1:12:0
 @q^1529^2:7:1
 @q^1630^0:15:0
+@q^1640^2:2:0
 @q^1645^1:0:0
 @q^1686^0:15:0
 @q^1687^0:15:0
@@ -1697,6 +1706,7 @@ GoldScout-export 11^19hy8r86a3wx^137
 @q^4359^1:7:1
 @q^4361^1:7:1
 @q^4402^1:7:1
+@q^4421^1:0:0
 @q^4422^1:0:0
 @q^4424^1:0:0
 @q^4428^0:15:0
@@ -1897,6 +1907,7 @@ GoldScout-export 11^19hy8r86a3wx^137
 @q^8746^0:4:0
 @q^8747^0:4:0
 @q^8839^1:7:1
+@q^9247^1:12:0
 @q^9260^1:0:0
 @q^9277^1:12:0
 @q^9294^2:9:0
@@ -1958,6 +1969,7 @@ GoldScout-export 11^19hy8r86a3wx^137
 @q^15009^2:4:0
 @q^15018^2:4:0
 @q^15110^2:4:0
+@q^15168^2:4:0
 @q^15210^2:2:0
 @q^15222^2:2:0
 @q^15268^2:2:0
@@ -3831,6 +3843,10 @@ GoldScout-export 11^19hy8r86a3wx^137
 @a^4719^25:1,45:1
 @a^4723^68:1
 @a^4969^234:2
+@a^5331^205:8
+@a^5332^205:5
+@a^5335^205:8
+@a^5337^205:3,225:1
 @a^5428^111:1
 @a^5615^152:2
 @a^5643^110:1
@@ -3939,6 +3955,10 @@ GoldScout-export 11^19hy8r86a3wx^137
 @t^2536^1:135
 @t^2537^1:152
 @t^4506^2:78
+@t^5331^7:618
+@t^5332^5:304
+@t^5335^7:228
+@t^5337^4:160
 @t^5615^1:2
 @t^7856^1:87
 @t^10928^6:139
