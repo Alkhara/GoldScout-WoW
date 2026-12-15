@@ -1,4 +1,4 @@
-GoldScout-export 9^oeluiuokdcy6^5
+GoldScout-export 9^oeluiuokdcy6^6
 6^3^0^1^2^1429^0.4970^0.3590^3^Kobold Vermin^755:1:1,1376:1:1,2589:1:1,247834:1:1^
 36^3^0^11^12^1436^0.3418^0.4664^3^Harvest Golem^732:2:2,814:2:2,1274:1:1,1514:1:1,255007:2:2^
 69^3^0^2^2^1429^0.4628^0.3647^3^Timber Wolf^750:3:3,1372:1:1,2672:1:1,4865:1:1,7073:2:2,7074:1:1^
@@ -18,8 +18,14 @@ GoldScout-export 9^oeluiuokdcy6^5
 834^2^0^10^11^1436^0.3300^0.4109^2^Coyote^2673:2:2^
 1109^1^0^14^14^1436^0.3930^0.4273^1^Fleshripper^729:1:1,6889:1:1,17056:1:1^
 1426^2^0^14^14^1436^0.3030^0.4583^2^Riverpaw Miner^2971:1:1^
+1767^3^3^12^12^1421^0.5878^0.1782^3^Vile Fin Shredder^730:2:2^5371:2:2
+1768^2^0^14^14^1421^0.5883^0.1831^2^Vile Fin Tidehunter^730:1:1,1180:1:1^
+1769^2^0^10^11^1421^0.5272^0.2662^2^Moonrage Whitescalp^774:1:1,1515:1:1,5635:1:1^
+1770^4^0^11^12^1421^0.5256^0.2706^4^Moonrage Darkrunner^1503:1:1^
+1866^6^0^11^12^1421^0.5334^0.1478^6^Ravenclaw Slave^1503:1:1,9760:1:1^
 8606^2^0^55^55^1423^0.6695^0.5239^2^Living Decay^3671:1:1,281016:1:1^
 8607^3^0^54^54^1423^0.6585^0.5344^3^Rotting Sludge^20763:1:1,281016:1:1^
+277882^1^0^12^12^1421^0.5725^0.1594^1^Foothills Duskbat^6296:1:1^
 @i^414^Dalaran Sharp
 @i^555^Rough Vulture Feathers
 @i^723^Goretusk Liver
@@ -31,11 +37,14 @@ GoldScout-export 9^oeluiuokdcy6^5
 @i^755^Melted Candle
 @i^769^Chunk of Boar Meat
 @i^771^Chipped Boar Tusk
+@i^774^Malachite
 @i^814^Flask of Oil
+@i^1180^Scroll of Stamina
 @i^1274^Hops
 @i^1366^Ragged Leather Pants
 @i^1372^Ragged Cloak
 @i^1376^Frayed Cloak
+@i^1503^Warped Leather Boots
 @i^1505^Warped Cloak
 @i^1509^Warped Leather Vest
 @i^1514^Rusty Warhammer
@@ -58,12 +67,16 @@ GoldScout-export 9^oeluiuokdcy6^5
 @i^4776^Ruffled Feather
 @i^4865^Ruined Pelt
 @i^5114^Severed Talon
+@i^5371^Piece of Coral
 @i^5523^Small Barnacled Clam
+@i^5635^Sharp Claw
 @i^5784^Slimy Murloc Scale
+@i^6296^Patch of Bat Hair
 @i^6344^Formula: Enchant Bracer - Minor Spirit
 @i^6889^Small Egg
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^9760^Cadet Bracers
 @i^17056^Light Feather
 @i^20763^Broken Weapon
 @i^247834^Nibbled-On Book
@@ -82,11 +95,14 @@ GoldScout-export 9^oeluiuokdcy6^5
 @q^755^0:15:0
 @q^769^1:7:1
 @q^771^0:15:0
+@q^774^2:7:1
 @q^814^1:7:1
+@q^1180^1:0:0
 @q^1274^1:12:0
 @q^1366^0:4:0
 @q^1372^0:4:0
 @q^1376^0:4:0
+@q^1503^0:4:0
 @q^1505^0:4:0
 @q^1509^0:4:0
 @q^1514^0:2:0
@@ -109,12 +125,16 @@ GoldScout-export 9^oeluiuokdcy6^5
 @q^4776^0:15:0
 @q^4865^0:15:0
 @q^5114^0:15:0
+@q^5371^0:15:0
 @q^5523^1:7:0
+@q^5635^1:7:1
 @q^5784^1:7:1
+@q^6296^0:15:0
 @q^6344^2:9:0
 @q^6889^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^9760^1:4:0
 @q^17056^1:15:1
 @q^20763^0:15:0
 @q^247834^1:15:0
@@ -122,6 +142,7 @@ GoldScout-export 9^oeluiuokdcy6^5
 @q^254548^1:12:0
 @q^255007^1:7:1
 @q^281016^1:0:0
+@m^1421^Silverpine Forest
 @m^1423^Eastern Plaguelands
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
@@ -680,8 +701,14 @@ GoldScout-export 9^oeluiuokdcy6^5
 @a^834^166:2
 @a^1109^167:1
 @a^1426^186:2
+@a^1767^71:3
+@a^1768^71:2
+@a^1769^110:2
+@a^1770^110:4
+@a^1866^50:4,70:2
 @a^8606^213:2
 @a^8607^212:1,213:2
+@a^277882^71:1
 @t^6^3:79
 @t^36^3:71
 @t^69^3:42
@@ -701,4 +728,10 @@ GoldScout-export 9^oeluiuokdcy6^5
 @t^834^2:72
 @t^1109^1:178
 @t^1426^2:22
+@t^1767^3:141
+@t^1768^2:2
+@t^1769^2:38
+@t^1770^3:138
+@t^1866^6:199
+@t^277882^1:56
 @l^0^enUS
