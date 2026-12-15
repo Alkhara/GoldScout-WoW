@@ -60,14 +60,38 @@ class SubmissionTests(unittest.TestCase):
 
 
 class MergeTests(unittest.TestCase):
-    def test_two_players_make_a_rare_spawn(self):
+    def test_one_players_game_makes_a_rare_spawn(self):
         self.assertEqual(merge_data.merge_rares([{8447: "rare"}, {8447: "rare", 6000: "rare"}, {}]),
-                         {8447, 14224})                         # 6000: one player's word isn't enough
+                         {6000, 8447, 14224})
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "Data_Community.lua"
             merge_data.write_lua({}, 5, path, 2, rares={14224, 8447})
             text = path.read_text(encoding="utf-8")
         self.assertIn("ns.COMMUNITY_RARE = {\n  [8447] = true,\n  [14224] = true,\n}", text)
+
+    @staticmethod
+    def player(install, kills, others=1000, x=0.5):
+        """An export from a player with `others` kills of other mobs and `kills` of NPC 1851."""
+        lines = ["GoldScout-export 11^%s^1" % install,
+                 "3812^%d^0^19^20^1440^0.1000^0.2000^%d^Clattering Crawler^3010:1:1^" % (others, others)]
+        if kills:
+            lines.append("1851^%d^0^62^62^1422^%.4f^%.4f^%d^The Husk^12803:%d:%d^" % (kills, x, x, kills, kills, kills))
+        result = submission.parse("\n".join(lines) + "\n")
+        assert result.ok, result.errors
+        return result
+
+    def test_a_mob_players_who_loot_a_lot_killed_once_is_one_off(self):
+        players = [self.player("%012d" % i, 1) for i in range(5)] + [self.player("a%011d" % i, 2) for i in range(2)]
+        self.assertEqual(merge_data.one_off_mobs(players), {1851})
+        self.assertIn(1851, merge_data.unfarmed(players))
+        self.assertEqual(merge_data.one_off_mobs(players[:6]), set())                  # 6 players: too few
+        self.assertEqual(merge_data.one_off_mobs(players + [self.player("b%011d" % 0, 7)]), set())  # one farmed it
+        light = [self.player("%012d" % i, 1, others=50) for i in range(7)]
+        self.assertEqual(merge_data.one_off_mobs(light), set())        # players who barely loot prove nothing
+        twice = [self.player("%012d" % i, 1) for i in range(3)] + [self.player("a%011d" % i, 2) for i in range(4)]
+        self.assertEqual(merge_data.one_off_mobs(twice), set())         # most killed it more than once
+        dungeon = [self.player("%012d" % i, 1, x=0) for i in range(7)]
+        self.assertEqual(merge_data.one_off_mobs(dungeon), set())       # no position: inside a dungeon
 
     def test_the_hand_made_list_matches_the_addons(self):
         source = (ROOT / "GoldScout" / "Learn.lua").read_text(encoding="utf-8")
@@ -91,9 +115,9 @@ class PageTests(unittest.TestCase):
 
     def test_a_rare_spawns_page_says_so(self):
         _, _, body = data_pages.mob_page(self.data, 14224, LINKS)
-        self.assertIn("is a rare spawn: it turns up only now and then", body)
+        self.assertIn("is a rare or one-off mob: players kill it once in a while", body)
         _, _, body = data_pages.mob_page(self.data, 4260, LINKS)
-        self.assertNotIn("rare spawn", body)
+        self.assertNotIn("one-off mob", body)
 
     def test_every_rare_spawn_text_is_translated(self):
         for lang in ("de", "fr", "es"):

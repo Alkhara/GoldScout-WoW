@@ -74,12 +74,16 @@ skins, `i` items as above (chance per skin is `d / n`). A mob's skins aren't
 its kills: a group's corpses can be skinned too. Each player counts for at
 most `ns.COMMUNITY_CAP` skins of one mob.
 
-### `ns.COMMUNITY_RARE[npcID]`: rare spawns
+### `ns.COMMUNITY_RARE[npcID]`: rare spawns and one-off mobs
 
-Mobs the game calls rare spawns (export version 11 and later), `true` once at
-least two players' games have said so, plus a short list players confirmed by
-hand. They're left out of farm rankings: a rare turns up only now and then,
-however good its drops look.
+Mobs left out of farm rankings, however good their drops look:
+
+- rare spawns: mobs a player's game called rare (export version 11 and later),
+  plus a short list players confirmed by hand;
+- one-off mobs: named quest targets and single spawns nobody farms. At least 7
+  players with 1,000+ kills in all have killed one, most of them only once, and
+  nobody more than 6 times (`one_off_mobs` in tools/merge_data.py). Dungeon mobs
+  are left alone.
 
 ### Other tables
 

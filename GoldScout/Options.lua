@@ -49,7 +49,7 @@ local RIGHT = {
   { title = L["Interface"], items = {
     { key = "minimap", label = L["Show the minimap button"] },
     { key = "showDungeons", label = L["Show dungeon drops"], tip = L["Also list farms on mobs inside dungeons and raids. You run those with a group and a lockout, so their gold per hour doesn't compare with farming on your own."] },
-    { key = "showRareSpawns", label = L["Show rare spawns"], tip = L["Also list farms on rare spawns. They turn up only now and then, so you can't count on farming one."] },
+    { key = "showRareSpawns", label = L["Show rare spawns"], tip = L["Also list farms on rare spawns and one-off mobs, like named quest targets, that players kill once rather than farm. You can't count on farming one."] },
     { key = "bagCoins", label = L["Mark bag items worth listing on the auction house"],
       tip = L["An auction house hammer on crafting reagents and green or better items that sell for at least double their vendor price on your auction house, after the cut. Needs your own prices: a scan, or GoldScout Companion."] },
   } },

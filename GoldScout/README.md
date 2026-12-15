@@ -42,10 +42,11 @@ based on your level, class, faction and professions.
 - **Dungeon farms** (mobs inside dungeons and raids) are left out of the Farm list
   unless you turn on **Show dungeon drops** (Settings › Farm list, or
   `/gscout set dungeons on`): you run those with a group and a lockout.
-- **Rare spawns** (mobs the game marks rare, like 7:XT) are left out of the Farm list
-  and Data wanted, however good their drops look: they turn up only now and then.
-  Turn on **Show rare spawns** (Settings, or `/gscout set rarespawns on`) to list
-  them anyway; their tooltips say they're rare.
+- **Rare spawns and one-off mobs** are left out of the Farm list and Data wanted,
+  however good their drops look: mobs the game marks rare (like 7:XT or The Husk),
+  and named quest targets and single spawns players kill once rather than farm
+  (like Deepmoss Matriarch). Turn on **Show rare spawns** (Settings, or
+  `/gscout set rarespawns on`) to list them anyway; their tooltips say so.
 - **Craft tab** ranks every recipe you know by profit per craft: auction house
   price after the 5% cut, minus the cheapest cost of the materials (vendor price
   when they are sold by vendors, otherwise the auction house price).

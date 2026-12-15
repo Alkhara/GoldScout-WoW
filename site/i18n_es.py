@@ -429,6 +429,6 @@ ES = {
         "También se obtiene desollando %d enemigo.",
     "It's also skinned from %d mobs.":
         "También se obtiene desollando %d enemigos.",
-    "%s is a rare spawn: it turns up only now and then, so it isn't ranked among the farms.":
-        "%s es un enemigo raro: solo aparece de vez en cuando, así que no figura entre los farmeos.",
+    "%s is a rare or one-off mob: players kill it once in a while rather than farm it, so it isn't ranked among the farms.":
+        "%s es un enemigo raro o único: los jugadores lo matan de vez en cuando en lugar de farmearlo, así que no figura entre los farmeos.",
 }

@@ -822,8 +822,8 @@ def mob_page(data, npc, links):
     drops = data.drops(npc)
     sections = []
     if npc in data.rares:
-        sections.append("<p class=sub>%s</p>" % (T("%s is a rare spawn: it turns up only now and then, so it isn't "
-                                                    "ranked among the farms.") % name_html(name)))
+        sections.append("<p class=sub>%s</p>" % (T("%s is a rare or one-off mob: players kill it once in a while rather "
+                                                    "than farm it, so it isn't ranked among the farms.") % name_html(name)))
     if data.has_kinds:
         reagents = [row for row in drops if data.kind(row[0]) == "reagent"]
         others = [row for row in drops if data.kind(row[0]) in ("other", "unknown", "rare")]

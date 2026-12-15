@@ -776,7 +776,7 @@ function Hunt:UnitLines(npcID)
     lines[#lines + 1] = L["|cff40ff40You're hunting this mob.|r"]
   end
   if ns.Learn.IsRare(npcID) then
-    lines[#lines + 1] = L["Rare spawn: left out of the Farm tab"]
+    lines[#lines + 1] = L["Rare or one-off mob: left out of the Farm tab"]
   end
   local _, class = UnitClass("player")
   for _, farm in ipairs(ns.FARMS_BY_NPC[npcID] or {}) do

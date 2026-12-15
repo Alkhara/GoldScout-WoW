@@ -438,6 +438,6 @@ FR = {
         "On le dépèce aussi sur %d monstre.",
     "It's also skinned from %d mobs.":
         "On le dépèce aussi sur %d monstres.",
-    "%s is a rare spawn: it turns up only now and then, so it isn't ranked among the farms.":
-        "%s est un monstre rare : il n'apparaît que de temps en temps, il n'est donc pas classé parmi les farms.",
+    "%s is a rare or one-off mob: players kill it once in a while rather than farm it, so it isn't ranked among the farms.":
+        "%s est un monstre rare ou unique : les joueurs le tuent de temps en temps au lieu de le farmer, il n'est donc pas classé parmi les farms.",
 }
