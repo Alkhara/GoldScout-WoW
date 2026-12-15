@@ -1,6 +1,11 @@
-GoldScout-export 11^ybfhb5xszztk^3
+GoldScout-export 11^ybfhb5xszztk^4
 212^1^0^30^30^1431^0.3251^0.7538^1^Guerrero Puñastilla^^
+213^2^0^19^20^1431^0.2788^0.2410^2^Lobo temible famélico^3301:2:2^
 215^1^0^25^25^1431^0.4987^0.7367^1^Rondanoches Defias^422:1:1^
+217^3^0^19^20^1431^0.1204^0.5207^3^Telarácnida venenosa^1081:1:1,1130:1:1,2251:1:1,3174:1:1^
+539^7^0^18^19^1431^0.1976^0.4219^7^Telarácnida venenosa pigmea^1081:3:3,1130:1:1,1210:1:1,1475:1:1,2251:3:3,3174:3:3,4428:1:1^
+565^2^0^20^21^1431^0.1053^0.5486^2^Lobo temible rabioso^893:1:1,1015:1:1,3301:1:1^
+569^1^0^22^22^1431^0.0986^0.3821^1^Ermitaña verde^1130:1:1,2251:1:1,4428:1:1^
 598^6^0^0^0^0^0.0000^0.0000^0^^1769:1:1,2592:2:3,2781:1:1,2973:1:1^
 634^2^0^0^0^0^0.0000^0.0000^0^^2589:1:5^
 639^1^0^0^0^0^0.0000^0.0000^0^^5193:1:1^
@@ -42,7 +47,10 @@ GoldScout-export 11^ybfhb5xszztk^3
 @i^422^Queso enano
 @i^814^Frasco de aceite
 @i^858^Poción de sanación inferior
+@i^893^Colmillo de lobo temible
 @i^1015^Costillar de lobo magro
+@i^1081^Carne de araña crujiente
+@i^1130^Vial de veneno de araña
 @i^1179^Leche fría como el hielo
 @i^1181^Pergamino de espíritu
 @i^1210^Gema de las Sombras
@@ -59,6 +67,7 @@ GoldScout-export 11^ybfhb5xszztk^3
 @i^1423^Pantalones de cuero desgastados
 @i^1430^Guantes de retales
 @i^1431^Pantalones de retales
+@i^1475^Glándula de veneno pequeña
 @i^1495^Zapatos de percal
 @i^1501^Guerrera de percal
 @i^1502^Cinturón de cuero combado
@@ -77,6 +86,7 @@ GoldScout-export 11^ybfhb5xszztk^3
 @i^1814^Marra maltrecha
 @i^1945^Guantes para trabajar la madera
 @i^2215^Escudo de madera
+@i^2251^Pata pegajosa de araña
 @i^2287^Anca de carne
 @i^2409^Patrón: guerrera de cuero oscuro
 @i^2589^Paño de lino
@@ -93,6 +103,7 @@ GoldScout-export 11^ybfhb5xszztk^3
 @i^3013^Pergamino de protección
 @i^3170^Diente de oso grande
 @i^3173^Carne de oso
+@i^3174^Icor de araña
 @i^3195^Hacha de batalla barbárica del falcón
 @i^3279^Botas de anillas de batalla
 @i^3292^Guerrera ancestral
@@ -101,7 +112,9 @@ GoldScout-export 11^ybfhb5xszztk^3
 @i^3301^Canino afilado
 @i^3370^Cinturón de retales
 @i^3374^Cinturón de percal
+@i^3402^Parche de pelaje suave
 @i^3731^Carne de león
+@i^4428^Pulpa de araña
 @i^4540^Mendrugo de pan duro
 @i^4562^Hacha severa de protección de Fuego
 @i^4570^Gran maza de madera de abedul del búho
@@ -138,7 +151,10 @@ GoldScout-export 11^ybfhb5xszztk^3
 @q^422^1:0:0
 @q^814^1:7:1
 @q^858^1:0:0
+@q^893^0:15:0
 @q^1015^1:7:1
+@q^1081^1:7:1
+@q^1130^1:12:0
 @q^1179^1:0:0
 @q^1181^1:0:0
 @q^1210^2:7:1
@@ -155,6 +171,7 @@ GoldScout-export 11^ybfhb5xszztk^3
 @q^1423^0:4:0
 @q^1430^0:4:0
 @q^1431^0:4:0
+@q^1475^1:7:1
 @q^1495^0:4:0
 @q^1501^0:4:0
 @q^1502^0:4:0
@@ -173,6 +190,7 @@ GoldScout-export 11^ybfhb5xszztk^3
 @q^1814^0:2:0
 @q^1945^2:4:0
 @q^2215^0:4:0
+@q^2251^1:7:1
 @q^2287^1:0:0
 @q^2409^2:9:0
 @q^2589^1:7:1
@@ -189,6 +207,7 @@ GoldScout-export 11^ybfhb5xszztk^3
 @q^3013^1:0:0
 @q^3170^0:15:0
 @q^3173^1:7:1
+@q^3174^1:7:1
 @q^3195^2:2:0
 @q^3279^1:4:0
 @q^3292^2:4:0
@@ -197,7 +216,9 @@ GoldScout-export 11^ybfhb5xszztk^3
 @q^3301^0:15:0
 @q^3370^0:4:0
 @q^3374^0:4:0
+@q^3402^0:15:0
 @q^3731^1:7:1
+@q^4428^0:15:0
 @q^4540^1:0:0
 @q^4562^2:2:0
 @q^4570^2:2:0
@@ -760,7 +781,12 @@ GoldScout-export 11^ybfhb5xszztk^3
 @c^285280^
 @c^285281^
 @a^212^306:1
+@a^213^87:1,104:1
 @a^215^289:1
+@a^217^182:2,222:1
+@a^539^86:1,87:1,105:1,181:1,222:2,241:1
+@a^565^182:1,242:1
+@a^569^141:1
 @a^832^293:1
 @a^923^245:1
 @a^2163^188:1
@@ -799,6 +825,8 @@ GoldScout-export 11^ybfhb5xszztk^3
 @t^257532^7:160
 @t^258443^2:136
 @t^271712^1:14
+@s^213^8^1015:6:6,3402:2:2
+@s^565^1^1015:1:1
 @s^628^1^1015:1:1
 @s^923^3^1015:3:3
 @s^2384^1^3731:1:1
