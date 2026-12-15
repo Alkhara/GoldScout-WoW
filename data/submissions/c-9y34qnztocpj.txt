@@ -1,4 +1,4 @@
-GoldScout-export 11^9y34qnztocpj^160
+GoldScout-export 11^9y34qnztocpj^162
 3^5^0^24^25^1431^0.2616^0.3571^5^Flesh Eater^884:3:3,887:1:1,1129:2:2,1824:1:1,2592:2:3,4606:1:1^
 6^10^0^1^2^1429^0.4988^0.3641^10^Kobold Vermin^755:2:2,1364:1:1,1376:1:1,1377:1:1,2211:1:1,2589:2:2,2652:1:1,4536:2:2,247834:2:2^
 30^6^0^5^6^1429^0.3813^0.6503^6^Forest Spider^1476:2:2,2590:2:2,5465:3:5^
@@ -256,7 +256,7 @@ GoldScout-export 11^9y34qnztocpj^160
 1718^5^0^3^4^1426^0.3477^0.6919^5^Rockjaw Raider^117:1:1,1372:1:1,1377:1:1,2211:1:1,2589:1:1^
 1726^1^0^17^17^1415^0.4089^0.7963^1^Defias Magician^^
 1756^2^0^60^60^1453^0.8120^0.3846^2^Onyxia's Elite Guard^^
-1860^3^0^0^0^1440^0.2561^0.6139^3^Belkresh^^
+1860^3^0^0^0^1440^0.2561^0.6139^3^Jhomgorg^^
 1922^24^0^7^8^1429^0.6697^0.6543^24^Gray Forest Wolf^2672:16:16,3299:5:5,3300:6:6,4561:1:1,247877:4:4^
 1961^1^0^11^11^1426^0.7839^0.3772^1^Mangeclaw^3169:1:1,3183:1:1^
 2044^3^0^25^26^1429^0.8549^0.6972^1^Forlorn Spirit^2592:1:2^
@@ -321,7 +321,9 @@ GoldScout-export 11^9y34qnztocpj^160
 2562^4^0^32^33^1417^0.3438^0.4558^4^Boulderfist Ogre^3781:1:1,4306:2:3^
 2563^2^0^32^33^1417^0.3627^0.4859^2^Plains Creeper^1074:1:1,1081:1:1,2251:1:1,4585:1:1,5637:1:1^
 2564^1^0^34^34^1417^0.3259^0.4640^1^Boulderfist Enforcer^^
-2572^1^0^35^36^1417^0.7863^0.3595^1^Drywhisker Kobold^^
+2572^6^0^35^36^1417^0.7891^0.3681^6^Drywhisker Kobold^3793:1:1,3807:1:1,3827:1:1,4435:2:2^
+2573^1^0^37^38^1417^0.8635^0.3139^1^Drywhisker Surveyor^^
+2574^8^0^36^37^1417^0.8414^0.3269^8^Drywhisker Digger^1725:1:1,3827:1:1,4306:2:5,4435:1:1^
 2586^10^0^30^31^1417^0.3301^0.2678^10^Syndicate Highwayman^2592:1:2,4306:3:5,5113:3:3,6395:1:1,6986:1:1^
 2587^2^0^32^33^1417^0.3324^0.2887^2^Syndicate Pathstalker^5113:1:1^
 2589^5^0^31^32^1417^0.3305^0.2900^5^Syndicate Mercenary^4306:1:1,255723:1:1^
@@ -597,6 +599,7 @@ GoldScout-export 11^9y34qnztocpj^160
 @i^1710^Greater Healing Potion
 @i^1711^Scroll of Stamina II
 @i^1712^Scroll of Spirit II
+@i^1725^Large Knapsack
 @i^1730^Worn Mail Belt
 @i^1731^Worn Mail Boots
 @i^1732^Worn Mail Bracers
@@ -806,9 +809,11 @@ GoldScout-export 11^9y34qnztocpj^160
 @i^3781^Broad Claymore
 @i^3782^Large War Club
 @i^3787^Stone Club
+@i^3793^Interlaced Boots
 @i^3794^Interlaced Bracers
 @i^3799^Interlaced Vest
 @i^3800^Hardened Leather Belt
+@i^3807^Hardened Leather Tunic
 @i^3811^Double-Stitched Cloak
 @i^3814^Double Mail Shoulderpads
 @i^3816^Reflective Heater
@@ -834,6 +839,7 @@ GoldScout-export 11^9y34qnztocpj^160
 @i^4363^Copper Modulator
 @i^4402^Small Flame Sac
 @i^4428^Spider Palp
+@i^4435^Mote of Myzrael
 @i^4461^Raptor Hide
 @i^4503^Witherbark Tusk
 @i^4536^Shiny Red Apple
@@ -1207,6 +1213,7 @@ GoldScout-export 11^9y34qnztocpj^160
 @q^1710^1:0:0
 @q^1711^1:0:0
 @q^1712^1:0:0
+@q^1725^1:1:0
 @q^1730^0:4:0
 @q^1731^0:4:0
 @q^1732^0:4:0
@@ -1416,9 +1423,11 @@ GoldScout-export 11^9y34qnztocpj^160
 @q^3781^0:2:0
 @q^3782^0:2:0
 @q^3787^0:2:0
+@q^3793^0:4:0
 @q^3794^0:4:0
 @q^3799^0:4:0
 @q^3800^0:4:0
+@q^3807^0:4:0
 @q^3811^0:4:0
 @q^3814^0:4:0
 @q^3816^0:4:0
@@ -1444,6 +1453,7 @@ GoldScout-export 11^9y34qnztocpj^160
 @q^4363^1:7:1
 @q^4402^1:7:1
 @q^4428^0:15:0
+@q^4435^1:12:0
 @q^4461^1:7:1
 @q^4503^1:12:0
 @q^4536^1:0:0
@@ -3190,7 +3200,9 @@ GoldScout-export 11^9y34qnztocpj^160
 @a^2562^146:1,186:1,187:2
 @a^2563^184:1,209:1
 @a^2564^186:1
-@a^2572^155:1
+@a^2572^135:1,155:4,156:1
+@a^2573^137:1
+@a^2574^136:5,137:2,156:1
 @a^2586^86:3,105:1,106:4,107:1,126:1
 @a^2587^106:1,126:1
 @a^2589^106:3,126:2
@@ -3503,6 +3515,9 @@ GoldScout-export 11^9y34qnztocpj^160
 @t^2560^1:261
 @t^2562^2:467
 @t^2564^1:68
+@t^2572^4:392
+@t^2573^1:53
+@t^2574^8:743
 @t^2586^9:644
 @t^2587^2:130
 @t^2589^5:465
