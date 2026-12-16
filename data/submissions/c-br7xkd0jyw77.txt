@@ -1,4 +1,4 @@
-GoldScout-export 11^br7xkd0jyw77^62
+GoldScout-export 11^br7xkd0jyw77^63
 36^14^0^11^12^1436^0.4285^0.3905^14^Gólem de la cosecha^732:4:4,814:5:5,1274:3:3,4359:1:1,255007:7:7^
 92^14^0^39^40^1418^0.4096^0.7958^14^Elemental de piedra^4552:2:2,4553:5:5,4784:9:9,7067:3:3,7848:5:5,7912:2:4,8150:4:4,213544:2:2^
 114^100^0^14^15^1436^0.4293^0.3985^100^Vigilante de la cosecha^732:32:32,814:30:30,1210:1:1,1274:29:29,1495:2:2,1499:1:1,1501:1:1,1503:1:1,1512:1:1,1515:1:1,1516:1:1,1735:1:1,4359:4:4,4361:5:5,4363:3:3,6540:1:1,9747:1:1,211780:1:1,211785:1:1,211787:2:2,255007:36:36^
@@ -338,6 +338,9 @@ GoldScout-export 11^br7xkd0jyw77^62
 7023^2^0^0^0^0^0.0000^0.0000^0^^7912:1:2,8053:1:1,274428:2:2^
 7030^1^0^0^0^0^0.0000^0.0000^0^^213545:1:1^
 7078^6^0^0^0^0^0.0000^0.0000^0^^12037:3:3,19938:1:1,213544:1:1,213546:1:1^
+7153^11^0^48^49^1448^0.4843^0.9164^11^Guerrero Muertobosque^4019:1:1,4338:3:5,4602:1:1^
+7154^7^0^48^49^1448^0.4813^0.9060^7^Jardinero Muertobosque^4338:3:7,4425:1:1^
+7155^2^0^49^50^1448^0.4903^0.9168^2^Abrecaminos Muertobosque^3966:1:1,4001:1:1,4338:1:2^
 7175^3^0^0^0^0^0.0000^0.0000^0^^^
 7206^2^0^0^0^0^0.0000^0.0000^0^^9411:1:1,274431:1:1^
 7228^1^0^0^0^0^0.0000^0.0000^0^^7912:1:2,9409:1:1^
@@ -620,6 +623,7 @@ GoldScout-export 11^br7xkd0jyw77^62
 @i^3962^Botas de cuero grueso
 @i^3963^Brazales de cuero grueso
 @i^3964^Capa gruesa
+@i^3966^Pantalones de cuero grueso
 @i^3968^Túnica de cuero grueso
 @i^3989^Tarja de bloqueo
 @i^4001^Botas de anillas superpuestas
@@ -688,6 +692,7 @@ GoldScout-export 11^br7xkd0jyw77^62
 @i^4588^Calavera de raptor prístino
 @i^4599^Filete de jamón curado
 @i^4601^Pan de plátano tierno
+@i^4602^Calabaza de cosecha lunar
 @i^4603^Serviola moteada cruda
 @i^4605^Champiñón con motas rojas
 @i^4606^Colmenilla esponjosa
@@ -1042,6 +1047,8 @@ GoldScout-export 11^br7xkd0jyw77^62
 @i^274644^Tocado inmortal
 @i^274648^La rosa del desierto
 @i^274657^Leotardos de cuero de hidra
+@i^277958^Órganos de oso putrefactos
+@i^277959^Órganos de lobo putrefactos
 @i^278186^Broche pulido reluciente
 @i^279225^Tótem Vilrama
 @i^279934^Escama de dragón oscura mudada
@@ -1192,6 +1199,7 @@ GoldScout-export 11^br7xkd0jyw77^62
 @q^3962^0:4:0
 @q^3963^0:4:0
 @q^3964^0:4:0
+@q^3966^0:4:0
 @q^3968^0:4:0
 @q^3989^0:4:0
 @q^4001^0:4:0
@@ -1260,6 +1268,7 @@ GoldScout-export 11^br7xkd0jyw77^62
 @q^4588^0:15:0
 @q^4599^1:0:0
 @q^4601^1:0:0
+@q^4602^1:0:0
 @q^4603^1:7:1
 @q^4605^1:0:0
 @q^4606^1:0:0
@@ -1614,6 +1623,8 @@ GoldScout-export 11^br7xkd0jyw77^62
 @q^274644^3:4:0
 @q^274648^3:4:0
 @q^274657^3:4:0
+@q^277958^1:12:0
+@q^277959^1:12:0
 @q^278186^1:12:0
 @q^279225^1:12:0
 @q^279934^1:12:0
@@ -1642,6 +1653,7 @@ GoldScout-export 11^br7xkd0jyw77^62
 @m^1445^Marjal Revolcafango
 @m^1446^Tanaris
 @m^1447^Azshara
+@m^1448^Frondavil
 @m^1449^Cráter de Un'Goro
 @m^1453^Ciudad de Ventormenta
 @m^2548^Clarofluvial
@@ -2655,6 +2667,9 @@ GoldScout-export 11^br7xkd0jyw77^62
 @a^6527^109:1
 @a^6556^112:1,154:1
 @a^6733^172:2
+@a^7153^349:2,369:9
+@a^7154^349:2,350:1,369:4
+@a^7155^369:2
 @a^7725^193:16
 @a^7726^193:19
 @a^7727^193:9
@@ -2968,6 +2983,9 @@ GoldScout-export 11^br7xkd0jyw77^62
 @t^6527^1:1
 @t^6556^2:376
 @t^6733^2:232
+@t^7153^11:324
+@t^7154^6:254
+@t^7155^2:9
 @t^7725^15:711
 @t^7726^19:1191
 @t^7727^9:376
@@ -3053,6 +3071,8 @@ GoldScout-export 11^br7xkd0jyw77^62
 @s^6513^2^4099:2:2
 @s^6514^4^2799:4:4,4099:1:1,11018:2:2
 @s^6516^1^2799:1:1
+@s^8956^2^11410:1:1,277958:1:1
+@s^8959^14^4583:6:6,8146:1:1,12203:7:7,12208:5:5,277959:8:8
 @s^9165^9^5128:1:1,5133:6:6,8146:2:2,11018:3:3
 @r^8281^rare
 @l^0^esES
