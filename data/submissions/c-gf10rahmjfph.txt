@@ -1,4 +1,4 @@
-GoldScout-export 11^gf10rahmjfph^31
+GoldScout-export 11^gf10rahmjfph^32
 6^10^0^1^2^1429^0.5007^0.3635^10^Kobold Vermin^755:5:5,2210:2:2,2589:3:3,2652:1:1,2654:1:1,3363:1:1,4536:1:1,247834:1:1^
 30^1^0^5^6^1429^0.4138^0.7477^1^Forest Spider^2590:1:1^
 36^2^0^11^12^1436^0.5559^0.3552^2^Harvest Golem^732:1:1,814:1:1,1274:1:1^
@@ -428,6 +428,12 @@ GoldScout-export 11^gf10rahmjfph^31
 6371^1^0^52^52^1447^0.5684^0.3607^1^Storm Bay Warrior^^
 6378^1^0^51^52^1447^0.5126^0.2651^1^Thunderhead Skystormer^10450:1:1^
 6412^3^0^25^25^1437^0.4976^0.4833^3^Skeleton^^
+6505^22^0^48^49^1449^0.6319^0.7339^22^Ravasaur^4588:7:7,8146:1:1,11018:1:1,11116:1:1,12184:2:2,20015:2:2^
+6506^11^0^49^50^1449^0.6368^0.7298^11^Ravasaur Runner^4588:2:2,12184:3:3,14913:1:1,20015:3:3^
+6513^2^0^51^52^1449^0.6848^0.1516^2^Un'Goro Stomper^2799:1:1,11479:2:2^
+6514^4^0^50^51^1449^0.6734^0.1554^4^Un'Goro Gorilla^2799:4:4,4096:1:1,4099:3:3,11018:1:1,11478:2:2^
+6516^4^0^52^53^1449^0.6870^0.1470^4^Un'Goro Thunderer^2799:2:2,4099:1:1,4558:1:1,11480:2:2^
+6552^2^0^51^52^1449^0.5443^0.7890^2^Gorishi Worker^11837:1:1^
 6788^1^0^19^19^1439^0.5156^0.3775^1^Den Mother^2940:1:1,3169:1:1^
 6789^1^0^10^10^1439^0.5156^0.3775^1^Thistle Cub^3169:1:1,7074:1:1^
 7234^1^0^8^8^1438^0.6882^0.5350^1^Ferocitas the Dream Eater^8049:1:1^
@@ -439,6 +445,9 @@ GoldScout-export 11^gf10rahmjfph^31
 8408^1^0^55^55^1447^0.4029^0.5303^1^Warlord Krellian^281015:1:1^
 8761^5^0^52^53^1447^0.4085^0.7213^5^Mosshoof Courser^5471:1:1,5566:1:1,20027:4:4^
 8996^1^0^34^35^1437^0.5982^0.3490^1^Voidwalker Minion^^
+9622^1^0^55^55^1449^0.6861^0.1388^1^U'cha^2799:1:1,4558:1:1^
+9683^2^0^49^49^1449^0.6521^0.6408^2^Lar'korwi Mate^11018:1:1,11509:2:2,12184:1:1^
+9684^1^0^56^56^1449^0.7961^0.4983^1^Lar'korwi^4588:1:1,11018:1:1,11510:1:1^
 10158^1^0^13^13^1439^0.4708^0.4635^1^Moonkin^858:1:1,17056:1:1^
 10160^6^0^12^14^1439^0.4650^0.4866^6^Raging Moonkin^1498:1:1,2407:1:1,5115:1:1,6889:2:2,17056:1:1^
 11559^7^0^39^40^2652^0.2998^0.2702^7^Outcast Necromancer^3771:1:1,4306:3:6,260347:1:1^
@@ -792,6 +801,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^2778^Cheap Blunderbuss
 @i^2783^Shoddy Blunderbuss
 @i^2785^Stiff Recurve Bow
+@i^2799^Gorilla Fang
 @i^2819^Cross Dagger of the Prophet
 @i^2835^Rough Stone
 @i^2836^Coarse Stone
@@ -931,7 +941,9 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^4076^Mail Combat Boots
 @i^4088^Dreadblade of Arcane Protection
 @i^4093^Large Basilisk Tail
+@i^4096^Coarse Gorilla Hair
 @i^4097^Chipped Gorilla Tooth
+@i^4099^Tuft of Gorilla Hair
 @i^4297^Pattern: Barbaric Gloves
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
@@ -955,6 +967,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^4553^Jagged Piece of Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4558^Empty Barrel
 @i^4569^Staunch Hammer of the Wolf
 @i^4570^Birchwood Maul of Frost Protection
 @i^4571^War Knife of Strength
@@ -963,6 +976,8 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
 @i^4586^Smooth Raptor Skin
+@i^4587^Tribal Raptor Feathers
+@i^4588^Pristine Raptor Skull
 @i^4601^Soft Banana Bread
 @i^4602^Moon Harvest Pumpkin
 @i^4603^Raw Spotted Yellowtail
@@ -1144,6 +1159,8 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^10639^Hyacinth Mushroom
 @i^10640^Webwood Ichor
 @i^10940^Strange Dust
+@i^11018^Un'Goro Soil
+@i^11116^A Mangled Journal
 @i^11150^Formula: Enchant Gloves - Mining
 @i^11152^Formula: Enchant Gloves - Fishing
 @i^11225^Formula: Enchant Bracer - Greater Stamina
@@ -1151,6 +1168,12 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^11407^Torn Bear Pelt
 @i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
+@i^11478^Un'Goro Gorilla Pelt
+@i^11479^Un'Goro Stomper Pelt
+@i^11480^Un'Goro Thunderer Pelt
+@i^11509^Ravasaur Pheromone Gland
+@i^11510^Lar'korwi's Head
+@i^11837^Gorishi Scent Gland
 @i^11970^Spinel Ring of the Falcon
 @i^11982^Viridian Band of Strength
 @i^12037^Mystery Meat
@@ -1175,6 +1198,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^14728^War Paint Shoulder Pads
 @i^14751^Slayer's Surcoat
 @i^14767^Enduring Pauldrons
+@i^14913^Jade Greaves of the Beast
 @i^15144^Ghostwalker Rags of the Bandit
 @i^15211^Militant Shortsword of the Whale
 @i^15213^Mercenary Blade of Power
@@ -1199,6 +1223,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^17058^Fish Oil
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
+@i^20015^Elder Raptor Feathers
 @i^20027^Healthy Courser Gland
 @i^21228^Mithril Bound Trunk
 @i^211780^Scroll: KWYJIBO
@@ -1296,6 +1321,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @i^280396^Heart of Modr
 @i^280397^Heart of Golm
 @i^280398^Heart of Neru
+@i^280459^Crystal Infused Scale
 @i^280608^Eldarath Relic
 @i^280610^Lord Sarthiss' Head
 @i^281015^Scroll: DOST OREM
@@ -1555,6 +1581,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^2778^0:2:0
 @q^2783^0:2:0
 @q^2785^0:2:0
+@q^2799^1:12:0
 @q^2819^2:2:0
 @q^2835^1:7:1
 @q^2836^1:7:1
@@ -1694,7 +1721,9 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^4076^2:4:0
 @q^4088^2:2:0
 @q^4093^0:15:0
+@q^4096^1:15:0
 @q^4097^0:15:0
+@q^4099^0:15:0
 @q^4297^2:9:0
 @q^4306^1:7:1
 @q^4338^1:7:1
@@ -1718,6 +1747,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^4553^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4558^0:15:0
 @q^4569^2:2:0
 @q^4570^2:2:0
 @q^4571^2:2:0
@@ -1726,6 +1756,8 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^4582^1:12:0
 @q^4583^0:15:0
 @q^4586^0:15:0
+@q^4587^0:15:0
+@q^4588^0:15:0
 @q^4601^1:0:0
 @q^4602^1:0:0
 @q^4603^1:7:1
@@ -1907,6 +1939,8 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^10639^1:12:0
 @q^10640^1:12:0
 @q^10940^1:7:1
+@q^11018^1:12:0
+@q^11116^2:15:0
 @q^11150^2:9:0
 @q^11152^2:9:0
 @q^11225^2:9:0
@@ -1914,6 +1948,12 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^11407^1:12:0
 @q^11416^0:15:0
 @q^11418^0:15:0
+@q^11478^1:12:0
+@q^11479^1:12:0
+@q^11480^1:12:0
+@q^11509^1:12:0
+@q^11510^1:12:0
+@q^11837^1:12:0
 @q^11970^2:4:0
 @q^11982^2:4:0
 @q^12037^1:7:1
@@ -1938,6 +1978,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^14728^1:4:0
 @q^14751^2:4:0
 @q^14767^2:4:0
+@q^14913^2:4:0
 @q^15144^2:4:0
 @q^15211^2:2:0
 @q^15213^2:2:0
@@ -1962,6 +2003,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^17058^1:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
+@q^20015^0:15:0
 @q^20027^1:12:0
 @q^21228^1:15:0
 @q^211780^1:0:0
@@ -2059,6 +2101,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @q^280396^1:12:0
 @q^280397^1:12:0
 @q^280398^1:12:0
+@q^280459^1:12:0
 @q^280608^1:12:0
 @q^280610^1:12:0
 @q^281015^1:0:0
@@ -2089,6 +2132,7 @@ GoldScout-export 11^gf10rahmjfph^31
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
 @m^1447^Azshara
+@m^1449^Un'Goro Crater
 @m^1453^Stormwind City
 @m^1455^Ironforge
 @m^2652^Shen'dralas
@@ -4549,6 +4593,12 @@ GoldScout-export 11^gf10rahmjfph^31
 @a^6371^151:1
 @a^6378^110:1
 @a^6412^169:1,189:1,210:1
+@a^6505^252:2,253:2,272:1,273:2,291:2,292:2,311:1,312:7,313:1,332:2
+@a^6506^252:1,253:1,273:1,292:3,293:1,312:2,332:2
+@a^6513^73:2
+@a^6514^53:1,72:1,73:2
+@a^6516^53:2,73:2
+@a^6552^310:1,330:1
 @a^6788^150:1
 @a^6789^150:1
 @a^7234^213:1
@@ -4560,6 +4610,9 @@ GoldScout-export 11^gf10rahmjfph^31
 @a^8408^208:1
 @a^8761^287:1,288:4
 @a^8996^131:1
+@a^9622^53:1
+@a^9683^252:1,273:1
+@a^9684^195:1
 @a^10158^189:1
 @a^10160^169:1,189:4,209:1
 @a^11559^86:1,104:1,105:1,106:4
@@ -4835,6 +4888,12 @@ GoldScout-export 11^gf10rahmjfph^31
 @t^6371^1:228
 @t^6378^1:273
 @t^6412^2:67
+@t^6505^21:1196
+@t^6506^11:585
+@t^6513^2:62
+@t^6514^4:683
+@t^6516^4:132
+@t^6552^2:98
 @t^6789^1:4
 @t^7864^3:39
 @t^8378^1:9
@@ -4843,6 +4902,9 @@ GoldScout-export 11^gf10rahmjfph^31
 @t^8408^1:16
 @t^8761^5:243
 @t^8996^1:57
+@t^9622^1:17
+@t^9683^2:122
+@t^9684^1:144
 @t^10158^1:97
 @t^10160^5:287
 @t^12204^21:298
@@ -4872,6 +4934,10 @@ GoldScout-export 11^gf10rahmjfph^31
 @f^1453^0^53^1^3385:1:1,6289:30:30,6291:7:7,6308:15:15^271:53
 @s^2323^1^17056:1:1
 @s^3809^2^3730:1:1,11406:2:2
+@s^6505^18^4587:6:6,8146:2:2,11018:6:6,12184:13:13,280459:1:1
+@s^6506^7^4587:3:3,8146:2:2,11018:2:2,12184:4:4
+@s^6514^1^11018:1:1
+@s^6552^1^6302:1:1
 @s^6789^2^4865:1:1,7073:1:1
 @s^8761^2^5119:1:1,5120:1:1,5471:1:1
 @s^263470^2^2672:1:1,3300:1:1
