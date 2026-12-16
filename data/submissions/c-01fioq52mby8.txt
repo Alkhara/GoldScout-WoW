@@ -1,4 +1,4 @@
-GoldScout-export 11^01fioq52mby8^57
+GoldScout-export 11^01fioq52mby8^58
 3^18^0^24^25^1431^0.2407^0.3688^18^Flesh Eater^884:4:4,887:5:5,1129:4:4,1772:1:1,2592:7:11,4306:1:1,4606:2:2,5529:3:3,6530:4:4,211784:1:1^
 48^15^0^21^22^1431^0.7942^0.7032^15^Skeletal Warrior^1478:1:1,1746:1:1,1775:1:1,2378:6:6,2592:4:4,4306:2:2,9778:1:1^
 113^83^0^5^6^1429^0.4162^0.8708^83^Stonetusk Boar^769:53:53,771:12:12,3171:16:16,5571:1:1^
@@ -501,6 +501,7 @@ GoldScout-export 11^01fioq52mby8^57
 @i^3812^Double Mail Gloves
 @i^3813^Double Mail Pants
 @i^3818^Fadeleaf
+@i^3820^Stranglekelp
 @i^3827^Mana Potion
 @i^3857^Coal
 @i^3864^Citrine
@@ -589,6 +590,7 @@ GoldScout-export 11^01fioq52mby8^57
 @i^6294^12 Pound Mud Snapper
 @i^6308^Raw Bristle Whisker Catfish
 @i^6311^22 Pound Catfish
+@i^6355^Sturdy Locked Chest
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
 @i^6362^Raw Rockscale Cod
@@ -609,6 +611,7 @@ GoldScout-export 11^01fioq52mby8^57
 @i^7307^Flesh Eating Worm
 @i^7357^Elder's Hat of Spirit
 @i^7443^Sentinel Gloves of the Bandit
+@i^7973^Big-mouth Clam
 @i^8146^Wicked Claw
 @i^8748^Double Mail Coif
 @i^9355^Hoop Earring
@@ -635,6 +638,10 @@ GoldScout-export 11^01fioq52mby8^57
 @i^12202^Tiger Meat
 @i^12205^White Spider Meat
 @i^12220^Intact Elemental Bracer
+@i^13422^Stonescale Eel
+@i^13754^Raw Glossy Mightfish
+@i^13755^Raw Winter Squid
+@i^13874^Heavy Crate
 @i^14205^Thistlefur Belt of Stamina
 @i^14218^Geomancer's Boots of the Eagle
 @i^14367^Mystic's Gloves
@@ -897,6 +904,7 @@ GoldScout-export 11^01fioq52mby8^57
 @q^3812^0:4:0
 @q^3813^0:4:0
 @q^3818^1:7:1
+@q^3820^1:7:1
 @q^3827^1:0:0
 @q^3857^1:7:1
 @q^3864^2:7:1
@@ -985,6 +993,7 @@ GoldScout-export 11^01fioq52mby8^57
 @q^6294^1:15:0
 @q^6308^1:7:1
 @q^6311^1:15:0
+@q^6355^1:15:0
 @q^6358^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
@@ -1005,6 +1014,7 @@ GoldScout-export 11^01fioq52mby8^57
 @q^7307^1:0:0
 @q^7357^2:4:0
 @q^7443^2:4:0
+@q^7973^1:7:0
 @q^8146^1:7:1
 @q^8748^0:4:0
 @q^9355^0:15:0
@@ -1031,6 +1041,10 @@ GoldScout-export 11^01fioq52mby8^57
 @q^12202^1:7:1
 @q^12205^1:7:1
 @q^12220^1:12:0
+@q^13422^1:7:1
+@q^13754^1:7:1
+@q^13755^1:0:1
+@q^13874^1:15:0
 @q^14205^2:4:0
 @q^14218^2:4:0
 @q^14367^2:4:0
@@ -1773,7 +1787,7 @@ GoldScout-export 11^01fioq52mby8^57
 @t^272228^1:473
 @f^1429^0^43^12^6289:20:20,6291:22:22,6294:1:1^246:43
 @f^1433^0^170^75^6289:54:54,6308:115:115,6311:1:1^224:170
-@f^1434^0^34^150^4603:7:7,6358:2:2,6359:3:3,6362:22:22^305:34
+@f^1434^0^237^150^3820:1:2,4603:64:64,6355:1:1,6358:19:19,6359:34:34,6362:102:102,7973:3:3,13422:4:9,13754:1:1,13755:7:7,13874:1:1^286:3,305:130,308:104
 @f^1453^0^22^55^6289:13:13,6291:2:2,6308:7:7^270:22
 @f^1457^0^11^1^6289:4:4,6291:3:3,6308:4:4^148:11
 @s^858^3^4585:2:2,12205:1:1
