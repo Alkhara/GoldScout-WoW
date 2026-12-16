@@ -1,4 +1,4 @@
-GoldScout-export 11^npy6bq132in6^55
+GoldScout-export 11^npy6bq132in6^58
 36^1^0^11^12^1436^0.4903^0.3351^1^Harvest Golem^814:1:1,255010:1:1^
 95^4^0^11^12^1436^0.4519^0.2903^4^Defias Smuggler^2589:1:2,211787:1:1^
 114^27^0^14^15^1436^0.4953^0.2805^27^Harvest Watcher^732:9:9,814:6:6,1274:7:7,1497:1:1,3374:1:1,4361:1:1,211780:2:2,255007:10:10,255010:4:4^
@@ -155,6 +155,7 @@ GoldScout-export 11^npy6bq132in6^55
 2589^30^0^31^32^1417^0.3260^0.2851^30^Syndicate Mercenary^1710:1:1,2592:1:3,4306:9:11,5113:3:3,213544:1:1,255723:3:3,262889:1:1^
 2618^1^0^34^34^1417^0.5941^0.5967^1^Hammerfall Peon^4306:1:1^
 2619^1^0^34^35^1417^0.5965^0.5960^1^Hammerfall Grunt^^
+2735^15^0^37^39^1418^0.1949^0.4388^15^Lesser Rock Elemental^4552:2:2,4553:3:3,4626:10:10,4784:10:10,7067:3:3,7912:3:3,8150:5:5^
 3560^5^0^33^34^1417^0.6844^0.6579^5^Healing Ward^^
 3736^1^0^23^23^1440^0.7542^0.7482^1^Darkslayer Mordenthal^9774:1:1^
 3752^13^0^29^30^1440^0.7838^0.4522^13^Xavian Rogue^929:1:1,1780:1:1,2592:3:5,3770:1:1,4306:1:2^
@@ -541,11 +542,14 @@ GoldScout-export 11^npy6bq132in6^55
 @i^4503^Witherbark Tusk
 @i^4522^Witherbark Medicine Pouch
 @i^4540^Tough Hunk of Bread
+@i^4552^Smooth Stone Chip
+@i^4553^Jagged Piece of Stone
 @i^4561^Scalping Tomahawk of the Falcon
 @i^4562^Severing Axe of Healing
 @i^4563^Billy Club
 @i^4570^Birchwood Maul of Defense
 @i^4606^Spongy Morel
+@i^4626^Small Stone Shard
 @i^4666^Burnt Leather Belt
 @i^4672^Ancestral Belt
 @i^4675^Tribal Belt
@@ -557,6 +561,7 @@ GoldScout-export 11^npy6bq132in6^55
 @i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
+@i^4784^Lifeless Stone
 @i^4865^Ruined Pelt
 @i^4873^Dry Hardened Barnacle
 @i^4874^Clean Fishbones
@@ -604,6 +609,7 @@ GoldScout-export 11^npy6bq132in6^55
 @i^6767^Tyranis' Pendant
 @i^6889^Small Egg
 @i^6986^Crimson Lotus
+@i^7067^Elemental Earth
 @i^7070^Elemental Water
 @i^7072^Naga Scale
 @i^7073^Broken Fang
@@ -624,8 +630,10 @@ GoldScout-export 11^npy6bq132in6^55
 @i^7713^Illusionary Rod
 @i^7717^Ravager
 @i^7727^Watchman Pauldrons
+@i^7912^Solid Stone
 @i^7997^Red Defias Mask
 @i^8146^Wicked Claw
+@i^8150^Deeprock Salt
 @i^8178^Training Sword of Stamina
 @i^8180^Hunting Bow
 @i^8746^Interlaced Cowl
@@ -1025,11 +1033,14 @@ GoldScout-export 11^npy6bq132in6^55
 @q^4503^1:12:0
 @q^4522^1:12:0
 @q^4540^1:0:0
+@q^4552^0:15:0
+@q^4553^0:15:0
 @q^4561^2:2:0
 @q^4562^2:2:0
 @q^4563^1:2:0
 @q^4570^2:2:0
 @q^4606^1:0:0
+@q^4626^1:12:0
 @q^4666^1:4:0
 @q^4672^1:4:0
 @q^4675^1:4:0
@@ -1041,6 +1052,7 @@ GoldScout-export 11^npy6bq132in6^55
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
+@q^4784^0:15:0
 @q^4865^0:15:0
 @q^4873^0:15:0
 @q^4874^0:15:0
@@ -1088,6 +1100,7 @@ GoldScout-export 11^npy6bq132in6^55
 @q^6767^1:12:0
 @q^6889^1:7:1
 @q^6986^0:15:0
+@q^7067^1:7:1
 @q^7070^1:7:1
 @q^7072^1:7:1
 @q^7073^0:15:0
@@ -1108,8 +1121,10 @@ GoldScout-export 11^npy6bq132in6^55
 @q^7713^3:2:0
 @q^7717^3:2:0
 @q^7727^3:4:0
+@q^7912^1:7:1
 @q^7997^0:4:0
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8178^2:2:0
 @q^8180^2:2:0
 @q^8746^0:4:0
@@ -1248,6 +1263,7 @@ GoldScout-export 11^npy6bq132in6^55
 @q^285253^2:4:0
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
+@m^1418^Badlands
 @m^1420^Tirisfal Glades
 @m^1424^Hillsbrad Foothills
 @m^1429^Elwynn Forest
@@ -2920,6 +2936,7 @@ GoldScout-export 11^npy6bq132in6^55
 @a^2589^86:3,106:15,126:12
 @a^2618^231:1
 @a^2619^231:1
+@a^2735^163:10,184:5
 @a^3560^253:1,273:3,293:1
 @a^3736^295:1
 @a^3752^175:5,195:8
@@ -3123,6 +3140,7 @@ GoldScout-export 11^npy6bq132in6^55
 @t^2587^1:29
 @t^2589^25:1563
 @t^2619^1:56
+@t^2735^12:1029
 @t^3560^5:247
 @t^3752^12:627
 @t^3754^5:181
@@ -3194,4 +3212,5 @@ GoldScout-export 11^npy6bq132in6^55
 @f^1438^0^7^157^6303:6:6,6356:1:1^390:7
 @f^1439^0^6^156^6303:2:2,6358:1:1,6361:2:2,12238:1:1^146:3,166:3
 @f^2521^0^19^1^6289:4:4,6291:15:15^189:19
+@s^2735^5^4552:2:2,4784:3:3,7912:1:2,8150:1:1
 @l^0^enUS
