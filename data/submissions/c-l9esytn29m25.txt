@@ -1,5 +1,7 @@
-GoldScout-export 11^l9esytn29m25^41
-6^5^0^1^2^1429^0.4932^0.3653^5^Kobold Vermin^755:2:2,2589:1:1,2651:1:1,3365:1:1,4536:1:1,247839:2:2^
+GoldScout-export 11^l9esytn29m25^42
+6^9^0^1^2^1429^0.4858^0.3624^9^Kobold Vermin^755:2:2,1380:1:1,2589:2:2,2651:1:1,2656:1:1,3365:2:2,4536:2:2,247839:4:4^
+69^1^0^2^2^1429^0.4822^0.3509^1^Timber Wolf^1370:1:1,7074:1:1^
+257^10^0^3^3^1429^0.4846^0.3543^10^Kobold Worker^755:1:1,2589:3:3,3363:1:1,3365:1:1,4536:3:3^
 299^1^0^1^1^1429^0.4821^0.3979^1^Young Wolf^2649:1:1,2672:1:1,4865:1:1^
 1120^1^0^7^8^1426^0.7011^0.3960^1^Frostmane Troll^^
 1791^1^0^50^52^1422^0.3655^0.5369^1^Slavering Ghoul^6530:1:1,14047:1:2^
@@ -203,6 +205,8 @@ GoldScout-export 11^l9esytn29m25^41
 @i^730^Murloc Eye
 @i^755^Melted Candle
 @i^1074^Hard Spider Leg Tip
+@i^1370^Ragged Leather Bracers
+@i^1380^Frayed Robe
 @i^1464^Buzzard Talon
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
@@ -223,11 +227,13 @@ GoldScout-export 11^l9esytn29m25^41
 @i^2592^Wool Cloth
 @i^2649^Flimsy Chain Belt
 @i^2651^Flimsy Chain Bracers
+@i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
 @i^2785^Stiff Recurve Bow
 @i^2786^Oiled Blunderbuss
 @i^3012^Scroll of Agility
 @i^3210^Brutal War Axe of Fire Protection
+@i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3404^Buzzard Wing
 @i^3669^Gelatinous Goo
@@ -291,6 +297,7 @@ GoldScout-export 11^l9esytn29m25^41
 @i^7067^Elemental Earth
 @i^7069^Elemental Air
 @i^7070^Elemental Water
+@i^7074^Chipped Claw
 @i^7075^Core of Earth
 @i^7076^Essence of Earth
 @i^7077^Heart of Fire
@@ -466,6 +473,8 @@ GoldScout-export 11^l9esytn29m25^41
 @q^730^1:7:1
 @q^755^0:15:0
 @q^1074^0:15:0
+@q^1370^0:4:0
+@q^1380^0:4:0
 @q^1464^0:15:0
 @q^1520^0:15:0
 @q^1645^1:0:0
@@ -486,11 +495,13 @@ GoldScout-export 11^l9esytn29m25^41
 @q^2592^1:7:1
 @q^2649^0:4:0
 @q^2651^0:4:0
+@q^2656^0:4:0
 @q^2672^1:7:1
 @q^2785^0:2:0
 @q^2786^0:2:0
 @q^3012^1:0:0
 @q^3210^2:2:0
+@q^3363^0:4:0
 @q^3365^0:4:0
 @q^3404^1:7:1
 @q^3669^0:15:0
@@ -554,6 +565,7 @@ GoldScout-export 11^l9esytn29m25^41
 @q^7067^1:7:1
 @q^7069^1:7:1
 @q^7070^1:7:1
+@q^7074^0:15:0
 @q^7075^1:7:1
 @q^7076^2:7:1
 @q^7077^1:7:1
@@ -1780,7 +1792,9 @@ GoldScout-export 11^l9esytn29m25^41
 @c^285277^
 @c^285278^
 @c^286152^
-@a^6^149:5
+@a^6^149:9
+@a^69^149:1
+@a^257^129:2,149:8
 @a^299^149:1
 @a^1120^154:1
 @a^1791^207:1
@@ -1870,7 +1884,9 @@ GoldScout-export 11^l9esytn29m25^41
 @a^236874^72:4,73:9
 @a^236876^53:1,72:2,73:3
 @a^237614^91:2
-@t^6^4:43
+@t^6^8:186
+@t^69^1:56
+@t^257^9:1079
 @t^1908^1:236
 @t^1909^1:136
 @t^1954^2:17
