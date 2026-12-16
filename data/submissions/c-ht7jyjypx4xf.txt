@@ -1,4 +1,4 @@
-GoldScout-export 11^ht7jyjypx4xf^5
+GoldScout-export 11^ht7jyjypx4xf^6
 1815^1^0^51^52^1422^0.3622^0.6674^1^Diseased Black Bear^^
 1816^1^0^55^56^1422^0.5594^0.5262^1^Diseased Grizzly^^
 1822^8^0^50^51^1422^0.3492^0.6408^8^Venom Mist Lurker^1074:1:1,4585:1:1,10285:4:4,12205:4:4,14227:1:1^
@@ -6,6 +6,9 @@ GoldScout-export 11^ht7jyjypx4xf^5
 4493^1^0^56^56^1422^0.5499^0.2360^1^Scarlet Avenger^13446:1:1^
 4494^6^0^57^58^1422^0.5501^0.2361^6^Scarlet Spellbinder^8932:2:2,14047:1:3^
 7433^1^0^59^59^1452^0.4873^0.1762^1^Frostsaber Huntress^^
+9097^1^0^0^0^0^0.0000^0.0000^0^^8084:1:1^
+9817^1^0^0^0^0^0.0000^0.0000^0^^^
+9818^1^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
 10382^4^0^0^0^0^0.0000^0.0000^0^^8275:1:1,8948:1:1,12808:1:1,14047:1:4^
 10390^3^0^0^0^0^0.0000^0.0000^0^^7972:1:1^
 10391^1^0^0^0^0^0.0000^0.0000^0^^10099:1:1^
@@ -33,6 +36,8 @@ GoldScout-export 11^ht7jyjypx4xf^5
 11611^1^0^57^57^1422^0.5493^0.2363^1^Cavalier Durgen^^
 11739^3^0^57^58^1451^0.5374^0.8244^3^Rock Stalker^4337:1:1,4585:1:1,7910:1:1^
 11880^1^0^58^58^1451^0.6123^0.2135^1^Twilight Avenger^14047:1:3^
+12178^7^0^55^56^1451^0.6348^0.5020^7^Tortured Druid^14047:2:5,21937:7:7^
+12179^4^0^56^57^1451^0.6350^0.5025^4^Tortured Sentinel^8953:1:1,14047:2:2,21937:4:4^
 249230^1^0^59^59^2482^0.4874^0.4601^1^Defiling Hound^^
 252063^1^0^56^56^2482^0.2404^0.6507^1^Deadwood Den Guardian^263439:1:1^
 @i^1074^Hard Spider Leg Tip
@@ -42,16 +47,19 @@ GoldScout-export 11^ht7jyjypx4xf^5
 @i^4580^Sabertooth Fang
 @i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
+@i^6302^Delicate Insect Wing
 @i^6530^Nightcrawlers
 @i^7910^Star Ruby
 @i^7972^Ichor of Undeath
 @i^8081^Light Plate Belt
+@i^8084^Light Plate Gloves
 @i^8275^Ebonhold Buckler
 @i^8292^Arcane Cover
 @i^8296^Traveler's Jerkin
 @i^8766^Morning Glory Dew
 @i^8932^Alterac Swiss
 @i^8948^Dried King Bolete
+@i^8953^Deep Fried Plantains
 @i^10099^Councillor's Gloves of the Elder
 @i^10225^Nightshade Gloves of the Beast
 @i^10258^Adventurer's Cape of the Beast
@@ -87,6 +95,7 @@ GoldScout-export 11^ht7jyjypx4xf^5
 @i^18735^Maleki's Footwraps
 @i^18738^Carapace Spine Crossbow
 @i^19441^Huge Venom Sac
+@i^21937^Scorched Ectoplasm
 @i^22409^Tunic of the Crescent Moon
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248711^Waylaid Crate: Artisan Fabrics
@@ -104,16 +113,19 @@ GoldScout-export 11^ht7jyjypx4xf^5
 @q^4580^0:15:0
 @q^4583^0:15:0
 @q^4585^0:15:0
+@q^6302^0:15:0
 @q^6530^1:0:0
 @q^7910^2:7:1
 @q^7972^1:7:1
 @q^8081^0:4:0
+@q^8084^0:4:0
 @q^8275^2:4:0
 @q^8292^2:4:0
 @q^8296^2:4:0
 @q^8766^1:0:0
 @q^8932^1:0:0
 @q^8948^1:0:0
+@q^8953^1:0:0
 @q^10099^2:4:0
 @q^10225^2:4:0
 @q^10258^2:4:0
@@ -149,6 +161,7 @@ GoldScout-export 11^ht7jyjypx4xf^5
 @q^18735^3:4:0
 @q^18738^3:2:0
 @q^19441^1:7:1
+@q^21937^1:12:0
 @q^22409^3:4:0
 @q^248696^1:0:1
 @q^248711^2:0:1
@@ -368,6 +381,8 @@ GoldScout-export 11^ht7jyjypx4xf^5
 @a^11611^90:1
 @a^11739^313:1,349:2
 @a^11880^92:1
+@a^12178^192:2,212:5
+@a^12179^212:4
 @a^249230^189:1
 @a^252063^264:1
 @t^1815^1:210
@@ -378,6 +393,8 @@ GoldScout-export 11^ht7jyjypx4xf^5
 @t^4494^5:946
 @t^11739^1:359
 @t^11880^1:434
+@t^12178^3:195
+@t^12179^1:71
 @s^1815^1^11409:1:1
 @s^1816^2^11408:2:2,11410:1:1
 @s^1822^29^1074:4:4,4337:8:8,4585:11:11,12205:16:16,14227:6:14,262890:1:1
@@ -386,5 +403,7 @@ GoldScout-export 11^ht7jyjypx4xf^5
 @s^7433^1^4580:1:1,12202:1:1
 @s^10412^1^4337:1:1,19441:1:1
 @s^11739^4^4337:1:1,4585:3:3,12205:3:3,262890:1:1
+@s^12178^1^8953:1:1,21937:1:1
+@s^13136^1^6302:1:1
 @s^249230^1^4583:1:1
 @l^0^enUS

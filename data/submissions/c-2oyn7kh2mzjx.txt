@@ -1,4 +1,4 @@
-GoldScout-export 11^2oyn7kh2mzjx^41
+GoldScout-export 11^2oyn7kh2mzjx^42
 232^1^0^23^23^1424^0.3359^0.3458^1^Farmer Ray^^
 597^7^0^36^37^1434^0.2203^0.1105^7^Bloodscalp Berserker^3771:1:1,4306:2:4,4338:2:2^
 660^12^0^37^37^1434^0.2187^0.1120^12^Bloodscalp Witch Doctor^2730:1:1,2732:1:1,3783:1:1,4306:3:6,4338:1:1^
@@ -151,10 +151,10 @@ GoldScout-export 11^2oyn7kh2mzjx^41
 3207^8^0^8^9^1411^0.6727^0.8488^8^Hexed Troll^2589:3:4,2643:1:1^
 3228^1^0^11^11^1411^0.5862^0.1661^1^Corrupted Surf Crawler^4874:1:1^
 3234^4^0^14^15^1413^0.5183^0.4378^4^Lost Barrens Kodo^5082:2:2,15852:4:4^
-3256^9^0^16^18^1413^0.5747^0.5349^9^Sunscale Scytheclaw^5055:5:5,5165:5:5^
+3256^13^0^16^18^1413^0.5749^0.5341^13^Sunscale Scytheclaw^5055:5:5,5165:5:5^
 3275^1^0^15^15^1413^0.5590^0.4372^1^Kolkar Marauder^^
-3397^1^0^14^14^1413^0.5475^0.4304^1^Kolkar Bloodcharger^^
-3461^8^0^15^16^1413^0.5539^0.4238^8^Oasis Snapjaw^4555:3:3,5098:8:8,5523:2:2,6361:1:1^
+3397^1^0^14^15^1413^0.5475^0.4304^1^Kolkar Bloodcharger^^
+3461^21^0^15^16^1413^0.5223^0.4140^21^Oasis Snapjaw^4555:8:8,5098:16:16,5523:5:5,5573:1:1,6361:3:3,15012:1:1^
 3560^6^0^37^37^1434^0.1990^0.1301^6^Healing Ward^^
 3630^4^0^15^16^1414^0.5195^0.5511^4^Deviate Coiler^6443:2:2,6444:1:1,6471:1:1,17056:1:1^
 3631^1^0^16^17^1414^0.5236^0.5471^1^Deviate Stinglash^6443:1:1^
@@ -717,6 +717,7 @@ GoldScout-export 11^2oyn7kh2mzjx^41
 @i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5569^Seaweed
+@i^5573^Green Leather Bag
 @i^5635^Sharp Claw
 @i^5741^Rock Chip
 @i^5784^Slimy Murloc Scale
@@ -852,7 +853,7 @@ GoldScout-export 11^2oyn7kh2mzjx^41
 @i^14729^War Paint Shield
 @i^14743^Hulking Bands
 @i^15011^Lupine Cord of Shadow Protection
-@i^15012^Lupine Slippers of Healing
+@i^15012^Lupine Slippers of Arcane Protection
 @i^15015^Lupine Cloak
 @i^15018^Lupine Vest of Fire Protection
 @i^15114^Rigid Cape of the Owl
@@ -1348,6 +1349,7 @@ GoldScout-export 11^2oyn7kh2mzjx^41
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5569^0:15:0
+@q^5573^1:1:0
 @q^5635^1:7:1
 @q^5741^0:15:0
 @q^5784^1:7:1
@@ -4083,10 +4085,10 @@ GoldScout-export 11^2oyn7kh2mzjx^41
 @a^3207^333:3,353:5
 @a^3228^71:1
 @a^3234^169:1,170:2,190:1
-@a^3256^211:9
+@a^3256^211:13
 @a^3275^171:1
 @a^3397^170:1
-@a^3461^170:1,171:7
+@a^3461^149:6,169:2,170:1,171:12
 @a^3560^43:4,44:2
 @a^3630^210:1,230:3
 @a^3631^210:1
@@ -4229,9 +4231,14 @@ GoldScout-export 11^2oyn7kh2mzjx^41
 @t^1971^1:42
 @t^1972^1:27
 @t^1983^1:10
+@t^3256^4:395
+@t^3461^11:344
 @t^271961^5:55
 @t^277882^2:45
+@s^3256^8^5055:5:5,5124:1:1,5165:4:4
+@s^3461^2^4555:2:2
 @s^11320^6^3669:2:2,3676:4:4
+@r^3398^rareelite
 @r^5797^rareelite
 @r^5798^rareelite
 @r^5799^rareelite
