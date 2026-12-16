@@ -1,4 +1,4 @@
-GoldScout-export 11^vvhcma14cr69^57
+GoldScout-export 11^vvhcma14cr69^58
 36^1^0^11^12^1436^0.4834^0.3190^1^Harvest Golem^732:1:1,4361:1:1,255007:1:1^
 46^4^0^9^10^1429^0.7933^0.6312^4^Murloc Forager^779:2:2,2648:1:1^
 92^12^0^39^40^1418^0.4274^0.8314^12^Rock Elemental^4552:3:3,4553:4:4,4784:6:6,7067:1:1,7848:5:5,7912:1:1,8150:3:3^
@@ -364,6 +364,8 @@ GoldScout-export 11^vvhcma14cr69^57
 7078^10^0^0^0^0^0.0000^0.0000^0^^4054:1:1,12037:6:6,19937:4:4^
 7079^1^0^0^0^0^0.0000^0.0000^0^^1529:1:1,9454:1:1^
 7091^4^0^0^0^0^0.0000^0.0000^0^^4306:1:4,8009:1:1,8052:1:1^
+7100^14^0^52^53^1448^0.5815^0.2067^14^Warpwood Moss Flayer^3951:1:1,10286:1:1,11503:8:8,12055:1:1^
+7101^9^0^53^54^1448^0.5827^0.2057^9^Warpwood Shredder^8839:1:1,10286:4:4,11503:7:7,12803:1:1^
 7105^1^0^49^50^1448^0.4217^0.8710^1^Jadefire Satyr^4338:1:2^
 7109^11^0^50^51^1448^0.4081^0.8592^11^Jadefire Felsworn^1645:1:1,4338:6:12,4422:1:1,12662:1:1^
 7112^5^0^51^52^1448^0.3817^0.6158^5^Jaedenar Cultist^13446:1:1,14047:1:1^
@@ -907,6 +909,7 @@ GoldScout-export 11^vvhcma14cr69^57
 @i^3940^Crochet Gloves
 @i^3941^Crochet Pants
 @i^3943^Crochet Vest
+@i^3951^Twill Vest
 @i^3961^Thick Leather Belt
 @i^3965^Thick Leather Gloves
 @i^3986^Protective Pavise
@@ -1153,6 +1156,7 @@ GoldScout-export 11^vvhcma14cr69^57
 @i^8707^Gahz'rilla's Electrified Scale
 @i^8750^Thick Leather Hat
 @i^8766^Morning Glory Dew
+@i^8839^Blindweed
 @i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
 @i^8973^Thick Yeti Hide
@@ -1256,11 +1260,13 @@ GoldScout-export 11^vvhcma14cr69^57
 @i^11416^Delicate Ribcage
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
+@i^11503^Blood Amber
 @i^11968^Amber Hoop of Spirit
 @i^11998^Jet Loop of the Owl
 @i^12030^Jet Chain of Fire Protection
 @i^12037^Mystery Meat
 @i^12040^Forest Pendant of the Hierophant
+@i^12055^Stardust Band
 @i^12184^Raptor Flesh
 @i^12202^Tiger Meat
 @i^12203^Red Wolf Meat
@@ -1271,6 +1277,7 @@ GoldScout-export 11^vvhcma14cr69^57
 @i^12471^Desertwalker Cane
 @i^12662^Demonic Rune
 @i^12683^Plans: Thorium Belt
+@i^12803^Living Essence
 @i^13081^Skullance Shield
 @i^13422^Stonescale Eel
 @i^13446^Major Healing Potion
@@ -1844,6 +1851,7 @@ GoldScout-export 11^vvhcma14cr69^57
 @q^3940^0:4:0
 @q^3941^0:4:0
 @q^3943^0:4:0
+@q^3951^0:4:0
 @q^3961^0:4:0
 @q^3965^0:4:0
 @q^3986^0:4:0
@@ -2090,6 +2098,7 @@ GoldScout-export 11^vvhcma14cr69^57
 @q^8707^1:12:0
 @q^8750^0:4:0
 @q^8766^1:0:0
+@q^8839^1:7:1
 @q^8952^1:0:0
 @q^8953^1:0:0
 @q^8973^1:12:0
@@ -2193,11 +2202,13 @@ GoldScout-export 11^vvhcma14cr69^57
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
+@q^11503^1:12:0
 @q^11968^2:4:0
 @q^11998^2:4:0
 @q^12030^2:4:0
 @q^12037^1:7:1
 @q^12040^2:4:0
+@q^12055^2:4:0
 @q^12184^1:7:1
 @q^12202^1:7:1
 @q^12203^1:7:1
@@ -2208,6 +2219,7 @@ GoldScout-export 11^vvhcma14cr69^57
 @q^12471^3:4:0
 @q^12662^2:7:1
 @q^12683^2:9:0
+@q^12803^2:7:1
 @q^13081^3:4:0
 @q^13422^1:7:1
 @q^13446^1:0:0
@@ -3544,6 +3556,8 @@ GoldScout-export 11^vvhcma14cr69^57
 @a^6513^73:2
 @a^6514^53:1,73:1
 @a^6521^210:1
+@a^7100^71:4,91:10
+@a^7101^71:2,91:7
 @a^7105^348:1
 @a^7109^328:1,347:4,348:6
 @a^7112^247:5
@@ -3818,6 +3832,8 @@ GoldScout-export 11^vvhcma14cr69^57
 @t^6511^3:146
 @t^6512^4:424
 @t^6521^1:155
+@t^7100^12:575
+@t^7101^8:303
 @t^7109^10:809
 @t^7112^1:73
 @t^7113^1:57
