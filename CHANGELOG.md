@@ -7,6 +7,9 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **One-off mobs are no longer farms:** named quest targets and single spawns like Deepmoss Matriarch, Kurdros and Infernal Bodyguard are now left out of the Farm tab with rare spawns. Players who loot a lot have killed each of them about once, and nobody has farmed one, so a few lucky drops had made some look like top farms. A mob comes back on its own once players start farming it. **Show rare spawns** lists them anyway.
+- **Rare spawns are flagged sooner:** one player's game calling a mob rare is now enough, so rares like The Husk drop out of the Farm tab with the next data update.
+
 ## v0.12.97
 
 - **Rare spawns are no longer farms:** mobs that only turn up now and then, like 7:XT, are left out of the Farm tab and Data wanted, however good their drops look. GoldScout now notes which mobs the game marks rare as you loot them, see them die or hover over them, and shares it, so the list of rares grows as players play. Turn on **Show rare spawns** in Settings (or `/gscout set rarespawns on`) to list them anyway. Their tooltips say they're rare, and the website no longer ranks them as anyone's best farm.

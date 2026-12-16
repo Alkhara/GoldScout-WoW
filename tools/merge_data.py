@@ -252,17 +252,48 @@ def merge_skins(submissions, max_per_player):
 # Rare spawns players have confirmed, flagged before enough exports say so: 7:XT. GoldScout/Learn.lua's
 # ns.RARE_SPAWNS has the same list.
 RARE_SPAWNS = frozenset((14224,))
-RARE_MIN_PLAYERS = 2        # players whose game called a mob rare before it's left out of farms for everyone
+RARE_MIN_PLAYERS = 1        # players whose game called a mob rare before it's left out of farms for everyone
+# One-off mobs: named quest targets and single spawns the game doesn't call rare (The Husk, Kurdros, Deepmoss
+# Matriarch). Players who loot a lot still killed them about once each, and nobody has ever farmed one. A
+# handful of lucky kills could otherwise make one the best farm on the Farm tab. Tuned on 2,600 exports
+# (2026-12-15): this catches those and spares quiet mobs people do farm (Kurzen War Tigers: 7 kills by one
+# player). A mob comes back once anyone kills it more than ONE_OFF_MOST_KILLS times.
+ONE_OFF_HEAVY = 1000        # a player's kills of every mob, to count them as someone who farms
+ONE_OFF_MIN_PLAYERS = 7     # such players who killed the mob
+ONE_OFF_ONCE = 0.55         # share of them who killed it only once
+ONE_OFF_MOST_KILLS = 6      # nobody has killed it more often than this
 
 
 def merge_rares(rares):
-    """The mobs at least RARE_MIN_PLAYERS players' games called rare spawns, plus RARE_SPAWNS: one player
-    can't hide a mob from everyone's Farm tab."""
+    """The mobs at least RARE_MIN_PLAYERS players' games called rare spawns, plus RARE_SPAWNS."""
     seen = defaultdict(int)
     for found in rares:
         for npc in found:
             seen[npc] += 1
     return set(RARE_SPAWNS) | {npc for npc, players in seen.items() if players >= RARE_MIN_PLAYERS}
+
+
+def one_off_mobs(submissions):
+    """Outdoor mobs nobody farms (see ONE_OFF_HEAVY): most players who loot a lot killed them only once.
+    Dungeon mobs (no position) are left alone: a run kills each once, and players farm them by running again."""
+    kills, heavy, outdoor = defaultdict(list), defaultdict(list), set()
+    for result in submissions:
+        mobs = [mob for mob in result.mobs if mob.k > 0]
+        farms = sum(mob.k for mob in mobs) >= ONE_OFF_HEAVY
+        for mob in mobs:
+            kills[mob.npc].append(mob.k)
+            if farms:
+                heavy[mob.npc].append(mob.k)
+            if mob.x or mob.y:
+                outdoor.add(mob.npc)
+    return {npc for npc, found in heavy.items()
+            if npc in outdoor and len(found) >= ONE_OFF_MIN_PLAYERS and max(kills[npc]) <= ONE_OFF_MOST_KILLS
+            and sum(1 for k in found if k == 1) >= ONE_OFF_ONCE * len(found)}
+
+
+def unfarmed(submissions):
+    """Mobs left out of farm rankings: rare spawns and one-off mobs."""
+    return merge_rares([getattr(result, "rares", {}) for result in submissions]) | one_off_mobs(submissions)
 
 
 def lua_items(items):
@@ -344,7 +375,7 @@ def write_lua(merged, min_attempts, path, contributors, sources=None, cap=1000, 
             out.append("  [%d] = { n = %d, i = %s }," % (npc, entry["n"], lua_items(entry["i"])))
     out.append("}")
     out.append("")
-    out.append("-- Rare spawns (NPC IDs): left out of the Farm tab unless Show rare spawns is on.")
+    out.append("-- Rare spawns and one-off mobs (NPC IDs): left out of the Farm tab unless Show rare spawns is on.")
     out.append("ns.COMMUNITY_RARE = {")
     for npc in sorted(rares):
         out.append("  [%d] = true," % npc)
@@ -386,7 +417,7 @@ def main():
     crafted = set().union(*(result.crafted for result in submissions)) if submissions else set()
     fish = merge_fish([result.fishing for result in submissions], args.max_per_player)
     skins = merge_skins([result.skins for result in submissions], args.max_per_player)
-    rares = merge_rares([getattr(result, "rares", {}) for result in submissions])
+    rares = unfarmed(submissions)
     kept = write_lua(merged, args.min_attempts, TARGET, len(submissions), sources_of(submissions),
                      args.max_per_player, crafted, fish, skins, rares)
     print("Wrote %s: %d mobs, %d fishing spots, %d skinned mobs and %d rare spawns from %d submission(s)."

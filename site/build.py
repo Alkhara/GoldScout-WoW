@@ -2503,7 +2503,7 @@ def main():
     s = stats(results, merged)
     data = data_pages.Dataset(results, merged, merge_data.merge_fish([r.fishing for r in results], 1000),
                               merge_data.merge_skins([r.skins for r in results], 1000),
-                              merge_data.merge_rares([r.rares for r in results]))
+                              merge_data.unfarmed(results))
     global DATA
     DATA = data
     data_pages.UPDATED = datetime.date.fromisoformat(s["updated_iso"]) if s.get("updated_iso") else None
