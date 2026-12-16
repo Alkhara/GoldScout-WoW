@@ -1,4 +1,4 @@
-GoldScout-export 11^ssp3m3pd31b9^94
+GoldScout-export 11^ssp3m3pd31b9^95
 92^6^0^39^40^1418^0.1512^0.3575^6^Rock Elemental^4553:4:4,4784:4:4,7848:1:1,7912:1:1,8150:2:2^
 193^1^0^50^50^1447^0.3734^0.7334^1^Blue Dragonspawn^13446:1:1^
 597^8^0^36^37^1434^0.2369^0.1058^8^Bloodscalp Berserker^2290:1:1,4306:3:5^
@@ -301,6 +301,13 @@ GoldScout-export 11^ssp3m3pd31b9^94
 7358^1^0^0^0^0^0.0000^0.0000^0^^10420:1:1,10762:1:1^
 7396^5^0^0^0^0^0.0000^0.0000^0^^4306:1:1,4338:2:3,4601:1:1^
 7405^1^0^0^0^0^0.0000^0.0000^0^^12037:1:1^
+7443^1^0^55^55^1452^0.6705^0.4877^1^Shardtooth Mauler^281016:1:1^
+7447^2^0^53^54^1452^0.3388^0.4216^2^Fledgling Chillwind^281241:2:2^
+7448^2^0^55^56^1452^0.6071^0.4224^2^Chillwind Chimaera^6826:1:1,281241:2:2^
+7455^3^0^54^56^1452^0.5890^0.4063^3^Winterspring Owl^8146:1:1,11417:1:1,12207:1:1,15420:2:3,248695:1:1,281242:1:1^
+7458^10^0^55^56^1452^0.6769^0.3898^10^Ice Thistle Yeti^3969:1:1,8146:1:1,12366:5:5,15186:1:1^
+7459^13^0^56^57^1452^0.7039^0.3989^13^Ice Thistle Matriarch^10308:1:1,13446:1:1^
+7460^6^0^57^58^1452^0.7005^0.3946^6^Ice Thistle Patriarch^8146:1:1,13446:1:1^
 7604^1^0^0^0^0^0.0000^0.0000^0^^8548:1:1,9242:1:1,251401:1:1,274647:1:1^
 7767^1^0^46^46^1425^0.3697^0.7159^1^Witherbark Felhunter^^
 7768^5^0^25^25^1425^0.3513^0.6775^5^Witherbark Bloodling^^
@@ -649,6 +656,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @i^3966^Thick Leather Pants
 @i^3967^Thick Leather Shoulderpads
 @i^3968^Thick Leather Tunic
+@i^3969^Smooth Leather Belt
 @i^3986^Protective Pavise
 @i^4002^Overlinked Chain Bracers
 @i^4005^Overlinked Chain Pants
@@ -857,6 +865,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @i^10285^Shadow Silk
 @i^10286^Heart of the Wild
 @i^10301^Pattern: White Bandit Mask
+@i^10308^Scroll of Intellect IV
 @i^10320^Pattern: Red Mageweave Headband
 @i^10420^Skull of the Coldbringer
 @i^10450^Undamaged Hippogryph Feather
@@ -903,6 +912,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12235^Un'Goro Slime Sample
+@i^12366^Thick Yeti Fur
 @i^12662^Demonic Rune
 @i^12803^Living Essence
 @i^13033^Zealot Blade
@@ -934,12 +944,14 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @i^14907^Brutish Helmet of the Bear
 @i^15149^Ghostwalker Gloves of Strength
 @i^15162^Imposing Boots of the Eagle
+@i^15186^Praetorian Leggings of the Beast
 @i^15226^Giant Club of the Tiger
 @i^15243^Deadly Kris of the Bandit
 @i^15260^Stone Hammer of the Knight
 @i^15261^Sequoia Branch of Strength
 @i^15291^Harpy Needler of the Bandit
 @i^15322^Smoothbore Gun
+@i^15420^Ironfeather
 @i^15535^Wicked Chain Bracers of the Beast
 @i^15546^Thick Scale Breastplate of the Bear
 @i^15568^Marauder's Cloak of the Boar
@@ -1018,6 +1030,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
+@i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
@@ -1099,7 +1112,10 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @i^279046^Cracked Crab Pincer
 @i^279913^Ti'ik's Head
 @i^280459^Crystal Infused Scale
+@i^281016^Scroll: FORGOT HOOF THUD
 @i^281052^Ombassa's Hide
+@i^281241^Chillwind Chimaera Fur
+@i^281242^Winterspring Owl Feather
 @i^286430^Toofbreaker
 @i^287013^Krol'dok Warplate Legplates
 @q^754^3:2:0
@@ -1225,6 +1241,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @q^3966^0:4:0
 @q^3967^0:4:0
 @q^3968^0:4:0
+@q^3969^0:4:0
 @q^3986^0:4:0
 @q^4002^0:4:0
 @q^4005^0:4:0
@@ -1433,6 +1450,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @q^10285^1:7:1
 @q^10286^1:7:1
 @q^10301^2:9:0
+@q^10308^1:0:0
 @q^10320^2:9:0
 @q^10420^1:12:0
 @q^10450^1:12:0
@@ -1479,6 +1497,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12235^1:12:0
+@q^12366^1:12:0
 @q^12662^2:7:1
 @q^12803^2:7:1
 @q^13033^3:2:0
@@ -1510,12 +1529,14 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @q^14907^2:4:0
 @q^15149^2:4:0
 @q^15162^2:4:0
+@q^15186^2:4:0
 @q^15226^2:2:0
 @q^15243^2:2:0
 @q^15260^2:2:0
 @q^15261^2:2:0
 @q^15291^2:2:0
 @q^15322^2:2:0
+@q^15420^1:7:1
 @q^15535^2:4:0
 @q^15546^2:4:0
 @q^15568^2:4:0
@@ -1594,6 +1615,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^248695^1:0:1
 @q^248699^1:0:1
 @q^248708^2:0:1
 @q^248709^2:0:1
@@ -1675,7 +1697,10 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @q^279046^0:15:0
 @q^279913^1:12:0
 @q^280459^1:12:0
+@q^281016^1:0:0
 @q^281052^1:12:0
+@q^281241^1:12:0
+@q^281242^1:12:0
 @q^286430^3:2:0
 @q^287013^3:4:0
 @m^1412^Mulgore
@@ -1697,6 +1722,7 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @m^1446^Tanaris
 @m^1447^Azshara
 @m^1449^Un'Goro Crater
+@m^1452^Winterspring
 @m^1454^Orgrimmar
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -2642,6 +2668,13 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @a^6557^91:1,192:1,331:1
 @a^6559^186:1,245:1,266:2,307:1,327:1
 @a^7327^290:1
+@a^7443^193:1
+@a^7447^146:1,166:1
+@a^7448^172:2
+@a^7455^151:1,171:1,172:1
+@a^7458^131:2,152:1,154:4,173:1,174:2
+@a^7459^153:1,154:5,173:3,174:4
+@a^7460^154:4,172:1,174:1
 @a^7767^287:1
 @a^7768^246:1,267:2,287:2
 @a^7769^271:9,291:7
@@ -2920,6 +2953,13 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @t^6556^3:196
 @t^6557^3:306
 @t^6559^6:240
+@t^7443^1:182
+@t^7447^1:56
+@t^7448^2:77
+@t^7455^3:910
+@t^7458^9:405
+@t^7459^13:597
+@t^7460^6:176
 @t^7767^1:38
 @t^7768^4:96
 @t^7769^15:292
@@ -3048,6 +3088,8 @@ GoldScout-export 11^ssp3m3pd31b9^94
 @s^6514^1^4099:1:1
 @s^6516^3^2799:2:2,11018:1:1
 @s^6553^1^6302:1:1
+@s^7448^1^6826:1:1
+@s^7449^1^6444:1:1
 @s^9162^2^5128:1:1,5133:1:1
 @s^9163^3^5128:1:1,5133:2:2,11018:1:1
 @s^9164^9^5128:1:1,5133:5:5,11018:5:5
