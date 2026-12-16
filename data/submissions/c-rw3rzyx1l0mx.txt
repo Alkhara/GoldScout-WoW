@@ -1,4 +1,4 @@
-GoldScout-export 11^rw3rzyx1l0mx^130
+GoldScout-export 11^rw3rzyx1l0mx^131
 92^5^0^39^40^1418^0.1441^0.3418^5^Rock Elemental^4552:2:2,4553:1:1,4627:3:3,4784:4:4,7912:2:3^
 232^1^0^23^23^1424^0.3389^0.3417^1^Farmer Ray^^
 587^1^0^33^34^1434^0.2968^0.1967^1^Bloodscalp Warrior^2725:1:1^
@@ -513,6 +513,11 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 7011^1^0^0^0^0^0.0000^0.0000^0^^4338:1:2^
 7022^2^0^0^0^0^0.0000^0.0000^0^^4079:1:1,12037:1:1,19937:1:1^
 7023^1^0^0^0^0^0.0000^0.0000^0^^274428:1:1^
+7033^4^0^50^51^1428^0.7903^0.4423^4^Firegut Ogre^8086:1:1,14047:1:1^
+7034^1^0^51^52^1428^0.7904^0.4503^1^Firegut Ogre Mage^13446:1:1^
+7035^4^0^53^53^1428^0.8288^0.4095^4^Firegut Brute^8952:1:1^
+7038^1^0^55^55^1428^0.5476^0.3919^1^Thaurissan Agent^13443:1:1^
+7039^2^0^53^53^1428^0.5586^0.3817^2^War Reaver^4554:1:1,7912:1:1,11266:1:1^
 7092^4^0^51^52^1448^0.3918^0.4873^4^Tainted Ooze^14861:1:1,20763:1:1,20768:1:1^
 7097^2^0^48^49^1448^0.4908^0.8692^2^Ironbeak Owl^11417:1:1,12207:2:2^
 7098^1^0^52^52^1448^0.5531^0.2408^1^Ironbeak Screecher^12207:1:1,15420:1:1^
@@ -1362,6 +1367,7 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @i^7992^Plans: Blue Glittering Axe
 @i^8009^Dentrium Power Stone
 @i^8052^An'Alleum Power Stone
+@i^8086^Light Plate Shoulderpads
 @i^8137^Chromite Bracers
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
@@ -1395,6 +1401,7 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @i^8831^Purple Lotus
 @i^8836^Arthas' Tears
 @i^8845^Ghost Mushroom
+@i^8952^Roasted Quail
 @i^8959^Raw Spinefin Halibut
 @i^9234^Tiara of the Deep
 @i^9238^Uncracked Scarab Shell
@@ -1444,6 +1451,7 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @i^11118^Archaedic Stone of Intellect
 @i^11167^Formula: Enchant Boots - Lesser Spirit
 @i^11203^Formula: Enchant Gloves - Advanced Mining
+@i^11266^Fractured Elemental Shard
 @i^11318^Atal'ai Haze
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
@@ -1473,6 +1481,8 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @i^12925^Arikara Serpent Skin
 @i^12977^Magefist Gloves
 @i^13087^River Pride Choker
+@i^13443^Superior Mana Potion
+@i^13446^Major Healing Potion
 @i^13542^Demon Box
 @i^13823^Stout War Staff
 @i^13825^Primed Musket
@@ -2271,6 +2281,7 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @q^7992^2:9:0
 @q^8009^1:12:0
 @q^8052^1:12:0
+@q^8086^0:4:0
 @q^8137^2:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
@@ -2304,6 +2315,7 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @q^8831^1:7:1
 @q^8836^1:7:1
 @q^8845^1:7:1
+@q^8952^1:0:0
 @q^8959^1:7:1
 @q^9234^1:12:0
 @q^9238^1:12:0
@@ -2353,6 +2365,7 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @q^11118^3:4:0
 @q^11167^2:9:0
 @q^11203^2:9:0
+@q^11266^1:12:0
 @q^11318^1:12:0
 @q^11386^0:15:0
 @q^11387^0:15:0
@@ -2382,6 +2395,8 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @q^12925^1:12:0
 @q^12977^3:4:0
 @q^13087^3:4:0
+@q^13443^1:0:0
+@q^13446^1:0:0
 @q^13542^1:12:0
 @q^13823^0:2:0
 @q^13825^0:2:0
@@ -2625,6 +2640,7 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
+@m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1440^Ashenvale
@@ -4363,6 +4379,11 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @a^6375^203:19,223:6,224:4,263:2
 @a^6494^172:1
 @a^6557^67:1
+@a^7033^156:1,175:1,195:2
+@a^7034^195:1
+@a^7035^156:1,176:3
+@a^7038^150:1
+@a^7039^150:1,151:1
 @a^7092^187:3,208:1
 @a^7097^349:1,350:1
 @a^7098^91:1
@@ -4686,6 +4707,11 @@ GoldScout-export 11^rw3rzyx1l0mx^130
 @t^5858^16:2325
 @t^6127^1:83
 @t^6375^5:442
+@t^7033^4:559
+@t^7034^1:31
+@t^7035^4:384
+@t^7038^1:85
+@t^7039^1:5
 @t^7092^4:1428
 @t^7097^2:92
 @t^7098^1:135
