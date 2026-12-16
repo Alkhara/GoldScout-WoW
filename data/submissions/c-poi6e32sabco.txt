@@ -1,4 +1,4 @@
-GoldScout-export 11^poi6e32sabco^41
+GoldScout-export 11^poi6e32sabco^42
 92^3^0^39^40^1418^0.3887^0.7788^3^Felselementar^4553:1:1,4627:3:3,4784:2:2,7067:1:1,7912:1:2^
 597^2^0^36^37^1434^0.2337^0.0931^2^Berserker der Bloodscalp^3771:1:1,4306:1:3^
 660^8^0^37^37^1434^0.2338^0.0892^8^Hexendoktor der Bloodscalp^1708:1:1,2728:1:1,4306:3:8,4338:1:1,9294:1:1^
@@ -220,6 +220,9 @@ GoldScout-export 11^poi6e32sabco^41
 5979^1^0^46^47^1419^0.4641^0.1953^1^Elender Verirrter^^
 5982^1^0^46^47^1419^0.4641^0.1953^1^Schwarzer Töter^3404:1:1,8168:1:1,12207:1:1^
 5991^1^0^51^52^1419^0.5478^0.4230^1^Rotsteinkristallhaut^4092:1:1^
+6125^5^0^45^46^1447^0.2033^0.6051^5^Satyr der Haldarr^4338:1:3,248698:1:1^
+6126^3^0^45^47^1447^0.2038^0.6166^3^Schwindler der Haldarr^4338:1:3^
+6127^3^0^46^47^1447^0.1994^0.6180^3^Teufelsanbeter der Haldarr^4005:1:1,4338:1:3^
 6505^5^0^48^49^1449^0.6664^0.6640^5^Ravasaurus^4587:1:1,11018:1:1,11477:3:3,12184:3:3,20015:2:2^
 6506^5^0^49^50^1449^0.6616^0.7067^5^Ravasaurusläufer^4587:1:1,11018:1:1,11116:1:1,11477:4:4,12184:1:1^
 7034^1^0^51^51^1428^0.7352^0.3826^1^Ogermagier der Feuermägen^8952:1:1^
@@ -256,7 +259,7 @@ GoldScout-export 11^poi6e32sabco^41
 9683^2^0^49^49^1449^0.6505^0.6484^2^Lar'korwi-Weibchen^4587:2:2,11477:1:1,11509:2:2,12184:1:1^
 10802^1^0^51^51^1425^0.5778^0.8623^1^Hitah'ya die Bewahrerin^19064:1:1^
 12046^1^0^49^49^1446^0.4135^0.5767^1^Gor'marok der Verheerer^^
-12922^4^0^37^43^1434^0.2824^0.8210^3^Wichteldiener^^
+12922^6^0^37^47^1447^0.1969^0.6242^2^Wichteldiener^^
 14621^1^0^50^50^1427^0.4100^0.3577^1^Aufseher Maltorius^18946:1:1^
 14661^2^0^47^47^1444^0.7382^0.6274^2^Zornstachel^18961:2:2,18962:1:1^
 14748^1^0^49^49^1425^0.8447^0.4136^1^Kidnapperin der Vilebranch^19034:1:1^
@@ -409,6 +412,7 @@ GoldScout-export 11^poi6e32sabco^41
 @i^3968^Dicke Ledertunika
 @i^3985^Schärpe mit Monogramm
 @i^4003^Doppelverbundkettenumhang
+@i^4005^Doppelverbundkettenhose
 @i^4016^Zanzils Mixtur
 @i^4017^Scharfes Kurzschwert
 @i^4018^Gewetztes Claymore
@@ -659,6 +663,7 @@ GoldScout-export 11^poi6e32sabco^41
 @i^248692^Abgefangene Kiste: Erz des Experten
 @i^248693^Abgefangene Kiste: Textilien des Experten
 @i^248694^Abgefangene Kiste: Kuriositäten des Experten
+@i^248698^Abgefangene Kiste: Textilien des Fachmanns
 @i^248699^Abgefangene Kiste: Kuriositäten des Fachmanns
 @i^250184^Rezept: Raptorrouladen
 @i^254877^Namidas Huf
@@ -782,6 +787,7 @@ GoldScout-export 11^poi6e32sabco^41
 @q^3968^0:4:0
 @q^3985^2:4:0
 @q^4003^0:4:0
+@q^4005^0:4:0
 @q^4016^1:12:0
 @q^4017^0:2:0
 @q^4018^0:2:0
@@ -1032,6 +1038,7 @@ GoldScout-export 11^poi6e32sabco^41
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^248698^1:0:1
 @q^248699^1:0:1
 @q^250184^1:9:0
 @q^254877^1:12:0
@@ -1078,6 +1085,7 @@ GoldScout-export 11^poi6e32sabco^41
 @m^1444^Feralas
 @m^1445^Marschen von Dustwallow
 @m^1446^Tanaris
+@m^1447^Azshara
 @m^1448^Teufelswald
 @m^1449^Un'Goro-Krater
 @m^2548^Flusslande
@@ -1944,6 +1952,9 @@ GoldScout-export 11^poi6e32sabco^41
 @a^5979^69:1
 @a^5982^69:1
 @a^5991^170:1
+@a^6125^224:3,243:2
+@a^6126^224:1,243:1,244:1
+@a^6127^243:1,244:2
 @a^6505^252:1,273:3,293:1
 @a^6506^272:1,273:2,293:1,313:1
 @a^7034^154:1
@@ -1980,7 +1991,7 @@ GoldScout-export 11^poi6e32sabco^41
 @a^9683^252:1,273:1
 @a^10802^351:1
 @a^12046^228:1
-@a^12922^325:2,326:1
+@a^12922^243:1,244:1
 @a^14621^148:1
 @a^14661^254:2
 @a^14748^176:1
@@ -2236,6 +2247,9 @@ GoldScout-export 11^poi6e32sabco^41
 @t^5881^1:109
 @t^5982^1:2
 @t^5991^1:404
+@t^6125^5:426
+@t^6126^3:279
+@t^6127^3:15
 @t^6505^5:199
 @t^6506^4:242
 @t^7034^1:75
@@ -2262,7 +2276,7 @@ GoldScout-export 11^poi6e32sabco^41
 @t^9318^2:597
 @t^9454^1:44
 @t^9683^1:137
-@t^12922^4:269
+@t^12922^5:340
 @t^14661^1:2
 @t^14748^1:140
 @t^15692^1:141
