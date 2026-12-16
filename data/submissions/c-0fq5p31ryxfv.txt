@@ -1,4 +1,4 @@
-GoldScout-export 11^0fq5p31ryxfv^32
+GoldScout-export 11^0fq5p31ryxfv^33
 587^12^5^33^34^1434^0.2979^0.1890^12^Guerrier Bloodscalp^1519:4:4,1520:1:1,2734:1:1,3771:1:1,3793:1:1,3901:2:2,3915:4:4,4306:5:8,248693:1:1^5427:1:1,16883:1:1
 588^20^14^34^35^1434^0.2462^0.1212^20^Eclaireur Bloodscalp^1708:1:1,2592:1:1,2749:1:1,3915:2:2,4306:9:13,8748:1:1,15232:1:1^4544:2:2,5427:1:1,16883:3:3
 595^23^21^34^35^1434^0.2457^0.1233^23^Chasseur Bloodscalp^1725:1:1,2592:2:2,2725:1:1,2730:1:1,2732:1:1,2738:1:1,3801:1:1,3901:1:1,3915:2:2,4306:7:12,277957:1:1^1710:1:1,4544:1:1,5427:2:2,16883:1:1
@@ -176,6 +176,10 @@ GoldScout-export 11^0fq5p31ryxfv^32
 7848^6^0^46^46^1444^0.5528^0.5397^6^Griffe farouche patibulaire^4599:1:1,8973:3:3^
 7996^1^0^50^50^1425^0.4818^0.6719^1^Qiaga la Gardienne^9241:1:1^
 8636^1^0^50^50^1425^0.4802^0.6707^1^Morta'gya la Gardienne^6149:1:1,8152:1:1,9259:1:1^
+11685^1^0^41^41^1414^0.3840^0.5796^1^Prêtre maraudine^3941:1:1,213544:1:1^
+11686^3^0^40^40^1414^0.3838^0.5803^3^Ecumeur fantomatique^1708:1:1^
+11687^2^0^41^42^1414^0.3831^0.5813^2^Maraudeur fantomatique^4023:1:1,4338:1:2^
+11777^1^0^40^41^1414^0.3828^0.5735^1^Grondeur Ombréclat^4784:1:1,17756:1:1^
 222233^3^0^43^43^1444^0.7494^0.2503^3^Ohk'zi^^
 245999^1^0^0^0^1416^0.0000^0.0000^0^^273034:1:1^
 246008^1^0^0^0^1416^0.0000^0.0000^0^^273042:1:1^
@@ -282,6 +286,7 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @i^3402^Touffe de fourrure douce
 @i^3403^Défense de sanglier en ivoire
 @i^3667^Viande de crocilisque tendre
+@i^3676^Ichor visqueux
 @i^3685^Oeuf de raptor
 @i^3688^Pierre de sang ovale
 @i^3689^Pierre de sang marbrée
@@ -320,6 +325,7 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @i^3928^Potion de soins excellente
 @i^3937^Bottes en crochet
 @i^3939^Cape en crochet
+@i^3941^Pantalon en crochet
 @i^3986^Pavois protecteur
 @i^4000^Ceinture en anneaux doubliers
 @i^4019^Lourde hache en silex
@@ -487,6 +493,7 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @i^17056^Plume légère
 @i^17057^Ecailles de poisson brillantes
 @i^17058^Huile de poisson
+@i^17756^Fragment Ombréclat
 @i^19025^Plume de Seigneur du ciel
 @i^19937^Petite griffe de scorpide
 @i^19938^Patte de scorpide épaisse
@@ -616,6 +623,7 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @q^3402^0:15:0
 @q^3403^0:15:0
 @q^3667^1:7:1
+@q^3676^0:15:0
 @q^3685^1:7:1
 @q^3688^1:12:0
 @q^3689^1:12:0
@@ -654,6 +662,7 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @q^3928^1:0:0
 @q^3937^0:4:0
 @q^3939^0:4:0
+@q^3941^0:4:0
 @q^3986^0:4:0
 @q^4000^0:4:0
 @q^4019^0:2:0
@@ -821,6 +830,7 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^17756^1:12:0
 @q^19025^1:12:0
 @q^19937^0:15:0
 @q^19938^0:15:0
@@ -870,6 +880,7 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @q^277957^1:12:0
 @q^279913^1:12:0
 @m^1413^Les Tarides
+@m^1414^Kalimdor
 @m^1416^Montagnes d'Alterac
 @m^1424^Contreforts de Hautebrande
 @m^1425^Les Hinterlands
@@ -1790,6 +1801,10 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @a^7848^211:6
 @a^7996^269:1
 @a^8636^269:1
+@a^11685^227:1
+@a^11686^227:3
+@a^11687^227:2
+@a^11777^227:1
 @a^222233^114:3
 @a^260429^88:1
 @a^260803^250:3
@@ -1910,6 +1925,9 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @t^7726^10:330
 @t^7727^4:367
 @t^7848^6:189
+@t^11685^1:49
+@t^11686^2:63
+@t^11687^2:756
 @t^222233^3:71
 @t^260429^1:21
 @t^260803^2:67
@@ -1931,4 +1949,6 @@ GoldScout-export 11^0fq5p31ryxfv^32
 @s^1151^14^770:4:4,2319:2:2,3667:3:3,4234:1:1,12037:8:8
 @s^1152^10^2319:5:5,3667:2:2,4234:2:2,4235:1:1,12037:1:1
 @s^2635^2^770:1:1,4234:1:1
+@s^11787^1^3676:1:1
+@s^11788^1^3676:1:1
 @l^0^frFR

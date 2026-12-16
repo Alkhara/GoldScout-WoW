@@ -1,4 +1,4 @@
-GoldScout-export 11^2vdtsm902jgh^10
+GoldScout-export 11^2vdtsm902jgh^11
 1501^12^0^1^1^1420^0.3121^0.6342^12^Hirnloser Zombie^159:2:2,1369:1:1,2589:1:1,2656:1:1,4604:4:4^
 1502^12^0^1^2^1420^0.3180^0.6381^12^Elender Zombie^1364:1:1,2589:1:1,2652:1:1,4604:2:2^
 1504^10^0^2^3^1420^0.2844^0.5908^10^Junger Nachtweber^1476:3:3,2651:1:1,2653:1:1,7100:3:3,7101:4:4^
@@ -21,6 +21,11 @@ GoldScout-export 11^2vdtsm902jgh^10
 1919^1^0^5^5^1420^0.3636^0.6242^1^Samuel Fipps^16333:1:1^
 1934^6^0^6^7^1420^0.3620^0.5092^6^Bauer von Tirisfal^1417:1:1,1419:1:1,1422:1:1,2589:3:4,2773:1:1,211780:1:1^
 1935^4^0^5^6^1420^0.3844^0.5080^4^Landarbeiter von Tirisfal^^
+249787^1^0^0^0^0^0.0000^0.0000^0^^278303:1:1,278305:1:1^
+249790^1^0^0^0^0^0.0000^0.0000^0^^278206:1:1,278513:1:1^
+250070^1^0^0^0^0^0.0000^0.0000^0^^278424:1:1,278510:1:1^
+256477^1^0^0^0^0^0.0000^0.0000^0^^14047:1:3^
+256478^1^0^0^0^0^0.0000^0.0000^0^^^
 259867^1^0^0^0^0^0.0000^0.0000^0^^277172:1:1,279493:1:1^
 259902^1^0^0^0^0^0.0000^0.0000^0^^277174:1:1,278942:1:1^
 259904^1^0^0^0^0^0.0000^0.0000^0^^277175:1:1,278669:1:1^
@@ -28,6 +33,9 @@ GoldScout-export 11^2vdtsm902jgh^10
 260152^8^0^0^0^0^0.0000^0.0000^0^^3946:1:1,3950:1:1,7080:3:3,8085:1:1,15660:1:1,17202:1:1,248695:1:1,262890:1:1,275985:1:1^
 260455^2^0^0^0^0^0.0000^0.0000^0^^14460:1:1^
 260574^3^0^0^0^0^0.0000^0.0000^0^^1074:1:1,3996:1:1,4585:2:2^
+260786^1^0^0^0^0^0.0000^0.0000^0^^7076:1:1^
+260787^1^0^0^0^0^0.0000^0.0000^0^^3944:1:1,4581:1:1^
+265016^1^0^0^0^0^0.0000^0.0000^0^^12803:1:1^
 265694^1^0^0^0^0^0.0000^0.0000^0^^4585:1:1^
 266590^1^0^0^0^0^0.0000^0.0000^0^^^
 266598^3^0^0^0^0^0.0000^0.0000^0^^13060:1:1,275985:1:1^
@@ -96,6 +104,7 @@ GoldScout-export 11^2vdtsm902jgh^10
 @i^3950^Köperschulterpolster
 @i^3996^Laminierte Schuppenhandschuhe
 @i^4554^Glänzender polierter Stein
+@i^4581^Feiner Fellflicken
 @i^4585^Tropfender Spinnenunterkiefer
 @i^4603^Roher Tüpfelgelbschwanz
 @i^4604^Waldpilzkappe
@@ -126,6 +135,7 @@ GoldScout-export 11^2vdtsm902jgh^10
 @i^8766^Trichterwindentau
 @i^10258^Abenteurercape des Affen
 @i^12223^Fleischiger Fledermausflügel
+@i^12803^Essenz des Lebens
 @i^13047^Zweig des Weltbaums
 @i^13060^Der Nadler
 @i^13135^Fürstliche Armschützer
@@ -157,8 +167,14 @@ GoldScout-export 11^2vdtsm902jgh^10
 @i^277175^Verderbter Tangleclawsplitter
 @i^277179^Verderbter Amethraxsplitter
 @i^277470^Schema: Überschreibender Singalwirker für Erntearbeiter
+@i^278206^Antlitz des Traumrufers
 @i^278242^Nachtsaugerflügelmembran
 @i^278243^Schattenhundbalg
+@i^278303^Gurt des zerschmetternden Sterns
+@i^278305^Zauberstab des blassen Lichts
+@i^278424^Gurt der Ertrunkenen
+@i^278510^Donnerwellenhandschützer
+@i^278513^Gürtel der gefallenen Königreiche
 @i^278550^Schleier des Regenten
 @i^278553^Prestors Schreiter
 @i^278662^Gewand des ewigen Glanzes
@@ -222,6 +238,7 @@ GoldScout-export 11^2vdtsm902jgh^10
 @q^3950^0:4:0
 @q^3996^0:4:0
 @q^4554^0:15:0
+@q^4581^0:15:0
 @q^4585^0:15:0
 @q^4603^1:7:1
 @q^4604^1:0:0
@@ -252,6 +269,7 @@ GoldScout-export 11^2vdtsm902jgh^10
 @q^8766^1:0:0
 @q^10258^2:4:0
 @q^12223^1:7:1
+@q^12803^2:7:1
 @q^13047^3:2:0
 @q^13060^3:2:0
 @q^13135^3:4:0
@@ -283,8 +301,14 @@ GoldScout-export 11^2vdtsm902jgh^10
 @q^277175^3:15:0
 @q^277179^3:15:0
 @q^277470^1:9:0
+@q^278206^4:4:0
 @q^278242^1:12:0
 @q^278243^1:12:0
+@q^278303^4:4:0
+@q^278305^4:2:0
+@q^278424^4:4:0
+@q^278510^4:4:0
+@q^278513^4:4:0
 @q^278550^4:4:0
 @q^278553^4:4:0
 @q^278662^4:4:0
