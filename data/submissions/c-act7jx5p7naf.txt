@@ -1,6 +1,6 @@
-GoldScout-export 9^act7jx5p7naf^34
-1783^61^0^50^51^1422^0.4976^0.7858^61^Skeletal Flayer^3973:1:1,3987:1:1,7972:6:6,8766:1:1,9296:1:1,14047:20:34,213544:1:1,262890:1:1,281015:1:1^
-1791^36^0^50^52^1422^0.4975^0.7792^36^Slavering Ghoul^3944:1:1,3962:1:1,3987:1:1,6530:2:2,7972:1:1,8948:1:1,9296:1:1,14047:8:13^
+GoldScout-export 11^act7jx5p7naf^36
+1783^112^0^50^51^1422^0.4953^0.7883^112^Skeletal Flayer^3973:1:1,3987:1:1,4001:1:1,7972:12:12,8755:1:1,8766:2:2,9296:1:1,13443:3:3,13446:1:1,13817:1:1,14047:37:56,213544:1:1,248695:1:1,248713:1:1,262890:1:1,281015:1:1^
+1791^59^0^50^52^1422^0.4967^0.7826^59^Slavering Ghoul^3944:1:1,3962:1:1,3987:1:1,6530:8:8,7972:4:4,8766:1:1,8948:1:1,9296:1:1,14047:10:15^
 2529^2^0^0^0^0^0.0000^0.0000^0^^6587:1:1^
 2618^182^0^33^34^1417^0.6232^0.5780^182^Hammerfall Peon^1477:1:1,1708:4:4,1710:3:3,2289:1:1,2592:11:25,3771:7:7,3782:2:2,3783:1:1,3784:1:1,3787:1:1,3797:1:1,3801:2:2,3802:1:1,3805:2:2,3811:1:1,4306:47:71,7461:1:1,213543:2:2,213544:1:1,213545:1:1,248686:1:1,248688:1:1,248691:1:1,248692:2:2,262889:1:1^
 2619^37^0^34^35^1417^0.6192^0.5785^37^Hammerfall Grunt^1708:1:1,1710:1:1,2592:4:6,3385:2:2,4306:9:13,4634:1:1,8747:1:1^
@@ -117,6 +117,7 @@ GoldScout-export 9^act7jx5p7naf^34
 @i^3987^Deflecting Tower
 @i^3989^Blocking Targe
 @i^4000^Overlinked Chain Belt
+@i^4001^Overlinked Chain Boots
 @i^4002^Overlinked Chain Bracers
 @i^4004^Overlinked Chain Gloves
 @i^4005^Overlinked Chain Pants
@@ -195,6 +196,7 @@ GoldScout-export 9^act7jx5p7naf^34
 @i^8749^Crochet Hat
 @i^8750^Thick Leather Hat
 @i^8751^Overlinked Coif
+@i^8755^Light Plate Helmet
 @i^8766^Morning Glory Dew
 @i^8948^Dried King Bolete
 @i^9260^Volatile Rum
@@ -224,6 +226,9 @@ GoldScout-export 9^act7jx5p7naf^34
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^13108^Tigerstrike Mantle
+@i^13443^Superior Mana Potion
+@i^13446^Major Healing Potion
+@i^13817^Tapered Greatsword
 @i^14047^Runecloth
 @i^14172^Buccaneer's Robes of Intellect
 @i^14235^Embersilk Cord of the Whale
@@ -261,10 +266,12 @@ GoldScout-export 9^act7jx5p7naf^34
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
+@i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248710^Waylaid Crate: Expert Parts
+@i^248713^Waylaid Crate: Artisan Parts
 @i^251459^Plans: Mithril Shortsword
 @i^252776^Pattern: Wisdom's Leather Armor
 @i^262889^Sealed Expert's Writ
@@ -348,6 +355,7 @@ GoldScout-export 9^act7jx5p7naf^34
 @q^3987^0:4:0
 @q^3989^0:4:0
 @q^4000^0:4:0
+@q^4001^0:4:0
 @q^4002^0:4:0
 @q^4004^0:4:0
 @q^4005^0:4:0
@@ -426,6 +434,7 @@ GoldScout-export 9^act7jx5p7naf^34
 @q^8749^0:4:0
 @q^8750^0:4:0
 @q^8751^0:4:0
+@q^8755^0:4:0
 @q^8766^1:0:0
 @q^8948^1:0:0
 @q^9260^1:0:0
@@ -455,6 +464,9 @@ GoldScout-export 9^act7jx5p7naf^34
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^13108^3:4:0
+@q^13443^1:0:0
+@q^13446^1:0:0
+@q^13817^0:2:0
 @q^14047^1:7:1
 @q^14172^2:4:0
 @q^14235^2:4:0
@@ -492,10 +504,12 @@ GoldScout-export 9^act7jx5p7naf^34
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^248695^1:0:1
 @q^248697^1:0:1
 @q^248699^1:0:1
 @q^248708^2:0:1
 @q^248710^2:0:1
+@q^248713^2:0:1
 @q^251459^2:9:0
 @q^252776^3:9:0
 @q^262889^3:0:0
@@ -1234,8 +1248,8 @@ GoldScout-export 9^act7jx5p7naf^34
 @c^279985^
 @c^279987^
 @c^286152^
-@a^1783^289:1,309:6,310:26,329:16,330:12
-@a^1791^289:1,309:7,310:16,329:9,330:3
+@a^1783^289:1,309:18,310:46,329:35,330:12
+@a^1791^289:1,309:17,310:24,329:14,330:3
 @a^2618^232:182
 @a^2619^232:37
 @a^2655^149:50,168:33,169:240,171:6,189:71,190:1,209:68,210:2
@@ -1259,8 +1273,8 @@ GoldScout-export 9^act7jx5p7naf^34
 @a^257916^115:3,135:212,136:35,155:90
 @a^259801^152:4
 @a^263071^131:1,151:8
-@t^1783^59:1031
-@t^1791^35:1186
+@t^1783^106:2163
+@t^1791^57:1559
 @t^2618^181:4852
 @t^2619^35:585
 @t^2655^456:6942
