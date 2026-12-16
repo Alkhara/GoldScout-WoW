@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+## v0.12.103
+
 - **One-off mobs are no longer farms:** named quest targets and single spawns like Deepmoss Matriarch, Kurdros and Infernal Bodyguard are now left out of the Farm tab with rare spawns. Players who loot a lot have killed each of them about once, and nobody has farmed one, so a few lucky drops had made some look like top farms. A mob comes back on its own once players start farming it. **Show rare spawns** lists them anyway.
 - **Rare spawns are flagged sooner:** one player's game calling a mob rare is now enough, so rares like The Husk drop out of the Farm tab with the next data update.
 
