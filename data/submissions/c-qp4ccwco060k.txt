@@ -1,4 +1,4 @@
-GoldScout-export 11^qp4ccwco060k^45
+GoldScout-export 11^qp4ccwco060k^46
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13953:1:1,16720:1:1^
 3226^1^0^10^10^1411^0.5082^0.1311^1^Corrupted Scorpid^^
 6507^1^0^49^49^1449^0.7272^0.5197^1^Ravasaur Hunter^12184:1:1,20015:1:1^
@@ -99,8 +99,12 @@ GoldScout-export 11^qp4ccwco060k^45
 14478^2^0^58^58^1451^0.2533^0.1937^2^Huricanian^13053:1:1,286597:1:1^
 248395^1^0^56^56^2482^0.5763^0.7881^1^Tainted Shrubbery^10286:1:1^
 249228^1^0^58^58^2482^0.2688^0.5299^1^Fleshflay Ravener^^
+250075^1^0^0^0^0^0.0000^0.0000^0^^278228:1:1,278432:1:1^
 250076^1^0^0^0^0^0.0000^0.0000^0^^278250:1:1,279484:1:1^
-256478^2^0^0^0^0^0.0000^0.0000^0^^15765:1:1,19261:1:1^
+256478^3^0^0^0^0^0.0000^0.0000^0^^15765:1:1,19261:1:1^
+256481^1^0^0^0^0^0.0000^0.0000^0^^15192:1:1^
+256490^1^0^0^0^0^0.0000^0.0000^0^^^
+257638^1^0^0^0^0^0.0000^0.0000^0^^278275:1:1,278298:1:1^
 259866^1^0^0^0^0^0.0000^0.0000^0^^278930:1:1^
 259867^1^0^0^0^0^0.0000^0.0000^0^^277172:1:1,278657:1:1^
 259902^1^0^0^0^0^0.0000^0.0000^0^^277174:1:1,278938:1:1^
@@ -111,6 +115,9 @@ GoldScout-export 11^qp4ccwco060k^45
 260433^1^0^0^0^0^0.0000^0.0000^0^^14329:1:1^
 260451^1^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
 260574^1^0^0^0^0^0.0000^0.0000^0^^4337:1:1^
+260786^1^0^0^0^0^0.0000^0.0000^0^^14975:1:1^
+265016^2^0^0^0^0^0.0000^0.0000^0^^7910:1:1,12803:1:1^
+265271^2^0^0^0^0^0.0000^0.0000^0^^^
 265272^2^0^0^0^0^0.0000^0.0000^0^^13820:1:1,14508:1:1^
 266592^1^0^0^0^0^0.0000^0.0000^0^^275985:1:1^
 266595^1^0^0^0^0^0.0000^0.0000^0^^14047:1:4,15267:1:1^
@@ -207,6 +214,7 @@ GoldScout-export 11^qp4ccwco060k^45
 @i^12753^Skin of Shadow
 @i^12791^Barman Shanker
 @i^12793^Mixologist's Tunic
+@i^12803^Living Essence
 @i^12808^Essence of Undeath
 @i^12843^Corruptor's Scourgestone
 @i^13053^Doombringer
@@ -239,8 +247,10 @@ GoldScout-export 11^qp4ccwco060k^45
 @i^14924^Lofty Breastplate of the Knight
 @i^14925^Lofty Helm of Magic
 @i^14932^Heroic Greaves of Power
+@i^14975^Exalted Harness of the Hierophant
 @i^14977^Exalted Girdle of the Beast
 @i^14979^Exalted Helmet of the Bear
+@i^15192^Grand Gauntlets of the Hierophant
 @i^15255^Gallant Flamberge of the Bandit
 @i^15257^Shin Blade of Strength
 @i^15267^Brutehammer of Intellect
@@ -298,7 +308,11 @@ GoldScout-export 11^qp4ccwco060k^45
 @i^277174^Corrupted Dreadspinner Shard
 @i^277175^Corrupted Tangleclaw Shard
 @i^277179^Corrupted Amethrax Shard
+@i^278228^Halberd of Regret
 @i^278250^Sporebloom Bracers
+@i^278275^Cuirass of the Broken Oath
+@i^278298^Skywarden Pendant
+@i^278432^Helm of the Empty Vessel
 @i^278657^Deepwell Armguards
 @i^278663^Cabochon-Stitched Leggings
 @i^278930^Stillwater Striders
@@ -396,6 +410,7 @@ GoldScout-export 11^qp4ccwco060k^45
 @q^12753^2:12:0
 @q^12791^3:2:0
 @q^12793^3:4:0
+@q^12803^2:7:1
 @q^12808^2:7:1
 @q^12843^2:12:0
 @q^13053^3:2:0
@@ -428,8 +443,10 @@ GoldScout-export 11^qp4ccwco060k^45
 @q^14924^2:4:0
 @q^14925^2:4:0
 @q^14932^2:4:0
+@q^14975^2:4:0
 @q^14977^2:4:0
 @q^14979^2:4:0
+@q^15192^2:4:0
 @q^15255^2:2:0
 @q^15257^2:2:0
 @q^15267^2:2:0
@@ -487,7 +504,11 @@ GoldScout-export 11^qp4ccwco060k^45
 @q^277174^3:15:0
 @q^277175^3:15:0
 @q^277179^3:15:0
+@q^278228^4:2:0
 @q^278250^4:4:0
+@q^278275^4:4:0
+@q^278298^4:4:0
+@q^278432^4:4:0
 @q^278657^4:4:0
 @q^278663^4:4:0
 @q^278930^4:4:0
