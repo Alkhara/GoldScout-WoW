@@ -1,4 +1,6 @@
-GoldScout-export 11^ndic5zlpb73i^5
+GoldScout-export 11^ndic5zlpb73i^7
+1867^4^0^13^14^1421^0.5194^0.6427^4^Dalaran Apprentice^1510:1:1,2589:2:3^
+2408^12^0^30^31^1424^0.6825^0.2099^12^Snapjaw^4072:1:1,4555:1:1,4556:2:2,5524:3:3,6308:2:2,6607:1:1^
 4093^13^0^25^26^1441^0.4517^0.4099^13^Galak Wrangler^929:2:2,2592:1:1,3770:1:1,4306:7:13^
 4094^9^0^24^25^1441^0.4601^0.4127^9^Galak Scout^2592:1:1,4306:3:5^
 4095^1^0^27^27^1441^0.1877^0.2423^1^Galak Mauler^^
@@ -43,6 +45,7 @@ GoldScout-export 11^ndic5zlpb73i^5
 @i^929^Healing Potion
 @i^1081^Crisp Spider Meat
 @i^1205^Melon Juice
+@i^1510^Heavy Hammer
 @i^1751^Linked Chain Pants
 @i^1772^Brocade Shoes
 @i^1775^Brocade Gloves
@@ -58,16 +61,21 @@ GoldScout-export 11^ndic5zlpb73i^5
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^3167^Thick Spider Hair
+@i^3169^Chipped Bear Tooth
 @i^3182^Spider's Silk
 @i^3378^Brocade Belt
 @i^3385^Lesser Mana Potion
 @i^3402^Soft Patch of Fur
 @i^3712^Turtle Meat
 @i^3770^Mutton Chop
+@i^4072^Glimmering Mail Gauntlets
 @i^4232^Medium Hide
 @i^4234^Heavy Leather
 @i^4235^Heavy Hide
 @i^4306^Silk Cloth
+@i^4428^Spider Palp
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^5117^Vibrant Plume
 @i^5136^Torn Furry Ear
 @i^5137^Bright Eyeball
@@ -76,11 +84,14 @@ GoldScout-export 11^ndic5zlpb73i^5
 @i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5843^Grenka's Claw
+@i^6308^Raw Bristle Whisker Catfish
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
+@i^6607^Dervish Leggings of the Owl
 @i^6826^Brilliant Scale
 @i^7084^Pattern: Crimson Silk Shoulders
 @i^9451^Bubbling Water
+@i^11406^Rotting Bear Carcass
 @i^12564^Assassination Note
 @i^12884^Arnak's Hoof
 @i^12946^Hypercapacitor Gizmo
@@ -97,6 +108,7 @@ GoldScout-export 11^ndic5zlpb73i^5
 @q^929^1:0:0
 @q^1081^1:7:1
 @q^1205^1:0:0
+@q^1510^0:2:0
 @q^1751^0:4:0
 @q^1772^0:4:0
 @q^1775^0:4:0
@@ -112,16 +124,21 @@ GoldScout-export 11^ndic5zlpb73i^5
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^3167^0:15:0
+@q^3169^0:15:0
 @q^3182^1:7:1
 @q^3378^0:4:0
 @q^3385^1:0:0
 @q^3402^0:15:0
 @q^3712^1:7:1
 @q^3770^1:0:0
+@q^4072^2:4:0
 @q^4232^1:7:1
 @q^4234^1:7:1
 @q^4235^1:7:1
 @q^4306^1:7:1
+@q^4428^0:15:0
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^5117^1:12:0
 @q^5136^0:15:0
 @q^5137^0:15:0
@@ -130,11 +147,14 @@ GoldScout-export 11^ndic5zlpb73i^5
 @q^5636^0:15:0
 @q^5637^1:7:1
 @q^5843^1:12:0
+@q^6308^1:7:1
 @q^6444^0:15:0
 @q^6530^1:0:0
+@q^6607^2:4:0
 @q^6826^0:15:0
 @q^7084^2:9:0
 @q^9451^1:0:0
+@q^11406^0:15:0
 @q^12564^1:12:0
 @q^12884^1:0:0
 @q^12946^1:12:0
@@ -149,6 +169,8 @@ GoldScout-export 11^ndic5zlpb73i^5
 @q^273001^1:12:0
 @m^1412^Mulgore
 @m^1414^Kalimdor
+@m^1421^Silverpine Forest
+@m^1424^Hillsbrad Foothills
 @m^1441^Thousand Needles
 @c^118^
 @c^858^
@@ -802,6 +824,8 @@ GoldScout-export 11^ndic5zlpb73i^5
 @c^279951^
 @c^279968^
 @c^279978^
+@a^1867^250:3,270:1
+@a^2408^53:2,73:6,93:1,113:1,133:2
 @a^4093^148:1,168:6,169:6
 @a^4094^148:1,168:1,169:7
 @a^4095^83:1
@@ -835,6 +859,8 @@ GoldScout-export 11^ndic5zlpb73i^5
 @a^264079^26:1
 @a^264081^26:2
 @a^264096^46:1
+@t^1867^3:218
+@t^2408^11:1195
 @t^4093^13:401
 @t^4094^9:1014
 @t^4095^1:20
@@ -862,6 +888,10 @@ GoldScout-export 11^ndic5zlpb73i^5
 @t^10761^4:101
 @t^10896^1:57
 @t^264081^1:102
+@s^1797^1^3169:1:1
+@s^2349^1^4428:1:1
+@s^2351^1^11406:1:1
+@s^2408^22^2319:1:1,3712:6:10,4235:1:1,4555:7:7,4556:5:5,5524:8:8
 @s^4107^6^2319:3:3,4234:3:3
 @s^4109^4^2319:3:3,4234:1:1
 @s^4117^1^2318:1:2
