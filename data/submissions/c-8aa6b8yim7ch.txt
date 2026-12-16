@@ -1,4 +1,4 @@
-GoldScout-export 9^8aa6b8yim7ch^19
+GoldScout-export 9^8aa6b8yim7ch^20
 202^7^0^23^24^1431^0.1800^0.4501^7^Horror esquelético^804:1:1,1598:6:6,4306:1:1,4349:1:1^
 205^11^0^28^29^1431^0.6323^0.4387^11^Correoscuro Nocturno^1205:1:1,1807:1:1,9797:1:1^
 206^15^0^29^30^1431^0.7264^0.6906^15^Colmillovil Nocturno^1205:1:1,1206:1:1^
@@ -27,6 +27,12 @@ GoldScout-export 9^8aa6b8yim7ch^19
 2349^3^0^24^25^1424^0.8144^0.4015^3^Trepamusgo gigante^1081:2:2,2251:2:2,4428:2:2^
 2354^1^0^22^23^1424^0.4927^0.4848^1^Oso gris feroz^11406:1:1^
 2356^8^0^25^26^1424^0.8538^0.3899^8^Oso gris viejo^2940:4:4,3702:1:1,3730:2:2,11406:2:2,11407:1:1^
+2369^9^0^30^31^1424^0.5693^0.6754^9^Cazacostas Espinadaga^929:1:1,5524:4:4,17057:4:4,17058:2:2^
+2371^10^0^31^32^1424^0.5699^0.6713^10^Sirena Espinadaga^1712:1:1,3786:1:1,17057:4:4,17058:4:4^
+2374^1^0^28^28^1424^0.3359^0.6904^1^Habitabosta Rompeanca^3716:1:1,5524:1:1,17057:1:1^
+2375^2^0^29^30^1424^0.3314^0.7069^2^Correcostas Rompeanca^3716:2:2,5524:2:2,17057:1:1,17058:1:1,248706:1:1^
+2376^17^0^30^31^1424^0.4395^0.6669^17^Oráculo Rompeanca^1826:1:1,3716:2:2,5524:7:7,6308:1:2,10404:1:1,17057:6:6,17058:5:5^
+2377^21^0^31^32^1424^0.4318^0.6708^21^Cazamareas Rompeanca^929:1:1,1205:3:3,3716:5:5,3779:1:1,5524:7:7,17057:8:8,17058:8:8^
 2385^2^0^27^28^1424^0.5685^0.5477^2^León montés feral^5136:1:1,5137:1:1^
 2406^6^0^32^33^1416^0.7906^0.5746^6^León montés^1686:3:3,3731:4:4^
 2407^6^0^33^34^1416^0.8181^0.5769^6^León montés descomunal^1686:4:4,3731:3:3^
@@ -173,6 +179,7 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @i^1686^Bigote de cerdas
 @i^1712^Pergamino de Espíritu II
 @i^1807^Guantes de cuero fuerte
+@i^1826^Gran maza de roca
 @i^1827^Cuchilla de carne
 @i^1968^Monóculo de ogro
 @i^2251^Pata de araña babosa
@@ -191,9 +198,12 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @i^3676^Icor baboso
 @i^3702^Vejiga de bilis de oso
 @i^3712^Carne de tortuga
+@i^3716^Cabeza de múrloc
 @i^3730^Carne de oso grande
 @i^3731^Carne de león
 @i^3770^Pata de cordero
+@i^3779^Hacha de guerra pesada
+@i^3786^Daga dirk lustroso
 @i^3797^Pantalones entrelazados
 @i^3802^Brazales de cuero endurecido
 @i^3857^Carbón
@@ -265,6 +275,7 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @i^9834^Hombreras de cuero escamado de cólera de la Naturaleza
 @i^9953^Penacho de jefe de protección contra la Naturaleza
 @i^10286^Corazón del Salvaje
+@i^10404^Cinturón durable de protección contra la Escarcha
 @i^10454^Esencia de Eranikus
 @i^10460^Sangre Hakkari
 @i^10663^Esencia de Hakkar
@@ -319,6 +330,8 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @i^15638^Hombreras formidables de agilidad
 @i^15728^Patrón: brazales de cuero maligno
 @i^15733^Patrón: leotardos de escamas de dragón verde
+@i^17057^Escamas de pez lustrosas
+@i^17058^Aceite de pescado
 @i^17682^Libro: Obsequio de las fieras
 @i^19935^Glándula de veneno vacía
 @i^19936^Caparazón de escórpido seco
@@ -339,6 +352,7 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @i^248695^Cajón saqueado: hierbas de artesano terrenales
 @i^248697^Cajón saqueado: menas de artesano
 @i^248699^Cajón saqueado: curiosidades de artesano
+@i^248706^Cajón saqueado: lingotes de oficial
 @i^248713^Cajón saqueado: piezas de artesano
 @i^252871^Patrón: guanteletes de cuero de ensalmador
 @i^254100^Patrón: guantes ígneos
@@ -367,6 +381,7 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @q^1686^0:15:0
 @q^1712^1:0:0
 @q^1807^0:4:0
+@q^1826^0:2:0
 @q^1827^0:2:0
 @q^1968^1:12:0
 @q^2251^1:7:1
@@ -385,9 +400,12 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @q^3676^0:15:0
 @q^3702^0:15:0
 @q^3712^1:7:1
+@q^3716^1:12:0
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3770^1:0:0
+@q^3779^0:2:0
+@q^3786^0:2:0
 @q^3797^0:4:0
 @q^3802^0:4:0
 @q^3857^1:7:1
@@ -459,6 +477,7 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @q^9834^2:4:0
 @q^9953^2:4:0
 @q^10286^1:7:1
+@q^10404^2:4:0
 @q^10454^2:12:0
 @q^10460^1:13:0
 @q^10663^1:0:0
@@ -513,6 +532,8 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @q^15638^2:4:0
 @q^15728^2:9:0
 @q^15733^3:9:0
+@q^17057^1:15:0
+@q^17058^1:15:0
 @q^17682^3:9:0
 @q^19935^0:15:0
 @q^19936^0:15:0
@@ -533,6 +554,7 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @q^248695^1:0:1
 @q^248697^1:0:1
 @q^248699^1:0:1
+@q^248706^2:0:1
 @q^248713^2:0:1
 @q^252871^3:9:0
 @q^254100^3:9:0
@@ -716,6 +738,12 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @a^2349^134:1,177:1,197:1
 @a^2354^189:1
 @a^2356^135:1,156:2,177:5
+@a^2369^250:3,271:4,291:1,292:1
+@a^2371^250:1,251:2,271:6,291:1
+@a^2374^266:1
+@a^2375^286:2
+@a^2376^249:4,267:1,268:10,269:1,287:1
+@a^2377^249:1,267:2,268:17,269:1
 @a^2385^211:1,231:1
 @a^2406^196:1,215:1,236:1,254:1,255:1,256:1
 @a^2407^215:1,236:4,256:1
@@ -842,6 +870,12 @@ GoldScout-export 9^8aa6b8yim7ch^19
 @t^1487^2:3
 @t^2349^3:1645
 @t^2356^8:355
+@t^2369^9:191
+@t^2371^10:292
+@t^2374^1:6
+@t^2375^2:99
+@t^2376^16:698
+@t^2377^21:485
 @t^2385^1:61
 @t^2406^6:273
 @t^2407^6:255
