@@ -1,4 +1,4 @@
-GoldScout-export 11^8vbmxm1f0ynm^80
+GoldScout-export 11^8vbmxm1f0ynm^81
 684^1^0^37^37^1434^0.4983^0.2400^1^Shadowmaw Panther^^
 1520^2^0^6^7^1420^0.4915^0.4016^2^Rattlecage Soldier^159:1:1,2212:1:1,2589:1:2^
 1522^4^0^7^8^1420^0.4723^0.3531^4^Darkeye Bonecaster^1181:1:1,1422:1:1,1429:1:1,2589:2:3,2839:1:1,3163:1:1^
@@ -162,7 +162,9 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 7071^2^0^57^58^1424^0.1951^0.7649^2^Cursed Paladin^14047:2:5^
 7105^2^0^49^49^1448^0.4207^0.8686^2^Jadefire Satyr^^
 7109^1^0^50^51^1448^0.4247^0.8702^1^Jadefire Felsworn^^
-7429^3^0^59^60^1452^0.6167^0.6618^3^Frostmaul Preserver^^
+7154^1^0^49^49^1448^0.4901^0.8920^1^Deadwood Gardener^4003:1:1,4338:1:2,4602:1:1^
+7428^2^0^59^60^1452^0.6401^0.6800^2^Frostmaul Giant^^
+7429^5^0^59^60^1452^0.6248^0.6738^5^Frostmaul Preserver^3949:1:1,12436:1:1^
 7430^2^0^55^56^1452^0.4916^0.1194^2^Frostsaber Cub^4580:2:2,12202:1:1^
 7432^1^0^59^59^1452^0.4916^0.1194^1^Frostsaber Stalker^4580:1:1^
 7433^1^0^58^59^1452^0.5007^0.0739^1^Frostsaber Huntress^4581:1:1^
@@ -516,6 +518,7 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 @i^3993^Laminated Scale Boots
 @i^3994^Laminated Scale Bracers
 @i^3996^Laminated Scale Gloves
+@i^4003^Overlinked Chain Cloak
 @i^4023^Fine Pointed Dagger
 @i^4043^Aurora Bracers
 @i^4092^Prismatic Basilisk Scale
@@ -541,6 +544,7 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 @i^4585^Dripping Spider Mandible
 @i^4587^Tribal Raptor Feathers
 @i^4588^Pristine Raptor Skull
+@i^4602^Moon Harvest Pumpkin
 @i^4604^Forest Mushroom Cap
 @i^4608^Raw Black Truffle
 @i^4663^Journeyman's Belt
@@ -688,6 +692,7 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 @i^12335^Gemstone of Smolderthorn
 @i^12430^Frostsaber E'ko
 @i^12435^Ice Thistle E'ko
+@i^12436^Frostmaul E'ko
 @i^12534^Omokk's Head
 @i^12583^Blackhand Doomsaw
 @i^12586^Immature Venom Sac
@@ -1085,6 +1090,7 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 @q^3993^0:4:0
 @q^3994^0:4:0
 @q^3996^0:4:0
+@q^4003^0:4:0
 @q^4023^0:2:0
 @q^4043^2:4:0
 @q^4092^0:15:0
@@ -1110,6 +1116,7 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 @q^4585^0:15:0
 @q^4587^0:15:0
 @q^4588^0:15:0
+@q^4602^1:0:0
 @q^4604^1:0:0
 @q^4608^1:0:0
 @q^4663^1:4:0
@@ -1257,6 +1264,7 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 @q^12335^2:12:0
 @q^12430^1:12:0
 @q^12435^1:12:0
+@q^12436^1:12:0
 @q^12534^1:12:0
 @q^12583^3:2:0
 @q^12586^1:0:0
@@ -2663,7 +2671,9 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 @a^7071^303:1,304:1
 @a^7105^348:2
 @a^7109^348:1
-@a^7429^251:1,252:1,272:1
+@a^7154^349:1
+@a^7428^272:2
+@a^7429^251:1,252:1,272:3
 @a^7430^49:2
 @a^7432^49:1
 @a^7433^30:1
@@ -2868,7 +2878,8 @@ GoldScout-export 11^8vbmxm1f0ynm^80
 @t^7071^2:169
 @t^7105^1:34
 @t^7109^1:162
-@t^7429^2:308
+@t^7428^1:232
+@t^7429^4:634
 @t^7430^2:1
 @t^7432^1:116
 @t^7433^1:226
