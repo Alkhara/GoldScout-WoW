@@ -1,9 +1,13 @@
-GoldScout-export 11^sybkpmfqfbj8^3
+GoldScout-export 11^sybkpmfqfbj8^4
 48^12^0^21^22^1431^0.7936^0.6994^12^Skeletal Warrior^1205:1:1,1750:1:1,1774:1:1,1821:1:1,2378:6:6,2592:1:2^
 202^1^0^23^23^1431^0.7953^0.6198^1^Skeletal Horror^2592:1:2^
 203^6^0^22^23^1431^0.7944^0.6989^6^Skeletal Mage^2378:4:4,2592:1:1,2794:1:1,4706:1:1^
 345^1^0^24^24^1433^0.1120^0.4952^1^Bellygrub^2677:1:1,3403:1:1,3631:1:1^
 511^1^0^26^26^1431^0.8073^0.7136^1^Insane Ghoul^1946:1:1^
+704^1^0^2^2^1426^0.2972^0.7482^1^Ragged Timber Wolf^750:1:1,2656:1:1,7073:1:1^
+705^6^0^1^1^1426^0.2924^0.7460^6^Ragged Young Wolf^750:5:5,1369:1:1,1376:1:1,2649:1:1,4865:1:1,7073:3:3,7074:4:4^
+707^2^0^2^2^1426^0.2998^0.7463^2^Rockjaw Trogg^117:1:1,3363:1:1^
+724^1^0^2^2^1426^0.2934^0.7494^1^Burly Rockjaw Trogg^117:1:1,2589:1:1^
 930^2^0^24^25^1431^0.5808^0.5632^2^Black Widow Hatchling^1081:1:1,2251:1:1,4428:1:1^
 949^1^0^26^26^1431^0.2230^0.4514^1^Carrion Recluse^1081:1:1,2251:1:1,4428:1:1^
 1111^1^0^22^22^1437^0.5324^0.6301^1^Leech Stalker^1081:1:1^
@@ -36,9 +40,13 @@ GoldScout-export 11^sybkpmfqfbj8^3
 4887^1^0^0^0^0^0.0000^0.0000^0^^6908:1:1^
 6243^1^0^0^0^0^0.0000^0.0000^0^^6906:1:1,252815:1:1^
 12902^1^0^0^0^0^0.0000^0.0000^0^^252817:1:1,273843:1:1^
+@i^117^Tough Jerky
 @i^730^Murloc Eye
+@i^750^Tough Wolf Meat
 @i^1081^Crisp Spider Meat
 @i^1205^Melon Juice
+@i^1369^Ragged Leather Belt
+@i^1376^Frayed Cloak
 @i^1750^Linked Chain Gloves
 @i^1774^Brocade Cloak
 @i^1776^Brocade Pants
@@ -51,17 +59,21 @@ GoldScout-export 11^sybkpmfqfbj8^3
 @i^2378^Skeleton Finger
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2649^Flimsy Chain Belt
+@i^2656^Flimsy Chain Vest
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
 @i^2677^Boar Ribs
 @i^2782^Mishandled Recurve Bow
 @i^2794^An Old History Book
+@i^3363^Frayed Belt
 @i^3403^Ivory Boar Tusk
 @i^3631^Bellygrub's Tusk
 @i^3712^Turtle Meat
 @i^4428^Spider Palp
 @i^4555^Thick Scaly Tail
 @i^4706^Lambent Scale Cloak
+@i^4865^Ruined Pelt
 @i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5569^Seaweed
@@ -75,6 +87,8 @@ GoldScout-export 11^sybkpmfqfbj8^3
 @i^6906^Algae Fists
 @i^6908^Ghamoo-ra's Bind
 @i^6911^Moss Cinch
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^9774^Greenweave Vest of the Channeler
 @i^14567^Bristlebark Belt
 @i^14742^Hulking Boots
@@ -91,9 +105,13 @@ GoldScout-export 11^sybkpmfqfbj8^3
 @i^252817^Pattern: Totemic Leather Helm
 @i^262888^Sealed Journeyman's Writ
 @i^273843^Fallenroot Longbow
+@q^117^1:0:0
 @q^730^1:7:1
+@q^750^1:12:0
 @q^1081^1:7:1
 @q^1205^1:0:0
+@q^1369^0:4:0
+@q^1376^0:4:0
 @q^1750^0:4:0
 @q^1774^0:4:0
 @q^1776^0:4:0
@@ -106,17 +124,21 @@ GoldScout-export 11^sybkpmfqfbj8^3
 @q^2378^1:12:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2649^0:4:0
+@q^2656^0:4:0
 @q^2674^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
 @q^2782^0:2:0
 @q^2794^1:12:0
+@q^3363^0:4:0
 @q^3403^0:15:0
 @q^3631^1:12:0
 @q^3712^1:7:1
 @q^4428^0:15:0
 @q^4555^0:15:0
 @q^4706^2:4:0
+@q^4865^0:15:0
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5569^0:15:0
@@ -130,6 +152,8 @@ GoldScout-export 11^sybkpmfqfbj8^3
 @q^6906^3:4:0
 @q^6908^3:4:0
 @q^6911^3:4:0
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^9774^2:4:0
 @q^14567^2:4:0
 @q^14742^2:4:0
@@ -147,6 +171,7 @@ GoldScout-export 11^sybkpmfqfbj8^3
 @q^262888^3:0:0
 @q^273843^3:2:0
 @m^1414^Kalimdor
+@m^1426^Dun Morogh
 @m^1431^Duskwood
 @m^1433^Redridge Mountains
 @m^1437^Wetlands
@@ -882,6 +907,10 @@ GoldScout-export 11^sybkpmfqfbj8^3
 @a^203^275:3,276:1,295:1,315:1
 @a^345^182:1
 @a^511^296:1
+@a^704^285:1
+@a^705^285:5,305:1
+@a^707^285:1,286:1
+@a^724^285:1
 @a^930^216:1,226:1
 @a^949^184:1
 @a^1111^250:1
@@ -894,6 +923,10 @@ GoldScout-export 11^sybkpmfqfbj8^3
 @t^202^1:36
 @t^203^6:171
 @t^511^1:21
+@t^704^1:11
+@t^705^6:69
+@t^707^1:9
+@t^724^1:13
 @t^930^1:308
 @t^949^1:124
 @l^0^enUS
