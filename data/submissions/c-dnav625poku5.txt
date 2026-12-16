@@ -1,5 +1,6 @@
-GoldScout-export 11^dnav625poku5^2
+GoldScout-export 11^dnav625poku5^4
 3560^1^0^56^56^2482^0.3369^0.6783^1^Gardien Guérisseur^^
+7132^22^0^53^54^1448^0.4994^0.2471^22^Horreur toxique^4791:13:40,7070:3:3,7079:4:4,7080:3:3,11515:8:8^
 8889^0^6^0^0^0^0.0000^0.0000^0^^^5432:1:1
 8891^0^11^0^0^0^0.0000^0.0000^0^^^4601:1:1,5432:2:2,16884:3:3
 8892^0^20^0^0^0^0.0000^0.0000^0^^^3928:1:1,5432:4:4,16885:2:2
@@ -30,14 +31,19 @@ GoldScout-export 11^dnav625poku5^2
 @i^3928^Potion de soins excellente
 @i^4601^Pain de banane doux
 @i^4603^Jaune-queue tacheté cru
+@i^4791^Eau enchantée
 @i^5432^Pipe en noyer
 @i^5636^Plume délicate
 @i^6358^Bouche-noire huileux
 @i^6359^Lutjan de nagefeu
 @i^6362^Morue rochécaille crue
+@i^7070^Eau élémentaire
+@i^7079^Globe d'eau
+@i^7080^Essence d'eau
 @i^7910^Rubis étoilé
 @i^8084^Gantelets en plaques légères
 @i^8146^Serre cruelle
+@i^8365^Truite tête-mithril crue
 @i^8766^Soupe de rosée matinale
 @i^8932^Emmental d'Alterac
 @i^8948^Cèpe des rois séché
@@ -49,6 +55,7 @@ GoldScout-export 11^dnav625poku5^2
 @i^11409^Flanc d'ours
 @i^11419^Oeuf mystérieux non-éclos
 @i^11420^Outil élégant d'écriture
+@i^11515^Fragment d'âme corrompue
 @i^11748^Caducée de Pyric
 @i^11749^Jambières ardentes
 @i^11754^Diamant noir
@@ -57,6 +64,9 @@ GoldScout-export 11^dnav625poku5^2
 @i^13444^Potion de mana majeure
 @i^13754^Barracuda luisant cru
 @i^13755^Calmar hivernal cru
+@i^13757^Anguille électrique
+@i^13758^Rouget cru
+@i^13760^Saumon solécaille cru
 @i^13817^Grande épée effilée
 @i^14047^Etoffe runique
 @i^14288^Armure arachnéenne de l'aigle
@@ -73,14 +83,19 @@ GoldScout-export 11^dnav625poku5^2
 @q^3928^1:0:0
 @q^4601^1:0:0
 @q^4603^1:7:1
+@q^4791^1:0:0
 @q^5432^0:15:0
 @q^5636^0:15:0
 @q^6358^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
+@q^7070^1:7:1
+@q^7079^1:7:1
+@q^7080^2:7:1
 @q^7910^2:7:1
 @q^8084^0:4:0
 @q^8146^1:7:1
+@q^8365^1:7:1
 @q^8766^1:0:0
 @q^8932^1:0:0
 @q^8948^1:0:0
@@ -92,6 +107,7 @@ GoldScout-export 11^dnav625poku5^2
 @q^11409^0:15:0
 @q^11419^0:15:0
 @q^11420^0:15:0
+@q^11515^1:12:0
 @q^11748^3:2:0
 @q^11749^3:4:0
 @q^11754^2:12:1
@@ -100,6 +116,9 @@ GoldScout-export 11^dnav625poku5^2
 @q^13444^1:0:0
 @q^13754^1:7:1
 @q^13755^1:0:1
+@q^13757^1:7:1
+@q^13758^1:7:1
+@q^13760^1:7:1
 @q^13817^0:2:0
 @q^14047^1:7:1
 @q^14288^2:4:0
@@ -114,6 +133,7 @@ GoldScout-export 11^dnav625poku5^2
 @q^263439^1:12:0
 @m^1435^Marais des Chagrins
 @m^1446^Tanaris
+@m^1448^Gangrebois
 @m^2482^Mont Hyjal
 @c^118^
 @c^724^
@@ -906,12 +926,14 @@ GoldScout-export 11^dnav625poku5^2
 @c^279982^
 @c^286152^
 @a^3560^266:1
+@a^7132^89:5,90:9,109:4,110:4
 @a^248395^272:3,291:1,294:1,311:1
 @a^249053^266:3,267:2,285:1,286:1,287:1,306:1,325:1,326:1
 @a^249491^266:1
 @a^252063^266:1,267:3,287:1,326:2
 @a^252116^266:2,267:2,287:2
 @t^3560^1:1
+@t^7132^20:3515
 @t^248395^5:315
 @t^249053^10:451
 @t^249491^1:18
@@ -919,6 +941,7 @@ GoldScout-export 11^dnav625poku5^2
 @t^252116^6:596
 @f^1435^0^47^225^4603:11:11,6358:8:8,6359:3:3,6362:25:25,16970:1:1^298:24,338:23
 @f^1446^0^3^225^6359:1:1,13754:1:1,13755:1:1^113:3
+@f^1448^0^26^256^6358:3:3,8365:4:4,13757:1:1,13758:10:10,13760:8:8^90:26
 @s^244525^1^11409:1:1
 @s^248041^1^248825:1:1
 @s^249474^1^248825:1:1

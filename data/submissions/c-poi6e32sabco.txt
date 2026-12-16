@@ -1,4 +1,4 @@
-GoldScout-export 11^poi6e32sabco^45
+GoldScout-export 11^poi6e32sabco^46
 92^3^0^39^40^1418^0.3887^0.7788^3^Felselementar^4553:1:1,4627:3:3,4784:2:2,7067:1:1,7912:1:2^
 597^2^0^36^37^1434^0.2337^0.0931^2^Berserker der Bloodscalp^3771:1:1,4306:1:3^
 660^8^0^37^37^1434^0.2338^0.0892^8^Hexendoktor der Bloodscalp^1708:1:1,2728:1:1,4306:3:8,4338:1:1,9294:1:1^
@@ -240,7 +240,7 @@ GoldScout-export 11^poi6e32sabco^45
 7034^1^0^51^51^1428^0.7352^0.3826^1^Ogermagier der Feuermägen^8952:1:1^
 7047^6^0^51^52^1428^0.8744^0.4041^6^Schwarzer Brutling^248699:1:1^
 7048^2^0^53^54^1428^0.7347^0.3659^2^Brühender Brutling^^
-7092^1^0^51^52^1448^0.4135^0.4460^1^Besudelter Brühschlammer^^
+7092^15^0^51^52^1448^0.4190^0.4839^15^Besudelter Brühschlammer^8081:1:1,13825:1:1,20614:4:4,20763:2:2,20768:1:1,20770:5:5^
 7106^11^0^50^51^1448^0.3596^0.6763^11^Jadefeuerschurke^4338:1:1,4599:1:1,12662:1:1,15274:1:1^
 7109^15^0^50^51^1448^0.3500^0.6705^15^Jadefeuerteufelsanbeter^3928:1:1,4338:4:9,12662:1:1^
 7110^16^0^51^52^1448^0.3522^0.6719^16^Jadefeuerschattenpirscher^12662:2:2,13446:2:2,14047:6:9^
@@ -273,11 +273,14 @@ GoldScout-export 11^poi6e32sabco^45
 8566^24^0^47^48^1427^0.4573^0.6086^24^Ausguck der Dunkeleisenzwerge^1645:2:2,4338:9:21,4601:2:2,11818:1:1,18960:1:1,248699:1:1^
 8578^1^0^55^55^1447^0.5963^0.3141^1^Magus Rimtori^10597:1:1^
 8581^5^0^52^53^1447^0.6616^0.3016^5^Blutelfenverteidigerin^14047:1:2^
+8956^1^0^47^48^1448^0.5245^0.8275^1^Wutklauenbär^11411:1:1,277958:1:1^
+8958^3^0^49^50^1448^0.3830^0.4510^3^Wutklauenraufer^11411:2:2,277958:2:2^
 8996^10^0^42^48^1446^0.6203^0.3762^10^Leerwandlerdiener^^
 9318^2^0^47^49^1427^0.4687^0.2135^2^Incendosaurier^^
 9454^1^0^54^54^1448^0.3226^0.6710^1^Xavathras^^
 9464^1^0^51^51^1448^0.4820^0.9386^1^Oberanführer Ror^15879:1:1^
 9683^2^0^49^49^1449^0.6505^0.6484^2^Lar'korwi-Weibchen^4587:2:2,11477:1:1,11509:2:2,12184:1:1^
+9879^2^0^53^54^1448^0.4089^0.4088^2^Entropischer Schrecken^3857:2:2,4787:2:2,7078:1:1^
 10802^1^0^51^51^1425^0.5778^0.8623^1^Hitah'ya die Bewahrerin^19064:1:1^
 12046^1^0^49^49^1446^0.4135^0.5767^1^Gor'marok der Verheerer^^
 12922^6^0^37^47^1447^0.1969^0.6242^2^Wichteldiener^^
@@ -542,6 +545,7 @@ GoldScout-export 11^poi6e32sabco^45
 @i^6530^Nachtkriecher
 @i^6826^Blitzende Schuppe
 @i^7067^Elementarerde
+@i^7078^Essenz des Feuers
 @i^7079^Kugel des Wassers
 @i^7111^Nachthauchrüstung
 @i^7455^Ritterbeinschützer des Gorillas
@@ -555,6 +559,7 @@ GoldScout-export 11^poi6e32sabco^45
 @i^7972^Sekret des Untodes
 @i^7973^Großmaulmuschel
 @i^7990^Pläne: Schwerer Mithrilhelm
+@i^8081^Leichter Plattengürtel
 @i^8107^Stiefel des Winterschlafs
 @i^8115^Kutte des Winterschlafs
 @i^8146^Tückische Klaue
@@ -626,6 +631,9 @@ GoldScout-export 11^poi6e32sabco^45
 @i^11386^Matschiges Basiliskenauge
 @i^11387^Basiliskenherz
 @i^11408^Bärenkiefer
+@i^11409^Bärenflanke
+@i^11410^Klaue eines wilden Bären
+@i^11411^Großer Bärenknochen
 @i^11416^Zierlicher Brustkorb
 @i^11417^Gefiederter Flügel
 @i^11418^Hohler Flügelknochen
@@ -657,6 +665,7 @@ GoldScout-export 11^poi6e32sabco^45
 @i^13443^Überragender Manatrank
 @i^13446^Erheblicher Heiltrank
 @i^13815^Beliebige Rune
+@i^13825^Scharfe Muskete
 @i^14047^Runenstoff
 @i^14227^Eisenweberseide
 @i^14238^Graunebelstiefel des Schattenschutzes
@@ -691,8 +700,11 @@ GoldScout-export 11^poi6e32sabco^45
 @i^19937^Kleine Skorpidklaue
 @i^20015^Federn eines alten Raptors
 @i^20519^Südmeerpiratenhut
+@i^20614^Blutgiftessenz
 @i^20763^Beschädigte Waffe
 @i^20767^Schaumbedeckter Beutel
+@i^20768^Schlammiger Beutel
+@i^20770^Blubberndes grünes Sekret
 @i^21150^Eisenbeschlagener Koffer
 @i^21151^Schwarzer Rumsey Rum
 @i^21153^Roher großer Weisenfisch
@@ -753,6 +765,8 @@ GoldScout-export 11^poi6e32sabco^45
 @i^271776^Lichtungsviperngift
 @i^271778^Intakter Weitschreiterschnabel
 @i^271793^Ebenenbussardfeder
+@i^277958^Eitrige Bärenorgane
+@i^277959^Eitrige Wolfsorgane
 @i^278186^Glänzend polierter Armreif
 @i^278515^Mus'hales gestohlene Vorräte
 @i^279601^Intakter Raptorbalg
@@ -949,6 +963,7 @@ GoldScout-export 11^poi6e32sabco^45
 @q^6530^1:0:0
 @q^6826^0:15:0
 @q^7067^1:7:1
+@q^7078^2:7:1
 @q^7079^1:7:1
 @q^7111^2:4:0
 @q^7455^2:4:0
@@ -962,6 +977,7 @@ GoldScout-export 11^poi6e32sabco^45
 @q^7972^1:7:1
 @q^7973^1:7:0
 @q^7990^2:9:0
+@q^8081^0:4:0
 @q^8107^2:4:0
 @q^8115^2:4:0
 @q^8146^1:7:1
@@ -1033,6 +1049,9 @@ GoldScout-export 11^poi6e32sabco^45
 @q^11386^0:15:0
 @q^11387^0:15:0
 @q^11408^0:15:0
+@q^11409^0:15:0
+@q^11410^0:15:0
+@q^11411^0:2:0
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
@@ -1064,6 +1083,7 @@ GoldScout-export 11^poi6e32sabco^45
 @q^13443^1:0:0
 @q^13446^1:0:0
 @q^13815^1:12:0
+@q^13825^0:2:0
 @q^14047^1:7:1
 @q^14227^1:7:1
 @q^14238^2:4:0
@@ -1098,8 +1118,11 @@ GoldScout-export 11^poi6e32sabco^45
 @q^19937^0:15:0
 @q^20015^0:15:0
 @q^20519^1:12:0
+@q^20614^1:15:0
 @q^20763^0:15:0
 @q^20767^1:15:0
+@q^20768^1:15:0
+@q^20770^0:15:0
 @q^21150^1:15:0
 @q^21151^1:0:0
 @q^21153^1:7:1
@@ -1160,6 +1183,8 @@ GoldScout-export 11^poi6e32sabco^45
 @q^271776^1:12:0
 @q^271778^1:12:0
 @q^271793^1:12:0
+@q^277958^1:12:0
+@q^277959^1:12:0
 @q^278186^1:12:0
 @q^278515^1:12:0
 @q^279601^1:12:0
@@ -2064,7 +2089,7 @@ GoldScout-export 11^poi6e32sabco^45
 @a^7034^154:1
 @a^7047^135:1,136:1,177:2,198:1,217:1
 @a^7048^115:1,173:1
-@a^7092^168:1
+@a^7092^168:1,188:9,208:5
 @a^7106^266:3,267:8
 @a^7109^266:6,267:9
 @a^7110^266:7,267:9
@@ -2097,11 +2122,14 @@ GoldScout-export 11^poi6e32sabco^45
 @a^8566^230:6,247:2,248:16
 @a^8578^131:1
 @a^8581^111:1,113:1,133:3
+@a^8956^330:1
+@a^8958^167:2,187:1
 @a^8996^132:1,151:4,152:1,153:3,172:1
 @a^9318^89:2
 @a^9454^266:1
 @a^9464^369:1
 @a^9683^252:1,273:1
+@a^9879^148:1,168:1
 @a^10802^351:1
 @a^12046^228:1
 @a^12922^243:1,244:1
@@ -2385,6 +2413,7 @@ GoldScout-export 11^poi6e32sabco^45
 @t^6506^4:242
 @t^7034^1:75
 @t^7047^6:460
+@t^7092^14:1036
 @t^7106^11:634
 @t^7109^15:698
 @t^7110^16:923
@@ -2409,10 +2438,12 @@ GoldScout-export 11^poi6e32sabco^45
 @t^8566^24:2034
 @t^8578^1:86
 @t^8581^4:190
+@t^8958^3:316
 @t^8996^9:1185
 @t^9318^2:597
 @t^9454^1:44
 @t^9683^1:137
+@t^9879^2:155
 @t^12922^5:340
 @t^14661^1:2
 @t^14748^1:140
@@ -2490,6 +2521,9 @@ GoldScout-export 11^poi6e32sabco^45
 @s^6507^1^8146:1:1,280459:1:1
 @s^7125^1^4583:1:1
 @s^8759^19^5119:3:3,5120:7:7,5471:8:8,5566:8:8,238463:5:5
+@s^8958^6^11408:3:3,11409:1:1,11410:1:1,277958:5:5
+@s^8959^2^12203:2:2,277959:1:1
+@s^8960^2^4583:1:1,12203:1:1,12208:1:1,262890:1:1,277959:1:1
 @s^9318^15^5128:6:6,5133:9:9
 @s^236028^3^6302:3:3
 @r^8279^rare
