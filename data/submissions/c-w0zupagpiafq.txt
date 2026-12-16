@@ -1,4 +1,4 @@
-GoldScout-export 11^w0zupagpiafq^6
+GoldScout-export 11^w0zupagpiafq^7
 2648^1^0^51^51^1425^0.5942^0.7823^1^Vilebranch Aman'zasi Guard^9259:1:1^
 5648^1^0^0^0^0^0.0000^0.0000^0^^3940:1:1^
 5649^2^0^0^0^0^0.0000^0.0000^0^^4306:1:4,4338:1:3^
@@ -9,6 +9,8 @@ GoldScout-export 11^w0zupagpiafq^6
 7273^1^0^0^0^0^0.0000^0.0000^0^^7973:1:1,9467:1:1^
 7274^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,8444:1:1^
 7286^4^0^0^0^0^0.0000^0.0000^0^^^
+7443^1^0^55^55^1452^0.6247^0.4447^1^Shardtooth Mauler^11408:1:1,11411:1:1^
+7446^3^0^59^60^1452^0.5829^0.7106^3^Rabid Shardtooth^^
 7795^1^0^0^0^0^0.0000^0.0000^0^^4338:1:2,4599:1:1,274653:1:1^
 7996^1^0^50^50^1425^0.4860^0.6820^1^Qiaga the Keeper^9241:1:1^
 8127^1^0^0^0^0^0.0000^0.0000^0^^4338:1:3,9641:1:1^
@@ -31,6 +33,7 @@ GoldScout-export 11^w0zupagpiafq^6
 @i^1645^Moonberry Juice
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
+@i^3730^Big Bear Meat
 @i^3940^Crochet Gloves
 @i^4304^Thick Leather
 @i^4306^Silk Cloth
@@ -46,6 +49,7 @@ GoldScout-export 11^w0zupagpiafq^6
 @i^6530^Nightcrawlers
 @i^7972^Ichor of Undeath
 @i^7973^Big-mouth Clam
+@i^8146^Wicked Claw
 @i^8169^Thick Hide
 @i^8170^Rugged Leather
 @i^8444^Executioner's Key
@@ -56,12 +60,17 @@ GoldScout-export 11^w0zupagpiafq^6
 @i^9467^Gahz'rilla Fang
 @i^9641^Lifeblood Amulet
 @i^10285^Shadow Silk
+@i^11408^Bear Jaw
+@i^11409^Bear Flank
+@i^11410^Savage Bear Claw
+@i^11411^Large Bear Bone
 @i^12037^Mystery Meat
 @i^12205^White Spider Meat
 @i^12840^Minion's Scourgestone
 @i^14047^Runecloth
 @i^14227^Ironweb Spider Silk
 @i^15408^Heavy Scorpid Scale
+@i^15419^Warbear Leather
 @i^15432^Peerless Shoulders of the Channeler
 @i^15850^Patch of Duskwing's Fur
 @i^18082^Zum'rah's Vexing Cane
@@ -73,6 +82,7 @@ GoldScout-export 11^w0zupagpiafq^6
 @i^22381^Silithus Venom Sample
 @i^249428^Pristine Hide
 @i^249429^Pristine Scale
+@i^250178^Recipe: Bear Bruscitti
 @i^262890^Sealed Artisan's Writ
 @i^274641^Theka's Last Breath
 @i^274653^Deep Ritual Girdle
@@ -80,6 +90,7 @@ GoldScout-export 11^w0zupagpiafq^6
 @q^1645^1:0:0
 @q^3669^0:15:0
 @q^3676^0:15:0
+@q^3730^1:7:1
 @q^3940^0:4:0
 @q^4304^1:7:1
 @q^4306^1:7:1
@@ -95,6 +106,7 @@ GoldScout-export 11^w0zupagpiafq^6
 @q^6530^1:0:0
 @q^7972^1:7:1
 @q^7973^1:7:0
+@q^8146^1:7:1
 @q^8169^1:7:1
 @q^8170^1:7:1
 @q^8444^1:0:0
@@ -105,12 +117,17 @@ GoldScout-export 11^w0zupagpiafq^6
 @q^9467^3:2:0
 @q^9641^3:4:0
 @q^10285^1:7:1
+@q^11408^0:15:0
+@q^11409^0:15:0
+@q^11410^0:15:0
+@q^11411^0:2:0
 @q^12037^1:7:1
 @q^12205^1:7:1
 @q^12840^1:12:0
 @q^14047^1:7:1
 @q^14227^1:7:1
 @q^15408^1:7:1
+@q^15419^1:7:1
 @q^15432^2:4:0
 @q^15850^1:12:0
 @q^18082^3:2:0
@@ -122,6 +139,7 @@ GoldScout-export 11^w0zupagpiafq^6
 @q^22381^1:12:0
 @q^249428^2:7:1
 @q^249429^2:7:1
+@q^250178^1:9:0
 @q^262890^3:0:0
 @q^274641^3:4:0
 @q^274653^3:4:0
@@ -129,8 +147,11 @@ GoldScout-export 11^w0zupagpiafq^6
 @m^1425^The Hinterlands
 @m^1428^Burning Steppes
 @m^1451^Silithus
+@m^1452^Winterspring
 @m^2548^Riverglades
 @a^2648^311:1
+@a^7443^172:1
+@a^7446^291:2,292:1
 @a^7996^269:1
 @a^8519^290:1
 @a^8525^250:5
@@ -147,6 +168,7 @@ GoldScout-export 11^w0zupagpiafq^6
 @a^11739^268:1,288:1
 @a^11897^225:1
 @a^16043^227:1
+@t^7446^1:265
 @t^8525^4:342
 @t^8531^2:389
 @t^8538^2:4
@@ -159,6 +181,8 @@ GoldScout-export 11^w0zupagpiafq^6
 @t^11739^2:87
 @f^2548^0^7^186^4603:3:3,6358:1:1,6359:1:1,6362:2:2^215:5,216:2
 @s^7273^1^4304:1:1
+@s^7443^1^4304:1:1
+@s^7446^25^3730:12:12,8146:1:1,8170:4:4,11408:6:6,11409:5:5,11410:3:3,11411:2:2,15419:1:1,250178:3:3
 @s^8598^2^4583:1:1,8170:1:1
 @s^8600^3^4304:1:1,8170:1:1,249428:1:3
 @s^8601^1^4304:1:1

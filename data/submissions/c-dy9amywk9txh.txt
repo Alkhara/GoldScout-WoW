@@ -1,4 +1,4 @@
-GoldScout-export 9^dy9amywk9txh^16
+GoldScout-export 9^dy9amywk9txh^17
 588^5^0^34^35^1434^0.2566^0.1172^5^Bloodscalp Scout^4306:2:2^
 595^1^0^34^35^1434^0.2514^0.1123^1^Bloodscalp Hunter^7357:1:1^
 597^1^0^36^37^1434^0.2465^0.1027^1^Bloodscalp Berserker^^
@@ -43,18 +43,22 @@ GoldScout-export 9^dy9amywk9txh^16
 6208^1^0^26^26^1415^0.4308^0.5360^1^Caverndeep Invader^2592:1:3^
 6329^1^0^0^0^0^0.0000^0.0000^0^^1780:1:1^
 255898^2^0^38^39^2548^0.6839^0.7164^2^Murloc Oracle^5524:1:1^
-255899^26^0^37^38^2548^0.6792^0.7219^26^Murloc Tideskimmer^4603:1:3,268344:12:12^
+255899^28^0^37^38^2548^0.6836^0.7214^28^Murloc Tideskimmer^4603:1:3,268344:12:12^
 255901^9^0^36^37^2548^0.6820^0.7233^9^Sand Crawler^3010:3:3,5524:4:4,5569:2:2,12206:3:3,17057:4:4,268345:6:6^
 256749^5^0^38^39^2548^0.5967^0.3689^5^Rog'mar Trainee^4306:3:8,4338:1:1^
+257001^1^0^42^42^2548^0.7728^0.7374^1^Old Rot-Chum^268341:1:1^
 259052^5^0^38^39^2548^0.6365^0.5003^5^Rog'mar Poacher^4306:1:1^
 259054^5^0^38^39^2548^0.5969^0.5297^5^Wildplains Patriarch^1686:1:1,1688:2:2,5637:1:1,9879:1:1,266888:3:3^
 259055^7^0^38^39^2548^0.5916^0.5527^7^Wildplains Huntress^1688:3:3,266888:5:5^
 263071^1^0^42^42^2548^0.5772^0.3958^1^Blademaster Kaijo^271425:1:1^
 263307^2^0^37^38^2548^0.6163^0.5729^2^Glade Viper^6826:1:1,9852:1:1^
+263315^1^0^41^41^2548^0.5951^0.5392^1^Ombassa^281052:1:1^
+263343^1^0^38^38^2548^0.6821^0.6177^1^Low Plains Buzzard^1464:1:1,3404:1:1,12037:1:1^
 263348^3^0^37^38^2548^0.6526^0.5395^3^Roving Tallstrider^5829:1:1,11416:1:1,11418:1:1,271778:1:1^
 @i^770^Pointy Crocolisk Tooth
 @i^864^Knightly Longsword of Strength
 @i^1207^Murphstar of the Prophet
+@i^1464^Buzzard Talon
 @i^1520^Troll Sweat
 @i^1524^Skullsplitter Tusk
 @i^1640^Monstrous War Axe of the Bandit
@@ -82,6 +86,7 @@ GoldScout-export 9^dy9amywk9txh^16
 @i^2751^Green Hills of Stranglethorn - Page 27
 @i^2799^Gorilla Fang
 @i^3010^Fine Sand
+@i^3404^Buzzard Wing
 @i^3667^Tender Crocolisk Meat
 @i^3685^Raptor Egg
 @i^3771^Wild Hog Shank
@@ -131,13 +136,16 @@ GoldScout-export 9^dy9amywk9txh^16
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^266888^Prized Lion Hide
+@i^268341^Rot-Covered Harpoon
 @i^268344^Saltwater Murloc Eye
 @i^268345^Sand Crawler Meat
 @i^271425^Blademaster's Banner
 @i^271778^Intact Tallstrider Beak
+@i^281052^Ombassa's Hide
 @q^770^0:15:0
 @q^864^2:2:0
 @q^1207^2:2:0
+@q^1464^0:15:0
 @q^1520^0:15:0
 @q^1524^1:12:0
 @q^1640^2:2:0
@@ -165,6 +173,7 @@ GoldScout-export 9^dy9amywk9txh^16
 @q^2751^1:12:0
 @q^2799^1:12:0
 @q^3010^0:15:0
+@q^3404^1:7:1
 @q^3667^1:7:1
 @q^3685^1:7:1
 @q^3771^1:0:0
@@ -214,10 +223,12 @@ GoldScout-export 9^dy9amywk9txh^16
 @q^248694^1:0:1
 @q^248708^2:0:1
 @q^266888^1:12:0
+@q^268341^1:12:0
 @q^268344^1:12:0
 @q^268345^1:12:0
 @q^271425^1:12:0
 @q^271778^1:12:0
+@q^281052^1:12:0
 @m^1415^Eastern Kingdoms
 @m^1417^Arathi Highlands
 @m^1431^Duskwood
@@ -400,14 +411,17 @@ GoldScout-export 9^dy9amywk9txh^16
 @a^4461^86:1
 @a^6208^208:1
 @a^255898^293:2
-@a^255899^293:26
+@a^255899^293:26,294:2
 @a^255901^293:9
 @a^256749^132:2,151:3
+@a^257001^295:1
 @a^259052^192:3,212:2
 @a^259054^211:3,212:2
 @a^259055^211:1,212:1,231:4,232:1
 @a^263071^151:1
 @a^263307^232:2
+@a^263315^211:1
+@a^263343^253:1
 @a^263348^212:1,213:1,233:1
 @t^2564^5:1720
 @t^255899^7:10
