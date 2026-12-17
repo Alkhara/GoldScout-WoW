@@ -1,8 +1,10 @@
-GoldScout-export 11^krngzqrc0jl8^6
+GoldScout-export 11^krngzqrc0jl8^7
 686^7^0^35^36^1434^0.3105^0.2345^7^Raptor flagellant^1696:2:2,3685:7:7,4461:1:1,7453:1:1,12184:3:3^
 694^2^0^33^34^1434^0.2956^0.1829^2^Lanceur de haches Bloodscalp^1711:1:1,2750:1:1,4306:1:2^
 871^1^0^36^36^1434^0.2443^0.2496^1^Guerrier Selécaille^1710:1:1^
 250187^1^0^0^0^0^0.0000^0.0000^0^^248710:1:1^
+257901^26^0^41^42^2548^0.8699^0.3701^26^Boucanier des mers de l'Est^3961:1:1,4006:1:1,4306:3:5,4338:10:15,268796:4:4^
+257910^35^0^42^43^2548^0.8689^0.3678^35^Mousquetaire des mers de l'Est^4306:4:6,4338:6:11,4637:1:1,248693:1:1,262889:1:1,268796:4:4^
 258792^4^0^0^0^0^0.0000^0.0000^0^^4306:1:2,15214:1:1,15243:1:1^
 258797^3^0^0^0^0^0.0000^0.0000^0^^4306:1:1,7476:1:1,7492:1:1,9854:1:1^
 258799^11^0^0^0^0^0.0000^0.0000^0^^3781:1:1,3794:1:1,3797:1:1,4306:3:8,4338:1:1,7435:1:1,8188:1:1,262889:1:1^
@@ -33,10 +35,13 @@ GoldScout-export 11^krngzqrc0jl8^6
 @i^3799^Gilet entrelacé
 @i^3815^Haubergeon doublentin
 @i^3864^Citrine
+@i^3961^Ceinture en cuir épais
+@i^4006^Protège-épaules en anneaux doubliers
 @i^4306^Etoffe de soie
 @i^4338^Etoffe de tisse-mage
 @i^4461^Peau de raptor
 @i^4586^Peau lisse de raptor
+@i^4637^Coffret d'acier
 @i^4729^Mantelet de l'aurore
 @i^5524^Palourde à coque épaisse
 @i^5569^Algue
@@ -55,8 +60,10 @@ GoldScout-export 11^krngzqrc0jl8^6
 @i^15214^Lame noble de brigandage
 @i^15243^Kris mortel du sanglier
 @i^17058^Huile de poisson
+@i^248693^Caisse détournée : textiles d'expert
 @i^248710^Caisse détournée : composants d'expert
 @i^262889^Commission d'expert scellée
+@i^268796^Marchandises de contrebande
 @i^270305^Trident d'écaille-de-mer
 @i^270333^Artéfact imprégné de magie vaudoue
 @i^274598^Hache sanglentaille
@@ -78,10 +85,13 @@ GoldScout-export 11^krngzqrc0jl8^6
 @q^3799^0:4:0
 @q^3815^0:4:0
 @q^3864^2:7:1
+@q^3961^0:4:0
+@q^4006^0:4:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4461^1:7:1
 @q^4586^0:15:0
+@q^4637^2:15:0
 @q^4729^2:4:0
 @q^5524^1:7:0
 @q^5569^0:15:0
@@ -100,8 +110,10 @@ GoldScout-export 11^krngzqrc0jl8^6
 @q^15214^2:2:0
 @q^15243^2:2:0
 @q^17058^1:15:0
+@q^248693^1:0:1
 @q^248710^2:0:1
 @q^262889^3:0:0
+@q^268796^1:15:0
 @q^270305^1:12:0
 @q^270333^1:12:0
 @q^274598^3:2:0
@@ -113,6 +125,7 @@ GoldScout-export 11^krngzqrc0jl8^6
 @q^274611^3:4:0
 @q^276894^1:12:0
 @m^1434^Vallée de Strangleronce
+@m^2548^Rives Claires
 @c^118^
 @c^724^
 @c^733^
@@ -808,6 +821,8 @@ GoldScout-export 11^krngzqrc0jl8^6
 @a^686^86:7
 @a^694^65:1,66:1
 @a^871^84:1
+@a^257901^136:2,157:23,176:1
+@a^257910^136:3,137:4,156:1,157:27
 @a^262397^104:7
 @t^686^6:719
 @s^686^3^4461:1:1,4586:1:1,12184:2:2
