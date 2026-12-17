@@ -1,4 +1,4 @@
-GoldScout-export 11^i6ajnwkmf7zz^60
+GoldScout-export 11^i6ajnwkmf7zz^61
 3^4^0^24^25^1431^0.2319^0.3810^4^Flesh Eater^1129:1:1,2592:2:2,6530:3:3,7363:1:1^
 40^10^0^6^7^1429^0.6092^0.5097^10^Kobold Miner^159:1:1,1415:1:1,1427:1:1,2589:3:4,2835:1:2,4565:1:1^
 46^6^0^9^10^1429^0.7721^0.7931^6^Murloc Forager^779:1:1,1413:1:1,2642:1:1,3373:1:1,6303:1:1^
@@ -1210,6 +1210,7 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @i^11394^Bat Heart
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
+@i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
 @i^11968^Amber Hoop of the Eagle
 @i^11985^Cerulean Ring of the Channeler
@@ -1221,6 +1222,8 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @i^12205^White Spider Meat
 @i^12220^Intact Elemental Bracer
 @i^12238^Darkshore Grouper
+@i^13758^Raw Redgill
+@i^13759^Raw Nightfin Snapper
 @i^14119^Aboriginal Loincloth of the Eagle
 @i^14131^Ritual Belt of the Whale
 @i^14160^Pagan Bands of the Sorcerer
@@ -1253,6 +1256,8 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @i^15539^Wicked Chain Waistband of Agility
 @i^15571^Marauder's Belt of the Bear
 @i^15798^Chipped Ogre Teeth
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris Striker
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
@@ -1974,6 +1979,7 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @q^11394^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
+@q^11416^0:15:0
 @q^11418^0:15:0
 @q^11968^2:4:0
 @q^11985^2:4:0
@@ -1985,6 +1991,8 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @q^12205^1:7:1
 @q^12220^1:12:0
 @q^12238^1:0:0
+@q^13758^1:7:1
+@q^13759^1:7:1
 @q^14119^2:4:0
 @q^14131^2:4:0
 @q^14160^2:4:0
@@ -2017,6 +2025,8 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @q^15539^2:4:0
 @q^15571^2:4:0
 @q^15798^0:15:0
+@q^16967^1:15:0
+@q^16968^1:12:0
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
@@ -2161,6 +2171,7 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1443^Desolace
+@m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1453^Stormwind City
 @m^2548^Riverglades
@@ -3560,8 +3571,9 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @f^1440^0^127^150^3820:1:2,6289:32:32,6308:81:81,6309:1:1,21071:12:12^187:5,195:5,207:30,269:87
 @f^1441^0^31^206^6308:11:11,8365:20:20^355:31
 @f^1442^0^8^150^3820:3:8,6308:1:1,6359:3:3,6456:1:1^213:8
-@f^1443^0^16^199^6308:9:9,8365:7:7^331:16
-@f^1445^0^25^210^4603:10:10,6358:2:2,6359:1:1,6362:12:12^251:25
+@f^1443^0^65^199^4603:10:10,6308:9:9,6358:9:9,6359:7:7,6362:23:23,8365:7:7,16968:1:1^305:49,331:16
+@f^1444^0^13^225^6358:2:2,8365:2:2,13758:7:7,13759:2:2,16967:1:1^192:13
+@f^1445^0^87^210^4603:23:23,6358:6:6,6359:8:8,6362:50:50^231:62,251:25
 @f^1453^0^69^102^6289:39:39,6291:12:12,6308:17:17,6361:1:1^224:1,270:68
 @s^705^5^2934:2:2,4865:2:2,7073:2:2
 @s^708^5^2934:1:1,4865:4:4
@@ -3578,6 +3590,7 @@ GoldScout-export 11^i6ajnwkmf7zz^60
 @s^1201^4^2318:2:2,2934:1:1,4814:1:1
 @s^4511^1^2295:1:1
 @s^4512^1^2295:1:1
+@s^4725^1^11416:1:1
 @s^255769^1^3402:1:1
 @s^256799^1^4306:1:2
 @s^259054^2^1688:2:2
