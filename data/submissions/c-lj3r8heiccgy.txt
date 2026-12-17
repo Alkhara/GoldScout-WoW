@@ -1,4 +1,4 @@
-GoldScout-export 11^lj3r8heiccgy^100
+GoldScout-export 11^lj3r8heiccgy^101
 6^10^0^1^2^1429^0.4815^0.3547^10^Alimaña kóbold^159:2:2,755:3:3,1364:2:2,1369:1:1,1374:1:1,2589:2:2,4536:1:1,247834:1:1^
 38^30^0^3^4^1429^0.5387^0.4672^30^Matona Defias^159:3:3,752:12:12,1374:1:1,1376:1:1,1378:1:1,1380:1:1,2070:3:3,2211:1:1,2589:7:7,2650:1:1,2654:1:1,2656:1:1,3363:1:1^
 69^1^0^2^2^1429^0.4904^0.3876^1^Lobo maderero^750:1:1,4865:1:1^
@@ -362,6 +362,9 @@ GoldScout-export 11^lj3r8heiccgy^100
 5855^7^0^46^48^1427^0.4177^0.5903^7^Elemental de magma^3857:1:1,4787:4:4,10509:3:3^
 5856^1^0^43^45^1427^0.6119^0.4988^1^Araña Cristalderma^4585:1:1,12205:1:1^
 5858^7^0^47^49^1427^0.2878^0.5247^7^Araña de lava abrasadora^1074:2:2,4585:2:2,12205:5:5^
+5860^8^0^47^48^1427^0.1868^0.3479^8^Chamán Oscuro Crepuscular^4338:1:4,10458:1:1^
+5861^9^0^48^49^1427^0.2375^0.3249^9^Guardia de Fuego Crepuscular^3962:1:1,3964:1:1,3968:1:1,8247:1:1,10552:1:1^
+5862^7^0^49^50^1427^0.2588^0.2724^7^Geomántica Crepuscular^4338:3:8,12024:1:1^
 5865^1^0^13^13^1413^0.5155^0.2640^1^Dishu^5134:1:1,9762:1:1^
 6123^26^0^10^11^1426^0.7721^0.6132^26^Espía Hierro Negro^159:3:3,1181:1:1,1415:1:1,1420:1:1,2589:5:7,3373:1:1,4540:1:1,7351:1:1,211785:1:1,274268:3:3^
 6124^2^0^11^11^1426^0.7792^0.6259^2^Capitán Beld^274268:1:1^
@@ -437,6 +440,7 @@ GoldScout-export 11^lj3r8heiccgy^100
 8120^1^0^0^0^0^0.0000^0.0000^0^^4093:1:1^
 8203^1^0^47^47^1446^0.7492^0.4773^1^Kregg Volcayecto^9276:1:3^
 8337^3^0^42^45^1427^0.6529^0.4713^3^Acerador Hierro Negro^4601:1:1^
+8419^3^0^49^51^1427^0.2890^0.2680^3^Idólatro Crepuscular^4338:1:1^
 8503^1^0^11^11^1426^0.2676^0.3614^1^Gibblewilt^828:1:1^
 8504^2^0^48^48^1427^0.4180^0.3555^2^Argos Hierro Negro^251439:1:1^
 8554^1^0^5^5^1412^0.6064^0.7826^1^Jefe Cornapunta Mantospina^2211:1:1,2589:1:1,10459:1:1^
@@ -984,8 +988,11 @@ GoldScout-export 11^lj3r8heiccgy^100
 @i^3941^Pantalones de ganchillo
 @i^3942^Hombreras de ganchillo
 @i^3943^Jubón de ganchillo
+@i^3962^Botas de cuero grueso
+@i^3964^Capa gruesa
 @i^3965^Guantes de cuero grueso
 @i^3967^Hombreras de cuero grueso
+@i^3968^Túnica de cuero grueso
 @i^3986^Pavés protector
 @i^3989^Tarja de bloqueo
 @i^4018^Espada claymore afilada
@@ -1220,6 +1227,7 @@ GoldScout-export 11^lj3r8heiccgy^100
 @i^8181^Rifle de caza
 @i^8182^Rifle de perdigones
 @i^8194^Cascanueces goblin de poder
+@i^8247^Brazales rojos imperiales
 @i^8402^Patrón: yelmo escórpido resistente
 @i^8428^Glándula cargada de rocío
 @i^8429^Glándula perforada
@@ -1285,10 +1293,12 @@ GoldScout-export 11^lj3r8heiccgy^100
 @i^10330^Leotardos Escarlata
 @i^10412^Cinturón del Colmillo
 @i^10441^Fragmento resplandeciente
+@i^10458^Oración a Elune
 @i^10459^Cabeza del jefe Cornapunta Mantospina
 @i^10509^Corazón de llama
 @i^10511^Aceite gólem
 @i^10551^Daga bañada en torio
+@i^10552^Símbolo de Ragnaros
 @i^10571^Garrote de hueso de ébano
 @i^10660^Primera tablilla Mosh'aru
 @i^10661^Segunda tablilla Mosh'aru
@@ -1313,6 +1323,7 @@ GoldScout-export 11^lj3r8heiccgy^100
 @i^11818^Llave del excusado de Grimesilt
 @i^11837^Glándula secretora de olor Gorishi
 @i^12012^Anillo de marisma del oso
+@i^12024^Talismán de vanadium del halcón
 @i^12037^Carne misteriosa
 @i^12184^Carne de raptor
 @i^12202^Carne de tigre
@@ -1871,8 +1882,11 @@ GoldScout-export 11^lj3r8heiccgy^100
 @q^3941^0:4:0
 @q^3942^0:4:0
 @q^3943^0:4:0
+@q^3962^0:4:0
+@q^3964^0:4:0
 @q^3965^0:4:0
 @q^3967^0:4:0
+@q^3968^0:4:0
 @q^3986^0:4:0
 @q^3989^0:4:0
 @q^4018^0:2:0
@@ -2107,6 +2121,7 @@ GoldScout-export 11^lj3r8heiccgy^100
 @q^8181^1:2:0
 @q^8182^1:2:0
 @q^8194^2:2:0
+@q^8247^2:4:0
 @q^8402^2:9:0
 @q^8428^1:12:0
 @q^8429^0:15:0
@@ -2172,10 +2187,12 @@ GoldScout-export 11^lj3r8heiccgy^100
 @q^10330^3:4:0
 @q^10412^3:4:0
 @q^10441^1:12:0
+@q^10458^1:12:0
 @q^10459^1:12:0
 @q^10509^1:12:0
 @q^10511^1:12:0
 @q^10551^1:12:0
+@q^10552^1:12:0
 @q^10571^3:2:0
 @q^10660^1:12:0
 @q^10661^1:12:0
@@ -2200,6 +2217,7 @@ GoldScout-export 11^lj3r8heiccgy^100
 @q^11818^1:12:0
 @q^11837^1:12:0
 @q^12012^2:4:0
+@q^12024^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
 @q^12202^1:7:1
@@ -4485,6 +4503,9 @@ GoldScout-export 11^lj3r8heiccgy^100
 @a^5855^171:1,191:1,205:1,211:1,246:1,286:1,306:1
 @a^5856^192:1
 @a^5858^146:1,165:1,185:1,205:1,225:1,226:1,265:1
+@a^5860^122:1,123:2,124:2,142:1,143:1,144:1
+@a^5861^105:3,124:3,142:1,144:2
+@a^5862^85:1,105:4,106:1,142:1
 @a^5865^110:1
 @a^6123^235:1,255:25
 @a^6124^255:2
@@ -4508,6 +4529,7 @@ GoldScout-export 11^lj3r8heiccgy^100
 @a^7996^269:1
 @a^8203^194:1
 @a^8337^193:2,212:1
+@a^8419^105:3
 @a^8503^145:1
 @a^8504^148:2
 @a^8554^312:1
@@ -4743,6 +4765,7 @@ GoldScout-export 11^lj3r8heiccgy^100
 @s^268558^3^2934:3:3
 @r^2476^rare
 @r^3581^rare
+@r^8282^rareelite
 @r^14269^rare
 @r^14271^rare
 @r^14343^rare
