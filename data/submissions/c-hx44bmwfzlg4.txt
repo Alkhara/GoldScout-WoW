@@ -1,4 +1,6 @@
-GoldScout-export 11^hx44bmwfzlg4^2
+GoldScout-export 11^hx44bmwfzlg4^3
+2240^10^0^32^33^1416^0.4914^0.7838^10^Syndicate Footpad^1707:2:2,3796:1:1,4306:6:11,4338:1:1,5113:2:2^
+2241^9^0^33^34^1416^0.5265^0.7351^9^Syndicate Thief^4306:2:4,6986:1:1^
 2248^19^0^30^31^1424^0.4350^0.3100^19^Cave Yeti^1708:1:1,1710:1:1,2221:1:1,2289:1:1,3720:3:3,8747:1:1,9820:1:1,248692:1:1^
 2249^14^0^31^32^1424^0.4330^0.3025^14^Ferocious Yeti^3720:7:7,3771:1:1^
 2369^10^0^30^31^1424^0.5703^0.6887^10^Daggerspine Shorehunter^1478:1:1,2786:1:1,5524:4:4,17057:6:6,17058:3:3^
@@ -6,12 +8,15 @@ GoldScout-export 11^hx44bmwfzlg4^2
 2376^12^0^30^31^1424^0.4355^0.6788^12^Torn Fin Oracle^929:2:2,1205:1:1,2222:1:1,3716:6:6,5524:7:7,17057:8:8,17058:2:2^
 2377^20^0^31^32^1424^0.4338^0.6803^20^Torn Fin Tidehunter^1712:1:1,3716:4:4,5524:11:11,5785:2:2,6308:1:3,8748:1:1,17057:8:8,17058:4:4^
 2407^1^0^33^34^1416^0.3348^0.8121^1^Hulking Mountain Lion^3731:1:1,4054:1:1^
+2408^8^0^30^31^1424^0.6809^0.2688^5^Snapjaw^865:1:1,3712:2:4,4555:2:2,4556:1:1,5524:2:2,6308:4:5^
 2946^5^0^44^44^1424^0.5014^0.5558^5^Puppet of Helcular^^
+@i^865^Leaden Mace of the Whale
 @i^929^Healing Potion
 @i^1205^Melon Juice
 @i^1478^Scroll of Protection II
 @i^1686^Bristly Whisker
 @i^1687^Retractable Claw
+@i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
 @i^1712^Scroll of Spirit II
@@ -19,16 +24,25 @@ GoldScout-export 11^hx44bmwfzlg4^2
 @i^2222^Tower Shield
 @i^2289^Scroll of Strength II
 @i^2786^Oiled Blunderbuss
+@i^3712^Turtle Meat
 @i^3716^Murloc Head
 @i^3720^Yeti Fur
 @i^3731^Lion Meat
 @i^3771^Wild Hog Shank
+@i^3796^Interlaced Gloves
 @i^3801^Hardened Leather Boots
 @i^4054^Insignia Leggings
+@i^4306^Silk Cloth
+@i^4338^Mageweave Cloth
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
+@i^5113^Mark of the Syndicate
 @i^5524^Thick-shelled Clam
+@i^5637^Large Fang
 @i^5785^Thick Murloc Scale
 @i^6308^Raw Bristle Whisker Catfish
 @i^6358^Oily Blackmouth
+@i^6986^Crimson Lotus
 @i^7072^Naga Scale
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
@@ -38,11 +52,13 @@ GoldScout-export 11^hx44bmwfzlg4^2
 @i^21114^Rumsey Rum Dark
 @i^248692^Waylaid Crate: Expert Ore
 @i^248709^Waylaid Crate: Expert Ingots
+@q^865^2:2:0
 @q^929^1:0:0
 @q^1205^1:0:0
 @q^1478^1:0:0
 @q^1686^0:15:0
 @q^1687^0:15:0
+@q^1707^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
 @q^1712^1:0:0
@@ -50,16 +66,25 @@ GoldScout-export 11^hx44bmwfzlg4^2
 @q^2222^0:4:0
 @q^2289^1:0:0
 @q^2786^0:2:0
+@q^3712^1:7:1
 @q^3716^1:12:0
 @q^3720^1:12:0
 @q^3731^1:7:1
 @q^3771^1:0:0
+@q^3796^0:4:0
 @q^3801^0:4:0
 @q^4054^2:4:0
+@q^4306^1:7:1
+@q^4338^1:7:1
+@q^4555^0:15:0
+@q^4556^0:15:0
+@q^5113^0:15:0
 @q^5524^1:7:0
+@q^5637^1:7:1
 @q^5785^1:7:1
 @q^6308^1:7:1
 @q^6358^1:7:1
+@q^6986^0:15:0
 @q^7072^1:7:1
 @q^8747^0:4:0
 @q^8748^0:4:0
@@ -203,6 +228,8 @@ GoldScout-export 11^hx44bmwfzlg4^2
 @c^279981^
 @c^279982^
 @c^286152^
+@a^2240^271:2,309:2,329:6
+@a^2241^270:2,271:3,329:4
 @a^2248^88:1,108:3,128:13,129:2
 @a^2249^108:5,128:9
 @a^2369^250:2,251:1,271:3,291:3,311:1
@@ -210,15 +237,20 @@ GoldScout-export 11^hx44bmwfzlg4^2
 @a^2376^268:10,269:2
 @a^2377^268:15,269:3,288:2
 @a^2407^326:1
+@a^2408^54:1,93:1,113:1,133:1,153:1
 @a^2946^209:2,230:3
+@t^2240^10:600
+@t^2241^7:276
 @t^2248^18:685
 @t^2249^14:661
 @t^2369^10:895
 @t^2371^11:376
 @t^2376^11:260
 @t^2377^20:790
+@t^2408^6:823
 @t^2946^4:6
 @f^1424^0^5^176^6358:2:2,21114:3:4^250:2,291:3
 @s^2406^5^1686:1:1,1687:1:1,3731:3:3
-@s^2407^5^1686:1:1,1687:1:1,3731:3:3
+@s^2407^7^1686:2:2,1687:2:2,3731:3:3,5637:1:1
+@s^2408^17^3712:6:7,4555:6:6,4556:5:5,5524:10:10
 @l^0^enUS
