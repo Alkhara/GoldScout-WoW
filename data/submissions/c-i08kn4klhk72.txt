@@ -1,4 +1,4 @@
-GoldScout-export 9^i08kn4klhk72^73
+GoldScout-export 11^i08kn4klhk72^74
 3^1^0^24^25^1431^0.2578^0.3467^1^Flesh Eater^^
 30^3^0^5^6^1429^0.3709^0.7067^3^Forest Spider^1476:2:2,2590:2:2,5465:2:4^
 36^2^0^12^12^1436^0.5691^0.3655^2^Harvest Golem^732:1:1,255007:1:1^
@@ -389,6 +389,8 @@ GoldScout-export 9^i08kn4klhk72^73
 4803^3^0^21^22^1414^0.4390^0.3462^3^Blackfathom Oracle^929:1:1,1820:1:1,17057:1:1^
 4969^4^0^25^26^1453^0.7330^0.5876^4^Old Town Thug^4306:1:1^
 5184^1^0^36^36^1445^0.4496^0.2430^1^Theramore Sentry^4338:1:1^
+5616^10^0^40^41^1446^0.6494^0.3191^10^Wastewander Thief^1645:1:1,3801:1:1,4306:3:5,4338:2:3,4419:1:1^
+5618^6^0^41^42^1446^0.6469^0.3213^6^Wastewander Bandit^4007:1:1,4338:1:1,8483:5:5^
 5643^2^0^36^36^1443^0.5308^0.2888^2^Tyranis Malem^4306:1:1,6767:1:1^
 5928^1^0^27^27^1442^0.4700^0.3461^1^Sorrow Wing^9802:1:1^
 6123^10^0^10^11^1426^0.7754^0.6124^10^Dark Iron Spy^118:1:1,2589:3:6,2964:1:1,4540:2:2,274268:1:1^
@@ -785,6 +787,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @i^3795^Interlaced Cloak
 @i^3796^Interlaced Gloves
 @i^3799^Interlaced Vest
+@i^3801^Hardened Leather Boots
 @i^3802^Hardened Leather Bracers
 @i^3805^Hardened Leather Pants
 @i^3807^Hardened Leather Tunic
@@ -800,6 +803,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @i^3923^Water Elemental Bracers
 @i^3928^Superior Healing Potion
 @i^3931^Poisoned Spider Fang
+@i^4007^Overlinked Chain Armor
 @i^4036^Silver-thread Cuffs
 @i^4045^Mistscape Bracers
 @i^4051^Emblazoned Boots
@@ -814,6 +818,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @i^4347^Pattern: Reinforced Woolen Shoulders
 @i^4364^Coarse Blasting Powder
 @i^4402^Small Flame Sac
+@i^4419^Scroll of Intellect III
 @i^4428^Spider Palp
 @i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
@@ -986,6 +991,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @i^8182^Pellet Rifle
 @i^8183^Precision Bow
 @i^8184^Firestarter
+@i^8483^Wastewander Water Pouch
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
 @i^9355^Hoop Earring
@@ -1506,6 +1512,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @q^3795^0:4:0
 @q^3796^0:4:0
 @q^3799^0:4:0
+@q^3801^0:4:0
 @q^3802^0:4:0
 @q^3805^0:4:0
 @q^3807^0:4:0
@@ -1521,6 +1528,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @q^3923^1:12:0
 @q^3928^1:0:0
 @q^3931^0:15:0
+@q^4007^0:4:0
 @q^4036^2:4:0
 @q^4045^2:4:0
 @q^4051^2:4:0
@@ -1535,6 +1543,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @q^4347^2:9:0
 @q^4364^1:7:1
 @q^4402^1:7:1
+@q^4419^1:0:0
 @q^4428^0:15:0
 @q^4460^0:15:0
 @q^4461^1:7:1
@@ -1707,6 +1716,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @q^8182^1:2:0
 @q^8183^2:2:0
 @q^8184^2:2:0
+@q^8483^1:12:0
 @q^8747^0:4:0
 @q^8748^0:4:0
 @q^9355^0:15:0
@@ -1916,6 +1926,7 @@ GoldScout-export 9^i08kn4klhk72^73
 @m^1442^Stonetalon Mountains
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^1453^Stormwind City
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -4286,6 +4297,8 @@ GoldScout-export 9^i08kn4klhk72^73
 @a^4803^128:3
 @a^4969^234:4
 @a^5184^88:1
+@a^5616^112:1,132:5,133:4
+@a^5618^132:5,133:1
 @a^5643^110:2
 @a^5928^129:1
 @a^6123^235:2,255:8
@@ -4412,6 +4425,8 @@ GoldScout-export 9^i08kn4klhk72^73
 @t^4151^4:1041
 @t^4154^10:648
 @t^4158^1:330
+@t^5616^10:1318
+@t^5618^5:1053
 @t^6123^10:340
 @t^6124^1:17
 @t^14277^1:78

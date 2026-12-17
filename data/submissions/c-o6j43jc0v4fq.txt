@@ -1,4 +1,4 @@
-GoldScout-export 11^o6j43jc0v4fq^35
+GoldScout-export 11^o6j43jc0v4fq^37
 205^1^0^29^29^1431^0.6370^0.5092^1^Nightbane Dark Runner^^
 440^2^0^19^20^1433^0.7268^0.8617^2^Blackrock Grunt^^
 485^1^0^20^20^1433^0.7278^0.8595^1^Blackrock Outrunner^2592:1:1^
@@ -189,7 +189,11 @@ GoldScout-export 11^o6j43jc0v4fq^35
 247126^2^0^0^0^1416^0.0000^0.0000^0^^273032:1:1,273036:1:1^
 250868^1^0^6^6^2521^0.4529^0.5614^1^Vuldren^2672:1:1,3300:1:1^
 250928^1^0^8^8^2521^0.5185^0.6345^1^Highlands Ursera^4775:1:1,6889:1:1^
+251261^1^0^7^7^2521^0.3454^0.5158^1^Hippogryph Matriarch^1417:1:1,4775:1:1^
+251284^3^0^6^7^2521^0.3603^0.5217^3^Hippogryph Protector^2555:1:1,4776:1:1,6889:1:1^
+251291^17^0^6^6^2521^0.3743^0.5558^17^Hippogryph Youth^1425:1:1,1429:1:1,1430:1:1,2138:1:1,2642:1:1,2644:1:1,4757:2:2,6889:3:3,7096:10:10,7097:5:5^
 251314^5^0^7^8^2521^0.6047^0.7588^5^Skyhopper^^
+251661^1^0^5^6^2521^0.3730^0.5640^1^Galestrider^5469:1:1,7096:1:1^
 251662^4^0^7^8^2521^0.4903^0.5638^4^Living Lightning^1422:1:1,255663:1:1,257224:3:3,257226:1:1^
 251676^17^0^10^11^2521^0.5815^0.3196^17^Wind Hollow^4669:1:1,6297:4:4,15473:1:1,255663:1:1,257224:6:6,257226:6:6,262357:10:10^
 251707^11^0^8^9^2521^0.5943^0.6951^11^Ornery Galestrider^4775:5:5,4776:2:2^
@@ -270,10 +274,14 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @i^1414^Cracked Sledge
 @i^1415^Carpenter's Mallet
 @i^1416^Rusty Hatchet
+@i^1417^Beaten Battle Axe
 @i^1420^Worn Leather Bracers
 @i^1421^Worn Hide Cloak
 @i^1422^Worn Leather Gloves
+@i^1425^Worn Leather Vest
 @i^1427^Patchwork Shoes
+@i^1429^Patchwork Cloak
+@i^1430^Patchwork Gloves
 @i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
 @i^1464^Buzzard Talon
@@ -309,6 +317,7 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @i^1826^Rock Maul
 @i^1827^Meat Cleaver
 @i^1943^Goblin Mail Leggings
+@i^2138^Sharpened Letter Opener
 @i^2169^Buzzer Blade
 @i^2212^Cracked Buckler
 @i^2213^Worn Large Shield
@@ -318,8 +327,10 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @i^2287^Haunch of Meat
 @i^2289^Scroll of Strength II
 @i^2318^Light Leather
+@i^2555^Recipe: Swiftness Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2642^Loose Chain Boots
 @i^2644^Loose Chain Cloak
 @i^2672^Stringy Wolf Meat
 @i^2674^Crawler Meat
@@ -338,6 +349,7 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @i^2781^Dirty Blunderbuss
 @i^2786^Oiled Blunderbuss
 @i^2819^Cross Dagger of the Channeler
+@i^2934^Ruined Leather Scraps
 @i^3013^Scroll of Protection
 @i^3182^Spider's Silk
 @i^3193^Oak Mallet of the Monkey
@@ -400,6 +412,7 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @i^4606^Spongy Morel
 @i^4637^Steel Lockbox
 @i^4669^Battle Chain Girdle
+@i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
@@ -422,6 +435,7 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @i^5200^Impaling Harpoon
 @i^5444^Miner's Cape
 @i^5466^Scorpid Stinger
+@i^5469^Strider Meat
 @i^5470^Thunder Lizard Tail
 @i^5524^Thick-shelled Clam
 @i^5538^Vorrel's Wedding Ring
@@ -459,6 +473,8 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @i^6826^Brilliant Scale
 @i^6889^Small Egg
 @i^7072^Naga Scale
+@i^7096^Plucked Feather
+@i^7097^Leg Meat
 @i^7417^Phalanx Boots of the Boar
 @i^7437^Twilight Cuffs of Holy Wrath
 @i^7683^Bloody Brass Knuckles
@@ -606,10 +622,14 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @q^1414^0:2:0
 @q^1415^0:2:0
 @q^1416^0:2:0
+@q^1417^0:2:0
 @q^1420^0:4:0
 @q^1421^0:4:0
 @q^1422^0:4:0
+@q^1425^0:4:0
 @q^1427^0:4:0
+@q^1429^0:4:0
+@q^1430^0:4:0
 @q^1431^0:4:0
 @q^1433^0:4:0
 @q^1464^0:15:0
@@ -645,6 +665,7 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @q^1826^0:2:0
 @q^1827^0:2:0
 @q^1943^2:4:0
+@q^2138^0:2:0
 @q^2169^3:2:0
 @q^2212^0:4:0
 @q^2213^0:4:0
@@ -654,8 +675,10 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @q^2287^1:0:0
 @q^2289^1:0:0
 @q^2318^1:7:1
+@q^2555^2:9:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2642^0:4:0
 @q^2644^0:4:0
 @q^2672^1:7:1
 @q^2674^1:7:1
@@ -674,6 +697,7 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @q^2781^0:2:0
 @q^2786^0:2:0
 @q^2819^2:2:0
+@q^2934^1:7:1
 @q^3013^1:0:0
 @q^3182^1:7:1
 @q^3193^2:2:0
@@ -736,6 +760,7 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @q^4606^1:0:0
 @q^4637^2:15:0
 @q^4669^1:4:0
+@q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4784^0:15:0
@@ -758,6 +783,7 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @q^5200^3:2:0
 @q^5444^3:4:0
 @q^5466^1:7:1
+@q^5469^1:7:1
 @q^5470^1:7:1
 @q^5524^1:7:0
 @q^5538^1:12:0
@@ -795,6 +821,8 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @q^6826^0:15:0
 @q^6889^1:7:1
 @q^7072^1:7:1
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7417^2:4:0
 @q^7437^2:4:0
 @q^7683^3:2:0
@@ -2910,7 +2938,11 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @a^214519^354:1
 @a^250868^229:1
 @a^250928^250:1
+@a^251261^206:1
+@a^251284^207:3
+@a^251291^207:7,226:1,227:9
 @a^251314^311:3,312:2
+@a^251661^227:1
 @a^251662^209:1,229:3
 @a^251676^131:17
 @a^251707^271:4,272:3,290:3,292:1
@@ -3067,7 +3099,11 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @t^214519^1:2
 @t^250868^1:73
 @t^250928^1:91
+@t^251261^1:357
+@t^251284^3:330
+@t^251291^16:930
 @t^251314^5:49
+@t^251661^1:74
 @t^251662^3:123
 @t^251676^17:833
 @t^251707^9:1138
@@ -3118,9 +3154,16 @@ GoldScout-export 11^o6j43jc0v4fq^35
 @f^2548^0^5^165^6308:1:1,8365:1:1,21153:3:3^131:5
 @s^686^1^1696:1:1,3685:1:1,4461:1:1
 @s^3100^1^2318:1:1
-@s^251707^5^4775:4:4,4776:1:1
+@s^3244^4^2318:3:4,2934:1:1
+@s^250868^1^2934:1:1
+@s^251261^2^2318:1:1,4775:1:1,6889:1:1
+@s^251284^32^2318:4:4,2934:4:4,4775:17:17,4776:7:7,6889:11:11
+@s^251291^23^2934:19:19,4757:4:4,6889:1:1
+@s^251661^5^2934:3:3,4757:2:2,5469:2:2,6889:1:1
+@s^251707^6^4775:4:4,4776:2:2
 @s^259046^2^770:2:2
 @s^259055^3^1688:2:2,5637:2:2
 @r^507^rare
 @r^5356^rare
+@r^259394^rareelite
 @l^0^enUS
