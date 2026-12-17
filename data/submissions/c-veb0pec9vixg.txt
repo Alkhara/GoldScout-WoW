@@ -1,4 +1,4 @@
-GoldScout-export 11^veb0pec9vixg^46
+GoldScout-export 11^veb0pec9vixg^47
 3^5^0^24^25^1431^0.2372^0.3710^5^Flesh Eater^885:1:1,1129:1:1,2592:1:2,6530:1:1,211854:1:1^
 36^15^0^11^12^1436^0.5619^0.3487^15^Harvest Golem^732:4:4,814:3:3,1274:8:8,1505:1:1,4361:2:2,255007:3:3,255010:1:1^
 48^16^0^21^22^1431^0.8001^0.6970^16^Skeletal Warrior^929:1:1,2378:5:5,2592:2:3,4306:1:1^
@@ -174,13 +174,16 @@ GoldScout-export 11^veb0pec9vixg^46
 3748^2^0^25^25^1440^0.4987^0.6072^2^Foulweald Shaman^2592:1:2,4306:1:1^
 3749^3^0^24^25^1440^0.4965^0.6065^3^Foulweald Ursa^2589:1:2^
 3750^7^0^23^24^1440^0.5060^0.6100^7^Foulweald Totemic^1819:1:1,2589:1:3,211784:1:1,248689:1:1^
+3752^1^0^29^30^1440^0.7755^0.4625^1^Xavian Rogue^^
 3772^3^0^23^24^1440^0.2663^0.6284^3^Lesser Felguard^2592:2:3^
 3774^1^0^23^23^1440^0.2526^0.6072^1^Felslayer^3301:1:1^
 3780^1^0^21^23^1440^0.4551^0.4687^1^Shadethicket Moss Eater^^
 3781^1^0^24^24^1440^0.3428^0.6769^1^Shadethicket Wood Shaper^1795:1:1^
 3783^1^0^22^22^1440^0.3275^0.6839^1^Shadethicket Raincaller^211854:1:1,262888:1:1^
 3809^1^0^21^22^1440^0.3992^0.3885^1^Ashenvale Bear^2940:1:1,3730:1:1^
+3825^1^0^28^28^1440^0.5383^0.3479^1^Ghostpaw Alpha^15336:1:1^
 3917^8^0^23^25^1440^0.5124^0.6948^8^Befouled Water Elemental^5448:1:1,5451:2:2,9451:3:5,12220:5:5,211853:1:1,248689:1:1^
+3919^3^0^26^27^1440^0.5969^0.4101^3^Withered Ancient^5475:1:1,14566:1:1^
 3924^2^0^23^24^1440^0.3940^0.3665^2^Thistlefur Shaman^^
 3925^3^0^23^24^1440^0.3910^0.3721^3^Thistlefur Avenger^1819:1:1,2589:1:1^
 3926^1^0^23^24^1440^0.3954^0.3814^1^Thistlefur Pathfinder^^
@@ -759,6 +762,7 @@ GoldScout-export 11^veb0pec9vixg^46
 @i^5451^Crushed Elemental Bracer
 @i^5463^Glowing Gem
 @i^5469^Strider Meat
+@i^5475^Wooden Key
 @i^5490^Wrathtail Head
 @i^5506^Beady Eye Stalk
 @i^5523^Small Barnacled Clam
@@ -979,6 +983,7 @@ GoldScout-export 11^veb0pec9vixg^46
 @i^14522^Maelstrom Leggings
 @i^14528^Rattlecage Buckler
 @i^14537^Corpselight Greaves
+@i^14566^Prospector's Pads
 @i^14571^Bristlebark Cape
 @i^14629^Necropile Cuffs
 @i^14631^Necropile Boots
@@ -997,6 +1002,7 @@ GoldScout-export 11^veb0pec9vixg^46
 @i^15269^Massive Battle Axe of the Wolf
 @i^15323^Percussion Shotgun of Fire Protection
 @i^15324^Burnside Rifle of Defense
+@i^15336^Wrangler's Leggings of Defense
 @i^15420^Ironfeather
 @i^15428^Peerless Belt of the Bear
 @i^15659^Impenetrable Bindings of the Bandit
@@ -1456,6 +1462,7 @@ GoldScout-export 11^veb0pec9vixg^46
 @q^5451^0:15:0
 @q^5463^1:12:0
 @q^5469^1:7:1
+@q^5475^1:13:0
 @q^5490^1:12:0
 @q^5506^0:15:0
 @q^5523^1:7:0
@@ -1676,6 +1683,7 @@ GoldScout-export 11^veb0pec9vixg^46
 @q^14522^3:4:0
 @q^14528^3:4:0
 @q^14537^3:4:0
+@q^14566^2:4:0
 @q^14571^2:4:0
 @q^14629^3:4:0
 @q^14631^3:4:0
@@ -1694,6 +1702,7 @@ GoldScout-export 11^veb0pec9vixg^46
 @q^15269^2:2:0
 @q^15323^2:2:0
 @q^15324^2:2:0
+@q^15336^2:4:0
 @q^15420^1:7:1
 @q^15428^2:4:0
 @q^15659^2:4:0
@@ -2787,13 +2796,16 @@ GoldScout-export 11^veb0pec9vixg^46
 @a^3748^249:2
 @a^3749^249:3
 @a^3750^249:1,250:6
+@a^3752^195:1
 @a^3772^245:3
 @a^3774^245:1
 @a^3780^189:1
 @a^3781^266:1
 @a^3783^266:1
 @a^3809^147:1
+@a^3825^130:1
 @a^3917^270:7,290:1
+@a^3919^152:1,171:2
 @a^3924^147:1,148:1
 @a^3925^147:3
 @a^3926^147:1
@@ -2991,11 +3003,14 @@ GoldScout-export 11^veb0pec9vixg^46
 @t^3746^1:235
 @t^3749^2:190
 @t^3750^5:328
+@t^3752^1:414
 @t^3772^2:545
 @t^3780^1:468
 @t^3783^1:195
 @t^3809^1:548
+@t^3825^1:416
 @t^3917^8:942
+@t^3919^2:162
 @t^3924^1:213
 @t^3925^2:162
 @t^3926^1:90
@@ -3040,6 +3055,7 @@ GoldScout-export 11^veb0pec9vixg^46
 @s^565^3^1015:3:3,3402:1:1
 @s^1023^4^3685:4:4,11983:1:1
 @s^1353^1^3685:1:1
+@s^3825^1^3402:1:1,5635:1:1
 @s^10412^3^4585:3:3
 @s^10413^1^4585:1:1
 @s^12051^1^7909:1:1
