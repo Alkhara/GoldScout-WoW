@@ -1,4 +1,4 @@
-GoldScout-export 11^fa27grtswjvn^26
+GoldScout-export 11^fa27grtswjvn^27
 1783^1^0^50^51^1422^0.5087^0.7693^1^Skeletal Flayer^^
 1827^2^0^56^56^1422^0.4806^0.2126^2^Scarlet Sentinel^^
 1834^1^0^55^55^1422^0.4696^0.2051^1^Scarlet Paladin^^
@@ -272,6 +272,7 @@ GoldScout-export 11^fa27grtswjvn^26
 250070^2^0^0^0^0^0.0000^0.0000^0^^278227:1:1,278419:1:1,278420:1:1,278508:1:1^
 250075^2^0^0^0^0^0.0000^0.0000^0^^278228:1:1,278428:1:1,278440:1:1,280206:1:1^
 250076^1^0^0^0^0^0.0000^0.0000^0^^278240:1:1,278271:1:1^
+250077^1^0^0^0^0^0.0000^0.0000^0^^278229:1:1,279028:1:1,279029:1:1^
 250483^3^0^0^0^0^0.0000^0.0000^0^^271202:2:2,271203:1:1^
 250484^8^0^0^0^0^0.0000^0.0000^0^^1499:1:1,1509:1:1,1515:1:1,1733:1:1,2980:1:1,3167:5:5,3931:3:3^
 250618^15^0^0^0^0^0.0000^0.0000^0^^1179:1:1,1210:2:2,1499:1:1,1730:1:1,2217:1:1,2589:1:2,268580:3:9^
@@ -294,7 +295,9 @@ GoldScout-export 11^fa27grtswjvn^26
 256035^3^0^0^0^0^0.0000^0.0000^0^^271212:3:3^
 256040^6^0^0^0^0^0.0000^0.0000^0^^1793:1:1,1815:1:1,2969:1:1,2970:1:1,2974:1:1,3167:3:3,3931:1:1^
 256097^3^0^0^0^0^0.0000^0.0000^0^^271210:2:2,271217:1:1^
+256490^1^0^0^0^0^0.0000^0.0000^0^^15765:1:1^
 256503^1^0^0^0^0^0.0000^0.0000^0^^15189:1:1^
+256506^3^0^0^0^0^0.0000^0.0000^0^^14684:1:1^
 259866^1^0^0^0^0^0.0000^0.0000^0^^277178:1:1,278931:1:1^
 259867^1^0^0^0^0^0.0000^0.0000^0^^277172:1:1,278656:1:1^
 259902^1^0^0^0^0^0.0000^0.0000^0^^277174:1:1,278936:1:1^
@@ -714,6 +717,7 @@ GoldScout-export 11^fa27grtswjvn^26
 @i^14636^Cadaverous Belt
 @i^14637^Cadaverous Armor
 @i^14662^Keeper's Hooves
+@i^14684^Indomitable Belt
 @i^14724^War Paint Cloak
 @i^14809^Warstrike Sabatons
 @i^14931^Heroic Armor of Frost Protection
@@ -842,6 +846,7 @@ GoldScout-export 11^fa27grtswjvn^26
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^248713^Waylaid Crate: Artisan Parts
+@i^248825^Fel Leather
 @i^249520^Formula: Molten Heart of the Mountain
 @i^249524^Formula: Enchant Bracer - Superior Agility
 @i^251444^Plans: Blessed Plate Belt
@@ -889,6 +894,7 @@ GoldScout-export 11^fa27grtswjvn^26
 @i^278210^Moonwake Bands
 @i^278227^Dreadmire Hatchet
 @i^278228^Halberd of Regret
+@i^278229^Soulrip Staff
 @i^278240^Rootbound Girdle
 @i^278271^Seed of Unreason
 @i^278419^Old Gloomlurker Eye
@@ -902,6 +908,8 @@ GoldScout-export 11^fa27grtswjvn^26
 @i^278931^Breastplate of the Drowned Moon
 @i^278936^Mask of the Dreadmother
 @i^278963^Totem of Elders
+@i^279028^Corrupted Pauldrons of the Warden
+@i^279029^Corrupted Pauldrons of the Sentinel
 @i^279031^Corrupted Helm of the Warden
 @i^279032^Corrupted Helm of the Sentinel
 @i^279033^Corrupted Helm of the Harbinger
@@ -1312,6 +1320,7 @@ GoldScout-export 11^fa27grtswjvn^26
 @q^14636^3:4:0
 @q^14637^3:4:0
 @q^14662^2:4:0
+@q^14684^2:4:0
 @q^14724^2:4:0
 @q^14809^2:4:0
 @q^14931^2:4:0
@@ -1440,6 +1449,7 @@ GoldScout-export 11^fa27grtswjvn^26
 @q^248711^2:0:1
 @q^248712^2:0:1
 @q^248713^2:0:1
+@q^248825^1:7:1
 @q^249520^3:9:0
 @q^249524^2:9:0
 @q^251444^2:9:0
@@ -1487,6 +1497,7 @@ GoldScout-export 11^fa27grtswjvn^26
 @q^278210^4:4:0
 @q^278227^4:2:0
 @q^278228^4:2:0
+@q^278229^4:2:0
 @q^278240^4:4:0
 @q^278271^4:4:0
 @q^278419^4:4:0
@@ -1500,6 +1511,8 @@ GoldScout-export 11^fa27grtswjvn^26
 @q^278931^4:4:0
 @q^278936^4:4:0
 @q^278963^4:4:0
+@q^279028^4:15:0
+@q^279029^4:15:0
 @q^279031^4:15:0
 @q^279032^4:15:0
 @q^279033^4:15:0
@@ -2461,6 +2474,8 @@ GoldScout-export 11^fa27grtswjvn^26
 @s^2961^3^4865:3:3
 @s^2966^1^4865:1:1
 @s^3566^2^4814:2:2
+@s^249491^1^248825:1:1
+@s^256481^1^248712:1:1
 @r^5786^rare
 @r^276109^rare
 @l^0^enUS
