@@ -1,4 +1,4 @@
-GoldScout-export 11^9q9z46wvykn3^28
+GoldScout-export 11^9q9z46wvykn3^30
 1853^2^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13944:1:1^
 4364^2^0^59^60^1445^0.7701^0.1889^2^Strashaz Warrior^12694:1:1^
 4366^3^0^59^61^1445^0.7709^0.1911^3^Strashaz Serpent Guard^7973:1:1,22094:2:4^
@@ -231,7 +231,7 @@ GoldScout-export 11^9q9z46wvykn3^28
 11792^4^0^0^0^0^0.0000^0.0000^0^^4306:1:3,4338:1:4^
 11898^2^0^60^60^1423^0.7568^0.7244^2^Crusader Lord Valdelmar^10138:1:1^
 12129^1^0^0^0^0^0.0000^0.0000^0^^13000:1:1^
-12201^1^0^0^0^0^0.0000^0.0000^0^^7912:1:2,17713:1:1,17715:1:1^
+12201^3^0^0^0^0^0.0000^0.0000^0^^7912:2:3,8150:1:1,17713:1:1,17714:2:2,17715:3:3^
 12219^1^0^0^0^0^0.0000^0.0000^0^^3430:1:1,4606:1:1^
 12220^1^0^0^0^0^0.0000^0.0000^0^^14939:1:1^
 12221^2^0^0^0^0^0.0000^0.0000^0^^4019:1:1^
@@ -249,7 +249,8 @@ GoldScout-export 11^9q9z46wvykn3^28
 13276^3^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
 13280^1^0^0^0^0^0.0000^0.0000^0^^18322:1:1^
 13282^1^0^0^0^0^0.0000^0.0000^0^^17702:1:1,17745:1:1,254100:1:1^
-13601^1^0^0^0^0^0.0000^0.0000^0^^17719:1:1^
+13596^1^0^0^0^0^0.0000^0.0000^0^^770:1:1,17732:1:1^
+13601^2^0^0^0^0^0.0000^0.0000^0^^9060:1:1,17719:2:2^
 14308^1^0^0^0^0^0.0000^0.0000^0^^11415:1:1^
 14321^2^0^0^0^0^0.0000^0.0000^0^^18460:2:2^
 14322^2^0^0^0^0^0.0000^0.0000^0^^2594:1:4,2595:1:4,2723:1:2,18425:2:2^
@@ -347,6 +348,7 @@ GoldScout-export 11^9q9z46wvykn3^28
 280427^1^0^55^55^1447^0.3595^0.2627^1^Legashi Satyr^^
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^770^Pointy Crocolisk Tooth
 @i^785^Mageroyal
 @i^1074^Hard Spider Leg Tip
 @i^1181^Scroll of Spirit
@@ -452,6 +454,7 @@ GoldScout-export 11^9q9z46wvykn3^28
 @i^8084^Light Plate Gloves
 @i^8085^Light Plate Pants
 @i^8146^Wicked Claw
+@i^8150^Deeprock Salt
 @i^8270^Ebonhold Helmet
 @i^8271^Ebonhold Leggings
 @i^8284^Arcane Boots
@@ -468,6 +471,7 @@ GoldScout-export 11^9q9z46wvykn3^28
 @i^8948^Dried King Bolete
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
+@i^9060^Inlaid Mithril Cylinder
 @i^9946^Abjurer's Tunic of the Physician
 @i^10095^Councillor's Boots of the Eagle
 @i^10101^Councillor's Pants of the Prophet
@@ -714,8 +718,10 @@ GoldScout-export 11^9q9z46wvykn3^28
 @i^17702^Celebrian Rod
 @i^17703^Celebrian Diamond
 @i^17713^Blackstone Ring
+@i^17714^Bracers of the Stone Princess
 @i^17715^Eye of Theradras
 @i^17719^Inventor's Focal Sword
+@i^17732^Rotgrip Mantle
 @i^17740^Soothsayer's Headdress
 @i^17742^Fungus Shroud Armor
 @i^17745^Noxious Shooter
@@ -907,6 +913,7 @@ GoldScout-export 11^9q9z46wvykn3^28
 @i^281017^Scroll: KEEP CLEF FOCI
 @q^118^1:0:0
 @q^159^1:0:0
+@q^770^0:15:0
 @q^785^1:7:1
 @q^1074^0:15:0
 @q^1181^1:0:0
@@ -1012,6 +1019,7 @@ GoldScout-export 11^9q9z46wvykn3^28
 @q^8084^0:4:0
 @q^8085^0:4:0
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8270^2:4:0
 @q^8271^2:4:0
 @q^8284^2:4:0
@@ -1028,6 +1036,7 @@ GoldScout-export 11^9q9z46wvykn3^28
 @q^8948^1:0:0
 @q^8950^1:0:0
 @q^8952^1:0:0
+@q^9060^1:7:1
 @q^9946^2:4:0
 @q^10095^2:4:0
 @q^10101^2:4:0
@@ -1274,8 +1283,10 @@ GoldScout-export 11^9q9z46wvykn3^28
 @q^17702^1:12:0
 @q^17703^1:12:0
 @q^17713^3:4:0
+@q^17714^3:4:0
 @q^17715^3:4:0
 @q^17719^3:2:0
+@q^17732^3:4:0
 @q^17740^3:4:0
 @q^17742^3:4:0
 @q^17745^3:2:0
