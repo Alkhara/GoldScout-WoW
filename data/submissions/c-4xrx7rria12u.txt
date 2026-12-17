@@ -1,4 +1,4 @@
-GoldScout-export 11^4xrx7rria12u^111
+GoldScout-export 11^4xrx7rria12u^112
 3^9^0^24^25^1431^0.2428^0.3563^9^Dévoreur^885:1:1,887:2:2,1129:3:3,1205:1:1,2589:1:1,2592:2:3,2783:1:1,6530:2:2^
 48^12^0^21^22^1431^0.7991^0.6958^12^Guerrier squelette^929:1:1,1747:1:1,1751:1:1,1798:1:1,1824:1:1,2378:6:6,2592:4:5,3012:1:1^
 92^3^0^39^40^1418^0.4564^0.7880^3^Elémentaire de roche^4553:2:2,4627:3:3,4784:2:2^
@@ -544,6 +544,9 @@ GoldScout-export 11^4xrx7rria12u^111
 6195^2^0^51^52^1447^0.3479^0.5578^2^Sirène Fouette-bile^7973:1:1^
 6375^1^0^47^47^1447^0.1605^0.5410^1^Hippogryphe Tête-tonnerre^4589:1:1,10450:1:1^
 6412^5^0^24^25^1437^0.4911^0.4815^5^Squelette^^
+6506^1^0^49^50^1449^0.6166^0.7272^1^Ravasaure coureur^4587:1:1,11116:1:1^
+6509^3^0^48^49^1449^0.6198^0.3067^3^Flagellant Pétale-de-sang^3818:1:1,4607:1:1,4608:1:1,10286:1:1,11018:2:2,11316:1:1,14551:1:1^
+6511^1^0^49^49^1449^0.6704^0.3535^1^Batteur Pétale-de-sang^10286:1:1,11316:1:1^
 6788^1^0^18^18^1439^0.5171^0.3727^1^Mère de la tanière^5414:1:1^
 6789^2^0^9^10^1439^0.5177^0.3717^2^Jeune chardon^7074:1:1^
 7725^11^0^42^43^1444^0.6669^0.4706^11^Ecumeur du Totem sinistre^^
@@ -1022,6 +1025,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @i^4585^Mandibule d'araignée visqueuse
 @i^4586^Peau lisse de raptor
 @i^4587^Plumes de raptor tribales
+@i^4588^Crâne de raptor en parfait état
 @i^4589^Longue plume élégante
 @i^4599^Jambonneau traité
 @i^4601^Pain de banane doux
@@ -1223,7 +1227,10 @@ GoldScout-export 11^4xrx7rria12u^111
 @i^10551^Dague plaquée en thorium
 @i^10552^Symbole de Ragnaros
 @i^10606^Schéma : Cape parachute
+@i^11018^Humus d'Un'Goro
+@i^11116^Un journal abîmé
 @i^11164^Formule : Enchantement d'arme (Tueur de bête inférieur)
+@i^11316^Pétale-de-sang
 @i^11384^Dents de basilic cassées
 @i^11385^Ecaille de basilic
 @i^11393^Petit crâne de chauve-souris
@@ -1232,6 +1239,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @i^11416^Cage thoracique délicate
 @i^11417^Aile douce
 @i^11418^Os creux d'aile
+@i^11509^Glande de phéromone de ravasaure
 @i^11723^Flamberge de Goodsteel
 @i^11725^Patte cristalline solide
 @i^11818^Clé des toilettes de Crasseboue
@@ -1256,6 +1264,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @i^14246^Chapeau de sorcier de Sombrebrume d'intelligence
 @i^14262^Mitaines tissées de sang de la chouette
 @i^14370^Pantalon de mystique
+@i^14551^Garde-mains du maître des tranchants
 @i^14602^Cape de geôlier
 @i^14768^Armure de ravageur
 @i^15016^Protège-mains lupins d'endurance
@@ -1394,6 +1403,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @i^280103^Incisive de tranchegueule
 @i^280203^Épée d'entraînement de Jameson
 @i^280319^Glande de traqueur intacte
+@i^280459^Écaille imprégnée de cristaux
 @i^280686^Bâtonnet de domination profonde
 @i^280911^Collier clouté
 @i^281052^Peau d'Ombassa
@@ -1760,6 +1770,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4587^0:15:0
+@q^4588^0:15:0
 @q^4589^1:7:1
 @q^4599^1:0:0
 @q^4601^1:0:0
@@ -1961,7 +1972,10 @@ GoldScout-export 11^4xrx7rria12u^111
 @q^10551^1:12:0
 @q^10552^1:12:0
 @q^10606^2:9:0
+@q^11018^1:12:0
+@q^11116^2:15:0
 @q^11164^2:9:0
+@q^11316^1:12:0
 @q^11384^0:15:0
 @q^11385^0:15:0
 @q^11393^0:15:0
@@ -1970,6 +1984,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
+@q^11509^1:12:0
 @q^11723^1:12:0
 @q^11725^1:12:0
 @q^11818^1:12:0
@@ -1994,6 +2009,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @q^14246^2:4:0
 @q^14262^2:4:0
 @q^14370^2:4:0
+@q^14551^4:4:0
 @q^14602^2:4:0
 @q^14768^2:4:0
 @q^15016^2:4:0
@@ -2132,6 +2148,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @q^280103^1:12:0
 @q^280203^1:12:0
 @q^280319^1:12:0
+@q^280459^1:12:0
 @q^280686^1:12:0
 @q^280911^1:12:0
 @q^281052^1:12:0
@@ -2164,6 +2181,7 @@ GoldScout-export 11^4xrx7rria12u^111
 @m^1445^Marécage d'Âprefange
 @m^1446^Tanaris
 @m^1447^Azshara
+@m^1449^Cratère d'Un'Goro
 @m^1453^Hurlevent
 @m^2548^Rives Claires
 @m^2652^Shen'dralas
@@ -3448,6 +3466,9 @@ GoldScout-export 11^4xrx7rria12u^111
 @a^6195^206:1,226:1
 @a^6375^203:1
 @a^6412^189:3,210:2
+@a^6506^292:1
+@a^6509^113:1,131:1,132:1
+@a^6511^153:1
 @a^6788^150:1
 @a^6789^150:2
 @a^7725^193:11
@@ -3836,6 +3857,8 @@ GoldScout-export 11^4xrx7rria12u^111
 @t^6194^1:35
 @t^6195^2:54
 @t^6375^1:394
+@t^6509^2:129
+@t^6511^1:299
 @t^7725^11:352
 @t^7726^17:726
 @t^7727^7:167
@@ -3960,7 +3983,17 @@ GoldScout-export 11^4xrx7rria12u^111
 @s^5858^7^1074:2:2,4337:1:1,4585:4:4,12205:5:5,14227:1:1
 @s^5860^1^248711:1:1
 @s^6375^6^4304:2:2,5117:1:1,8170:2:2,11417:1:1
+@s^6505^9^4304:5:5,4587:1:1,4588:1:1,8170:1:1,12184:2:2
+@s^6506^4^4304:3:3,8170:1:1
+@s^6507^2^4304:1:1,8169:1:1
+@s^6509^1^11018:1:1,11316:1:1
+@s^6510^1^11316:1:1
+@s^6513^1^8170:1:1
 @s^7848^3^18947:1:1,249428:1:3
 @s^8759^17^4304:3:3,5119:2:2,5120:2:2,5471:3:3,5566:6:6,8169:1:1,8170:3:3,238463:5:5
+@s^9162^3^4304:3:3
+@s^9163^2^5128:1:1,8169:1:1
+@s^9165^1^5128:1:1,8146:1:1,280459:1:1
 @s^9318^7^4304:4:4,5128:1:1,5133:1:1,249428:1:3
+@s^9683^2^11509:2:2,12184:1:1
 @l^0^frFR
