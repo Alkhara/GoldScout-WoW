@@ -1,6 +1,13 @@
-GoldScout-export 11^480vi9b0xkyl^58
-707^1^0^1^2^1426^0.3013^0.7386^1^Trogg Mâcheroc^^
+GoldScout-export 11^480vi9b0xkyl^59
+705^2^0^1^1^1426^0.2887^0.7431^2^Jeune loup décharné^750:1:1,1368:1:1,3365:1:1,4865:1:1,7074:1:1^
+706^23^0^3^4^1426^0.2429^0.7909^23^Jeune troll Frostmane^117:4:4,159:2:2,1364:1:1,1369:1:1,2210:1:1,2589:3:3,2650:1:1^
+707^5^0^1^2^1426^0.2900^0.7471^5^Trogg Mâcheroc^2589:3:3,3363:1:1^
+724^7^0^2^2^1426^0.2784^0.7344^7^Trogg Mâcheroc forcené^1376:1:1,2589:4:4,2650:1:1^
+808^1^0^5^5^1426^0.3040^0.7984^1^Grik'nir le Froid^2004:1:1^
+946^4^0^3^4^1426^0.2957^0.8193^4^Novice Frostmane^159:1:1,1364:1:1,6753:3:3^
 1120^1^0^7^8^1426^0.7020^0.3932^1^Troll Frostmane^^
+1134^1^0^6^6^1426^0.4289^0.5625^1^Jeune wendigo^^
+1718^2^0^3^4^1426^0.3460^0.6921^2^Ecumeur Mâcheroc^159:1:1,1372:1:1,2589:1:1^
 1756^8^0^60^60^1453^0.7953^0.3951^7^Garde royal de Hurlevent^^
 1853^2^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13398:1:1,16727:1:1,22433:1:1^
 1984^6^0^1^2^1438^0.5827^0.4385^6^Jeune sanglier des chardons^117:1:1,7098:5:5^
@@ -530,7 +537,9 @@ GoldScout-export 11^480vi9b0xkyl^58
 @i^1364^Gilet rapiécé en cuir
 @i^1366^Pantalon rapiécé en cuir
 @i^1368^Gants rapiécés en cuir
+@i^1369^Ceinture rapiécée en cuir
 @i^1370^Brassards rapiécés en cuir
+@i^1372^Cape déchirée
 @i^1374^Chaussures râpées
 @i^1376^Cape râpée
 @i^1377^Gants râpés
@@ -559,6 +568,7 @@ GoldScout-export 11^480vi9b0xkyl^58
 @i^1796^Bottes en cuir brut
 @i^1810^Armure en cuir armé
 @i^1813^Bâton de guerre fendu
+@i^2004^Journal de Grelin Whitebeard
 @i^2210^Targe endommagée
 @i^2211^Grand bouclier endommagé
 @i^2447^Pacifique
@@ -567,6 +577,8 @@ GoldScout-export 11^480vi9b0xkyl^58
 @i^2589^Etoffe de lin
 @i^2592^Etoffe de laine
 @i^2593^Flacon de Tawny de Hurlevent
+@i^2650^Bottes en anneaux fins
+@i^2651^Brassards en anneaux fins
 @i^2653^Gants en anneaux fins
 @i^2662^Carquois de Ribbly
 @i^2663^Cartouchière de Ribbly
@@ -663,6 +675,7 @@ GoldScout-export 11^480vi9b0xkyl^58
 @i^4784^Pierre morte
 @i^4787^Poix ardente
 @i^4791^Eau enchantée
+@i^4814^Croc décoloré
 @i^4865^Peau détruite
 @i^5117^Plume vibrante
 @i^5119^Fin cheveu flottant
@@ -697,6 +710,7 @@ GoldScout-export 11^480vi9b0xkyl^58
 @i^6559^Targe de barde de défense
 @i^6627^Cuirasse d'écailles du mutant
 @i^6629^Cape des spores
+@i^6753^Charme de plume
 @i^6826^Ecaille brillante
 @i^6893^Clé d'atelier
 @i^6906^Poings d'algues
@@ -1399,7 +1413,9 @@ GoldScout-export 11^480vi9b0xkyl^58
 @q^1364^0:4:0
 @q^1366^0:4:0
 @q^1368^0:4:0
+@q^1369^0:4:0
 @q^1370^0:4:0
+@q^1372^0:4:0
 @q^1374^0:4:0
 @q^1376^0:4:0
 @q^1377^0:4:0
@@ -1428,6 +1444,7 @@ GoldScout-export 11^480vi9b0xkyl^58
 @q^1796^0:4:0
 @q^1810^0:4:0
 @q^1813^0:2:0
+@q^2004^1:12:0
 @q^2210^0:4:0
 @q^2211^0:4:0
 @q^2447^1:7:1
@@ -1436,6 +1453,8 @@ GoldScout-export 11^480vi9b0xkyl^58
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2593^1:0:0
+@q^2650^0:4:0
+@q^2651^0:4:0
 @q^2653^0:4:0
 @q^2662^2:11:0
 @q^2663^2:11:0
@@ -1532,6 +1551,7 @@ GoldScout-export 11^480vi9b0xkyl^58
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4814^0:15:0
 @q^4865^0:15:0
 @q^5117^1:12:0
 @q^5119^0:15:0
@@ -1566,6 +1586,7 @@ GoldScout-export 11^480vi9b0xkyl^58
 @q^6559^2:4:0
 @q^6627^3:4:0
 @q^6629^3:4:0
+@q^6753^1:12:0
 @q^6826^0:15:0
 @q^6893^1:13:0
 @q^6906^3:4:0
@@ -2756,8 +2777,15 @@ GoldScout-export 11^480vi9b0xkyl^58
 @c^285277^
 @c^285278^
 @c^286152^
-@a^707^286:1
+@a^705^285:2
+@a^706^304:15,305:2,306:1,325:5
+@a^707^285:1,286:2,305:1,306:1
+@a^724^285:5,286:1,306:1
+@a^808^306:1
+@a^946^306:1,325:2,326:1
 @a^1120^154:1
+@a^1134^228:1
+@a^1718^267:1,286:1
 @a^1756^155:5,156:2
 @a^1984^151:1,171:2,191:3
 @a^1985^151:8,171:1
@@ -2932,7 +2960,9 @@ GoldScout-export 11^480vi9b0xkyl^58
 @f^1452^0^155^300^13446:1:1,13757:18:18,13758:4:4,13759:44:47,13760:35:37,13889:77:89,13890:24:25,13891:5:5^147:155
 @f^2482^0^153^300^3820:2:5,6359:8:8,13446:1:1,13757:14:14,13758:10:10,13759:20:20,13760:25:25,13889:48:48,13890:20:20,21151:3:6,21228:2:3^167:3,187:150
 @f^2548^0^4^300^3820:1:2,21228:3:3^293:4
-@s^705^2^750:2:2
+@s^705^11^750:7:7,2651:1:1,4865:5:5,7073:4:4,7074:3:3
+@s^708^7^117:1:1,4865:3:3,7098:3:3
+@s^1199^1^4814:1:1
 @s^8319^1^4599:1:1
 @s^9096^1^5759:1:1
 @s^10083^1^4500:1:1
@@ -2943,5 +2973,6 @@ GoldScout-export 11^480vi9b0xkyl^58
 @s^255267^1^12208:1:1
 @s^261786^1^4587:1:1
 @s^261934^2^12184:2:2
+@s^269075^1^4814:1:1
 @r^14478^rare
 @l^0^frFR
