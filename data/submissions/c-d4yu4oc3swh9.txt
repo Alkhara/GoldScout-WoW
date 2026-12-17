@@ -1,4 +1,4 @@
-GoldScout-export 11^d4yu4oc3swh9^10
+GoldScout-export 11^d4yu4oc3swh9^11
 2240^5^0^32^33^1416^0.5762^0.6639^5^Schleicher des Syndikats^5113:1:1^
 2241^7^0^33^34^1416^0.5801^0.6758^7^Dieb des Syndikats^2592:1:1,3601:1:1,5113:2:2^
 2242^15^0^35^36^1416^0.6187^0.4372^15^Spion des Syndikats^4306:5:8,4636:1:1,5113:1:1,5775:1:1^
@@ -61,6 +61,7 @@ GoldScout-export 11^d4yu4oc3swh9^10
 3198^4^0^10^11^1411^0.5358^0.0956^4^Lehrling der Burning Blade^1515:1:1,2589:1:2,3013:1:1,4871:2:2,14544:1:1^
 3226^1^0^11^11^1411^0.3699^0.2379^1^Verderbter Skorpid^5466:1:1^
 3560^8^0^33^34^1417^0.7011^0.6670^8^Heilungszauberschutz^^
+3566^1^0^9^9^1412^0.3977^0.2910^1^Flachlandstreuner^^
 3974^1^0^0^0^0^0.0000^0.0000^0^^3456:1:1^
 3983^1^0^0^0^0^0.0000^0.0000^0^^4306:1:1,5805:1:1^
 3984^1^0^33^33^1416^0.3138^0.3207^1^Nancy Vishas^4306:1:1,5538:1:1^
@@ -111,6 +112,7 @@ GoldScout-export 11^d4yu4oc3swh9^10
 255068^2^0^0^0^1416^0.0000^0.0000^0^^1807:1:1^
 255069^2^0^0^0^1416^0.0000^0.0000^0^^^
 255072^1^0^0^0^1416^0.0000^0.0000^0^^1760:1:1^
+262397^7^0^36^38^1434^0.2291^0.2657^7^Scharmützler der Laugenschuppen^2735:1:1,3802:1:1,5524:2:2,17058:3:3^
 266357^1^0^36^36^1416^0.6239^0.4570^1^Barton^4306:1:1^
 266852^1^0^12^12^1411^0.4058^0.2973^1^Halikor^5125:1:1,275723:1:1^
 @i^117^Zähes Stockfleisch
@@ -140,6 +142,7 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @i^2455^Schwacher Manatrank
 @i^2589^Leinenstoff
 @i^2592^Wollstoff
+@i^2735^Die Grünen Hügel des Schlingendorntals - Seite 11
 @i^3013^Rolle des Schutzes
 @i^3036^Schwerer Kurzbogen
 @i^3042^BKP Spatz Kleinkaliber
@@ -164,6 +167,7 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @i^3781^Breites Claymore
 @i^3783^Leichter Krummsäbel
 @i^3787^Steinkeule
+@i^3802^Gehärtete Lederarmschienen
 @i^3803^Gehärteter Umhang
 @i^3804^Gehärtete Lederhandschuhe
 @i^3807^Gehärtete Ledertunika
@@ -190,8 +194,10 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @i^4636^Starke Eisenschließkassette
 @i^4672^Vorfahren-Gürtel
 @i^4718^Nachthauchmantel
+@i^4775^Gesprungener Schnabel
 @i^4787^Brennendes Pech
 @i^4791^Verzaubertes Wasser
+@i^4814^Verfärbter Fangzahn
 @i^4867^Gebrochenes Skorpidbein
 @i^4871^Senghalsband
 @i^4872^Trockenes Skorpidauge
@@ -294,6 +300,7 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2735^1:12:0
 @q^3013^1:0:0
 @q^3036^2:2:0
 @q^3042^2:2:0
@@ -318,6 +325,7 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @q^3781^0:2:0
 @q^3783^0:2:0
 @q^3787^0:2:0
+@q^3802^0:4:0
 @q^3803^0:4:0
 @q^3804^0:4:0
 @q^3807^0:4:0
@@ -344,8 +352,10 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @q^4636^2:15:0
 @q^4672^1:4:0
 @q^4718^2:4:0
+@q^4775^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4814^0:15:0
 @q^4867^0:15:0
 @q^4871^1:12:0
 @q^4872^0:15:0
@@ -422,11 +432,13 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @q^276160^0:15:0
 @q^278225^1:12:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1416^Alteracgebirge
 @m^1417^Arathihochland
 @m^1420^Tirisfal
 @m^1421^Silberwald
 @m^1424^Vorgebirge von Hillsbrad
+@m^1434^Schlingendorntal
 @m^1454^Orgrimmar
 @c^118^
 @c^724^
@@ -1504,6 +1516,7 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @a^3198^30:3,50:1
 @a^3226^87:1
 @a^3560^272:1,273:1,274:6
+@a^3566^107:1
 @a^3984^126:1
 @a^4280^136:1,156:1
 @a^4281^136:2,156:4
@@ -1514,6 +1527,7 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @a^4481^151:1
 @a^218029^333:2
 @a^218032^333:1
+@a^262397^104:7
 @a^266357^192:1
 @a^266852^108:1
 @t^2240^5:270
@@ -1567,4 +1581,6 @@ GoldScout-export 11^d4yu4oc3swh9^10
 @s^2560^1^12184:1:1
 @s^2561^6^3685:5:5,4461:4:4,4513:1:1,5637:1:1,12184:3:3
 @s^2563^1^878:1:1,1074:1:1,1081:1:1,2251:1:1
+@s^2971^1^4775:1:1
+@s^3566^1^4814:1:1
 @l^0^deDE
