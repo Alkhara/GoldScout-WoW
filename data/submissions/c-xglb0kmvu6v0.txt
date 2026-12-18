@@ -1,11 +1,15 @@
-GoldScout-export 11^xglb0kmvu6v0^46
+GoldScout-export 11^xglb0kmvu6v0^47
 46^2^0^9^10^1429^0.7972^0.5555^2^Murloc Forager^159:1:1,779:1:1,1181:1:1,1429:1:1^
 92^12^0^39^40^1418^0.2147^0.4899^12^Rock Elemental^4553:6:6,4627:6:6,4784:8:8,7067:2:2,7848:1:1,7912:1:2,8150:5:5^
 116^1^0^8^9^1429^0.4766^0.8577^1^Defias Bandit^2589:1:1^
 118^1^0^9^10^1429^0.8520^0.6091^1^Prowler^2672:1:1,3299:1:1,6515:1:1^
+124^9^0^15^16^1436^0.4844^0.6156^9^Riverpaw Brute^725:2:2,1179:1:1,2589:2:3^
 330^1^0^9^9^1429^0.6972^0.7861^1^Princess^1006:1:1,3171:1:1^
+452^7^0^16^17^1436^0.4873^0.6158^7^Riverpaw Bandit^725:3:3,1179:1:1,2589:1:2,2592:1:2,3377:1:1^
+550^1^0^14^14^1436^0.4508^0.6920^1^Defias Messenger^1381:1:1^
 587^4^0^33^34^1434^0.2985^0.1916^4^Bloodscalp Warrior^1519:1:1,1520:2:2,4306:2:3^
 588^6^0^34^35^1434^0.2436^0.1164^6^Bloodscalp Scout^4306:3:5,277957:1:1^
+589^1^0^14^14^1436^0.4419^0.6926^1^Defias Pillager^2589:1:1^
 595^9^0^34^35^1434^0.2434^0.1191^9^Bloodscalp Hunter^1519:1:1,4306:3:3,4338:1:1^
 597^2^0^36^37^1434^0.2366^0.0980^2^Bloodscalp Berserker^4039:1:1^
 660^3^0^37^37^1434^0.2452^0.1018^3^Bloodscalp Witch Doctor^1519:2:2^
@@ -612,6 +616,7 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^725^Gnoll Paw
 @i^729^Stringy Vulture Meat
 @i^730^Murloc Eye
 @i^750^Tough Wolf Meat
@@ -637,6 +642,7 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @i^1210^Shadowgem
 @i^1288^Large Venom Sac
 @i^1368^Ragged Leather Gloves
+@i^1381^A Mysterious Message
 @i^1411^Withered Staff
 @i^1412^Crude Bastard Sword
 @i^1414^Cracked Sledge
@@ -768,6 +774,7 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @i^3357^Liferoot
 @i^3370^Patchwork Belt
 @i^3375^Calico Bracers
+@i^3377^Canvas Bracers
 @i^3385^Lesser Mana Potion
 @i^3399^Vulture Talon
 @i^3403^Ivory Boar Tusk
@@ -1349,6 +1356,7 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^725^1:12:0
 @q^729^1:7:1
 @q^730^1:7:1
 @q^750^1:12:0
@@ -1374,6 +1382,7 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @q^1210^2:7:1
 @q^1288^1:7:1
 @q^1368^0:4:0
+@q^1381^1:12:0
 @q^1411^0:2:0
 @q^1412^0:2:0
 @q^1414^0:2:0
@@ -1505,6 +1514,7 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @q^3357^1:7:1
 @q^3370^0:4:0
 @q^3375^0:4:0
+@q^3377^0:4:0
 @q^3385^1:0:0
 @q^3399^0:15:0
 @q^3403^0:15:0
@@ -2096,6 +2106,7 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @m^1432^Loch Modan
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
+@m^1436^Westfall
 @m^1439^Darkshore
 @m^1441^Thousand Needles
 @m^1444^Feralas
@@ -2357,9 +2368,13 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @a^92^122:4,142:4,307:4
 @a^116^349:1
 @a^118^257:1
+@a^124^249:9
 @a^330^313:1
+@a^452^249:7
+@a^550^269:1
 @a^587^65:2,66:2
 @a^588^44:4,45:2
+@a^589^268:1
 @a^595^44:7,45:2
 @a^597^24:1,44:1
 @a^660^24:1,44:2
@@ -2729,7 +2744,9 @@ GoldScout-export 11^xglb0kmvu6v0^46
 @t^46^2:229
 @t^92^12:628
 @t^118^1:341
+@t^124^9:367
 @t^330^1:244
+@t^452^7:136
 @t^587^4:132
 @t^588^1:76
 @t^595^1:85
