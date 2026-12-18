@@ -1,20 +1,26 @@
-GoldScout-export 11^k72fkddtnt6t^3
+GoldScout-export 11^k72fkddtnt6t^4
 3103^4^0^6^7^1411^0.5752^0.7108^4^Makrura Clacker^1427:1:1,4887:2:2,6303:2:4^
 3104^4^0^6^7^1411^0.5363^0.8344^4^Makrura Shellhide^4873:1:1,4874:1:1,4887:1:1^
 3106^7^0^5^6^1411^0.5460^0.8178^7^Pygmy Surf Crawler^4873:3:3,4874:2:2,4888:5:5^
 3119^7^0^6^7^1411^0.4934^0.7998^7^Kolkar Drudge^1420:1:1,2589:2:3,2648:1:1,4870:2:2^
 3120^6^0^7^8^1411^0.4807^0.7972^6^Kolkar Outrunner^117:1:1,1181:1:1,2589:3:5,4870:3:3^
+3121^2^0^7^8^1411^0.6971^0.7333^2^Durotar Tiger^766:1:1,4814:1:1,4892:2:2^
 3124^13^0^3^3^1411^0.4205^0.6122^13^Scorpid Worker^1369:1:1,1377:1:1,2649:1:1,2654:2:2,4862:5:5,4867:4:4,7099:2:2,7100:3:3,7101:5:5^
 3129^2^0^6^7^1411^0.5911^0.5639^2^Kul Tiras Marine^2589:1:1^
 3183^1^0^5^5^1411^0.4279^0.5244^1^Yarrog Baneshadow^117:1:1,1370:1:1,4859:1:1^
 3192^2^0^8^8^1411^0.5935^0.5826^2^Lieutenant Benedict^4882:2:2^
+3205^1^0^10^10^1411^0.6744^0.8693^1^Zalazane^159:1:1,1411:1:1,4866:1:1^
 3281^1^0^4^4^1411^0.4060^0.6726^1^Sarkoth^3365:1:1,4905:1:1,7100:1:1^
 266850^2^0^5^6^1411^0.5169^0.6217^2^Ridgeshade Creeper^1476:1:1,2590:1:1,5465:1:1^
+268530^1^0^9^9^1411^0.6875^0.7143^1^Bloodtalon Matriarch^277128:1:1^
 @i^117^Tough Jerky
+@i^159^Refreshing Spring Water
+@i^766^Flanged Mace
 @i^1181^Scroll of Spirit
 @i^1369^Ragged Leather Belt
 @i^1370^Ragged Leather Bracers
 @i^1377^Frayed Gloves
+@i^1411^Withered Staff
 @i^1420^Worn Leather Bracers
 @i^1427^Patchwork Shoes
 @i^1476^Snapped Spider Limb
@@ -25,8 +31,10 @@ GoldScout-export 11^k72fkddtnt6t^3
 @i^2654^Flimsy Chain Pants
 @i^2934^Ruined Leather Scraps
 @i^3365^Frayed Bracers
+@i^4814^Discolored Fang
 @i^4859^Burning Blade Medallion
 @i^4862^Scorpid Worker Tail
+@i^4866^Zalazane's Head
 @i^4867^Broken Scorpid Leg
 @i^4870^Canvas Scraps
 @i^4873^Dry Hardened Barnacle
@@ -34,17 +42,22 @@ GoldScout-export 11^k72fkddtnt6t^3
 @i^4882^Benedict's Key
 @i^4887^Intact Makrura Eye
 @i^4888^Crawler Mucus
+@i^4892^Durotar Tiger Fur
 @i^4905^Sarkoth's Mangled Claw
 @i^5465^Small Spider Leg
 @i^6303^Raw Slitherskin Mackerel
 @i^7099^Severed Pincer
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
+@i^277128^Bloodtalon Matriarch Eggs
 @q^117^1:0:0
+@q^159^1:0:0
+@q^766^1:2:0
 @q^1181^1:0:0
 @q^1369^0:4:0
 @q^1370^0:4:0
 @q^1377^0:4:0
+@q^1411^0:2:0
 @q^1420^0:4:0
 @q^1427^0:4:0
 @q^1476^0:15:0
@@ -55,8 +68,10 @@ GoldScout-export 11^k72fkddtnt6t^3
 @q^2654^0:4:0
 @q^2934^1:7:1
 @q^3365^0:4:0
+@q^4814^0:15:0
 @q^4859^1:12:0
 @q^4862^1:12:0
+@q^4866^1:12:0
 @q^4867^0:15:0
 @q^4870^1:12:0
 @q^4873^0:15:0
@@ -64,12 +79,14 @@ GoldScout-export 11^k72fkddtnt6t^3
 @q^4882^1:13:0
 @q^4887^1:12:0
 @q^4888^1:12:0
+@q^4892^1:12:0
 @q^4905^1:12:0
 @q^5465^1:7:1
 @q^6303^1:7:1
 @q^7099^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
+@q^277128^1:12:0
 @m^1411^Durotar
 @c^6218^
 @c^6339^
@@ -158,19 +175,25 @@ GoldScout-export 11^k72fkddtnt6t^3
 @a^3106^311:1,330:4,331:2
 @a^3119^309:3,329:1,330:3
 @a^3120^309:3,329:3
+@a^3121^293:1,294:1
 @a^3124^228:2,248:9,249:2
 @a^3129^231:2
 @a^3183^208:1
 @a^3192^231:2
+@a^3205^353:1
 @a^3281^268:1
 @a^266850^250:2
+@a^268530^293:1
 @t^3103^3:153
 @t^3104^3:43
 @t^3106^6:113
 @t^3119^6:170
 @t^3120^6:50
+@t^3121^2:74
 @t^3124^12:603
 @t^3129^2:331
+@t^3205^1:198
 @t^266850^2:214
+@s^3121^1^4814:1:1
 @s^3124^4^2934:4:4
 @l^0^enUS
