@@ -1,4 +1,4 @@
-GoldScout-export 11^1srexrtxw1a0^12
+GoldScout-export 11^1srexrtxw1a0^13
 6^22^0^1^2^1429^0.4941^0.3620^22^Kobold Vermin^159:1:1,755:5:5,1366:2:2,1370:1:1,1376:1:1,1378:1:1,2589:8:8,2650:1:1,2653:1:1,4536:1:1,247834:1:1,247839:7:7^
 38^30^0^3^4^1429^0.5382^0.4923^30^Defias Thug^159:3:3,752:12:12,1377:1:1,2070:4:4,2211:3:3,2589:14:14,2653:1:1,2654:1:1^
 69^1^0^2^2^1429^0.4952^0.4555^1^Timber Wolf^750:1:1,1378:1:1,2672:1:1,4865:1:1^
@@ -6,7 +6,10 @@ GoldScout-export 11^1srexrtxw1a0^12
 94^7^0^5^6^1429^0.4186^0.5395^7^Defias Cutpurse^774:1:1,2070:1:1,2589:3:6,2653:1:1,2656:1:1^
 103^1^0^5^5^1429^0.5716^0.4751^1^Garrick Padfoot^182:1:1^
 257^9^0^3^3^1429^0.5071^0.3626^9^Kobold Worker^755:2:2,1369:1:1,2589:1:1,2649:1:1,2652:1:1,4536:2:2^
+285^13^0^6^7^1429^0.5522^0.6639^13^Murloc^779:3:3,1415:2:2,4560:1:1,6303:1:2,211787:1:1^
 299^2^0^1^1^1429^0.4815^0.4593^2^Young Wolf^750:2:2,1369:2:2,2672:1:1,4865:1:1,7073:1:1^
+525^2^0^5^6^1429^0.5443^0.6611^2^Mangy Wolf^^
+735^4^0^6^7^1429^0.5308^0.6651^4^Murloc Streamrunner^159:1:1,2773:1:1,211785:1:1^
 1783^12^0^50^51^1422^0.4480^0.7223^12^Skeletal Flayer^8766:1:1,8948:1:1,13821:1:1,14047:2:4^
 1784^5^0^51^52^1422^0.3785^0.5492^5^Skeletal Sorcerer^14047:2:3^
 1787^2^0^54^55^1422^0.4767^0.7084^2^Skeletal Executioner^8948:1:1,14047:1:2^
@@ -60,12 +63,14 @@ GoldScout-export 11^1srexrtxw1a0^12
 @i^752^Red Burlap Bandana
 @i^755^Melted Candle
 @i^774^Malachite
+@i^779^Shiny Seashell
 @i^1366^Ragged Leather Pants
 @i^1369^Ragged Leather Belt
 @i^1370^Ragged Leather Bracers
 @i^1376^Frayed Cloak
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
+@i^1415^Carpenter's Mallet
 @i^1464^Buzzard Talon
 @i^2070^Darnassian Bleu
 @i^2211^Bent Large Shield
@@ -78,6 +83,8 @@ GoldScout-export 11^1srexrtxw1a0^12
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
+@i^2773^Cracked Shortbow
+@i^3299^Fractured Canine
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
 @i^3938^Crochet Bracers
@@ -89,10 +96,12 @@ GoldScout-export 11^1srexrtxw1a0^12
 @i^4536^Shiny Red Apple
 @i^4552^Smooth Stone Chip
 @i^4557^Fiery Gland
+@i^4560^Fine Scimitar
 @i^4583^Thick Furry Mane
 @i^4603^Raw Spotted Yellowtail
 @i^4865^Ruined Pelt
 @i^5829^Razor-sharp Beak
+@i^6303^Raw Slitherskin Mackerel
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
 @i^6362^Raw Rockscale Cod
@@ -143,6 +152,8 @@ GoldScout-export 11^1srexrtxw1a0^12
 @i^19934^Large Scorpid Claw
 @i^19935^Empty Venom Sac
 @i^21228^Mithril Bound Trunk
+@i^211785^Scroll: CWAL
+@i^211787^Scroll: LOWER PING WHOMEVER
 @i^247834^Nibbled-On Book
 @i^247839^Stolen Book
 @i^247886^Sack of Picture Books
@@ -157,12 +168,14 @@ GoldScout-export 11^1srexrtxw1a0^12
 @q^752^1:12:0
 @q^755^0:15:0
 @q^774^2:7:1
+@q^779^0:15:0
 @q^1366^0:4:0
 @q^1369^0:4:0
 @q^1370^0:4:0
 @q^1376^0:4:0
 @q^1377^0:4:0
 @q^1378^0:4:0
+@q^1415^0:2:0
 @q^1464^0:15:0
 @q^2070^1:0:0
 @q^2211^0:4:0
@@ -175,6 +188,8 @@ GoldScout-export 11^1srexrtxw1a0^12
 @q^2654^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
+@q^2773^0:2:0
+@q^3299^0:15:0
 @q^3403^0:15:0
 @q^3404^1:7:1
 @q^3938^0:4:0
@@ -186,10 +201,12 @@ GoldScout-export 11^1srexrtxw1a0^12
 @q^4536^1:0:0
 @q^4552^0:15:0
 @q^4557^0:15:0
+@q^4560^1:2:0
 @q^4583^0:15:0
 @q^4603^1:7:1
 @q^4865^0:15:0
 @q^5829^0:15:0
+@q^6303^1:7:1
 @q^6358^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
@@ -240,6 +257,8 @@ GoldScout-export 11^1srexrtxw1a0^12
 @q^19934^0:15:0
 @q^19935^0:15:0
 @q^21228^1:15:0
+@q^211785^1:0:0
+@q^211787^1:0:0
 @q^247834^1:15:0
 @q^247839^1:12:0
 @q^247886^1:12:0
@@ -350,7 +369,10 @@ GoldScout-export 11^1srexrtxw1a0^12
 @a^94^208:7
 @a^103^191:1
 @a^257^129:3,150:6
+@a^285^270:4,271:9
 @a^299^189:2
+@a^525^250:1,291:1
+@a^735^270:3,291:1
 @a^1783^207:3,227:1,309:2,329:6
 @a^1784^207:3,227:2
 @a^1787^289:2
@@ -405,7 +427,10 @@ GoldScout-export 11^1srexrtxw1a0^12
 @t^94^6:51
 @t^103^1:39
 @t^257^9:211
+@t^285^13:848
 @t^299^2:40
+@t^525^2:120
+@t^735^3:2
 @t^1783^11:255
 @t^1784^5:177
 @t^1787^1:80
@@ -444,6 +469,7 @@ GoldScout-export 11^1srexrtxw1a0^12
 @f^2482^0^123^250^13446:1:1,13757:21:21,13758:7:7,13760:34:34,13889:57:57,13890:2:2,13901:1:1^134:1,154:122
 @s^69^4^750:3:3,2656:1:1,4865:2:2,7073:3:3,7074:1:1
 @s^299^3^750:2:2,4865:1:1,7073:1:1,7074:1:1
+@s^525^3^2672:3:3,3299:2:2
 @s^5982^1^1464:1:1,12037:1:1
 @s^5985^1^12037:1:1
 @s^5993^3^3403:3:3
