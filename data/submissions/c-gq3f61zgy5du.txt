@@ -1,4 +1,4 @@
-GoldScout-export 9^gq3f61zgy5du^43
+GoldScout-export 9^gq3f61zgy5du^44
 36^56^0^11^12^1436^0.5648^0.3544^56^Harvest Golem^732:18:18,814:24:24,816:2:2,1274:11:11,1509:1:1,1515:2:2,1516:2:2,1730:1:1,3374:2:2,7350:1:1,255007:20:20,255010:3:3^
 46^9^0^9^10^1429^0.7645^0.7522^9^Murloc Forager^779:3:3,1181:1:1,1415:1:1,6303:1:2,211787:1:1^
 92^20^0^39^40^1418^0.4130^0.8030^20^Rock Elemental^4552:2:2,4553:11:11,4784:8:8,7067:3:3,7848:5:5,7912:2:3,8150:6:6^
@@ -134,8 +134,11 @@ GoldScout-export 9^gq3f61zgy5du^43
 3749^2^0^24^25^1440^0.5391^0.6195^2^Foulweald Ursa^1818:1:1,2592:1:1^
 3750^10^0^23^24^1440^0.5250^0.6238^10^Foulweald Totemic^2592:2:3,4306:1:1,4538:1:1^
 3823^1^0^19^20^1440^0.2663^0.1423^1^Ghostpaw Runner^1015:1:1,3301:1:1^
+3917^14^0^23^25^1440^0.4949^0.7146^14^Befouled Water Elemental^5446:2:2,5447:3:3,5448:2:2,5451:2:2,9451:10:22,12220:5:5^
+3925^1^0^23^23^1440^0.3792^0.3613^1^Thistlefur Avenger^1798:1:1^
 3943^1^0^22^22^1440^0.0618^0.1369^1^Ruuzel^5445:1:1,17057:1:1^
 3944^1^0^20^21^1440^0.0774^0.1336^1^Wrathtail Priestess^5523:1:1^
+3987^1^0^25^25^1440^0.3787^0.3580^1^Dal Bloodclaw^2592:1:1,4538:1:1,5544:1:1^
 3988^7^0^19^20^1442^0.6323^0.5325^7^Venture Co. Operator^1179:1:1,2287:1:1,2589:2:4,2592:2:4,5734:1:1^
 3989^12^0^18^19^1442^0.6389^0.5497^12^Venture Co. Logger^1791:1:1,2589:1:1,2592:4:8,248682:1:1^
 3991^10^0^19^20^1442^0.6518^0.5480^10^Venture Co. Deforester^2589:2:4^
@@ -524,6 +527,10 @@ GoldScout-export 9^gq3f61zgy5du^43
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
 @i^5445^Ring of Zoram
+@i^5446^Broken Elemental Bracer
+@i^5447^Damaged Elemental Bracer
+@i^5448^Fractured Elemental Bracer
+@i^5451^Crushed Elemental Bracer
 @i^5463^Glowing Gem
 @i^5469^Strider Meat
 @i^5490^Wrathtail Head
@@ -531,6 +538,7 @@ GoldScout-export 9^gq3f61zgy5du^43
 @i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5533^Ilkrud Magthrull's Tome
+@i^5544^Dal Bloodclaw's Skull
 @i^5567^Silver Hook
 @i^5568^Smooth Pebble
 @i^5571^Small Black Pouch
@@ -596,6 +604,7 @@ GoldScout-export 9^gq3f61zgy5du^43
 @i^9290^Field Plate Helmet of Spirit
 @i^9355^Hoop Earring
 @i^9369^Iridescent Sprite Darter Wing
+@i^9451^Bubbling Water
 @i^9460^Grimtotem Horn
 @i^9528^Edana's Dark Heart
 @i^9530^Horn of Hatetalon
@@ -615,6 +624,7 @@ GoldScout-export 9^gq3f61zgy5du^43
 @i^12037^Mystery Meat
 @i^12203^Red Wolf Meat
 @i^12208^Tender Wolf Meat
+@i^12220^Intact Elemental Bracer
 @i^12237^Fine Crab Chunks
 @i^12982^Silver-linked Footguards
 @i^14115^Aboriginal Bands
@@ -933,6 +943,10 @@ GoldScout-export 9^gq3f61zgy5du^43
 @q^5429^0:15:0
 @q^5431^0:15:0
 @q^5445^1:12:0
+@q^5446^0:15:0
+@q^5447^0:15:0
+@q^5448^0:15:0
+@q^5451^0:15:0
 @q^5463^1:12:0
 @q^5469^1:7:1
 @q^5490^1:12:0
@@ -940,6 +954,7 @@ GoldScout-export 9^gq3f61zgy5du^43
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5533^1:12:0
+@q^5544^1:12:0
 @q^5567^0:15:0
 @q^5568^1:6:0
 @q^5571^1:1:0
@@ -1005,6 +1020,7 @@ GoldScout-export 9^gq3f61zgy5du^43
 @q^9290^2:4:0
 @q^9355^0:15:0
 @q^9369^1:12:0
+@q^9451^1:0:0
 @q^9460^1:12:0
 @q^9528^1:12:0
 @q^9530^1:12:0
@@ -1024,6 +1040,7 @@ GoldScout-export 9^gq3f61zgy5du^43
 @q^12037^1:7:1
 @q^12203^1:7:1
 @q^12208^1:7:1
+@q^12220^1:12:0
 @q^12237^1:12:0
 @q^12982^3:4:0
 @q^14115^1:4:0
@@ -2567,8 +2584,11 @@ GoldScout-export 9^gq3f61zgy5du^43
 @a^3749^250:2
 @a^3750^250:10
 @a^3823^45:1
+@a^3917^269:3,270:1,289:7,290:3
+@a^3925^147:1
 @a^3943^41:1
 @a^3944^41:1
+@a^3987^147:1
 @a^3988^212:6,213:1
 @a^3989^212:4,213:2,232:3,233:3
 @a^3991^212:2,213:3,232:2,233:3
@@ -2771,7 +2791,9 @@ GoldScout-export 9^gq3f61zgy5du^43
 @t^3746^1:65
 @t^3749^2:63
 @t^3750^9:443
+@t^3917^13:1064
 @t^3943^1:156
+@t^3987^1:25
 @t^3988^7:303
 @t^3989^11:246
 @t^3991^10:311
