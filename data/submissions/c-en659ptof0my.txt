@@ -1,4 +1,4 @@
-GoldScout-export 11^en659ptof0my^1
+GoldScout-export 11^en659ptof0my^2
 5649^4^0^0^0^0^0.0000^0.0000^0^^1520:2:2,4025:1:1,4338:1:2,9242:1:1^
 5650^4^0^0^0^0^0.0000^0.0000^0^^1520:2:2,4306:1:1,4338:1:3,8151:1:1,9523:2:2^
 7246^5^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4338:2:3,7909:1:1,8151:1:1,8749:1:1,9242:1:1,9523:2:2^
@@ -7,12 +7,19 @@ GoldScout-export 11^en659ptof0my^1
 7272^1^0^0^0^0^0.0000^0.0000^0^^9523:1:2,274638:1:1^
 7286^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1^
 7795^1^0^0^0^0^0.0000^0.0000^0^^274653:1:1^
+14280^1^0^27^27^1424^0.8455^0.4763^1^Big Samras^282717:1:1^
+@i^878^Fist-sized Spinneret
+@i^1081^Crisp Spider Meat
 @i^1520^Troll Sweat
+@i^2251^Gooey Spider Leg
+@i^2940^Bloody Bear Paw
+@i^3730^Big Bear Meat
 @i^3967^Thick Leather Shoulderpads
 @i^4025^Balanced Long Bow
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4637^Steel Lockbox
+@i^7096^Plucked Feather
 @i^7909^Aquamarine
 @i^8151^Flask of Mojo
 @i^8749^Crochet Hat
@@ -22,12 +29,19 @@ GoldScout-export 11^en659ptof0my^1
 @i^252920^Pattern: Skirmisher's Mail Gauntlets
 @i^274638^Sandfury Pauldrons
 @i^274653^Deep Ritual Girdle
+@i^282717^Durable Bearhide Pauldrons
+@q^878^0:7:0
+@q^1081^1:7:1
 @q^1520^0:15:0
+@q^2251^1:7:1
+@q^2940^0:15:0
+@q^3730^1:7:1
 @q^3967^0:4:0
 @q^4025^0:2:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4637^2:15:0
+@q^7096^0:15:0
 @q^7909^2:7:1
 @q^8151^1:7:1
 @q^8749^0:4:0
@@ -37,6 +51,8 @@ GoldScout-export 11^en659ptof0my^1
 @q^252920^3:9:0
 @q^274638^3:4:0
 @q^274653^3:4:0
+@q^282717^2:4:0
+@m^1424^Hillsbrad Foothills
 @c^118^
 @c^724^
 @c^733^
@@ -795,4 +811,9 @@ GoldScout-export 11^en659ptof0my^1
 @c^279981^
 @c^279982^
 @c^286152^
+@a^14280^196:1
+@s^2349^3^878:1:1,1081:2:2,2251:1:1
+@s^2356^2^2940:2:2,3730:2:2
+@s^2957^1^7096:1:1
+@r^14280^rare
 @l^0^enUS

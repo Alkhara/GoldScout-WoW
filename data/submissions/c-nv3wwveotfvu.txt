@@ -1,4 +1,11 @@
-GoldScout-export 9^nv3wwveotfvu^23
+GoldScout-export 9^nv3wwveotfvu^25
+6^10^0^1^2^1429^0.5000^0.3641^10^Kobold Vermin^755:1:1,1376:2:2,2589:5:5,247834:2:2^
+38^29^0^3^4^1429^0.5291^0.4926^29^Defias Thug^752:12:12,805:1:1,1367:1:1,1368:1:1,1376:1:1,1378:2:2,2070:3:3,2589:8:8,2649:2:2,2653:1:1,2654:1:1,3363:1:1,4496:1:1^
+69^2^0^2^2^1429^0.4619^0.4005^2^Timber Wolf^750:1:1,1367:1:1,4865:1:1,7073:1:1,7074:1:1^
+80^11^0^3^4^1429^0.4845^0.2919^11^Kobold Laborer^159:3:3,755:5:5,1368:1:1,2210:1:1,2589:3:3,2652:1:1^
+103^1^0^5^5^1429^0.5731^0.4838^1^Garrick Padfoot^182:1:1^
+257^5^0^3^3^1429^0.4738^0.3445^5^Kobold Worker^755:2:2,1364:1:1,1372:1:1,1376:1:1,1380:1:1,2589:3:3^
+299^8^0^1^1^1429^0.4635^0.3937^8^Young Wolf^750:7:7,1366:1:1,1370:1:1,1377:1:1,2672:1:1,4865:3:3,7073:2:2,7074:3:3^
 2639^1^0^45^46^1425^0.4377^0.6688^1^Vilebranch Axe Thrower^9259:1:1^
 2649^5^0^40^41^1425^0.2283^0.5771^5^Witherbark Scalper^1520:1:1,4306:1:2,4338:1:2,4599:1:1,8151:1:1,9259:3:3^
 2650^4^0^41^42^1425^0.2306^0.5731^4^Witherbark Zealot^1520:3:3,4338:1:2,8151:1:1,9259:2:2^
@@ -238,6 +245,10 @@ GoldScout-export 9^nv3wwveotfvu^23
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^182^Garrick's Head
+@i^750^Tough Wolf Meat
+@i^752^Red Burlap Bandana
+@i^755^Melted Candle
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
 @i^774^Malachite
@@ -245,9 +256,16 @@ GoldScout-export 9^nv3wwveotfvu^23
 @i^818^Tigerseye
 @i^828^Small Blue Pouch
 @i^1074^Hard Spider Leg Tip
+@i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
+@i^1367^Ragged Leather Boots
+@i^1368^Ragged Leather Gloves
+@i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
 @i^1376^Frayed Cloak
+@i^1377^Frayed Gloves
 @i^1378^Frayed Pants
+@i^1380^Frayed Robe
 @i^1411^Withered Staff
 @i^1412^Crude Bastard Sword
 @i^1415^Carpenter's Mallet
@@ -264,7 +282,9 @@ GoldScout-export 9^nv3wwveotfvu^23
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1994^Ebonclaw Reaver of the Bandit
+@i^2070^Darnassian Bleu
 @i^2140^Carving Knife of Spirit
+@i^2210^Battered Buckler
 @i^2449^Earthroot
 @i^2450^Briarthorn
 @i^2589^Linen Cloth
@@ -273,6 +293,7 @@ GoldScout-export 9^nv3wwveotfvu^23
 @i^2644^Loose Chain Cloak
 @i^2649^Flimsy Chain Belt
 @i^2652^Flimsy Chain Cloak
+@i^2653^Flimsy Chain Gloves
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
@@ -324,6 +345,7 @@ GoldScout-export 9^nv3wwveotfvu^23
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
 @i^4422^Scroll of Stamina III
+@i^4496^Small Brown Pouch
 @i^4536^Shiny Red Apple
 @i^4544^Mulgore Spice Bread
 @i^4552^Smooth Stone Chip
@@ -505,6 +527,7 @@ GoldScout-export 9^nv3wwveotfvu^23
 @i^213543^Scroll: UPDOG
 @i^213545^Scroll: PEATCHY ATTAX
 @i^213546^Scroll: SHOOBEEDOOP
+@i^247834^Nibbled-On Book
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
@@ -557,6 +580,10 @@ GoldScout-export 9^nv3wwveotfvu^23
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^182^1:12:0
+@q^750^1:12:0
+@q^752^1:12:0
+@q^755^0:15:0
 @q^769^1:7:1
 @q^770^0:15:0
 @q^774^2:7:1
@@ -564,9 +591,16 @@ GoldScout-export 9^nv3wwveotfvu^23
 @q^818^2:7:1
 @q^828^1:1:0
 @q^1074^0:15:0
+@q^1364^0:4:0
 @q^1366^0:4:0
+@q^1367^0:4:0
+@q^1368^0:4:0
+@q^1370^0:4:0
+@q^1372^0:4:0
 @q^1376^0:4:0
+@q^1377^0:4:0
 @q^1378^0:4:0
+@q^1380^0:4:0
 @q^1411^0:2:0
 @q^1412^0:2:0
 @q^1415^0:2:0
@@ -583,7 +617,9 @@ GoldScout-export 9^nv3wwveotfvu^23
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1994^2:2:0
+@q^2070^1:0:0
 @q^2140^2:2:0
+@q^2210^0:4:0
 @q^2449^1:7:1
 @q^2450^1:7:1
 @q^2589^1:7:1
@@ -592,6 +628,7 @@ GoldScout-export 9^nv3wwveotfvu^23
 @q^2644^0:4:0
 @q^2649^0:4:0
 @q^2652^0:4:0
+@q^2653^0:4:0
 @q^2654^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
@@ -643,6 +680,7 @@ GoldScout-export 9^nv3wwveotfvu^23
 @q^4337^1:7:1
 @q^4338^1:7:1
 @q^4422^1:0:0
+@q^4496^1:1:0
 @q^4536^1:0:0
 @q^4544^1:0:0
 @q^4552^0:15:0
@@ -824,6 +862,7 @@ GoldScout-export 9^nv3wwveotfvu^23
 @q^213543^1:0:0
 @q^213545^1:0:0
 @q^213546^1:0:0
+@q^247834^1:15:0
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248692^1:0:1
@@ -878,6 +917,7 @@ GoldScout-export 9^nv3wwveotfvu^23
 @m^1418^Badlands
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
+@m^1429^Elwynn Forest
 @m^1434^Stranglethorn Vale
 @m^1443^Desolace
 @m^1444^Feralas
@@ -2198,6 +2238,13 @@ GoldScout-export 9^nv3wwveotfvu^23
 @c^279985^
 @c^279987^
 @c^286152^
+@a^6^149:6,150:4
+@a^38^190:19,191:3,210:7
+@a^69^149:1,169:1
+@a^80^109:8,129:3
+@a^103^191:1
+@a^257^129:3,149:2
+@a^299^149:4,169:4
 @a^2639^268:1
 @a^2649^224:5
 @a^2650^224:4
@@ -2362,6 +2409,13 @@ GoldScout-export 9^nv3wwveotfvu^23
 @a^263380^210:1
 @a^268558^247:1
 @a^270664^267:1
+@t^6^10:510
+@t^38^29:648
+@t^69^2:28
+@t^80^2:70
+@t^103^1:22
+@t^257^1:18
+@t^299^6:76
 @t^2639^1:118
 @t^2649^4:126
 @t^2650^4:80
