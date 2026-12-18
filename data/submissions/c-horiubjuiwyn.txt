@@ -1,4 +1,4 @@
-GoldScout-export 11^horiubjuiwyn^9
+GoldScout-export 11^horiubjuiwyn^10
 157^4^0^14^15^1436^0.4527^0.4681^4^Goretusk^723:2:2,731:3:3,769:2:4,2677:2:2,3171:1:1,3172:1:1,4690:1:1,9755:1:1^
 454^1^0^12^12^1436^0.4787^0.4102^1^Young Goretusk^731:1:1,2677:1:1^
 589^2^0^14^15^1436^0.4346^0.6807^2^Defias Pillager^211787:1:1^
@@ -18,7 +18,9 @@ GoldScout-export 11^horiubjuiwyn^9
 5228^2^0^0^0^0^0.0000^0.0000^0^^20763:2:2^
 5256^2^0^0^0^0^0.0000^0.0000^0^^3940:1:1,4338:1:3,8152:2:2^
 5259^8^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4026:1:1,4338:1:4,8152:1:1,248695:1:1^
+5262^3^0^49^50^1444^0.4427^0.1738^3^Groddoc Thunderer^2799:2:2,6259:3:3^
 5267^3^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4338:1:3,6149:1:1,248699:1:1^
+5268^3^0^41^42^1444^0.8261^0.4503^3^Ironfur Bear^6258:3:3,11408:1:1^
 5270^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4338:1:2^
 5271^5^0^0^0^0^0.0000^0.0000^0^^1520:3:3,3928:1:1,3987:1:1,4338:1:3,8266:1:1^
 5277^3^0^0^0^0^0.0000^0.0000^0^^3995:1:1,4025:1:1^
@@ -126,6 +128,7 @@ GoldScout-export 11^horiubjuiwyn^9
 @i^2100^Precisely Calibrated Boomstick
 @i^2453^Bruiseweed
 @i^2677^Boar Ribs
+@i^2799^Gorilla Fang
 @i^3171^Broken Boar Tusk
 @i^3172^Boar Intestines
 @i^3357^Liferoot
@@ -156,6 +159,8 @@ GoldScout-export 11^horiubjuiwyn^9
 @i^4025^Balanced Long Bow
 @i^4026^Sentinel Musket
 @i^4034^Stone of the Tides
+@i^4096^Coarse Gorilla Hair
+@i^4099^Tuft of Gorilla Hair
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4583^Thick Furry Mane
@@ -174,6 +179,8 @@ GoldScout-export 11^horiubjuiwyn^9
 @i^6149^Greater Mana Potion
 @i^6212^Head of Jammal'an
 @i^6257^Roc Gizzard
+@i^6258^Ironfur Liver
+@i^6259^Groddoc Liver
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6889^Small Egg
@@ -223,6 +230,7 @@ GoldScout-export 11^horiubjuiwyn^9
 @i^11316^Bloodpetal
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
+@i^11408^Bear Jaw
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
 @i^11509^Ravasaur Pheromone Gland
@@ -300,6 +308,7 @@ GoldScout-export 11^horiubjuiwyn^9
 @q^2100^4:2:0
 @q^2453^1:7:1
 @q^2677^1:7:1
+@q^2799^1:12:0
 @q^3171^0:15:0
 @q^3172^1:7:1
 @q^3357^1:7:1
@@ -330,6 +339,8 @@ GoldScout-export 11^horiubjuiwyn^9
 @q^4025^0:2:0
 @q^4026^0:2:0
 @q^4034^1:12:0
+@q^4096^1:15:0
+@q^4099^0:15:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4583^0:15:0
@@ -348,6 +359,8 @@ GoldScout-export 11^horiubjuiwyn^9
 @q^6149^1:0:0
 @q^6212^1:12:0
 @q^6257^1:12:0
+@q^6258^1:12:0
+@q^6259^1:12:0
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6889^1:7:1
@@ -397,6 +410,7 @@ GoldScout-export 11^horiubjuiwyn^9
 @q^11316^1:12:0
 @q^11386^0:15:0
 @q^11387^0:15:0
+@q^11408^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
 @q^11509^1:12:0
@@ -467,6 +481,7 @@ GoldScout-export 11^horiubjuiwyn^9
 @m^1425^The Hinterlands
 @m^1434^Stranglethorn Vale
 @m^1436^Westfall
+@m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1449^Un'Goro Crater
@@ -1039,6 +1054,8 @@ GoldScout-export 11^horiubjuiwyn^9
 @a^4196^167:13
 @a^4466^249:1
 @a^4467^269:3
+@a^5262^28:1,69:1,88:1
+@a^5268^176:1,196:2
 @a^5423^192:1
 @a^5429^168:2,169:1
 @a^5456^147:1,167:1
@@ -1077,6 +1094,8 @@ GoldScout-export 11^horiubjuiwyn^9
 @t^2928^1:63
 @t^4196^13:174
 @t^4467^1:479
+@t^5262^1:245
+@t^5268^2:111
 @t^5456^1:53
 @t^5457^1:6
 @t^5458^1:49
@@ -1097,6 +1116,8 @@ GoldScout-export 11^horiubjuiwyn^9
 @t^9683^2:217
 @s^1109^1^6889:1:1
 @s^5259^2^213546:2:2
+@s^5262^13^2799:8:8,4096:3:3,4099:7:7
+@s^5268^1^11408:1:1
 @s^5270^1^1520:1:1
 @s^5283^1^213543:1:1
 @s^5424^1^19936:1:1

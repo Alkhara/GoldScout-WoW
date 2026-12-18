@@ -1,4 +1,4 @@
-GoldScout-export 11^8srx75xenj6p^51
+GoldScout-export 11^8srx75xenj6p^52
 3^3^0^24^25^1431^0.2380^0.3836^3^Comecarnes^887:1:1,2592:2:3,4606:2:2^
 202^10^0^23^24^1431^0.2079^0.4447^10^Horror esquelético^929:1:1,2592:1:1,4606:1:1^
 210^1^0^26^27^1431^0.2280^0.3373^1^Masticahuesos Oseral^^
@@ -269,6 +269,16 @@ GoldScout-export 11^8srx75xenj6p^51
 8567^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2,10774:1:1^
 8996^9^0^42^43^1446^0.6086^0.3594^9^Esbirro abisario^^
 9396^1^0^41^43^1446^0.5988^0.3037^1^Aporreador de tierra^4784:1:1,7912:1:2^
+11318^6^0^0^0^0^0.0000^0.0000^0^^1179:1:1,1497:1:1,2287:1:1,2589:3:6,3302:1:1,15011:1:1^
+11320^1^0^0^0^0^0.0000^0.0000^0^^4566:1:1^
+11321^3^0^0^0^0^0.0000^0.0000^0^^3288:1:1,3302:1:1,15309:1:1^
+11322^9^0^0^0^0^0.0000^0.0000^0^^1499:1:1,2589:2:5,4570:1:1,6347:1:1,14395:1:1,14396:1:1,15301:1:1^
+11323^4^0^0^0^0^0.0000^0.0000^0^^1510:1:1,2589:1:2,15210:1:1,15306:1:1^
+11324^1^0^0^0^0^0.0000^0.0000^0^^^
+11517^1^0^0^0^0^0.0000^0.0000^0^^272999:1:1^
+11518^1^0^0^0^0^0.0000^0.0000^0^^14151:1:1^
+11519^1^0^0^0^0^0.0000^0.0000^0^^273005:1:1^
+11520^1^0^0^0^0^0.0000^0.0000^0^^14540:1:1^
 12046^1^0^49^49^1446^0.4146^0.5777^1^Gor'marok el Devastador^^
 12138^1^0^12^12^1413^0.4202^0.6085^1^Garraluna^2287:1:1^
 14661^1^0^47^47^1444^0.7338^0.6322^1^Aguijolatigador^6302:1:1,18961:1:1,18962:1:1^
@@ -339,6 +349,7 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^929^Poción de curación
 @i^1074^Punta de pata de araña dura
 @i^1081^Carne de araña crujiente
+@i^1179^Leche fría como el hielo
 @i^1181^Pergamino de Espíritu
 @i^1205^Zumo de melón
 @i^1368^Guantes de cuero harapiento
@@ -362,6 +373,9 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^1430^Guantes de retales
 @i^1464^Talón de águila ratonera
 @i^1477^Pergamino de Agilidad II
+@i^1497^Capa percal
+@i^1499^Pantalones percal
+@i^1510^Martillo pesado
 @i^1519^Oreja Sangrapellejo
 @i^1520^Sudor trol
 @i^1523^Garrote de piedra enorme
@@ -428,8 +442,10 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^3233^Saco de pellejo gnoll
 @i^3284^Botas tribales
 @i^3287^Pantalones tribales
+@i^3288^Jubón tribal
 @i^3299^Canino fracturado
 @i^3300^Pata de conejo
+@i^3302^Botas de agua estancada
 @i^3363^Cinturón deshilachado
 @i^3365^Brazales deshilachados
 @i^3373^Brazales de retales
@@ -439,7 +455,9 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^3404^Ala de águila ratonera
 @i^3419^Rosa roja
 @i^3667^Carne de crocolisco tierna
+@i^3669^Goo gelatinoso
 @i^3671^Calavera inerte
+@i^3676^Icor baboso
 @i^3685^Huevo de raptor
 @i^3771^Pata de cero salvaje
 @i^3778^Arco compuesto tenso
@@ -538,6 +556,8 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^4555^Cola escamada espesa
 @i^4560^Cimitarra fina
 @i^4562^Hacha severa de sanación
+@i^4566^Bastón de guerra robusto de fuerza
+@i^4570^Gran maza de madera de abedul de espíritu
 @i^4580^Colmillo de dientes de sable
 @i^4582^Cola tupida suave
 @i^4583^Melena espesa
@@ -631,6 +651,7 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^6302^Ala de insecto delicada
 @i^6303^Caballa suave cruda
 @i^6308^Siluro mostacherizo crudo
+@i^6347^Fórmula: encantar brazal: fuerza menor
 @i^6420^Botas con inscripciones
 @i^6422^Yelmo con inscripciones
 @i^6438^Brazal elemental mate
@@ -728,9 +749,15 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^14088^Capa perlada
 @i^14089^Guantes perlados
 @i^14095^Sortijas nativas
+@i^14151^Hoja de canto
 @i^14258^Cordón de tejido de sangre del anciano
 @i^14268^Puños de Gaea del canalizador
+@i^14395^Hechizos de las Sombras
+@i^14396^Encantamientos desde el infierno
+@i^14540^Corazón de Taragaman el Hambriento
 @i^15003^Cinturón primigenio
+@i^15011^Cordón lupino de aguante
+@i^15210^Espada corta de asaltante de sanación
 @i^15213^Hoja de mercenario del bandido
 @i^15232^Cuchilla para picar del bandido
 @i^15234^Guadaña superior del mono
@@ -738,6 +765,9 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^15244^Hoja de cuchilla de magia
 @i^15261^Rama de secuoya de protección contra la Escarcha
 @i^15299^Manteo de grisezno
+@i^15301^Zapatillas griseznas
+@i^15306^Ataduras ferales de poder
+@i^15309^Capa feral del halcón
 @i^15602^Corona antigua de fuerza
 @i^15615^Casco de vínculo de huesos del médico
 @i^16883^Caja de trastos desgastada
@@ -792,6 +822,8 @@ GoldScout-export 11^8srx75xenj6p^51
 @i^271776^Veneno de víbora del claro
 @i^271778^Pico de zancudo intacto
 @i^271793^Pluma de águila ratonera de las llanuras
+@i^272999^Ballesta barbárica
+@i^273005^Capa de piel de sátiro
 @i^278186^Broche pulido reluciente
 @i^278225^Seda de araña quirúrgica
 @i^279913^Cabeza de Ti'ik
@@ -814,6 +846,7 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^929^1:0:0
 @q^1074^0:15:0
 @q^1081^1:7:1
+@q^1179^1:0:0
 @q^1181^1:0:0
 @q^1205^1:0:0
 @q^1368^0:4:0
@@ -837,6 +870,9 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^1430^0:4:0
 @q^1464^0:15:0
 @q^1477^1:0:0
+@q^1497^0:4:0
+@q^1499^0:4:0
+@q^1510^0:2:0
 @q^1519^1:12:0
 @q^1520^0:15:0
 @q^1523^2:2:0
@@ -903,8 +939,10 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^3233^1:1:0
 @q^3284^1:4:0
 @q^3287^2:4:0
+@q^3288^2:4:0
 @q^3299^0:15:0
 @q^3300^0:15:0
+@q^3302^2:4:0
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3373^0:4:0
@@ -914,7 +952,9 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^3404^1:7:1
 @q^3419^1:4:0
 @q^3667^1:7:1
+@q^3669^0:15:0
 @q^3671^0:15:0
+@q^3676^0:15:0
 @q^3685^1:7:1
 @q^3771^1:0:0
 @q^3778^0:2:0
@@ -1013,6 +1053,8 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^4555^0:15:0
 @q^4560^1:2:0
 @q^4562^2:2:0
+@q^4566^2:2:0
+@q^4570^2:2:0
 @q^4580^0:15:0
 @q^4582^1:12:0
 @q^4583^0:15:0
@@ -1106,6 +1148,7 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^6302^0:15:0
 @q^6303^1:7:1
 @q^6308^1:7:1
+@q^6347^2:9:0
 @q^6420^2:4:0
 @q^6422^2:4:0
 @q^6438^0:15:0
@@ -1203,9 +1246,15 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^14088^1:4:0
 @q^14089^1:4:0
 @q^14095^1:4:0
+@q^14151^3:2:0
 @q^14258^2:4:0
 @q^14268^2:4:0
+@q^14395^1:12:0
+@q^14396^1:12:0
+@q^14540^1:12:0
 @q^15003^1:4:0
+@q^15011^2:4:0
+@q^15210^2:2:0
 @q^15213^2:2:0
 @q^15232^2:2:0
 @q^15234^2:2:0
@@ -1213,6 +1262,9 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^15244^2:2:0
 @q^15261^2:2:0
 @q^15299^1:4:0
+@q^15301^1:4:0
+@q^15306^2:4:0
+@q^15309^2:4:0
 @q^15602^2:4:0
 @q^15615^2:4:0
 @q^16883^1:15:0
@@ -1267,6 +1319,8 @@ GoldScout-export 11^8srx75xenj6p^51
 @q^271776^1:12:0
 @q^271778^1:12:0
 @q^271793^1:12:0
+@q^272999^3:2:0
+@q^273005^3:4:0
 @q^278186^1:12:0
 @q^278225^1:12:0
 @q^279913^1:12:0
@@ -3414,6 +3468,7 @@ GoldScout-export 11^8srx75xenj6p^51
 @s^5456^5^6300:1:1,6302:4:4
 @s^5457^1^6300:1:1
 @s^5459^1^6300:1:1
+@s^11320^2^3669:1:1,3676:2:2
 @s^255851^13^769:10:10,2295:4:4,3403:3:3
 @s^268558^2^2318:1:1,2934:1:1
 @s^268831^2^4582:1:1,4583:1:1
