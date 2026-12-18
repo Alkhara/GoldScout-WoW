@@ -1,4 +1,4 @@
-GoldScout-export 11^ypubufhjwgg6^37
+GoldScout-export 11^ypubufhjwgg6^38
 1501^8^0^1^1^1420^0.3125^0.6253^8^Mindless Zombie^1380:1:1,2589:2:2^
 1502^9^0^1^2^1420^0.3194^0.6208^9^Wretched Zombie^1370:1:1,2589:2:2,2651:1:1,2656:1:1,4604:4:4^
 1504^10^0^2^3^1420^0.2871^0.5856^10^Young Night Web Spider^1366:1:1,1476:2:2,2649:1:1,2654:2:2,7100:3:3,7101:6:6^
@@ -215,6 +215,10 @@ GoldScout-export 11^ypubufhjwgg6^37
 4070^3^0^20^21^1442^0.6391^0.3981^3^Venture Co. Builder^2589:1:1,2592:2:4^
 4073^1^0^23^23^1442^0.6507^0.4694^1^XT 4^1777:1:1,4306:1:1^
 4074^1^0^23^23^1442^0.6992^0.5673^1^XT 9^^
+4093^1^0^25^26^1441^0.4298^0.3597^1^Galak Wrangler^2592:1:2^
+4094^6^0^24^25^1441^0.4565^0.4082^6^Galak Scout^3770:1:1,4306:1:2,248705:1:1^
+4096^3^0^24^24^1441^0.4587^0.4133^3^Galak Windchaser^4306:1:2^
+4111^1^0^26^26^1441^0.3503^0.2775^1^Gravelsnout Kobold^^
 4128^4^0^22^23^1413^0.4597^0.7638^4^Hecklefang Stalker^^
 4196^11^0^21^22^1413^0.4370^0.7039^11^Silithid Swarm^^
 4202^1^0^27^27^1442^0.6431^0.3933^1^Gerenzo Wrenchwhistle^5736:1:1^
@@ -730,6 +734,7 @@ GoldScout-export 11^ypubufhjwgg6^37
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248703^Waylaid Crate: Apprentice Ingots
+@i^248705^Waylaid Crate: Journeyman Fabrics
 @i^250187^Recipe: Tasty Raptor Bites
 @i^251347^Plans: Protector's Chain Leggings
 @i^252775^Pattern: Stormrider's Leather Armor
@@ -1183,6 +1188,7 @@ GoldScout-export 11^ypubufhjwgg6^37
 @q^248698^1:0:1
 @q^248702^2:0:1
 @q^248703^2:0:1
+@q^248705^2:0:1
 @q^250187^1:9:0
 @q^251347^3:9:0
 @q^252775^3:9:0
@@ -1215,6 +1221,7 @@ GoldScout-export 11^ypubufhjwgg6^37
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1440^Ashenvale
+@m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
 @m^1449^Un'Goro Crater
 @m^1451^Silithus
@@ -2154,6 +2161,10 @@ GoldScout-export 11^ypubufhjwgg6^37
 @a^4070^152:2,172:1
 @a^4073^193:1
 @a^4074^233:1
+@a^4093^148:1
+@a^4094^148:1,169:5
+@a^4096^169:3
+@a^4111^107:1
 @a^4128^308:1,309:3
 @a^4196^268:6,288:5
 @a^4202^152:1
@@ -2384,6 +2395,9 @@ GoldScout-export 11^ypubufhjwgg6^37
 @t^4067^9:337
 @t^4070^3:284
 @t^4073^1:299
+@t^4093^1:125
+@t^4094^2:68
+@t^4096^2:2
 @t^4128^4:136
 @t^4196^9:524
 @t^4202^1:29

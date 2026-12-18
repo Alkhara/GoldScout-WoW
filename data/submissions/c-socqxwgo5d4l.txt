@@ -1,4 +1,4 @@
-GoldScout-export 11^socqxwgo5d4l^33
+GoldScout-export 11^socqxwgo5d4l^36
 766^1^0^40^40^1435^0.7848^0.7242^1^Tangled Horror^^
 1793^2^0^54^55^1422^0.5386^0.6456^2^Rotting Ghoul^^
 1796^1^0^55^55^1422^0.5319^0.6320^1^Freezing Ghoul^8948:1:1^
@@ -358,6 +358,8 @@ GoldScout-export 11^socqxwgo5d4l^33
 249551^23^0^60^60^2482^0.7602^0.3236^23^Blackthorne Cultist^7910:1:1,8952:1:1,13821:1:1,14047:12:21,273832:1:1^
 250023^4^0^0^0^0^0.0000^0.0000^0^^4425:1:1,8754:1:1,249695:1:1,274964:2:2^
 250027^6^0^0^0^0^0.0000^0.0000^0^^14309:1:1,14498:1:1,15185:1:1,15264:1:1,274964:1:1^
+250873^5^0^1^1^2521^0.4401^0.2739^5^Juvenile Vuldren^2649:1:1,2672:1:1,7073:1:1^
+251169^8^0^1^1^2521^0.4482^0.2789^8^Pesky Cirrusfly^1374:1:1,1376:1:1,1380:1:1,3363:1:1,251927:6:6,251928:2:2^
 252063^26^0^56^57^2482^0.2986^0.6588^26^Deadwood Den Guardian^8952:1:1,14047:4:11,263439:11:11^
 252096^34^0^56^57^2482^0.2978^0.6648^34^Deadwood Fel-Tender^3973:1:1,8952:1:1,13820:1:1,14047:11:24,263439:15:15^
 252116^25^0^56^57^2482^0.2835^0.6592^25^Deadwood Totemic^8766:1:1,8952:1:1,13444:1:1,14047:9:24,263439:7:7^
@@ -454,12 +456,20 @@ GoldScout-export 11^socqxwgo5d4l^33
 280427^1^0^55^55^1447^0.3595^0.2621^1^Legashi Satyr^274964:1:1^
 @i^556^Buzzard Beak
 @i^1074^Hard Spider Leg Tip
+@i^1366^Ragged Leather Pants
+@i^1374^Frayed Shoes
+@i^1376^Frayed Cloak
+@i^1380^Frayed Robe
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^1688^Long Soft Tail
 @i^2449^Earthroot
+@i^2649^Flimsy Chain Belt
 @i^2663^Ribbly's Bandolier
+@i^2672^Stringy Wolf Meat
+@i^2934^Ruined Leather Scraps
 @i^3357^Liferoot
+@i^3363^Frayed Belt
 @i^3404^Buzzard Wing
 @i^3818^Fadeleaf
 @i^3857^Coal
@@ -517,6 +527,7 @@ GoldScout-export 11^socqxwgo5d4l^33
 @i^4608^Raw Black Truffle
 @i^4638^Reinforced Steel Lockbox
 @i^4787^Burning Pitch
+@i^4865^Ruined Pelt
 @i^5113^Mark of the Syndicate
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
@@ -537,6 +548,8 @@ GoldScout-export 11^socqxwgo5d4l^33
 @i^6826^Brilliant Scale
 @i^7068^Elemental Fire
 @i^7070^Elemental Water
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7076^Essence of Earth
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
@@ -1058,6 +1071,8 @@ GoldScout-export 11^socqxwgo5d4l^33
 @i^249692^Head of Varrox Bleakhoof
 @i^249695^Fel-Tainted Flesh
 @i^251446^Plans: Blessed Plate Chest
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
 @i^252868^Pattern: Skulker's Leather Gauntlets
 @i^252869^Pattern: Warden's Leather Gauntlets
 @i^252890^Pattern: Blue Suede Hat
@@ -1174,12 +1189,20 @@ GoldScout-export 11^socqxwgo5d4l^33
 @i^282028^Broken Frond of Celastrus
 @q^556^0:15:0
 @q^1074^0:15:0
+@q^1366^0:4:0
+@q^1374^0:4:0
+@q^1376^0:4:0
+@q^1380^0:4:0
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^1688^0:15:0
 @q^2449^1:7:1
+@q^2649^0:4:0
 @q^2663^2:11:0
+@q^2672^1:7:1
+@q^2934^1:7:1
 @q^3357^1:7:1
+@q^3363^0:4:0
 @q^3404^1:7:1
 @q^3818^1:7:1
 @q^3857^1:7:1
@@ -1237,6 +1260,7 @@ GoldScout-export 11^socqxwgo5d4l^33
 @q^4608^1:0:0
 @q^4638^2:15:0
 @q^4787^0:15:0
+@q^4865^0:15:0
 @q^5113^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
@@ -1257,6 +1281,8 @@ GoldScout-export 11^socqxwgo5d4l^33
 @q^6826^0:15:0
 @q^7068^1:7:1
 @q^7070^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7076^2:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
@@ -1778,6 +1804,8 @@ GoldScout-export 11^socqxwgo5d4l^33
 @q^249692^1:12:0
 @q^249695^1:12:0
 @q^251446^2:9:0
+@q^251927^0:15:0
+@q^251928^0:15:0
 @q^252868^3:9:0
 @q^252869^3:9:0
 @q^252890^2:9:0
@@ -1910,6 +1938,7 @@ GoldScout-export 11^socqxwgo5d4l^33
 @m^1454^Orgrimmar
 @m^1459^Alterac Valley
 @m^2482^Mount Hyjal
+@m^2521^Zephras Isle
 @c^118^
 @c^724^
 @c^733^
@@ -2451,6 +2480,8 @@ GoldScout-export 11^socqxwgo5d4l^33
 @a^249491^94:1,114:3,135:1,154:1,194:2,195:1
 @a^249493^94:1,114:3,174:5
 @a^249551^94:2,113:1,114:2,115:2,116:5,133:1,134:1,135:2,154:2,156:1,174:2,195:2
+@a^250873^108:5
+@a^251169^108:5,109:3
 @a^252063^225:4,226:3,244:3,245:4,246:3,264:1,286:1,287:3,326:4
 @a^252096^225:2,226:6,244:2,245:4,246:2,264:3,267:4,284:2,285:3,286:2,287:1,307:1,326:2
 @a^252116^225:4,226:5,244:2,246:3,264:4,284:1,285:2,286:1,326:3
@@ -2523,6 +2554,8 @@ GoldScout-export 11^socqxwgo5d4l^33
 @t^249490^1:40
 @t^249493^1:73
 @t^249551^5:396
+@t^250873^3:37
+@t^251169^7:188
 @t^252063^25:1842
 @t^252096^33:1389
 @t^252116^24:1249
@@ -2554,6 +2587,7 @@ GoldScout-export 11^socqxwgo5d4l^33
 @s^249491^3^274287:3:3
 @s^249493^2^4580:2:2,8146:1:1
 @s^249551^1^14047:1:2
+@s^250873^11^1366:1:1,2934:3:3,4865:2:2,7073:4:4,7074:2:2
 @s^256809^1^5120:1:1,5471:1:1
 @s^261771^1^5128:1:1
 @s^261898^1^20015:1:1
