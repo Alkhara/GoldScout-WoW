@@ -1,4 +1,4 @@
-GoldScout-export 11^h1hb8998rke8^68
+GoldScout-export 11^h1hb8998rke8^69
 92^9^0^39^40^1418^0.2468^0.5116^9^Felselementar^4041:1:1,4552:2:2,4553:2:2,4627:3:3,4784:4:4,6412:1:1,7067:1:1,7848:1:1,7909:1:1,7912:1:1,8150:2:2,213543:1:1^
 587^7^0^33^34^1434^0.3154^0.1765^7^Krieger der Bloodscalp^1519:1:1,1520:1:1,2751:1:1,3901:2:2,3915:3:3,4306:2:3^
 588^3^0^34^35^1434^0.2474^0.1190^3^Späher der Bloodscalp^2592:1:1^
@@ -345,6 +345,7 @@ GoldScout-export 11^h1hb8998rke8^68
 7120^3^0^53^54^1448^0.3787^0.5231^3^Hexenmeisterin von Jaedenar^11515:2:2,13140:1:1,14047:3:4^
 7125^3^0^50^51^1448^0.3495^0.6050^3^Hund von Jaedenar^4583:3:3^
 7126^1^0^52^53^1448^0.3799^0.5070^1^Jäger von Jaedenar^^
+7132^3^0^53^54^1448^0.4977^0.2644^3^Toxinschrecken^4791:3:9,7070:1:1,11515:2:2,12822:3:3,248696:1:1^
 7153^6^0^48^49^1448^0.4855^0.9202^6^Krieger der Totenwaldfelle^213546:1:1^
 7154^3^0^48^49^1448^0.4784^0.9131^3^Gärtner der Totenwaldfelle^249514:1:1^
 7155^3^0^49^50^1448^0.4774^0.9114^3^Pfadfinder der Totenwaldfelle^4338:1:2,4602:1:1^
@@ -381,6 +382,12 @@ GoldScout-export 11^h1hb8998rke8^68
 7358^1^0^0^0^0^0.0000^0.0000^0^^4306:1:4,10420:1:1,10763:1:1^
 7360^2^0^30^30^1424^0.3036^0.5602^2^Soldat von Dun Garok^^
 7450^6^0^53^55^1452^0.4097^0.3907^6^Struppige Eulenbestie^11419:1:1,12207:3:3,15420:4:9^
+7452^2^0^56^57^1452^0.6486^0.6016^2^Wahnsinnige Eulenbestie^12207:1:1,281017:1:1^
+7453^7^0^57^58^1452^0.6466^0.6083^7^Mondbestrahlte Eulenbestie^12207:2:2,15420:1:1,251443:1:1^
+7454^2^0^58^59^1452^0.6474^0.5988^2^Berserkereulenbestie^12207:1:1,15420:1:3^
+7458^10^0^55^56^1452^0.6643^0.4244^10^Eisdistelyeti^12366:5:5^
+7459^1^0^56^56^1452^0.6794^0.4145^1^Eisdistelmatriarchin^^
+7460^1^0^58^58^1452^0.6744^0.4188^1^Eisdistelpatriarch^13446:1:1^
 7604^1^0^0^0^0^0.0000^0.0000^0^^8548:1:1,274648:1:1^
 7605^1^0^0^0^0^0.0000^0.0000^0^^213544:1:1^
 7608^1^0^0^0^0^0.0000^0.0000^0^^4019:1:1,4338:1:4^
@@ -424,30 +431,50 @@ GoldScout-export 11^h1hb8998rke8^68
 8580^1^0^0^0^0^0.0000^0.0000^0^^10798:1:1^
 8637^2^0^44^45^1427^0.6291^0.6098^2^Wachmann der Dunkeleisenzwerge^4338:1:2,213543:1:1^
 8667^1^0^43^45^1446^0.3460^0.6205^1^Windstoßvortex^7081:1:1^
-8891^3^0^0^0^0^0.0000^0.0000^0^^14047:2:4^
-8892^2^0^0^0^0^0.0000^0.0000^0^^14047:1:1,18945:1:4^
-8893^4^0^0^0^0^0.0000^0.0000^0^^14047:1:4,281016:1:1^
-8894^7^0^0^0^0^0.0000^0.0000^0^^13817:1:1,14047:4:8,18945:1:9,274964:2:2^
-8895^2^0^0^0^0^0.0000^0.0000^0^^12002:1:1,14047:1:4,18945:1:6^
-8898^2^0^0^0^0^0.0000^0.0000^0^^14047:2:4,18945:1:1^
-8899^3^0^0^0^0^0.0000^0.0000^0^^11078:1:1^
-8900^2^0^0^0^0^0.0000^0.0000^0^^3947:1:1,11754:1:1,18945:1:1^
-8902^2^0^0^0^0^0.0000^0.0000^0^^11754:1:1^
-8904^7^0^0^0^0^0.0000^0.0000^0^^1607:1:1,3951:1:1,8950:1:1,14047:1:2,18945:3:15^
-8907^1^0^0^0^0^0.0000^0.0000^0^^^
-8911^2^0^0^0^0^0.0000^0.0000^0^^7078:1:1,248712:1:1,274964:1:1^
-8915^3^0^0^0^0^0.0000^0.0000^0^^14047:3:5,18945:2:11^
-8920^4^0^0^0^0^0.0000^0.0000^0^^3990:1:1^
+8890^4^0^0^0^0^0.0000^0.0000^0^^4023:1:1,11754:1:1^
+8891^16^0^0^0^0^0.0000^0.0000^0^^3945:1:1,8749:1:1,11078:1:1,13446:1:1,14047:7:18,18945:3:21,213544:1:1^
+8892^14^0^0^0^0^0.0000^0.0000^0^^3987:1:1,4426:1:1,8113:1:1,8754:1:1,10239:1:1,11078:2:2,11754:1:1,14047:4:6,15279:1:1,18945:3:20^
+8893^10^0^0^0^0^0.0000^0.0000^0^^7909:1:1,14047:3:12,18945:1:3,281016:2:2^
+8894^11^0^0^0^0^0.0000^0.0000^0^^11078:2:2,13817:1:1,14047:5:12,18945:2:12,274964:3:3,281017:1:1^
+8895^4^0^0^0^0^0.0000^0.0000^0^^11078:1:1,12002:1:1,14047:2:5,18945:2:14,248698:1:1^
+8896^6^0^0^0^0^0.0000^0.0000^0^^4500:1:1,8950:1:1,18945:3:20^
+8897^2^0^0^0^0^0.0000^0.0000^0^^^
+8898^4^0^0^0^0^0.0000^0.0000^0^^4426:1:1,14047:3:6,16245:1:1,18945:1:1^
+8899^7^0^0^0^0^0.0000^0.0000^0^^11078:2:2,14047:4:10,18945:1:6^
+8900^4^0^0^0^0^0.0000^0.0000^0^^3947:1:1,11754:1:1,18945:1:1^
+8902^4^0^0^0^0^0.0000^0.0000^0^^11754:1:1,14047:1:2,18945:1:4^
+8903^1^0^0^0^0^0.0000^0.0000^0^^18945:1:8^
+8904^11^0^0^0^0^0.0000^0.0000^0^^1607:1:1,3951:1:1,8950:1:1,14047:2:3,18945:4:21^
+8905^3^0^0^0^0^0.0000^0.0000^0^^7912:2:3,11129:1:2,18945:1:1,274964:3:3^
+8906^1^0^0^0^0^0.0000^0.0000^0^^7912:1:2^
+8907^2^0^0^0^0^0.0000^0.0000^0^^4552:1:1,8150:1:1^
+8908^1^0^0^0^0^0.0000^0.0000^0^^12697:1:1^
+8909^4^0^0^0^0^0.0000^0.0000^0^^4787:1:1,11129:3:6,18945:1:10,213546:1:1^
+8910^3^0^0^0^0^0.0000^0.0000^0^^4787:1:1,7077:1:1,7078:1:1,11129:1:3,18945:1:6,274964:1:1^
+8911^4^0^0^0^0^0.0000^0.0000^0^^7078:2:2,15237:1:1,18945:1:5,248712:1:1,274964:1:1^
+8912^7^0^0^0^0^0.0000^0.0000^0^^8247:1:1,10082:1:1,14047:2:7,18945:1:10^
+8913^4^0^0^0^0^0.0000^0.0000^0^^14047:2:3,18945:1:9^
+8915^5^0^0^0^0^0.0000^0.0000^0^^14047:3:5,18945:2:11^
+8920^10^0^0^0^0^0.0000^0.0000^0^^3990:1:1,14047:2:2,18945:1:1^
+8921^2^0^0^0^0^0.0000^0.0000^0^^10127:1:1,213547:1:1^
 8923^1^0^0^0^0^0.0000^0.0000^0^^11754:1:1,22245:1:1^
+8926^1^0^0^0^0^0.0000^0.0000^0^^15254:1:1,19934:1:1,19936:1:1^
 8956^2^0^48^48^1448^0.4848^0.7892^2^Wutklauenbär^11411:2:2^
 8958^3^0^49^50^1448^0.4339^0.6347^3^Wutklauenraufer^11409:1:1,11411:1:1,11515:2:2^
 8959^1^0^47^48^1448^0.4836^0.7823^1^Teufelspfotenwolf^4584:1:1,11515:1:1^
-8983^1^0^0^0^0^0.0000^0.0000^0^^11822:1:1,274964:1:2^
+8983^2^0^0^0^0^0.0000^0.0000^0^^11822:1:1,274964:1:2^
 8996^6^0^42^43^1446^0.5984^0.3790^6^Leerwandlerdiener^^
-9016^1^0^0^0^0^0.0000^0.0000^0^^274964:1:3^
-9019^1^0^0^0^0^0.0000^0.0000^0^^11931:1:1,11934:1:1,21524:1:1^
-9033^1^0^0^0^0^0.0000^0.0000^0^^11821:1:1,12056:1:1,274964:1:2^
-9156^1^0^0^0^0^0.0000^0.0000^0^^11832:1:1^
+9016^2^0^0^0^0^0.0000^0.0000^0^^274964:1:3^
+9017^1^0^0^0^0^0.0000^0.0000^0^^11126:1:1,11766:1:1^
+9018^1^0^0^0^0^0.0000^0.0000^0^^11626:1:1^
+9019^2^0^0^0^0^0.0000^0.0000^0^^11931:2:2,11932:1:1,11934:1:1,21524:2:2^
+9024^1^0^0^0^0^0.0000^0.0000^0^^11749:1:1^
+9028^1^0^0^0^0^0.0000^0.0000^0^^11610:1:1,11703:1:1^
+9033^2^0^0^0^0^0.0000^0.0000^0^^11821:1:1,12056:1:1,274964:1:2^
+9041^1^0^0^0^0^0.0000^0.0000^0^^22241:1:1^
+9042^1^0^0^0^0^0.0000^0.0000^0^^22242:1:1^
+9056^1^0^0^0^0^0.0000^0.0000^0^^10999:1:1,11841:1:1,252867:1:1^
+9156^2^0^0^0^0^0.0000^0.0000^0^^11814:1:1,11832:1:1^
 9157^4^0^40^40^1449^0.4424^0.1107^4^Blutblütenplage^^
 9163^18^0^51^52^1449^0.5506^0.5828^18^Dimetrodon^5128:1:1,5133:11:11,11018:3:3,11830:4:4,281017:1:1^
 9164^17^0^54^55^1449^0.3646^0.6196^17^Alter Dimetrodon^5128:2:2,5133:9:9,11018:6:6,11114:1:1,11830:2:2^
@@ -455,15 +482,20 @@ GoldScout-export 11^h1hb8998rke8^68
 9166^6^0^50^52^1449^0.4364^0.8883^6^Pterrordax^5133:2:2,8146:2:2,11831:2:2,14962:1:1^
 9167^10^0^52^54^1449^0.3111^0.6542^10^Rasender Pterrordax^5133:6:6,11018:3:3,11831:4:4^
 9318^10^0^47^49^1427^0.4953^0.3004^10^Incendosaurier^5128:1:1,5133:9:9^
+9319^1^0^0^0^0^0.0000^0.0000^0^^11623:1:1^
 9377^2^0^33^34^1441^0.7599^0.6623^2^Wirbelvortex^^
 9464^1^0^51^51^1448^0.4785^0.9357^1^Oberanführer Ror^15879:1:1^
-9537^1^0^0^0^0^0.0000^0.0000^0^^22275:1:1^
-9541^2^0^0^0^0^0.0000^0.0000^0^^11312:1:1^
-9543^1^0^0^0^0^0.0000^0.0000^0^^2663:1:1,11313:1:1,11754:1:1^
+9502^1^0^0^0^0^0.0000^0.0000^0^^18945:1:6,276879:1:1^
+9537^2^0^0^0^0^0.0000^0.0000^0^^22275:2:2,251405:1:1^
+9541^3^0^0^0^0^0.0000^0.0000^0^^11312:1:1^
+9543^2^0^0^0^0^0.0000^0.0000^0^^2663:1:1,11313:1:1,11742:1:1,11754:1:1^
+9545^2^0^0^0^0^0.0000^0.0000^0^^^
+9547^1^0^0^0^0^0.0000^0.0000^0^^^
+9554^1^0^0^0^0^0.0000^0.0000^0^^5758:1:1,13821:1:1^
 9622^1^0^55^55^1449^0.6826^0.1239^1^U'cha^2799:1:1,11476:1:1^
 9862^7^0^55^55^1448^0.3943^0.5000^7^Legionär von Jaedenar^11515:1:1,14047:2:2,15645:1:1^
-9938^1^0^0^0^0^0.0000^0.0000^0^^3949:1:1,11935:1:1,277129:1:1^
-10043^1^0^0^0^0^0.0000^0.0000^0^^^
+9938^2^0^0^0^0^0.0000^0.0000^0^^3857:1:1,3949:1:1,11935:1:1,18945:1:6,22395:1:1,277129:1:1^
+10043^2^0^0^0^0^0.0000^0.0000^0^^^
 10928^1^0^42^42^1434^0.3342^0.8672^1^Sukkubusdiener^^
 11783^4^0^0^0^0^0.0000^0.0000^0^^4552:1:1,4554:2:2,4784:3:3,7075:1:1,7909:1:1,8150:1:1^
 11784^3^0^0^0^0^0.0000^0.0000^0^^4552:1:1,4784:1:1,7912:1:2,8150:1:1,14787:1:1,248712:1:1^
@@ -631,6 +663,7 @@ GoldScout-export 11^h1hb8998rke8^68
 270664^2^0^37^38^2548^0.3983^0.5886^2^Giftweberspeier^4337:1:1,4585:2:2,12205:1:1^
 270667^8^0^38^39^2548^0.4713^0.6659^8^Farholde-Priesterin^4306:3:7,4338:1:1^
 271780^1^0^0^0^0^0.0000^0.0000^0^^274028:1:1^
+278644^1^0^0^0^0^0.0000^0.0000^0^^7912:1:2,18945:1:8,274964:1:1^
 @i^414^Pikanter Dalarankäse
 @i^729^Sehniges Geierfleisch
 @i^730^Murlocauge
@@ -803,6 +836,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^3938^Häkelarmschienen
 @i^3940^Häkelhandschuhe
 @i^3941^Häkelhose
+@i^3945^Köperstiefel
 @i^3946^Köperarmschienen
 @i^3947^Köperumhang
 @i^3949^Köperhose
@@ -815,6 +849,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^3967^Dicke Lederschulterpolster
 @i^3985^Schärpe mit Monogramm
 @i^3986^Schutzpavese
+@i^3987^Abwehrturm
 @i^3989^Blocktartsche
 @i^3990^Wappen-Rundschild
 @i^3996^Laminierte Schuppenhandschuhe
@@ -832,6 +867,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^4020^Absplitternde Streitaxt
 @i^4021^Stumpfer Streitkolben
 @i^4022^Schmetterschlägel
+@i^4023^Feiner Spitzdolch
 @i^4025^Ausbalancierter Langbogen
 @i^4029^Akirisschilfrohr
 @i^4041^Aurorakutte
@@ -852,9 +888,11 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^4419^Rolle der Intelligenz III
 @i^4421^Rolle des Schutzes III
 @i^4425^Rolle der Beweglichkeit III
+@i^4426^Rolle der Stärke III
 @i^4460^Zerfetztes Flügelnetz
 @i^4461^Raptorbalg
 @i^4495^Blutsteinamulett
+@i^4500^Reiserucksack
 @i^4512^Hochlandraptorauge
 @i^4539^Goldrindenapfel
 @i^4552^Glattes Steinbruchstück
@@ -912,6 +950,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^5636^Zierliche Feder
 @i^5637^Großer Fangzahn
 @i^5741^Steinbruchstück
+@i^5758^Mithrilschließkassette
 @i^5784^Schleimige Murlocschuppe
 @i^5785^Dicke Murlocschuppe
 @i^5787^Muster: Murlocschuppenbrustplatte
@@ -963,6 +1002,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^6986^Purpurroter Lotus
 @i^7067^Elementarerde
 @i^7068^Elementarfeuer
+@i^7070^Elementarwasser
 @i^7075^Erdenkern
 @i^7077^Herz des Feuers
 @i^7078^Essenz des Feuers
@@ -995,6 +1035,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^7973^Großmaulmuschel
 @i^7975^Pläne: Schwere Mithrilhose
 @i^7997^Rote Maske der Defias
+@i^8113^Robe des Winterschlafs
 @i^8125^Myrmidonenarmschienen
 @i^8146^Tückische Klaue
 @i^8150^Tiefsteinsalz
@@ -1004,6 +1045,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^8161^Tjoster-Visier
 @i^8162^Tjoster-Beinplatten
 @i^8188^Explosive Schrotflinte
+@i^8247^Imperiale rote Armschienen
 @i^8365^Rohe Mithrilkopfforelle
 @i^8398^Muster: Feste Skorpidhandschuhe
 @i^8428^Gefüllte Taudrüse
@@ -1018,6 +1060,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^8749^Häkelhut
 @i^8750^Dicker Lederhut
 @i^8751^Doppelverbundhelmkappe
+@i^8754^Köperbedeckung
 @i^8766^Trichterwindentau
 @i^8836^Arthas' Tränen
 @i^8839^Blindkraut
@@ -1060,7 +1103,10 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^9955^Häuptlingsschultern der Ausdauer
 @i^10060^Dämmergewirktes Cape des Propheten
 @i^10072^Rechtschaffene Handschuhe der Bestie
+@i^10082^Adelsstiefel des Banditen
+@i^10127^Klagegeistarmschienen der Ausdauer
 @i^10207^Oberherrenkrone der Macht
+@i^10239^Schwere Lamellenunterarmschienen des Verteidigers
 @i^10285^Schattenseide
 @i^10286^Herz der Wildnis
 @i^10399^Geschwärzte Rüstung der Defias
@@ -1086,9 +1132,12 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^10836^Rute der Korrosion
 @i^10843^Federhautcape
 @i^10844^Spitze von Hakkar
+@i^10999^Ironfel
 @i^11018^Un'Goro-Erde
 @i^11078^Reliktkastenschlüssel
 @i^11114^Dinosaurierknochen
+@i^11126^Schrifttafel von Kurniya
+@i^11129^Essenz der Elemente
 @i^11202^Formel: Schild - Ausdauer
 @i^11312^Verlorenes Donnerbräurezept
 @i^11313^Ribblys Kopf
@@ -1105,14 +1154,24 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^11419^Mysteriöses unausgebrütetes Ei
 @i^11476^U'chas Pelz
 @i^11515^Verderbter Seelensplitter
+@i^11610^Pläne: Dunkeleisenpulverisierer
+@i^11623^Cape des Geisterzaubers
+@i^11626^Trauerschleiercape
+@i^11703^Steinkrempengurt
+@i^11742^Wandererknappsack
+@i^11749^Sengschuppengamaschen
 @i^11754^Schwarzer Diamant
+@i^11766^Brandzwirnmanschetten der Willenskraft
+@i^11814^Geschmolzene Fäuste
 @i^11818^Schlüssel für Grimesilt-Nebengebäude
 @i^11821^Kriegszwist-Gamaschen
 @i^11822^Zauberverstärkende Stiefel
 @i^11830^Eingesponnene Dimetrodonschuppe
 @i^11831^Eingesponnene Pterrordaxschuppe
 @i^11832^Explosion des Wissens
+@i^11841^Pantalons des leitenden Designers
 @i^11931^Vergelter der Schicksalsschmiede
+@i^11932^Führungsstock der Weisheit
 @i^11934^Imperatorsiegel der Eule
 @i^11935^Magmusstein
 @i^11972^Karneolschleife des Champions
@@ -1128,13 +1187,17 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^12206^Zartes Krebsfleisch
 @i^12207^Riesenei
 @i^12208^Zartes Wolfsfleisch
+@i^12366^Dickes Yetifell
 @i^12465^Nachtlauertuch
+@i^12697^Pläne: Strahlende Stiefel
+@i^12822^Toxinschrecken-Tröpfchen
 @i^13051^Hexenfuror
 @i^13140^Blutroter Schlüssel
 @i^13443^Überragender Manatrank
 @i^13446^Erheblicher Heiltrank
 @i^13815^Beliebige Rune
 @i^13817^Schmales Großschwert
+@i^13821^Unförmiger Schlägel
 @i^13823^Plumper Kriegsstab
 @i^14047^Runenstoff
 @i^14174^Bukanier-Stiefel des Arkanschutzes
@@ -1163,13 +1226,16 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^15169^Imposante Schultern der Beweglichkeit
 @i^15222^Stachelige Keule der Willenskraft
 @i^15235^Sichelschneide des Verteidigers
+@i^15237^Leichenspalter des Feuerschutzes
 @i^15242^Gewetztes Stilett des Bären
 @i^15243^Tödlicher Kris des Ebers
 @i^15250^Gleißender Flamberg der Eule
 @i^15252^Hauerschwert der Macht
 @i^15253^Köpfklinge der Bestie
+@i^15254^Dunkler Espandon des Heilers
 @i^15261^Mammutbaumzweig des Heilers
 @i^15263^Königlicher Schlaghammer des Arkanschutzes
+@i^15279^Elfenbeinzauberstab des Ältesten
 @i^15286^Rotholz-Langbogen
 @i^15365^Schwindlerhandlappen der Verteidigung
 @i^15375^Wolfreiterschulterpolster des Hierophanten
@@ -1186,6 +1252,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^15798^Gesplitterter Ogerzahn
 @i^15879^Klaue von Oberanführer Ror
 @i^15980^Graunebelkugel des Hierophanten
+@i^16245^Formel: Stiefel - Große Beweglichkeit
 @i^17009^Kopf von Botschafter Malcin
 @i^17056^Leichte Feder
 @i^17057^Glänzende Fischschuppen
@@ -1208,6 +1275,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^19025^Himmelsfürsten-Federbusch
 @i^19034^Lards Brotzeit
 @i^19508^Gebrandmarkte Lederarmschienen
+@i^19934^Große Skorpidklaue
 @i^19936^Getrockneter Skorpidknochenpanzer
 @i^19937^Kleine Skorpidklaue
 @i^19938^Schweres Skorpidbein
@@ -1223,8 +1291,11 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^21377^Kopfputzfeder der Totenwaldfelle
 @i^21524^Rote Wintermütze
 @i^21547^Rezept: Elixier der heiligen Kraft
+@i^22241^Schulterstücke des dunklen Wächters
+@i^22242^Vereks Leine
 @i^22245^Rußgeschwärzte Stiefel
 @i^22275^Feuermoosstiefel
+@i^22395^Totem des Zorns
 @i^211269^Einfache Zeichnung
 @i^211780^Schriftrolle: KWYJIBO
 @i^211784^Schriftrolle: WUBBA WUBBA
@@ -1253,20 +1324,25 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^248692^Abgefangene Kiste: Erz des Experten
 @i^248693^Abgefangene Kiste: Textilien des Experten
 @i^248694^Abgefangene Kiste: Kuriositäten des Experten
+@i^248696^Abgefangene Kiste: Blühende Kräuter des Fachmanns
 @i^248697^Abgefangene Kiste: Erz des Fachmanns
+@i^248698^Abgefangene Kiste: Textilien des Fachmanns
 @i^248699^Abgefangene Kiste: Kuriositäten des Fachmanns
 @i^248708^Abgefangene Kiste: Stoffe des Experten
 @i^248709^Abgefangene Kiste: Barren des Experten
 @i^248712^Abgefangene Kiste: Barren des Fachmanns
 @i^249514^Formel: Armschiene - Große Beweglichkeit
 @i^251403^Pläne: Handschuhe des Offiziers
+@i^251405^Pläne: Handschuhe der Wacht
 @i^251441^Pläne: Imperiale Plattenstulpen
+@i^251443^Pläne: Gesegnete Plattengamaschen
 @i^251459^Pläne: Mithrilkurzschwert
 @i^251961^Arkanpartikel
 @i^252774^Muster: Totemikerlederrüstung
 @i^252845^Muster: Lederschuhe des Aufsehers
 @i^252846^Muster: Lederschuhe des Himmelsrufers
 @i^252859^Muster: Blaue Wildlederschuhe
+@i^252867^Muster: Lederstulpen des Streuners
 @i^252868^Muster: Lederstulpen des Schleichers
 @i^252918^Muster: Panzerstulpen des Pirschers
 @i^253906^Muster: Filigrane Flammenrobe
@@ -1340,6 +1416,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @i^276742^Gurt der entrissenen Antworten
 @i^276743^Fingerbrecherhandstempel
 @i^276745^Tierbindungsrobe
+@i^276879^Hinterzimmerbollwerk
 @i^277112^Zum'rahs Kopf
 @i^277129^Fragment der Feuerlande
 @i^277957^Primitiver Schlüssel
@@ -1529,6 +1606,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^3938^0:4:0
 @q^3940^0:4:0
 @q^3941^0:4:0
+@q^3945^0:4:0
 @q^3946^0:4:0
 @q^3947^0:4:0
 @q^3949^0:4:0
@@ -1541,6 +1619,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^3967^0:4:0
 @q^3985^2:4:0
 @q^3986^0:4:0
+@q^3987^0:4:0
 @q^3989^0:4:0
 @q^3990^0:4:0
 @q^3996^0:4:0
@@ -1558,6 +1637,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^4020^0:2:0
 @q^4021^0:2:0
 @q^4022^0:2:0
+@q^4023^0:2:0
 @q^4025^0:2:0
 @q^4029^1:12:0
 @q^4041^2:4:0
@@ -1578,9 +1658,11 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^4419^1:0:0
 @q^4421^1:0:0
 @q^4425^1:0:0
+@q^4426^1:0:0
 @q^4460^0:15:0
 @q^4461^1:7:1
 @q^4495^1:12:0
+@q^4500^2:1:0
 @q^4512^1:12:0
 @q^4539^1:0:0
 @q^4552^0:15:0
@@ -1638,6 +1720,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^5636^0:15:0
 @q^5637^1:7:1
 @q^5741^0:15:0
+@q^5758^2:15:0
 @q^5784^1:7:1
 @q^5785^1:7:1
 @q^5787^1:9:0
@@ -1689,6 +1772,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^6986^0:15:0
 @q^7067^1:7:1
 @q^7068^1:7:1
+@q^7070^1:7:1
 @q^7075^1:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
@@ -1721,6 +1805,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^7973^1:7:0
 @q^7975^2:9:0
 @q^7997^0:4:0
+@q^8113^2:4:0
 @q^8125^2:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
@@ -1730,6 +1815,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^8161^2:4:0
 @q^8162^2:4:0
 @q^8188^2:2:0
+@q^8247^2:4:0
 @q^8365^1:7:1
 @q^8398^2:9:0
 @q^8428^1:12:0
@@ -1744,6 +1830,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^8749^0:4:0
 @q^8750^0:4:0
 @q^8751^0:4:0
+@q^8754^0:4:0
 @q^8766^1:0:0
 @q^8836^1:7:1
 @q^8839^1:7:1
@@ -1786,7 +1873,10 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^9955^2:4:0
 @q^10060^2:4:0
 @q^10072^2:4:0
+@q^10082^2:4:0
+@q^10127^2:4:0
 @q^10207^2:4:0
+@q^10239^2:4:0
 @q^10285^1:7:1
 @q^10286^1:7:1
 @q^10399^3:4:0
@@ -1812,9 +1902,12 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^10836^3:2:0
 @q^10843^3:4:0
 @q^10844^3:2:0
+@q^10999^1:12:0
 @q^11018^1:12:0
 @q^11078^1:13:0
 @q^11114^1:12:0
+@q^11126^1:12:0
+@q^11129^1:12:0
 @q^11202^2:9:0
 @q^11312^1:12:0
 @q^11313^1:12:0
@@ -1831,14 +1924,24 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^11419^0:15:0
 @q^11476^1:12:0
 @q^11515^1:12:0
+@q^11610^3:9:0
+@q^11623^3:4:0
+@q^11626^3:4:0
+@q^11703^3:4:0
+@q^11742^2:1:0
+@q^11749^3:4:0
 @q^11754^2:12:1
+@q^11766^3:4:0
+@q^11814^3:4:0
 @q^11818^1:12:0
 @q^11821^3:4:0
 @q^11822^3:4:0
 @q^11830^1:12:0
 @q^11831^1:12:0
 @q^11832^3:4:0
+@q^11841^3:4:0
 @q^11931^3:2:0
+@q^11932^3:2:0
 @q^11934^3:4:0
 @q^11935^3:4:0
 @q^11972^2:4:0
@@ -1854,13 +1957,17 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^12206^1:7:1
 @q^12207^1:7:1
 @q^12208^1:7:1
+@q^12366^1:12:0
 @q^12465^3:4:0
+@q^12697^2:9:0
+@q^12822^1:12:0
 @q^13051^3:2:0
 @q^13140^1:12:0
 @q^13443^1:0:0
 @q^13446^1:0:0
 @q^13815^1:12:0
 @q^13817^0:2:0
+@q^13821^0:2:0
 @q^13823^0:2:0
 @q^14047^1:7:1
 @q^14174^2:4:0
@@ -1889,13 +1996,16 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^15169^2:4:0
 @q^15222^2:2:0
 @q^15235^2:2:0
+@q^15237^2:2:0
 @q^15242^2:2:0
 @q^15243^2:2:0
 @q^15250^2:2:0
 @q^15252^2:2:0
 @q^15253^2:2:0
+@q^15254^2:2:0
 @q^15261^2:2:0
 @q^15263^2:2:0
+@q^15279^2:2:0
 @q^15286^2:2:0
 @q^15365^2:4:0
 @q^15375^2:4:0
@@ -1912,6 +2022,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^15798^0:15:0
 @q^15879^1:12:0
 @q^15980^2:4:0
+@q^16245^2:9:0
 @q^17009^1:12:0
 @q^17056^1:15:1
 @q^17057^1:15:0
@@ -1934,6 +2045,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^19025^1:12:0
 @q^19034^1:12:0
 @q^19508^3:4:0
+@q^19934^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
@@ -1949,8 +2061,11 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^21377^1:12:0
 @q^21524^2:4:0
 @q^21547^2:9:0
+@q^22241^3:4:0
+@q^22242^3:4:0
 @q^22245^3:4:0
 @q^22275^3:4:0
+@q^22395^3:4:0
 @q^211269^1:12:0
 @q^211780^1:0:0
 @q^211784^1:0:0
@@ -1979,20 +2094,25 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^248696^1:0:1
 @q^248697^1:0:1
+@q^248698^1:0:1
 @q^248699^1:0:1
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^248712^2:0:1
 @q^249514^2:9:0
 @q^251403^3:9:0
+@q^251405^3:9:0
 @q^251441^2:9:0
+@q^251443^2:9:0
 @q^251459^2:9:0
 @q^251961^1:12:0
 @q^252774^3:9:0
 @q^252845^3:9:0
 @q^252846^3:9:0
 @q^252859^2:9:0
+@q^252867^3:9:0
 @q^252868^3:9:0
 @q^252918^3:9:0
 @q^253906^3:9:0
@@ -2066,6 +2186,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @q^276742^3:4:0
 @q^276743^3:4:0
 @q^276745^3:4:0
+@q^276879^3:4:0
 @q^277112^1:12:0
 @q^277129^1:12:0
 @q^277957^1:12:0
@@ -3105,6 +3226,7 @@ GoldScout-export 11^h1hb8998rke8^68
 @a^7120^207:3
 @a^7125^246:2,247:1
 @a^7126^207:1
+@a^7132^109:1,110:2
 @a^7153^349:1,369:5
 @a^7154^349:1,369:2
 @a^7155^349:2,369:1
@@ -3114,6 +3236,12 @@ GoldScout-export 11^h1hb8998rke8^68
 @a^7335^290:1
 @a^7360^226:2
 @a^7450^147:1,148:3,149:1,166:1
+@a^7452^232:1,253:1
+@a^7453^232:3,233:1,252:1,253:2
+@a^7454^232:1,253:1
+@a^7458^152:1,153:1,173:6,193:2
+@a^7459^173:1
+@a^7460^173:1
 @a^7768^267:4,287:4
 @a^7769^271:6,291:2
 @a^7808^211:3
@@ -3355,10 +3483,17 @@ GoldScout-export 11^h1hb8998rke8^68
 @t^7120^3:32
 @t^7125^3:50
 @t^7126^1:35
+@t^7132^2:77
 @t^7153^2:60
 @t^7154^1:226
 @t^7155^1:4
 @t^7450^5:181
+@t^7452^1:87
+@t^7453^5:231
+@t^7454^1:31
+@t^7458^9:537
+@t^7459^1:38
+@t^7460^1:54
 @t^7768^8:154
 @t^7769^7:83
 @t^7808^3:172
@@ -3455,12 +3590,20 @@ GoldScout-export 11^h1hb8998rke8^68
 @f^2548^0^2^173^4603:1:1,6359:1:1^294:2
 @s^5225^1^6826:1:1
 @s^6505^1^4587:1:1,12184:1:1
+@s^7022^1^12037:1:1,19937:1:1
+@s^7078^5^12037:3:3,19937:3:3
 @s^7097^1^5829:1:1
 @s^7099^1^5829:1:1
 @s^7126^1^4583:1:1
-@s^8894^1^274964:1:1
+@s^8890^1^18945:1:2
+@s^8893^2^7909:1:1,281018:1:1
+@s^8894^2^274964:2:2
+@s^8907^1^262890:1:1
 @s^8909^1^274964:1:1
-@s^8911^1^274964:1:1
+@s^8910^1^18945:1:9,274964:1:1
+@s^8911^2^274964:2:2
+@s^8921^18^4583:8:8,4584:1:1,8146:1:1,12203:11:11,12208:6:6,18945:3:20,213543:1:1,213546:1:1,262890:1:1
+@s^8922^1^12203:1:1
 @s^8958^1^11409:1:1,11410:1:1
 @s^8959^1^12203:1:1,12208:1:1
 @s^9163^3^5128:3:3
@@ -3468,4 +3611,6 @@ GoldScout-export 11^h1hb8998rke8^68
 @s^9165^1^5128:1:1
 @s^9166^2^5128:2:2
 @s^9167^1^5128:1:1
+@s^9476^1^274964:1:1
+@s^9545^1^213543:1:1
 @l^0^deDE
