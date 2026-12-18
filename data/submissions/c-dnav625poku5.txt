@@ -1,5 +1,9 @@
-GoldScout-export 11^dnav625poku5^15
+GoldScout-export 11^dnav625poku5^16
 3560^1^0^56^56^2482^0.3369^0.6783^1^Gardien Guérisseur^^
+3988^5^0^19^20^1442^0.6248^0.5303^5^Opérateur de la KapitalRisk^858:1:1,1210:1:1,2589:1:1,2592:1:2,5734:1:1^
+3989^2^0^18^18^1442^0.6056^0.5283^2^Déboiseur de la KapitalRisk^^
+4005^3^0^16^17^1442^0.5616^0.7582^3^Rampant des mousses profondes^3931:1:1,15495:1:1^
+4007^4^0^17^18^1442^0.6097^0.5891^4^Venimeux des mousses profondes^^
 5256^1^0^0^0^0^0.0000^0.0000^0^^4003:1:1,7528:1:1,8152:1:1^
 5259^7^1^0^0^0^0.0000^0.0000^0^^1520:2:2,3943:1:1^
 5267^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -197,12 +201,20 @@ GoldScout-export 11^dnav625poku5^15
 272561^1^0^0^0^1414^0.0000^0.0000^0^^280027:1:1^
 274259^1^0^62^62^1452^0.4818^0.5094^1^Yéti balafre-profonde^14866:1:1^
 @i^809^Rasoir sanglant
+@i^858^Potion de soins inférieure
 @i^1074^Patte d'araignée
+@i^1081^Chair croustillante d'araignée
+@i^1210^Oeil ténébreux
+@i^1475^Petite glande à venin
 @i^1520^Sueur de troll
 @i^1973^Orbe de tromperie
+@i^2589^Etoffe de lin
+@i^2592^Etoffe de laine
+@i^3174^Ichor d'araignée
 @i^3419^Rose rouge
 @i^3927^Cheddar affiné
 @i^3928^Potion de soins excellente
+@i^3931^Croc d'araignée empoisonné
 @i^3943^Gilet en crochet
 @i^3945^Bottes sergées
 @i^3948^Gants sergés
@@ -232,6 +244,7 @@ GoldScout-export 11^dnav625poku5^15
 @i^5428^Un livre de cuisine exotique
 @i^5432^Pipe en noyer
 @i^5636^Plume délicate
+@i^5734^Plan du Super-Découpeur 6000
 @i^5759^Coffret de thorium
 @i^5760^Coffret d'éternium
 @i^6302^Aile d'insecte délicate
@@ -391,6 +404,7 @@ GoldScout-export 11^dnav625poku5^15
 @i^15416^Ecaille de dragon noir
 @i^15417^Cuir de diablosaure
 @i^15420^Plumacier
+@i^15495^Protège-poignets maculés de sang de l'épervier
 @i^15672^Gantelets magnifiques de l'épervier
 @i^15675^Garde magnifique de médecine
 @i^15765^Patron : Pantalon runique en cuir
@@ -486,12 +500,20 @@ GoldScout-export 11^dnav625poku5^15
 @i^281017^Parchemin : NAÉF CORCOINCH
 @i^287036^Toucher du satyre
 @q^809^4:2:0
+@q^858^1:0:0
 @q^1074^0:15:0
+@q^1081^1:7:1
+@q^1210^2:7:1
+@q^1475^1:7:1
 @q^1520^0:15:0
 @q^1973^3:4:0
+@q^2589^1:7:1
+@q^2592^1:7:1
+@q^3174^1:7:1
 @q^3419^1:4:0
 @q^3927^1:0:0
 @q^3928^1:0:0
+@q^3931^0:15:0
 @q^3943^0:4:0
 @q^3945^0:4:0
 @q^3948^0:4:0
@@ -521,6 +543,7 @@ GoldScout-export 11^dnav625poku5^15
 @q^5428^0:15:0
 @q^5432^0:15:0
 @q^5636^0:15:0
+@q^5734^1:12:0
 @q^5759^2:15:0
 @q^5760^2:15:0
 @q^6302^0:15:0
@@ -680,6 +703,7 @@ GoldScout-export 11^dnav625poku5^15
 @q^15416^1:7:1
 @q^15417^1:7:1
 @q^15420^1:7:1
+@q^15495^2:4:0
 @q^15672^2:4:0
 @q^15675^2:4:0
 @q^15765^2:9:0
@@ -777,6 +801,7 @@ GoldScout-export 11^dnav625poku5^15
 @m^1414^Kalimdor
 @m^1428^Steppes ardentes
 @m^1435^Marais des Chagrins
+@m^1442^Les Serres-Rocheuses
 @m^1446^Tanaris
 @m^1448^Gangrebois
 @m^1449^Cratère d'Un'Goro
@@ -2296,11 +2321,14 @@ GoldScout-export 11^dnav625poku5^15
 @c^279941^
 @c^279943^
 @c^279945^
+@c^279947^
 @c^279951^
 @c^279956^
 @c^279957^
 @c^279959^
 @c^279961^
+@c^279962^
+@c^279964^
 @c^279965^
 @c^279966^
 @c^279967^
@@ -2320,6 +2348,10 @@ GoldScout-export 11^dnav625poku5^15
 @c^279990^
 @c^286152^
 @a^3560^266:1
+@a^3988^212:5
+@a^3989^212:2
+@a^4005^290:1,311:2
+@a^4007^232:3,251:1
 @a^6560^91:1,171:1,174:1,215:2,235:1,274:1,314:1
 @a^7132^89:5,90:9,109:4,110:4
 @a^9043^106:1
@@ -2330,6 +2362,10 @@ GoldScout-export 11^dnav625poku5^15
 @a^252116^266:2,267:2,287:2
 @a^274259^209:1
 @t^3560^1:1
+@t^3988^5:157
+@t^3989^2:50
+@t^4005^2:436
+@t^4007^3:115
 @t^6560^5:1228
 @t^7132^20:3515
 @t^248395^5:315
@@ -2340,6 +2376,8 @@ GoldScout-export 11^dnav625poku5^15
 @f^1435^0^47^225^4603:11:11,6358:8:8,6359:3:3,6362:25:25,16970:1:1^298:24,338:23
 @f^1446^0^3^225^6359:1:1,13754:1:1,13755:1:1^113:3
 @f^1448^0^26^256^6358:3:3,8365:4:4,13757:1:1,13758:10:10,13760:8:8^90:26
+@s^4005^2^1081:1:1,1475:2:2,3174:1:1
+@s^4007^4^1081:2:2,3174:3:3
 @s^5277^10^4304:5:9,8165:1:2,8169:1:1,8170:1:2,15412:2:2
 @s^5280^11^4304:8:10,8170:1:1,15412:2:2
 @s^5283^5^4304:2:4,8170:2:3,15412:1:1

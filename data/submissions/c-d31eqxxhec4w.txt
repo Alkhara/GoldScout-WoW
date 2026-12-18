@@ -1,4 +1,4 @@
-GoldScout-export 11^d31eqxxhec4w^32
+GoldScout-export 11^d31eqxxhec4w^34
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,16731:1:1,22433:1:1^
 4364^3^0^59^60^1445^0.7592^0.1855^3^Strashaz Warrior^3950:1:1,7973:1:1,10309:1:1^
 4366^3^0^59^61^1445^0.7608^0.1851^3^Strashaz Serpent Guard^7973:2:2,13816:1:1,22094:2:3^
@@ -191,7 +191,9 @@ GoldScout-export 11^d31eqxxhec4w^32
 252820^14^0^8^9^2521^0.4461^0.7534^14^Bandit Highwayman^1412:1:1,1415:1:1,1427:1:1,1429:1:1,2589:4:5,3013:3:3,3285:1:1,252022:1:2,252028:2:3,252030:2:3,252031:3:4,252032:2:2,253596:7:7,267474:1:2^
 253201^1^0^0^0^1414^0.0000^0.0000^0^^280009:1:1,280010:1:1^
 253215^1^0^0^0^1414^0.0000^0.0000^0^^20015:1:1^
+254588^13^0^8^9^2521^0.5290^0.5793^13^Windsong Crawler^774:1:1,1413:1:1,1417:1:1,1430:1:1,2642:1:1,2675:1:1,4873:10:10,4874:3:3,257941:6:6^
 254589^1^0^8^8^2521^0.4283^0.5227^1^Vulgara the Insatiable^257942:1:1^
+254626^8^0^9^10^2521^0.5574^0.6001^8^Al'Aketh Assassin^1422:1:1,1425:1:1,2138:1:1,2589:4:6,211787:1:1,252028:2:4,252030:1:1,252031:1:1,252032:2:4,267474:2:4^
 255534^1^0^7^7^2521^0.5074^0.3289^1^Badwind Bennic^257945:1:1^
 256935^1^0^5^5^2521^0.3610^0.3345^1^Malduko Cloudcrush^^
 256966^1^0^8^8^2521^0.4108^0.6427^1^Skypriest Aanders^267474:1:1^
@@ -255,12 +257,15 @@ GoldScout-export 11^d31eqxxhec4w^32
 @i^1418^Worn Leather Belt
 @i^1419^Worn Leather Boots
 @i^1421^Worn Hide Cloak
+@i^1422^Worn Leather Gloves
+@i^1425^Worn Leather Vest
 @i^1427^Patchwork Shoes
 @i^1429^Patchwork Cloak
 @i^1430^Patchwork Gloves
 @i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
 @i^1688^Long Soft Tail
+@i^2138^Sharpened Letter Opener
 @i^2212^Cracked Buckler
 @i^2318^Light Leather
 @i^2589^Linen Cloth
@@ -268,6 +273,7 @@ GoldScout-export 11^d31eqxxhec4w^32
 @i^2648^Loose Chain Vest
 @i^2650^Flimsy Chain Boots
 @i^2672^Stringy Wolf Meat
+@i^2675^Crawler Claw
 @i^2934^Ruined Leather Scraps
 @i^3013^Scroll of Protection
 @i^3285^Tribal Bracers
@@ -304,6 +310,8 @@ GoldScout-export 11^d31eqxxhec4w^32
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4787^Burning Pitch
+@i^4873^Dry Hardened Barnacle
+@i^4874^Clean Fishbones
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5469^Strider Meat
@@ -587,6 +595,7 @@ GoldScout-export 11^d31eqxxhec4w^32
 @i^22433^Don Mauricio's Band of Domination
 @i^23200^Totem of Sustaining
 @i^211786^Scroll: CHAP BALK WELLES
+@i^211787^Scroll: LOWER PING WHOMEVER
 @i^228166^Key to the Kingdom
 @i^229056^Pumice Chunk
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
@@ -621,6 +630,7 @@ GoldScout-export 11^d31eqxxhec4w^32
 @i^255663^Windstone
 @i^257224^Cracked Windstone
 @i^257226^Lesser Essence of the Four Winds
+@i^257941^Windsong Crawler Meat
 @i^257942^Vulgara's Head
 @i^257945^Pilfered Windstone
 @i^262890^Sealed Artisan's Writ
@@ -683,12 +693,15 @@ GoldScout-export 11^d31eqxxhec4w^32
 @q^1418^0:4:0
 @q^1419^0:4:0
 @q^1421^0:4:0
+@q^1422^0:4:0
+@q^1425^0:4:0
 @q^1427^0:4:0
 @q^1429^0:4:0
 @q^1430^0:4:0
 @q^1431^0:4:0
 @q^1433^0:4:0
 @q^1688^0:15:0
+@q^2138^0:2:0
 @q^2212^0:4:0
 @q^2318^1:7:1
 @q^2589^1:7:1
@@ -696,6 +709,7 @@ GoldScout-export 11^d31eqxxhec4w^32
 @q^2648^0:4:0
 @q^2650^0:4:0
 @q^2672^1:7:1
+@q^2675^1:7:1
 @q^2934^1:7:1
 @q^3013^1:0:0
 @q^3285^1:4:0
@@ -732,6 +746,8 @@ GoldScout-export 11^d31eqxxhec4w^32
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4787^0:15:0
+@q^4873^0:15:0
+@q^4874^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5469^1:7:1
@@ -1015,6 +1031,7 @@ GoldScout-export 11^d31eqxxhec4w^32
 @q^22433^3:4:0
 @q^23200^3:4:0
 @q^211786^1:0:0
+@q^211787^1:0:0
 @q^228166^4:2:0
 @q^229056^0:15:0
 @q^248695^1:0:1
@@ -1049,6 +1066,7 @@ GoldScout-export 11^d31eqxxhec4w^32
 @q^255663^1:0:0
 @q^257224^0:15:0
 @q^257226^0:15:0
+@q^257941^1:12:0
 @q^257942^1:12:0
 @q^257945^1:12:0
 @q^262890^3:0:0
@@ -1472,7 +1490,9 @@ GoldScout-export 11^d31eqxxhec4w^32
 @a^252068^229:6
 @a^252802^309:6,329:2
 @a^252820^288:8,308:3,309:3
+@a^254588^230:13
 @a^254589^208:1
+@a^254626^231:4,251:4
 @a^255534^130:1
 @a^256935^127:1
 @a^256966^248:1
@@ -1513,6 +1533,8 @@ GoldScout-export 11^d31eqxxhec4w^32
 @t^252068^6:374
 @t^252802^6:380
 @t^252820^14:450
+@t^254588^12:232
+@t^254626^7:472
 @t^256935^1:260
 @t^256966^1:46
 @t^256996^1:165
