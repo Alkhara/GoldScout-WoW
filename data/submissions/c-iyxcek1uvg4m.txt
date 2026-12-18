@@ -1,4 +1,4 @@
-GoldScout-export 11^iyxcek1uvg4m^12
+GoldScout-export 11^iyxcek1uvg4m^13
 3^1^0^25^25^1431^0.2222^0.3265^1^Flesh Eater^884:1:1,6530:1:1^
 30^4^0^5^6^1429^0.4100^0.7373^4^Forest Spider^1476:1:1,2590:4:4,5465:3:6^
 40^33^0^6^7^1429^0.4074^0.7988^33^Kobold Miner^772:2:2,773:6:6,2138:1:1,2589:2:3,2635:1:1,2648:2:2,2770:1:1,2774:1:1,4536:2:2,211780:1:1,248001:3:3^
@@ -30,8 +30,20 @@ GoldScout-export 11^iyxcek1uvg4m^12
 930^8^0^24^25^1431^0.5813^0.4993^8^Black Widow Hatchling^878:3:3,1081:4:4,2251:4:4,3174:4:4,4428:3:3^
 1099^1^0^20^20^1431^0.6047^0.6248^1^Watcher Gelwin^^
 1110^19^0^27^28^1431^0.1611^0.3549^19^Skeletal Raider^1205:1:1,1810:1:1,2592:3:3,3381:1:1,4306:7:9^
+1161^17^0^11^12^1432^0.3211^0.7758^17^Stonesplinter Trogg^2268:1:1,2536:3:3,2589:8:18,3013:1:1,3375:1:1,6267:1:1^
+1162^11^0^11^12^1432^0.3200^0.7311^11^Stonesplinter Scout^2536:2:2,2589:2:5,2763:1:1,5069:1:1^
+1163^2^0^13^14^1432^0.3013^0.8057^2^Stonesplinter Skullthumper^6541:1:1^
+1166^8^0^13^14^1432^0.2963^0.8339^8^Stonesplinter Seer^2266:1:1,2287:1:1,2536:3:3,2589:2:4,5109:1:1,15933:1:1^
 1167^1^0^18^18^1432^0.7309^0.6446^1^Stonesplinter Digger^1179:1:1,2592:1:1^
+1172^5^0^10^11^1432^0.2802^0.4404^5^Tunnel Rat Vermin^727:1:1,1179:1:1,2589:2:2,3110:3:3^
+1173^8^0^10^11^1432^0.2717^0.4108^8^Tunnel Rat Scout^1503:1:1,2282:1:1,2589:2:3,3110:1:1^
+1176^7^0^11^12^1432^0.2643^0.4309^7^Tunnel Rat Forager^2281:1:1,2589:3:9,3110:3:3^
 1181^1^0^18^18^1432^0.6864^0.3201^1^Mo'grosh Shaman^2969:1:1^
+1186^2^0^11^12^1432^0.2916^0.4393^2^Elder Black Bear^2700:1:1,3169:1:1,3173:1:1,6269:1:1^
+1188^1^0^13^14^1432^0.4332^0.5421^1^Grizzled Black Bear^2977:1:1^
+1191^1^0^14^14^1432^0.4199^0.5470^1^Mangy Mountain Boar^769:1:1,6268:1:1^
+1195^14^0^10^11^1432^0.2842^0.6048^14^Forest Lurker^774:1:1,1081:4:4,3167:2:2,3174:4:4,5465:13:20,6507:1:1,211785:1:1^
+1202^9^0^11^12^1432^0.2653^0.4315^9^Tunnel Rat Kobold^955:1:1,2455:1:1,2589:2:4,3110:5:5^
 2070^1^0^16^16^1439^0.3776^0.9185^1^Moonstalker Runt^^
 2336^6^0^16^17^1439^0.5667^0.2666^6^Dark Strand Fanatic^414:2:2,2592:2:3,15308:1:1^
 2337^5^0^28^29^1439^0.5612^0.2604^5^Dark Strand Voidcaller^422:1:1,4306:1:1,9773:1:1^
@@ -57,16 +69,19 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @i^159^Refreshing Spring Water
 @i^414^Dalaran Sharp
 @i^422^Dwarven Mild
+@i^727^Notched Shortsword of Holy Wrath
 @i^769^Chunk of Boar Meat
 @i^771^Chipped Boar Tusk
 @i^772^Large Candle
 @i^773^Gold Dust
 @i^774^Malachite
 @i^779^Shiny Seashell
+@i^783^Light Hide
 @i^878^Fist-sized Spinneret
 @i^884^Ghoul Rib
 @i^887^Pound of Flesh
 @i^929^Healing Potion
+@i^955^Scroll of Intellect
 @i^981^Bernice's Necklace
 @i^1015^Lean Wolf Flank
 @i^1081^Crisp Spider Meat
@@ -84,6 +99,7 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @i^1431^Patchwork Pants
 @i^1476^Snapped Spider Limb
 @i^1478^Scroll of Protection II
+@i^1503^Warped Leather Boots
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1759^Reinforced Chain Pants
@@ -99,26 +115,47 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @i^2210^Battered Buckler
 @i^2213^Worn Large Shield
 @i^2251^Gooey Spider Leg
+@i^2266^Stonesplinter Dagger
+@i^2268^Stonesplinter Blade
+@i^2281^Rodentia Flint Axe
+@i^2282^Rodentia Shortsword
+@i^2287^Haunch of Meat
+@i^2318^Light Leather
 @i^2382^The Embalmer's Heart
+@i^2455^Minor Mana Potion
+@i^2536^Trogg Stone Tooth
 @i^2589^Linen Cloth
 @i^2590^Forest Spider Webbing
 @i^2592^Wool Cloth
 @i^2635^Loose Chain Belt
 @i^2648^Loose Chain Vest
 @i^2672^Stringy Wolf Meat
+@i^2677^Boar Ribs
+@i^2700^Recipe: Succulent Pork Ribs
+@i^2763^Fisherman Knife
 @i^2770^Copper Ore
 @i^2772^Iron Ore
 @i^2774^Rust-covered Blunderbuss
 @i^2838^Heavy Stone
+@i^2934^Ruined Leather Scraps
+@i^2940^Bloody Bear Paw
 @i^2969^Spellbinder Vest
+@i^2977^Veteran Armor
+@i^3013^Scroll of Protection
+@i^3110^Tunnel Rat Ear
 @i^3167^Thick Spider Hair
+@i^3169^Chipped Bear Tooth
+@i^3170^Large Bear Tooth
 @i^3171^Broken Boar Tusk
+@i^3172^Boar Intestines
+@i^3173^Bear Meat
 @i^3174^Spider Ichor
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3301^Sharp Canine
 @i^3363^Frayed Belt
 @i^3370^Patchwork Belt
+@i^3375^Calico Bracers
 @i^3381^Cross-stitched Bracers
 @i^3385^Lesser Mana Potion
 @i^3399^Vulture Talon
@@ -130,6 +167,8 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @i^4428^Spider Palp
 @i^4536^Shiny Red Apple
 @i^4606^Spongy Morel
+@i^5069^Fire Wand
+@i^5109^Stonesplinter Rags
 @i^5116^Long Tail Feather
 @i^5137^Bright Eyeball
 @i^5465^Small Spider Leg
@@ -137,9 +176,14 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @i^5635^Sharp Claw
 @i^5637^Large Fang
 @i^5675^Crystalized Scales
+@i^6267^Disciple's Pants of the Eagle
+@i^6268^Pioneer Tunic of Nature's Wrath
+@i^6269^Pioneer Trousers of Spirit
 @i^6303^Raw Slitherskin Mackerel
 @i^6358^Oily Blackmouth
+@i^6507^Infantry Bracers
 @i^6530^Nightcrawlers
+@i^6541^Willow Gloves of Stamina
 @i^7073^Broken Fang
 @i^9773^Greenweave Robe of Stamina
 @i^9784^Raider's Boots of Spirit
@@ -150,9 +194,11 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @i^15212^Fighter Broadsword of the Hierophant
 @i^15308^Feral Cord of the Whale
 @i^15506^Grunt's AnkleWraps of the Gorilla
+@i^15933^Simple Branch of the Bear
 @i^20708^Tightly Sealed Trunk
 @i^20709^Rumsey Rum Light
 @i^211780^Scroll: KWYJIBO
+@i^211785^Scroll: CWAL
 @i^211855^Scroll: STHENIC LUNATE
 @i^248001^Lost Book
 @i^248002^Picture Book: Fun with Elementals
@@ -164,16 +210,19 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @q^159^1:0:0
 @q^414^1:0:0
 @q^422^1:0:0
+@q^727^2:2:0
 @q^769^1:7:1
 @q^771^0:15:0
 @q^772^1:12:0
 @q^773^1:12:0
 @q^774^2:7:1
 @q^779^0:15:0
+@q^783^1:7:1
 @q^878^0:7:0
 @q^884^1:12:0
 @q^887^0:15:0
 @q^929^1:0:0
+@q^955^1:0:0
 @q^981^1:12:0
 @q^1015^1:7:1
 @q^1081^1:7:1
@@ -191,6 +240,7 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @q^1431^0:4:0
 @q^1476^0:15:0
 @q^1478^1:0:0
+@q^1503^0:4:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1759^0:4:0
@@ -206,26 +256,47 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @q^2210^0:4:0
 @q^2213^0:4:0
 @q^2251^1:7:1
+@q^2266^2:2:0
+@q^2268^1:2:0
+@q^2281^2:2:0
+@q^2282^1:2:0
+@q^2287^1:0:0
+@q^2318^1:7:1
 @q^2382^1:12:0
+@q^2455^1:0:0
+@q^2536^1:12:0
 @q^2589^1:7:1
 @q^2590^0:15:0
 @q^2592^1:7:1
 @q^2635^0:4:0
 @q^2648^0:4:0
 @q^2672^1:7:1
+@q^2677^1:7:1
+@q^2700^1:9:0
+@q^2763^0:2:0
 @q^2770^1:7:1
 @q^2772^1:7:1
 @q^2774^0:2:0
 @q^2838^1:7:1
+@q^2934^1:7:1
+@q^2940^0:15:0
 @q^2969^2:4:0
+@q^2977^2:4:0
+@q^3013^1:0:0
+@q^3110^1:12:0
 @q^3167^0:15:0
+@q^3169^0:15:0
+@q^3170^0:15:0
 @q^3171^0:15:0
+@q^3172^1:7:1
+@q^3173^1:7:1
 @q^3174^1:7:1
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3301^0:15:0
 @q^3363^0:4:0
 @q^3370^0:4:0
+@q^3375^0:4:0
 @q^3381^0:4:0
 @q^3385^1:0:0
 @q^3399^0:15:0
@@ -237,6 +308,8 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @q^4428^0:15:0
 @q^4536^1:0:0
 @q^4606^1:0:0
+@q^5069^2:2:0
+@q^5109^1:4:0
 @q^5116^1:7:1
 @q^5137^0:15:0
 @q^5465^1:7:1
@@ -244,9 +317,14 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @q^5635^1:7:1
 @q^5637^1:7:1
 @q^5675^1:12:0
+@q^6267^2:4:0
+@q^6268^2:4:0
+@q^6269^2:4:0
 @q^6303^1:7:1
 @q^6358^1:7:1
+@q^6507^1:4:0
 @q^6530^1:0:0
+@q^6541^2:4:0
 @q^7073^0:15:0
 @q^9773^2:4:0
 @q^9784^2:4:0
@@ -257,9 +335,11 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @q^15212^2:2:0
 @q^15308^2:4:0
 @q^15506^2:4:0
+@q^15933^2:4:0
 @q^20708^1:15:0
 @q^20709^1:0:0
 @q^211780^1:0:0
+@q^211785^1:0:0
 @q^211855^1:0:0
 @q^248001^1:12:0
 @q^248002^1:12:0
@@ -1551,8 +1631,20 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @a^930^127:1,185:2,186:1,217:2,236:1,256:1
 @a^1099^252:1
 @a^1110^103:1,123:6,143:11,163:1
+@a^1161^225:1,306:12,326:4
+@a^1162^205:2,286:2,306:6,326:1
+@a^1163^306:1,325:1
+@a^1166^325:5,326:1,345:1,346:1
 @a^1167^254:1
+@a^1172^165:2,185:3
+@a^1173^125:1,165:6,185:1
+@a^1176^165:7
 @a^1181^133:1
+@a^1186^125:1,205:1
+@a^1188^208:1
+@a^1191^208:1
+@a^1195^145:1,185:2,205:2,206:3,284:1,287:2,303:1,304:1,323:1
+@a^1202^165:9
 @a^2070^367:1
 @a^2336^111:6
 @a^2337^111:5
@@ -1589,8 +1681,19 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @t^822^1:83
 @t^898^1:119
 @t^930^3:577
+@t^1161^17:405
+@t^1162^11:395
+@t^1163^2:81
+@t^1166^8:291
 @t^1167^1:630
+@t^1172^5:757
+@t^1173^8:547
+@t^1176^7:161
 @t^1181^1:251
+@t^1186^2:159
+@t^1191^1:572
+@t^1195^14:1582
+@t^1202^9:184
 @t^4111^1:539
 @t^4112^1:156
 @t^4113^7:397
@@ -1604,4 +1707,10 @@ GoldScout-export 11^iyxcek1uvg4m^12
 @t^4249^4:545
 @t^6170^3:256
 @f^1439^0^26^78^3820:6:14,6358:14:14,20708:5:5,20709:1:1^227:10,307:2,326:14
+@s^1186^16^783:1:1,2318:6:9,2934:3:3,3169:4:4,3170:2:2,3173:2:2
+@s^1188^17^783:1:1,2318:4:5,2934:4:4,2940:1:1,3169:1:1,3170:4:4,3173:3:3
+@s^1189^1^3170:1:1
+@s^1190^4^769:3:3,771:1:1,3171:1:1,3172:2:2
+@s^1191^5^769:5:5,2677:1:1,3172:2:2
+@s^1195^4^1081:3:3,3174:1:1
 @l^0^enUS
