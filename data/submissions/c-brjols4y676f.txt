@@ -1,4 +1,4 @@
-GoldScout-export 9^brjols4y676f^30
+GoldScout-export 9^brjols4y676f^31
 3^14^0^24^25^1431^0.2353^0.3757^14^Flesh Eater^884:3:3,1129:3:3,1774:1:1,2592:8:12,5529:2:2,6530:1:1^
 48^17^0^21^22^1431^0.7927^0.7027^17^Skeletal Warrior^1748:1:1,1774:1:1,2378:2:2,2592:4:6,2765:1:1,4306:2:2,4606:2:2,248683:1:1^
 114^1^0^14^15^1436^0.3741^0.5144^1^Harvest Watcher^1274:1:1,4359:1:1,255007:1:1^
@@ -128,6 +128,11 @@ GoldScout-export 9^brjols4y676f^30
 2407^10^0^33^34^1416^0.3816^0.8653^10^Hulking Mountain Lion^1686:3:3,3731:8:8^
 2408^1^0^30^31^1424^0.6816^0.1431^1^Snapjaw^4556:1:1,5524:1:1^
 2462^14^0^25^25^1431^0.2372^0.3644^14^Flesh Eating Worm^^
+2586^3^0^30^31^1417^0.3064^0.3032^3^Syndicate Highwayman^1710:1:1,4306:1:1^
+2589^3^0^31^32^1417^0.3255^0.2638^3^Syndicate Mercenary^4306:1:2^
+2618^2^0^33^34^1417^0.6002^0.5571^2^Hammerfall Peon^4306:1:2^
+2714^1^0^35^35^1417^0.5497^0.6227^1^Forsaken Courier^4482:1:1^
+2721^2^0^35^35^1417^0.5420^0.6206^2^Forsaken Bodyguard^2289:1:1^
 2946^1^0^44^44^1424^0.5185^0.5310^1^Puppet of Helcular^^
 3100^1^0^8^8^1411^0.4602^0.1635^1^Elder Mottled Boar^769:1:1^
 3255^5^0^13^15^1413^0.5604^0.3893^5^Sunscale Screecher^4878:1:1,5123:2:2,5165:3:3^
@@ -349,6 +354,7 @@ GoldScout-export 9^brjols4y676f^30
 @i^1705^Lesser Moonstone
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
+@i^1710^Greater Healing Potion
 @i^1711^Scroll of Stamina II
 @i^1747^Linked Chain Boots
 @i^1748^Linked Chain Bracers
@@ -389,6 +395,7 @@ GoldScout-export 9^brjols4y676f^30
 @i^2221^Targe Shield
 @i^2251^Gooey Spider Leg
 @i^2280^Kam's Walking Stick
+@i^2289^Scroll of Strength II
 @i^2378^Skeleton Finger
 @i^2450^Briarthorn
 @i^2589^Linen Cloth
@@ -498,6 +505,7 @@ GoldScout-export 9^brjols4y676f^30
 @i^4425^Scroll of Agility III
 @i^4428^Spider Palp
 @i^4474^Ravenwood Bow
+@i^4482^Sealed Folder
 @i^4540^Tough Hunk of Bread
 @i^4542^Moist Cornbread
 @i^4552^Smooth Stone Chip
@@ -793,6 +801,7 @@ GoldScout-export 9^brjols4y676f^30
 @q^1705^2:7:1
 @q^1707^1:0:0
 @q^1708^1:0:0
+@q^1710^1:0:0
 @q^1711^1:0:0
 @q^1747^0:4:0
 @q^1748^0:4:0
@@ -833,6 +842,7 @@ GoldScout-export 9^brjols4y676f^30
 @q^2221^0:4:0
 @q^2251^1:7:1
 @q^2280^3:2:0
+@q^2289^1:0:0
 @q^2378^1:12:0
 @q^2450^1:7:1
 @q^2589^1:7:1
@@ -942,6 +952,7 @@ GoldScout-export 9^brjols4y676f^30
 @q^4425^1:0:0
 @q^4428^0:15:0
 @q^4474^2:2:0
+@q^4482^1:12:0
 @q^4540^1:0:0
 @q^4542^1:0:0
 @q^4552^0:15:0
@@ -1200,6 +1211,7 @@ GoldScout-export 9^brjols4y676f^30
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1424^Hillsbrad Foothills
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
@@ -2571,6 +2583,11 @@ GoldScout-export 9^brjols4y676f^30
 @a^2407^326:1,329:1,346:1,347:6,367:1
 @a^2408^53:1
 @a^2462^125:2,144:10,145:2
+@a^2586^106:1,126:2
+@a^2589^106:3
+@a^2618^231:1,232:1
+@a^2714^250:1
+@a^2721^250:2
 @a^2946^210:1
 @a^3100^69:1
 @a^3255^128:1,151:1,171:1,172:2
@@ -2742,6 +2759,9 @@ GoldScout-export 9^brjols4y676f^30
 @t^2406^7:574
 @t^2407^10:725
 @t^2462^12:50
+@t^2586^3:647
+@t^2589^3:98
+@t^2618^1:26
 @t^3255^3:102
 @t^3425^7:434
 @t^3713^8:1392
