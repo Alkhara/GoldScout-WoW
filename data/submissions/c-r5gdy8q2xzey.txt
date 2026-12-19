@@ -1,4 +1,4 @@
-GoldScout-export 11^r5gdy8q2xzey^35
+GoldScout-export 11^r5gdy8q2xzey^36
 1520^6^0^6^7^1420^0.4852^0.4090^6^Rattlecage Soldier^1412:2:2,2589:4:5,3162:2:2,211780:1:1^
 1522^12^0^7^8^1420^0.4860^0.3745^12^Darkeye Bonecaster^159:2:2,1419:1:1,2589:6:11,2839:1:1,3163:2:2,4604:1:1^
 1523^4^0^8^9^1420^0.4878^0.3464^4^Cracked Skull Soldier^2589:2:3,3162:3:3^
@@ -45,8 +45,8 @@ GoldScout-export 11^r5gdy8q2xzey^35
 1833^4^0^54^55^1422^0.4924^0.3955^4^Scarlet Knight^8932:1:1,14047:2:4^
 1835^6^0^53^54^1422^0.4594^0.4994^6^Scarlet Invoker^8766:1:1,13446:1:1,14047:2:2^
 1935^1^0^5^5^1420^0.3501^0.4984^1^Tirisfal Farmhand^805:1:1^
-1939^38^0^16^17^1421^0.6643^0.2920^38^Rot Hide Brute^1179:1:1,1794:1:1,1813:1:1,1815:1:1,1817:1:1,2455:1:1,2589:5:10,2592:11:17,4605:1:1,211853:1:1^
-1940^24^0^17^18^1421^0.6688^0.2859^24^Rot Hide Plague Weaver^1179:2:2,1767:1:1,1812:1:1,2078:1:1,2455:2:2,2589:6:15,2592:5:6,2764:1:1,3317:1:1,6378:1:1,6553:1:1,248683:1:1^
+1939^74^0^16^17^1421^0.6648^0.2941^74^Rot Hide Brute^858:2:2,1179:4:4,1794:1:1,1812:1:1,1813:1:1,1815:1:1,1817:1:1,2455:1:1,2589:10:21,2592:19:31,2657:1:1,3317:1:1,4605:2:2,4697:1:1,211853:1:1^
+1942^4^0^18^19^1421^0.6574^0.2584^4^Rot Hide Savage^858:1:1^
 1946^1^0^12^12^1420^0.6665^0.4475^1^Lillith Nefara^^
 2250^1^0^33^33^1416^0.3949^0.6854^1^Mountain Yeti^^
 3197^9^0^9^10^1411^0.5392^0.0914^9^Burning Blade Fanatic^1419:1:1,1420:1:1,2138:1:1,2589:3:5^
@@ -224,6 +224,7 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @i^955^Scroll of Intellect
 @i^1074^Hard Spider Leg Tip
 @i^1179^Ice Cold Milk
+@i^1210^Shadowgem
 @i^1412^Crude Bastard Sword
 @i^1414^Cracked Sledge
 @i^1415^Carpenter's Mallet
@@ -266,6 +267,7 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @i^2592^Wool Cloth
 @i^2635^Loose Chain Belt
 @i^2644^Loose Chain Cloak
+@i^2657^Red Leather Bag
 @i^2672^Stringy Wolf Meat
 @i^2764^Small Dagger
 @i^2773^Cracked Shortbow
@@ -359,6 +361,7 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @i^4608^Raw Black Truffle
 @i^4637^Steel Lockbox
 @i^4638^Reinforced Steel Lockbox
+@i^4697^Burnished Girdle
 @i^4776^Ruffled Feather
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
@@ -570,6 +573,7 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @i^246725^Seal of the Warden
 @i^246938^Tear of Mennar
 @i^248683^Waylaid Crate: Apprentice Ore
+@i^248684^Waylaid Crate: Apprentice Textiles
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248694^Waylaid Crate: Expert Curiosities
@@ -644,6 +648,7 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @q^955^1:0:0
 @q^1074^0:15:0
 @q^1179^1:0:0
+@q^1210^2:7:1
 @q^1412^0:2:0
 @q^1414^0:2:0
 @q^1415^0:2:0
@@ -686,6 +691,7 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @q^2592^1:7:1
 @q^2635^0:4:0
 @q^2644^0:4:0
+@q^2657^1:1:0
 @q^2672^1:7:1
 @q^2764^0:2:0
 @q^2773^0:2:0
@@ -779,6 +785,7 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @q^4608^1:0:0
 @q^4637^2:15:0
 @q^4638^2:15:0
+@q^4697^2:4:0
 @q^4776^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
@@ -990,6 +997,7 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @q^246725^1:12:0
 @q^246938^1:12:0
 @q^248683^1:0:1
+@q^248684^1:0:1
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248694^1:0:1
@@ -2357,8 +2365,8 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @a^1833^129:1,170:3
 @a^1835^190:2,208:3,209:1
 @a^1935^187:1
-@a^1939^92:2,93:5,113:14,133:16,153:1
-@a^1940^92:2,93:2,113:12,133:7,153:1
+@a^1939^92:4,93:5,113:34,133:27,153:4
+@a^1942^113:4
 @a^1946^173:1
 @a^2250^267:1
 @a^3197^30:7,31:1,51:1
@@ -2538,8 +2546,8 @@ GoldScout-export 11^r5gdy8q2xzey^35
 @t^1833^4:613
 @t^1835^5:118
 @t^1935^1:593
-@t^1939^37:647
-@t^1940^24:511
+@t^1939^72:1490
+@t^1942^4:60
 @t^2250^1:118
 @t^3197^9:108
 @t^3198^5:38
