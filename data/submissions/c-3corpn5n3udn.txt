@@ -1,4 +1,4 @@
-GoldScout-export 11^3corpn5n3udn^3
+GoldScout-export 11^3corpn5n3udn^4
 705^3^0^1^1^1426^0.2783^0.7307^3^Ragged Young Wolf^750:2:2,1370:1:1,2654:1:1,7073:1:1,7074:2:2^
 3712^1^0^19^20^1440^0.1169^0.2557^1^Wrathtail Razortail^5490:1:1^
 3713^13^0^18^19^1440^0.1403^0.2518^13^Wrathtail Wave Rider^1210:1:1,1745:1:1,5490:12:12,5523:5:5,6308:1:3^
@@ -11,11 +11,19 @@ GoldScout-export 11^3corpn5n3udn^3
 3781^2^0^23^24^1440^0.3436^0.6631^2^Shadethicket Wood Shaper^^
 3816^1^0^18^18^1440^0.1733^0.3048^1^Wild Buck^5471:1:1,14565:1:1^
 3819^1^0^20^21^1440^0.3529^0.6060^1^Wildthorn Stalker^^
+3989^1^0^18^18^1442^0.7288^0.5385^1^Venture Co. Logger^^
+3998^2^0^20^21^1442^0.7173^0.6024^2^Windshear Vermin^^
+3999^7^0^21^22^1442^0.7246^0.6066^7^Windshear Digger^789:1:1,2589:2:5,2592:2:3^
+4001^1^0^19^19^1442^0.7174^0.6015^1^Windshear Tunnel Rat^^
+4003^5^0^20^21^1442^0.7368^0.6056^5^Windshear Geomancer^2589:1:3,249880:1:1^
+4006^1^0^20^20^1442^0.7634^0.4500^1^Deepmoss Webspinner^3931:1:1^
+4263^1^0^14^14^1442^0.7592^0.4585^1^Deepmoss Hatchling^^
 261306^1^0^0^0^0^0.0000^0.0000^0^^271097:1:1^
 263389^14^0^0^0^0^0.0000^0.0000^0^^1504:1:1,1735:1:1,2589:3:12,3374:1:1,6542:1:1,6557:1:1,275895:1:1^
 263390^13^0^0^0^0^0.0000^0.0000^0^^1503:1:1,1504:1:1,1510:1:1,1730:1:1,2589:2:6,2881:1:1,6266:1:1,6268:1:1,275894:1:1^
 @i^730^Murloc Eye
 @i^750^Tough Wolf Meat
+@i^789^Stout Battlehammer of the Eagle
 @i^878^Fist-sized Spinneret
 @i^1081^Crisp Spider Meat
 @i^1210^Shadowgem
@@ -30,6 +38,7 @@ GoldScout-export 11^3corpn5n3udn^3
 @i^1745^Laced Mail Vest
 @i^1791^Patched Leather Gloves
 @i^2589^Linen Cloth
+@i^2592^Wool Cloth
 @i^2654^Flimsy Chain Pants
 @i^2881^Plans: Runed Copper Breastplate
 @i^2886^Crag Boar Rib
@@ -37,6 +46,7 @@ GoldScout-export 11^3corpn5n3udn^3
 @i^3174^Spider Ichor
 @i^3182^Spider's Silk
 @i^3374^Calico Belt
+@i^3931^Poisoned Spider Fang
 @i^4865^Ruined Pelt
 @i^5463^Glowing Gem
 @i^5471^Stag Meat
@@ -47,17 +57,20 @@ GoldScout-export 11^3corpn5n3udn^3
 @i^6266^Disciple's Vest of the Owl
 @i^6268^Pioneer Tunic of the Eagle
 @i^6308^Raw Bristle Whisker Catfish
+@i^6359^Firefin Snapper
 @i^6542^Willow Cape of the Eagle
 @i^6557^Bard's Boots of Strength
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^14565^Prospector's Woolies
 @i^17057^Shiny Fish Scales
+@i^249880^Recipe: Royal Tea
 @i^271097^Spiritwraith Drape
 @i^275894^Ghastly Cloth
 @i^275895^Fading Echo
 @q^730^1:7:1
 @q^750^1:12:0
+@q^789^2:2:0
 @q^878^0:7:0
 @q^1081^1:7:1
 @q^1210^2:7:1
@@ -72,6 +85,7 @@ GoldScout-export 11^3corpn5n3udn^3
 @q^1745^0:4:0
 @q^1791^0:4:0
 @q^2589^1:7:1
+@q^2592^1:7:1
 @q^2654^0:4:0
 @q^2881^2:9:0
 @q^2886^1:7:1
@@ -79,6 +93,7 @@ GoldScout-export 11^3corpn5n3udn^3
 @q^3174^1:7:1
 @q^3182^1:7:1
 @q^3374^0:4:0
+@q^3931^0:15:0
 @q^4865^0:15:0
 @q^5463^1:12:0
 @q^5471^1:7:1
@@ -89,17 +104,20 @@ GoldScout-export 11^3corpn5n3udn^3
 @q^6266^2:4:0
 @q^6268^2:4:0
 @q^6308^1:7:1
+@q^6359^1:7:1
 @q^6542^2:4:0
 @q^6557^2:4:0
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^14565^2:4:0
 @q^17057^1:15:0
+@q^249880^1:9:0
 @q^271097^3:4:0
 @q^275894^0:15:0
 @q^275895^0:15:0
 @m^1426^Dun Morogh
 @m^1440^Ashenvale
+@m^1442^Stonetalon Mountains
 @c^724^
 @c^733^
 @c^787^
@@ -244,6 +262,13 @@ GoldScout-export 11^3corpn5n3udn^3
 @a^3781^266:2
 @a^3816^123:1
 @a^3819^247:1
+@a^3989^214:1
+@a^3998^254:2
+@a^3999^234:1,254:6
+@a^4001^254:1
+@a^4003^234:2,254:3
+@a^4006^175:1
+@a^4263^195:1
 @t^705^2:104
 @t^3712^1:2
 @t^3713^13:1102
@@ -255,6 +280,13 @@ GoldScout-export 11^3corpn5n3udn^3
 @t^3781^2:297
 @t^3816^1:394
 @t^3819^1:53
+@t^3989^1:151
+@t^3998^2:86
+@t^3999^7:322
+@t^4001^1:15
+@t^4003^5:106
+@t^4263^1:42
+@f^1442^0^2^122^6359:2:2^214:2
 @s^704^1^750:1:1,7073:1:1
 @s^705^6^750:5:5,1364:1:1,4865:4:4,7073:1:1,7074:1:1
 @s^1126^1^2886:1:1
