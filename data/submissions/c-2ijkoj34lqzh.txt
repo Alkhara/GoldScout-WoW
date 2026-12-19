@@ -1,4 +1,4 @@
-GoldScout-export 9^2ijkoj34lqzh^105
+GoldScout-export 9^2ijkoj34lqzh^106
 3^2^0^24^25^1431^0.2450^0.4045^2^Flesh Eater^1752:1:1,6530:1:1^
 6^23^0^1^2^1429^0.4885^0.3622^23^Kobold Vermin^159:1:1,755:10:10,1368:1:1,1370:2:2,1374:1:1,2589:6:6,2649:1:1,2651:1:1,4536:3:3,247834:2:2,247839:2:2^
 30^6^0^5^6^1429^0.4070^0.6887^6^Forest Spider^2590:4:4,5465:3:4^
@@ -386,6 +386,10 @@ GoldScout-export 9^2ijkoj34lqzh^105
 2618^7^0^33^34^1417^0.6043^0.5792^7^Hammerfall Peon^2290:1:1,2592:1:3,4306:2:3,248687:1:1^
 2619^7^0^34^35^1417^0.6048^0.5594^7^Hammerfall Grunt^1710:1:1,2592:1:3,4306:1:2^
 2635^1^0^38^38^1434^0.2219^0.1625^1^Elder Saltwater Crocolisk^770:1:1,4105:1:1,12037:1:1^
+2649^5^0^40^41^1425^0.2365^0.5811^5^Witherbark Scalper^1520:3:3,4338:1:1,9259:3:3^
+2650^2^0^41^42^1425^0.2392^0.5815^2^Witherbark Zealot^8151:1:1,9259:1:1^
+2651^1^0^42^43^1425^0.3317^0.5700^1^Witherbark Hideskinner^8153:1:2,9259:1:1^
+2652^1^0^43^43^1425^0.3188^0.5779^1^Witherbark Venomblood^3938:1:1,4306:1:2^
 2714^1^0^35^35^1417^0.5783^0.6231^1^Forsaken Courier^4482:1:1^
 2716^2^0^40^41^1418^0.1248^0.7841^2^Dustbelcher Wyrmhunter^^
 2717^11^0^41^42^1418^0.1252^0.7746^11^Dustbelcher Mauler^4018:1:1,4338:1:2,4630:1:1^
@@ -416,6 +420,8 @@ GoldScout-export 9^2ijkoj34lqzh^105
 2906^3^0^35^36^1418^0.6476^0.2294^3^Dustbelcher Warrior^4306:1:3,211269:1:1^
 2907^2^0^36^36^1418^0.6590^0.2277^2^Dustbelcher Mystic^4306:1:3^
 2919^1^0^45^45^1418^0.2636^0.4610^1^Fam'retor Guardian^4552:1:1,4847:1:1,7912:1:2^
+2923^1^0^42^42^1425^0.1773^0.5523^1^Mangy Silvermane^4583:1:1^
+2927^1^0^42^43^1425^0.2740^0.5960^1^Vicious Owlbeast^221359:1:1^
 2944^1^0^42^42^1418^0.5237^0.5216^1^Boss Tho'grun^4640:1:1^
 2945^1^0^42^42^1418^0.5163^0.6776^1^Murdaloc^^
 3255^1^0^13^15^1413^0.5327^0.3525^1^Sunscale Screecher^211786:1:1^
@@ -1502,6 +1508,7 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @i^8748^Double Mail Coif
 @i^8749^Crochet Hat
 @i^8750^Thick Leather Hat
+@i^9259^Troll Tribal Necklace
 @i^9260^Volatile Rum
 @i^9389^Revelosh's Spaulders of Nature Protection
 @i^9419^Galgann's Firehammer
@@ -1642,6 +1649,7 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @i^216483^Witherbark Mallet
 @i^216616^Compound Cage Key
 @i^217161^Torn Mystical Scroll
+@i^221359^Pristine Owlbeast Quill
 @i^247834^Nibbled-On Book
 @i^247839^Stolen Book
 @i^248682^Waylaid Crate: Apprentice Herbs
@@ -2496,6 +2504,7 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @q^8748^0:4:0
 @q^8749^0:4:0
 @q^8750^0:4:0
+@q^9259^1:15:0
 @q^9260^1:0:0
 @q^9389^3:4:0
 @q^9419^3:2:0
@@ -2636,6 +2645,7 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @q^216483^1:0:0
 @q^216616^1:12:0
 @q^217161^1:15:0
+@q^221359^1:12:0
 @q^247834^1:15:0
 @q^247839^1:12:0
 @q^248682^1:0:1
@@ -2787,6 +2797,7 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
+@m^1425^The Hinterlands
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
@@ -4471,6 +4482,10 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @a^2618^232:7
 @a^2619^211:2,212:2,232:2,252:1
 @a^2635^64:1
+@a^2649^224:4,225:1
+@a^2650^224:2
+@a^2651^226:1
+@a^2652^226:1
 @a^2714^251:1
 @a^2716^302:2
 @a^2717^282:3,302:3,303:1,321:3,322:1
@@ -4501,6 +4516,8 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @a^2906^92:1,93:2
 @a^2907^93:2
 @a^2919^185:1
+@a^2923^223:1
+@a^2927^225:1
 @a^2944^210:1
 @a^2945^270:1
 @a^3255^150:1
@@ -4849,6 +4866,10 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @t^2611^1:347
 @t^2618^7:715
 @t^2619^3:144
+@t^2649^5:426
+@t^2650^2:103
+@t^2651^1:256
+@t^2652^1:49
 @t^2714^1:166
 @t^2716^2:103
 @t^2717^11:384
@@ -4879,6 +4900,7 @@ GoldScout-export 9^2ijkoj34lqzh^105
 @t^2906^3:183
 @t^2907^2:101
 @t^2919^1:162
+@t^2927^1:233
 @t^2944^1:218
 @t^2945^1:2
 @t^3381^3:553
