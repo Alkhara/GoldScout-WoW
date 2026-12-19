@@ -1,4 +1,4 @@
-GoldScout-export 11^26hsh3jppoa6^74
+GoldScout-export 11^26hsh3jppoa6^75
 232^1^0^23^23^1424^0.3382^0.3510^1^Farmer Ray^1485:1:1^
 1501^8^0^1^1^1420^0.3216^0.6405^8^Mindless Zombie^159:1:1,1368:1:1,1377:1:1,2211:1:1,2589:3:3,3363:1:1,4604:2:2^
 1502^8^0^1^2^1420^0.3227^0.6390^8^Wretched Zombie^1369:1:1,2589:2:2,4604:1:1^
@@ -277,6 +277,11 @@ GoldScout-export 11^26hsh3jppoa6^74
 4264^1^0^22^22^1442^0.4577^0.4326^1^Deepmoss Matriarch^1081:1:1,4428:1:1^
 4490^1^0^31^31^1441^0.2695^0.5526^1^Grenka Bloodscreech^5843:1:1^
 4548^1^0^30^30^1441^0.1541^0.3181^1^Steelsnap^5837:1:1^
+4663^3^0^30^31^1443^0.5479^0.3107^3^Burning Blade Augur^3385:1:1,4306:2:4^
+4664^4^0^30^31^1443^0.5543^0.2922^4^Burning Blade Reaver^4306:3:4^
+4665^3^0^31^32^1443^0.5579^0.2943^3^Burning Blade Adept^4338:1:1^
+4666^6^0^31^32^1443^0.5577^0.2783^6^Burning Blade Felsworn^1708:1:1,3804:1:1,4306:2:2,20310:1:1^
+4726^1^0^33^33^1443^0.5335^0.2406^1^Raging Thunder Lizard^14196:1:1^
 4788^2^0^20^20^1414^0.4391^0.3489^2^Fallenroot Satyr^248683:1:1^
 4802^5^0^20^21^1414^0.4388^0.3490^5^Blackfathom Tide Priestess^1764:1:1,1788:1:1,2781:1:1,5524:2:2,16790:1:1,17057:1:1,248703:1:1^
 4803^2^0^21^22^1414^0.4388^0.3458^2^Blackfathom Oracle^6995:1:1,17057:1:1^
@@ -566,11 +571,13 @@ GoldScout-export 11^26hsh3jppoa6^74
 @i^3771^Wild Hog Shank
 @i^3781^Broad Claymore
 @i^3800^Hardened Leather Belt
+@i^3804^Hardened Leather Gloves
 @i^3808^Double Mail Belt
 @i^3931^Poisoned Spider Fang
 @i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
+@i^4338^Mageweave Cloth
 @i^4346^Pattern: Heavy Woolen Cloak
 @i^4348^Pattern: Phoenix Gloves
 @i^4364^Coarse Blasting Powder
@@ -744,6 +751,7 @@ GoldScout-export 11^26hsh3jppoa6^74
 @i^14147^Cavedweller Bracers
 @i^14148^Crystalline Cuffs
 @i^14182^Watcher's Mantle of Intellect
+@i^14196^Thistlefur Sandals of the Channeler
 @i^14214^Vital Boots of Stamina
 @i^14364^Mystic's Slippers
 @i^14365^Mystic's Cape
@@ -790,6 +798,7 @@ GoldScout-export 11^26hsh3jppoa6^74
 @i^17057^Shiny Fish Scales
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
+@i^20310^Flayed Demon Skin
 @i^211784^Scroll: WUBBA WUBBA
 @i^211785^Scroll: CWAL
 @i^211854^Scroll: OMIT KESA
@@ -1046,11 +1055,13 @@ GoldScout-export 11^26hsh3jppoa6^74
 @q^3771^1:0:0
 @q^3781^0:2:0
 @q^3800^0:4:0
+@q^3804^0:4:0
 @q^3808^0:4:0
 @q^3931^0:15:0
 @q^4093^0:15:0
 @q^4306^1:7:1
 @q^4337^1:7:1
+@q^4338^1:7:1
 @q^4346^2:9:0
 @q^4348^2:9:0
 @q^4364^1:7:1
@@ -1224,6 +1235,7 @@ GoldScout-export 11^26hsh3jppoa6^74
 @q^14147^3:4:0
 @q^14148^3:4:0
 @q^14182^2:4:0
+@q^14196^2:4:0
 @q^14214^2:4:0
 @q^14364^2:4:0
 @q^14365^2:4:0
@@ -1270,6 +1282,7 @@ GoldScout-export 11^26hsh3jppoa6^74
 @q^17057^1:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
+@q^20310^1:12:0
 @q^211784^1:0:0
 @q^211785^1:0:0
 @q^211854^1:0:0
@@ -1315,6 +1328,7 @@ GoldScout-export 11^26hsh3jppoa6^74
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
+@m^1443^Desolace
 @c^118^
 @c^724^
 @c^733^
@@ -2754,6 +2768,11 @@ GoldScout-export 11^26hsh3jppoa6^74
 @a^4264^169:1
 @a^4490^225:1
 @a^4548^123:1
+@a^4663^111:1,130:2
+@a^4664^110:1,111:3
+@a^4665^111:1,130:1,131:1
+@a^4666^90:1,111:3,131:2
+@a^4726^90:1
 @a^4788^128:1,148:1
 @a^4802^128:3,148:2
 @a^4803^128:2
@@ -3051,6 +3070,11 @@ GoldScout-export 11^26hsh3jppoa6^74
 @t^4263^2:701
 @t^4264^1:0
 @t^4548^1:63
+@t^4663^3:162
+@t^4664^4:205
+@t^4665^2:116
+@t^4666^6:631
+@t^4726^1:128
 @t^4788^1:78
 @t^4802^4:246
 @t^4803^2:171
