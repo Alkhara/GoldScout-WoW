@@ -1,4 +1,4 @@
-GoldScout-export 11^l8xfmwxadhqz^28
+GoldScout-export 11^l8xfmwxadhqz^29
 1561^1^0^40^40^1434^0.2716^0.6944^1^Räuber der Blutsegelbukaniere^9260:1:1^
 1562^3^0^40^41^1434^0.2734^0.6967^3^Magier der Blutsegelbukaniere^4306:1:1,213544:1:1^
 2250^5^0^32^33^1416^0.3555^0.6792^5^Bergyeti^^
@@ -94,6 +94,10 @@ GoldScout-export 11^l8xfmwxadhqz^28
 7269^6^0^0^0^0^0.0000^0.0000^0^^4090:1:1,6300:2:2,6302:3:3^
 7271^1^0^0^0^0^0.0000^0.0000^0^^274642:1:1^
 7286^1^0^0^0^0^0.0000^0.0000^0^^^
+7440^2^0^55^56^1452^0.2995^0.3657^2^Höhlenbehüter der Winterfelle^^
+7441^1^0^54^54^1452^0.3007^0.3632^1^Totemiker der Winterfelle^^
+7442^3^0^53^54^1452^0.3261^0.3705^3^Pfadfinder der Winterfelle^13819:1:1,14047:1:1,20742:1:1,281015:1:1^
+7457^4^0^53^55^1452^0.3885^0.3963^4^Wilder Eisdistelyeti^12366:1:1^
 7604^1^0^0^0^0^0.0000^0.0000^0^^9242:1:1^
 7796^1^0^0^0^0^0.0000^0.0000^0^^4306:1:3,8750:1:1^
 7797^1^0^0^0^0^0.0000^0.0000^0^^274654:1:1^
@@ -385,6 +389,7 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @i^11316^Blutblüte
 @i^11318^Dunst der Atal'ai
 @i^11408^Bärenkiefer
+@i^11409^Bärenflanke
 @i^11411^Großer Bärenknochen
 @i^11418^Hohler Flügelknochen
 @i^11468^Dunkeleisengürteltasche
@@ -427,6 +432,7 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @i^12219^Unverziertes Siegel des Aufstiegs
 @i^12335^Edelstein der Gluthauer
 @i^12336^Edelstein der Felsspitzoger
+@i^12366^Dickes Yetifell
 @i^12464^Blutfeuerkrallen
 @i^12534^Omokks Kopf
 @i^12549^Gehirnkäfig
@@ -478,6 +484,7 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @i^20028^Glitzernder Staub
 @i^20029^Verzauberte Koralle
 @i^20085^Arkaner Splitter
+@i^20742^Ritualtotem der Winterfelle
 @i^20763^Beschädigte Waffe
 @i^20767^Schaumbedeckter Beutel
 @i^20770^Blubberndes grünes Sekret
@@ -683,6 +690,7 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @q^11316^1:12:0
 @q^11318^1:12:0
 @q^11408^0:15:0
+@q^11409^0:15:0
 @q^11411^0:2:0
 @q^11418^0:15:0
 @q^11468^1:12:0
@@ -725,6 +733,7 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @q^12219^1:12:0
 @q^12335^2:12:0
 @q^12336^2:12:0
+@q^12366^1:12:0
 @q^12464^3:4:0
 @q^12534^1:12:0
 @q^12549^3:4:0
@@ -776,6 +785,7 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @q^20028^1:12:0
 @q^20029^1:12:0
 @q^20085^1:15:0
+@q^20742^1:15:0
 @q^20763^0:15:0
 @q^20767^1:15:0
 @q^20770^0:15:0
@@ -825,6 +835,7 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @m^1447^Azshara
 @m^1448^Teufelswald
 @m^1449^Un'Goro-Krater
+@m^1452^Winterspring
 @c^118^
 @c^724^
 @c^733^
@@ -1608,6 +1619,10 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @a^7107^48:20,49:5,68:70,87:8,88:10
 @a^7108^48:23,49:3,68:59,87:9,88:5
 @a^7111^48:32,68:38,87:28,88:7
+@a^7440^145:1,146:1
+@a^7441^146:1
+@a^7442^146:3
+@a^7457^147:2,167:2
 @a^7803^212:3
 @a^7805^153:1
 @a^7864^207:1
@@ -1684,6 +1699,10 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @t^7107^99:3766
 @t^7108^88:3838
 @t^7111^87:2332
+@t^7440^1:22
+@t^7441^1:16
+@t^7442^3:149
+@t^7457^4:361
 @t^7803^3:83
 @t^7805^1:168
 @t^7864^1:24
@@ -1704,6 +1723,7 @@ GoldScout-export 11^l8xfmwxadhqz^28
 @s^6506^3^4587:2:2,4588:1:1,12184:1:1
 @s^6513^1^2799:1:1
 @s^6514^2^4096:1:1,4099:1:1
+@s^7444^1^11409:1:1,11411:1:1
 @s^8891^3^11468:3:3
 @s^8893^1^18945:1:6
 @s^8894^2^11468:2:2
