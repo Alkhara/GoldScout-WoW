@@ -1,4 +1,4 @@
-GoldScout-export 9^3r93vuahh3wk^65
+GoldScout-export 9^3r93vuahh3wk^66
 3^22^0^24^25^1431^0.2322^0.3745^22^Flesh Eater^884:6:6,1129:2:2,1205:1:1,2589:3:5,2592:4:6,3385:1:1,4306:1:1,5529:3:3,6530:2:2^
 48^22^0^21^22^1431^0.7944^0.7015^22^Skeletal Warrior^1205:1:1,1798:1:1,1819:1:1,2219:1:1,2378:4:4,2592:4:5,4306:2:2,4606:1:1^
 154^1^0^17^17^1436^0.6066^0.5329^1^Greater Fleshripper^729:1:1,5115:1:1,17056:1:1,211855:1:1^
@@ -340,9 +340,13 @@ GoldScout-export 9^3r93vuahh3wk^65
 5236^3^0^44^45^1444^0.5985^0.6717^3^Gordunni Shaman^4338:1:1^
 5238^2^0^45^46^1444^0.6011^0.6899^2^Gordunni Battlemaster^^
 5240^4^0^43^44^1444^0.5955^0.6390^4^Gordunni Warlock^4338:2:3,4599:1:1^
+5247^1^0^46^46^1444^0.7195^0.6377^1^Zukk'ash Tunneler^6302:1:1^
 5292^3^0^43^44^1444^0.5544^0.5619^3^Feral Scar Yeti^^
 5293^3^0^45^46^1444^0.5227^0.6014^3^Hulking Feral Scar^8973:1:1^
 5295^6^0^44^45^1444^0.5276^0.5813^6^Enraged Feral Scar^6149:1:1,8705:1:1,8973:3:3^
+5296^3^0^44^47^1444^0.5492^0.3310^3^Rage Scar Yeti^3986:1:1,18947:3:3^
+5297^7^0^47^49^1444^0.5494^0.3286^7^Elder Rage Scar^8146:1:1,14918:1:1,18969:1:1^
+5299^3^0^46^48^1444^0.5478^0.3267^3^Ferocious Rage Scar^18947:1:1^
 5308^1^0^44^46^1444^0.4651^0.4984^1^Rogue Vale Screecher^6444:1:1^
 5331^14^0^42^43^1444^0.2732^0.5277^14^Hatecrest Warrior^3966:1:1,4419:1:1,4422:1:1,4603:1:2,7973:6:6,9247:7:7,17058:3:3^
 5332^4^0^41^42^1444^0.2644^0.5454^4^Hatecrest Wave Rider^4603:2:5,9247:1:1,17058:1:1^
@@ -843,6 +847,7 @@ GoldScout-export 9^3r93vuahh3wk^65
 @i^3966^Thick Leather Pants
 @i^3967^Thick Leather Shoulderpads
 @i^3968^Thick Leather Tunic
+@i^3986^Protective Pavise
 @i^4000^Overlinked Chain Belt
 @i^4002^Overlinked Chain Bracers
 @i^4016^Zanzil's Mixture
@@ -1063,6 +1068,7 @@ GoldScout-export 9^3r93vuahh3wk^65
 @i^14903^Saltstone Armsplints of Strength
 @i^14909^Brutish Shoulders of the Eagle
 @i^14917^Jade Gauntlets of the Falcon
+@i^14918^Jade Belt of the Physician
 @i^14921^Jade Epaulets of the Boar
 @i^15215^Furious Falchion of Strength
 @i^15260^Stone Hammer of the Bear
@@ -1099,8 +1105,10 @@ GoldScout-export 9^3r93vuahh3wk^65
 @i^17764^Gem of the Fourth Khan
 @i^17765^Gem of the Fifth Khan
 @i^18083^Jumanza Grips
+@i^18947^Rage Scar Yeti Hide
 @i^18956^Miniaturization Residue
 @i^18958^Water Elemental Core
+@i^18969^Pristine Yeti Hide
 @i^19937^Small Scorpid Claw
 @i^20519^Southsea Pirate Hat
 @i^20763^Broken Weapon
@@ -1504,6 +1512,7 @@ GoldScout-export 9^3r93vuahh3wk^65
 @q^3966^0:4:0
 @q^3967^0:4:0
 @q^3968^0:4:0
+@q^3986^0:4:0
 @q^4000^0:4:0
 @q^4002^0:4:0
 @q^4016^1:12:0
@@ -1724,6 +1733,7 @@ GoldScout-export 9^3r93vuahh3wk^65
 @q^14903^2:4:0
 @q^14909^2:4:0
 @q^14917^2:4:0
+@q^14918^2:4:0
 @q^14921^2:4:0
 @q^15215^2:2:0
 @q^15260^2:2:0
@@ -1760,8 +1770,10 @@ GoldScout-export 9^3r93vuahh3wk^65
 @q^17764^1:12:0
 @q^17765^1:12:0
 @q^18083^3:4:0
+@q^18947^1:12:0
 @q^18956^1:12:0
 @q^18958^1:12:0
+@q^18969^1:12:0
 @q^19937^0:15:0
 @q^20519^1:12:0
 @q^20763^0:15:0
@@ -3033,9 +3045,13 @@ GoldScout-export 9^3r93vuahh3wk^65
 @a^5236^271:2,272:1
 @a^5238^271:1,272:1
 @a^5240^231:1,271:1,272:2
+@a^5247^254:1
 @a^5292^230:1,231:2
 @a^5293^230:1,250:2
 @a^5295^230:5,231:1
+@a^5296^130:2,131:1
+@a^5297^130:5,131:2
+@a^5299^130:2,131:1
 @a^5308^189:1
 @a^5331^205:13,225:1
 @a^5332^205:2,225:2
