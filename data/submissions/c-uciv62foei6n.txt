@@ -1,10 +1,13 @@
-GoldScout-export 11^uciv62foei6n^38
+GoldScout-export 11^uciv62foei6n^39
 588^1^0^34^35^1434^0.2493^0.1282^1^Bloodscalp Scout^^
 660^3^0^37^37^1434^0.2106^0.1125^3^Bloodscalp Witch Doctor^4306:1:1,4338:1:1^
 671^8^0^36^37^1434^0.2084^0.1135^8^Bloodscalp Headhunter^1532:8:21,2744:1:1,2748:1:1,3385:1:1,4306:3:6,8746:1:1,9873:1:1^
 683^1^0^31^31^1434^0.4018^0.1026^1^Young Panther^7110:1:1^
 684^8^0^37^38^1434^0.3846^0.3681^8^Shadowmaw Panther^3838:1:1,7465:1:1^
 686^10^0^35^36^1434^0.3654^0.2129^10^Lashtail Raptor^^
+687^18^0^40^41^1434^0.3276^0.3931^18^Jungle Stalker^^
+690^9^0^39^40^1434^0.2903^0.3917^9^Cold Eye Basilisk^3918:1:1,4093:1:1,9881:1:1^
+730^1^0^43^43^1434^0.2947^0.4450^1^Tethis^3877:1:1^
 772^2^0^37^38^1434^0.3994^0.3448^2^Stranglethorn Tigress^3839:1:1,12202:1:1^
 938^5^0^34^35^1434^0.4462^0.0810^5^Kurzen Commando^^
 939^3^0^36^37^1434^0.4932^0.0790^3^Kurzen Elite^216616:1:1^
@@ -40,7 +43,8 @@ GoldScout-export 11^uciv62foei6n^38
 1553^16^0^6^7^1420^0.5605^0.5940^16^Greater Duskbat^2876:5:5,4865:4:4,6293:1:1,6296:2:2,7073:2:2,7074:2:2,12223:7:7,278242:8:8^
 1554^2^0^8^9^1420^0.6670^0.6049^2^Vampiric Duskbat^6296:1:1,7074:1:1,12223:1:1^
 1555^11^0^9^10^1420^0.8588^0.5489^11^Vicious Night Web Spider^774:1:1,1476:7:7,2872:4:4,3328:3:3,5465:6:6^
-1561^2^0^40^40^1434^0.2800^0.7014^2^Bloodsail Raider^4306:1:3^
+1557^14^0^40^41^1434^0.3367^0.6487^14^Elder Mistvale Gorilla^3862:1:1,4096:1:1^
+1561^4^0^40^41^1434^0.2885^0.7045^4^Bloodsail Raider^4306:1:3,9260:1:1^
 1562^1^0^40^40^1434^0.2691^0.6942^1^Bloodsail Mage^1707:1:1,4306:1:2^
 1654^1^0^10^10^1420^0.4588^0.2939^1^Gregor Agamand^2829:1:1^
 1655^1^0^10^10^1420^0.4971^0.3627^1^Nissa Agamand^1414:1:1,2828:1:1,3013:1:1^
@@ -339,6 +343,8 @@ GoldScout-export 11^uciv62foei6n^38
 @i^1686^Bristly Whisker
 @i^1688^Long Soft Tail
 @i^1696^Curved Raptor Talon
+@i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^1707^Stormwind Brie
 @i^1710^Greater Healing Potion
 @i^1730^Worn Mail Belt
@@ -400,6 +406,7 @@ GoldScout-export 11^uciv62foei6n^38
 @i^2774^Rust-covered Blunderbuss
 @i^2777^Feeble Shortbow
 @i^2778^Cheap Blunderbuss
+@i^2799^Gorilla Fang
 @i^2828^Nissa's Remains
 @i^2829^Gregor's Remains
 @i^2830^Thurman's Remains
@@ -487,9 +494,17 @@ GoldScout-export 11^uciv62foei6n^38
 @i^3827^Mana Potion
 @i^3838^Shadowmaw Claw
 @i^3839^Pristine Tigress Fang
+@i^3862^Aged Gorilla Sinew
+@i^3863^Jungle Stalker Feather
 @i^3864^Citrine
+@i^3877^Talon of Tethis
+@i^3918^Singing Crystal Shard
+@i^3919^Mistvale Giblets
 @i^3931^Poisoned Spider Fang
 @i^3968^Thick Leather Tunic
+@i^4093^Large Basilisk Tail
+@i^4096^Coarse Gorilla Hair
+@i^4097^Chipped Gorilla Tooth
 @i^4234^Heavy Leather
 @i^4235^Heavy Hide
 @i^4304^Thick Leather
@@ -508,6 +523,7 @@ GoldScout-export 11^uciv62foei6n^38
 @i^4571^War Knife of the Gorilla
 @i^4577^Compact Shotgun
 @i^4586^Smooth Raptor Skin
+@i^4587^Tribal Raptor Feathers
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
@@ -620,9 +636,11 @@ GoldScout-export 11^uciv62foei6n^38
 @i^7437^Twilight Cuffs of Stamina
 @i^7465^Knight's Crest of the Bear
 @i^7723^Mograine's Might
+@i^8146^Wicked Claw
 @i^8177^Practice Sword
 @i^8188^Explosive Shotgun
 @i^8746^Interlaced Cowl
+@i^9260^Volatile Rum
 @i^9738^Gem of Cobrahn
 @i^9739^Gem of Anacondra
 @i^9740^Gem of Pythas
@@ -632,11 +650,13 @@ GoldScout-export 11^uciv62foei6n^38
 @i^9761^Cadet Cloak
 @i^9765^Cadet Vest of the Falcon
 @i^9873^Renegade Shield of Fire Protection
+@i^9881^Sorcerer Mantle of Nature Protection
 @i^10410^Leggings of the Fang
 @i^10413^Gloves of the Fang
 @i^10441^Glowing Shard
 @i^10459^Chief Sharptusk Thornmantle's Head
 @i^11038^Formula: Enchant 2H Weapon - Lesser Spirit
+@i^11386^Squishy Basilisk Eye
 @i^11406^Rotting Bear Carcass
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
@@ -797,6 +817,8 @@ GoldScout-export 11^uciv62foei6n^38
 @q^1686^0:15:0
 @q^1688^0:15:0
 @q^1696^0:15:0
+@q^1701^0:15:0
+@q^1702^0:15:0
 @q^1707^1:0:0
 @q^1710^1:0:0
 @q^1730^0:4:0
@@ -858,6 +880,7 @@ GoldScout-export 11^uciv62foei6n^38
 @q^2774^0:2:0
 @q^2777^0:2:0
 @q^2778^0:2:0
+@q^2799^1:12:0
 @q^2828^1:12:0
 @q^2829^1:12:0
 @q^2830^1:12:0
@@ -945,9 +968,17 @@ GoldScout-export 11^uciv62foei6n^38
 @q^3827^1:0:0
 @q^3838^1:12:0
 @q^3839^1:12:0
+@q^3862^1:12:0
+@q^3863^1:12:0
 @q^3864^2:7:1
+@q^3877^1:12:0
+@q^3918^1:12:0
+@q^3919^1:12:0
 @q^3931^0:15:0
 @q^3968^0:4:0
+@q^4093^0:15:0
+@q^4096^1:15:0
+@q^4097^0:15:0
 @q^4234^1:7:1
 @q^4235^1:7:1
 @q^4304^1:7:1
@@ -966,6 +997,7 @@ GoldScout-export 11^uciv62foei6n^38
 @q^4571^2:2:0
 @q^4577^2:2:0
 @q^4586^0:15:0
+@q^4587^0:15:0
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
@@ -1078,9 +1110,11 @@ GoldScout-export 11^uciv62foei6n^38
 @q^7437^2:4:0
 @q^7465^2:4:0
 @q^7723^3:2:0
+@q^8146^1:7:1
 @q^8177^1:2:0
 @q^8188^2:2:0
 @q^8746^0:4:0
+@q^9260^1:0:0
 @q^9738^1:12:0
 @q^9739^1:12:0
 @q^9740^1:12:0
@@ -1090,11 +1124,13 @@ GoldScout-export 11^uciv62foei6n^38
 @q^9761^1:4:0
 @q^9765^2:4:0
 @q^9873^2:4:0
+@q^9881^2:4:0
 @q^10410^3:4:0
 @q^10413^3:4:0
 @q^10441^1:12:0
 @q^10459^1:12:0
 @q^11038^2:9:0
+@q^11386^0:15:0
 @q^11406^0:15:0
 @q^12037^1:7:1
 @q^12184^1:7:1
@@ -2791,6 +2827,9 @@ GoldScout-export 11^uciv62foei6n^38
 @a^683^48:1
 @a^684^127:3,147:3,148:2
 @a^686^67:3,86:3,87:4
+@a^687^146:10,166:8
+@a^690^145:5,146:2,165:2
+@a^730^165:1
 @a^772^127:1,147:1
 @a^938^28:4,29:1
 @a^939^29:3
@@ -2826,7 +2865,8 @@ GoldScout-export 11^uciv62foei6n^38
 @a^1553^211:1,229:2,231:4,232:2,250:3,251:4
 @a^1554^235:1,250:1
 @a^1555^216:2,217:5,237:4
-@a^1561^265:1,285:1
+@a^1557^246:8,266:6
+@a^1561^265:2,285:1,286:1
 @a^1562^265:1
 @a^1654^109:1
 @a^1655^149:1
@@ -3000,6 +3040,8 @@ GoldScout-export 11^uciv62foei6n^38
 @t^683^1:123
 @t^684^8:439
 @t^686^9:548
+@t^687^17:599
+@t^690^9:894
 @t^772^2:75
 @t^938^5:336
 @t^939^3:187
@@ -3035,7 +3077,8 @@ GoldScout-export 11^uciv62foei6n^38
 @t^1553^16:955
 @t^1554^2:64
 @t^1555^11:233
-@t^1561^2:408
+@t^1557^14:735
+@t^1561^3:449
 @t^1562^1:24
 @t^1654^1:17
 @t^1655^1:17
@@ -3184,11 +3227,15 @@ GoldScout-export 11^uciv62foei6n^38
 @s^683^1^2319:1:1
 @s^684^10^1686:1:1,3838:7:7,4234:1:1,4304:1:1,7428:1:1
 @s^686^18^1696:2:2,3685:6:6,4234:6:6,4235:1:1,4461:3:3,4586:1:1,5637:1:1,12184:7:7
+@s^687^28^3863:10:10,4234:6:6,4304:2:2,4461:9:9,4586:6:6,4587:1:1,5637:1:1,8146:2:2,12184:4:4
 @s^689^1^4234:1:1
+@s^690^11^1701:1:1,1702:4:4,3918:1:1,4093:4:4,4234:3:3,8146:1:1,11386:2:2
+@s^730^2^4304:2:2
 @s^736^5^2319:4:4,4234:1:1
 @s^772^5^1688:1:1,4234:2:2,4304:2:2
 @s^1151^1^2319:1:1
 @s^1152^3^2319:1:1,4234:2:2
+@s^1557^39^2799:6:6,3919:5:5,4096:7:7,4097:4:4,4234:18:18,4235:1:1,4304:4:4,5637:2:2
 @s^1765^1^2672:1:1
 @s^1766^7^2672:7:7,3299:1:1,3300:1:1
 @s^1778^4^3169:1:1,3170:1:1,3173:2:2
