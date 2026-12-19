@@ -1,4 +1,4 @@
-GoldScout-export 11^kov92hs9s5s3^5
+GoldScout-export 11^kov92hs9s5s3^6
 7025^1^0^56^56^1428^0.4513^0.5058^1^Blackrock Soldier^^
 7026^1^0^55^55^1428^0.4513^0.5058^1^Blackrock Sorcerer^14047:1:2^
 7027^1^0^56^56^1428^0.4512^0.5058^1^Blackrock Slayer^^
@@ -15,6 +15,8 @@ GoldScout-export 11^kov92hs9s5s3^5
 8912^4^0^0^0^0^0.0000^0.0000^0^^3945:1:1,10208:1:1,14047:2:7^
 8921^1^0^0^0^0^0.0000^0.0000^0^^11754:1:1^
 9018^1^0^0^0^0^0.0000^0.0000^0^^11626:1:1,254100:1:1^
+12178^7^0^55^56^1451^0.6304^0.5563^7^Tortured Druid^14047:3:8,21937:5:5^
+12179^6^0^56^57^1451^0.6287^0.5520^6^Tortured Sentinel^8080:1:1,14047:2:2,21937:6:6^
 @i^1688^Long Soft Tail
 @i^3730^Big Bear Meat
 @i^3945^Twill Boots
@@ -22,6 +24,9 @@ GoldScout-export 11^kov92hs9s5s3^5
 @i^4581^Patch of Fine Fur
 @i^4583^Thick Furry Mane
 @i^5117^Vibrant Plume
+@i^6300^Husk Fragment
+@i^6302^Delicate Insect Wing
+@i^8080^Light Plate Chestpiece
 @i^8146^Wicked Claw
 @i^10208^Overlord's Legplates of Agility
 @i^11408^Bear Jaw
@@ -40,6 +45,7 @@ GoldScout-export 11^kov92hs9s5s3^5
 @i^15668^Magnificent Bracers of the Whale
 @i^18945^Dark Iron Residue
 @i^21928^Winterspring Blood Sample
+@i^21937^Scorched Ectoplasm
 @i^254100^Pattern: Fiery Gloves
 @q^1688^0:15:0
 @q^3730^1:7:1
@@ -48,6 +54,9 @@ GoldScout-export 11^kov92hs9s5s3^5
 @q^4581^0:15:0
 @q^4583^0:15:0
 @q^5117^1:12:0
+@q^6300^0:15:0
+@q^6302^0:15:0
+@q^8080^0:4:0
 @q^8146^1:7:1
 @q^10208^2:4:0
 @q^11408^0:15:0
@@ -66,8 +75,10 @@ GoldScout-export 11^kov92hs9s5s3^5
 @q^15668^2:4:0
 @q^18945^1:12:0
 @q^21928^1:12:0
+@q^21937^1:12:0
 @q^254100^3:9:0
 @m^1428^Burning Steppes
+@m^1451^Silithus
 @m^1452^Winterspring
 @c^2892^
 @c^2893^
@@ -106,6 +117,8 @@ GoldScout-export 11^kov92hs9s5s3^5
 @a^7433^49:3
 @a^7443^112:1
 @a^7445^112:1
+@a^12178^212:3,232:4
+@a^12179^212:4,232:2
 @t^7025^1:2
 @t^7026^1:2
 @t^7027^1:232
@@ -115,6 +128,8 @@ GoldScout-export 11^kov92hs9s5s3^5
 @t^7432^3:246
 @t^7433^3:253
 @t^7445^1:251
+@t^12178^3:225
+@t^12179^4:290
 @s^7430^7^1688:3:3,4580:3:3,4581:3:3,12202:3:3,21928:1:1
 @s^7431^3^1688:1:1,4580:2:2,12202:2:2
 @s^7432^15^1688:7:7,4580:6:6,8146:2:2,12202:5:5,21928:10:10
@@ -125,4 +140,6 @@ GoldScout-export 11^kov92hs9s5s3^5
 @s^7455^4^5117:1:1,11417:1:1,12207:1:1,15420:3:4
 @s^7456^2^12207:1:1,15420:2:2
 @s^8921^5^4583:1:1,12203:4:4,12208:1:1,18945:1:2
+@s^12178^1^21937:1:1
+@s^13136^3^6300:1:1,6302:2:2
 @l^0^enUS
