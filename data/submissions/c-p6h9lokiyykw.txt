@@ -1,6 +1,10 @@
-GoldScout-export 11^p6h9lokiyykw^65
+GoldScout-export 11^p6h9lokiyykw^66
 114^1^0^15^15^1436^0.3733^0.5058^1^Harvest Watcher^732:1:1,1274:1:1,6542:1:1^
+213^1^0^20^20^1431^0.2232^0.2711^1^Starving Dire Wolf^893:1:1,3402:1:1^
 232^1^0^23^23^1424^0.3378^0.3513^1^Farmer Ray^2592:1:2,4538:1:1^
+589^1^0^15^15^1436^0.4537^0.7015^1^Defias Pillager^1515:1:1,2589:1:3^
+590^2^0^13^14^1436^0.4530^0.6958^2^Defias Looter^1179:1:1,6543:1:1^
+604^1^0^27^27^1431^0.2444^0.3678^1^Plague Spreader^^
 905^1^0^31^31^1434^0.3559^0.0908^1^Sharptooth Frenzy^4860:1:1^
 1150^2^0^30^30^1434^0.3562^0.0834^2^River Crocolisk^770:1:1,3667:1:1,12037:1:1^
 1151^16^0^35^36^1434^0.2959^0.2661^16^Saltwater Crocolisk^770:10:10,3667:8:8,12037:6:6^
@@ -77,6 +81,7 @@ GoldScout-export 11^p6h9lokiyykw^65
 2440^1^0^32^32^1416^0.5781^0.6668^1^Drunken Footpad^3703:1:1^
 2449^2^0^25^25^1424^0.3122^0.4138^2^Citizen Wilkes^3692:1:1^
 2451^1^0^25^25^1424^0.3593^0.4597^1^Farmer Kalaba^2592:1:1^
+2462^2^0^25^25^1431^0.2231^0.3319^2^Flesh Eating Worm^^
 2503^1^0^27^28^1424^0.2728^0.5970^1^Hillsbrad Foreman^4306:1:1^
 2540^11^0^14^15^1421^0.5821^0.6159^11^Dalaran Serpent^^
 2554^16^0^32^33^1417^0.6240^0.7057^16^Witherbark Axe Thrower^2290:1:1,2592:1:2,4306:6:8,216483:1:1^
@@ -411,6 +416,7 @@ GoldScout-export 11^p6h9lokiyykw^65
 @i^856^Blue Leather Bag
 @i^858^Lesser Healing Potion
 @i^878^Fist-sized Spinneret
+@i^893^Dire Wolf Fang
 @i^929^Healing Potion
 @i^954^Scroll of Strength
 @i^955^Scroll of Intellect
@@ -860,7 +866,7 @@ GoldScout-export 11^p6h9lokiyykw^65
 @i^6530^Nightcrawlers
 @i^6539^Willow Belt of the Eagle
 @i^6542^Willow Cape of Fire Protection
-@i^6543^Willow Bracers of Spirit
+@i^6543^Willow Bracers of the Eagle
 @i^6554^Bard's Gloves of Nature Protection
 @i^6562^Shimmering Boots of the Sorcerer
 @i^6570^Shimmering Sash of the Owl
@@ -1075,6 +1081,7 @@ GoldScout-export 11^p6h9lokiyykw^65
 @q^856^1:1:0
 @q^858^1:0:0
 @q^878^0:7:0
+@q^893^0:15:0
 @q^929^1:0:0
 @q^954^1:0:0
 @q^955^1:0:0
@@ -1728,6 +1735,7 @@ GoldScout-export 11^p6h9lokiyykw^65
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
+@m^1431^Duskwood
 @m^1432^Loch Modan
 @m^1434^Stranglethorn Vale
 @m^1436^Westfall
@@ -3776,7 +3784,11 @@ GoldScout-export 11^p6h9lokiyykw^65
 @c^285281^
 @c^286152^
 @a^114^207:1
+@a^213^104:1
 @a^232^146:1
+@a^589^289:1
+@a^590^269:2
+@a^604^144:1
 @a^905^27:1
 @a^1150^27:2
 @a^1151^85:1,105:15
@@ -3853,6 +3865,7 @@ GoldScout-export 11^p6h9lokiyykw^65
 @a^2440^271:1
 @a^2449^166:2
 @a^2451^187:1
+@a^2462^124:2
 @a^2503^225:1
 @a^2540^210:1,231:2,251:5,252:3
 @a^2554^272:5,273:1,291:2,292:7,293:1
@@ -4167,6 +4180,10 @@ GoldScout-export 11^p6h9lokiyykw^65
 @a^276105^232:1
 @a^276198^352:1
 @a^277882^51:1,52:2
+@t^213^1:140
+@t^589^1:27
+@t^590^1:2
+@t^604^1:75
 @t^1547^1:3
 @t^1693^1:81
 @t^1766^19:850
@@ -4209,6 +4226,7 @@ GoldScout-export 11^p6h9lokiyykw^65
 @t^2428^2:86
 @t^2449^1:116
 @t^2451^1:25
+@t^2462^1:1
 @t^2540^11:304
 @t^2949^10:359
 @t^2950^11:841
@@ -4413,6 +4431,7 @@ GoldScout-export 11^p6h9lokiyykw^65
 @f^1442^0^6^178^3820:1:2,6359:5:5^213:6
 @f^1456^0^30^20^6289:16:16,6291:5:5,6308:8:8,6309:1:1^228:5,247:25
 @f^2521^0^58^20^118:1:1,6289:18:18,6291:38:38,6294:1:1^188:3,312:55
+@s^565^1^1015:1:1
 @s^3245^1^17056:1:1
 @s^3250^2^5268:2:2,5269:1:1
 @s^3251^3^5269:3:3
