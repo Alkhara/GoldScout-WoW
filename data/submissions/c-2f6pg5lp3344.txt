@@ -1,4 +1,4 @@
-GoldScout-export 11^2f6pg5lp3344^45
+GoldScout-export 11^2f6pg5lp3344^46
 30^1^0^6^6^1429^0.4144^0.7889^1^Forest Spider^5465:1:2^
 38^39^0^3^4^1429^0.5475^0.4556^39^Defias Thug^159:6:6,752:12:12,1364:1:1,1366:1:1,1374:1:1,1376:1:1,1377:1:1,1378:1:1,2070:10:10,2210:2:2,2589:11:11,2651:3:3,2652:1:1,2653:1:1,2654:1:1,2656:1:1^
 40^7^0^6^7^1429^0.4291^0.7691^7^Kobold Miner^773:3:3,2589:2:3,248001:1:1^
@@ -104,6 +104,10 @@ GoldScout-export 11^2f6pg5lp3344^45
 1716^1^0^0^0^0^0.0000^0.0000^0^^273824:1:1^
 1717^2^0^0^0^0^0.0000^0.0000^0^^4306:1:1,253982:1:1,273810:2:2^
 1922^1^0^7^7^1429^0.5869^0.6248^1^Gray Forest Wolf^^
+2185^10^0^12^14^1439^0.3326^0.4027^10^Darkshore Thresher^2608:6:6,5412:3:3,5523:4:4,6361:2:4^
+2202^2^0^12^13^1439^0.3660^0.5023^2^Greymist Coastrunner^730:1:1^
+2231^9^0^9^10^1439^0.3644^0.4883^9^Pygmy Tide Crawler^2674:3:3,2675:2:2,4874:5:5,5385:4:4,5506:1:1,5523:3:3^
+2234^8^0^10^11^1439^0.3671^0.5383^8^Young Reef Crawler^2674:3:3,4874:1:1,5385:2:2,5506:1:1,5523:4:4^
 2242^10^0^35^36^1416^0.6151^0.4309^10^Syndicate Spy^1707:1:1,3505:5:5,4306:5:8,5113:4:4,213547:1:1^
 2246^1^0^39^39^1416^0.3929^0.1478^1^Syndicate Assassin^4338:1:1^
 2247^1^0^39^39^1416^0.3920^0.1465^1^Syndicate Enforcer^1710:1:1^
@@ -599,6 +603,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @i^159^Refreshing Spring Water
 @i^182^Garrick's Head
 @i^422^Dwarven Mild
+@i^730^Murloc Eye
 @i^742^A Sycamore Branch
 @i^752^Red Burlap Bandana
 @i^755^Melted Candle
@@ -687,6 +692,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @i^2589^Linen Cloth
 @i^2591^Dirty Trogg Cloth
 @i^2592^Wool Cloth
+@i^2608^Threshadon Ambergris
 @i^2633^Jungle Remedy
 @i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
@@ -696,6 +702,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
+@i^2674^Crawler Meat
 @i^2675^Crawler Claw
 @i^2677^Boar Ribs
 @i^2725^Green Hills of Stranglethorn - Page 1
@@ -880,6 +887,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @i^4813^Small Leather Collar
 @i^4814^Discolored Fang
 @i^4865^Ruined Pelt
+@i^4874^Clean Fishbones
 @i^5109^Stonesplinter Rags
 @i^5113^Mark of the Syndicate
 @i^5117^Vibrant Plume
@@ -888,10 +896,14 @@ GoldScout-export 11^2f6pg5lp3344^45
 @i^5213^Scorching Wand
 @i^5215^Ember Wand of the Sorcerer
 @i^5216^Umbral Wand of Stamina
+@i^5385^Crawler Leg
+@i^5412^Thresher Eye
 @i^5427^Crude Pocket Watch
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
 @i^5465^Small Spider Leg
+@i^5506^Beady Eye Stalk
+@i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5567^Silver Hook
 @i^5569^Seaweed
@@ -917,6 +929,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
 @i^6359^Firefin Snapper
+@i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
 @i^6382^Forest Leather Belt
 @i^6408^Insignia Gloves
@@ -1328,6 +1341,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @q^159^1:0:0
 @q^182^1:12:0
 @q^422^1:0:0
+@q^730^1:7:1
 @q^742^1:12:0
 @q^752^1:12:0
 @q^755^0:15:0
@@ -1416,6 +1430,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @q^2589^1:7:1
 @q^2591^0:15:0
 @q^2592^1:7:1
+@q^2608^0:15:0
 @q^2633^1:0:0
 @q^2649^0:4:0
 @q^2650^0:4:0
@@ -1425,6 +1440,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @q^2654^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
+@q^2674^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
 @q^2725^1:12:0
@@ -1609,6 +1625,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @q^4813^0:15:0
 @q^4814^0:15:0
 @q^4865^0:15:0
+@q^4874^0:15:0
 @q^5109^1:4:0
 @q^5113^0:15:0
 @q^5117^1:12:0
@@ -1617,10 +1634,14 @@ GoldScout-export 11^2f6pg5lp3344^45
 @q^5213^2:2:0
 @q^5215^2:2:0
 @q^5216^2:2:0
+@q^5385^1:12:0
+@q^5412^1:12:0
 @q^5427^0:15:0
 @q^5429^0:15:0
 @q^5431^0:15:0
 @q^5465^1:7:1
+@q^5506^0:15:0
+@q^5523^1:7:0
 @q^5524^1:7:0
 @q^5567^0:15:0
 @q^5569^0:15:0
@@ -1646,6 +1667,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @q^6303^1:7:1
 @q^6308^1:7:1
 @q^6359^1:7:1
+@q^6361^1:7:1
 @q^6362^1:7:1
 @q^6382^2:4:0
 @q^6408^2:4:0
@@ -2068,6 +2090,7 @@ GoldScout-export 11^2f6pg5lp3344^45
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
+@m^1439^Darkshore
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
@@ -3060,6 +3083,10 @@ GoldScout-export 11^2f6pg5lp3344^45
 @a^1562^285:1
 @a^1689^217:1
 @a^1922^251:1
+@a^2185^146:3,147:1,166:6
+@a^2202^207:2
+@a^2231^187:8,207:1
+@a^2234^207:6,227:2
 @a^2242^172:6,192:4
 @a^2246^47:1
 @a^2247^47:1
@@ -3437,6 +3464,10 @@ GoldScout-export 11^2f6pg5lp3344^45
 @t^1562^1:6
 @t^1689^1:77
 @t^1922^1:82
+@t^2185^10:969
+@t^2202^2:62
+@t^2231^8:342
+@t^2234^8:313
 @t^2242^10:673
 @t^2246^1:18
 @t^2247^1:4
