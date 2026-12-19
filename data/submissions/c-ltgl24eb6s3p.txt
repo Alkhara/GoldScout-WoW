@@ -1,4 +1,4 @@
-GoldScout-export 11^ltgl24eb6s3p^109
+GoldScout-export 11^ltgl24eb6s3p^110
 705^8^0^1^1^1426^0.2917^0.7343^8^Ragged Young Wolf^750:8:8,1367:1:1,4865:4:4,7073:5:5,7074:2:2^
 707^1^0^1^1^1426^0.3108^0.7389^1^Rockjaw Trogg^117:1:1^
 1756^2^0^60^60^1453^0.7986^0.3869^2^Stormwind Royal Guard^^
@@ -342,9 +342,11 @@ GoldScout-export 11^ltgl24eb6s3p^109
 251169^8^0^1^1^2521^0.4647^0.2717^8^Pesky Cirrusfly^1367:1:1,2210:1:1,251927:5:5,251928:3:3^
 251404^1^0^3^3^2521^0.4727^0.2901^1^Cirrusfly Queen^251928:1:1^
 251448^4^0^4^4^2521^0.3650^0.3196^4^Al'Aketh Neophyte^1376:1:1,2589:2:2,4540:4:4^
+251918^11^0^7^7^2521^0.4917^0.3585^11^Highlands Bandit^1419:1:1,2589:1:2,211787:1:1,252022:2:2,252028:1:1,252031:5:10,252032:1:1,257945:9:9,267474:2:2^
 253745^1^0^0^0^0^0.0000^0.0000^0^^279515:1:1^
 255347^1^0^0^0^0^0.0000^0.0000^0^^3970:1:1^
 255394^2^0^0^0^0^0.0000^0.0000^0^^249695:1:1^
+255534^1^0^7^7^2521^0.5075^0.3421^1^Badwind Bennic^257945:1:1^
 256040^3^0^0^0^0^0.0000^0.0000^0^^3167:1:1,3931:3:3^
 256097^1^0^0^0^0^0.0000^0.0000^0^^271217:1:1^
 256477^1^0^0^0^0^0.0000^0.0000^0^^14047:1:2^
@@ -402,6 +404,7 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @i^1376^Frayed Cloak
 @i^1378^Frayed Pants
 @i^1380^Frayed Robe
+@i^1419^Worn Leather Boots
 @i^1511^Commoner's Sword
 @i^1520^Troll Sweat
 @i^1743^Laced Mail Pants
@@ -943,6 +946,7 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @i^22412^Thuzadin Mantle
 @i^23198^Idol of Brutality
 @i^23200^Totem of Sustaining
+@i^211787^Scroll: LOWER PING WHOMEVER
 @i^213545^Scroll: PEATCHY ATTAX
 @i^227911^Head of Rend Blackhand
 @i^228162^Deceit
@@ -969,6 +973,10 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @i^251927^Chipped Cirrusfly Stinger
 @i^251928^Torn Insect Wing
 @i^251931^Depleted Windstone
+@i^252022^Galestrider Jerky
+@i^252028^Fresh Gustberry Bread
+@i^252031^Crisp Spring Water
+@i^252032^Red Delicious Stormapple
 @i^252665^Head of Urs'anah
 @i^252846^Pattern: Skycaller's Leather Shoes
 @i^252870^Pattern: Skycaller's Leather Gauntlets
@@ -976,8 +984,10 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @i^253938^Pattern: Filigreed Pristine Leggings
 @i^253948^Pattern: Filigreed Shining Leggings
 @i^254104^Pattern: Golden Gloves
+@i^257945^Pilfered Windstone
 @i^262888^Sealed Journeyman's Writ
 @i^262890^Sealed Artisan's Writ
+@i^267474^Galeswept Forestshroom
 @i^268535^Bloodied Insignia
 @i^271205^Abomination Bones
 @i^271213^Mirror of Rath'mael
@@ -1073,6 +1083,7 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @q^1376^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
+@q^1419^0:4:0
 @q^1511^0:2:0
 @q^1520^0:15:0
 @q^1743^0:4:0
@@ -1614,6 +1625,7 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @q^22412^3:4:0
 @q^23198^3:4:0
 @q^23200^3:4:0
+@q^211787^1:0:0
 @q^213545^1:0:0
 @q^227911^1:12:0
 @q^228162^4:2:0
@@ -1640,6 +1652,10 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @q^251927^0:15:0
 @q^251928^0:15:0
 @q^251931^0:15:0
+@q^252022^1:0:0
+@q^252028^1:0:0
+@q^252031^1:0:0
+@q^252032^1:0:0
 @q^252665^1:12:0
 @q^252846^3:9:0
 @q^252870^3:9:0
@@ -1647,8 +1663,10 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @q^253938^3:9:0
 @q^253948^3:9:0
 @q^254104^3:9:0
+@q^257945^1:12:0
 @q^262888^3:0:0
 @q^262890^3:0:0
+@q^267474^1:0:0
 @q^268535^1:12:0
 @q^271205^3:4:0
 @q^271213^3:4:0
@@ -2589,6 +2607,8 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @a^251169^109:8
 @a^251404^109:1
 @a^251448^127:4
+@a^251918^130:3,149:8
+@a^255534^130:1
 @a^256809^165:7,166:175,167:159,186:157,187:188
 @a^256935^127:1
 @a^274259^209:1
@@ -2655,6 +2675,7 @@ GoldScout-export 11^ltgl24eb6s3p^109
 @t^251160^8:168
 @t^251169^8:150
 @t^251448^4:86
+@t^251918^10:298
 @t^256809^655:47176
 @t^256935^1:35
 @t^280423^1:59
