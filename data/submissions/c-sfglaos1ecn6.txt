@@ -1,4 +1,10 @@
-GoldScout-export 11^sfglaos1ecn6^9
+GoldScout-export 11^sfglaos1ecn6^10
+2015^2^0^9^9^1438^0.3792^0.4319^2^Bloodfeather Harpy^1181:1:1,2589:2:3,4775:1:1^
+4460^1^0^37^37^1434^0.3565^0.2326^1^Murkgill Lord^^
+6008^1^0^53^53^1419^0.4002^0.3688^1^Shadowsworn Warlock^14047:1:2^
+6011^1^0^54^55^1419^0.5406^0.5204^1^Felguard Sentry^4426:1:1,14047:1:2^
+7138^1^0^53^53^1448^0.4681^0.2405^1^Irontree Wanderer^^
+7139^1^0^52^53^1448^0.4674^0.2421^1^Irontree Stomper^2453:1:1^
 8519^3^0^54^55^1423^0.5423^0.6704^3^Blighted Surge^4791:2:8,7070:1:1,7079:1:1^
 8520^5^0^55^56^1423^0.5413^0.6809^5^Plague Ravager^4791:3:7,7070:1:1,10224:1:1^
 8525^3^0^55^56^1423^0.5381^0.6013^3^Scourge Warder^^
@@ -38,13 +44,22 @@ GoldScout-export 11^sfglaos1ecn6^9
 13601^1^0^0^0^0^0.0000^0.0000^0^^4338:1:1,4425:1:1,17719:1:1^
 16043^1^0^60^60^1428^0.3272^0.5475^1^Magma Lord Bokk^21938:1:1^
 16093^6^0^60^60^1455^0.4309^0.5172^6^Spectral Stalker^^
+@i^1181^Scroll of Spirit
 @i^2318^Light Leather
+@i^2319^Medium Leather
+@i^2453^Bruiseweed
+@i^2589^Linen Cloth
+@i^3170^Large Bear Tooth
 @i^3946^Twill Bracers
 @i^3996^Laminated Scale Gloves
+@i^4234^Heavy Leather
 @i^4304^Thick Leather
 @i^4338^Mageweave Cloth
 @i^4425^Scroll of Agility III
+@i^4426^Scroll of Strength III
 @i^4460^Ripped Wing Webbing
+@i^4584^Large Trophy Paw
+@i^4775^Cracked Bill
 @i^4791^Enchanted Water
 @i^6530^Nightcrawlers
 @i^7069^Elemental Air
@@ -61,6 +76,7 @@ GoldScout-export 11^sfglaos1ecn6^9
 @i^10211^Elegant Boots of the Eagle
 @i^10224^Nightshade Cloak of the Bear
 @i^10226^Nightshade Helmet of the Channeler
+@i^11408^Bear Jaw
 @i^12602^Draconian Deflector
 @i^12605^Serpentine Skuller
 @i^12607^Brilliant Chromatic Scale
@@ -91,13 +107,22 @@ GoldScout-export 11^sfglaos1ecn6^9
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^262890^Sealed Artisan's Writ
+@q^1181^1:0:0
 @q^2318^1:7:1
+@q^2319^1:7:1
+@q^2453^1:7:1
+@q^2589^1:7:1
+@q^3170^0:15:0
 @q^3946^0:4:0
 @q^3996^0:4:0
+@q^4234^1:7:1
 @q^4304^1:7:1
 @q^4338^1:7:1
 @q^4425^1:0:0
+@q^4426^1:0:0
 @q^4460^0:15:0
+@q^4584^0:15:0
+@q^4775^0:15:0
 @q^4791^1:0:0
 @q^6530^1:0:0
 @q^7069^1:7:1
@@ -114,6 +139,7 @@ GoldScout-export 11^sfglaos1ecn6^9
 @q^10211^2:4:0
 @q^10224^2:4:0
 @q^10226^2:4:0
+@q^11408^0:15:0
 @q^12602^3:4:0
 @q^12605^3:2:0
 @q^12607^3:7:1
@@ -144,8 +170,12 @@ GoldScout-export 11^sfglaos1ecn6^9
 @q^248698^1:0:1
 @q^248699^1:0:1
 @q^262890^3:0:0
+@m^1419^Blasted Lands
 @m^1423^Eastern Plaguelands
 @m^1428^Burning Steppes
+@m^1434^Stranglethorn Vale
+@m^1438^Teldrassil
+@m^1448^Felwood
 @m^1451^Silithus
 @m^1455^Ironforge
 @c^724^
@@ -868,8 +898,11 @@ GoldScout-export 11^sfglaos1ecn6^9
 @c^279938^
 @c^279941^
 @c^279945^
+@c^279947^
 @c^279957^
 @c^279961^
+@c^279962^
+@c^279964^
 @c^279969^
 @c^279974^
 @c^279978^
@@ -877,6 +910,12 @@ GoldScout-export 11^sfglaos1ecn6^9
 @c^279981^
 @c^279982^
 @c^286152^
+@a^2015^167:2
+@a^4460^87:1
+@a^6008^148:1
+@a^6011^210:1
+@a^7138^89:1
+@a^7139^89:1
 @a^8519^270:2,271:1
 @a^8520^270:3,271:2
 @a^8525^230:1,250:2
@@ -895,6 +934,8 @@ GoldScout-export 11^sfglaos1ecn6^9
 @a^11744^63:1,83:10,84:3,103:7,104:7,123:1,124:2
 @a^16043^206:1
 @a^16093^208:6
+@t^2015^1:10
+@t^7139^1:16
 @t^8519^2:121
 @t^8520^4:350
 @t^8525^3:603
@@ -912,7 +953,13 @@ GoldScout-export 11^sfglaos1ecn6^9
 @t^10698^1:49
 @t^11744^24:3316
 @t^16093^5:87
+@s^1713^1^4234:1:1
 @s^2043^1^2318:1:1
+@s^2163^1^3170:1:1
+@s^2356^1^2319:1:1
+@s^5420^1^4234:1:1
+@s^6010^1^4584:1:1
+@s^8957^1^11408:1:1
 @s^9096^16^4304:1:1,8165:1:1,8170:6:9,8171:2:2,15416:5:5
 @s^10083^5^8170:3:4,15416:2:2
 @s^10366^3^8170:1:2,8171:1:1,15416:1:1
