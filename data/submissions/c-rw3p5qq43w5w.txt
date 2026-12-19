@@ -1,4 +1,4 @@
-GoldScout-export 11^rw3p5qq43w5w^58
+GoldScout-export 11^rw3p5qq43w5w^59
 667^4^0^39^40^1434^0.4653^0.3264^4^Skullsplitter Warrior^1520:2:2,1524:2:2,4306:1:1^
 674^23^0^40^41^1434^0.4098^0.4286^23^Venture Co. Strip Miner^1630:7:7,1708:1:1,1710:1:1,2738:1:1,2744:1:1,2771:1:5,2838:2:4,3385:1:1,3771:1:1,3779:1:1,3780:1:1,3917:9:9,4306:7:16,4338:2:2^
 676^1^0^42^42^1434^0.4059^0.4362^1^Venture Co. Surveyor^3917:1:1^
@@ -262,6 +262,12 @@ GoldScout-export 11^rw3p5qq43w5w^58
 7273^2^0^0^0^0^0.0000^0.0000^0^^8707:1:1,9469:1:1,252869:1:1,274657:1:1^
 7275^1^0^0^0^0^0.0000^0.0000^0^^8151:1:1,9474:1:1^
 7286^9^0^0^0^0^0.0000^0.0000^0^^1520:1:1,1645:1:1,4599:1:1,9523:5:5^
+7442^2^0^53^54^1452^0.3082^0.3597^2^Winterfall Pathfinder^8953:1:1^
+7447^1^0^53^55^1452^0.4943^0.3436^1^Fledgling Chillwind^^
+7450^2^0^53^55^1452^0.4944^0.3483^2^Ragged Owlbeast^12207:1:1^
+7451^1^0^54^54^1452^0.5148^0.3400^1^Raging Owlbeast^15420:1:1^
+7457^5^0^53^55^1452^0.3935^0.3710^5^Rogue Ice Thistle^8146:1:1,12366:1:1^
+7458^1^0^55^55^1452^0.5247^0.3243^1^Ice Thistle Yeti^12366:1:1^
 7604^2^0^0^0^0^0.0000^0.0000^0^^8548:1:1,274646:1:1,274647:1:1^
 7795^2^0^0^0^0^0.0000^0.0000^0^^9234:1:1,10661:1:1,274652:1:1,274653:1:1^
 7796^2^0^0^0^0^0.0000^0.0000^0^^9471:1:1,274644:1:1^
@@ -619,6 +625,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @i^4104^Snapjaw Crocolisk Skin
 @i^4105^Elder Crocolisk Skin
 @i^4106^Tumbled Crystal
+@i^4304^Thick Leather
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
@@ -722,7 +729,9 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @i^8151^Flask of Mojo
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
+@i^8169^Thick Hide
 @i^8170^Rugged Leather
+@i^8171^Rugged Hide
 @i^8199^Battlefield Destroyer of the Knight
 @i^8259^Serpentskin Cloak
 @i^8428^Laden Dew Gland
@@ -831,6 +840,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @i^12206^Tender Crab Meat
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
+@i^12366^Thick Yeti Fur
 @i^12463^Drakefang Butcher
 @i^12662^Demonic Rune
 @i^12803^Living Essence
@@ -949,6 +959,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
 @i^248712^Waylaid Crate: Artisan Ingots
+@i^249429^Pristine Scale
 @i^251342^Plans: Protector's Chain Shirt
 @i^251395^Plans: Shining Mithril Helm
 @i^252868^Pattern: Skulker's Leather Gauntlets
@@ -1037,6 +1048,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @i^280610^Lord Sarthiss' Head
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281052^Ombassa's Hide
+@i^281241^Chillwind Chimaera Fur
 @i^286428^Band of Bossman
 @i^287003^Corroded Handguards
 @i^287005^Sword of Dismemberment
@@ -1177,6 +1189,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @q^4104^1:12:0
 @q^4105^1:12:0
 @q^4106^1:12:0
+@q^4304^1:7:1
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
@@ -1280,7 +1293,9 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @q^8151^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8169^1:7:1
 @q^8170^1:7:1
+@q^8171^1:7:1
 @q^8199^2:2:0
 @q^8259^2:4:0
 @q^8428^1:12:0
@@ -1389,6 +1404,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @q^12206^1:7:1
 @q^12207^1:7:1
 @q^12208^1:7:1
+@q^12366^1:12:0
 @q^12463^3:2:0
 @q^12662^2:7:1
 @q^12803^2:7:1
@@ -1507,6 +1523,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^248712^2:0:1
+@q^249429^2:7:1
 @q^251342^3:9:0
 @q^251395^3:9:0
 @q^252868^3:9:0
@@ -1595,6 +1612,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @q^280610^1:12:0
 @q^281017^1:0:0
 @q^281052^1:12:0
+@q^281241^1:12:0
 @q^286428^3:4:0
 @q^287003^3:4:0
 @q^287005^3:2:0
@@ -1618,6 +1636,7 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @m^1447^Azshara
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
+@m^1452^Winterspring
 @m^2548^Riverglades
 @m^2652^Shen'dralas
 @c^118^
@@ -2602,6 +2621,12 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @a^7156^32:7,52:2
 @a^7157^32:11
 @a^7158^32:6,52:3
+@a^7442^146:2
+@a^7447^129:1
+@a^7450^129:1,149:1
+@a^7451^130:1
+@a^7457^146:1,147:2,148:2
+@a^7458^130:1
 @a^7847^151:1
 @a^7855^174:5,194:12
 @a^7856^174:1,194:17
@@ -2875,6 +2900,12 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @t^7156^8:656
 @t^7157^6:125
 @t^7158^6:215
+@t^7442^1:613
+@t^7447^1:25
+@t^7450^2:242
+@t^7451^1:86
+@t^7457^5:601
+@t^7458^1:582
 @t^7847^1:29
 @t^7855^12:751
 @t^7856^15:387
@@ -2925,6 +2956,10 @@ GoldScout-export 11^rw3p5qq43w5w^58
 @t^257916^9:416
 @t^260995^7:233
 @t^260996^5:54
+@s^7444^1^11411:1:1
+@s^7447^11^4304:2:2,6444:1:1,6826:1:1,8169:1:1,8170:4:4,249429:1:2,281241:3:3
+@s^7457^7^4304:2:2,8169:1:1,8170:3:3,8171:1:1
+@s^7458^1^8170:1:1
 @s^8957^1^8170:1:1
 @s^8960^1^4583:1:1
 @l^0^enUS
