@@ -1,4 +1,4 @@
-GoldScout-export 11^5sxa253w31ei^31
+GoldScout-export 11^5sxa253w31ei^32
 1046^1^0^59^59^1437^0.8103^0.4711^1^Red Wyrmkin^^
 1047^1^0^60^60^1437^0.8103^0.4711^1^Red Scalebane^^
 1527^1^0^7^8^1420^0.6743^0.4311^1^Hungering Dead^^
@@ -44,9 +44,13 @@ GoldScout-export 11^5sxa253w31ei^31
 1853^2^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13953:1:1,13964:1:1,16707:2:2^
 1866^8^0^11^12^1421^0.5195^0.1899^8^Ravenclaw Slave^2589:2:3,9764:1:1^
 1867^5^0^13^14^1421^0.5023^0.5977^5^Dalaran Apprentice^414:2:2,2589:1:1^
-1868^4^0^13^14^1421^0.5229^0.3481^4^Ravenclaw Servant^2589:3:8^
+1868^5^0^13^14^1421^0.5243^0.3511^5^Ravenclaw Servant^2589:3:8^
 1869^4^0^14^15^1421^0.5520^0.3364^4^Ravenclaw Champion^2589:1:3^
-1870^2^0^15^15^1421^0.5731^0.3554^2^Hand of Ravenclaw^2589:1:1^
+1870^4^0^15^16^1421^0.5725^0.3551^4^Hand of Ravenclaw^2589:2:4^
+1939^20^0^16^17^1421^0.6582^0.2803^20^Rot Hide Brute^1179:1:1,1206:1:1,1739:1:1,2455:1:1,2589:3:6,2592:5:9,2764:1:1,3012:1:1,3236:2:2,4605:2:2,211853:1:1^
+1940^9^0^17^18^1421^0.6637^0.2643^9^Rot Hide Plague Weaver^1787:1:1,2589:2:5^
+1942^9^0^18^19^1421^0.6596^0.2420^9^Rot Hide Savage^1179:1:1,2589:2:2,2592:2:2,3236:2:2,3317:1:1,4605:1:1,267412:1:1^
+1943^10^0^18^19^1421^0.6576^0.2384^10^Raging Rot Hide^818:1:1,2589:2:4,2592:1:2,3236:4:4^
 1946^1^0^12^12^1420^0.6674^0.4487^1^Lillith Nefara^^
 1983^1^0^14^14^1421^0.4545^0.2118^1^Nightlash^3622:1:1^
 2250^5^0^32^33^1416^0.3417^0.6605^5^Mountain Yeti^1710:1:1^
@@ -77,6 +81,7 @@ GoldScout-export 11^5sxa253w31ei^31
 5839^1^0^44^44^1427^0.6910^0.3435^1^Dark Iron Geologist^4306:1:1^
 5858^1^0^47^49^1427^0.2805^0.4577^1^Searing Lava Spider^4585:1:1^
 6466^1^0^12^12^1454^0.5413^0.6860^1^Gamon^^
+6570^1^0^16^16^1421^0.5952^0.3405^1^Fenwick Thatros^1769:1:1^
 7428^14^0^59^60^1452^0.6178^0.6988^14^Frostmaul Giant^8754:1:1,8952:1:1,12334:2:2,13495:3:3,13823:1:1,22227:1:1^
 7429^10^0^59^60^1452^0.6306^0.7028^10^Frostmaul Preserver^8952:1:1,13821:1:1^
 7430^5^0^55^56^1452^0.5299^0.1306^5^Frostsaber Cub^1688:2:2,4580:3:3,12202:2:2^
@@ -402,7 +407,9 @@ GoldScout-export 11^5sxa253w31ei^31
 @i^858^Lesser Healing Potion
 @i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
+@i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
+@i^1206^Moss Agate
 @i^1367^Ragged Leather Boots
 @i^1368^Ragged Leather Gloves
 @i^1369^Ragged Leather Belt
@@ -434,6 +441,9 @@ GoldScout-export 11^5sxa253w31ei^31
 @i^1732^Worn Mail Bracers
 @i^1734^Worn Mail Gloves
 @i^1737^Worn Mail Vest
+@i^1739^Laced Mail Boots
+@i^1769^Canvas Shoulderpads
+@i^1787^Patched Leather Belt
 @i^2070^Darnassian Bleu
 @i^2073^Dwarven Hatchet of Power
 @i^2138^Sharpened Letter Opener
@@ -445,18 +455,22 @@ GoldScout-export 11^5sxa253w31ei^31
 @i^2287^Haunch of Meat
 @i^2318^Light Leather
 @i^2450^Briarthorn
+@i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
+@i^2592^Wool Cloth
 @i^2650^Flimsy Chain Boots
 @i^2651^Flimsy Chain Bracers
 @i^2653^Flimsy Chain Gloves
 @i^2654^Flimsy Chain Pants
 @i^2672^Stringy Wolf Meat
+@i^2764^Small Dagger
 @i^2773^Cracked Shortbow
 @i^2777^Feeble Shortbow
 @i^2778^Cheap Blunderbuss
 @i^2872^Vicious Night Web Spider Venom
 @i^2934^Ruined Leather Scraps
 @i^2958^Journeyman's Pants
+@i^3012^Scroll of Agility
 @i^3013^Scroll of Protection
 @i^3036^Heavy Shortbow
 @i^3082^Dargol's Skull
@@ -470,11 +484,13 @@ GoldScout-export 11^5sxa253w31ei^31
 @i^3174^Spider Ichor
 @i^3200^Burnt Leather Bracers
 @i^3214^Warrior's Bracers
+@i^3236^Rot Hide Ichor
 @i^3253^Grizzled Bear Heart
 @i^3254^Skittering Blood
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3302^Brackwater Boots
+@i^3317^A Talking Head
 @i^3321^Gray Fur Booties
 @i^3328^Spider Web Robe
 @i^3365^Frayed Bracers
@@ -523,6 +539,7 @@ GoldScout-export 11^5sxa253w31ei^31
 @i^4588^Pristine Raptor Skull
 @i^4601^Soft Banana Bread
 @i^4604^Forest Mushroom Cap
+@i^4605^Red-speckled Mushroom
 @i^4608^Raw Black Truffle
 @i^4663^Journeyman's Belt
 @i^4739^Plainstrider Meat
@@ -893,6 +910,7 @@ GoldScout-export 11^5sxa253w31ei^31
 @i^22403^Nacreous Shell Necklace
 @i^22408^Ritssyn's Wand of Bad Mojo
 @i^211787^Scroll: LOWER PING WHOMEVER
+@i^211853^Scroll: VOCE WELL
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
@@ -910,6 +928,7 @@ GoldScout-export 11^5sxa253w31ei^31
 @i^254140^Pattern: Bottomless Reagent Bag
 @i^262890^Sealed Artisan's Writ
 @i^264693^Scarlet Crusade Attack Plans
+@i^267412^Fenris Isle Key
 @i^268812^Whispering Horror Residue
 @i^270302^Chakuyak's Pelt
 @i^270435^Rudolph Gelhardt's Head
@@ -982,7 +1001,9 @@ GoldScout-export 11^5sxa253w31ei^31
 @q^858^1:0:0
 @q^1074^0:15:0
 @q^1081^1:7:1
+@q^1179^1:0:0
 @q^1181^1:0:0
+@q^1206^2:7:1
 @q^1367^0:4:0
 @q^1368^0:4:0
 @q^1369^0:4:0
@@ -1014,6 +1035,9 @@ GoldScout-export 11^5sxa253w31ei^31
 @q^1732^0:4:0
 @q^1734^0:4:0
 @q^1737^0:4:0
+@q^1739^0:4:0
+@q^1769^0:4:0
+@q^1787^0:4:0
 @q^2070^1:0:0
 @q^2073^2:2:0
 @q^2138^0:2:0
@@ -1025,18 +1049,22 @@ GoldScout-export 11^5sxa253w31ei^31
 @q^2287^1:0:0
 @q^2318^1:7:1
 @q^2450^1:7:1
+@q^2455^1:0:0
 @q^2589^1:7:1
+@q^2592^1:7:1
 @q^2650^0:4:0
 @q^2651^0:4:0
 @q^2653^0:4:0
 @q^2654^0:4:0
 @q^2672^1:7:1
+@q^2764^0:2:0
 @q^2773^0:2:0
 @q^2777^0:2:0
 @q^2778^0:2:0
 @q^2872^1:12:0
 @q^2934^1:7:1
 @q^2958^2:4:0
+@q^3012^1:0:0
 @q^3013^1:0:0
 @q^3036^2:2:0
 @q^3082^1:12:0
@@ -1050,11 +1078,13 @@ GoldScout-export 11^5sxa253w31ei^31
 @q^3174^1:7:1
 @q^3200^1:4:0
 @q^3214^1:4:0
+@q^3236^1:12:0
 @q^3253^1:12:0
 @q^3254^1:12:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3302^2:4:0
+@q^3317^1:12:0
 @q^3321^1:4:0
 @q^3328^1:4:0
 @q^3365^0:4:0
@@ -1103,6 +1133,7 @@ GoldScout-export 11^5sxa253w31ei^31
 @q^4588^0:15:0
 @q^4601^1:0:0
 @q^4604^1:0:0
+@q^4605^1:0:0
 @q^4608^1:0:0
 @q^4663^1:4:0
 @q^4739^1:12:0
@@ -1473,6 +1504,7 @@ GoldScout-export 11^5sxa253w31ei^31
 @q^22403^3:4:0
 @q^22408^3:2:0
 @q^211787^1:0:0
+@q^211853^1:0:0
 @q^248695^1:0:1
 @q^248696^1:0:1
 @q^248697^1:0:1
@@ -1490,6 +1522,7 @@ GoldScout-export 11^5sxa253w31ei^31
 @q^254140^2:9:0
 @q^262890^3:0:0
 @q^264693^1:12:0
+@q^267412^1:13:0
 @q^268812^1:12:0
 @q^270302^1:12:0
 @q^270435^1:12:0
@@ -2304,9 +2337,13 @@ GoldScout-export 11^5sxa253w31ei^31
 @a^1797^67:1,68:1,69:1,230:1
 @a^1866^50:6,70:1,189:1
 @a^1867^229:1,230:2,249:1,250:1
-@a^1868^130:3,150:1
+@a^1868^130:3,150:2
 @a^1869^130:1,131:2,150:1
-@a^1870^151:2
+@a^1870^151:4
+@a^1939^113:17,133:3
+@a^1940^93:2,113:7
+@a^1942^93:8,113:1
+@a^1943^93:10
 @a^1946^173:1
 @a^1983^89:1
 @a^2250^245:1,266:2,267:2
@@ -2333,6 +2370,7 @@ GoldScout-export 11^5sxa253w31ei^31
 @a^5839^133:1
 @a^5858^185:1
 @a^6466^270:1
+@a^6570^131:1
 @a^7428^271:5,272:3,273:1,292:4,293:1
 @a^7429^272:2,273:2,292:5,293:1
 @a^7430^50:3,70:2
@@ -2433,7 +2471,11 @@ GoldScout-export 11^5sxa253w31ei^31
 @t^1867^5:83
 @t^1868^3:564
 @t^1869^4:535
-@t^1870^2:48
+@t^1870^4:146
+@t^1939^20:282
+@t^1940^9:205
+@t^1942^9:253
+@t^1943^10:202
 @t^1946^1:25
 @t^1983^1:70
 @t^2250^5:187
@@ -2449,6 +2491,7 @@ GoldScout-export 11^5sxa253w31ei^31
 @t^5822^1:25
 @t^5839^1:23
 @t^5858^1:320
+@t^6570^1:20
 @t^7428^10:1201
 @t^7429^9:1230
 @t^7430^5:247
