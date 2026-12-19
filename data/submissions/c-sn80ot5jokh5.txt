@@ -1,4 +1,5 @@
-GoldScout-export 11^sn80ot5jokh5^10
+GoldScout-export 11^sn80ot5jokh5^11
+1766^9^0^11^12^1421^0.5761^0.1142^9^Mottled Worg^2672:3:3,3164:3:3^
 2264^2^0^24^25^1424^0.3626^0.4415^2^Hillsbrad Tailor^2592:1:1,3379:1:1^
 2265^3^0^25^25^1424^0.3272^0.4442^3^Hillsbrad Apprentice Blacksmith^3692:2:2^
 2266^11^0^23^24^1424^0.3372^0.4062^11^Hillsbrad Farmer^422:1:1,2589:1:1,2592:2:2,3385:1:1,3692:1:1,4538:4:4,6588:1:1,211855:1:1^
@@ -30,6 +31,7 @@ GoldScout-export 11^sn80ot5jokh5^10
 256092^11^0^10^11^2521^0.5933^0.3955^11^Shadowgale Shriekling^768:1:1,1516:1:1,3299:4:4,252671:5:5,265140:6:18^
 @i^422^Dwarven Mild
 @i^768^Lumberjack Axe
+@i^783^Light Hide
 @i^1081^Crisp Spider Meat
 @i^1181^Scroll of Spirit
 @i^1411^Withered Staff
@@ -48,11 +50,13 @@ GoldScout-export 11^sn80ot5jokh5^10
 @i^2318^Light Leather
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2672^Stringy Wolf Meat
 @i^2675^Crawler Claw
 @i^2934^Ruined Leather Scraps
 @i^2940^Bloody Bear Paw
 @i^2982^Seer's Pants
 @i^3013^Scroll of Protection
+@i^3164^Discolored Worg Heart
 @i^3182^Spider's Silk
 @i^3192^Short Bastard Sword of the Tiger
 @i^3299^Fractured Canine
@@ -110,6 +114,7 @@ GoldScout-export 11^sn80ot5jokh5^10
 @i^273815^Airy Windseeker's Shirt
 @q^422^1:0:0
 @q^768^1:2:0
+@q^783^1:7:1
 @q^1081^1:7:1
 @q^1181^1:0:0
 @q^1411^0:2:0
@@ -128,11 +133,13 @@ GoldScout-export 11^sn80ot5jokh5^10
 @q^2318^1:7:1
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2672^1:7:1
 @q^2675^1:7:1
 @q^2934^1:7:1
 @q^2940^0:15:0
 @q^2982^2:4:0
 @q^3013^1:0:0
+@q^3164^1:12:0
 @q^3182^1:7:1
 @q^3192^2:2:0
 @q^3299^0:15:0
@@ -188,6 +195,7 @@ GoldScout-export 11^sn80ot5jokh5^10
 @q^265141^1:12:0
 @q^267474^1:0:0
 @q^273815^1:4:0
+@m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
 @m^1454^Orgrimmar
 @m^2521^Zephras Isle
@@ -1510,6 +1518,7 @@ GoldScout-export 11^sn80ot5jokh5^10
 @c^279985^
 @c^279987^
 @c^286152^
+@a^1766^31:2,50:1,51:4,52:1,71:1
 @a^2264^167:2
 @a^2265^166:3
 @a^2266^146:5,147:2,167:1,186:3
@@ -1538,6 +1547,7 @@ GoldScout-export 11^sn80ot5jokh5^10
 @a^254588^230:12
 @a^254626^231:4,251:6
 @a^256092^132:1,151:1,152:4,170:1,171:4
+@t^1766^8:330
 @t^2264^2:47
 @t^2265^3:33
 @t^2266^11:352
@@ -1566,6 +1576,8 @@ GoldScout-export 11^sn80ot5jokh5^10
 @t^254588^12:310
 @t^254626^10:485
 @t^256092^9:716
+@s^1765^1^2672:1:1
+@s^1766^20^783:1:1,2318:7:7,2672:7:7,2934:5:5,3299:2:2
 @s^2349^3^1081:1:1,2251:1:1,4428:1:1
 @s^2350^7^1081:2:2,2251:3:3,3182:1:1,4428:4:4
 @s^2351^1^2940:1:1
