@@ -1,4 +1,4 @@
-GoldScout-export 11^tgko2v653iz5^28
+GoldScout-export 11^tgko2v653iz5^29
 587^4^0^33^34^1434^0.3009^0.1936^4^Bloodscalp Warrior^1519:3:3,4306:1:1^
 588^4^0^34^35^1434^0.2463^0.1128^4^Bloodscalp Scout^1708:1:1,4306:2:3^
 595^10^0^34^35^1434^0.2517^0.1099^10^Bloodscalp Hunter^1519:5:5,2728:1:1,3385:1:1,3771:1:1,3811:1:1,4306:3:4^
@@ -76,8 +76,14 @@ GoldScout-export 11^tgko2v653iz5^28
 4694^1^0^40^40^1443^0.6355^0.7543^1^Dread Ripper^3404:1:1,5116:1:1,5829:1:1,12037:1:1^
 4723^1^0^38^38^1434^0.4261^0.1836^1^Foreman Cozzle^3771:1:1,5851:1:1^
 5184^4^0^35^36^1445^0.4577^0.2400^4^Theramore Sentry^^
+5422^1^0^40^40^1446^0.5104^0.2935^1^Scorpid Hunter^^
 5425^1^0^41^41^1446^0.5470^0.2551^1^Starving Blisterpaw^^
 5477^1^0^39^39^1435^0.4021^0.3149^1^Noboru the Cudgel^6196:1:1^
+5615^1^0^44^44^1446^0.6354^0.3209^1^Wastewander Rogue^^
+5616^7^0^40^41^1446^0.6367^0.3138^7^Wastewander Thief^3927:1:1,4338:2:4,8483:3:3,264215:1:1^
+5617^1^0^42^42^1446^0.6377^0.3109^1^Wastewander Shadow Mage^4338:1:1,8483:1:1^
+5618^4^0^41^42^1446^0.6350^0.3257^4^Wastewander Bandit^3989:1:1,4338:2:3,6149:1:1,8483:1:1^
+7847^1^0^46^46^1446^0.6356^0.3244^1^Caliph Scorpidsting^8723:1:1^
 11559^2^0^39^40^2652^0.3210^0.2113^2^Outcast Necromancer^^
 11561^10^0^37^43^2652^0.3288^0.2086^10^Undead Ravager^4306:1:2,4607:1:1,213547:1:1^
 12922^2^0^38^38^1435^0.6929^0.2292^2^Imp Minion^^
@@ -207,8 +213,10 @@ GoldScout-export 11^tgko2v653iz5^28
 @i^3924^Maury's Clubbed Foot
 @i^3925^Jon-Jon's Golden Spyglass
 @i^3926^Chucky's Huge Ring
+@i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3963^Thick Leather Bracers
+@i^3989^Blocking Targe
 @i^4016^Zanzil's Mixture
 @i^4017^Sharp Shortsword
 @i^4020^Splintering Battle Axe
@@ -265,6 +273,8 @@ GoldScout-export 11^tgko2v653iz5^28
 @i^8146^Wicked Claw
 @i^8152^Flask of Big Mojo
 @i^8196^Ebon Scimitar of Strength
+@i^8483^Wastewander Water Pouch
+@i^8723^Caliph Scorpidsting's Head
 @i^9260^Volatile Rum
 @i^9285^Field Plate Vambraces of the Knight
 @i^9833^Scaled Leather Leggings of Nature Protection
@@ -300,6 +310,7 @@ GoldScout-export 11^tgko2v653iz5^28
 @i^258530^Lucky Lure
 @i^260347^Tattered Journal
 @i^262889^Sealed Expert's Writ
+@i^264215^Schematic: SAF-T Bomb
 @i^265357^Snargl's Snout
 @i^265738^Sootfur's Pelt
 @i^265750^Chogg's Head
@@ -391,8 +402,10 @@ GoldScout-export 11^tgko2v653iz5^28
 @q^3924^1:12:0
 @q^3925^1:12:0
 @q^3926^1:12:0
+@q^3927^1:0:0
 @q^3928^1:0:0
 @q^3963^0:4:0
+@q^3989^0:4:0
 @q^4016^1:12:0
 @q^4017^0:2:0
 @q^4020^0:2:0
@@ -449,6 +462,8 @@ GoldScout-export 11^tgko2v653iz5^28
 @q^8146^1:7:1
 @q^8152^1:7:1
 @q^8196^2:2:0
+@q^8483^1:12:0
+@q^8723^1:12:0
 @q^9260^1:0:0
 @q^9285^2:4:0
 @q^9833^2:4:0
@@ -484,6 +499,7 @@ GoldScout-export 11^tgko2v653iz5^28
 @q^258530^1:12:0
 @q^260347^1:15:0
 @q^262889^3:0:0
+@q^264215^1:9:0
 @q^265357^1:12:0
 @q^265738^1:12:0
 @q^265750^1:12:0
@@ -2104,8 +2120,14 @@ GoldScout-export 11^tgko2v653iz5^28
 @a^4694^312:1
 @a^4723^68:1
 @a^5184^88:2,89:2
+@a^5422^110:1
 @a^5425^110:1
 @a^5477^128:1
+@a^5615^132:1
+@a^5616^112:3,132:4
+@a^5617^132:1
+@a^5618^132:4
+@a^7847^132:1
 @a^11559^66:1,86:1
 @a^11561^26:1,46:1,86:6,87:1,105:1
 @a^12922^93:2
@@ -2238,6 +2260,7 @@ GoldScout-export 11^tgko2v653iz5^28
 @t^4694^1:136
 @t^4723^1:35
 @t^5184^3:160
+@t^5616^1:2
 @t^12922^2:30
 @t^254560^6:217
 @t^255769^4:598
