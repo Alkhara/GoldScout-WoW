@@ -1,4 +1,4 @@
-GoldScout-export 11^pnpmbkcz83be^28
+GoldScout-export 11^pnpmbkcz83be^29
 426^1^0^17^18^1433^0.1454^0.3342^1^Redridge Brute^^
 441^2^0^17^18^1433^0.1846^0.6902^2^Black Dragon Whelp^818:1:1,3176:1:1^
 446^1^0^20^20^1433^0.1691^0.2018^1^Redridge Basher^2287:1:1,2592:1:2^
@@ -46,6 +46,9 @@ GoldScout-export 11^pnpmbkcz83be^28
 2043^3^0^7^8^1438^0.4620^0.7243^3^Nightsaber Stalker^4813:3:3^
 2152^7^0^6^7^1438^0.4733^0.5339^7^Gnarlpine Ambusher^2589:4:5^
 2166^1^0^9^9^1438^0.5358^0.7507^1^Oakenscowl^765:1:1,4604:1:1,8136:1:1^
+2201^2^0^11^12^1439^0.3651^0.5061^2^Greymist Raider^730:1:1,15477:1:1^
+2202^2^0^12^13^1439^0.3663^0.5030^2^Greymist Coastrunner^^
+2231^10^0^9^10^1439^0.3606^0.4738^10^Pygmy Tide Crawler^2674:3:3,2675:5:5,3642:1:1,4874:3:3,5385:6:6,5523:3:3,14098:1:1^
 2559^5^0^30^31^1417^0.5026^0.5091^5^Highland Strider^1696:1:1,3685:2:2,4461:3:3,5637:1:1,12184:1:1,15934:1:1^
 2649^7^0^40^41^1425^0.2407^0.5806^7^Witherbark Scalper^1520:3:3,3928:1:1,4338:2:2,8151:2:2,9259:3:3,15322:1:1^
 2650^6^0^41^42^1425^0.2389^0.5740^6^Witherbark Zealot^1520:2:2,4338:3:5,4599:1:1,9259:2:2^
@@ -228,6 +231,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^730^Murloc Eye
 @i^765^Silverleaf
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
@@ -277,6 +281,8 @@ GoldScout-export 11^pnpmbkcz83be^28
 @i^2651^Flimsy Chain Bracers
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
+@i^2674^Crawler Meat
+@i^2675^Crawler Claw
 @i^2677^Boar Ribs
 @i^2773^Cracked Shortbow
 @i^2774^Rust-covered Blunderbuss
@@ -295,6 +301,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @i^3409^Nightsaber Fang
 @i^3411^Strigid Owl Feather
 @i^3412^Webwood Spider Silk
+@i^3642^Ancestral Bracers
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
 @i^3685^Raptor Egg
@@ -347,6 +354,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @i^4813^Small Leather Collar
 @i^4814^Discolored Fang
 @i^4865^Ruined Pelt
+@i^4874^Clean Fishbones
 @i^5114^Severed Talon
 @i^5116^Long Tail Feather
 @i^5128^Shed Lizard Skin
@@ -358,9 +366,11 @@ GoldScout-export 11^pnpmbkcz83be^28
 @i^5206^Bogling Root
 @i^5220^Gnarlpine Fang
 @i^5221^Melenas' Head
+@i^5385^Crawler Leg
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
 @i^5465^Small Spider Leg
+@i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5569^Seaweed
 @i^5571^Small Black Pouch
@@ -371,6 +381,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @i^6149^Greater Mana Potion
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
+@i^6361^Raw Rainbow Fin Albacore
 @i^6417^Aurora Cloak
 @i^6418^Aurora Sash
 @i^6438^Dull Elemental Bracer
@@ -458,6 +469,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^13026^Heaven's Light
+@i^14098^Native Cloak
 @i^14258^Bloodwoven Cord of the Sorcerer
 @i^14774^Ravager's Crown
 @i^14906^Brutish Belt of Spirit
@@ -469,6 +481,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @i^15359^Trickster's Vest of Shadow Protection
 @i^15370^Wolf Rider's Boots of Intellect
 @i^15475^Charger's Cloak
+@i^15477^Charger's Pants of Intellect
 @i^15619^Gryphon Mail Belt of Shadow Protection
 @i^15798^Chipped Ogre Teeth
 @i^15934^Sage's Stave of the Tiger
@@ -539,6 +552,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^730^1:7:1
 @q^765^1:7:1
 @q^769^1:7:1
 @q^770^0:15:0
@@ -588,6 +602,8 @@ GoldScout-export 11^pnpmbkcz83be^28
 @q^2651^0:4:0
 @q^2654^0:4:0
 @q^2656^0:4:0
+@q^2674^1:7:1
+@q^2675^1:7:1
 @q^2677^1:7:1
 @q^2773^0:2:0
 @q^2774^0:2:0
@@ -606,6 +622,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @q^3409^1:12:0
 @q^3411^1:12:0
 @q^3412^1:12:0
+@q^3642^1:4:0
 @q^3671^0:15:0
 @q^3676^0:15:0
 @q^3685^1:7:1
@@ -658,6 +675,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @q^4813^0:15:0
 @q^4814^0:15:0
 @q^4865^0:15:0
+@q^4874^0:15:0
 @q^5114^0:15:0
 @q^5116^1:7:1
 @q^5128^0:15:0
@@ -669,9 +687,11 @@ GoldScout-export 11^pnpmbkcz83be^28
 @q^5206^1:0:0
 @q^5220^1:12:0
 @q^5221^1:12:0
+@q^5385^1:12:0
 @q^5429^0:15:0
 @q^5431^0:15:0
 @q^5465^1:7:1
+@q^5523^1:7:0
 @q^5524^1:7:0
 @q^5569^0:15:0
 @q^5571^1:1:0
@@ -682,6 +702,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @q^6149^1:0:0
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^6361^1:7:1
 @q^6417^2:4:0
 @q^6418^2:4:0
 @q^6438^0:15:0
@@ -769,6 +790,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^13026^3:2:0
+@q^14098^1:4:0
 @q^14258^2:4:0
 @q^14774^2:4:0
 @q^14906^2:4:0
@@ -780,6 +802,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @q^15359^2:4:0
 @q^15370^2:4:0
 @q^15475^1:4:0
+@q^15477^2:4:0
 @q^15619^2:4:0
 @q^15798^0:15:0
 @q^15934^2:4:0
@@ -853,6 +876,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @m^1425^The Hinterlands
 @m^1433^Redridge Mountains
 @m^1438^Teldrassil
+@m^1439^Darkshore
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
@@ -2158,6 +2182,9 @@ GoldScout-export 11^pnpmbkcz83be^28
 @c^279957^
 @c^279959^
 @c^279961^
+@c^279965^
+@c^279966^
+@c^279967^
 @c^279968^
 @c^279969^
 @c^279972^
@@ -2218,6 +2245,9 @@ GoldScout-export 11^pnpmbkcz83be^28
 @a^2043^288:1,289:2
 @a^2152^209:7
 @a^2166^310:1
+@a^2201^207:2
+@a^2202^187:1,207:1
+@a^2231^187:10
 @a^2559^189:1,210:4
 @a^2649^224:5,225:1,245:1
 @a^2650^204:1,224:5
@@ -2379,6 +2409,9 @@ GoldScout-export 11^pnpmbkcz83be^28
 @t^2043^2:127
 @t^2152^6:406
 @t^2166^1:2
+@t^2201^2:22
+@t^2202^2:53
+@t^2231^9:173
 @t^2559^5:1553
 @t^2649^7:357
 @t^2650^6:272
@@ -2449,6 +2482,7 @@ GoldScout-export 11^pnpmbkcz83be^28
 @t^272046^2:71
 @t^272096^1:259
 @t^275703^5:162
+@f^1439^0^1^1^6361:1:1^187:1
 @s^1995^2^4757:1:1,6889:2:3
 @s^1996^1^6889:1:1
 @s^2019^1^4775:1:1
