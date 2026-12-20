@@ -1,4 +1,4 @@
-GoldScout-export 11^gkfvy091kn65^12
+GoldScout-export 11^gkfvy091kn65^13
 1756^1^0^60^60^1453^0.7977^0.3780^1^Onyxia's Elite Guard^^
 1821^3^0^52^53^1422^0.5034^0.3372^3^Carrion Lurker^10285:1:1^
 1833^1^0^54^55^1422^0.4968^0.3303^1^Scarlet Knight^^
@@ -7,6 +7,8 @@ GoldScout-export 11^gkfvy091kn65^12
 1940^1^0^17^17^1421^0.6477^0.2293^1^Rot Hide Plague Weaver^1739:1:1,2592:1:2,4605:1:1^
 1944^1^0^22^22^1421^0.6474^0.2295^1^Rot Hide Bruiser^4439:1:1^
 1958^10^0^17^18^1421^0.8002^0.2820^10^Vile Fin Tidecaller^1179:1:1,2601:1:1,3377:1:1,5523:1:1,5784:1:1,6289:1:2^
+1984^3^0^1^2^1438^0.5867^0.4415^3^Young Thistle Boar^117:1:1,1370:1:1,2652:1:1,7098:1:1^
+2031^1^0^1^1^1438^0.6150^0.4332^1^Young Nightsaber^^
 2250^3^0^32^33^1416^0.3772^0.6791^3^Mountain Yeti^^
 2251^6^0^33^34^1416^0.3813^0.6695^6^Giant Yeti^1725:1:1,3771:1:1^
 5431^1^0^48^49^1446^0.6384^0.6487^1^Surf Glider^3712:1:1,13490:1:1^
@@ -229,13 +231,17 @@ GoldScout-export 11^gkfvy091kn65^12
 16097^1^0^0^0^0^0.0000^0.0000^0^^22345:1:1^
 249229^1^0^58^58^2482^0.5005^0.3370^1^Felguard Sentinel^^
 271080^1^0^10^10^1420^0.1828^0.5541^1^Blightsculler^779:1:1,5523:1:1,5571:1:1,6303:1:3^
+@i^117^Tough Jerky
 @i^779^Shiny Seashell
 @i^1074^Hard Spider Leg Tip
 @i^1179^Ice Cold Milk
+@i^1366^Ragged Leather Pants
+@i^1370^Ragged Leather Bracers
 @i^1725^Large Knapsack
 @i^1739^Laced Mail Boots
 @i^2592^Wool Cloth
 @i^2601^Pattern: Gray Woolen Robe
+@i^2652^Flimsy Chain Cloak
 @i^2663^Ribbly's Bandolier
 @i^3377^Canvas Bracers
 @i^3712^Turtle Meat
@@ -277,6 +283,7 @@ GoldScout-export 11^gkfvy091kn65^12
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5523^Small Barnacled Clam
 @i^5571^Small Black Pouch
 @i^5784^Slimy Murloc Scale
@@ -288,12 +295,15 @@ GoldScout-export 11^gkfvy091kn65^12
 @i^7068^Elemental Fire
 @i^7069^Elemental Air
 @i^7070^Elemental Water
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7076^Essence of Earth
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
 @i^7079^Globe of Water
 @i^7080^Essence of Water
 @i^7081^Breath of Wind
+@i^7098^Splintered Tusk
 @i^7909^Aquamarine
 @i^7910^Star Ruby
 @i^7912^Solid Stone
@@ -540,13 +550,17 @@ GoldScout-export 11^gkfvy091kn65^12
 @i^281016^Scroll: FORGOT HOOF THUD
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
+@q^117^1:0:0
 @q^779^0:15:0
 @q^1074^0:15:0
 @q^1179^1:0:0
+@q^1366^0:4:0
+@q^1370^0:4:0
 @q^1725^1:1:0
 @q^1739^0:4:0
 @q^2592^1:7:1
 @q^2601^2:9:0
+@q^2652^0:4:0
 @q^2663^2:11:0
 @q^3377^0:4:0
 @q^3712^1:7:1
@@ -588,6 +602,7 @@ GoldScout-export 11^gkfvy091kn65^12
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5523^1:7:0
 @q^5571^1:1:0
 @q^5784^1:7:1
@@ -599,12 +614,15 @@ GoldScout-export 11^gkfvy091kn65^12
 @q^7068^1:7:1
 @q^7069^1:7:1
 @q^7070^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7076^2:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
 @q^7079^1:7:1
 @q^7080^2:7:1
 @q^7081^1:7:1
+@q^7098^0:15:0
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
@@ -858,6 +876,7 @@ GoldScout-export 11^gkfvy091kn65^12
 @m^1423^Eastern Plaguelands
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
+@m^1438^Teldrassil
 @m^1446^Tanaris
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
@@ -1458,6 +1477,8 @@ GoldScout-export 11^gkfvy091kn65^12
 @a^1940^92:1
 @a^1944^92:1
 @a^1958^115:2,116:8
+@a^1984^171:2,191:1
+@a^2031^172:1
 @a^2250^266:1,267:2
 @a^2251^267:6
 @a^5431^252:1
@@ -1500,6 +1521,8 @@ GoldScout-export 11^gkfvy091kn65^12
 @t^1940^1:5
 @t^1944^1:264
 @t^1958^10:322
+@t^1984^2:154
+@t^2031^1:102
 @t^2250^2:47
 @t^2251^6:109
 @t^5858^4:508
@@ -1528,6 +1551,8 @@ GoldScout-export 11^gkfvy091kn65^12
 @t^11880^1:19
 @t^13602^1:94
 @s^1821^2^1074:1:1,12205:2:2
+@s^1984^1^4865:1:1
+@s^2031^7^1366:1:1,4865:4:4,7073:2:2,7074:2:2
 @s^5858^31^1074:5:5,4337:2:2,4585:14:14,12205:19:19,14227:3:6
 @s^6511^1^11018:1:1,262890:1:1
 @s^8534^1^12840:1:1
