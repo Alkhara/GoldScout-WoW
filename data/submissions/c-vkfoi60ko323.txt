@@ -1,4 +1,4 @@
-GoldScout-export 11^vkfoi60ko323^66
+GoldScout-export 11^vkfoi60ko323^67
 588^1^0^34^34^1434^0.2297^0.1235^1^Bloodscalp Scout^^
 595^1^0^35^35^1434^0.2292^0.1228^1^Bloodscalp Hunter^2749:1:1^
 597^3^0^36^37^1434^0.2324^0.1020^3^Bloodscalp Berserker^2730:1:1,2734:1:1,4306:1:3^
@@ -263,8 +263,9 @@ GoldScout-export 11^vkfoi60ko323^66
 7320^3^0^0^0^0^0.0000^0.0000^0^^3963:1:1,4424:1:1^
 7396^5^0^0^0^0^0.0000^0.0000^0^^4338:2:2^
 7405^1^0^0^0^0^0.0000^0.0000^0^^19937:1:1,248694:1:1^
-7440^1^0^55^56^1452^0.3306^0.3745^1^Winterfall Den Watcher^^
-7442^2^0^53^53^1452^0.3423^0.3718^2^Winterfall Pathfinder^14047:1:1^
+7440^9^0^55^56^1452^0.3270^0.3705^9^Winterfall Den Watcher^3976:1:1,13824:1:1,14047:1:2^
+7441^8^0^54^55^1452^0.3143^0.3662^8^Winterfall Totemic^8953:1:1,12820:1:1,14454:1:1,281015:1:1^
+7442^8^0^53^54^1452^0.3367^0.3679^8^Winterfall Pathfinder^12771:1:1,12820:1:1,14047:2:2,262890:1:1^
 7584^2^0^45^45^1444^0.5529^0.7127^2^Wandering Forest Walker^4419:1:1,9590:2:2^
 7604^2^0^0^0^0^0.0000^0.0000^0^^8548:1:1,274648:2:2^
 7606^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -531,6 +532,7 @@ GoldScout-export 11^vkfoi60ko323^66
 @i^3963^Thick Leather Bracers
 @i^3964^Thick Cloak
 @i^3966^Thick Leather Pants
+@i^3976^Smooth Leather Armor
 @i^3985^Monogrammed Sash
 @i^3986^Protective Pavise
 @i^4000^Overlinked Chain Belt
@@ -776,9 +778,12 @@ GoldScout-export 11^vkfoi60ko323^66
 @i^12206^Tender Crab Meat
 @i^12208^Tender Wolf Meat
 @i^12662^Demonic Rune
+@i^12771^Empty Firewater Flask
+@i^12820^Winterfall Firewater
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
 @i^13815^Some Rune
+@i^13824^Recurve Long Bow
 @i^14047^Runecloth
 @i^14086^Beaded Sandals
 @i^14097^Native Pants of the Whale
@@ -786,6 +791,7 @@ GoldScout-export 11^vkfoi60ko323^66
 @i^14227^Ironweb Spider Silk
 @i^14395^Spells of Shadow
 @i^14396^Incantations from the Nether
+@i^14454^Highborne Cord
 @i^14540^Taragaman the Hungerer's Heart
 @i^14544^Lieutenant's Insignia
 @i^14561^Prospector's Cuffs
@@ -892,6 +898,7 @@ GoldScout-export 11^vkfoi60ko323^66
 @i^277959^Putrescent Wolf Organs
 @i^279601^Intact Raptor Hide
 @i^279934^Shed Dark Dragonscale
+@i^281015^Scroll: DOST OREM
 @i^281052^Ombassa's Hide
 @i^286326^Riptear's Heart
 @q^117^1:0:0
@@ -1044,6 +1051,7 @@ GoldScout-export 11^vkfoi60ko323^66
 @q^3963^0:4:0
 @q^3964^0:4:0
 @q^3966^0:4:0
+@q^3976^0:4:0
 @q^3985^2:4:0
 @q^3986^0:4:0
 @q^4000^0:4:0
@@ -1289,9 +1297,12 @@ GoldScout-export 11^vkfoi60ko323^66
 @q^12206^1:7:1
 @q^12208^1:7:1
 @q^12662^2:7:1
+@q^12771^1:12:0
+@q^12820^1:0:0
 @q^13443^1:0:0
 @q^13446^1:0:0
 @q^13815^1:12:0
+@q^13824^0:2:0
 @q^14047^1:7:1
 @q^14086^1:4:0
 @q^14097^2:4:0
@@ -1299,6 +1310,7 @@ GoldScout-export 11^vkfoi60ko323^66
 @q^14227^1:7:1
 @q^14395^1:12:0
 @q^14396^1:12:0
+@q^14454^2:4:0
 @q^14540^1:12:0
 @q^14544^1:12:0
 @q^14561^2:4:0
@@ -1405,6 +1417,7 @@ GoldScout-export 11^vkfoi60ko323^66
 @q^277959^1:12:0
 @q^279601^1:12:0
 @q^279934^1:12:0
+@q^281015^1:0:0
 @q^281052^1:12:0
 @q^286326^1:12:0
 @m^1411^Durotar
@@ -2586,8 +2599,9 @@ GoldScout-export 11^vkfoi60ko323^66
 @a^7153^369:6
 @a^7154^369:6
 @a^7155^349:1,369:5
-@a^7440^146:1
-@a^7442^146:2
+@a^7440^146:9
+@a^7441^145:1,146:7
+@a^7442^146:8
 @a^7584^270:1,291:1
 @a^7725^153:6,173:2
 @a^7726^153:4
@@ -2882,7 +2896,9 @@ GoldScout-export 11^vkfoi60ko323^66
 @t^7153^6:66
 @t^7154^6:360
 @t^7155^6:335
-@t^7442^2:51
+@t^7440^8:226
+@t^7441^8:354
+@t^7442^7:204
 @t^7584^2:134
 @t^7725^4:40
 @t^7726^3:68

@@ -1,4 +1,4 @@
-GoldScout-export 11^pnpmbkcz83be^29
+GoldScout-export 11^pnpmbkcz83be^30
 426^1^0^17^18^1433^0.1454^0.3342^1^Redridge Brute^^
 441^2^0^17^18^1433^0.1846^0.6902^2^Black Dragon Whelp^818:1:1,3176:1:1^
 446^1^0^20^20^1433^0.1691^0.2018^1^Redridge Basher^2287:1:1,2592:1:2^
@@ -46,6 +46,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 2043^3^0^7^8^1438^0.4620^0.7243^3^Nightsaber Stalker^4813:3:3^
 2152^7^0^6^7^1438^0.4733^0.5339^7^Gnarlpine Ambusher^2589:4:5^
 2166^1^0^9^9^1438^0.5358^0.7507^1^Oakenscowl^765:1:1,4604:1:1,8136:1:1^
+2185^3^0^13^14^1439^0.3255^0.4629^3^Darkshore Thresher^5412:3:3,5523:1:1^
 2201^2^0^11^12^1439^0.3651^0.5061^2^Greymist Raider^730:1:1,15477:1:1^
 2202^2^0^12^13^1439^0.3663^0.5030^2^Greymist Coastrunner^^
 2231^10^0^9^10^1439^0.3606^0.4738^10^Pygmy Tide Crawler^2674:3:3,2675:5:5,3642:1:1,4874:3:3,5385:6:6,5523:3:3,14098:1:1^
@@ -367,6 +368,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @i^5220^Gnarlpine Fang
 @i^5221^Melenas' Head
 @i^5385^Crawler Leg
+@i^5412^Thresher Eye
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
 @i^5465^Small Spider Leg
@@ -381,6 +383,9 @@ GoldScout-export 11^pnpmbkcz83be^29
 @i^6149^Greater Mana Potion
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
+@i^6303^Raw Slitherskin Mackerel
+@i^6353^Small Chest
+@i^6358^Oily Blackmouth
 @i^6361^Raw Rainbow Fin Albacore
 @i^6417^Aurora Cloak
 @i^6418^Aurora Sash
@@ -468,6 +473,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @i^12206^Tender Crab Meat
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
+@i^12238^Darkshore Grouper
 @i^13026^Heaven's Light
 @i^14098^Native Cloak
 @i^14258^Bloodwoven Cord of the Sorcerer
@@ -506,6 +512,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
+@i^249427^Pristine Leather
 @i^251927^Chipped Cirrusfly Stinger
 @i^251928^Torn Insect Wing
 @i^254040^Pattern: Frothing Cord
@@ -688,6 +695,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @q^5220^1:12:0
 @q^5221^1:12:0
 @q^5385^1:12:0
+@q^5412^1:12:0
 @q^5429^0:15:0
 @q^5431^0:15:0
 @q^5465^1:7:1
@@ -702,6 +710,9 @@ GoldScout-export 11^pnpmbkcz83be^29
 @q^6149^1:0:0
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^6303^1:7:1
+@q^6353^1:15:0
+@q^6358^1:7:1
 @q^6361^1:7:1
 @q^6417^2:4:0
 @q^6418^2:4:0
@@ -789,6 +800,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @q^12206^1:7:1
 @q^12207^1:7:1
 @q^12208^1:7:1
+@q^12238^1:0:0
 @q^13026^3:2:0
 @q^14098^1:4:0
 @q^14258^2:4:0
@@ -827,6 +839,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^249427^2:7:1
 @q^251927^0:15:0
 @q^251928^0:15:0
 @q^254040^3:9:0
@@ -2245,6 +2258,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @a^2043^288:1,289:2
 @a^2152^209:7
 @a^2166^310:1
+@a^2185^186:3
 @a^2201^207:2
 @a^2202^187:1,207:1
 @a^2231^187:10
@@ -2409,6 +2423,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @t^2043^2:127
 @t^2152^6:406
 @t^2166^1:2
+@t^2185^2:80
 @t^2201^2:22
 @t^2202^2:53
 @t^2231^9:173
@@ -2482,7 +2497,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @t^272046^2:71
 @t^272096^1:259
 @t^275703^5:162
-@f^1439^0^1^1^6361:1:1^187:1
+@f^1439^0^27^1^6303:6:6,6353:1:1,6358:3:3,6361:11:11,12238:6:6^187:27
 @s^1995^2^4757:1:1,6889:2:3
 @s^1996^1^6889:1:1
 @s^2019^1^4775:1:1
@@ -2490,6 +2505,7 @@ GoldScout-export 11^pnpmbkcz83be^29
 @s^2034^3^2318:1:1,4814:2:2
 @s^2042^19^2318:3:3,2934:10:10,3409:1:1,4814:4:4,280087:3:3
 @s^2043^4^2318:1:1,2934:2:2,4814:1:1
+@s^2185^5^2318:2:2,2934:2:2,249427:1:3
 @s^5456^2^6302:2:2
 @s^5458^1^6302:1:1
 @r^3535^rare
