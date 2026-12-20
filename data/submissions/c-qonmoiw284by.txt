@@ -1,4 +1,4 @@
-GoldScout-export 11^qonmoiw284by^28
+GoldScout-export 11^qonmoiw284by^29
 36^4^0^11^12^1436^0.3881^0.3725^4^Erntegolem^732:2:2,814:2:2,1274:1:1,255007:2:2^
 95^12^0^11^12^1436^0.4280^0.4172^12^Schmuggler der Defias^414:1:1,829:4:4,2589:6:14,2978:1:1,3374:1:1^
 114^17^0^14^15^1436^0.3827^0.5160^17^Erntebehüter^732:7:7,814:9:9,1274:9:9,2778:1:1,3375:1:1,15268:1:1,255007:7:7,255010:4:4^
@@ -14,6 +14,8 @@ GoldScout-export 11^qonmoiw284by^28
 422^22^0^18^19^1433^0.3673^0.4898^22^Murlocfleischfresser^730:13:13,1179:1:1,1467:4:4,1468:7:7,1767:1:1,1789:1:1,1812:1:1,2700:1:1,3012:1:1,3196:1:1,5523:11:11,5784:3:3,9779:1:1,248684:1:1^
 423^21^0^15^16^1433^0.1235^0.6607^21^Bastard der Rotkammgnolle^858:1:1,1212:2:2,1501:1:1,1734:1:1,2287:1:1,2455:1:1,2589:4:11,2592:5:9,211854:1:1^
 424^6^0^16^17^1433^0.2463^0.8169^6^Wilderer der Rotkammgnolle^858:1:1,1179:1:1,2592:2:4^
+426^12^0^17^18^1433^0.3427^0.3325^12^Schläger der Rotkammgnolle^1013:2:2,1212:1:1,1214:1:1,1744:1:1,2589:1:3,2592:2:3,2856:1:1,248685:1:1^
+430^7^0^18^19^1433^0.3393^0.3333^7^Mystiker der Rotkammgnolle^858:1:1,1013:1:1,1179:1:1,1812:1:1,2455:1:1,2589:1:2,2592:1:1,2856:4:4,248682:1:1^
 441^2^0^17^18^1433^0.1981^0.6974^2^Schwarzer Großdrachenwelpe^^
 442^1^0^15^15^1433^0.1264^0.6816^1^Tarantel^3167:1:1,3174:1:1,6543:1:1^
 449^4^0^16^17^1436^0.5344^0.7174^4^Knöchelhauerin der Defias^414:1:1,2592:3:5^
@@ -98,10 +100,12 @@ GoldScout-export 11^qonmoiw284by^28
 @i^818^Tigerauge
 @i^829^Rotes Lederkopftuch
 @i^858^Geringer Heiltrank
+@i^1013^Eisenniete
 @i^1179^Eiskalte Milch
 @i^1180^Rolle der Ausdauer
 @i^1210^Schattenedelstein
 @i^1212^Gnollspeichel
+@i^1214^Gnollprügel
 @i^1274^Hopfen
 @i^1381^Eine mysteriöse Nachricht
 @i^1467^Gefleckter Sonnenfisch
@@ -120,6 +124,7 @@ GoldScout-export 11^qonmoiw284by^28
 @i^1734^Abgenutzte Panzerhandschuhe
 @i^1740^Geschnürte Panzerarmschienen
 @i^1741^Geschnürter Umhang
+@i^1744^Geschnürte Panzerschulterpolster
 @i^1767^Segeltuchhandschuhe
 @i^1770^Segeltuchweste
 @i^1789^Geflickte Lederarmschienen
@@ -146,6 +151,7 @@ GoldScout-export 11^qonmoiw284by^28
 @i^2777^Schwächlicher Kurzbogen
 @i^2778^Billige Donnerbüchse
 @i^2780^Leichter Jagdbogen
+@i^2856^Eisenspitze
 @i^2924^Krokiliskenfleisch
 @i^2925^Krokiliskenhaut
 @i^2940^Blutige Bärentatze
@@ -231,8 +237,10 @@ GoldScout-export 11^qonmoiw284by^28
 @i^211785^Schriftrolle: CWAL
 @i^211786^Schriftrolle: CHAP BALK WELLES
 @i^211854^Schriftrolle: OMIT KESA
+@i^248682^Abgefangene Kiste: Kräuter des Lehrlings
 @i^248683^Abgefangene Kiste: Erz des Lehrlings
 @i^248684^Abgefangene Kiste: Textilien des Lehrlings
+@i^248685^Abgefangene Kiste: Kuriositäten des Lehrlings
 @i^248704^Abgefangene Kiste: Bauteile des Lehrlings
 @i^254548^Murlockiemen von Longshore
 @i^255007^Golemisofeder
@@ -255,10 +263,12 @@ GoldScout-export 11^qonmoiw284by^28
 @q^818^2:7:1
 @q^829^1:12:0
 @q^858^1:0:0
+@q^1013^1:12:0
 @q^1179^1:0:0
 @q^1180^1:0:0
 @q^1210^2:7:1
 @q^1212^0:15:0
+@q^1214^2:2:0
 @q^1274^1:12:0
 @q^1381^1:12:0
 @q^1467^1:12:0
@@ -277,6 +287,7 @@ GoldScout-export 11^qonmoiw284by^28
 @q^1734^0:4:0
 @q^1740^0:4:0
 @q^1741^0:4:0
+@q^1744^0:4:0
 @q^1767^0:4:0
 @q^1770^0:4:0
 @q^1789^0:4:0
@@ -303,6 +314,7 @@ GoldScout-export 11^qonmoiw284by^28
 @q^2777^0:2:0
 @q^2778^0:2:0
 @q^2780^0:2:0
+@q^2856^1:12:0
 @q^2924^1:7:1
 @q^2925^1:12:0
 @q^2940^0:15:0
@@ -388,8 +400,10 @@ GoldScout-export 11^qonmoiw284by^28
 @q^211785^1:0:0
 @q^211786^1:0:0
 @q^211854^1:0:0
+@q^248682^1:0:1
 @q^248683^1:0:1
 @q^248684^1:0:1
+@q^248685^1:0:1
 @q^248704^2:0:1
 @q^254548^1:12:0
 @q^255007^1:7:1
@@ -1105,6 +1119,8 @@ GoldScout-export 11^qonmoiw284by^28
 @a^422^186:1,187:15,206:1,207:5
 @a^423^241:2,242:12,261:2,262:2,284:1,324:2
 @a^424^304:1,324:4,325:1
+@a^426^126:12
+@a^430^126:6,146:1
 @a^441^243:1,304:1
 @a^442^262:1
 @a^449^232:1,290:1,309:1,310:1
@@ -1186,6 +1202,8 @@ GoldScout-export 11^qonmoiw284by^28
 @t^422^2:63
 @t^423^8:490
 @t^424^6:254
+@t^426^10:193
+@t^430^7:298
 @t^441^1:184
 @t^442^1:293
 @t^449^3:89
