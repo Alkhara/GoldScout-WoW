@@ -1,4 +1,4 @@
-GoldScout-export 11^kq9ahv58n6x6^14
+GoldScout-export 11^kq9ahv58n6x6^15
 5267^1^0^0^0^0^0.0000^0.0000^0^^6181:1:1^
 5839^8^0^43^44^1427^0.6384^0.5831^8^Dark Iron Geologist^4306:2:4,4338:1:1,4601:1:1^
 5840^18^0^46^47^1427^0.3931^0.4963^18^Dark Iron Steamsmith^3928:1:1,3961:1:1,4338:4:8,4422:1:1,11818:2:2,18959:2:2,213545:2:2,213546:1:1^
@@ -138,8 +138,13 @@ GoldScout-export 11^kq9ahv58n6x6^14
 237738^1^0^52^52^1447^0.4217^0.2071^1^Blackmaw Ursa^^
 246920^5^0^52^53^1447^0.6677^0.2782^5^Blood Elf Arcanist^246680:1:1^
 247470^2^0^50^51^1447^0.4762^0.6235^2^Makrinni Burrower^7973:2:2,246684:1:1^
+248041^10^0^56^57^2482^0.6882^0.7895^10^Hyjal Stag^5471:1:1,5566:1:1,248696:1:1,251641:2:2^
+248395^7^0^55^56^2482^0.6892^0.7039^7^Tainted Shrubbery^8766:1:1,10286:1:1,12803:1:1,247892:6:6,256036:1:1^
+249051^1^0^57^57^2482^0.6586^0.7219^1^Celastrus the Bitter^282028:1:1^
 249853^1^0^50^50^1447^0.4180^0.2037^1^Lorekeeper Nok^^
 254572^2^0^41^42^2652^0.6622^0.6571^2^Malevolent Marigold^^
+261914^2^0^55^55^2482^0.7816^0.6972^2^Tainted Hyjal Owl^15420:2:4^
+278137^4^0^55^56^2482^0.6596^0.7187^4^Fungal Bloom^^
 278644^3^0^0^0^0^0.0000^0.0000^0^^8150:1:1,15280:1:1,281017:1:1^
 @i^1074^Hard Spider Leg Tip
 @i^1645^Moonberry Juice
@@ -188,6 +193,7 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5471^Stag Meat
+@i^5566^Broken Antler
 @i^5759^Thorium Lockbox
 @i^6149^Greater Mana Potion
 @i^6181^Fetish of Hakkar
@@ -312,6 +318,7 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @i^15280^Wizard's Hand of the Elder
 @i^15295^Quillfire Bow of the Eagle
 @i^15392^Jadefire Cloak of the Elder
+@i^15420^Ironfeather
 @i^15746^Pattern: Chimeric Leggings
 @i^15748^Pattern: Heavy Scorpid Leggings
 @i^15781^Pattern: Black Dragonscale Leggings
@@ -346,7 +353,9 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @i^246680^Mana-Siphoning Wand
 @i^246684^Highborne Treasure Fragment
 @i^246888^Humongous Crystal
+@i^247892^Verdant Leaves
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
+@i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248699^Waylaid Crate: Artisan Curiosities
@@ -355,9 +364,11 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @i^248713^Waylaid Crate: Artisan Parts
 @i^251441^Plans: Imperial Plate Gauntlets
 @i^251467^Plans: Thorium Poleaxe
+@i^251641^Hyjal Venison Cut
 @i^252871^Pattern: Mender's Leather Gauntlets
 @i^254098^Pattern: Frothing Gloves
 @i^254106^Pattern: Radiant Gloves
+@i^256036^Handful of Dirt
 @i^262890^Sealed Artisan's Writ
 @i^273127^Golem Heart
 @i^277129^Fragment of the Firelands
@@ -367,6 +378,7 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @i^281016^Scroll: FORGOT HOOF THUD
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
+@i^282028^Broken Frond of Celastrus
 @q^1074^0:15:0
 @q^1645^1:0:0
 @q^2450^1:7:1
@@ -414,6 +426,7 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5471^1:7:1
+@q^5566^0:15:0
 @q^5759^2:15:0
 @q^6149^1:0:0
 @q^6181^1:12:0
@@ -538,6 +551,7 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @q^15280^2:2:0
 @q^15295^2:2:0
 @q^15392^2:4:0
+@q^15420^1:7:1
 @q^15746^2:9:0
 @q^15748^2:9:0
 @q^15781^3:9:0
@@ -572,7 +586,9 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @q^246680^1:12:0
 @q^246684^1:12:0
 @q^246888^1:15:0
+@q^247892^1:12:0
 @q^248695^1:0:1
+@q^248696^1:0:1
 @q^248697^1:0:1
 @q^248698^1:0:1
 @q^248699^1:0:1
@@ -581,9 +597,11 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @q^248713^2:0:1
 @q^251441^2:9:0
 @q^251467^3:9:0
+@q^251641^1:12:0
 @q^252871^3:9:0
 @q^254098^3:9:0
 @q^254106^3:9:0
+@q^256036^0:15:0
 @q^262890^3:0:0
 @q^273127^2:15:1
 @q^277129^1:12:0
@@ -593,11 +611,13 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @q^281016^1:0:0
 @q^281017^1:0:0
 @q^281018^1:0:0
+@q^282028^1:12:0
 @m^1416^Alterac Mountains
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
 @m^1447^Azshara
 @m^1448^Felwood
+@m^2482^Mount Hyjal
 @m^2652^Shen'dralas
 @c^2454^
 @c^2455^
@@ -1428,8 +1448,13 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @a^237738^88:1
 @a^246920^113:5
 @a^247470^249:2
+@a^248041^276:1,296:1,314:1,315:2,332:2,333:1,351:2
+@a^248395^273:3,293:1,294:3
+@a^249051^293:1
 @a^249853^88:1
 @a^254572^253:1,293:1
+@a^261914^275:2
+@a^278137^293:4
 @t^5839^7:1044
 @t^5840^18:1033
 @t^5843^3:1208
@@ -1497,8 +1522,13 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @t^237738^1:3
 @t^246920^5:194
 @t^247470^2:226
+@t^248041^10:942
+@t^248395^7:343
+@t^249051^1:15
 @t^249853^1:17
 @t^254572^1:70
+@t^261914^1:64
+@t^278137^4:55
 @s^5855^1^262890:1:1
 @s^5856^11^4337:1:1,4585:7:7,12205:5:5
 @s^5858^14^1074:4:4,4337:1:1,4585:7:7,12205:4:4
@@ -1526,6 +1556,7 @@ GoldScout-export 11^kq9ahv58n6x6^14
 @s^9318^5^5128:1:1,5133:4:4
 @s^9541^1^14047:1:4
 @s^236028^2^6300:1:1,6302:1:1,213546:1:1
+@s^248041^9^5119:1:1,5120:2:2,5471:6:6,5566:2:2
 @s^269254^1^4583:1:1
 @s^278644^1^7912:1:1
 @r^9604^rare
