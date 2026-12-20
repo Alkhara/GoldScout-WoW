@@ -1,4 +1,4 @@
-GoldScout-export 11^f17fd66d87go^28
+GoldScout-export 11^f17fd66d87go^29
 1767^3^0^12^13^1421^0.5630^0.2686^3^Vile Fin Shredder^730:1:1,3258:1:1,6289:1:1^
 1768^1^0^14^14^1421^0.5709^0.2530^1^Vile Fin Tidehunter^730:1:1^
 1769^1^0^11^11^1421^0.4802^0.4056^1^Moonrage Whitescalp^1180:1:1^
@@ -20,7 +20,8 @@ GoldScout-export 11^f17fd66d87go^28
 1943^3^0^18^19^1421^0.6588^0.2371^3^Raging Rot Hide^3236:1:1,248682:1:1^
 1953^9^0^15^16^1421^0.7170^0.3671^9^Lake Skulker^765:2:2,1817:1:1,2447:1:1,2450:1:1,2781:1:1,3207:1:1,3256:3:3,3374:1:1,211784:1:1^
 1954^5^0^16^17^1421^0.7264^0.3618^5^Elder Lake Skulker^2450:1:1,3256:3:3^
-1955^5^0^17^18^1421^0.7773^0.2681^5^Lake Creeper^1179:1:1,3257:1:1,4605:1:1^
+1955^15^0^17^18^1421^0.7757^0.2661^15^Lake Creeper^765:1:1,785:1:1,1179:1:1,1811:1:1,2455:1:1,3257:3:3,4605:1:1,211784:1:1^
+1956^11^0^18^19^1421^0.7711^0.2245^11^Elder Lake Creeper^2447:1:1,2453:1:1,2455:1:1,2764:1:1,3257:3:3^
 2060^1^0^12^12^1421^0.4649^0.7428^1^Councilman Smithers^2214:1:1,2589:1:1^
 2061^1^0^13^13^1421^0.4660^0.7445^1^Councilman Thatcher^2589:1:2^
 2062^1^0^13^13^1421^0.4650^0.7399^1^Councilman Hendricks^^
@@ -289,6 +290,7 @@ GoldScout-export 11^f17fd66d87go^28
 269151^1^0^0^0^0^0.0000^0.0000^0^^280084:1:1^
 272318^1^0^0^0^1414^0.0000^0.0000^0^^3857:1:1,4787:1:1^
 272561^1^0^0^0^1414^0.0000^0.0000^0^^274964:1:2,280031:1:1^
+276020^1^0^13^13^1420^0.8267^0.4428^1^Riptear^286326:1:1^
 280423^1^0^57^57^1447^0.3904^0.3359^1^Blackmaw Thrall^8081:1:1,249695:1:1^
 @i^117^Tough Jerky
 @i^159^Refreshing Spring Water
@@ -296,6 +298,7 @@ GoldScout-export 11^f17fd66d87go^28
 @i^730^Murloc Eye
 @i^765^Silverleaf
 @i^774^Malachite
+@i^785^Mageroyal
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^1074^Hard Spider Leg Tip
@@ -315,6 +318,7 @@ GoldScout-export 11^f17fd66d87go^28
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^1688^Long Soft Tail
+@i^1811^Blunt Claymore
 @i^1812^Short-handled Battle Axe
 @i^1817^Stock Shortsword
 @i^2214^Wooden Buckler
@@ -322,10 +326,13 @@ GoldScout-export 11^f17fd66d87go^28
 @i^2447^Peacebloom
 @i^2449^Earthroot
 @i^2450^Briarthorn
+@i^2453^Bruiseweed
+@i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2632^Curved Dagger of Healing
 @i^2763^Fisherman Knife
+@i^2764^Small Dagger
 @i^2780^Light Hunting Bow
 @i^2781^Dirty Blunderbuss
 @i^3013^Scroll of Protection
@@ -741,12 +748,14 @@ GoldScout-export 11^f17fd66d87go^28
 @i^281016^Scroll: FORGOT HOOF THUD
 @i^282431^Tears of Anguish
 @i^284287^Felweaver's Staff
+@i^286326^Riptear's Heart
 @q^117^1:0:0
 @q^159^1:0:0
 @q^414^1:0:0
 @q^730^1:7:1
 @q^765^1:7:1
 @q^774^2:7:1
+@q^785^1:7:1
 @q^818^2:7:1
 @q^858^1:0:0
 @q^1074^0:15:0
@@ -766,6 +775,7 @@ GoldScout-export 11^f17fd66d87go^28
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^1688^0:15:0
+@q^1811^0:2:0
 @q^1812^0:2:0
 @q^1817^0:2:0
 @q^2214^0:4:0
@@ -773,10 +783,13 @@ GoldScout-export 11^f17fd66d87go^28
 @q^2447^1:7:1
 @q^2449^1:7:1
 @q^2450^1:7:1
+@q^2453^1:7:1
+@q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2632^2:2:0
 @q^2763^0:2:0
+@q^2764^0:2:0
 @q^2780^0:2:0
 @q^2781^0:2:0
 @q^3013^1:0:0
@@ -1192,9 +1205,11 @@ GoldScout-export 11^f17fd66d87go^28
 @q^281016^1:0:0
 @q^282431^1:15:0
 @q^284287^2:2:0
+@q^286326^1:12:0
 @m^1411^Durotar
 @m^1414^Kalimdor
 @m^1419^Blasted Lands
+@m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
@@ -3065,7 +3080,8 @@ GoldScout-export 11^f17fd66d87go^28
 @a^1943^93:3
 @a^1953^134:1,153:2,154:6
 @a^1954^134:1,154:4
-@a^1955^95:1,115:4
+@a^1955^95:2,115:13
+@a^1956^75:1,95:10
 @a^2060^289:1
 @a^2061^289:1
 @a^2062^289:1
@@ -3121,6 +3137,7 @@ GoldScout-export 11^f17fd66d87go^28
 @a^13136^212:3
 @a^16043^227:1
 @a^266892^30:2
+@a^276020^176:1
 @a^280423^127:1
 @t^1767^3:425
 @t^1768^1:4
@@ -3140,7 +3157,8 @@ GoldScout-export 11^f17fd66d87go^28
 @t^1942^3:154
 @t^1953^9:351
 @t^1954^5:332
-@t^1955^5:240
+@t^1955^15:552
+@t^1956^10:276
 @t^2060^1:101
 @t^2061^1:10
 @t^2062^1:32
