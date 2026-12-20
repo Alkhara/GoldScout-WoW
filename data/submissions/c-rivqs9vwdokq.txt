@@ -1,4 +1,4 @@
-GoldScout-export 9^rivqs9vwdokq^109
+GoldScout-export 9^rivqs9vwdokq^110
 232^1^1^23^23^1424^0.3366^0.3664^1^Farmer Ray^1210:1:1,1485:1:1,3692:1:1^16882:1:1
 499^1^0^29^29^1431^0.4451^0.6646^1^Watcher Paige^^
 547^12^0^16^17^1433^0.4159^0.1334^12^Great Goretusk^723:6:6,769:8:13,2295:1:1,2677:4:4,3172:4:4^
@@ -313,9 +313,9 @@ GoldScout-export 9^rivqs9vwdokq^109
 7356^1^0^0^0^0^0.0000^0.0000^0^^274380:1:1^
 7357^1^0^0^0^0^0.0000^0.0000^0^^10771:1:1^
 7358^1^0^0^0^0^0.0000^0.0000^0^^10420:1:1,10761:1:1,274381:1:1^
-7855^4^0^44^45^1446^0.7256^0.4443^4^Southsea Pirate^4424:1:1,20519:1:1^
-7857^1^0^44^44^1446^0.7335^0.4502^1^Southsea Dock Worker^^
-7858^1^0^44^45^1446^0.7469^0.4569^1^Southsea Swashbuckler^4338:1:2^
+7855^8^0^44^45^1446^0.7319^0.4528^8^Southsea Pirate^3927:1:1,4424:1:1,9276:1:1,20519:2:2^
+7857^11^0^44^45^1446^0.7419^0.4701^11^Southsea Dock Worker^3927:1:1,4306:2:3,4338:2:3,9276:1:1,20519:6:6,248692:1:1^
+7858^9^0^44^45^1446^0.7464^0.4566^9^Southsea Swashbuckler^4338:4:6,15599:1:1,20519:3:3^
 7872^1^0^33^34^1413^0.4827^0.9248^1^Death's Head Cultist^^
 7873^5^0^33^34^1413^0.4786^0.9320^5^Razorfen Battleguard^4306:3:9,4539:1:1,4634:1:1,8746:1:1,14583:1:1^
 7874^3^0^33^34^1413^0.4847^0.9426^3^Razorfen Thornweaver^^
@@ -825,6 +825,7 @@ GoldScout-export 9^rivqs9vwdokq^109
 @i^8839^Blindweed
 @i^8845^Ghost Mushroom
 @i^8925^Crystal Vial
+@i^9276^Pirate's Footlocker
 @i^9289^Field Plate Boots of Spirit
 @i^9451^Bubbling Water
 @i^9810^Fortified Boots of the Gorilla
@@ -909,6 +910,7 @@ GoldScout-export 9^rivqs9vwdokq^109
 @i^15527^Sentry's Gloves of Intellect
 @i^15558^Pillager's Crown of Intellect
 @i^15590^Steadfast Bracelets of Holy Wrath
+@i^15599^Ancient Greaves of the Bandit
 @i^16190^Bloodfury Ripper's Remains
 @i^16192^Besseleth's Fang
 @i^16202^Lesser Eternal Essence
@@ -966,6 +968,7 @@ GoldScout-export 9^rivqs9vwdokq^109
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
+@i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248704^Waylaid Crate: Apprentice Parts
@@ -1429,6 +1432,7 @@ GoldScout-export 9^rivqs9vwdokq^109
 @q^8839^1:7:1
 @q^8845^1:7:1
 @q^8925^1:7:1
+@q^9276^1:15:0
 @q^9289^2:4:0
 @q^9451^1:0:0
 @q^9810^2:4:0
@@ -1513,6 +1517,7 @@ GoldScout-export 9^rivqs9vwdokq^109
 @q^15527^2:4:0
 @q^15558^2:4:0
 @q^15590^2:4:0
+@q^15599^2:4:0
 @q^16190^1:12:0
 @q^16192^1:12:0
 @q^16202^2:7:1
@@ -1570,6 +1575,7 @@ GoldScout-export 9^rivqs9vwdokq^109
 @q^248689^1:0:1
 @q^248690^1:0:1
 @q^248691^1:0:1
+@q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
 @q^248704^2:0:1
@@ -4213,9 +4219,9 @@ GoldScout-export 9^rivqs9vwdokq^109
 @a^7327^290:1
 @a^7332^290:4
 @a^7335^290:1
-@a^7855^174:3,194:1
-@a^7857^194:1
-@a^7858^194:1
+@a^7855^174:3,194:5
+@a^7857^194:11
+@a^7858^194:8,195:1
 @a^7872^369:1
 @a^7873^369:5
 @a^7874^369:2,389:1
@@ -4506,9 +4512,9 @@ GoldScout-export 9^rivqs9vwdokq^109
 @t^5618^8:485
 @t^5786^1:38
 @t^5806^4:68
-@t^7855^4:307
-@t^7857^1:64
-@t^7858^1:36
+@t^7855^8:439
+@t^7857^11:497
+@t^7858^8:288
 @t^8518^1:13
 @t^8996^4:136
 @t^10720^3:152
