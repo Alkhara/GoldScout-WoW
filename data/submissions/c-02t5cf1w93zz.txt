@@ -1,4 +1,4 @@
-GoldScout-export 11^02t5cf1w93zz^83
+GoldScout-export 11^02t5cf1w93zz^84
 232^1^0^23^23^1424^0.3306^0.3651^1^Farmer Ray^4538:1:1^
 462^1^0^26^26^1436^0.5128^0.2347^1^Vultros^555:1:1,5114:1:1,5971:1:1^
 1045^1^0^57^58^1437^0.8086^0.4715^1^Red Dragonspawn^^
@@ -299,9 +299,12 @@ GoldScout-export 11^02t5cf1w93zz^83
 4117^1^0^25^25^1441^0.3746^0.5385^1^Cloud Serpent^^
 4119^4^0^27^29^1441^0.3635^0.4221^4^Elder Cloud Serpent^5636:1:1^
 4124^4^0^27^28^1441^0.3931^0.4571^4^Needles Cougar^^
-4126^1^0^26^26^1441^0.4062^0.4932^1^Crag Stalker^15122:1:1^
+4126^1^0^25^26^1441^0.4062^0.4932^1^Crag Stalker^15122:1:1^
 4127^6^0^15^16^1413^0.5811^0.2605^6^Hecklefang Hyena^3299:1:1,3301:5:5^
 4128^4^0^22^23^1413^0.4658^0.7804^4^Hecklefang Stalker^3301:4:4,248687:1:1^
+4151^1^0^32^32^1441^0.7821^0.8504^1^Saltstone Crystalhide^1702:1:1,213544:1:1^
+4154^1^0^32^32^1441^0.7027^0.6378^1^Salt Flats Scavenger^^
+4158^1^0^32^32^1441^0.7820^0.8507^1^Salt Flats Vulture^5848:1:1,12037:1:1^
 4196^1^0^21^21^1413^0.4501^0.7206^1^Silithid Swarm^^
 4202^1^0^27^27^1442^0.6351^0.3973^1^Gerenzo Wrenchwhistle^5736:1:1^
 4248^1^0^26^26^1441^0.4013^0.5093^1^Pesterhide Hyena^^
@@ -927,6 +930,7 @@ GoldScout-export 11^02t5cf1w93zz^83
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
 @i^1712^Scroll of Spirit II
 @i^1733^Worn Cloak
 @i^1737^Worn Mail Vest
@@ -1306,6 +1310,7 @@ GoldScout-export 11^02t5cf1w93zz^83
 @i^5842^Unrefined Ore Sample
 @i^5843^Grenka's Claw
 @i^5844^Fragments of Rok'Alim
+@i^5848^Hollow Vulture Bone
 @i^5867^Etched Phial
 @i^5871^Large Hoof
 @i^5881^Head of Kelris
@@ -2097,6 +2102,7 @@ GoldScout-export 11^02t5cf1w93zz^83
 @i^211854^Scroll: OMIT KESA
 @i^211855^Scroll: STHENIC LUNATE
 @i^213543^Scroll: UPDOG
+@i^213544^Scroll: TOPAZ YORAK
 @i^229056^Pumice Chunk
 @i^248682^Waylaid Crate: Apprentice Herbs
 @i^248683^Waylaid Crate: Apprentice Ore
@@ -2344,6 +2350,7 @@ GoldScout-export 11^02t5cf1w93zz^83
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^1701^0:15:0
+@q^1702^0:15:0
 @q^1712^1:0:0
 @q^1733^0:4:0
 @q^1737^0:4:0
@@ -2723,6 +2730,7 @@ GoldScout-export 11^02t5cf1w93zz^83
 @q^5842^1:12:0
 @q^5843^1:12:0
 @q^5844^1:12:0
+@q^5848^1:12:0
 @q^5867^1:12:0
 @q^5871^0:15:0
 @q^5881^1:12:0
@@ -3514,6 +3522,7 @@ GoldScout-export 11^02t5cf1w93zz^83
 @q^211854^1:0:0
 @q^211855^1:0:0
 @q^213543^1:0:0
+@q^213544^1:0:0
 @q^229056^0:15:0
 @q^248682^1:0:1
 @q^248683^1:0:1
@@ -5559,6 +5568,9 @@ GoldScout-export 11^02t5cf1w93zz^83
 @a^4126^188:1
 @a^4127^12:1,31:1,131:3,151:1
 @a^4128^289:1,309:1,329:2
+@a^4151^355:1
+@a^4154^254:1
+@a^4158^355:1
 @a^4196^289:1
 @a^4202^152:1
 @a^4248^208:1
@@ -6013,6 +6025,8 @@ GoldScout-export 11^02t5cf1w93zz^83
 @t^4126^1:162
 @t^4127^4:195
 @t^4128^4:152
+@t^4151^1:1
+@t^4158^1:135
 @t^4196^1:10
 @t^4202^1:1
 @t^4248^1:42
@@ -6114,6 +6128,7 @@ GoldScout-export 11^02t5cf1w93zz^83
 @s^4117^1^6826:1:1
 @s^4119^7^6826:4:4,17056:4:4
 @s^4124^4^5136:1:1,5137:2:2,5635:1:1
+@s^4154^1^5115:1:1,17056:1:1
 @s^4248^1^3402:1:1,5635:1:1,262888:1:1
 @s^4249^2^3301:1:1,5635:1:1
 @s^4548^1^5837:1:1,12037:1:1
