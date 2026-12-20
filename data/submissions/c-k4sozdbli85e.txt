@@ -1,10 +1,12 @@
-GoldScout-export 11^k4sozdbli85e^26
+GoldScout-export 11^k4sozdbli85e^27
 682^3^0^32^33^1434^0.4729^0.1342^3^Stranglethorn Tiger^12202:2:2,248705:1:1^
 683^1^0^31^31^1434^0.4287^0.1039^1^Young Panther^1686:1:1^
 937^7^0^32^33^1434^0.4457^0.1070^7^Kurzen Jungle Fighter^1707:1:1,1708:1:1,2745:1:1,2750:1:1,4306:2:4^
 940^4^0^32^33^1434^0.4443^0.1023^4^Kurzen Medicine Man^2633:2:2,3357:1:1,4306:2:3^
+1022^1^0^25^26^1437^0.3391^0.5019^1^Mottled Scytheclaw^9818:1:1^
 1096^11^0^35^36^1434^0.4506^0.1889^11^Venture Co. Geologist^1630:2:2,2742:1:1,3796:1:1,4106:3:3,248693:1:1^
 1150^3^0^30^31^1434^0.3940^0.1212^3^River Crocolisk^770:2:2,3667:2:2,4053:1:1^
+1353^1^0^29^29^1437^0.3268^0.5106^1^Sarltooth^3638:1:1,4461:1:1^
 1756^8^0^60^60^1453^0.8000^0.3847^8^Onyxia's Elite Guard^^
 2369^5^0^30^31^1424^0.5850^0.6943^5^Daggerspine Shorehunter^7072:1:1,17057:1:1,17058:3:3^
 2371^10^0^31^32^1424^0.5831^0.6835^10^Daggerspine Siren^1205:1:1,7072:1:1,17057:4:4,17058:3:3^
@@ -200,6 +202,8 @@ GoldScout-export 11^k4sozdbli85e^26
 @i^1630^Broken Electro-lantern
 @i^1686^Bristly Whisker
 @i^1688^Long Soft Tail
+@i^1696^Curved Raptor Talon
+@i^1697^Keen Raptor Tooth
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
 @i^2633^Jungle Remedy
@@ -207,8 +211,11 @@ GoldScout-export 11^k4sozdbli85e^26
 @i^2742^Green Hills of Stranglethorn - Page 18
 @i^2745^Green Hills of Stranglethorn - Page 21
 @i^2750^Green Hills of Stranglethorn - Page 26
+@i^3180^Flecked Raptor Scale
 @i^3357^Liferoot
+@i^3638^Sarltooth's Talon
 @i^3667^Tender Crocolisk Meat
+@i^3685^Raptor Egg
 @i^3730^Big Bear Meat
 @i^3796^Interlaced Gloves
 @i^3857^Coal
@@ -247,6 +254,7 @@ GoldScout-export 11^k4sozdbli85e^26
 @i^4337^Thick Spider's Silk
 @i^4425^Scroll of Agility III
 @i^4460^Ripped Wing Webbing
+@i^4461^Raptor Hide
 @i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4580^Sabertooth Fang
@@ -255,6 +263,7 @@ GoldScout-export 11^k4sozdbli85e^26
 @i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
 @i^4787^Burning Pitch
+@i^5635^Sharp Claw
 @i^5758^Mithril Lockbox
 @i^5759^Thorium Lockbox
 @i^6300^Husk Fragment
@@ -304,6 +313,7 @@ GoldScout-export 11^k4sozdbli85e^26
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
 @i^9214^Grimoire of Inferno
+@i^9818^Fortified Chain of the Whale
 @i^9944^Abjurer's Crystal of Fire Protection
 @i^10096^Councillor's Cuffs of Holy Wrath
 @i^10097^Councillor's Circlet of the Whale
@@ -654,6 +664,8 @@ GoldScout-export 11^k4sozdbli85e^26
 @q^1630^0:15:0
 @q^1686^0:15:0
 @q^1688^0:15:0
+@q^1696^0:15:0
+@q^1697^0:15:0
 @q^1707^1:0:0
 @q^1708^1:0:0
 @q^2633^1:0:0
@@ -661,8 +673,11 @@ GoldScout-export 11^k4sozdbli85e^26
 @q^2742^1:12:0
 @q^2745^1:12:0
 @q^2750^1:12:0
+@q^3180^0:15:0
 @q^3357^1:7:1
+@q^3638^1:12:0
 @q^3667^1:7:1
+@q^3685^1:7:1
 @q^3730^1:7:1
 @q^3796^0:4:0
 @q^3857^1:7:1
@@ -701,6 +716,7 @@ GoldScout-export 11^k4sozdbli85e^26
 @q^4337^1:7:1
 @q^4425^1:0:0
 @q^4460^0:15:0
+@q^4461^1:7:1
 @q^4552^0:15:0
 @q^4554^0:15:0
 @q^4580^0:15:0
@@ -709,6 +725,7 @@ GoldScout-export 11^k4sozdbli85e^26
 @q^4584^0:15:0
 @q^4585^0:15:0
 @q^4787^0:15:0
+@q^5635^1:7:1
 @q^5758^2:15:0
 @q^5759^2:15:0
 @q^6300^0:15:0
@@ -758,6 +775,7 @@ GoldScout-export 11^k4sozdbli85e^26
 @q^8950^1:0:0
 @q^8952^1:0:0
 @q^9214^2:9:0
+@q^9818^2:4:0
 @q^9944^2:4:0
 @q^10096^2:4:0
 @q^10097^2:4:0
@@ -1107,6 +1125,7 @@ GoldScout-export 11^k4sozdbli85e^26
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
 @m^1434^Stranglethorn Vale
+@m^1437^Wetlands
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1451^Silithus
@@ -2625,8 +2644,10 @@ GoldScout-export 11^k4sozdbli85e^26
 @a^683^48:1
 @a^937^48:5,49:2
 @a^940^28:2,48:2
+@a^1022^206:1
 @a^1096^68:4,69:5,88:1,89:1
 @a^1150^47:1,48:2
+@a^1353^206:1
 @a^1756^155:3,156:5
 @a^2369^271:3,291:2
 @a^2371^250:1,251:1,271:4,291:4
@@ -2673,6 +2694,8 @@ GoldScout-export 11^k4sozdbli85e^26
 @t^8890^2:208
 @t^16043^1:52
 @t^203138^8:1397
+@s^1022^5^1697:1:1,3180:1:1,3685:3:3
+@s^1023^2^1696:1:1,5635:1:1
 @s^8602^1^8170:1:1
 @s^9045^1^12219:1:1
 @s^9097^2^12219:2:2
