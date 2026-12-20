@@ -1,4 +1,4 @@
-GoldScout-export 11^vbmutokpnva7^32
+GoldScout-export 11^vbmutokpnva7^33
 61^1^0^11^11^1429^0.5060^0.8266^1^Thuros Lightfingers^3013:1:1,6202:1:1^
 99^1^0^10^10^1429^0.3085^0.6491^1^Morgaine die Verschlagene^2589:1:2,5571:1:1^
 116^3^0^8^8^1429^0.4976^0.7505^3^Banditin der Defias^2589:1:2^
@@ -43,6 +43,8 @@ GoldScout-export 11^vbmutokpnva7^32
 5860^1^0^47^48^1427^0.2486^0.3492^1^Twilight-Dunkelschamane^^
 5861^2^0^48^49^1427^0.2549^0.3522^2^Twilight-Feuerwache^213544:1:1^
 5984^1^0^46^46^1419^0.4417^0.2885^1^Verhungernder Kicherfang^8391:1:1,12037:1:1^
+5993^1^0^52^52^1419^0.5045^0.5366^1^Hölleneber^8392:1:1^
+6004^1^0^52^52^1419^0.6292^0.3907^1^Kultist der Schattenanbeter^4425:1:1^
 6005^3^0^52^53^1419^0.6609^0.3197^3^Rohling der Schattenanbeter^14047:1:2^
 6006^5^0^52^53^1419^0.6507^0.3187^5^Adeptin der Schattenanbeter^14047:2:4^
 6126^1^0^46^46^1447^0.1969^0.6072^1^Schwindler der Haldarr^4338:1:2^
@@ -87,6 +89,9 @@ GoldScout-export 11^vbmutokpnva7^32
 8764^1^0^53^53^1447^0.8137^0.2537^1^Nebelschwingenverheerer^^
 8766^1^0^53^53^1447^0.6615^0.2497^1^Waldbrühschlammer^20763:1:1^
 8889^1^0^0^0^0^0.0000^0.0000^0^^14047:1:1^
+8891^1^0^0^0^0^0.0000^0.0000^0^^^
+8910^2^0^0^0^0^0.0000^0.0000^0^^3857:1:1,4787:1:1^
+9017^1^0^0^0^0^0.0000^0.0000^0^^11764:1:1,21987:1:1^
 9045^3^0^0^0^0^0.0000^0.0000^0^^14047:1:3^
 9096^5^0^0^0^0^0.0000^0.0000^0^^10112:1:1^
 9097^4^0^0^0^0^0.0000^0.0000^0^^14047:2:4,16735:1:1^
@@ -347,6 +352,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @i^4306^Seidenstoff
 @i^4337^Dicke Spinnenseide
 @i^4338^Magiestoff
+@i^4425^Rolle der Beweglichkeit III
 @i^4460^Zerfetztes Flügelnetz
 @i^4479^Brennender Glücksbringer
 @i^4480^Donnernder Glücksbringer
@@ -403,6 +409,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @i^8306^Helden-Gürtel
 @i^8308^Helden-Band
 @i^8391^Kicherfangunterkiefer
+@i^8392^Feuerverbrannte Eberlunge
 @i^8705^OOX-22 FE-Notsignalgeber
 @i^8750^Dicker Lederhut
 @i^8752^Laminierter Schuppenreif
@@ -460,6 +467,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @i^11411^Großer Bärenknochen
 @i^11417^Gefiederter Flügel
 @i^11420^Elegantes Schreibwerkzeug
+@i^11764^Aschenarmsplinte des Ältesten
 @i^11979^Peridotreif der Regeneration
 @i^11991^Quecksilberring der Beweglichkeit
 @i^12015^Sumpfring der Konzentration
@@ -648,6 +656,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @i^21937^Versengtes Ektoplasma
 @i^21938^Magmakern
 @i^21982^Ogerkriegsperlen
+@i^21987^Incendius' Pyrophor
 @i^21988^Glutsehers Glut
 @i^22047^Obere Stück von Lord Valthalaks Amulett
 @i^22224^Essenz eines spöttischen Geisterwesens
@@ -758,6 +767,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
+@q^4425^1:0:0
 @q^4460^0:15:0
 @q^4479^1:0:0
 @q^4480^1:0:0
@@ -814,6 +824,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @q^8306^2:4:0
 @q^8308^2:4:0
 @q^8391^1:12:0
+@q^8392^1:12:0
 @q^8705^2:12:0
 @q^8750^0:4:0
 @q^8752^0:4:0
@@ -871,6 +882,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @q^11411^0:2:0
 @q^11417^0:15:0
 @q^11420^0:15:0
+@q^11764^3:4:0
 @q^11979^2:4:0
 @q^11991^2:4:0
 @q^12015^2:4:0
@@ -1059,6 +1071,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @q^21937^1:12:0
 @q^21938^1:12:0
 @q^21982^1:12:0
+@q^21987^1:12:0
 @q^21988^1:12:0
 @q^22047^1:12:0
 @q^22224^1:12:0
@@ -1822,6 +1835,8 @@ GoldScout-export 11^vbmutokpnva7^32
 @a^5860^124:1
 @a^5861^145:2
 @a^5984^108:1
+@a^5993^210:1
+@a^6004^152:1
 @a^6005^132:1,133:2
 @a^6006^132:3,133:2
 @a^6126^243:1
@@ -1900,6 +1915,7 @@ GoldScout-export 11^vbmutokpnva7^32
 @t^5337^2:54
 @t^5343^1:54
 @t^5856^1:1172
+@t^5993^1:312
 @t^6005^1:22
 @t^6006^1:25
 @t^6199^1:61
