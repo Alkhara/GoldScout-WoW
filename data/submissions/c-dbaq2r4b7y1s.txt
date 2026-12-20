@@ -1,4 +1,4 @@
-GoldScout-export 11^dbaq2r4b7y1s^39
+GoldScout-export 11^dbaq2r4b7y1s^40
 3^3^0^24^25^1431^0.2477^0.3524^3^Flesh Eater^2592:2:3,5529:2:2^
 40^10^0^6^7^1429^0.5510^0.6033^10^Kobold Miner^2589:3:3,4536:1:1^
 43^2^0^7^7^1429^0.6010^0.4805^2^Mine Spider^1476:2:2,5465:1:1^
@@ -32,6 +32,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 683^2^0^30^31^1434^0.3949^0.1125^2^Young Panther^1686:2:2^
 694^1^0^33^34^1434^0.3427^0.1454^1^Bloodscalp Axe Thrower^^
 702^2^0^33^34^1434^0.3158^0.1396^2^Bloodscalp Scavenger^248692:1:1^
+705^2^0^1^1^1426^0.2989^0.7394^2^Ragged Young Wolf^750:2:2,1370:1:1,2654:1:1,4865:1:1,7074:1:1^
+707^1^0^1^1^1426^0.2993^0.7467^1^Rockjaw Trogg^^
 787^1^0^27^27^1431^0.1657^0.3719^1^Skeletal Healer^^
 832^1^0^19^19^1436^0.4295^0.4294^1^Dust Devil^2091:1:1^
 833^1^0^11^12^1436^0.5115^0.3476^1^Coyote Packleader^2673:1:1,3300:1:1^
@@ -115,6 +117,7 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @i^729^Stringy Vulture Meat
 @i^730^Murloc Eye
 @i^732^Okra
+@i^750^Tough Wolf Meat
 @i^765^Silverleaf
 @i^767^Long Bo Staff
 @i^770^Pointy Crocolisk Tooth
@@ -136,6 +139,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @i^1274^Hops
 @i^1288^Large Venom Sac
 @i^1364^Ragged Leather Vest
+@i^1370^Ragged Leather Bracers
+@i^1378^Frayed Pants
 @i^1394^Driftwood Club
 @i^1412^Crude Bastard Sword
 @i^1433^Patchwork Armor
@@ -178,6 +183,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @i^2643^Loose Chain Bracers
 @i^2644^Loose Chain Cloak
 @i^2648^Loose Chain Vest
+@i^2654^Flimsy Chain Pants
+@i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
 @i^2673^Coyote Meat
 @i^2725^Green Hills of Stranglethorn - Page 1
@@ -234,6 +241,7 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @i^4720^Nightsky Sash
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
+@i^4865^Ruined Pelt
 @i^5108^Dark Iron Leather
 @i^5113^Mark of the Syndicate
 @i^5114^Severed Talon
@@ -256,6 +264,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @i^6604^Dervish Cape of the Beast
 @i^6605^Dervish Gloves of Agility
 @i^6889^Small Egg
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^8146^Wicked Claw
 @i^8365^Raw Mithril Head Trout
 @i^9742^Simple Cord
@@ -307,6 +317,7 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @q^729^1:7:1
 @q^730^1:7:1
 @q^732^1:12:0
+@q^750^1:12:0
 @q^765^1:7:1
 @q^767^1:2:0
 @q^770^0:15:0
@@ -328,6 +339,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @q^1274^1:12:0
 @q^1288^1:7:1
 @q^1364^0:4:0
+@q^1370^0:4:0
+@q^1378^0:4:0
 @q^1394^2:2:0
 @q^1412^0:2:0
 @q^1433^0:4:0
@@ -370,6 +383,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @q^2643^0:4:0
 @q^2644^0:4:0
 @q^2648^0:4:0
+@q^2654^0:4:0
+@q^2656^0:4:0
 @q^2672^1:7:1
 @q^2673^1:7:1
 @q^2725^1:12:0
@@ -426,6 +441,7 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @q^4720^2:4:0
 @q^4775^0:15:0
 @q^4776^0:15:0
+@q^4865^0:15:0
 @q^5108^1:4:0
 @q^5113^0:15:0
 @q^5114^0:15:0
@@ -448,6 +464,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @q^6604^2:4:0
 @q^6605^2:4:0
 @q^6889^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^8146^1:7:1
 @q^8365^1:7:1
 @q^9742^1:4:0
@@ -1231,6 +1249,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @a^683^28:1,47:1
 @a^694^46:1
 @a^702^46:2
+@a^705^285:2
+@a^707^285:1
 @a^787^143:1
 @a^832^168:1
 @a^833^130:1
@@ -1337,6 +1357,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @t^682^6:427
 @t^683^1:410
 @t^702^1:47
+@t^705^1:148
+@t^707^1:7
 @t^787^1:20
 @t^833^1:35
 @t^930^2:883
@@ -1403,6 +1425,8 @@ GoldScout-export 11^dbaq2r4b7y1s^39
 @s^682^3^1686:1:1,1687:1:1,12202:1:1
 @s^685^10^3685:5:5,4461:4:4,4586:1:1,12184:5:5
 @s^686^5^3685:2:2,4461:4:4,12184:2:2
+@s^704^1^750:1:1,4865:1:1
+@s^705^7^750:5:5,1378:1:1,2656:1:1,4865:5:5,7073:3:3,7074:2:2
 @s^736^2^1687:1:1,5637:1:1
 @s^1052^1^4306:1:2
 @s^1085^5^1687:2:2,8146:1:1,12202:3:3
