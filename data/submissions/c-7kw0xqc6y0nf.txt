@@ -1,4 +1,4 @@
-GoldScout-export 9^7kw0xqc6y0nf^5
+GoldScout-export 9^7kw0xqc6y0nf^6
 232^1^0^23^23^1424^0.3282^0.3599^1^Farmer Ray^4538:1:1^
 2244^22^0^21^22^1424^0.7299^0.4425^22^Syndicate Shadow Mage^422:1:1,1751:1:1,1820:1:1,2589:1:3,2592:9:16,3692:2:2,5620:5:5^
 2248^24^0^30^31^1424^0.4594^0.3059^24^Cave Yeti^1708:1:1,1710:1:1,248706:1:1,262889:1:1^
@@ -66,15 +66,18 @@ GoldScout-export 9^7kw0xqc6y0nf^5
 4111^1^0^26^26^1441^0.3395^0.3196^1^Gravelsnout Kobold^^
 4113^1^0^28^28^1441^0.6415^0.5685^1^Gravelsnout Digger^^
 4116^1^0^29^29^1441^0.5878^0.5721^1^Gravelsnout Surveyor^5842:1:1^
-4124^1^0^27^28^1441^0.1473^0.3347^1^Needles Cougar^5137:1:1^
+4124^3^0^27^28^1441^0.3110^0.3729^3^Needles Cougar^5137:3:3^
 4126^1^0^26^26^1441^0.3593^0.3246^1^Crag Stalker^5137:1:1,248706:1:1^
 4129^1^0^19^19^1413^0.4926^0.5467^1^Hecklefang Snarler^3301:1:1^
-4249^1^0^28^29^1441^0.1741^0.2229^1^Pesterhide Snarler^3402:1:1^
+4130^5^0^32^33^1441^0.7162^0.8367^5^Silithid Searcher^5877:5:5,6300:1:1,6302:2:2^
+4133^6^0^33^34^1441^0.7025^0.8254^6^Silithid Hive Drone^5877:6:6,6300:3:3,6302:1:1^
+4249^3^0^28^29^1441^0.1502^0.2525^3^Pesterhide Snarler^3402:3:3^
 4548^1^0^30^30^1441^0.1759^0.2187^1^Steelsnap^5837:1:1,12037:1:1^
 6020^2^0^18^19^1413^0.6347^0.5209^2^Slimeshell Makrura^3010:1:1,5523:1:1^
 10756^2^0^28^28^1441^0.3518^0.3692^2^Scalding Elemental^3201:1:1,9451:1:2^
 10992^1^0^30^30^1441^0.2300^0.2421^1^Enraged Panther^12946:1:1^
 268624^4^0^16^19^1413^0.5026^0.5367^4^Razormane Raider^2592:3:5,4538:1:1,277277:4:4^
+270094^1^0^30^30^1441^0.6319^0.4673^1^Stormheart^5128:1:1,279186:1:1^
 @i^422^Dwarven Mild
 @i^878^Fist-sized Spinneret
 @i^929^Healing Potion
@@ -145,6 +148,7 @@ GoldScout-export 9^7kw0xqc6y0nf^5
 @i^4634^Iron Lockbox
 @i^5117^Vibrant Plume
 @i^5124^Small Raptor Tooth
+@i^5128^Shed Lizard Skin
 @i^5135^Thin Black Claw
 @i^5136^Torn Furry Ear
 @i^5137^Bright Eyeball
@@ -156,6 +160,9 @@ GoldScout-export 9^7kw0xqc6y0nf^5
 @i^5810^Fresh Carcass
 @i^5837^Steelsnap's Rib
 @i^5842^Unrefined Ore Sample
+@i^5877^Cracked Silithid Carapace
+@i^6300^Husk Fragment
+@i^6302^Delicate Insect Wing
 @i^6308^Raw Bristle Whisker Catfish
 @i^6444^Forked Tongue
 @i^6470^Deviate Scale
@@ -183,6 +190,7 @@ GoldScout-export 9^7kw0xqc6y0nf^5
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
 @i^277277^Olgra's Adornments
+@i^279186^Stormheart's Still-beating Heart
 @q^422^1:0:0
 @q^878^0:7:0
 @q^929^1:0:0
@@ -253,6 +261,7 @@ GoldScout-export 9^7kw0xqc6y0nf^5
 @q^4634^2:15:0
 @q^5117^1:12:0
 @q^5124^0:15:0
+@q^5128^0:15:0
 @q^5135^0:15:0
 @q^5136^0:15:0
 @q^5137^0:15:0
@@ -264,6 +273,9 @@ GoldScout-export 9^7kw0xqc6y0nf^5
 @q^5810^1:12:0
 @q^5837^1:12:0
 @q^5842^1:12:0
+@q^5877^1:12:0
+@q^6300^0:15:0
+@q^6302^0:15:0
 @q^6308^1:7:1
 @q^6444^0:15:0
 @q^6470^1:7:1
@@ -291,6 +303,7 @@ GoldScout-export 9^7kw0xqc6y0nf^5
 @q^262888^3:0:0
 @q^262889^3:0:0
 @q^277277^1:12:0
+@q^279186^1:12:0
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
@@ -359,15 +372,18 @@ GoldScout-export 9^7kw0xqc6y0nf^5
 @a^4111^126:1
 @a^4113^232:1
 @a^4116^231:1
-@a^4124^122:1
+@a^4124^122:1,123:1,192:1
 @a^4126^127:1
 @a^4129^209:1
-@a^4249^83:1
+@a^4130^334:5
+@a^4133^333:1,334:5
+@a^4249^82:1,83:1,123:1
 @a^4548^83:1
 @a^6020^212:2
 @a^10756^126:1,147:1
 @a^10992^84:1
 @a^268624^209:2,210:2
+@a^270094^192:1
 @t^232^1:41
 @t^2244^22:620
 @t^2248^24:1607
