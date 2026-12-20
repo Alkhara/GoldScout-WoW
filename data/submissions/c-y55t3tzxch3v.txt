@@ -1,4 +1,4 @@
-GoldScout-export 11^y55t3tzxch3v^26
+GoldScout-export 11^y55t3tzxch3v^27
 1501^2^0^1^1^1420^0.3199^0.6400^2^Zombi descerebrado^1372:1:1,2589:1:1^
 1502^1^0^1^2^1420^0.3191^0.6607^1^Zombi espantoso^^
 1504^1^0^2^3^1420^0.2915^0.5794^1^Nocturácnida joven^7101:1:1^
@@ -92,6 +92,10 @@ GoldScout-export 11^y55t3tzxch3v^26
 250735^1^0^0^0^0^0.0000^0.0000^0^^3167:1:1,248704:1:1^
 255109^1^0^0^0^0^0.0000^0.0000^0^^^
 256040^2^0^0^0^0^0.0000^0.0000^0^^1505:1:1,2969:1:1,3167:1:1^
+259433^4^0^10^11^1420^0.1189^0.6262^4^Zelote mancillado^2589:2:2^
+259434^7^0^10^11^1420^0.1234^0.6368^7^Esclava mancillada^1498:1:1,2589:2:3,9750:1:1^
+260428^4^0^10^12^1420^0.1003^0.6614^4^Merodeador vallesombra^118:1:1,2589:1:2,3013:1:1,286259:3:3^
+260430^3^0^10^12^1420^0.0947^0.6740^3^Místico vallesombra^118:1:1,1510:1:1,2553:1:1,2589:1:2^
 266850^3^0^5^6^1411^0.5131^0.5552^3^Trepador sombrarrisco^1476:1:1,5465:1:2^
 266851^1^0^8^8^1411^0.4956^0.5663^1^Ukorterror^1476:1:1,5465:1:2,275722:1:1^
 267006^1^0^11^12^1420^0.6759^0.6543^1^Neófito oscuro^2589:1:1,275851:1:1^
@@ -124,6 +128,7 @@ GoldScout-export 11^y55t3tzxch3v^26
 @i^1427^Zapatos de retales
 @i^1430^Guantes de retales
 @i^1476^Extremidad de araña partida
+@i^1498^Guantes de percal
 @i^1499^Pantalones de percal
 @i^1501^Guerrera de percal
 @i^1503^Botas de cuero combadas
@@ -142,6 +147,7 @@ GoldScout-export 11^y55t3tzxch3v^26
 @i^2214^Rodela de madera
 @i^2318^Cuero ligero
 @i^2409^Patrón: guerrera de cuero oscuro
+@i^2553^Receta: elixir de agilidad menor
 @i^2589^Paño de lino
 @i^2592^Paño de lana
 @i^2635^Cinturón de anillas sueltas
@@ -224,6 +230,7 @@ GoldScout-export 11^y55t3tzxch3v^26
 @i^7101^Ojo de insecto
 @i^7109^Rodela de pionero
 @i^9746^Guantes simples
+@i^9750^Fajín de nómada
 @i^9754^Capa de nómada
 @i^12223^Ala de murciélago carnosa
 @i^14116^Manteo aborigen
@@ -248,6 +255,7 @@ GoldScout-export 11^y55t3tzxch3v^26
 @i^278244^Piel de Múrloc Anca Vil
 @i^286008^Aleta dorsal de naga
 @i^286009^Cinturón de Aggor
+@i^286259^Hueso con resplandor tenue
 @i^286979^Guantes de Putremendón
 @i^286981^Lazos de la muerte
 @q^117^1:0:0
@@ -274,6 +282,7 @@ GoldScout-export 11^y55t3tzxch3v^26
 @q^1427^0:4:0
 @q^1430^0:4:0
 @q^1476^0:15:0
+@q^1498^0:4:0
 @q^1499^0:4:0
 @q^1501^0:4:0
 @q^1503^0:4:0
@@ -292,6 +301,7 @@ GoldScout-export 11^y55t3tzxch3v^26
 @q^2214^0:4:0
 @q^2318^1:7:1
 @q^2409^2:9:0
+@q^2553^2:9:0
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2635^0:4:0
@@ -374,6 +384,7 @@ GoldScout-export 11^y55t3tzxch3v^26
 @q^7101^0:15:0
 @q^7109^1:4:0
 @q^9746^1:4:0
+@q^9750^1:4:0
 @q^9754^1:4:0
 @q^12223^1:7:1
 @q^14116^1:4:0
@@ -398,6 +409,7 @@ GoldScout-export 11^y55t3tzxch3v^26
 @q^278244^1:12:0
 @q^286008^1:12:0
 @q^286009^1:12:0
+@q^286259^1:12:0
 @q^286979^3:4:0
 @q^286981^3:4:0
 @m^1411^Durotar
@@ -1274,6 +1286,10 @@ GoldScout-export 11^y55t3tzxch3v^26
 @a^3939^91:1,111:2
 @a^246143^245:1
 @a^250283^223:1
+@a^259433^242:4
+@a^259434^242:6,262:1
+@a^260428^241:1,261:1,262:2
+@a^260430^261:3
 @a^266850^210:1,230:2
 @a^266851^229:1
 @a^267006^273:1
@@ -1333,6 +1349,10 @@ GoldScout-export 11^y55t3tzxch3v^26
 @t^3269^1:57
 @t^3438^1:13
 @t^3939^2:226
+@t^259433^4:66
+@t^259434^6:290
+@t^260428^4:172
+@t^260430^2:207
 @t^266850^2:252
 @t^275437^3:126
 @t^275662^4:634
