@@ -1,4 +1,4 @@
-GoldScout-export 11^qazb8aehs1nk^11
+GoldScout-export 11^qazb8aehs1nk^12
 2529^5^0^0^0^0^0.0000^0.0000^0^^3055:1:1,3770:2:2,5635:1:1,6605:1:1,211855:1:1^
 2949^5^0^5^6^1412^0.4987^0.7347^5^Palemane Tanner^2589:3:4,2656:1:1,2774:1:1^
 2950^5^0^6^7^1412^0.5090^0.7377^5^Palemane Skinner^117:2:2,2589:3:5^
@@ -142,6 +142,13 @@ GoldScout-export 11^qazb8aehs1nk^11
 250657^3^0^0^0^0^0.0000^0.0000^0^^271213:1:1,271215:2:2,273085:1:1^
 250660^3^0^0^0^0^0.0000^0.0000^0^^271205:2:2,271206:1:1,280438:1:1^
 250735^4^0^0^0^0^0.0000^0.0000^0^^1815:1:1,2970:1:1,3167:1:1,3931:2:2,6541:1:1^
+250873^2^0^1^1^2521^0.4397^0.2220^2^Juvenile Vuldren^^
+250926^2^0^3^4^2521^0.4100^0.2595^2^Scrawny Ursera^^
+251143^11^0^2^3^2521^0.4683^0.2009^11^Roiling Winds^251930:4:4,251931:7:7^
+251160^13^0^2^3^2521^0.4711^0.1939^13^Al'Aketh Convert^1366:1:1,1367:1:1,1370:1:1,1376:1:1,1380:1:1,2589:5:5,2652:1:1,4540:2:2^
+251169^8^0^1^1^2521^0.4636^0.2648^8^Pesky Cirrusfly^1370:1:1,1376:2:2,251927:3:3,251928:5:5^
+251402^3^0^2^2^2521^0.4734^0.2763^3^Cirrusfly Soldier^2650:1:1,2654:1:1,4496:1:1,251927:2:2,251928:1:1^
+251404^1^0^3^3^2521^0.4805^0.2846^1^Cirrusfly Queen^251928:1:1^
 255109^4^0^0^0^0^0.0000^0.0000^0^^1179:1:1,1790:1:1,2287:1:1,2455:1:1,268580:1:1,286978:1:1^
 255964^5^0^0^0^0^0.0000^0.0000^0^^1505:1:1,2970:1:1,3036:1:1,4605:1:1,268580:1:1^
 256035^3^0^0^0^0^0.0000^0.0000^0^^271211:1:1,271212:1:1,271218:1:1^
@@ -168,6 +175,11 @@ GoldScout-export 11^qazb8aehs1nk^11
 @i^1181^Scroll of Spirit
 @i^1210^Shadowgem
 @i^1292^Butcher's Cleaver
+@i^1366^Ragged Leather Pants
+@i^1367^Ragged Leather Boots
+@i^1370^Ragged Leather Bracers
+@i^1376^Frayed Cloak
+@i^1380^Frayed Robe
 @i^1411^Withered Staff
 @i^1414^Cracked Sledge
 @i^1415^Carpenter's Mallet
@@ -226,7 +238,9 @@ GoldScout-export 11^qazb8aehs1nk^11
 @i^2608^Threshadon Ambergris
 @i^2632^Curved Dagger of the Eagle
 @i^2643^Loose Chain Bracers
+@i^2650^Flimsy Chain Boots
 @i^2652^Flimsy Chain Cloak
+@i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
 @i^2657^Red Leather Bag
 @i^2672^Stringy Wolf Meat
@@ -274,7 +288,9 @@ GoldScout-export 11^qazb8aehs1nk^11
 @i^4232^Medium Hide
 @i^4294^Pattern: Hillman's Belt
 @i^4409^Schematic: Small Seaforium Charge
+@i^4496^Small Brown Pouch
 @i^4537^Tel'Abim Banana
+@i^4540^Tough Hunk of Bread
 @i^4555^Thick Scaly Tail
 @i^4564^Spiked Club of Magic
 @i^4567^Merc Sword of the Falcon
@@ -379,6 +395,8 @@ GoldScout-export 11^qazb8aehs1nk^11
 @i^6629^Sporid Cape
 @i^6716^Schematic: EZ-Thro Dynamite
 @i^6889^Small Egg
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7096^Plucked Feather
 @i^9738^Gem of Cobrahn
 @i^9739^Gem of Anacondra
@@ -436,6 +454,12 @@ GoldScout-export 11^qazb8aehs1nk^11
 @i^249865^Peace Tea
 @i^251345^Plans: Veteran's Chain Leggings
 @i^251347^Plans: Protector's Chain Leggings
+@i^251918^Scrawny Ursera Claw
+@i^251925^Tattered Ursera Feather
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
+@i^251930^Minor Essence of the Four Winds
+@i^251931^Depleted Windstone
 @i^252793^Pattern: Trapper's Leather Pants
 @i^252796^Pattern: Stormrider's Leather Pants
 @i^252797^Pattern: Wisdom's Leather Pants
@@ -490,6 +514,11 @@ GoldScout-export 11^qazb8aehs1nk^11
 @q^1181^1:0:0
 @q^1210^2:7:1
 @q^1292^3:2:0
+@q^1366^0:4:0
+@q^1367^0:4:0
+@q^1370^0:4:0
+@q^1376^0:4:0
+@q^1380^0:4:0
 @q^1411^0:2:0
 @q^1414^0:2:0
 @q^1415^0:2:0
@@ -548,7 +577,9 @@ GoldScout-export 11^qazb8aehs1nk^11
 @q^2608^0:15:0
 @q^2632^2:2:0
 @q^2643^0:4:0
+@q^2650^0:4:0
 @q^2652^0:4:0
+@q^2654^0:4:0
 @q^2656^0:4:0
 @q^2657^1:1:0
 @q^2672^1:7:1
@@ -596,7 +627,9 @@ GoldScout-export 11^qazb8aehs1nk^11
 @q^4232^1:7:1
 @q^4294^2:9:0
 @q^4409^2:9:0
+@q^4496^1:1:0
 @q^4537^1:0:0
+@q^4540^1:0:0
 @q^4555^0:15:0
 @q^4564^2:2:0
 @q^4567^2:2:0
@@ -701,6 +734,8 @@ GoldScout-export 11^qazb8aehs1nk^11
 @q^6629^3:4:0
 @q^6716^2:9:0
 @q^6889^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7096^0:15:0
 @q^9738^1:12:0
 @q^9739^1:12:0
@@ -758,6 +793,12 @@ GoldScout-export 11^qazb8aehs1nk^11
 @q^249865^1:0:0
 @q^251345^3:9:0
 @q^251347^3:9:0
+@q^251918^1:12:0
+@q^251925^0:15:0
+@q^251927^0:15:0
+@q^251928^0:15:0
+@q^251930^0:15:0
+@q^251931^0:15:0
 @q^252793^3:9:0
 @q^252796^3:9:0
 @q^252797^3:9:0
@@ -799,6 +840,7 @@ GoldScout-export 11^qazb8aehs1nk^11
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1421^Silverpine Forest
+@m^2521^Zephras Isle
 @c^118^
 @c^858^
 @c^929^
@@ -1436,6 +1478,13 @@ GoldScout-export 11^qazb8aehs1nk^11
 @a^12320^69:2
 @a^203139^128:1
 @a^209797^152:1
+@a^250873^88:2
+@a^250926^108:2
+@a^251143^69:4,89:7
+@a^251160^69:10,89:3
+@a^251169^89:1,109:7
+@a^251402^109:3
+@a^251404^109:1
 @a^262119^68:1
 @a^267307^111:1
 @a^267314^91:1,111:3
@@ -1498,6 +1547,13 @@ GoldScout-export 11^qazb8aehs1nk^11
 @t^12319^1:49
 @t^12320^2:4
 @t^209797^1:370
+@t^250873^1:25
+@t^250926^2:249
+@t^251143^11:232
+@t^251160^13:769
+@t^251169^8:242
+@t^251402^3:118
+@t^251404^1:31
 @t^267314^2:170
 @s^2529^8^2318:2:3,2319:4:6,4232:1:1,249427:1:2
 @s^2954^1^2652:1:1,4865:1:1
@@ -1564,6 +1620,8 @@ GoldScout-export 11^qazb8aehs1nk^11
 @s^8886^12^2318:3:4,2319:5:8,6443:1:1,6444:2:2,6445:1:1,6470:2:2
 @s^11319^1^818:1:1
 @s^203139^1^2318:1:1
+@s^250873^7^2672:3:3,4865:3:3,7073:2:2,7074:4:4
+@s^250926^5^1366:1:1,7074:2:2,251918:4:4,251925:3:3
 @r^3068^rare
 @r^5807^rare
 @r^5829^rare
