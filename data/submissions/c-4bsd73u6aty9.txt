@@ -1,4 +1,4 @@
-GoldScout-export 9^4bsd73u6aty9^99
+GoldScout-export 9^4bsd73u6aty9^101
 3^5^0^24^25^1431^0.2397^0.3911^5^Flesh Eater^887:1:1,1129:2:2,2592:1:1,4306:1:1^
 6^18^0^1^2^1429^0.4786^0.3628^18^Kobold Vermin^159:1:1,755:2:2,1364:1:1,1367:1:1,1369:1:1,1372:1:1,1374:1:1,1377:1:1,1380:2:2,2589:4:4,3365:1:1,4536:2:2,247834:1:1,247839:1:1^
 36^12^0^11^12^1436^0.5323^0.3463^12^Harvest Golem^732:2:2,814:4:4,1274:2:2,1516:1:1,255007:4:4^
@@ -801,7 +801,7 @@ GoldScout-export 9^4bsd73u6aty9^99
 10043^1^0^0^0^0^0.0000^0.0000^0^^^
 10083^2^0^0^0^0^0.0000^0.0000^0^^3974:1:1,16673:1:1,248697:1:1^
 10177^7^0^0^0^0^0.0000^0.0000^0^^5759:1:1,6300:1:1,6302:5:5^
-10184^1^0^0^0^0^0.0000^0.0000^0^^17078:1:1,17682:1:1,17966:1:1,18423:1:1,228165:1:1,279031:1:1,279032:1:1,279033:1:2^
+10184^2^0^0^0^0^0.0000^0.0000^0^^13047:1:1,13135:1:1,17078:1:1,17682:1:1,17683:1:1,17966:1:1,18423:2:2,228165:1:1,278549:1:1,278552:1:1,279031:1:1,279032:2:2,279033:2:5^
 10220^7^0^0^0^0^0.0000^0.0000^0^^13210:2:2,13211:3:3^
 10221^6^0^0^0^0^0.0000^0.0000^0^^4583:4:4,4584:1:1,12203:4:4,12208:1:1^
 10258^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -995,6 +995,9 @@ GoldScout-export 9^4bsd73u6aty9^99
 250075^1^0^0^0^0^0.0000^0.0000^0^^278439:1:1,278442:1:1^
 250076^1^0^0^0^0^0.0000^0.0000^0^^278216:1:1,278251:1:1^
 250077^1^0^0^0^0^0.0000^0.0000^0^^278474:1:1,279029:1:1,279030:1:1^
+250079^1^0^0^0^0^0.0000^0.0000^0^^278487:1:1,279025:1:1,279026:1:1,279482:1:1,280211:1:1^
+250083^1^0^0^0^0^0.0000^0.0000^0^^278459:1:1^
+250085^1^0^0^0^0^0.0000^0.0000^0^^278392:1:1^
 250630^1^0^0^0^0^0.0000^0.0000^0^^2455:1:1,268535:1:1^
 250657^1^0^0^0^0^0.0000^0.0000^0^^271215:1:1^
 250660^1^0^0^0^0^0.0000^0.0000^0^^271206:1:1^
@@ -2125,6 +2128,8 @@ GoldScout-export 9^4bsd73u6aty9^99
 @i^12965^Spiritshroud Leggings
 @i^12966^Blackmist Armguards
 @i^12992^Searing Blade
+@i^13047^Twig of the World Tree
+@i^13135^Lordly Armguards
 @i^13138^The Silencer
 @i^13141^Tooth of Gnarr
 @i^13162^Reiver Claws
@@ -2537,19 +2542,26 @@ GoldScout-export 9^4bsd73u6aty9^99
 @i^278303^Shattering Star Girdle
 @i^278306^Moonstep Slippers
 @i^278321^Snowdrift Bindings
+@i^278392^Grovemender's Cinch
 @i^278416^Belt of Faded Steps
 @i^278424^Girdle of the Drowned
 @i^278439^Monolith Sabatons
 @i^278442^Sunken Spaulders
+@i^278459^Direclaw Greaves
 @i^278474^Legplates of Mourning
+@i^278487^Wild God's Favor
 @i^278503^Boots of Hidden Tracks
 @i^278508^Last Seer's Handwraps
 @i^278542^Dreamsap Wristguards
+@i^278549^Bracers of Royal Authority
+@i^278552^Grips of Influence
 @i^278607^Auroral Epaulets
 @i^278660^Twin Fang Mantle
 @i^278663^Cabochon-Stitched Leggings
 @i^278929^Moonmist Mask
 @i^278963^Totem of Elders
+@i^279025^Corrupted Chestguard of the Sentinel
+@i^279026^Corrupted Chestguard of the Harbinger
 @i^279029^Corrupted Pauldrons of the Sentinel
 @i^279030^Corrupted Pauldrons of the Harbinger
 @i^279031^Corrupted Helm of the Warden
@@ -2558,6 +2570,7 @@ GoldScout-export 9^4bsd73u6aty9^99
 @i^279276^Mathystral Amulet Fragment
 @i^279279^Peerless Eye
 @i^279385^Pristine Crimson Scale
+@i^279482^Mantle of Malignant Ascension
 @i^280009^Titanosaur Scale Pendant
 @i^280010^Gargantuan Wristguards
 @i^280013^Frostfang Mail Vest
@@ -2570,6 +2583,7 @@ GoldScout-export 9^4bsd73u6aty9^99
 @i^280045^Regal Direhorn Drape
 @i^280103^Razormaw Incisor
 @i^280203^Jameson's Training Sword
+@i^280211^Bracers of Borrowed Power
 @i^280319^Unruptured Stalker Gland
 @i^280331^Malignant Rotclaw Flesh
 @i^280459^Crystal Infused Scale
@@ -3519,6 +3533,8 @@ GoldScout-export 9^4bsd73u6aty9^99
 @q^12965^3:4:0
 @q^12966^3:4:0
 @q^12992^3:2:0
+@q^13047^3:2:0
+@q^13135^3:4:0
 @q^13138^3:2:0
 @q^13141^3:4:0
 @q^13162^3:4:0
@@ -3931,19 +3947,26 @@ GoldScout-export 9^4bsd73u6aty9^99
 @q^278303^4:4:0
 @q^278306^4:4:0
 @q^278321^4:4:0
+@q^278392^4:4:0
 @q^278416^4:4:0
 @q^278424^4:4:0
 @q^278439^4:4:0
 @q^278442^4:4:0
+@q^278459^4:4:0
 @q^278474^4:4:0
+@q^278487^4:4:0
 @q^278503^4:4:0
 @q^278508^4:4:0
 @q^278542^4:4:0
+@q^278549^4:4:0
+@q^278552^4:4:0
 @q^278607^4:4:0
 @q^278660^4:4:0
 @q^278663^4:4:0
 @q^278929^4:4:0
 @q^278963^4:4:0
+@q^279025^4:15:0
+@q^279026^4:15:0
 @q^279029^4:15:0
 @q^279030^4:15:0
 @q^279031^4:15:0
@@ -3952,6 +3975,7 @@ GoldScout-export 9^4bsd73u6aty9^99
 @q^279276^1:0:0
 @q^279279^1:12:0
 @q^279385^1:12:0
+@q^279482^4:4:0
 @q^280009^3:4:0
 @q^280010^3:4:0
 @q^280013^3:4:0
@@ -3964,6 +3988,7 @@ GoldScout-export 9^4bsd73u6aty9^99
 @q^280045^3:4:0
 @q^280103^1:12:0
 @q^280203^1:12:0
+@q^280211^4:4:0
 @q^280319^1:12:0
 @q^280331^1:12:0
 @q^280459^1:12:0
