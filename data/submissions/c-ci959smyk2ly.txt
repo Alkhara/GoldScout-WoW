@@ -1,4 +1,4 @@
-GoldScout-export 11^ci959smyk2ly^73
+GoldScout-export 11^ci959smyk2ly^74
 6^18^0^1^2^1429^0.4915^0.3647^18^Kobold Vermin^159:1:1,755:10:10,1368:1:1,1374:1:1,2589:6:6,2653:1:1,3365:1:1,4536:2:2,247834:2:2,247839:3:3^
 30^5^0^5^6^1429^0.3950^0.7456^5^Forest Spider^1476:3:3,2590:2:2,5465:3:6^
 36^2^0^12^12^1436^0.5661^0.3536^2^Harvest Golem^732:1:1,255007:1:1^
@@ -103,6 +103,8 @@ GoldScout-export 11^ci959smyk2ly^73
 1417^8^0^21^22^1437^0.5650^0.6310^8^Young Wetlands Crocolisk^770:1:1,3397:6:6,3667:3:3^
 1922^1^0^7^8^1429^0.6683^0.6088^1^Gray Forest Wolf^^
 1981^4^0^10^10^1432^0.5206^0.6940^4^Dark Iron Ambusher^^
+1998^3^0^6^6^1438^0.5346^0.6321^3^Webwood Lurker^1476:1:1,5465:2:2^
+2042^1^0^5^6^1438^0.5093^0.6144^1^Nightsaber^^
 2089^1^0^26^26^1437^0.1739^0.5832^1^Giant Wetlands Crocolisk^770:1:1^
 2102^6^0^20^21^1437^0.4805^0.7677^6^Dragonmaw Grunt^2592:2:3^
 2103^13^0^19^20^1437^0.4828^0.7727^13^Dragonmaw Scout^2589:1:1,2592:6:9,3770:1:1,4306:1:1,7290:1:1^
@@ -680,6 +682,7 @@ GoldScout-export 11^ci959smyk2ly^73
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
+@i^4814^Discolored Fang
 @i^4865^Ruined Pelt
 @i^5040^Shadow Hunter Knife
 @i^5069^Fire Wand
@@ -908,6 +911,7 @@ GoldScout-export 11^ci959smyk2ly^73
 @i^273137^Skum's Bucket
 @i^273456^Cell Keeper's Claws
 @i^276160^Mana Fragment
+@i^280087^Soft Nightsaber Pelt
 @i^280319^Unruptured Stalker Gland
 @i^280911^Spiked Collar
 @i^286215^Vial of Animal Blood
@@ -1250,6 +1254,7 @@ GoldScout-export 11^ci959smyk2ly^73
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4784^0:15:0
+@q^4814^0:15:0
 @q^4865^0:15:0
 @q^5040^1:2:0
 @q^5069^2:2:0
@@ -1478,6 +1483,7 @@ GoldScout-export 11^ci959smyk2ly^73
 @q^273137^3:4:0
 @q^273456^3:2:0
 @q^276160^0:15:0
+@q^280087^1:12:0
 @q^280319^1:12:0
 @q^280911^1:12:0
 @q^286215^1:12:0
@@ -1493,6 +1499,7 @@ GoldScout-export 11^ci959smyk2ly^73
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
 @m^1437^Wetlands
+@m^1438^Teldrassil
 @m^1441^Thousand Needles
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
@@ -3405,6 +3412,8 @@ GoldScout-export 11^ci959smyk2ly^73
 @a^1417^130:1,202:1,272:2,292:4
 @a^1922^253:1
 @a^1981^270:4
+@a^1998^250:3
+@a^2042^250:1
 @a^2089^223:1
 @a^2102^289:1,309:5
 @a^2103^289:1,309:12
@@ -3690,6 +3699,7 @@ GoldScout-export 11^ci959smyk2ly^73
 @t^1417^5:198
 @t^1922^1:78
 @t^1981^2:31
+@t^1998^3:152
 @t^2089^1:136
 @t^2102^5:243
 @t^2103^13:465
@@ -3880,6 +3890,7 @@ GoldScout-export 11^ci959smyk2ly^73
 @s^834^1^2673:1:1
 @s^1111^1^4428:1:1
 @s^1922^10^2672:10:10,3299:2:2,3300:3:3
+@s^2042^4^4814:2:2,280087:3:3
 @s^3851^1^1811:1:1,3770:1:1
 @s^3861^24^1015:11:11,1210:2:2,3301:8:8,3402:8:8
 @s^3862^11^1015:6:6,3301:3:3,3402:5:5,5635:2:2
