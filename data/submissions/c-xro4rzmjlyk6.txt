@@ -1,4 +1,4 @@
-GoldScout-export 11^xro4rzmjlyk6^121
+GoldScout-export 11^xro4rzmjlyk6^122
 92^3^0^39^40^1418^0.4340^0.7921^3^Rock Elemental^4552:1:1,4627:3:3,4784:2:2,7912:1:1^
 127^1^0^19^19^1436^0.3238^0.8308^1^Murloc Tidehunter^730:1:1^
 391^1^0^20^20^1436^0.3246^0.8407^1^Old Murk-Eye^730:1:1,3636:1:1^
@@ -241,9 +241,12 @@ GoldScout-export 11^xro4rzmjlyk6^121
 2716^1^0^40^41^1418^0.6157^0.6828^1^Dustbelcher Wyrmhunter^4306:1:3^
 2717^1^0^42^42^1418^0.6162^0.6822^1^Dustbelcher Mauler^^
 2718^1^0^42^43^1418^0.6164^0.6819^1^Dustbelcher Shaman^6149:1:1^
+2723^19^0^38^39^1418^0.4129^0.2785^19^Stone Golem^4552:2:2,4553:1:1,7912:1:2,8150:4:4^
 2729^8^0^39^40^1418^0.2452^0.5944^8^Elder Crag Coyote^^
 2735^25^0^37^39^1418^0.2150^0.4427^25^Lesser Rock Elemental^4552:5:5,4553:6:6,4626:11:11,4784:18:18,6415:1:1,7067:4:4,7848:5:5,7912:8:13,8150:3:3^
 2736^10^0^42^44^1418^0.0374^0.8045^10^Greater Rock Elemental^4552:2:2,4628:5:5,4784:4:4,7067:1:1,7912:1:1^
+2742^26^8^38^39^1418^0.4119^0.2790^26^Shadowforge Chanter^3781:1:1,4306:8:17,4544:2:2,9883:1:1^4544:1:1,16883:1:1
+2743^26^13^38^39^1418^0.4122^0.2813^26^Shadowforge Warrior^3800:1:1,4306:5:12,4338:2:2,4544:1:1,9877:1:1^3864:1:1,4539:1:1,5431:1:1,16883:3:3
 2748^2^0^0^0^0^0.0000^0.0000^0^^7672:1:1,9418:1:1,11118:2:2,274432:1:1^
 2753^1^0^38^38^1418^0.4665^0.7336^1^Barnabus^4584:1:1,9844:1:1^
 2764^1^0^40^40^1417^0.6274^0.4263^1^Sleeby^1708:1:1^
@@ -1554,6 +1557,7 @@ GoldScout-export 11^xro4rzmjlyk6^121
 @i^3797^Interlaced Pants
 @i^3798^Interlaced Shoulderpads
 @i^3799^Interlaced Vest
+@i^3800^Hardened Leather Belt
 @i^3803^Hardened Cloak
 @i^3805^Hardened Leather Pants
 @i^3807^Hardened Leather Tunic
@@ -1663,6 +1667,7 @@ GoldScout-export 11^xro4rzmjlyk6^121
 @i^4538^Snapvine Watermelon
 @i^4539^Goldenbark Apple
 @i^4542^Moist Cornbread
+@i^4544^Mulgore Spice Bread
 @i^4551^Or'Kalar's Head
 @i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
@@ -2128,10 +2133,11 @@ GoldScout-export 11^xro4rzmjlyk6^121
 @i^9866^Renegade Chestguard of Nature Protection
 @i^9869^Renegade Belt of the Defender
 @i^9873^Renegade Shield of the Defender
-@i^9877^Sorcerer Cloak of the Bear
+@i^9877^Sorcerer Cloak of Fiery Wrath
 @i^9879^Sorcerer Bracelets of the Owl
 @i^9880^Sorcerer Gloves of the Whale
 @i^9881^Sorcerer Mantle of the Eagle
+@i^9883^Sorcerer Pants of the Physician
 @i^9895^Jazeraint Boots of Strength
 @i^9901^Jazeraint Belt of the Elder
 @i^9910^Royal Gloves of Fiery Wrath
@@ -3232,6 +3238,7 @@ GoldScout-export 11^xro4rzmjlyk6^121
 @q^3797^0:4:0
 @q^3798^0:4:0
 @q^3799^0:4:0
+@q^3800^0:4:0
 @q^3803^0:4:0
 @q^3805^0:4:0
 @q^3807^0:4:0
@@ -3341,6 +3348,7 @@ GoldScout-export 11^xro4rzmjlyk6^121
 @q^4538^1:0:0
 @q^4539^1:0:0
 @q^4542^1:0:0
+@q^4544^1:0:0
 @q^4551^1:12:0
 @q^4552^0:15:0
 @q^4553^0:15:0
@@ -3810,6 +3818,7 @@ GoldScout-export 11^xro4rzmjlyk6^121
 @q^9879^2:4:0
 @q^9880^2:4:0
 @q^9881^2:4:0
+@q^9883^2:4:0
 @q^9895^2:4:0
 @q^9901^2:4:0
 @q^9910^2:4:0
@@ -6929,9 +6938,12 @@ GoldScout-export 11^xro4rzmjlyk6^121
 @a^2716^272:1
 @a^2717^272:1
 @a^2718^272:1
+@a^2723^107:1,108:18
 @a^2729^204:1,223:1,224:1,225:3,247:1,303:1
 @a^2735^163:4,164:16,184:5
 @a^2736^300:4,301:1,320:3,321:2
+@a^2742^107:1,108:25
+@a^2743^108:25,128:1
 @a^2753^289:1
 @a^2764^172:1
 @a^2765^172:1
@@ -7574,9 +7586,12 @@ GoldScout-export 11^xro4rzmjlyk6^121
 @t^2667^5:61
 @t^2701^4:42
 @t^2715^2:41
+@t^2723^18:1578
 @t^2729^8:583
 @t^2735^24:634
 @t^2736^10:439
+@t^2742^26:2003
+@t^2743^26:1984
 @t^2764^1:5
 @t^2765^1:7
 @t^2776^2:204

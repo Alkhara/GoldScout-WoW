@@ -1,5 +1,6 @@
-GoldScout-export 11^26hsh3jppoa6^79
+GoldScout-export 11^26hsh3jppoa6^80
 232^1^0^23^23^1424^0.3382^0.3510^1^Farmer Ray^1485:1:1^
+686^4^0^35^36^1434^0.3176^0.2398^4^Lashtail Raptor^^
 1501^8^0^1^1^1420^0.3216^0.6405^8^Mindless Zombie^159:1:1,1368:1:1,1377:1:1,2211:1:1,2589:3:3,3363:1:1,4604:2:2^
 1502^8^0^1^2^1420^0.3227^0.6390^8^Wretched Zombie^1369:1:1,2589:2:2,4604:1:1^
 1504^10^0^2^3^1420^0.2902^0.5873^10^Young Night Web Spider^1367:1:1,1376:1:1,1476:6:6,2211:1:1,7100:3:3,7101:3:3^
@@ -365,6 +366,7 @@ GoldScout-export 11^26hsh3jppoa6^79
 267314^3^0^18^19^1413^0.5809^0.2543^3^Razormane Berserker^2589:1:3,248683:1:1^
 268622^2^0^22^23^1413^0.4901^0.7702^2^Encroaching Soldier^2592:1:1^
 268624^12^0^16^19^1413^0.5024^0.5172^12^Razormane Raider^1740:1:1,2589:1:2,2592:1:1,3306:1:1,4306:1:1,277277:4:4^
+269175^2^0^37^38^1434^0.3329^0.2585^2^Carnivorous Weed^256037:2:2^
 270094^1^0^30^30^1441^0.6032^0.5784^1^Stormheart^5133:1:1,279186:1:1^
 271961^4^0^2^3^1420^0.2621^0.5969^4^Webbed Forsaken^^
 @i^117^Tough Jerky
@@ -752,6 +754,7 @@ GoldScout-export 11^26hsh3jppoa6^79
 @i^7101^Bug Eye
 @i^7108^Infantry Shield of Strength
 @i^7424^Phalanx Spaulders of Stamina
+@i^8146^Wicked Claw
 @i^8180^Hunting Bow
 @i^9451^Bubbling Water
 @i^9742^Simple Cord
@@ -848,6 +851,7 @@ GoldScout-export 11^26hsh3jppoa6^79
 @i^248707^Waylaid Crate: Journeyman Parts
 @i^251335^Plans: Sterling Silver Boots
 @i^253710^Bruuz's Dorsal Fin
+@i^256037^Grass Clippings
 @i^262888^Sealed Journeyman's Writ
 @i^267412^Fenris Isle Key
 @i^269715^Savannah Lion Hide
@@ -1251,6 +1255,7 @@ GoldScout-export 11^26hsh3jppoa6^79
 @q^7101^0:15:0
 @q^7108^2:4:0
 @q^7424^2:4:0
+@q^8146^1:7:1
 @q^8180^2:2:0
 @q^9451^1:0:0
 @q^9742^1:4:0
@@ -1347,6 +1352,7 @@ GoldScout-export 11^26hsh3jppoa6^79
 @q^248707^2:0:1
 @q^251335^2:9:0
 @q^253710^1:12:0
+@q^256037^0:15:0
 @q^262888^3:0:0
 @q^267412^1:13:0
 @q^269715^1:12:0
@@ -1374,6 +1380,7 @@ GoldScout-export 11^26hsh3jppoa6^79
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
+@m^1434^Stranglethorn Vale
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
@@ -2540,6 +2547,7 @@ GoldScout-export 11^26hsh3jppoa6^79
 @c^285281^
 @c^286152^
 @a^232^146:1
+@a^686^86:3,106:1
 @a^1501^246:8
 @a^1502^246:8
 @a^1504^225:9,245:1
@@ -2894,9 +2902,11 @@ GoldScout-export 11^26hsh3jppoa6^79
 @a^267314^91:1,111:2
 @a^268622^309:2
 @a^268624^189:3,209:3,210:5,230:1
+@a^269175^106:2
 @a^270094^232:1
 @a^271961^225:3,245:1
 @t^232^1:49
+@t^686^3:273
 @t^1501^6:127
 @t^1502^8:178
 @t^1504^9:148
@@ -3205,7 +3215,10 @@ GoldScout-export 11^26hsh3jppoa6^79
 @t^267308^2:151
 @t^267314^2:97
 @t^268624^12:976
+@t^269175^2:35
 @t^271961^4:70
+@s^686^10^1696:5:5,3685:6:6,4461:4:4,4586:3:3,8146:1:1,12184:2:2,213546:1:1
+@s^856^1^3685:1:1,12184:1:1
 @s^1508^9^3265:5:5,4865:5:5,7074:5:5
 @s^1512^2^4865:1:1,7074:1:1
 @s^1547^10^2672:9:9,2858:4:4,3299:1:1,278243:6:6

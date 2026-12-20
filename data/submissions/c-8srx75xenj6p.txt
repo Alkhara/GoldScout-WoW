@@ -1,4 +1,4 @@
-GoldScout-export 11^8srx75xenj6p^60
+GoldScout-export 11^8srx75xenj6p^63
 3^3^0^24^25^1431^0.2380^0.3836^3^Comecarnes^887:1:1,2592:2:3,4606:2:2^
 202^10^0^23^24^1431^0.2079^0.4447^10^Horror esquelético^929:1:1,2592:1:1,4606:1:1^
 210^1^0^26^27^1431^0.2280^0.3373^1^Masticahuesos Oseral^^
@@ -295,8 +295,9 @@ GoldScout-export 11^8srx75xenj6p^60
 7023^1^0^0^0^0^0.0000^0.0000^0^^274425:1:1^
 7030^1^0^0^0^0^0.0000^0.0000^0^^4020:1:1,4338:1:2^
 7092^1^0^52^52^1448^0.3480^0.4844^1^Moco corrupto^^
-7112^1^1^52^52^1448^0.3867^0.5846^1^Fiel Jaedenar^^
-7113^3^2^50^51^1448^0.3835^0.6089^3^Guardiana Jaedenar^^16884:1:1
+7112^3^4^51^52^1448^0.3792^0.6000^3^Fiel Jaedenar^13446:1:1^5428:1:1,8952:1:1
+7113^6^7^50^51^1448^0.3820^0.6044^6^Guardiana Jaedenar^4338:2:3^4599:1:1,16884:3:3
+7115^5^3^51^52^1448^0.3801^0.5964^5^Adepta Jaedenar^8952:2:2,14047:1:2,252926:1:1^
 7125^1^0^50^51^1448^0.3872^0.6035^1^Can de Jaedenar^^
 7153^6^4^48^49^1448^0.4859^0.9154^6^Guerrero Muertobosque^4021:1:1,4338:1:3,4602:1:1^
 7154^2^2^48^49^1448^0.4846^0.9236^2^Jardinero Muertobosque^4338:2:4^
@@ -881,6 +882,7 @@ GoldScout-export 11^8srx75xenj6p^60
 @i^8723^Cabeza del Califa Escorpijón
 @i^8746^Capucha entrelazada
 @i^8747^Yelmo de cuero endurecido
+@i^8952^Codorniz asada
 @i^8973^Pellejo de yeti grueso
 @i^9237^Crin de gnoll Zarpaleña
 @i^9238^Caparazón de escarabajo sin rajar
@@ -946,6 +948,8 @@ GoldScout-export 11^8srx75xenj6p^60
 @i^12469^Mutilador
 @i^13058^Punta de Khoo
 @i^13129^Leotardos Pirocabello
+@i^13446^Poción de curación sublime
+@i^14047^Paño rúnico
 @i^14088^Capa perlada
 @i^14089^Guantes perlados
 @i^14095^Sortijas nativas
@@ -1027,6 +1031,7 @@ GoldScout-export 11^8srx75xenj6p^60
 @i^251406^Diseño: guantes de prefecto
 @i^252772^Patrón: armadura de cuero de trampero
 @i^252845^Patrón: zapatos de cuero de celador
+@i^252926^Patrón: hombreras de escórpido flexibles
 @i^253710^Aleta dorsal de Bruuz
 @i^253904^Patrón: gonela sedosa de filigrana
 @i^254877^Pezuña de Namida
@@ -1520,6 +1525,7 @@ GoldScout-export 11^8srx75xenj6p^60
 @q^8723^1:12:0
 @q^8746^0:4:0
 @q^8747^0:4:0
+@q^8952^1:0:0
 @q^8973^1:12:0
 @q^9237^1:12:0
 @q^9238^1:12:0
@@ -1585,6 +1591,8 @@ GoldScout-export 11^8srx75xenj6p^60
 @q^12469^3:2:0
 @q^13058^3:2:0
 @q^13129^3:4:0
+@q^13446^1:0:0
+@q^14047^1:7:1
 @q^14088^1:4:0
 @q^14089^1:4:0
 @q^14095^1:4:0
@@ -1666,6 +1674,7 @@ GoldScout-export 11^8srx75xenj6p^60
 @q^251406^3:9:0
 @q^252772^3:9:0
 @q^252845^3:9:0
+@q^252926^2:9:0
 @q^253710^1:12:0
 @q^253904^3:9:0
 @q^254877^1:12:0
@@ -3526,8 +3535,9 @@ GoldScout-export 11^8srx75xenj6p^60
 @a^5786^290:1
 @a^6494^192:1
 @a^7092^186:1
-@a^7112^227:1
-@a^7113^247:3
+@a^7112^227:1,247:2
+@a^7113^227:2,247:4
+@a^7115^227:2,247:3
 @a^7125^247:1
 @a^7153^349:1,369:5
 @a^7154^369:2
@@ -3824,8 +3834,9 @@ GoldScout-export 11^8srx75xenj6p^60
 @t^5618^3:193
 @t^5623^5:155
 @t^6494^1:9
-@t^7112^1:48
-@t^7113^3:353
+@t^7112^3:142
+@t^7113^6:554
+@t^7115^3:182
 @t^7125^1:57
 @t^7153^5:140
 @t^7154^2:52
@@ -3967,7 +3978,8 @@ GoldScout-export 11^8srx75xenj6p^60
 @s^5762^2^6443:1:1,6445:1:1,248684:1:1
 @s^7022^1^19937:1:1
 @s^7078^3^12037:3:3,19937:1:1
-@s^7125^1^4583:1:1
+@s^7099^1^11418:1:1
+@s^7125^2^4583:2:2,262890:1:1
 @s^7246^2^4599:1:1,7909:1:1
 @s^7267^1^9523:1:5
 @s^7269^6^6300:4:4,6302:2:2
