@@ -1,4 +1,4 @@
-GoldScout-export 11^4wah767fgfwg^34
+GoldScout-export 11^4wah767fgfwg^36
 1501^8^0^1^1^1420^0.3152^0.6376^8^Hirnloser Zombie^1369:2:2,1370:1:1,1377:1:1,2589:4:4,4604:2:2^
 1502^9^0^1^2^1420^0.3205^0.6289^9^Elender Zombie^2589:5:5,2652:1:1,2654:1:1,4604:1:1^
 1504^9^0^2^3^1420^0.2868^0.5927^9^Junger Nachtweber^1366:1:1,1372:1:1,1476:5:5,3363:1:1,7100:4:4,7101:1:1^
@@ -45,6 +45,10 @@ GoldScout-export 11^4wah767fgfwg^34
 1934^2^0^6^6^1420^0.3521^0.4929^2^Bauer von Tirisfal^^
 1935^2^0^5^6^1420^0.3769^0.5003^2^Landarbeiter von Tirisfal^2070:1:1,2210:1:1,2589:1:2^
 1941^33^0^6^7^1420^0.5570^0.4197^33^Grabräuber der Moderfelle^118:1:1,159:1:1,1414:1:1,1420:1:1,2589:12:20,2834:8:8,3013:1:1,3370:1:1,3373:1:1,4604:2:2^
+3098^2^0^1^2^1411^0.4514^0.6983^2^Scheckiger Eber^2649:1:1,4865:1:1^
+3101^17^0^3^4^1411^0.4521^0.5718^17^Übler Familiar^117:2:2,159:2:2,1364:1:1,1369:1:1,1370:1:1,1376:1:1,1377:1:1,1378:2:2,1380:2:2,2589:6:6,2653:1:1,2654:1:1,3365:1:1^
+3124^12^0^3^3^1411^0.4126^0.6477^12^Skorpidarbeiter^1368:1:1,1377:2:2,2211:1:1,2653:1:1,2656:1:1,3363:1:1,4862:10:10,4867:3:3,7099:5:5,7100:2:2,7101:4:4^
+3281^1^0^4^4^1411^0.4068^0.6700^1^Sarkoth^4867:1:1,4905:1:1^
 4323^1^0^42^42^1445^0.5143^0.7464^1^Sengendes Jungtier^^
 4328^1^0^43^44^1445^0.5179^0.7515^1^Bannschuppe der Feuermähnen^^
 4334^1^0^43^43^1445^0.5123^0.7523^1^Flammenrufer der Feuermähnen^^
@@ -359,7 +363,10 @@ GoldScout-export 11^4wah767fgfwg^34
 @i^1370^Struppige Lederarmschienen
 @i^1372^Struppiger Umhang
 @i^1374^Ausgefranste Schuhe
+@i^1376^Ausgefranster Umhang
 @i^1377^Ausgefranste Handschuhe
+@i^1378^Ausgefranste Hose
+@i^1380^Ausgefranste Robe
 @i^1411^Verwitterter Stab
 @i^1414^Gesprungener Vorschlaghammer
 @i^1416^Rostiges Kriegsbeil
@@ -384,6 +391,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @i^2452^Flitzdistel
 @i^2453^Beulengras
 @i^2589^Leinenstoff
+@i^2649^Sehr leichter Kettengürtel
 @i^2650^Sehr leichte Kettenstiefel
 @i^2652^Sehr leichter Kettenumhang
 @i^2653^Sehr leichte Kettenhandschuhe
@@ -416,6 +424,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @i^3357^Lebenswurz
 @i^3358^Khadgars Schnurrbart
 @i^3363^Ausgefranster Gürtel
+@i^3365^Ausgefranste Armschienen
 @i^3370^Flickwerkgürtel
 @i^3373^Flickwerkarmschienen
 @i^3374^Kattungürtel
@@ -468,7 +477,10 @@ GoldScout-export 11^4wah767fgfwg^34
 @i^4604^Waldpilzkappe
 @i^4625^Feuerblüte
 @i^4787^Brennendes Pech
+@i^4862^Skorpidarbeiterschwanz
 @i^4865^Verdorbener Pelz
+@i^4867^Gebrochenes Skorpidbein
+@i^4905^Sarkoths zerstückelte Klaue
 @i^5133^Undichter Muskelmagen
 @i^5471^Hirschfleisch
 @i^5571^Kleiner schwarzer Beutel
@@ -489,6 +501,8 @@ GoldScout-export 11^4wah767fgfwg^34
 @i^7078^Essenz des Feuers
 @i^7079^Kugel des Wassers
 @i^7080^Essenz des Wassers
+@i^7098^Abgesplitterter Hauer
+@i^7099^Abgespaltene Zange
 @i^7100^Klebriges Sekret
 @i^7101^Käferauge
 @i^7909^Aquamarin
@@ -981,7 +995,10 @@ GoldScout-export 11^4wah767fgfwg^34
 @q^1370^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
+@q^1376^0:4:0
 @q^1377^0:4:0
+@q^1378^0:4:0
+@q^1380^0:4:0
 @q^1411^0:2:0
 @q^1414^0:2:0
 @q^1416^0:2:0
@@ -1006,6 +1023,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @q^2452^1:7:1
 @q^2453^1:7:1
 @q^2589^1:7:1
+@q^2649^0:4:0
 @q^2650^0:4:0
 @q^2652^0:4:0
 @q^2653^0:4:0
@@ -1038,6 +1056,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @q^3357^1:7:1
 @q^3358^1:7:1
 @q^3363^0:4:0
+@q^3365^0:4:0
 @q^3370^0:4:0
 @q^3373^0:4:0
 @q^3374^0:4:0
@@ -1090,7 +1109,10 @@ GoldScout-export 11^4wah767fgfwg^34
 @q^4604^1:0:0
 @q^4625^1:7:1
 @q^4787^0:15:0
+@q^4862^1:12:0
 @q^4865^0:15:0
+@q^4867^0:15:0
+@q^4905^1:12:0
 @q^5133^0:15:0
 @q^5471^1:7:1
 @q^5571^1:1:0
@@ -1111,6 +1133,8 @@ GoldScout-export 11^4wah767fgfwg^34
 @q^7078^2:7:1
 @q^7079^1:7:1
 @q^7080^2:7:1
+@q^7098^0:15:0
+@q^7099^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
 @q^7909^2:7:1
@@ -1585,6 +1609,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @q^281017^1:0:0
 @q^281018^1:0:0
 @q^287035^3:4:0
+@m^1411^Durotar
 @m^1414^Kalimdor
 @m^1420^Tirisfal
 @m^1422^Westliche Pestländer
@@ -1620,6 +1645,9 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^2584^
 @c^2585^
 @c^2587^
+@c^2840^
+@c^2841^
+@c^2842^
 @c^2996^
 @c^2997^
 @c^3382^
@@ -1632,6 +1660,8 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^3389^
 @c^3390^
 @c^3391^
+@c^3575^
+@c^3576^
 @c^3577^
 @c^3823^
 @c^3824^
@@ -1640,6 +1670,8 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^3827^
 @c^3828^
 @c^3829^
+@c^3859^
+@c^3860^
 @c^4238^
 @c^4240^
 @c^4241^
@@ -1820,8 +1852,10 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^11287^
 @c^11288^
 @c^11289^
+@c^11371^
 @c^11811^
 @c^12190^
+@c^12359^
 @c^12360^
 @c^12655^
 @c^12803^
@@ -1904,6 +1938,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^16980^
 @c^17708^
 @c^17723^
+@c^17771^
 @c^17967^
 @c^18253^
 @c^18258^
@@ -2030,6 +2065,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^234000^
 @c^234001^
 @c^234002^
+@c^234003^
 @c^234009^
 @c^234312^
 @c^234315^
@@ -2098,6 +2134,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^249469^
 @c^249470^
 @c^249473^
+@c^249726^
 @c^250326^
 @c^250327^
 @c^250328^
@@ -2150,6 +2187,7 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^250954^
 @c^250955^
 @c^251290^
+@c^251291^
 @c^253664^
 @c^253667^
 @c^253885^
@@ -2340,8 +2378,11 @@ GoldScout-export 11^4wah767fgfwg^34
 @c^279938^
 @c^279943^
 @c^279947^
+@c^279948^
+@c^279952^
 @c^279956^
 @c^279959^
+@c^279960^
 @c^279962^
 @c^279964^
 @c^279969^
@@ -2398,6 +2439,10 @@ GoldScout-export 11^4wah767fgfwg^34
 @a^1934^186:1,187:1
 @a^1935^187:1,207:1
 @a^1941^151:2,170:4,171:27
+@a^3098^269:1,288:1
+@a^3101^228:8,229:9
+@a^3124^247:3,248:6,288:2,289:1
+@a^3281^268:1
 @a^4323^290:1
 @a^4328^310:1
 @a^4334^310:1
@@ -2493,6 +2538,10 @@ GoldScout-export 11^4wah767fgfwg^34
 @t^1934^2:94
 @t^1935^2:105
 @t^1941^33:1191
+@t^3098^1:94
+@t^3101^16:261
+@t^3124^12:591
+@t^3281^1:19
 @t^4328^1:10
 @t^4334^1:23
 @t^4345^2:141
@@ -2525,6 +2574,8 @@ GoldScout-export 11^4wah767fgfwg^34
 @s^1548^11^2672:9:9,2858:3:3,3299:1:1,3300:4:4,278243:5:5
 @s^1553^23^2318:3:3,2876:4:4,2934:3:3,4865:5:5,6296:1:1,7073:2:2,7074:4:4,12223:6:6,278242:6:6
 @s^1554^8^2876:1:1,4865:1:1,6293:2:2,6296:1:1,7073:2:2,7074:4:4,12223:2:2
+@s^3098^12^117:2:2,1374:1:1,1378:1:1,2652:1:1,2653:1:1,3365:1:1,4865:8:8,7098:5:5
+@s^3124^1^4867:1:1
 @s^5273^1^213546:1:1
 @s^5720^1^7910:1:1
 @s^6377^1^4590:1:1
