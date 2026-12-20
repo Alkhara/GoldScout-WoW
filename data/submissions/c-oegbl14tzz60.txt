@@ -1,4 +1,4 @@
-GoldScout-export 11^oegbl14tzz60^24
+GoldScout-export 11^oegbl14tzz60^25
 686^5^0^35^36^1434^0.3700^0.2625^5^Lashtail Raptor^1696:2:2,3685:5:5,4461:1:1,4586:1:1,12184:2:2^
 755^2^0^34^35^1435^0.3686^0.3977^2^Lost One Mudlurker^4306:1:3^
 757^2^0^35^36^1435^0.5447^0.2959^2^Lost One Fisherman^258530:1:1^
@@ -21,7 +21,7 @@ GoldScout-export 11^oegbl14tzz60^24
 1562^3^0^40^41^1434^0.2727^0.6902^3^Bloodsail Mage^3910:1:1,4306:2:4^
 1565^2^0^45^45^1434^0.3239^0.5628^2^Bloodsail Sea Dog^3910:1:1,4306:2:4,9260:1:1^
 1653^1^0^45^45^1434^0.3254^0.5630^1^Bloodsail Elder Magus^^
-1907^6^0^43^44^1434^0.2561^0.6223^6^Naga Explorer^4029:1:1,7486:1:1,7973:1:1,17058:2:2^
+1907^41^0^43^44^1434^0.2703^0.6225^41^Naga Explorer^2732:1:1,2751:1:1,3936:1:1,4029:10:10,4422:1:1,4603:1:2,6149:1:1,6431:1:1,7486:1:1,7973:11:11,17058:10:10,248694:1:1,251395:1:1^
 2250^1^0^32^33^1416^0.3071^0.6498^1^Mountain Yeti^1708:1:1^
 2251^1^0^33^34^1416^0.4267^0.6720^1^Giant Yeti^^
 2287^1^0^40^40^1416^0.3633^0.5828^1^Crushridge Warmonger^3806:1:1^
@@ -154,9 +154,11 @@ GoldScout-export 11^oegbl14tzz60^24
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2725^Green Hills of Stranglethorn - Page 1
+@i^2732^Green Hills of Stranglethorn - Page 8
 @i^2734^Green Hills of Stranglethorn - Page 10
 @i^2742^Green Hills of Stranglethorn - Page 18
 @i^2749^Green Hills of Stranglethorn - Page 25
+@i^2751^Green Hills of Stranglethorn - Page 27
 @i^2799^Gorilla Fang
 @i^2934^Ruined Leather Scraps
 @i^3385^Lesser Mana Potion
@@ -183,6 +185,7 @@ GoldScout-export 11^oegbl14tzz60^24
 @i^3910^Snuff
 @i^3919^Mistvale Giblets
 @i^3928^Superior Healing Potion
+@i^3936^Crochet Belt
 @i^3938^Crochet Bracers
 @i^3940^Crochet Gloves
 @i^3942^Crochet Shoulderpads
@@ -242,6 +245,7 @@ GoldScout-export 11^oegbl14tzz60^24
 @i^5829^Razor-sharp Beak
 @i^6149^Greater Mana Potion
 @i^6196^Noboru's Cudgel
+@i^6431^Imperial Leather Boots
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
 @i^6446^Snakeskin Bag
@@ -312,12 +316,14 @@ GoldScout-export 11^oegbl14tzz60^24
 @i^213544^Scroll: TOPAZ YORAK
 @i^215373^Silver Hand Training Hammer
 @i^248690^Waylaid Crate: Earthly Expert Herbs
+@i^248694^Waylaid Crate: Expert Curiosities
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248710^Waylaid Crate: Expert Parts
 @i^249428^Pristine Hide
 @i^249513^Formula: Enchant 2H Weapon - Lesser Strength
 @i^251340^Plans: Veteran's Chain Shirt
 @i^251354^Plans: Crusader's Chain Helm
+@i^251395^Plans: Shining Mithril Helm
 @i^252776^Pattern: Wisdom's Leather Armor
 @i^255725^Manual: Superior Healing Potion
 @i^258530^Lucky Lure
@@ -366,9 +372,11 @@ GoldScout-export 11^oegbl14tzz60^24
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2725^1:12:0
+@q^2732^1:12:0
 @q^2734^1:12:0
 @q^2742^1:12:0
 @q^2749^1:12:0
+@q^2751^1:12:0
 @q^2799^1:12:0
 @q^2934^1:7:1
 @q^3385^1:0:0
@@ -395,6 +403,7 @@ GoldScout-export 11^oegbl14tzz60^24
 @q^3910^1:12:0
 @q^3919^1:12:0
 @q^3928^1:0:0
+@q^3936^0:4:0
 @q^3938^0:4:0
 @q^3940^0:4:0
 @q^3942^0:4:0
@@ -454,6 +463,7 @@ GoldScout-export 11^oegbl14tzz60^24
 @q^5829^0:15:0
 @q^6149^1:0:0
 @q^6196^0:2:0
+@q^6431^2:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
 @q^6446^2:1:0
@@ -524,12 +534,14 @@ GoldScout-export 11^oegbl14tzz60^24
 @q^213544^1:0:0
 @q^215373^1:2:0
 @q^248690^1:0:1
+@q^248694^1:0:1
 @q^248708^2:0:1
 @q^248710^2:0:1
 @q^249428^2:7:1
 @q^249513^2:9:0
 @q^251340^3:9:0
 @q^251354^3:9:0
+@q^251395^3:9:0
 @q^252776^3:9:0
 @q^255725^2:9:0
 @q^258530^1:12:0
@@ -1356,7 +1368,7 @@ GoldScout-export 11^oegbl14tzz60^24
 @a^1562^265:3
 @a^1565^226:2
 @a^1653^226:1
-@a^1907^244:2,245:4
+@a^1907^224:2,225:2,244:2,245:35
 @a^2250^246:1
 @a^2251^268:1
 @a^2287^227:1
@@ -1480,6 +1492,7 @@ GoldScout-export 11^oegbl14tzz60^24
 @s^1152^2^2319:1:1,4234:1:1
 @s^1557^46^2799:5:5,3919:5:5,4096:4:4,4097:4:4,4234:23:23,4304:8:8
 @s^1713^2^4234:1:1,4304:1:1
+@s^1907^2^7973:1:1,17058:1:1
 @s^2250^4^2319:4:4
 @s^2251^3^2319:3:3
 @s^2354^1^2319:1:1

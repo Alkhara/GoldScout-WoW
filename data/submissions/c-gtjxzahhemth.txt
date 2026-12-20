@@ -1,4 +1,4 @@
-GoldScout-export 11^gtjxzahhemth^60
+GoldScout-export 11^gtjxzahhemth^61
 92^21^0^38^40^1418^0.3871^0.7711^21^Felselementar^4552:4:4,4553:13:13,4627:3:3,4784:10:10,7067:3:3,7912:4:6,8150:2:2,213546:1:1^
 232^1^0^23^23^1424^0.3402^0.3509^1^Bauer Ray^1746:1:1^
 587^7^0^33^34^1434^0.3067^0.1808^7^Krieger der Bloodscalp^1477:1:1,1519:4:4,2730:1:1,3771:1:1,3901:1:1,3915:3:3,4306:2:4^
@@ -406,7 +406,11 @@ GoldScout-export 11^gtjxzahhemth^60
 259979^5^0^0^0^0^0.0000^0.0000^0^^4306:1:1,8746:1:1,262889:1:1,270333:2:2^
 259981^5^0^0^0^0^0.0000^0.0000^0^^1529:1:1,4306:1:2,270333:3:3^
 259987^7^0^0^0^0^0.0000^0.0000^0^^4338:1:1,262889:1:1,270333:5:5,287000:1:1^
+260428^9^0^10^12^1420^0.1085^0.6625^9^Schattentalschlinger^2589:3:5,3374:1:1,4561:1:1,4604:2:2,286259:4:4^
 260429^1^0^39^39^1434^0.4340^0.2041^1^Agent der Venture Co.^2589:1:3^
+260430^4^0^10^12^1420^0.1052^0.6597^4^Schattentalmystiker^2589:1:1,286259:1:1^
+260431^4^0^11^12^1420^0.0931^0.6140^4^Schattentalschlinger^2589:1:2,4604:2:2^
+260432^2^0^11^12^1420^0.0931^0.6174^2^Schattentalmystiker^159:1:1,2589:1:2,286259:1:1^
 260968^17^0^41^42^2548^0.7533^0.2776^17^Twilight-Zermalmer^4306:1:2,4338:5:7,5429:1:1,5431:1:1,6438:2:2^
 260969^5^0^39^40^2548^0.7348^0.2924^5^Twilight-Anstifter^4306:1:1,4338:1:1^
 260973^1^0^42^42^2548^0.7391^0.2667^1^Klunk^4338:1:1,269257:1:1^
@@ -619,6 +623,7 @@ GoldScout-export 11^gtjxzahhemth^60
 @i^3302^Brackwasserstiefel
 @i^3365^Ausgefranste Armschienen
 @i^3373^Flickwerkarmschienen
+@i^3374^Kattungürtel
 @i^3377^Segeltucharmschienen
 @i^3378^Brokatgürtel
 @i^3385^Geringer Manatrank
@@ -736,6 +741,7 @@ GoldScout-export 11^gtjxzahhemth^60
 @i^4552^Glattes Steinbruchstück
 @i^4553^Gezacktes Steinstück
 @i^4554^Glänzender polierter Stein
+@i^4561^Skalpiertomahawk des Gorillas
 @i^4563^Hinterwäldlerkeule
 @i^4570^Birkenholzschlägel der Eule
 @i^4582^Weicher buschiger Schweif
@@ -1093,6 +1099,7 @@ GoldScout-export 11^gtjxzahhemth^60
 @i^277957^Primitiver Schlüssel
 @i^278515^Mus'hales gestohlene Vorräte
 @i^279046^Zerbrochene Krabbenschere
+@i^286259^Schwach leuchtender Knochen
 @i^286977^Schwert der Gefallenen
 @i^287000^Hautgeschundene Fußschützer
 @q^117^1:0:0
@@ -1290,6 +1297,7 @@ GoldScout-export 11^gtjxzahhemth^60
 @q^3302^2:4:0
 @q^3365^0:4:0
 @q^3373^0:4:0
+@q^3374^0:4:0
 @q^3377^0:4:0
 @q^3378^0:4:0
 @q^3385^1:0:0
@@ -1407,6 +1415,7 @@ GoldScout-export 11^gtjxzahhemth^60
 @q^4552^0:15:0
 @q^4553^0:15:0
 @q^4554^0:15:0
+@q^4561^2:2:0
 @q^4563^1:2:0
 @q^4570^2:2:0
 @q^4582^1:12:0
@@ -1764,6 +1773,7 @@ GoldScout-export 11^gtjxzahhemth^60
 @q^277957^1:12:0
 @q^278515^1:12:0
 @q^279046^0:15:0
+@q^286259^1:12:0
 @q^286977^3:2:0
 @q^287000^3:4:0
 @m^1412^Mulgore
@@ -3572,7 +3582,11 @@ GoldScout-export 11^gtjxzahhemth^60
 @a^256798^169:1,170:1,189:2,190:4,209:1
 @a^256899^208:1
 @a^256952^169:1,170:3,190:4
+@a^260428^261:2,262:7
 @a^260429^88:1
+@a^260430^241:1,261:1,262:2
+@a^260431^221:1,241:3
+@a^260432^241:2
 @a^260968^94:1,114:3,115:10,133:1,134:1,135:1
 @a^260969^94:1,114:1,133:1,134:1,135:1
 @a^260973^114:1
@@ -3776,6 +3790,10 @@ GoldScout-export 11^gtjxzahhemth^60
 @t^256798^9:249
 @t^256899^1:218
 @t^256952^7:195
+@t^260428^8:285
+@t^260430^4:158
+@t^260431^4:205
+@t^260432^2:126
 @t^260968^17:1068
 @t^260969^5:197
 @t^261497^7:237
