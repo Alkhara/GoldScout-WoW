@@ -1,4 +1,4 @@
-GoldScout-export 11^up4vby50ja3k^32
+GoldScout-export 11^up4vby50ja3k^33
 92^8^0^39^40^1418^0.2298^0.5060^8^Rock Elemental^4552:1:1,4553:4:4,4627:3:3,4784:3:3,7912:2:3,8150:3:3^
 587^5^0^33^34^1434^0.2930^0.2002^5^Bloodscalp Warrior^2725:1:1,4306:3:5^
 595^1^0^35^35^1434^0.2292^0.1213^1^Bloodscalp Hunter^3804:1:1^
@@ -200,6 +200,10 @@ GoldScout-export 11^up4vby50ja3k^32
 6506^8^0^49^50^1449^0.6428^0.6732^8^Ravasaur Runner^4587:4:4,11018:1:1,11116:2:2,11477:5:5,12184:4:4^
 6508^1^0^50^51^1449^0.6782^0.5895^1^Venomhide Ravasaur^4588:1:1,11477:1:1,12184:1:1,280459:1:1^
 6510^1^0^51^51^1449^0.5932^0.1676^1^Bloodpetal Flayer^^
+6511^3^0^49^50^1449^0.7197^0.2739^3^Bloodpetal Thresher^4606:1:1,4607:1:1,10286:2:2^
+6513^2^0^51^52^1449^0.6598^0.1473^2^Un'Goro Stomper^4558:1:1^
+6516^3^0^52^53^1449^0.6673^0.1390^3^Un'Goro Thunderer^4558:2:2,11018:1:1,11480:1:1^
+6517^1^0^51^51^1449^0.6600^0.2410^1^Tar Beast^^
 7047^5^0^51^52^1428^0.9001^0.3212^5^Black Broodling^4460:1:1^
 7048^4^0^54^54^1428^0.6160^0.3408^4^Scalding Broodling^4460:1:1,8146:1:1^
 7100^4^0^52^53^1448^0.5682^0.1990^4^Warpwood Moss Flayer^11503:4:4^
@@ -263,6 +267,8 @@ GoldScout-export 11^up4vby50ja3k^32
 8960^15^0^49^50^1448^0.4772^0.5024^15^Felpaw Scavenger^4583:5:5,4584:4:4,8146:1:1,12203:7:7,12208:5:5,277959:7:7^
 8961^9^0^51^52^1448^0.5522^0.2344^9^Felpaw Ravager^4583:3:3,4584:1:1,8146:1:1,12203:5:5,12208:3:3,277959:2:2^
 8996^12^0^42^43^1446^0.6021^0.3621^12^Voidwalker Minion^^
+9162^4^0^49^50^1449^0.6880^0.2776^4^Young Diemetradon^^
+9165^1^0^48^50^1449^0.7088^0.2345^1^Fledgling Pterrordax^^
 9318^2^0^47^49^1427^0.4852^0.2361^2^Incendosaur^5133:1:1^
 9464^1^0^51^51^1448^0.4776^0.9308^1^Overlord Ror^15879:1:1^
 9683^3^0^49^50^1449^0.6668^0.6552^3^Lar'korwi Mate^11509:2:2,12184:2:2,20015:2:2^
@@ -516,6 +522,7 @@ GoldScout-export 11^up4vby50ja3k^32
 @i^4093^Large Basilisk Tail
 @i^4096^Coarse Gorilla Hair
 @i^4097^Chipped Gorilla Tooth
+@i^4099^Tuft of Gorilla Hair
 @i^4105^Elder Crocolisk Skin
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
@@ -534,6 +541,7 @@ GoldScout-export 11^up4vby50ja3k^32
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4558^Empty Barrel
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
@@ -548,6 +556,8 @@ GoldScout-export 11^up4vby50ja3k^32
 @i^4601^Soft Banana Bread
 @i^4602^Moon Harvest Pumpkin
 @i^4603^Raw Spotted Yellowtail
+@i^4606^Spongy Morel
+@i^4607^Delicious Cave Mold
 @i^4608^Raw Black Truffle
 @i^4626^Small Stone Shard
 @i^4627^Large Stone Slab
@@ -685,6 +695,7 @@ GoldScout-export 11^up4vby50ja3k^32
 @i^10660^First Mosh'aru Tablet
 @i^10661^Second Mosh'aru Tablet
 @i^11018^Un'Goro Soil
+@i^11114^Dinosaur Bone
 @i^11116^A Mangled Journal
 @i^11202^Formula: Enchant Shield - Stamina
 @i^11203^Formula: Enchant Gloves - Advanced Mining
@@ -698,9 +709,12 @@ GoldScout-export 11^up4vby50ja3k^32
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
 @i^11477^White Ravasaur Claw
+@i^11480^Un'Goro Thunderer Pelt
 @i^11503^Blood Amber
 @i^11509^Ravasaur Pheromone Gland
 @i^11818^Grimesilt Outhouse Key
+@i^11830^Webbed Diemetradon Scale
+@i^11831^Webbed Pterrordax Scale
 @i^11998^Jet Loop of Strength
 @i^12001^Onyx Ring of the Boar
 @i^12031^Lodestone Necklace of the Defender
@@ -991,6 +1005,7 @@ GoldScout-export 11^up4vby50ja3k^32
 @q^4093^0:15:0
 @q^4096^1:15:0
 @q^4097^0:15:0
+@q^4099^0:15:0
 @q^4105^1:12:0
 @q^4306^1:7:1
 @q^4337^1:7:1
@@ -1009,6 +1024,7 @@ GoldScout-export 11^up4vby50ja3k^32
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4558^0:15:0
 @q^4582^1:12:0
 @q^4583^0:15:0
 @q^4584^0:15:0
@@ -1023,6 +1039,8 @@ GoldScout-export 11^up4vby50ja3k^32
 @q^4601^1:0:0
 @q^4602^1:0:0
 @q^4603^1:7:1
+@q^4606^1:0:0
+@q^4607^1:0:0
 @q^4608^1:0:0
 @q^4626^1:12:0
 @q^4627^1:12:0
@@ -1160,6 +1178,7 @@ GoldScout-export 11^up4vby50ja3k^32
 @q^10660^1:12:0
 @q^10661^1:12:0
 @q^11018^1:12:0
+@q^11114^1:12:0
 @q^11116^2:15:0
 @q^11202^2:9:0
 @q^11203^2:9:0
@@ -1173,9 +1192,12 @@ GoldScout-export 11^up4vby50ja3k^32
 @q^11417^0:15:0
 @q^11418^0:15:0
 @q^11477^1:12:0
+@q^11480^1:12:0
 @q^11503^1:12:0
 @q^11509^1:12:0
 @q^11818^1:12:0
+@q^11830^1:12:0
+@q^11831^1:12:0
 @q^11998^2:4:0
 @q^12001^2:4:0
 @q^12031^2:4:0
@@ -2307,6 +2329,10 @@ GoldScout-export 11^up4vby50ja3k^32
 @a^6506^233:1,252:2,272:2,292:1,293:1,312:1
 @a^6508^233:1
 @a^6510^71:1
+@a^6511^94:1,114:2
+@a^6513^53:1,72:1
+@a^6516^53:3
+@a^6517^93:1
 @a^7047^117:1,137:2,138:2
 @a^7048^131:3,174:1
 @a^7100^71:2,91:2
@@ -2354,6 +2380,8 @@ GoldScout-export 11^up4vby50ja3k^32
 @a^8960^129:3,130:4,149:1,268:3,288:2,289:2
 @a^8961^91:7,110:2
 @a^8996^92:1,132:1,151:5,152:5
+@a^9162^93:1,113:1,114:1,133:1
+@a^9165^94:1
 @a^9318^89:2
 @a^9464^369:1
 @a^9683^253:2,293:1
@@ -2513,6 +2541,10 @@ GoldScout-export 11^up4vby50ja3k^32
 @t^6505^7:466
 @t^6506^8:445
 @t^6508^1:31
+@t^6511^3:119
+@t^6513^2:461
+@t^6516^3:535
+@t^6517^1:421
 @t^7047^5:524
 @t^7048^3:155
 @t^7100^4:116
@@ -2546,6 +2578,8 @@ GoldScout-export 11^up4vby50ja3k^32
 @t^8959^3:246
 @t^8960^13:694
 @t^8961^4:260
+@t^9162^3:902
+@t^9165^1:376
 @t^9318^1:434
 @t^9464^1:58
 @t^9683^3:662
@@ -2563,5 +2597,12 @@ GoldScout-export 11^up4vby50ja3k^32
 @t^247470^3:716
 @t^270772^1:25
 @t^270807^2:3
+@s^6509^1^4606:1:1,4608:1:1
 @s^6510^1^11018:1:1
+@s^6511^1^4607:1:1
+@s^6513^1^4099:1:1
+@s^6514^1^2799:1:1,4099:1:1
+@s^6516^2^4099:2:2
+@s^9162^7^5128:1:1,5133:2:2,11018:2:2,11114:2:2,11830:2:2,248697:1:1
+@s^9165^3^5133:1:1,11831:2:2
 @l^0^enUS
