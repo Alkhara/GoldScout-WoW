@@ -1,8 +1,11 @@
-GoldScout-export 11^5kti5uk6drsy^32
+GoldScout-export 11^5kti5uk6drsy^33
 667^1^0^40^40^1434^0.4244^0.3389^1^Skullsplitter Warrior^4338:1:1^
 690^1^0^39^39^1434^0.3550^0.3993^1^Cold Eye Basilisk^2476:1:1^
 691^15^0^36^37^1434^0.2101^0.2336^15^Lesser Water Elemental^1706:6:6,3923:6:6,4791:4:19^
 1120^2^0^7^8^1426^0.7017^0.3942^2^Frostmane Troll^^
+1492^1^0^47^47^1434^0.2968^0.7224^1^Gorlash^3932:1:1^
+1516^1^0^43^43^1434^0.3470^0.6098^1^Konda^^
+1557^14^0^40^41^1434^0.3330^0.6503^14^Elder Mistvale Gorilla^^
 1561^7^0^40^41^1434^0.2716^0.6860^7^Bloodsail Raider^2735:1:1,2742:1:1,2745:1:1,3814:1:1,3910:4:4,4306:2:4,4338:1:1,9260:1:1^
 1562^11^0^40^41^1434^0.2708^0.6875^11^Bloodsail Mage^2738:1:1,3897:1:1,3910:4:4,4306:5:11^
 1907^4^0^43^44^1434^0.2450^0.6417^4^Naga Explorer^4029:1:1,7973:2:2,17058:3:3^
@@ -350,6 +353,8 @@ GoldScout-export 11^5kti5uk6drsy^32
 @i^2742^Green Hills of Stranglethorn - Page 18
 @i^2745^Green Hills of Stranglethorn - Page 21
 @i^2773^Cracked Shortbow
+@i^2797^Heart of Mokk
+@i^2799^Gorilla Fang
 @i^2843^Dirty Knucklebones
 @i^2934^Ruined Leather Scraps
 @i^2971^Spellbinder Boots
@@ -397,6 +402,7 @@ GoldScout-export 11^5kti5uk6drsy^32
 @i^3923^Water Elemental Bracers
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
+@i^3932^Smotts' Chest
 @i^3937^Crochet Boots
 @i^3942^Crochet Shoulderpads
 @i^3943^Crochet Vest
@@ -415,6 +421,8 @@ GoldScout-export 11^5kti5uk6drsy^32
 @i^4087^Trueshot Bow of Power
 @i^4092^Prismatic Basilisk Scale
 @i^4093^Large Basilisk Tail
+@i^4096^Coarse Gorilla Hair
+@i^4097^Chipped Gorilla Tooth
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
@@ -788,6 +796,8 @@ GoldScout-export 11^5kti5uk6drsy^32
 @q^2742^1:12:0
 @q^2745^1:12:0
 @q^2773^0:2:0
+@q^2797^1:12:0
+@q^2799^1:12:0
 @q^2843^1:12:0
 @q^2934^1:7:1
 @q^2971^1:4:0
@@ -835,6 +845,7 @@ GoldScout-export 11^5kti5uk6drsy^32
 @q^3923^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
+@q^3932^1:12:0
 @q^3937^0:4:0
 @q^3942^0:4:0
 @q^3943^0:4:0
@@ -853,6 +864,8 @@ GoldScout-export 11^5kti5uk6drsy^32
 @q^4087^2:2:0
 @q^4092^0:15:0
 @q^4093^0:15:0
+@q^4096^1:15:0
+@q^4097^0:15:0
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
@@ -2125,6 +2138,9 @@ GoldScout-export 11^5kti5uk6drsy^32
 @a^690^147:1
 @a^691^84:15
 @a^1120^154:2
+@a^1492^285:1
+@a^1516^246:1
+@a^1557^246:8,266:6
 @a^1561^265:6,285:1
 @a^1562^265:11
 @a^1907^244:3,264:1
@@ -2259,6 +2275,8 @@ GoldScout-export 11^5kti5uk6drsy^32
 @a^272096^170:2,189:1
 @a^272116^190:1
 @t^691^6:276
+@t^1516^1:91
+@t^1557^14:853
 @t^1561^6:213
 @t^1562^11:450
 @t^1907^4:110
@@ -2367,6 +2385,9 @@ GoldScout-export 11^5kti5uk6drsy^32
 @f^1446^0^6^284^3820:1:2,13422:2:2,21151:1:2,21228:2:2^174:6
 @f^2548^0^10^286^13422:10:22^292:2,312:8
 @s^883^1^2934:1:1
+@s^1511^2^2799:2:2
+@s^1514^1^2797:1:1
+@s^1557^17^2799:10:10,4096:9:9,4097:1:1
 @s^1984^17^117:1:1,1368:1:1,1376:2:2,1378:1:1,2210:1:1,2934:2:2,3363:1:1,4865:7:7,7098:8:8
 @s^1985^15^117:3:3,2934:1:1,4865:4:4,7098:8:8
 @s^1995^16^4757:6:6,4776:1:1,6889:13:18,7096:2:2,7097:2:2
