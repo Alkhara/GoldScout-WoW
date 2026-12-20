@@ -1,4 +1,4 @@
-GoldScout-export 11^or633w0napor^17
+GoldScout-export 11^or633w0napor^18
 669^1^0^42^42^1434^0.4649^0.4114^1^Skullsplitter Hunter^^
 672^1^0^44^44^1434^0.4438^0.4471^1^Skullsplitter Spiritchaser^^
 675^1^0^42^42^1434^0.4207^0.4580^1^Venture Co. Foreman^1630:1:1^
@@ -91,6 +91,7 @@ GoldScout-export 11^or633w0napor^17
 11519^1^0^0^0^0^0.0000^0.0000^0^^273007:1:1^
 12922^3^0^42^43^1434^0.3210^0.8659^3^Imp Minion^^
 16093^2^0^60^60^1454^0.3382^0.3749^2^Spectral Stalker^^
+250283^1^0^10^11^1420^0.1474^0.5293^1^Vile Fin Attacker^779:1:1^
 250868^1^0^6^6^2521^0.3861^0.4427^1^Vuldren^^
 250926^13^0^3^4^2521^0.3978^0.2681^13^Scrawny Ursera^1368:1:1,1372:1:1,2211:1:1,7073:5:5,7074:2:2,251918:6:6,251925:7:7^
 250937^12^0^4^4^2521^0.3671^0.2529^12^Ursera Scavenger^1367:1:1,1370:1:1,1377:1:1,1378:1:1,2656:1:1,4496:1:1,7073:1:1,7074:1:1,251925:7:7^
@@ -135,11 +136,13 @@ GoldScout-export 11^or633w0napor^17
 257916^1^0^43^44^2548^0.7922^0.3780^1^Eastsea Bombardier^^
 258491^1^0^42^42^2548^0.6567^0.2141^1^Kronk^^
 263380^1^0^42^42^2548^0.5743^0.4353^1^Ghostmaw^770:1:1,5128:1:1,271828:1:1^
+271080^1^0^10^10^1420^0.1561^0.5553^1^Blightsculler^118:1:1,779:1:1,5523:1:1,5572:1:1^
 271712^1^0^6^6^2521^0.3881^0.5379^1^Cloudrunner^4757:1:1^
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^770^Pointy Crocolisk Tooth
 @i^774^Malachite
+@i^779^Shiny Seashell
 @i^1177^Oil of Olaf
 @i^1181^Scroll of Spirit
 @i^1367^Ragged Leather Boots
@@ -244,7 +247,9 @@ GoldScout-export 11^or633w0napor^17
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
 @i^5469^Strider Meat
+@i^5523^Small Barnacled Clam
 @i^5569^Seaweed
+@i^5572^Small Green Pouch
 @i^5637^Large Fang
 @i^5785^Thick Murloc Scale
 @i^6149^Greater Mana Potion
@@ -359,6 +364,7 @@ GoldScout-export 11^or633w0napor^17
 @q^159^1:0:0
 @q^770^0:15:0
 @q^774^2:7:1
+@q^779^0:15:0
 @q^1177^1:0:0
 @q^1181^1:0:0
 @q^1367^0:4:0
@@ -463,7 +469,9 @@ GoldScout-export 11^or633w0napor^17
 @q^5429^0:15:0
 @q^5431^0:15:0
 @q^5469^1:7:1
+@q^5523^1:7:0
 @q^5569^0:15:0
+@q^5572^1:1:0
 @q^5637^1:7:1
 @q^5785^1:7:1
 @q^6149^1:0:0
@@ -577,6 +585,7 @@ GoldScout-export 11^or633w0napor^17
 @m^1413^The Barrens
 @m^1416^Alterac Mountains
 @m^1418^Badlands
+@m^1420^Tirisfal Glades
 @m^1425^The Hinterlands
 @m^1434^Stranglethorn Vale
 @m^1444^Feralas
@@ -1924,6 +1933,7 @@ GoldScout-export 11^or633w0napor^17
 @a^10928^204:1,306:1,326:1,346:1
 @a^12922^345:1,346:2
 @a^16093^146:2
+@a^250283^202:1
 @a^250868^167:1
 @a^250926^107:7,108:6
 @a^250937^87:4,107:8
@@ -1968,6 +1978,7 @@ GoldScout-export 11^or633w0napor^17
 @a^257916^155:1
 @a^258491^93:1
 @a^263380^171:1
+@a^271080^223:1
 @a^271712^207:1
 @t^669^1:9
 @t^672^1:2
@@ -2022,6 +2033,7 @@ GoldScout-export 11^or633w0napor^17
 @t^10928^4:457
 @t^12922^2:153
 @t^16093^1:1
+@t^250283^1:53
 @t^250868^1:54
 @t^250926^13:491
 @t^250937^12:175
@@ -2092,4 +2104,5 @@ GoldScout-export 11^or633w0napor^17
 @s^259046^2^770:1:1,4304:1:1
 @s^263380^1^4304:1:1
 @s^268831^1^4304:1:1
+@r^271080^rare
 @l^0^enUS

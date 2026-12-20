@@ -1,4 +1,4 @@
-GoldScout-export 11^dbaq2r4b7y1s^40
+GoldScout-export 11^dbaq2r4b7y1s^41
 3^3^0^24^25^1431^0.2477^0.3524^3^Flesh Eater^2592:2:3,5529:2:2^
 40^10^0^6^7^1429^0.5510^0.6033^10^Kobold Miner^2589:3:3,4536:1:1^
 43^2^0^7^7^1429^0.6010^0.4805^2^Mine Spider^1476:2:2,5465:1:1^
@@ -33,7 +33,9 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 694^1^0^33^34^1434^0.3427^0.1454^1^Bloodscalp Axe Thrower^^
 702^2^0^33^34^1434^0.3158^0.1396^2^Bloodscalp Scavenger^248692:1:1^
 705^2^0^1^1^1426^0.2989^0.7394^2^Ragged Young Wolf^750:2:2,1370:1:1,2654:1:1,4865:1:1,7074:1:1^
-707^1^0^1^1^1426^0.2993^0.7467^1^Rockjaw Trogg^^
+707^8^0^1^2^1426^0.2986^0.7494^8^Rockjaw Trogg^117:1:1,1366:1:1,2589:1:1,2651:1:1^
+708^1^0^3^3^1426^0.2449^0.7141^1^Small Crag Boar^117:1:1,2654:1:1^
+724^6^0^2^2^1426^0.3017^0.7566^6^Burly Rockjaw Trogg^159:1:1,1372:1:1,1380:1:1,2589:4:4^
 787^1^0^27^27^1431^0.1657^0.3719^1^Skeletal Healer^^
 832^1^0^19^19^1436^0.4295^0.4294^1^Dust Devil^2091:1:1^
 833^1^0^11^12^1436^0.5115^0.3476^1^Coyote Packleader^2673:1:1,3300:1:1^
@@ -111,7 +113,9 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 255772^1^0^36^37^2548^0.1791^0.6851^1^Redridge Trapper^4306:1:2^
 260803^2^0^27^28^1437^0.5188^0.6450^2^Highland Spider^1074:2:2,6605:1:1^
 271460^1^0^32^32^1437^0.5157^0.1719^1^Modr^280396:1:1^
+@i^117^Tough Jerky
 @i^118^Minor Healing Potion
+@i^159^Refreshing Spring Water
 @i^422^Dwarven Mild
 @i^555^Rough Vulture Feathers
 @i^729^Stringy Vulture Meat
@@ -139,8 +143,12 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @i^1274^Hops
 @i^1288^Large Venom Sac
 @i^1364^Ragged Leather Vest
+@i^1366^Ragged Leather Pants
 @i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
+@i^1377^Frayed Gloves
 @i^1378^Frayed Pants
+@i^1380^Frayed Robe
 @i^1394^Driftwood Club
 @i^1412^Crude Bastard Sword
 @i^1433^Patchwork Armor
@@ -183,6 +191,8 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @i^2643^Loose Chain Bracers
 @i^2644^Loose Chain Cloak
 @i^2648^Loose Chain Vest
+@i^2651^Flimsy Chain Bracers
+@i^2652^Flimsy Chain Cloak
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
@@ -266,6 +276,7 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @i^6889^Small Egg
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7098^Splintered Tusk
 @i^8146^Wicked Claw
 @i^8365^Raw Mithril Head Trout
 @i^9742^Simple Cord
@@ -311,7 +322,9 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @i^262889^Sealed Expert's Writ
 @i^267474^Galeswept Forestshroom
 @i^280396^Heart of Modr
+@q^117^1:0:0
 @q^118^1:0:0
+@q^159^1:0:0
 @q^422^1:0:0
 @q^555^0:15:0
 @q^729^1:7:1
@@ -339,8 +352,12 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @q^1274^1:12:0
 @q^1288^1:7:1
 @q^1364^0:4:0
+@q^1366^0:4:0
 @q^1370^0:4:0
+@q^1372^0:4:0
+@q^1377^0:4:0
 @q^1378^0:4:0
+@q^1380^0:4:0
 @q^1394^2:2:0
 @q^1412^0:2:0
 @q^1433^0:4:0
@@ -383,6 +400,8 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @q^2643^0:4:0
 @q^2644^0:4:0
 @q^2648^0:4:0
+@q^2651^0:4:0
+@q^2652^0:4:0
 @q^2654^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
@@ -466,6 +485,7 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @q^6889^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7098^0:15:0
 @q^8146^1:7:1
 @q^8365^1:7:1
 @q^9742^1:4:0
@@ -1250,7 +1270,9 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @a^694^46:1
 @a^702^46:2
 @a^705^285:2
-@a^707^285:1
+@a^707^285:2,286:2,305:3,306:1
+@a^708^284:1
+@a^724^286:1,305:3,306:2
 @a^787^143:1
 @a^832^168:1
 @a^833^130:1
@@ -1358,7 +1380,9 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @t^683^1:410
 @t^702^1:47
 @t^705^1:148
-@t^707^1:7
+@t^707^7:194
+@t^708^1:517
+@t^724^6:209
 @t^787^1:20
 @t^833^1:35
 @t^930^2:883
@@ -1427,6 +1451,7 @@ GoldScout-export 11^dbaq2r4b7y1s^40
 @s^686^5^3685:2:2,4461:4:4,12184:2:2
 @s^704^1^750:1:1,4865:1:1
 @s^705^7^750:5:5,1378:1:1,2656:1:1,4865:5:5,7073:3:3,7074:2:2
+@s^708^7^117:1:1,1377:1:1,2652:1:1,4865:6:6,7098:2:2
 @s^736^2^1687:1:1,5637:1:1
 @s^1052^1^4306:1:2
 @s^1085^5^1687:2:2,8146:1:1,12202:3:3

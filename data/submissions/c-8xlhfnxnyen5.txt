@@ -1,4 +1,4 @@
-GoldScout-export 11^8xlhfnxnyen5^91
+GoldScout-export 11^8xlhfnxnyen5^96
 742^6^0^41^42^1435^0.6136^0.5563^6^Green Wyrmkin^3928:1:1,5803:2:2,248690:1:1^
 743^2^0^42^43^1435^0.7259^0.6768^2^Wyrmkin Dreamwalker^^
 744^15^0^42^43^1435^0.7021^0.4873^15^Green Scalebane^1645:2:2,5803:4:4^
@@ -74,8 +74,9 @@ GoldScout-export 11^8xlhfnxnyen5^91
 5481^6^0^47^48^1446^0.2888^0.6452^6^Thistleshrub Dew Collector^2447:1:1,8428:1:1,8429:2:2,8430:2:2,10286:1:1^
 5485^5^0^49^50^1446^0.2886^0.6420^5^Thistleshrub Rootshaper^^
 5490^3^0^48^49^1446^0.2909^0.6523^3^Gnarled Thistleshrub^4608:1:1,10286:1:1^
-5645^1^0^42^43^1446^0.3873^0.2169^1^Sandfury Hideskinner^^
-5646^2^0^42^44^1446^0.3924^0.2114^2^Sandfury Axe Thrower^1645:1:1,13029:1:1^
+5645^7^0^42^43^1446^0.4233^0.2272^7^Sandfury Hideskinner^1520:1:1,4338:1:2,4599:1:1,6149:1:1,14258:1:1^
+5646^7^0^42^44^1446^0.4179^0.2278^7^Sandfury Axe Thrower^1520:3:3,1645:1:1,4306:1:3,4338:2:5,8151:1:1,13029:1:1^
+5647^9^0^43^44^1446^0.4238^0.2357^9^Sandfury Firecaller^1520:5:5,4338:2:2,4599:1:1,14601:1:1,15168:1:1^
 5648^9^0^0^0^0^0.0000^0.0000^0^^1520:1:1,3430:1:1,4019:1:1,4306:2:5,4637:1:1,9523:2:2^
 5649^23^0^0^0^0^0.0000^0.0000^0^^1520:5:5,3430:1:1,3928:1:1,4306:5:7,4338:1:3,4599:1:1,4637:1:1,7910:1:1,8151:2:2,8749:1:1,9523:3:3,14839:1:1,14949:1:1,248692:1:1^
 5650^27^0^0^0^0^0.0000^0.0000^0^^1520:6:6,1645:1:1,3864:1:1,4022:1:1,4306:2:6,4338:4:8,8151:2:2,9523:6:6,11988:1:1,14657:1:1,15370:1:1,248690:1:1^
@@ -1341,6 +1342,7 @@ GoldScout-export 11^8xlhfnxnyen5^91
 @i^14227^Ironweb Spider Silk
 @i^14250^Lunar Slippers of the Hierophant
 @i^14256^Felcloth
+@i^14258^Bloodwoven Cord of the Owl
 @i^14293^Arachnidian Circlet of Fire Protection
 @i^14301^Bonecaster's Bindings of the Channeler
 @i^14320^Resplendent Bracelets of the Channeler
@@ -1363,6 +1365,7 @@ GoldScout-export 11^8xlhfnxnyen5^91
 @i^14538^Deadwalker Mantle
 @i^14541^Barovian Family Sword
 @i^14576^Ebon Hilt of Marduk
+@i^14601^Warden's Wraps
 @i^14611^Bloodmail Hauberk
 @i^14622^Deathbone Gauntlets
 @i^14623^Deathbone Legguards
@@ -1394,6 +1397,7 @@ GoldScout-export 11^8xlhfnxnyen5^91
 @i^14963^High Chief's Pauldrons of Healing
 @i^15005^Primal Bands
 @i^15167^Imposing Bandana of the Bear
+@i^15168^Imposing Pants of the Eagle
 @i^15184^Praetorian Gloves of the Elder
 @i^15218^Crystal Sword of the Bear
 @i^15219^Dimensional Blade of Shadow Protection
@@ -2457,6 +2461,7 @@ GoldScout-export 11^8xlhfnxnyen5^91
 @q^14227^1:7:1
 @q^14250^2:4:0
 @q^14256^1:7:1
+@q^14258^2:4:0
 @q^14293^2:4:0
 @q^14301^2:4:0
 @q^14320^2:4:0
@@ -2479,6 +2484,7 @@ GoldScout-export 11^8xlhfnxnyen5^91
 @q^14538^3:4:0
 @q^14541^3:2:0
 @q^14576^3:2:0
+@q^14601^2:4:0
 @q^14611^3:4:0
 @q^14622^3:4:0
 @q^14623^3:4:0
@@ -2510,6 +2516,7 @@ GoldScout-export 11^8xlhfnxnyen5^91
 @q^14963^2:4:0
 @q^15005^1:4:0
 @q^15167^2:4:0
+@q^15168^2:4:0
 @q^15184^2:4:0
 @q^15218^2:2:0
 @q^15219^2:2:0
@@ -3921,8 +3928,9 @@ GoldScout-export 11^8xlhfnxnyen5^91
 @a^5481^245:2,246:2,265:2
 @a^5485^245:3,265:2
 @a^5490^246:1,265:2
-@a^5645^87:1
-@a^5646^87:2
+@a^5645^87:1,88:6
+@a^5646^87:2,88:5
+@a^5647^88:9
 @a^5840^187:2,208:2
 @a^5843^169:3,189:1,207:3,208:4,209:1
 @a^5844^187:1,189:1,190:2,207:1,209:4,228:5,229:1
@@ -4202,6 +4210,9 @@ GoldScout-export 11^8xlhfnxnyen5^91
 @t^1769^4:148
 @t^1778^11:643
 @t^2350^1:222
+@t^5645^3:152
+@t^5646^5:1072
+@t^5647^7:488
 @t^6200^326:12603
 @t^6201^282:10838
 @t^6202^344:11547

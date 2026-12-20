@@ -1,4 +1,4 @@
-GoldScout-export 11^4owybl5tyjtg^17
+GoldScout-export 11^4owybl5tyjtg^18
 48^13^0^21^22^1431^0.7826^0.7019^13^Skeletal Warrior^1750:1:1,2378:7:7,2592:1:2,4306:2:2,6581:1:1,211854:1:1^
 95^6^0^11^12^1436^0.4544^0.2084^6^Defias Smuggler^1498:1:1,2589:4:9^
 121^6^0^15^16^1436^0.3765^0.7300^6^Defias Pathstalker^2589:2:4,7997:1:1^
@@ -27,6 +27,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 590^12^0^13^14^1436^0.3560^0.5670^12^Defias Looter^2589:4:8,6556:1:1,9747:2:2^
 615^7^0^23^24^1433^0.3173^0.1280^7^Blackrock Tracker^954:1:1,1205:1:1,2592:1:2^
 628^2^0^24^25^1431^0.6882^0.3413^2^Black Ravager^1015:1:1,211854:1:1,262888:1:1^
+702^1^0^33^34^1434^0.3185^0.1171^1^Bloodscalp Scavenger^213546:1:1^
 785^3^0^28^29^1431^0.1535^0.3638^3^Skeletal Warder^^
 787^8^0^26^27^1431^0.1603^0.3829^8^Skeletal Healer^1205:2:2,4306:1:2,281146:1:1^
 909^8^0^25^26^1431^0.4594^0.7518^8^Defias Night Blade^422:1:1,2592:3:4,4306:1:1,7997:1:1,8186:1:1^
@@ -111,6 +112,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 @i^1498^Calico Gloves
 @i^1502^Warped Leather Belt
 @i^1598^Rot Blossom
+@i^1686^Bristly Whisker
 @i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
 @i^1750^Linked Chain Gloves
@@ -212,6 +214,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 @i^9816^Fortified Shield of Spirit
 @i^9827^Scaled Leather Belt of the Bandit
 @i^11983^Chrome Ring of Arcane Protection
+@i^12202^Tiger Meat
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^211784^Scroll: WUBBA WUBBA
@@ -222,6 +225,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 @i^248686^Waylaid Crate: Journeyman Herbs
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248689^Waylaid Crate: Journeyman Curiosities
+@i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^249427^Pristine Leather
 @i^262888^Sealed Journeyman's Writ
 @i^275895^Fading Echo
@@ -258,6 +262,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 @q^1498^0:4:0
 @q^1502^0:4:0
 @q^1598^1:12:0
+@q^1686^0:15:0
 @q^1696^0:15:0
 @q^1697^0:15:0
 @q^1750^0:4:0
@@ -359,6 +364,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 @q^9816^2:4:0
 @q^9827^2:4:0
 @q^11983^2:4:0
+@q^12202^1:7:1
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^211784^1:0:0
@@ -369,6 +375,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 @q^248686^1:0:1
 @q^248688^1:0:1
 @q^248689^1:0:1
+@q^248690^1:0:1
 @q^249427^2:7:1
 @q^262888^3:0:0
 @q^275895^0:15:0
@@ -382,6 +389,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 @m^1426^Dun Morogh
 @m^1431^Duskwood
 @m^1433^Redridge Mountains
+@m^1434^Stranglethorn Vale
 @m^1436^Westfall
 @m^1437^Wetlands
 @m^1453^Stormwind City
@@ -1662,6 +1670,7 @@ GoldScout-export 11^4owybl5tyjtg^17
 @a^590^185:4,186:3,268:5
 @a^615^26:1,44:1,46:4,67:1
 @a^628^133:1,153:1
+@a^702^46:1
 @a^785^122:1,143:2
 @a^787^123:1,142:1,143:3,163:3
 @a^909^263:1,309:3,310:4
@@ -1759,6 +1768,8 @@ GoldScout-export 11^4owybl5tyjtg^17
 @s^122^2^2592:2:4
 @s^565^1^1015:1:1
 @s^628^32^1015:12:12,2318:7:10,2319:5:5,3301:8:8,3402:7:7,5635:2:2
+@s^681^2^12202:1:1,248690:1:1
+@s^736^1^1686:1:1
 @s^923^16^783:1:1,1015:6:6,2318:3:5,2319:1:1,3301:3:3,3402:3:3,211855:1:1,248688:1:1
 @s^930^17^878:1:1,1081:8:8,2251:9:9,3174:6:6,4428:5:5,11983:1:1
 @s^1017^1^2319:1:1
