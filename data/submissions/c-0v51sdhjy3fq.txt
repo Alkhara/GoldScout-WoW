@@ -1,5 +1,6 @@
-GoldScout-export 11^0v51sdhjy3fq^14
+GoldScout-export 11^0v51sdhjy3fq^15
 232^1^0^23^23^1424^0.3297^0.3661^1^Farmer Ray^4538:1:1^
+686^1^0^35^36^1434^0.3036^0.2437^1^Lashtail Raptor^4461:1:1,248691:1:1^
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13964:1:1,16731:1:1^
 2248^17^0^30^31^1424^0.4469^0.3082^17^Cave Yeti^3708:1:1,3771:1:1,5637:1:1,15231:1:1^
 2249^11^0^31^32^1424^0.4378^0.3111^11^Ferocious Yeti^8747:1:1,262889:1:1^
@@ -203,6 +204,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @i^1288^Large Venom Sac
 @i^1464^Buzzard Talon
 @i^1485^Pitchfork
+@i^1696^Curved Raptor Talon
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1707^Stormwind Brie
@@ -239,6 +241,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @i^3399^Vulture Talon
 @i^3404^Buzzard Wing
 @i^3496^Mountain Lion Blood
+@i^3685^Raptor Egg
 @i^3688^Bloodstone Oval
 @i^3689^Bloodstone Marble
 @i^3690^Bloodstone Shard
@@ -275,6 +278,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4460^Ripped Wing Webbing
+@i^4461^Raptor Hide
 @i^4538^Snapvine Watermelon
 @i^4542^Moist Cornbread
 @i^4552^Smooth Stone Chip
@@ -347,6 +351,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @i^11402^Sleek Bat Pelt
 @i^11416^Delicate Ribcage
 @i^12037^Mystery Meat
+@i^12184^Raptor Flesh
 @i^12223^Meaty Bat Wing
 @i^12382^Key to the City
 @i^12735^Frayed Abomination Stitching
@@ -481,6 +486,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @q^1288^1:7:1
 @q^1464^0:15:0
 @q^1485^0:2:0
+@q^1696^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1707^1:0:0
@@ -517,6 +523,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @q^3399^0:15:0
 @q^3404^1:7:1
 @q^3496^1:12:0
+@q^3685^1:7:1
 @q^3688^1:12:0
 @q^3689^1:12:0
 @q^3690^1:12:0
@@ -553,6 +560,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4460^0:15:0
+@q^4461^1:7:1
 @q^4538^1:0:0
 @q^4542^1:0:0
 @q^4552^0:15:0
@@ -625,6 +633,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @q^11402^0:15:0
 @q^11416^0:15:0
 @q^12037^1:7:1
+@q^12184^1:7:1
 @q^12223^1:7:1
 @q^12382^2:13:0
 @q^12735^2:12:0
@@ -1718,6 +1727,7 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @c^279990^
 @c^286152^
 @a^232^146:1
+@a^686^86:1
 @a^2248^108:5,128:6,129:6
 @a^2249^108:1,128:9,129:1
 @a^2250^246:1,287:1,288:2
@@ -1934,6 +1944,9 @@ GoldScout-export 11^0v51sdhjy3fq^14
 @t^228610^4:152
 @f^1434^0^6^300^3820:3:6,6359:1:1,21150:1:1,21151:1:1^106:6
 @f^1446^0^4^300^3820:1:2,21151:1:1,21228:2:2^93:4
+@s^686^15^1696:2:2,2319:2:2,3685:7:7,4234:2:2,4461:5:5,5637:1:1,12184:6:6
+@s^856^2^3685:1:1,4234:1:1
+@s^1152^1^4234:1:1
 @s^2248^38^2319:27:27,4232:1:1,4234:7:7,4235:1:1
 @s^2249^24^1710:1:1,2319:7:7,4234:13:13,4235:1:1
 @s^2250^7^2319:2:2,4234:4:4
