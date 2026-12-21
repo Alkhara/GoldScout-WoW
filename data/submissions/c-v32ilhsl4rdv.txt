@@ -1,4 +1,4 @@
-GoldScout-export 6^v32ilhsl4rdv^89
+GoldScout-export 6^v32ilhsl4rdv^90
 92^3^0^39^40^1418^0.1456^0.3386^3^Rock Elemental^4552:1:1,4627:3:3,4784:2:2,7067:1:1,7912:3:3,8150:1:1^
 114^2^0^14^15^1436^0.3735^0.5119^2^Harvest Watcher^732:1:1,1274:1:1,4359:1:1^
 215^1^0^24^24^1431^0.2015^0.6704^1^Defias Night Runner^2592:1:1^
@@ -66,6 +66,9 @@ GoldScout-export 6^v32ilhsl4rdv^89
 1708^5^0^0^0^0^0.0000^0.0000^0^^1206:1:1,2589:1:5,2592:1:2,4708:1:1,274092:1:1^
 1711^1^0^0^0^0^0.0000^0.0000^0^^2592:1:3^
 1715^2^0^0^0^0^0.0000^0.0000^0^^4306:1:1,248687:1:1^
+1783^12^0^50^51^1422^0.4720^0.7530^12^Skeletal Flayer^8948:2:2,12840:3:3,14047:2:3,213547:1:1^
+1784^2^0^51^52^1422^0.3800^0.5560^2^Skeletal Sorcerer^3975:1:1,12840:1:1^
+1791^11^0^50^52^1422^0.4896^0.7536^11^Slavering Ghoul^12840:6:6,14047:4:8^
 1907^32^0^43^44^1434^0.2537^0.6091^32^Naga Explorer^2725:1:1,2732:1:1,4019:1:1,4029:10:10,4424:1:1,7973:13:13,17058:12:12^
 2243^1^0^36^37^1416^0.5596^0.2923^1^Syndicate Sentry^^
 2246^4^0^38^39^1416^0.3907^0.1736^4^Syndicate Assassin^1710:1:1,5113:2:2^
@@ -257,6 +260,7 @@ GoldScout-export 6^v32ilhsl4rdv^89
 9318^6^0^47^49^1427^0.4881^0.3090^6^Incendosaur^5128:3:3,5133:3:3^
 9377^2^0^33^34^1441^0.7709^0.5682^2^Swirling Vortex^7069:2:2,213545:1:1^
 9683^2^0^49^50^1449^0.6648^0.6831^2^Lar'korwi Mate^11018:1:1,11509:2:2,12184:1:1^
+11075^1^0^53^53^1422^0.3680^0.5805^1^Cauldron Lord Bilemaw^13194:1:1^
 11560^8^0^38^39^2652^0.3611^0.2962^8^Centaur Spectre^15849:8:8^
 11577^15^0^35^37^1443^0.5950^0.5142^15^Whirlwind Stormwalker^3037:1:1,3832:1:1,7069:12:12,213546:1:1,262889:1:1^
 12046^1^0^49^49^1446^0.4110^0.5740^1^Gor'marok the Ravager^4338:1:1^
@@ -442,6 +446,7 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @i^3962^Thick Leather Boots
 @i^3966^Thick Leather Pants
 @i^3967^Thick Leather Shoulderpads
+@i^3975^Smooth Leather Shoulderpads
 @i^3986^Protective Pavise
 @i^3989^Blocking Targe
 @i^4000^Overlinked Chain Belt
@@ -611,6 +616,7 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @i^8749^Crochet Hat
 @i^8750^Thick Leather Hat
 @i^8766^Morning Glory Dew
+@i^8948^Dried King Bolete
 @i^8973^Thick Yeti Hide
 @i^9246^Firebeard's Head
 @i^9247^Hatecrest Naga Scale
@@ -661,7 +667,9 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @i^12206^Tender Crab Meat
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
+@i^12840^Minion's Scourgestone
 @i^13134^Belt of the Gladiator
+@i^13194^Felstone Field Cauldron Key
 @i^13443^Superior Mana Potion
 @i^13816^Fine Longsword
 @i^14047^Runecloth
@@ -877,6 +885,7 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @q^3962^0:4:0
 @q^3966^0:4:0
 @q^3967^0:4:0
+@q^3975^0:4:0
 @q^3986^0:4:0
 @q^3989^0:4:0
 @q^4000^0:4:0
@@ -1046,6 +1055,7 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @q^8749^0:4:0
 @q^8750^0:4:0
 @q^8766^1:0:0
+@q^8948^1:0:0
 @q^8973^1:12:0
 @q^9246^1:12:0
 @q^9247^1:12:0
@@ -1096,7 +1106,9 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @q^12206^1:7:1
 @q^12207^1:7:1
 @q^12208^1:7:1
+@q^12840^1:12:0
 @q^13134^3:4:0
+@q^13194^1:12:0
 @q^13443^1:0:0
 @q^13816^0:2:0
 @q^14047^1:7:1
@@ -1199,6 +1211,7 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @m^1417^Arathi Highlands
 @m^1418^Badlands
 @m^1419^Blasted Lands
+@m^1422^Western Plaguelands
 @m^1425^The Hinterlands
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
@@ -1640,6 +1653,9 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @a^1564^204:1,306:2,325:1
 @a^1565^345:2,346:5
 @a^1653^345:1,346:3,366:3
+@a^1783^227:2,309:1,310:4,329:5
+@a^1784^207:1,227:1
+@a^1791^207:1,309:4,310:6
 @a^1907^224:3,225:6,244:11,245:12
 @a^2243^111:1
 @a^2246^67:3,87:1
@@ -1831,6 +1847,7 @@ GoldScout-export 6^v32ilhsl4rdv^89
 @a^9318^89:1,108:1,129:1,130:2,150:1
 @a^9377^234:1,235:1
 @a^9683^253:1,293:1
+@a^11075^227:1
 @a^11560^107:7,127:1
 @a^11577^171:1,172:1,191:2,192:1,211:5,212:1,232:4
 @a^12046^228:1
