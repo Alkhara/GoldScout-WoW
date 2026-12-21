@@ -1,4 +1,4 @@
-GoldScout-export 11^wgtq51aedsct^5
+GoldScout-export 11^wgtq51aedsct^6
 7523^2^0^54^55^1452^0.5276^0.4091^2^Suffering Highborne^^
 7524^2^0^55^56^1452^0.5375^0.4284^2^Anguished Highborne^8948:1:1^
 9045^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -63,6 +63,7 @@ GoldScout-export 11^wgtq51aedsct^5
 11444^1^0^0^0^0^0.0000^0.0000^0^^14309:1:1^
 11448^2^0^0^0^0^0.0000^0.0000^0^^14047:2:8,18333:1:1^
 11450^2^0^0^0^0^0.0000^0.0000^0^^^
+11746^32^0^56^58^1451^0.2431^0.1310^32^Desert Rumbler^4784:15:15,7067:12:12,7075:9:9,7076:2:2,7912:3:3,8150:2:2,15660:1:1^
 14323^1^0^0^0^0^0.0000^0.0000^0^^18463:1:1^
 249790^1^0^0^0^0^0.0000^0.0000^0^^278206:1:1,278209:1:1^
 250076^1^0^0^0^0^0.0000^0.0000^0^^278217:1:1,279484:1:1^
@@ -72,9 +73,15 @@ GoldScout-export 11^wgtq51aedsct^5
 @i^3969^Smooth Leather Belt
 @i^3973^Smooth Leather Gloves
 @i^4585^Dripping Spider Mandible
+@i^4784^Lifeless Stone
 @i^6530^Nightcrawlers
+@i^7067^Elemental Earth
+@i^7075^Core of Earth
+@i^7076^Essence of Earth
+@i^7912^Solid Stone
 @i^8080^Light Plate Chestpiece
 @i^8146^Wicked Claw
+@i^8150^Deeprock Salt
 @i^8288^Arcane Pads
 @i^8766^Morning Glory Dew
 @i^8948^Dried King Bolete
@@ -115,6 +122,7 @@ GoldScout-export 11^wgtq51aedsct^5
 @i^14504^Pattern: Runecloth Shoulders
 @i^15278^Solstice Staff of the Bear
 @i^15288^Blasthorn Bow of the Bandit
+@i^15660^Impenetrable Breastplate of the Bandit
 @i^15730^Pattern: Red Dragonscale Breastplate
 @i^16663^Blood of the Black Dragon Champion
 @i^16672^Gauntlets of Elements
@@ -145,9 +153,15 @@ GoldScout-export 11^wgtq51aedsct^5
 @q^3969^0:4:0
 @q^3973^0:4:0
 @q^4585^0:15:0
+@q^4784^0:15:0
 @q^6530^1:0:0
+@q^7067^1:7:1
+@q^7075^1:7:1
+@q^7076^2:7:1
+@q^7912^1:7:1
 @q^8080^0:4:0
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8288^2:4:0
 @q^8766^1:0:0
 @q^8948^1:0:0
@@ -188,6 +202,7 @@ GoldScout-export 11^wgtq51aedsct^5
 @q^14504^2:9:0
 @q^15278^2:2:0
 @q^15288^2:2:0
+@q^15660^2:4:0
 @q^15730^3:9:0
 @q^16663^1:12:0
 @q^16672^3:4:0
@@ -213,6 +228,7 @@ GoldScout-export 11^wgtq51aedsct^5
 @q^278217^4:2:0
 @q^279484^4:4:0
 @q^279519^4:4:0
+@m^1451^Silithus
 @m^1452^Winterspring
 @c^2844^
 @c^2845^
@@ -723,8 +739,10 @@ GoldScout-export 11^wgtq51aedsct^5
 @c^285281^
 @a^7523^150:1,170:1
 @a^7524^170:2
+@a^11746^24:3,44:10,45:11,64:6,65:2
 @t^7523^2:71
 @t^7524^1:109
+@t^11746^30:2815
 @s^9096^1^10149:1:1
 @s^9097^1^16735:1:1
 @s^9216^1^12219:1:1
@@ -742,4 +760,5 @@ GoldScout-export 11^wgtq51aedsct^5
 @s^10400^1^14047:1:3
 @s^10413^1^1074:1:1
 @s^11450^1^14047:1:4
+@s^11746^34^4784:30:30,7912:11:18,8150:12:12
 @l^0^enUS
