@@ -1,4 +1,4 @@
-GoldScout-export 11^wkskg9grtpu7^54
+GoldScout-export 11^wkskg9grtpu7^56
 232^1^0^23^23^1424^0.3289^0.3602^1^Farmer Ray^4998:1:1^
 587^16^0^33^34^1434^0.3223^0.1728^16^Bloodscalp Warrior^1519:5:5,1708:1:1,2730:1:1,2742:1:1,2751:1:1,3385:1:1,3771:2:2,3901:2:2,3915:5:5,4306:6:10^
 588^9^0^34^35^1434^0.2438^0.1189^9^Bloodscalp Scout^3915:2:2,4306:6:7,213545:1:1,262889:1:1^
@@ -291,8 +291,11 @@ GoldScout-export 11^wkskg9grtpu7^54
 12940^1^0^22^22^1440^0.0991^0.2711^1^Vorsha the Lasher^^
 13019^1^0^33^33^1443^0.5528^0.2979^1^Burning Blade Seer^4306:1:1,15750:1:1^
 13602^1^0^36^36^1416^0.3922^0.7312^1^The Abominable Greench^17662:1:1^
+256433^5^0^32^33^2548^0.3878^0.6122^5^Woodworker^4306:1:1,213546:1:1^
+256434^25^0^37^38^2548^0.3888^0.6171^25^Turner's Mill Lumberjack^3817:1:1,4306:8:17,4338:2:2,15929:1:1,263972:11:11^
 260429^1^0^39^39^1434^0.4331^0.2038^1^Venture Co. Agent^^
 262397^15^0^36^38^1434^0.2327^0.2833^15^Brinescale Skirmisher^1645:1:1,4603:1:1,5524:4:4,7458:1:1,17058:4:4,270305:10:10^
+263343^6^0^37^38^2548^0.6646^0.5523^6^Low Plains Buzzard^^
 264079^3^0^27^28^1412^0.3302^0.0909^3^Gloomrise Hatchling^3167:3:3^
 264081^8^0^28^28^1412^0.3299^0.0944^8^Gloomrise Spinner^878:4:4,1081:3:3,3931:1:1,273181:3:3^
 264082^2^0^30^30^1412^0.3342^0.0753^2^Broodmother Valraxx^4306:2:5,273658:1:1^
@@ -312,6 +315,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @i^1206^Moss Agate
 @i^1210^Shadowgem
 @i^1288^Large Venom Sac
+@i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1485^Pitchfork
 @i^1519^Bloodscalp Ear
@@ -396,6 +400,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @i^3385^Lesser Mana Potion
 @i^3399^Vulture Talon
 @i^3402^Soft Patch of Fur
+@i^3404^Buzzard Wing
 @i^3467^Dull Iron Key
 @i^3476^Gray Bear Tongue
 @i^3477^Creeper Ichor
@@ -522,6 +527,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @i^5796^Encrusted Tail Fin
 @i^5810^Fresh Carcass
 @i^5811^Frostmaw's Mane
+@i^5829^Razor-sharp Beak
 @i^5830^Kenata's Head
 @i^5831^Fardel's Head
 @i^5832^Marcel's Head
@@ -578,6 +584,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^11416^Delicate Ribcage
+@i^11418^Hollow Wing Bone
 @i^11994^Coral Band of Regeneration
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
@@ -605,6 +612,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @i^15878^Rackmore's Silver Key
 @i^15881^Rackmore's Golden Key
 @i^15892^Slayer's Shield
+@i^15929^Nightsky Orb
 @i^15973^Watcher's Star of the Falcon
 @i^16304^Shadumbra's Head
 @i^16312^Incendrites
@@ -642,7 +650,9 @@ GoldScout-export 11^wkskg9grtpu7^54
 @i^256037^Grass Clippings
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
+@i^263972^Woodworker's Axe
 @i^270305^Brinescale Trident
+@i^271793^Plains Buzzard Feather
 @i^273001^Gloomrise Toxin Sample
 @i^273181^Crystalline Silk
 @i^273658^Bloody Parchment
@@ -662,6 +672,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @q^1206^2:7:1
 @q^1210^2:7:1
 @q^1288^1:7:1
+@q^1464^0:15:0
 @q^1477^1:0:0
 @q^1485^0:2:0
 @q^1519^1:12:0
@@ -746,6 +757,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @q^3385^1:0:0
 @q^3399^0:15:0
 @q^3402^0:15:0
+@q^3404^1:7:1
 @q^3467^1:13:0
 @q^3476^1:12:0
 @q^3477^1:12:0
@@ -872,6 +884,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @q^5796^1:12:0
 @q^5810^1:12:0
 @q^5811^1:12:0
+@q^5829^0:15:0
 @q^5830^1:12:0
 @q^5831^1:12:0
 @q^5832^1:12:0
@@ -928,6 +941,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^11416^0:15:0
+@q^11418^0:15:0
 @q^11994^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
@@ -955,6 +969,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @q^15878^1:12:0
 @q^15881^1:12:0
 @q^15892^2:4:0
+@q^15929^2:4:0
 @q^15973^2:4:0
 @q^16304^2:12:0
 @q^16312^1:12:0
@@ -992,7 +1007,9 @@ GoldScout-export 11^wkskg9grtpu7^54
 @q^256037^0:15:0
 @q^262888^3:0:0
 @q^262889^3:0:0
+@q^263972^1:12:0
 @q^270305^1:12:0
+@q^271793^1:12:0
 @q^273001^1:12:0
 @q^273181^1:12:0
 @q^273658^1:15:0
@@ -1011,6 +1028,7 @@ GoldScout-export 11^wkskg9grtpu7^54
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
 @m^1454^Orgrimmar
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -1760,8 +1778,11 @@ GoldScout-export 11^wkskg9grtpu7^54
 @a^12940^101:1
 @a^13019^111:1
 @a^13602^287:1
+@a^256433^228:1,247:2,248:1,267:1
+@a^256434^227:4,228:2,247:10,248:5,267:4
 @a^260429^88:1
 @a^262397^104:13,105:2
+@a^263343^213:4,233:1,253:1
 @a^264079^26:3
 @a^264081^26:8
 @a^264082^26:2
@@ -1933,8 +1954,11 @@ GoldScout-export 11^wkskg9grtpu7^54
 @t^12347^1:21
 @t^12922^1:41
 @t^13019^1:59
+@t^256433^4:191
+@t^256434^24:992
 @t^260429^1:44
 @t^262397^14:708
+@t^263343^5:553
 @t^269175^4:80
 @s^681^3^1686:1:1,1687:1:1,12202:2:2
 @s^682^5^1686:2:2,1687:1:1,5637:1:1,8146:1:1,12202:2:2
@@ -1967,4 +1991,6 @@ GoldScout-export 11^wkskg9grtpu7^54
 @s^4342^2^770:1:1,3667:2:2
 @s^4681^1^4583:1:1
 @s^9377^1^213545:1:1
+@s^263343^10^1464:5:5,3404:2:2,5829:1:1,11418:1:1,12037:6:6,271793:6:6
+@s^270664^1^4585:1:1
 @l^0^enUS
