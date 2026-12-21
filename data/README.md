@@ -83,6 +83,8 @@ Mobs left out of farm rankings, however good their drops look:
 
 - rare spawns: mobs a player's game called rare (export version 11 and later),
   plus a short list players confirmed by hand;
+- on the same list, mobs that only give their loot in an event: Stormwind Royal
+  Guards, some of whom turn into dragonkin you can skin;
 - one-off mobs: named quest targets and single spawns nobody farms. At least 7
   players with 1,000+ kills in all have killed one, most of them only once, and
   nobody more than 6 times (`one_off_mobs` in tools/merge_data.py). Dungeon mobs

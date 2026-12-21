@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **Stormwind Royal Guards are no longer a dragonscale farm:** some of them turn into dragonkin in Onyxia's Stormwind event and can be skinned then, but nobody can farm that. They're left out of the Farm tab unless you tick **Show rare spawns**.
+
 ## v0.12.114
 
 - **Unlearned professions leave the Craft tab:** GoldScout kept listing the recipes of a profession you had unlearned. They now go as soon as you unlearn it. Learn it again and open its window once to bring them up to date.
