@@ -1,4 +1,4 @@
-GoldScout-export 11^kue3nb6avufb^155
+GoldScout-export 11^kue3nb6avufb^157
 92^4^0^39^40^1418^0.1499^0.3388^4^Rock Elemental^4553:4:4,4784:3:3,7912:1:2^
 587^3^0^33^34^1434^0.2924^0.1940^3^Bloodscalp Warrior^1520:1:1,2592:1:3^
 588^9^0^34^35^1434^0.2563^0.1037^9^Bloodscalp Scout^2749:1:1,3901:2:2,4055:1:1,4306:4:4^
@@ -488,6 +488,8 @@ GoldScout-export 11^kue3nb6avufb^155
 7034^2^0^51^52^1428^0.7831^0.4521^2^Firegut Ogre Mage^14047:1:2^
 7076^1^0^0^0^0^0.0000^0.0000^0^^4338:1:2^
 7079^2^0^0^0^0^0.0000^0.0000^0^^7070:1:1,9451:2:8,9453:1:1,9454:1:1^
+7153^2^0^48^49^1448^0.4818^0.9179^2^Deadwood Warrior^4338:1:2^
+7154^3^0^48^49^1448^0.4857^0.9130^3^Deadwood Gardener^6149:1:1,14666:1:1,14847:1:1^
 7175^1^0^0^0^0^0.0000^0.0000^0^^^
 7206^1^0^0^0^0^0.0000^0.0000^0^^9410:1:1^
 7246^15^0^0^0^0^0.0000^0.0000^0^^1520:2:2,3928:2:2,4306:3:7,4338:1:2,8151:2:2,9242:1:1,9523:4:4,14270:1:1,15618:1:1^
@@ -565,6 +567,7 @@ GoldScout-export 11^kue3nb6avufb^155
 8996^40^0^0^0^1446^0.6154^0.3442^19^Voidwalker Minion^^
 9336^1^0^19^19^1413^0.5999^0.0410^1^Boss Copperplug^2592:1:2,11147:1:1^
 9456^1^0^20^20^1413^0.4432^0.2812^1^Warlord Krom'zar^^
+9464^1^0^51^51^1448^0.4766^0.9419^1^Overlord Ror^15879:1:1^
 9523^5^0^15^16^1413^0.4421^0.2814^5^Kolkar Stormseer^^
 9524^8^0^16^17^1413^0.4423^0.2817^8^Kolkar Invader^1815:1:1,2589:1:2,2592:2:3,6663:1:1^
 10356^1^0^10^10^1420^0.4005^0.4227^1^Bayne^2672:1:1,283462:1:1^
@@ -1503,7 +1506,9 @@ GoldScout-export 11^kue3nb6avufb^155
 @i^14562^Prospector's Chestpiece
 @i^14564^Prospector's Mitts
 @i^14590^Hawkeye's Bracers
+@i^14666^Keeper's Gloves
 @i^14766^Enduring Breeches
+@i^14847^Sunscale Belt
 @i^14897^Saltstone Gauntlets of the Champion
 @i^14906^Brutish Belt of Spirit
 @i^14956^Bloodforged Bindings of the Wolf
@@ -1540,6 +1545,7 @@ GoldScout-export 11^kue3nb6avufb^155
 @i^15618^Bonelink Wall Shield of the Gorilla
 @i^15632^Formidable Cape of Intellect
 @i^15798^Chipped Ogre Teeth
+@i^15879^Overlord Ror's Claw
 @i^15934^Sage's Stave of the Eagle
 @i^15945^Runic Stave
 @i^15970^Native Branch of the Whale
@@ -2485,7 +2491,9 @@ GoldScout-export 11^kue3nb6avufb^155
 @q^14562^2:4:0
 @q^14564^2:4:0
 @q^14590^2:4:0
+@q^14666^2:4:0
 @q^14766^2:4:0
+@q^14847^2:4:0
 @q^14897^2:4:0
 @q^14906^2:4:0
 @q^14956^2:4:0
@@ -2522,6 +2530,7 @@ GoldScout-export 11^kue3nb6avufb^155
 @q^15618^2:4:0
 @q^15632^2:4:0
 @q^15798^0:15:0
+@q^15879^1:12:0
 @q^15934^2:4:0
 @q^15945^2:4:0
 @q^15970^2:4:0
@@ -2756,6 +2765,7 @@ GoldScout-export 11^kue3nb6avufb^155
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1447^Azshara
+@m^1448^Felwood
 @m^1449^Un'Goro Crater
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -3902,6 +3912,8 @@ GoldScout-export 11^kue3nb6avufb^155
 @a^6570^132:1
 @a^7033^194:1,195:1
 @a^7034^195:2
+@a^7153^369:2
+@a^7154^349:1,369:2
 @a^7670^132:1,172:2
 @a^7732^208:4
 @a^7767^287:1
@@ -3931,6 +3943,7 @@ GoldScout-export 11^kue3nb6avufb^155
 @a^8996^132:14,152:4,153:1
 @a^9336^11:1
 @a^9456^108:1
+@a^9464^369:1
 @a^9523^108:5
 @a^9524^108:8
 @a^10356^168:1
