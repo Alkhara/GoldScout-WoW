@@ -1,4 +1,4 @@
-GoldScout-export 11^9fuh522bj2o8^3
+GoldScout-export 11^9fuh522bj2o8^4
 1787^2^0^54^55^1422^0.4563^0.6797^2^Skeletal Executioner^7972:1:1,12840:2:2,14047:1:1^
 1789^1^0^55^56^1422^0.4607^0.6819^1^Skeletal Acolyte^^
 1795^1^0^55^56^1422^0.4759^0.7192^1^Searing Ghoul^12840:1:1,14047:1:1^
@@ -10,10 +10,14 @@ GoldScout-export 11^9fuh522bj2o8^3
 11873^1^0^60^60^1422^0.4570^0.6902^1^Spectral Attendant^8766:1:1,12841:1:1^
 @i^3730^Big Bear Meat
 @i^4460^Ripped Wing Webbing
+@i^6308^Raw Bristle Whisker Catfish
+@i^6310^19 Pound Catfish
+@i^6358^Oily Blackmouth
 @i^6444^Forked Tongue
 @i^6826^Brilliant Scale
 @i^7972^Ichor of Undeath
 @i^8146^Wicked Claw
+@i^8365^Raw Mithril Head Trout
 @i^8766^Morning Glory Dew
 @i^11408^Bear Jaw
 @i^11409^Bear Flank
@@ -22,14 +26,20 @@ GoldScout-export 11^9fuh522bj2o8^3
 @i^12444^Uncracked Chillwind Horn
 @i^12840^Minion's Scourgestone
 @i^12841^Invader's Scourgestone
+@i^13758^Raw Redgill
+@i^13759^Raw Nightfin Snapper
 @i^14047^Runecloth
 @i^15746^Pattern: Chimeric Leggings
 @q^3730^1:7:1
 @q^4460^0:15:0
+@q^6308^1:7:1
+@q^6310^1:15:0
+@q^6358^1:7:1
 @q^6444^0:15:0
 @q^6826^0:15:0
 @q^7972^1:7:1
 @q^8146^1:7:1
+@q^8365^1:7:1
 @q^8766^1:0:0
 @q^11408^0:15:0
 @q^11409^0:15:0
@@ -38,10 +48,13 @@ GoldScout-export 11^9fuh522bj2o8^3
 @q^12444^1:12:0
 @q^12840^1:12:0
 @q^12841^1:12:0
+@q^13758^1:7:1
+@q^13759^1:7:1
 @q^14047^1:7:1
 @q^15746^2:9:0
 @m^1422^Western Plaguelands
 @m^1428^Burning Steppes
+@m^1445^Dustwallow Marsh
 @m^1452^Winterspring
 @c^118^
 @c^858^
@@ -332,6 +345,9 @@ GoldScout-export 11^9fuh522bj2o8^3
 @c^279949^
 @c^279950^
 @c^279951^
+@c^279965^
+@c^279966^
+@c^279967^
 @c^279968^
 @c^279989^
 @c^280306^
@@ -360,6 +376,8 @@ GoldScout-export 11^9fuh522bj2o8^3
 @t^7446^2:399
 @t^7448^6:792
 @t^7449^4:563
+@f^1422^0^24^137^6358:3:3,8365:3:3,13758:14:14,13759:4:4^266:24
+@f^1445^0^62^113^6308:18:18,6310:1:1,8365:43:43^127:62
 @s^7443^1^3730:1:1,11408:1:1
 @s^7446^9^3730:2:2,8146:1:1,11408:4:4,11409:3:3,11410:2:2,11411:3:3
 @s^7448^5^6444:2:2,6826:3:3

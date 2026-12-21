@@ -1,4 +1,4 @@
-GoldScout-export 11^e8mfmsapmgdi^53
+GoldScout-export 11^e8mfmsapmgdi^54
 6^17^0^1^2^1429^0.4818^0.3694^17^Kobold Vermin^159:1:1,755:4:4,1364:1:1,1366:1:1,1367:1:1,1378:1:1,2210:1:1,2589:4:4,3363:1:1,3365:1:1,4536:3:3,247839:2:2^
 69^2^0^2^2^1429^0.4930^0.3810^2^Timber Wolf^750:2:2,7073:1:1,7074:1:1^
 257^3^0^3^3^1429^0.4811^0.3693^3^Kobold Worker^755:1:1,1369:1:1,4536:1:1,247834:1:1^
@@ -330,10 +330,12 @@ GoldScout-export 11^e8mfmsapmgdi^53
 6513^4^0^51^52^1449^0.6209^0.1798^4^Un'Goro Stomper^^
 6514^2^0^50^51^1449^0.6193^0.1729^2^Un'Goro Gorilla^2799:1:1,4099:1:1,11478:2:2^
 6516^2^0^52^53^1449^0.6219^0.1804^2^Un'Goro Thunderer^2799:1:1,4099:1:1,11480:2:2^
-6518^1^0^53^53^1449^0.4718^0.1554^1^Tar Lurker^8766:1:1,12803:1:1^
-6519^1^0^53^53^1449^0.4912^0.1789^1^Tar Lord^13463:1:1^
+6517^4^0^50^51^1449^0.5195^0.3206^4^Tar Beast^11018:2:2^
+6518^12^0^52^54^1449^0.4782^0.2020^12^Tar Lurker^8766:2:2,8845:2:2,10286:2:2,11018:3:3,11834:3:3,12803:2:2,13821:1:1^
+6519^12^0^53^54^1449^0.4839^0.1991^12^Tar Lord^3944:1:1,3950:1:1,8766:1:1,8948:1:1,10286:2:2,11018:1:1,13463:2:2,13824:1:1^
 6520^5^0^53^54^1449^0.5184^0.4526^5^Scorching Elemental^4787:1:1,11829:5:5^
 6521^3^0^54^55^1449^0.5037^0.5162^3^Living Blaze^4787:1:1,7077:1:1,11829:3:3^
+6527^4^0^51^52^1449^0.5804^0.3299^4^Tar Creeper^3914:1:1,8766:1:1,11834:2:2^
 6547^1^0^0^0^0^0.0000^0.0000^0^^^
 6551^1^0^52^52^1449^0.5376^0.8323^1^Gorishi Wasp^11018:1:1,11837:1:1^
 6553^1^0^51^51^1449^0.4951^0.8389^1^Gorishi Reaver^^
@@ -793,6 +795,7 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @i^3864^Citrine
 @i^3879^Paw of Sin'Dall
 @i^3901^Bloodscalp Tusk
+@i^3914^Journeyman's Backpack
 @i^3918^Singing Crystal Shard
 @i^3923^Water Elemental Bracers
 @i^3927^Fine Aged Cheddar
@@ -803,6 +806,8 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @i^3940^Crochet Gloves
 @i^3941^Crochet Pants
 @i^3943^Crochet Vest
+@i^3944^Twill Belt
+@i^3950^Twill Shoulderpads
 @i^3963^Thick Leather Bracers
 @i^3965^Thick Leather Gloves
 @i^3966^Thick Leather Pants
@@ -1019,6 +1024,8 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @i^8766^Morning Glory Dew
 @i^8831^Purple Lotus
 @i^8839^Blindweed
+@i^8845^Ghost Mushroom
+@i^8948^Dried King Bolete
 @i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
 @i^8973^Thick Yeti Hide
@@ -1095,6 +1102,7 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @i^11829^Un'Goro Ash
 @i^11830^Webbed Diemetradon Scale
 @i^11831^Webbed Pterrordax Scale
+@i^11834^Super Sticky Tar
 @i^11837^Gorishi Scent Gland
 @i^11995^Ivory Band of the Monkey
 @i^11996^Basalt Ring of Regeneration
@@ -1125,7 +1133,9 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @i^13760^Raw Sunscale Salmon
 @i^13815^Some Rune
 @i^13819^Balanced War Axe
+@i^13821^Bulky Maul
 @i^13823^Stout War Staff
+@i^13824^Recurve Long Bow
 @i^14047^Runecloth
 @i^14178^Watcher's Cap of Intellect
 @i^14180^Watcher's Jerkin of Stamina
@@ -1535,6 +1545,7 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @q^3864^2:7:1
 @q^3879^1:12:0
 @q^3901^1:12:0
+@q^3914^1:1:0
 @q^3918^1:12:0
 @q^3923^1:12:0
 @q^3927^1:0:0
@@ -1545,6 +1556,8 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @q^3940^0:4:0
 @q^3941^0:4:0
 @q^3943^0:4:0
+@q^3944^0:4:0
+@q^3950^0:4:0
 @q^3963^0:4:0
 @q^3965^0:4:0
 @q^3966^0:4:0
@@ -1761,6 +1774,8 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @q^8766^1:0:0
 @q^8831^1:7:1
 @q^8839^1:7:1
+@q^8845^1:7:1
+@q^8948^1:0:0
 @q^8952^1:0:0
 @q^8953^1:0:0
 @q^8973^1:12:0
@@ -1837,6 +1852,7 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @q^11829^1:12:0
 @q^11830^1:12:0
 @q^11831^1:12:0
+@q^11834^1:12:0
 @q^11837^1:12:0
 @q^11995^2:4:0
 @q^11996^2:4:0
@@ -1867,7 +1883,9 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @q^13760^1:7:1
 @q^13815^1:12:0
 @q^13819^0:2:0
+@q^13821^0:2:0
 @q^13823^0:2:0
+@q^13824^0:2:0
 @q^14047^1:7:1
 @q^14178^2:4:0
 @q^14180^2:4:0
@@ -3674,10 +3692,12 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @a^6513^72:4
 @a^6514^72:2
 @a^6516^72:2
-@a^6518^69:1
-@a^6519^69:1
+@a^6517^109:1,129:1,132:1,149:1
+@a^6518^68:3,69:3,89:2,90:3,110:1
+@a^6519^68:1,69:7,89:1,110:3
 @a^6520^170:2,189:1,190:2
 @a^6521^191:1,209:1,229:1
+@a^6527^129:1,132:3
 @a^6551^330:1
 @a^6553^329:1
 @a^7033^154:1,174:2,194:1,195:3,215:2,235:1
@@ -4027,9 +4047,12 @@ GoldScout-export 11^e8mfmsapmgdi^53
 @t^6513^4:251
 @t^6514^1:40
 @t^6516^1:31
-@t^6518^1:72
+@t^6517^4:254
+@t^6518^12:1094
+@t^6519^9:515
 @t^6520^1:267
 @t^6521^3:251
+@t^6527^4:634
 @t^6551^1:507
 @t^6553^1:118
 @t^7033^7:285
