@@ -1,4 +1,4 @@
-GoldScout-export 11^kb0i1n11eq15^80
+GoldScout-export 11^kb0i1n11eq15^81
 92^6^0^39^40^1418^0.2530^0.5568^6^Elémentaire de roche^3864:1:1,4553:4:4,4627:3:3,4784:2:2,7067:1:1,7848:1:1,7912:3:5,8150:1:1^
 597^1^0^36^36^1434^0.2321^0.0957^1^Berserker Bloodscalp^3771:1:1^
 660^2^0^37^37^1434^0.2319^0.0835^2^Sorcier-docteur Bloodscalp^4306:1:1^
@@ -383,9 +383,13 @@ GoldScout-export 11^kb0i1n11eq15^80
 6505^1^0^48^49^1449^0.6799^0.7782^1^Ravasaure^^
 6509^1^0^48^49^1449^0.7444^0.4278^1^Flagellant Pétale-de-sang^4607:1:1,4608:1:1,10286:1:1^
 6510^1^0^51^52^1449^0.5658^0.2969^1^Ecorcheur Pétale-de-sang^10286:1:1,11018:1:1,262890:1:1^
+6513^3^0^51^52^1449^0.6670^0.1639^3^Marteleur d'Un'Goro^^
+6514^3^0^50^51^1449^0.6539^0.1723^3^Gorille d'Un'Goro^^
+6516^3^0^52^53^1449^0.6720^0.1417^3^Foudroyeur d'Un'Goro^2799:1:1,4558:1:1,11480:2:2^
 6517^7^0^50^50^1449^0.4866^0.3312^7^Bête du goudron^4608:1:1,10286:2:2,11018:2:2,11834:2:2^
 6518^10^0^52^54^1449^0.5045^0.2419^10^Rôdeur du goudron^2449:1:1,10286:1:1,11018:2:2,11834:2:2,13446:2:2^
 6519^11^0^53^54^1449^0.4960^0.2269^11^Seigneur du goudron^8766:1:1,8836:1:1,8948:1:1,10286:3:3,11018:1:1,11834:5:5^
+6520^1^0^54^54^1449^0.4960^0.4630^1^Elémentaire de brûlure^7068:1:1^
 6521^1^0^54^54^1449^0.4993^0.5327^1^Brasier vivant^4787:1:1^
 6527^6^0^51^52^1449^0.4966^0.3169^6^Rampeur du goudron^3999:1:1,10286:3:3,11018:1:1,11834:3:3^
 6555^1^0^52^52^1449^0.4580^0.8838^1^Tunnelière Gorishi^11837:1:1^
@@ -917,6 +921,7 @@ GoldScout-export 11^kb0i1n11eq15^80
 @i^4553^Morceau de pierre délabré
 @i^4554^Pierre polie brillante
 @i^4555^Epaisse queue écailleuse
+@i^4558^Tonneau vide
 @i^4561^Tomahawk de scalp du gorille
 @i^4566^Solide bâton de guerre du loup
 @i^4569^Marteau fidèle de puissance
@@ -1101,6 +1106,7 @@ GoldScout-export 11^kb0i1n11eq15^80
 @i^6826^Ecaille brillante
 @i^6986^Lotus cramoisi
 @i^7067^Terre élémentaire
+@i^7068^Feu élémentaire
 @i^7072^Ecaille de naga
 @i^7073^Croc brisé
 @i^7074^Griffes émoussées
@@ -1242,6 +1248,8 @@ GoldScout-export 11^kb0i1n11eq15^80
 @i^11474^Oeuf de Fée fléchetteuse
 @i^11477^Griffe blanche de ravasaure
 @i^11478^Peau de gorille d'Un'Goro
+@i^11479^Peau de Marteleur d'Un'Goro
+@i^11480^Peau de Foudroyeur d'Un'Goro
 @i^11509^Glande de phéromone de ravasaure
 @i^11830^Ecaille étoilée de dimeurtrodon
 @i^11831^Ecaille étoilée de pterreurdactyle
@@ -1379,6 +1387,7 @@ GoldScout-export 11^kb0i1n11eq15^80
 @i^248693^Caisse détournée : textiles d'expert
 @i^248694^Caisse détournée : curiosités d'expert
 @i^248698^Caisse détournée : textiles d'artisan
+@i^248699^Caisse détournée : curiosités d'artisan
 @i^248702^Caisse détournée : étoffes d'apprenti
 @i^248703^Caisse détournée : lingots d'apprenti
 @i^248704^Caisse détournée : composants d'apprenti
@@ -1778,6 +1787,7 @@ GoldScout-export 11^kb0i1n11eq15^80
 @q^4553^0:15:0
 @q^4554^0:15:0
 @q^4555^0:15:0
+@q^4558^0:15:0
 @q^4561^2:2:0
 @q^4566^2:2:0
 @q^4569^2:2:0
@@ -1962,6 +1972,7 @@ GoldScout-export 11^kb0i1n11eq15^80
 @q^6826^0:15:0
 @q^6986^0:15:0
 @q^7067^1:7:1
+@q^7068^1:7:1
 @q^7072^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
@@ -2103,6 +2114,8 @@ GoldScout-export 11^kb0i1n11eq15^80
 @q^11474^1:15:0
 @q^11477^1:12:0
 @q^11478^1:12:0
+@q^11479^1:12:0
+@q^11480^1:12:0
 @q^11509^1:12:0
 @q^11830^1:12:0
 @q^11831^1:12:0
@@ -2240,6 +2253,7 @@ GoldScout-export 11^kb0i1n11eq15^80
 @q^248693^1:0:1
 @q^248694^1:0:1
 @q^248698^1:0:1
+@q^248699^1:0:1
 @q^248702^2:0:1
 @q^248703^2:0:1
 @q^248704^2:0:1
@@ -4001,9 +4015,13 @@ GoldScout-export 11^kb0i1n11eq15^80
 @a^6505^313:1
 @a^6509^174:1
 @a^6510^111:1
+@a^6513^53:1,73:2
+@a^6514^72:1,73:2
+@a^6516^53:3
 @a^6517^129:4,131:1,149:2
 @a^6518^69:1,89:2,90:3,109:1,110:3
 @a^6519^68:1,69:2,89:1,90:1,109:1,110:5
+@a^6520^189:1
 @a^6521^209:1
 @a^6527^109:1,129:4,131:1
 @a^6555^349:1
@@ -4376,6 +4394,9 @@ GoldScout-export 11^kb0i1n11eq15^80
 @t^5766^3:63
 @t^5822^1:3
 @t^5837^1:59
+@t^6513^2:103
+@t^6514^3:315
+@t^6516^3:74
 @t^6517^6:217
 @t^6518^10:542
 @t^6519^10:597
@@ -4479,7 +4500,9 @@ GoldScout-export 11^kb0i1n11eq15^80
 @s^6510^3^4606:1:1,4608:1:1,11018:1:1
 @s^6511^2^4606:1:1,4608:1:1
 @s^6512^1^11018:1:1
-@s^6514^2^4096:2:2,11478:2:2
+@s^6513^4^2799:2:2,4099:3:3,11479:2:2,248699:1:1
+@s^6514^6^4096:4:4,4099:1:1,11018:2:2,11478:2:2
+@s^6516^2^2799:1:1,4099:1:1,11018:1:1
 @s^6553^2^6302:2:2,11018:1:1
 @s^6554^2^6300:2:2
 @s^6555^2^6300:1:1,6302:1:1,11018:1:1
