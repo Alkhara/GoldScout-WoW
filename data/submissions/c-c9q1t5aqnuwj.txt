@@ -1,4 +1,4 @@
-GoldScout-export 6^c9q1t5aqnuwj^11
+GoldScout-export 6^c9q1t5aqnuwj^12
 1111^7^0^21^22^1437^0.5076^0.6205^7^Leech Stalker^1081:4:4,2251:3:3,3174:5:5,3182:2:2,4428:2:2^
 1765^3^0^10^11^1421^0.4715^0.4608^3^Worg^2672:3:3^
 2529^2^0^0^0^0^0.0000^0.0000^0^^248689:1:1^
@@ -17,9 +17,17 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 3886^1^0^0^0^0^0.0000^0.0000^0^^1292:1:1^
 3887^1^0^0^0^0^0.0000^0.0000^0^^6323:1:1^
 3927^1^0^0^0^0^0.0000^0.0000^0^^3748:1:1^
+4020^1^0^23^23^1442^0.4935^0.3636^1^Sap Beast^^
 4040^6^0^21^22^1437^0.5191^0.6266^6^Cave Stalker^1081:3:3,2251:1:1,3174:2:2,4428:2:2^
+4051^4^0^24^24^1442^0.3588^0.1304^4^Cenarion Botanist^2592:2:4,4306:1:1,9767:1:1^
+4053^6^0^23^24^1442^0.3640^0.1258^6^Daughter of Cenarius^929:1:1,2589:1:1^
+4057^4^0^24^25^1442^0.3719^0.1329^4^Son of Cenarius^1778:1:1,2589:1:3^
+4093^9^0^25^26^1441^0.4792^0.4186^9^Galak Wrangler^1205:1:1,2592:2:3,4306:1:1^
+4094^11^0^24^25^1441^0.4814^0.4133^11^Galak Scout^3385:1:1,4306:3:4^
+4096^11^0^24^25^1441^0.4784^0.4143^11^Galak Windchaser^4306:4:5,211784:1:1^
 4097^1^0^26^26^1441^0.1767^0.2222^1^Galak Stormer^^
 4099^2^0^27^27^1441^0.2086^0.2236^2^Galak Marauder^1205:1:1,3770:1:1,4306:1:1^
+4119^1^0^27^29^1441^0.5626^0.5017^1^Elder Cloud Serpent^14378:1:1^
 4128^5^0^22^23^1413^0.4904^0.7889^5^Hecklefang Stalker^3402:1:1^
 4248^1^0^27^27^1441^0.2398^0.2373^1^Pesterhide Hyena^3402:1:1^
 4249^1^0^28^29^1441^0.1736^0.2210^1^Pesterhide Snarler^5635:1:1^
@@ -74,6 +82,7 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @i^730^Murloc Eye
 @i^770^Pointy Crocolisk Tooth
 @i^878^Fist-sized Spinneret
+@i^929^Healing Potion
 @i^955^Scroll of Intellect
 @i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
@@ -91,6 +100,7 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @i^1764^Canvas Shoes
 @i^1766^Canvas Cloak
 @i^1775^Brocade Gloves
+@i^1778^Brocade Vest
 @i^1784^Cross-stitched Pants
 @i^1796^Rawhide Boots
 @i^1816^Unbalanced Axe
@@ -154,17 +164,20 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @i^6909^Strike of the Hydra
 @i^7092^Pattern: Hands of Darkness
 @i^7608^Seer's Fine Stein
+@i^9767^Greenweave Sandals of Holy Wrath
 @i^11081^Formula: Enchant Shield - Lesser Protection
 @i^11995^Ivory Band of the Whale
 @i^12037^Mystery Meat
 @i^14157^Pagan Mantle
 @i^14160^Pagan Bands of Intellect
 @i^14171^Buccaneer's Pants of Stamina
+@i^14378^Sanguine Mantle
 @i^15269^Massive Battle Axe of the Tiger
 @i^15311^Feral Harness of the Owl
 @i^16782^Strange Water Globe
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
+@i^211784^Scroll: WUBBA WUBBA
 @i^211853^Scroll: VOCE WELL
 @i^248682^Waylaid Crate: Apprentice Herbs
 @i^248688^Waylaid Crate: Journeyman Textiles
@@ -184,6 +197,7 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @q^730^1:7:1
 @q^770^0:15:0
 @q^878^0:7:0
+@q^929^1:0:0
 @q^955^1:0:0
 @q^1074^0:15:0
 @q^1081^1:7:1
@@ -201,6 +215,7 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @q^1764^0:4:0
 @q^1766^0:4:0
 @q^1775^0:4:0
+@q^1778^0:4:0
 @q^1784^0:4:0
 @q^1796^0:4:0
 @q^1816^0:2:0
@@ -264,17 +279,20 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @q^6909^3:2:0
 @q^7092^2:9:0
 @q^7608^2:4:0
+@q^9767^2:4:0
 @q^11081^2:9:0
 @q^11995^2:4:0
 @q^12037^1:7:1
 @q^14157^1:4:0
 @q^14160^2:4:0
 @q^14171^2:4:0
+@q^14378^2:4:0
 @q^15269^2:2:0
 @q^15311^2:4:0
 @q^16782^2:12:0
 @q^17056^1:15:1
 @q^17057^1:15:0
+@q^211784^1:0:0
 @q^211853^1:0:0
 @q^248682^1:0:1
 @q^248688^1:0:1
@@ -950,6 +968,7 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @c^263507^
 @c^263509^
 @c^263512^
+@c^266149^
 @c^267341^
 @c^273884^
 @c^273885^
@@ -983,6 +1002,7 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @c^273937^
 @c^273938^
 @c^273939^
+@c^274490^
 @c^274971^
 @c^274976^
 @c^275610^
@@ -1061,9 +1081,17 @@ GoldScout-export 6^c9q1t5aqnuwj^11
 @a^3238^309:3
 @a^3249^309:3
 @a^3712^122:1
+@a^4020^149:1
 @a^4040^250:6
+@a^4051^46:1,47:3
+@a^4053^47:6
+@a^4057^47:4
+@a^4093^169:9
+@a^4094^169:11
+@a^4096^169:11
 @a^4097^83:1
 @a^4099^84:2
+@a^4119^211:1
 @a^4128^309:5
 @a^4248^84:1
 @a^4249^83:1
