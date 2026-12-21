@@ -700,7 +700,7 @@ end
 function Engine:Crafts()
   local settings = ns.db.settings
   local rows = {}
-  for _, profession in pairs(ns.cdb.recipes) do
+  for _, profession in pairs(ns.Professions:Recipes()) do
     for recipeID, recipe in pairs(profession.list or {}) do
       local output = recipe.out
       if output then
@@ -812,7 +812,7 @@ function Engine:Flips()
 end
 
 function Engine:HasRecipes()
-  return ns.cdb ~= nil and next(ns.cdb.recipes) ~= nil
+  return ns.cdb ~= nil and next(ns.Professions:Recipes()) ~= nil
 end
 
 ---------------------------------------------------------------------------

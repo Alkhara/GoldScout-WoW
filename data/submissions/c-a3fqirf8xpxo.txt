@@ -1,4 +1,4 @@
-GoldScout-export 11^a3fqirf8xpxo^118
+GoldScout-export 11^a3fqirf8xpxo^119
 3^8^0^24^25^1431^0.2370^0.3658^8^Flesh Eater^884:4:4,929:1:1,6530:1:1,9806:1:1,211854:1:1^
 6^28^0^1^2^1429^0.4869^0.3660^28^Kobold Vermin^159:3:3,755:9:9,1364:1:1,1370:1:1,1372:1:1,1376:1:1,2210:1:1,2589:6:6,2652:1:1,4536:2:2,247834:2:2,247839:1:1^
 30^4^0^5^6^1429^0.3887^0.6729^4^Forest Spider^1476:3:3,2590:1:1^
@@ -241,6 +241,10 @@ GoldScout-export 11^a3fqirf8xpxo^118
 2241^14^0^33^34^1416^0.5254^0.7478^14^Syndicate Thief^1707:1:1,2290:1:1,2592:1:3,3782:1:1,4306:4:5,5113:1:1^
 2248^16^0^30^31^1424^0.4443^0.2903^16^Cave Yeti^1710:1:1,3210:1:1,3720:5:5,3771:1:1,3792:1:1,5637:1:1,6407:1:1^
 2249^9^0^31^32^1424^0.4387^0.2969^9^Ferocious Yeti^3720:5:5,9835:1:1^
+2250^1^0^32^32^1416^0.3930^0.7249^1^Mountain Yeti^^
+2251^7^0^33^34^1416^0.4217^0.6544^7^Giant Yeti^3771:1:1,5637:1:1^
+2252^81^0^34^35^1416^0.4825^0.4591^81^Crushridge Ogre^937:1:1,1708:3:3,1710:3:3,2592:5:9,3385:1:1,3771:1:1,3784:1:1,3798:1:1,3807:1:1,4306:23:31,8746:1:1,9871:1:1,213545:1:1,248691:1:1^
+2253^50^0^35^36^1416^0.4833^0.4519^50^Crushridge Brute^2289:1:1,2592:1:1,3771:4:4,4306:15:23,9886:1:1,213543:1:1,213545:1:1,213547:1:1^
 2324^5^0^13^14^1439^0.3989^0.5246^5^Blackwood Windtalker^1503:1:1,2589:2:6,211785:1:1^
 2354^2^0^22^23^1424^0.5033^0.4335^2^Vicious Gray Bear^3730:1:1,11407:1:1^
 2369^6^0^30^31^1424^0.5643^0.6673^6^Daggerspine Shorehunter^929:1:1,3797:1:1,17057:3:3,17058:3:3^
@@ -1251,6 +1255,7 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @i^893^Dire Wolf Fang
 @i^897^Madwolf Bracers
 @i^929^Healing Potion
+@i^937^Black Duskwood Staff
 @i^954^Scroll of Strength
 @i^981^Bernice's Necklace
 @i^1006^Brass Collar
@@ -1628,6 +1633,7 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @i^3802^Hardened Leather Bracers
 @i^3804^Hardened Leather Gloves
 @i^3806^Hardened Leather Shoulderpads
+@i^3807^Hardened Leather Tunic
 @i^3810^Double Mail Bracers
 @i^3811^Double-Stitched Cloak
 @i^3814^Double Mail Shoulderpads
@@ -2085,8 +2091,8 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @i^9844^Conjurer's Vest of the Sorcerer
 @i^9850^Conjurer's Mantle of the Whale
 @i^9870^Renegade Circlet of the Beast
-@i^9871^Renegade Leggings of the Tiger
-@i^9886^Huntsman's Bands of Spirit
+@i^9871^Renegade Leggings of Power
+@i^9886^Huntsman's Bands of the Eagle
 @i^9906^Royal Sash of Nature Protection
 @i^9907^Royal Boots of the Whale
 @i^9931^Brigade Girdle of the Owl
@@ -2633,6 +2639,7 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248690^Waylaid Crate: Earthly Expert Herbs
+@i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
@@ -2904,6 +2911,7 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @q^893^0:15:0
 @q^897^2:4:0
 @q^929^1:0:0
+@q^937^3:2:0
 @q^954^1:0:0
 @q^981^1:12:0
 @q^1006^1:12:0
@@ -3281,6 +3289,7 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @q^3802^0:4:0
 @q^3804^0:4:0
 @q^3806^0:4:0
+@q^3807^0:4:0
 @q^3810^0:4:0
 @q^3811^0:4:0
 @q^3814^0:4:0
@@ -4286,6 +4295,7 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @q^248688^1:0:1
 @q^248689^1:0:1
 @q^248690^1:0:1
+@q^248691^1:0:1
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
@@ -6216,6 +6226,10 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @a^2241^271:7,309:1,329:6
 @a^2248^108:10,128:3,129:3
 @a^2249^108:5,128:3,129:1
+@a^2250^287:1
+@a^2251^248:4,267:3
+@a^2252^129:11,130:3,148:4,149:13,150:9,169:8,209:2,210:6,229:9,230:1,249:15
+@a^2253^129:4,130:1,148:3,149:8,150:4,169:13,209:1,210:4,229:3,230:2,249:7
 @a^2324^207:3,208:2
 @a^2354^170:2
 @a^2369^250:2,271:3,291:1
@@ -6823,6 +6837,10 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @t^2231^17:941
 @t^2240^6:473
 @t^2241^8:171
+@t^2250^1:146
+@t^2251^7:327
+@t^2252^78:891
+@t^2253^46:2010
 @t^2324^5:160
 @t^2354^1:33
 @t^2384^1:27
@@ -6954,6 +6972,8 @@ GoldScout-export 11^a3fqirf8xpxo^118
 @s^2070^1^2318:1:1
 @s^2164^1^3170:1:1
 @s^2185^7^2318:5:7,2934:2:2
+@s^2250^5^4234:2:2,5637:1:1
+@s^2251^4^4234:3:3,4235:1:1
 @s^2321^2^5114:1:1,5469:1:1,17056:1:1
 @s^2406^25^1686:4:4,2319:4:4,3731:12:12,4234:8:8,5637:1:1,213546:1:1,248708:1:1
 @s^2407^5^1686:2:2,2319:1:1,3731:2:2,4234:1:1

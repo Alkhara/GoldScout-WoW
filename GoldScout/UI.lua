@@ -1531,7 +1531,7 @@ local function SetupSteps()
   end
   if crafting > 0 then
     local read = 0
-    for _ in pairs(ns.cdb.recipes) do
+    for _ in pairs(ns.Professions:Recipes()) do
       read = read + 1
     end
     if read >= crafting then
@@ -1905,7 +1905,7 @@ local function PrintSkills()
     ns.Print(("%s %d/%d"):format(skill.name or ns.SKILL_NAME[skillID] or "?", skill.rank, skill.max or skill.rank))
   end
   local anyRecipes = false
-  for _, profession in pairs(ns.cdb.recipes) do
+  for _, profession in pairs(ns.Professions:Recipes()) do
     local count = 0
     for _ in pairs(profession.list or {}) do
       count = count + 1

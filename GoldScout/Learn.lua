@@ -221,8 +221,10 @@ end
 ns.PLAYER_DEPLOYED = { [2673] = true, [2674] = true, [12426] = true }
 
 -- Rare spawns players have confirmed, until enough exports flag them (ns.COMMUNITY_RARE): 7:XT.
+-- And mobs that give what they're listed for only in an event: Stormwind Royal Guards (1756), some of whom turn
+-- into dragonkin in Onyxia's Stormwind event and can then be skinned for dragonscales.
 -- tools/merge_data.py's RARE_SPAWNS has the same list.
-ns.RARE_SPAWNS = { [14224] = true }
+ns.RARE_SPAWNS = { [14224] = true, [1756] = true }
 local RANKS = { rare = true, rareelite = true }
 
 -- A rare spawn: one you can't farm on a schedule, since it shows up now and then.

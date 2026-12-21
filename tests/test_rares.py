@@ -62,7 +62,7 @@ class SubmissionTests(unittest.TestCase):
 class MergeTests(unittest.TestCase):
     def test_one_players_game_makes_a_rare_spawn(self):
         self.assertEqual(merge_data.merge_rares([{8447: "rare"}, {8447: "rare", 6000: "rare"}, {}]),
-                         {6000, 8447, 14224})
+                         {6000, 8447} | merge_data.RARE_SPAWNS)
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "Data_Community.lua"
             merge_data.write_lua({}, 5, path, 2, rares={14224, 8447})

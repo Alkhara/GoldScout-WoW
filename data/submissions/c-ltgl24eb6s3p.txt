@@ -1,4 +1,4 @@
-GoldScout-export 11^ltgl24eb6s3p^123
+GoldScout-export 11^ltgl24eb6s3p^124
 705^8^0^1^1^1426^0.2917^0.7343^8^Ragged Young Wolf^750:8:8,1367:1:1,4865:4:4,7073:5:5,7074:2:2^
 707^1^0^1^1^1426^0.3108^0.7389^1^Rockjaw Trogg^117:1:1^
 1756^2^0^60^60^1453^0.7986^0.3869^2^Stormwind Royal Guard^^
@@ -325,6 +325,7 @@ GoldScout-export 11^ltgl24eb6s3p^123
 250023^1^0^0^0^0^0.0000^0.0000^0^^13825:1:1^
 250027^3^0^0^0^0^0.0000^0.0000^0^^^
 250070^2^0^0^0^0^0.0000^0.0000^0^^278413:1:1,278417:1:1,278421:1:1,278424:1:1^
+250074^1^0^0^0^0^0.0000^0.0000^0^^16665:1:1,278390:1:1,279040:1:1,279042:1:1^
 250075^2^0^0^0^0^0.0000^0.0000^0^^278428:2:2,278434:1:1,278438:1:1^
 250076^2^0^0^0^0^0.0000^0.0000^0^^278217:1:1,278237:1:1,278270:1:1,279486:1:1^
 250077^1^0^0^0^0^0.0000^0.0000^0^^279028:1:1^
@@ -368,6 +369,7 @@ GoldScout-export 11^ltgl24eb6s3p^123
 253283^1^0^9^9^2521^0.5249^0.6643^1^Shriekling Matriarch^3300:1:1,257107:1:1^
 253745^1^0^0^0^0^0.0000^0.0000^0^^279515:1:1^
 253782^1^0^9^10^2521^0.6862^0.6595^1^Al'Aketh Attacker^^
+253861^1^0^0^0^0^0.0000^0.0000^0^^278501:1:1,278542:1:1^
 254589^1^0^8^8^2521^0.4256^0.5247^1^Vulgara the Insatiable^1433:1:1,2672:1:1,3300:1:1,7074:1:1,257942:1:1^
 254596^1^0^9^10^2521^0.6560^0.6907^1^Al'Aketh Healer^3013:1:1^
 255347^1^0^0^0^0^0.0000^0.0000^0^^3970:1:1^
@@ -945,6 +947,7 @@ GoldScout-export 11^ltgl24eb6s3p^123
 @i^16220^Formula: Enchant Boots - Spirit
 @i^16253^Formula: Enchant Chest - Greater Stats
 @i^16663^Blood of the Black Dragon Champion
+@i^16665^Tome of Tranquilizing Shot
 @i^16666^Vest of Elements
 @i^16667^Coif of Elements
 @i^16672^Gauntlets of Elements
@@ -1187,6 +1190,7 @@ GoldScout-export 11^ltgl24eb6s3p^123
 @i^278217^Wyr'raendor, the Rotcleaver
 @i^278237^Mask of Festering Madness
 @i^278270^Decayer's Drape
+@i^278390^Godhunter Grips
 @i^278413^Mirewoven Mitts
 @i^278417^Helm of the Murkwatch
 @i^278421^Spaulders of Lost Paths
@@ -1194,7 +1198,9 @@ GoldScout-export 11^ltgl24eb6s3p^123
 @i^278428^Cincture of Possession
 @i^278434^Specterskin Bracers
 @i^278438^Soulwake Gauntlets
+@i^278501^Blackthorne Boots
 @i^278519^Votive Ring
+@i^278542^Dreamsap Wristguards
 @i^278549^Bracers of Royal Authority
 @i^278611^Legguards of Bitter Cold
 @i^278658^Crystalline Rampart
@@ -1212,6 +1218,8 @@ GoldScout-export 11^ltgl24eb6s3p^123
 @i^279032^Corrupted Helm of the Sentinel
 @i^279033^Corrupted Helm of the Harbinger
 @i^279036^Corrupted Gloves of the Harbinger
+@i^279040^Corrupted Boots of the Warden
+@i^279042^Corrupted Boots of the Harbinger
 @i^279305^Pattern: Tranquil Wristguards
 @i^279486^Dynastic Breastplate
 @i^279515^Howling Peak Helm
@@ -1741,6 +1749,7 @@ GoldScout-export 11^ltgl24eb6s3p^123
 @q^16220^2:9:0
 @q^16253^2:9:0
 @q^16663^1:12:0
+@q^16665^2:9:0
 @q^16666^3:4:0
 @q^16667^3:4:0
 @q^16672^3:4:0
@@ -1983,6 +1992,7 @@ GoldScout-export 11^ltgl24eb6s3p^123
 @q^278217^4:2:0
 @q^278237^4:4:0
 @q^278270^4:4:0
+@q^278390^4:4:0
 @q^278413^4:4:0
 @q^278417^4:4:0
 @q^278421^4:4:0
@@ -1990,7 +2000,9 @@ GoldScout-export 11^ltgl24eb6s3p^123
 @q^278428^4:4:0
 @q^278434^4:4:0
 @q^278438^4:4:0
+@q^278501^4:4:0
 @q^278519^4:4:0
+@q^278542^4:4:0
 @q^278549^4:4:0
 @q^278611^4:4:0
 @q^278658^4:4:0
@@ -2008,6 +2020,8 @@ GoldScout-export 11^ltgl24eb6s3p^123
 @q^279032^4:15:0
 @q^279033^4:15:0
 @q^279036^4:15:0
+@q^279040^4:15:0
+@q^279042^4:15:0
 @q^279305^4:9:0
 @q^279486^4:4:0
 @q^279515^4:4:0
