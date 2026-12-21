@@ -1,4 +1,4 @@
-GoldScout-export 11^kyhniq1dmajc^87
+GoldScout-export 11^kyhniq1dmajc^88
 30^2^0^5^6^1429^0.4032^0.7755^2^Forest Spider^1476:2:2,5465:1:2^
 36^15^0^11^12^1436^0.5602^0.3544^15^Harvest Golem^732:6:6,814:4:4,1274:6:6,1512:1:1,9743:1:1,255007:7:7,255010:3:3^
 40^35^0^6^7^1429^0.5355^0.6463^35^Kobold Miner^1389:1:1,1411:1:1,1420:1:1,2138:1:1,2589:8:11,2648:1:1,2774:1:1,4536:1:1^
@@ -638,6 +638,8 @@ GoldScout-export 11^kyhniq1dmajc^87
 8503^1^0^11^11^1426^0.2511^0.4441^1^Gibblewilt^805:1:1,3083:1:1^
 8580^1^0^0^0^0^0.0000^0.0000^0^^^
 8581^2^0^52^53^1447^0.5645^0.2870^2^Blood Elf Defender^274966:1:1^
+8596^1^0^53^54^1423^0.1568^0.5816^1^Plaguehound Runt^4583:1:1,12208:1:1,251444:1:1^
+8600^2^0^53^55^1423^0.1422^0.6254^2^Plaguebat^12025:1:1,251444:1:1^
 8636^1^0^50^50^1425^0.4846^0.6786^1^Morta'gya the Keeper^^
 8761^1^0^52^53^1447^0.4769^0.1812^1^Mosshoof Courser^5120:1:1,5471:1:1,20017:1:1,238463:1:1,248697:1:1^
 8958^1^0^50^50^1448^0.4322^0.6564^1^Angerclaw Mauler^8146:1:1,11410:1:1^
@@ -700,6 +702,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 13718^1^0^41^41^1414^0.3821^0.5805^1^The Nameless Prophet^4306:1:3,17684:1:1,17757:1:1^
 14267^1^0^19^19^1432^0.7081^0.2266^1^Emogg the Crusher^2589:1:5,6553:1:1^
 14269^1^0^21^21^1433^0.5211^0.5817^1^Seeker Aqualon^281926:1:1^
+14711^1^0^57^57^1423^0.0452^0.3411^1^Plague Eater^^
 15685^4^0^45^45^1446^0.7374^0.4741^4^Southsea Kidnapper^4338:1:2,9260:1:1,20519:2:2^
 214519^2^0^23^23^1433^0.7231^0.8413^2^Incinerator Gar'im^3014:1:1,271872:2:2^
 217305^1^0^34^34^1416^0.6002^0.4564^1^Ancient Fire Elemental^4787:1:1^
@@ -1682,6 +1685,10 @@ GoldScout-export 11^kyhniq1dmajc^87
 @i^11392^Severed Bat Claw
 @i^11393^Small Bat Skull
 @i^11394^Bat Heart
+@i^11395^Bat Ear
+@i^11402^Sleek Bat Pelt
+@i^11403^Large Bat Fang
+@i^11404^Evil Bat Eye
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^11408^Bear Jaw
@@ -1693,6 +1700,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @i^11834^Super Sticky Tar
 @i^11981^Lead Band of the Tiger
 @i^12022^Iridium Chain of the Boar
+@i^12025^Selenium Chain of Spirit
 @i^12028^Basalt Necklace of the Whale
 @i^12037^Mystery Meat
 @i^12047^Spectral Necklace of the Bandit
@@ -1722,6 +1730,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @i^13446^Major Healing Potion
 @i^13820^Clout Mace
 @i^13823^Stout War Staff
+@i^13853^Slab of Carrion Worm Meat
 @i^14047^Runecloth
 @i^14166^Buccaneer's Bracers of the Whale
 @i^14168^Buccaneer's Gloves of Intellect
@@ -1777,6 +1786,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @i^17761^Gem of the First Khan
 @i^17765^Gem of the Fifth Khan
 @i^17766^Princess Theradras' Scepter
+@i^18512^Larval Acid
 @i^19509^Dusty Mail Boots
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
@@ -1856,6 +1866,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @i^250188^Recipe: Breakfast Omelette
 @i^251397^Plans: Shining Mithril Gauntlet
 @i^251406^Plans: Prefect's Gloves
+@i^251444^Plans: Blessed Plate Belt
 @i^251526^Recipe: Savory Whimsyfin Delight
 @i^252918^Pattern: Stalker's Mail Gauntlets
 @i^252919^Pattern: Skycaller's Mail Gauntlets
@@ -2798,6 +2809,10 @@ GoldScout-export 11^kyhniq1dmajc^87
 @q^11392^0:15:0
 @q^11393^0:15:0
 @q^11394^0:15:0
+@q^11395^0:15:0
+@q^11402^0:15:0
+@q^11403^0:15:0
+@q^11404^1:12:0
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^11408^0:15:0
@@ -2809,6 +2824,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @q^11834^1:12:0
 @q^11981^2:4:0
 @q^12022^2:4:0
+@q^12025^2:4:0
 @q^12028^2:4:0
 @q^12037^1:7:1
 @q^12047^2:4:0
@@ -2838,6 +2854,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @q^13446^1:0:0
 @q^13820^0:2:0
 @q^13823^0:2:0
+@q^13853^1:12:0
 @q^14047^1:7:1
 @q^14166^2:4:0
 @q^14168^2:4:0
@@ -2893,6 +2910,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @q^17761^1:12:0
 @q^17765^1:12:0
 @q^17766^3:2:0
+@q^18512^1:7:1
 @q^19509^3:4:0
 @q^19937^0:15:0
 @q^19938^0:15:0
@@ -2972,6 +2990,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @q^250188^1:9:0
 @q^251397^2:9:0
 @q^251406^3:9:0
+@q^251444^2:9:0
 @q^251526^2:9:0
 @q^252918^3:9:0
 @q^252919^3:9:0
@@ -3096,6 +3115,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @m^1417^Arathi Highlands
 @m^1418^Badlands
 @m^1422^Western Plaguelands
+@m^1423^Eastern Plaguelands
 @m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1426^Dun Morogh
@@ -5650,6 +5670,8 @@ GoldScout-export 11^kyhniq1dmajc^87
 @a^8408^208:1
 @a^8503^165:1
 @a^8581^111:2
+@a^8596^223:1
+@a^8600^242:2
 @a^8636^269:1
 @a^8761^69:1
 @a^8958^268:1
@@ -5682,6 +5704,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @a^13718^227:1
 @a^14267^94:1
 @a^14269^230:1
+@a^14711^120:1
 @a^15685^194:4
 @a^214519^334:1,354:1
 @a^217305^192:1
@@ -5986,6 +6009,7 @@ GoldScout-export 11^kyhniq1dmajc^87
 @t^8408^1:31
 @t^8503^1:20
 @t^8581^2:68
+@t^8600^1:466
 @t^8761^1:107
 @t^8996^9:523
 @t^10605^1:6
@@ -6134,6 +6158,11 @@ GoldScout-export 11^kyhniq1dmajc^87
 @s^8384^1^11318:1:1
 @s^8438^2^4304:2:3
 @s^8497^2^4304:1:2,8169:1:1
+@s^8534^2^4552:1:1,12840:1:1
+@s^8596^24^4304:4:4,4583:4:4,4584:2:2,8170:4:4,12203:11:11,12208:5:5
+@s^8600^37^4304:6:6,8146:2:2,8169:1:1,8170:13:13,8171:1:1,11395:2:2,11402:1:1,11403:2:2,11404:7:7,12223:8:8
+@s^8601^1^8170:1:1
+@s^8603^31^3669:16:16,3676:15:15,13853:14:14,18512:4:4
 @s^8759^4^5120:3:3,5471:2:2,5566:1:1,238463:3:3
 @s^8761^16^4304:3:3,5120:6:6,5471:3:3,5566:4:4,8170:3:3,8171:1:1,20017:1:1,238463:1:1
 @s^9162^1^8170:1:1
