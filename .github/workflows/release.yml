@@ -11,6 +11,11 @@
 #      and add the secret WOWI_API_TOKEN (an API token from WoWInterface's author control panel).
 # Uploads to a site are skipped until its ID and token are both set.
 #
+# The release only becomes GitHub's "Latest" once both companion apps are
+# attached (tools/latest_release.py): the website's download links and the
+# companion's updater read Latest, so a build that got no runner leaves them on
+# the last complete release instead of a missing file.
+#
 # It can also be started by hand or by the Data release workflow on a tag
 # ("Run workflow" with a v* tag selected); on any other ref it does nothing.
 name: Release
@@ -54,12 +59,26 @@ jobs:
       - name: Bundle regional price estimates
         run: python3 tools/bundle_prices.py
 
+      # Before the packager, which would create it as Latest with no apps yet;
+      # it fills in a release that's already there.
+      - name: Create the release, not as Latest yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/latest_release.py hold "$GITHUB_REF_NAME" RELEASE_NOTES.md
+
       - name: Package and upload
         uses: BigWigsMods/packager@01e8631a69c69d7654c788d152630d5fed9e3812 # v2.7.0
         env:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
           WOWI_API_TOKEN: ${{ secrets.WOWI_API_TOKEN }}
           GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
+
+      # In case the packager's update made it Latest after all.
+      - name: Check it isn't Latest yet
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/latest_release.py hold "$GITHUB_REF_NAME"
 
   # Builds GoldScoutCompanion.exe, signs it with Azure Artifact Signing when
   # that's configured, and attaches it to the same GitHub release.
@@ -242,8 +261,6 @@ jobs:
           path: companion/dist/GoldScoutCompanion-macOS.zip
           retention-days: 14
 
-  # Downloads what was just published and checks it: the zip's TOC version is
-  # the tag, every file the TOC lists is in the zip, and the companion is there.
   # Tells the GoldScout Discord's announcements channel about a hand-made
   # release, with its patch notes (tools/announce.py), once it's published and
   # verified. Daily data releases aren't announced. Needs the
@@ -265,6 +282,8 @@ jobs:
           DISCORD_ANNOUNCE_WEBHOOK: ${{ secrets.DISCORD_ANNOUNCE_WEBHOOK }}
         run: python3 tools/announce.py "$GITHUB_REF_NAME" | tee -a "$GITHUB_STEP_SUMMARY"
 
+  # Downloads what was just published and checks it: the zip's TOC version is
+  # the tag, every file the TOC lists is in the zip, and the companion is there.
   verify:
     needs: [release, companion]
     runs-on: ubuntu-latest
@@ -283,3 +302,23 @@ jobs:
         run: |
           gh release download "$GITHUB_REF_NAME" --dir published --pattern "*.zip" --pattern "*.exe"
           python3 tools/verify_release.py assets published "$GITHUB_REF_NAME"
+
+  # Both companion apps are attached: the website's download links and the
+  # companion's updater move to this release. Skipped when a build failed; the
+  # hourly data merge then re-runs it (tools/latest_release.py retry).
+  latest:
+    needs: [verify, companion-mac]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Make it the Latest release
+        shell: bash   # with pipefail, so a failure isn't hidden by tee
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/latest_release.py promote "$GITHUB_REF_NAME" | tee -a "$GITHUB_STEP_SUMMARY"

@@ -35,6 +35,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "site"))
 
 import data_pages  # noqa: E402
+import latest_release as latest_flag  # noqa: E402
 import merge_data  # noqa: E402
 import stats  # noqa: E402
 
@@ -362,6 +363,20 @@ def latest_release(releases):
     return {"tag": newest.get("tag_name"), "published": parse_time(newest["published_at"])}
 
 
+def held_release(releases, latest_tag):
+    """The newest release while players can't get it all, for the dashboard and the Discord alerts
+    (server/src/alerts.js): it lacks a companion app, or isn't GitHub's Latest release (latest_tag), which the
+    download links and the companion's updater use (tools/latest_release.py). None when all is well."""
+    release = latest_flag.newest(releases)
+    if not release:
+        return None
+    lacks = latest_flag.missing(release)
+    if not lacks and release["tag_name"] == latest_tag:
+        return None
+    return {"tag": release["tag_name"], "published": parse_time(release["published_at"]), "latest": latest_tag,
+            "missing": lacks}
+
+
 def data_release(latest, commits):
     """Whether community data on main is waiting for a release, for the Discord alerts (server/src/alerts.js):
     the latest release and when the oldest change to GoldScout/Data_Community.lua since it was committed
@@ -427,6 +442,9 @@ def build(now, api, admin, mine):
 
     releases = attempt("releases", lambda: github("/releases?per_page=10")) or []
     snapshot["downloads"] = downloads(releases)
+    marked = attempt("latest release", lambda: github("/releases/latest"))
+    if marked:
+        snapshot["held_release"] = held_release(releases, marked.get("tag_name"))
     latest = latest_release(releases)
     if latest:
         since = datetime.datetime.fromtimestamp(latest["published"], datetime.timezone.utc).strftime(

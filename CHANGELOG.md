@@ -8,6 +8,7 @@ releases add their own line automatically.
 ## Unreleased
 
 - **A gold look for GoldScout's windows:** dark windows with thin gold borders, bronze buttons and pill switches in place of the checkboxes. The tab and view you're on light up. It's based on a player's own version of the window. After updating, restart the game fully, or the new borders and switches won't show.
+- **The companion's download links always work:** when a release came out without its Mac app, the website's Mac download led to a missing page until a later release had one. The links and the companion's own updates now move to a new release only once both its Windows and Mac apps are there.
 
 ## v0.12.114
 

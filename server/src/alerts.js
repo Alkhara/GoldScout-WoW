@@ -14,6 +14,7 @@
 //
 // Things that stop quietly, where every run still "succeeds", alert as well:
 // no uploads for 12 h, new community data waiting 30 h for a release, a
+// release still without a companion app (or not GitHub's Latest) after 3 h, a
 // scheduled workflow running at under half its usual rate (or a daily one
 // missing a day), and the server failing to start workflows on GitHub
 // (recordDispatchFailure, from index.js).
@@ -34,10 +35,12 @@ const STATS_ALERT = 3 * HOUR;   // the data merge reports hourly
 const DATA_PR_ALERT = 2 * HOUR; // a clean data pull request merges within its run; the next run retries
 const UPLOAD_ALERT = 12 * HOUR; // with dozens of companions sharing, half a day of nothing means a break
 const RELEASE_ALERT = 30 * HOUR; // the daily data release ships changes within about 24 h
+const HELD_RELEASE_ALERT = 3 * HOUR; // both apps are built within about an hour, and a failed build is retried hourly
 const DAILY_LATE = 26 * HOUR;   // a once-a-day workflow (the backup) that hasn't started in this long missed a day
 const DISPATCH_FRESH = 2 * HOUR; // a failed workflow start counts until starts have worked this long
 const DAILY_HOUR = 16;          // UTC hour from which the daily summary goes out (after the 15:00 release)
 const RELEASES_LINK = "https://github.com/Alkhara/GoldScout-WoW/actions/workflows/data-release.yml";
+const RELEASE_RUNS_LINK = "https://github.com/Alkhara/GoldScout-WoW/actions/workflows/release.yml";
 const REMIND = 24 * HOUR;
 const ERROR_PLAYERS = 3;        // the dashboard's red line for errors
 const REGIONS = ["us", "eu", "kr", "tw"];
@@ -116,6 +119,16 @@ export function findProblems(data, now) {
     found.data_release = `New community data has waited ${hours(now - release.waiting_since)} for a release ` +
       `(the latest, ${release.latest || "?"}, came out ${hours(now - (release.published || now))} ago). ` +
       `The Data release workflow may be skipping it, for example because Tests haven't passed on main. ${RELEASES_LINK}`;
+  }
+  // A release becomes GitHub's Latest once both companion apps are attached (tools/latest_release.py).
+  const behind = data.snapshot && data.snapshot.held_release;
+  if (behind && now - behind.published >= HELD_RELEASE_ALERT) {
+    const lacks = (behind.missing || []).join(" and ");
+    found.held_release = `${behind.tag} came out ${hours(now - behind.published)} ago ` +
+      (lacks ? `without its ${lacks} companion` : "but isn't GitHub's Latest release") +
+      (behind.latest === behind.tag ? ", so that download link is broken. "
+        : `, so the download links and companion updates are still on ${behind.latest || "an older release"}. `) +
+      `If its hourly retries have stopped, re-run the missing build in its Release run: ${RELEASE_RUNS_LINK}`;
   }
   const dispatch = data.dispatch;
   if (dispatch && now - dispatch.notified < DISPATCH_FRESH) {

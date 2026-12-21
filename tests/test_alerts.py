@@ -122,6 +122,22 @@ class FindProblemsTests(unittest.TestCase):
         self.assertIn("waited 31 h for a release (the latest, v0.12.15, came out 40 h ago)", found)
         self.assertIn("data-release.yml", found)
 
+    def test_a_release_without_its_companion_apps_alerts_after_three_hours(self):
+        def snap(**fields):
+            return {"workflows": [], "held_release": dict({"tag": "v0.12.113", "latest": "v0.12.111", "missing": ["Mac"],
+                                                           "published": NOW - 4 * HOUR}, **fields)}
+        self.assertEqual(problems(healthy(snapshot={"workflows": [], "held_release": None})), {})
+        self.assertEqual(problems(healthy(snapshot=snap(published=NOW - 2 * HOUR))), {})   # still building or retrying
+        found = problems(healthy(snapshot=snap()))["held_release"]
+        self.assertIn("v0.12.113 came out 4 h ago without its Mac companion, so the download links and companion "
+                      "updates are still on v0.12.111.", found)
+        self.assertIn("release.yml", found)
+        self.assertIn("without its Windows and Mac companion",
+                      problems(healthy(snapshot=snap(missing=["Windows", "Mac"])))["held_release"])
+        self.assertIn("that download link is broken",
+                      problems(healthy(snapshot=snap(latest="v0.12.113")))["held_release"])
+        self.assertIn("isn't GitHub's Latest release", problems(healthy(snapshot=snap(missing=[])))["held_release"])
+
     def test_failed_workflow_starts_alert_while_they_keep_failing(self):
         row = {"key": "_dispatch", "message": "Could not start ah-prices.yml (HTTP 401)", "since": NOW - 9 * HOUR}
         found = problems(healthy(dispatch=dict(row, notified=NOW - 900)))

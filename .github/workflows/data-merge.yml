@@ -35,7 +35,7 @@ permissions:
   issues: write
   pull-requests: write
   checks: read
-  actions: write   # starts Tests after merging; also lets tools/admin_stats.py read workflow runs
+  actions: write   # starts Tests after merging and retries a release's failed builds; also lets tools/admin_stats.py read workflow runs
 
 concurrency:
   group: data-merge
@@ -200,6 +200,13 @@ jobs:
           git fetch --quiet origin main
           git worktree add --quiet --detach "$RUNNER_TEMP/main" FETCH_HEAD
           python3 tools/leaderboard.py --push --input "$RUNNER_TEMP/main/data/submissions" | tail -n 2 | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # When GitHub had no runner for a companion build, the newest release
+      # lacks that app and isn't Latest yet: run its failed jobs again.
+      - name: Retry a release's missing companion build
+        if: always()
+        continue-on-error: true
+        run: python3 tools/latest_release.py retry | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Update the admin dashboard
         if: always()

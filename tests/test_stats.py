@@ -115,6 +115,23 @@ class DataReleaseTests(unittest.TestCase):
         self.assertIsNone(admin_stats.data_release(latest, [])["waiting_since"])
 
 
+class HeldReleaseTests(unittest.TestCase):
+    """A release players can't get all of yet (tools/latest_release.py; server/src/alerts.js alerts after 3 h)."""
+
+    def release(self, tag, *names):
+        return {"tag_name": tag, "published_at": "2026-11-16T20:28:54Z", "assets": [{"name": n} for n in names]}
+
+    def test_missing_app_or_not_latest(self):
+        import admin_stats
+        both = ("GoldScoutCompanion.exe", "GoldScoutCompanion-macOS.zip")
+        old = self.release("v0.12.9", *both)
+        self.assertIsNone(admin_stats.held_release([], None))
+        self.assertIsNone(admin_stats.held_release([self.release("v0.12.10", *both), old], "v0.12.10"))
+        self.assertEqual(admin_stats.held_release([self.release("v0.12.10", both[0]), old], "v0.12.9"),
+                         {"tag": "v0.12.10", "published": 1794860934, "latest": "v0.12.9", "missing": ["Mac"]})
+        self.assertEqual(admin_stats.held_release([self.release("v0.12.10", *both), old], "v0.12.9")["missing"], [])
+
+
 class HeldUploadsTests(unittest.TestCase):
     def test_from_the_merge_workflow_only(self):
         import admin_stats
