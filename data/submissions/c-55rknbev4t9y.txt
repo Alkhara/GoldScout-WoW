@@ -1,4 +1,4 @@
-GoldScout-export 11^55rknbev4t9y^17
+GoldScout-export 11^55rknbev4t9y^18
 1827^1^0^56^56^1422^0.4847^0.2171^1^Scarlet Sentinel^^
 1836^3^0^57^58^1422^0.4240^0.1492^3^Scarlet Cavalier^^
 1846^1^0^61^61^1422^0.4717^0.2058^1^High Protector Lorik^^
@@ -53,6 +53,10 @@ GoldScout-export 11^55rknbev4t9y^17
 3281^1^0^4^4^1411^0.4055^0.6611^1^Sarkoth^4905:1:1,7100:1:1^
 3379^9^0^10^11^1413^0.4777^0.1892^9^Burning Blade Bruiser^2455:3:3,2589:4:8,4680:1:1,14098:1:1^
 3380^9^0^11^12^1413^0.4779^0.1904^9^Burning Blade Acolyte^1505:1:1,2589:3:3^
+3381^11^0^12^13^1413^0.6386^0.4589^11^Southsea Brigand^1513:1:1,2589:2:6,3302:1:1,4564:1:1^
+3382^3^0^13^14^1413^0.6384^0.4625^3^Southsea Cannoneer^^
+3383^10^0^14^15^1413^0.6212^0.4433^10^Southsea Cutthroat^2589:4:8,2777:1:1^
+3384^5^0^14^15^1413^0.6191^0.4430^5^Southsea Privateer^818:1:1,1733:2:2,2589:1:3^
 3425^2^0^14^15^1413^0.6383^0.0474^2^Savannah Prowler^^
 3560^4^0^56^57^2482^0.3600^0.6925^4^Healing Ward^^
 3939^4^0^7^8^1413^0.5538^0.2482^4^Razormane Wolf^^
@@ -208,9 +212,11 @@ GoldScout-export 11^55rknbev4t9y^17
 @i^1505^Warped Cloak
 @i^1507^Warped Leather Pants
 @i^1512^Crude Battle Axe
+@i^1513^Old Greatsword
 @i^1516^Worn Hatchet
 @i^1710^Greater Healing Potion
 @i^1732^Worn Mail Bracers
+@i^1733^Worn Cloak
 @i^1737^Worn Mail Vest
 @i^2070^Darnassian Bleu
 @i^2138^Sharpened Letter Opener
@@ -234,12 +240,14 @@ GoldScout-export 11^55rknbev4t9y^17
 @i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
+@i^2777^Feeble Shortbow
 @i^3013^Scroll of Protection
 @i^3281^Battle Chain Gloves
 @i^3284^Tribal Boots
 @i^3291^Ancestral Woollies
 @i^3299^Fractured Canine
 @i^3301^Sharp Canine
+@i^3302^Brackwater Boots
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3373^Patchwork Bracers
@@ -260,7 +268,7 @@ GoldScout-export 11^55rknbev4t9y^17
 @i^4338^Mageweave Cloth
 @i^4536^Shiny Red Apple
 @i^4537^Tel'Abim Banana
-@i^4564^Spiked Club of Magic
+@i^4564^Spiked Club of Nature Protection
 @i^4605^Red-speckled Mushroom
 @i^4680^Brackwater Cloak
 @i^4775^Cracked Bill
@@ -506,9 +514,11 @@ GoldScout-export 11^55rknbev4t9y^17
 @q^1505^0:4:0
 @q^1507^0:4:0
 @q^1512^0:2:0
+@q^1513^0:2:0
 @q^1516^0:2:0
 @q^1710^1:0:0
 @q^1732^0:4:0
+@q^1733^0:4:0
 @q^1737^0:4:0
 @q^2070^1:0:0
 @q^2138^0:2:0
@@ -532,12 +542,14 @@ GoldScout-export 11^55rknbev4t9y^17
 @q^2654^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
+@q^2777^0:2:0
 @q^3013^1:0:0
 @q^3281^1:4:0
 @q^3284^1:4:0
 @q^3291^2:4:0
 @q^3299^0:15:0
 @q^3301^0:15:0
+@q^3302^2:4:0
 @q^3363^0:4:0
 @q^3365^0:4:0
 @q^3373^0:4:0
@@ -2030,6 +2042,10 @@ GoldScout-export 11^55rknbev4t9y^17
 @a^3281^268:1
 @a^3379^69:9
 @a^3380^69:9
+@a^3381^172:2,192:9
+@a^3382^192:3
+@a^3383^172:7,192:3
+@a^3384^172:5
 @a^3425^12:1,32:1
 @a^3560^267:2,286:2
 @a^3939^90:2,91:1,111:1
@@ -2126,6 +2142,10 @@ GoldScout-export 11^55rknbev4t9y^17
 @t^3281^1:79
 @t^3379^9:408
 @t^3380^9:262
+@t^3381^11:330
+@t^3382^3:110
+@t^3383^9:260
+@t^3384^5:206
 @t^3425^1:79
 @t^3560^4:72
 @t^3939^4:60
