@@ -1,4 +1,4 @@
-GoldScout-export 11^e5g3q033fkg8^15
+GoldScout-export 11^e5g3q033fkg8^16
 1120^3^0^7^8^1426^0.7007^0.3972^3^Frostmane Troll^^
 1984^4^0^1^2^1438^0.5921^0.4413^4^Young Thistle Boar^117:2:2,4865:2:2,7098:1:1^
 1985^6^0^2^3^1438^0.5616^0.3786^6^Thistle Boar^2654:1:1,4865:3:3,7098:4:4^
@@ -28,6 +28,8 @@ GoldScout-export 11^e5g3q033fkg8^15
 5455^2^0^47^48^1446^0.3658^0.4242^2^Centipaar Wasp^8587:2:2^
 5456^2^0^48^49^1446^0.3614^0.4130^2^Centipaar Stinger^6300:1:1,8587:2:2^
 5458^1^0^48^48^1446^0.3542^0.4745^1^Centipaar Worker^8587:1:1^
+5461^13^0^48^49^1444^0.4760^0.5090^13^Sea Elemental^4791:5:13,14285:1:1,18958:7:7^
+5462^9^0^47^48^1444^0.4810^0.5165^9^Sea Spray^4791:7:17,7079:2:2,14661:1:1,18958:3:3^
 5472^3^0^46^47^1446^0.4113^0.5151^3^Dunemaul Enforcer^4338:1:2^
 5474^1^0^48^48^1446^0.4075^0.5043^1^Dunemaul Brute^278186:1:1^
 5615^10^0^43^44^1446^0.5999^0.3602^10^Wastewander Rogue^4306:2:3,4338:2:3,8401:2:2,8483:6:6^
@@ -121,6 +123,7 @@ GoldScout-export 11^e5g3q033fkg8^15
 @i^4583^Thick Furry Mane
 @i^4585^Dripping Spider Mandible
 @i^4603^Raw Spotted Yellowtail
+@i^4791^Enchanted Water
 @i^4865^Ruined Pelt
 @i^5214^Wand of Eventide
 @i^5429^A Pretty Rock
@@ -135,6 +138,7 @@ GoldScout-export 11^e5g3q033fkg8^15
 @i^7069^Elemental Air
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7079^Globe of Water
 @i^7098^Splintered Tusk
 @i^7368^Elder's Pants of Intellect
 @i^7430^Twilight Robe of the Eagle
@@ -173,8 +177,10 @@ GoldScout-export 11^e5g3q033fkg8^15
 @i^14241^Darkmist Handguards of Intellect
 @i^14252^Lunar Coronet of the Whale
 @i^14270^Gaea's Cloak of Spirit
+@i^14285^Opulent Boots of the Channeler
 @i^14594^Hawkeye's Gloves
 @i^14656^Scorpashi Cape
+@i^14661^Keeper's Cord
 @i^15213^Mercenary Blade of Healing
 @i^15233^Savage Axe of the Gorilla
 @i^15260^Stone Hammer of Fire Protection
@@ -183,6 +189,7 @@ GoldScout-export 11^e5g3q033fkg8^15
 @i^15563^Pillager's Shield of the Wolf
 @i^17058^Fish Oil
 @i^17662^Stolen Treats
+@i^18958^Water Elemental Core
 @i^19935^Empty Venom Sac
 @i^19936^Dried Scorpid Carapace
 @i^20519^Southsea Pirate Hat
@@ -256,6 +263,7 @@ GoldScout-export 11^e5g3q033fkg8^15
 @q^4583^0:15:0
 @q^4585^0:15:0
 @q^4603^1:7:1
+@q^4791^1:0:0
 @q^4865^0:15:0
 @q^5214^2:2:0
 @q^5429^0:15:0
@@ -270,6 +278,7 @@ GoldScout-export 11^e5g3q033fkg8^15
 @q^7069^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7079^1:7:1
 @q^7098^0:15:0
 @q^7368^2:4:0
 @q^7430^2:4:0
@@ -308,8 +317,10 @@ GoldScout-export 11^e5g3q033fkg8^15
 @q^14241^2:4:0
 @q^14252^2:4:0
 @q^14270^2:4:0
+@q^14285^2:4:0
 @q^14594^2:4:0
 @q^14656^2:4:0
+@q^14661^2:4:0
 @q^15213^2:2:0
 @q^15233^2:2:0
 @q^15260^2:2:0
@@ -318,6 +329,7 @@ GoldScout-export 11^e5g3q033fkg8^15
 @q^15563^2:4:0
 @q^17058^1:15:0
 @q^17662^1:12:0
+@q^18958^1:12:0
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^20519^1:12:0
@@ -393,6 +405,8 @@ GoldScout-export 11^e5g3q033fkg8^15
 @a^5455^147:1,187:1
 @a^5456^147:1,167:1
 @a^5458^187:1
+@a^5461^189:5,208:1,209:7
+@a^5462^209:9
 @a^5472^208:3
 @a^5474^208:1
 @a^5615^132:5,151:4,152:1
@@ -458,6 +472,8 @@ GoldScout-export 11^e5g3q033fkg8^15
 @t^5429^10:774
 @t^5455^1:113
 @t^5456^2:87
+@t^5461^12:1038
+@t^5462^8:745
 @t^5472^3:96
 @t^5474^1:36
 @t^5615^8:756
@@ -499,6 +515,7 @@ GoldScout-export 11^e5g3q033fkg8^15
 @s^4378^55^4585:38:38,5637:1:1,12205:28:28
 @s^4379^111^4585:74:74,5637:7:7,12205:53:53
 @s^4729^1^4093:1:1
+@s^5308^1^6444:1:1
 @s^5332^1^7973:1:1
 @s^5455^3^6300:1:1,6302:2:2
 @s^5456^1^6302:1:1

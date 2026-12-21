@@ -1,4 +1,4 @@
-GoldScout-export 11^pwsidb6h13vc^81
+GoldScout-export 11^pwsidb6h13vc^82
 48^5^0^21^22^1431^0.7999^0.7142^5^Guerrero esquelético^2378:2:2,2765:1:1,3385:1:1,4306:1:1^
 92^3^0^39^40^1418^0.1489^0.3643^3^Elemental de piedra^4552:3:3,4784:1:1,7067:1:1,7912:1:2^
 202^25^0^23^24^1431^0.3943^0.4993^25^Horror esquelético^1598:3:3,1750:1:1,2378:3:3,2592:6:10,4306:3:3,9799:1:1,248689:1:1^
@@ -104,7 +104,8 @@ GoldScout-export 11^pwsidb6h13vc^81
 1907^25^0^43^44^1434^0.2671^0.6260^25^Expedicionario Naga^2735:1:1,2751:1:1,4029:10:10,4603:3:3,7973:10:10,17058:7:7,248693:1:1,248709:1:1^
 1909^1^0^19^19^1421^0.7419^0.1866^1^Acechalagos Anca Vil^730:1:1^
 1984^4^0^1^2^1438^0.5903^0.4510^4^Joven jabalí Cardo^117:1:1,4865:1:1,7098:2:2^
-1985^1^0^3^3^1438^0.5740^0.3669^1^Jabalí Cardo^^
+1985^6^0^2^3^1438^0.5628^0.3792^6^Jabalí Cardo^2649:1:1,7098:1:1^
+1989^10^0^3^4^1438^0.5452^0.3885^10^Grellín^117:4:4,2211:1:1,2589:3:3,3297:8:8,10639:2:2^
 2000^1^0^9^9^1438^0.3616^0.3319^1^Virasedal Tejemadera^1476:1:1^
 2015^5^0^8^9^1438^0.3633^0.3802^5^Arpía Sangrepluma^159:1:1,2589:1:2,4775:1:1^
 2017^5^0^8^8^1438^0.3682^0.3953^5^Pícaro Sangrepluma^117:1:1,118:1:1,2589:1:1,4775:2:2,5204:1:1^
@@ -563,7 +564,9 @@ GoldScout-export 11^pwsidb6h13vc^81
 @i^1288^Glándula de veneno grande
 @i^1292^Cuchilla de carnicero
 @i^1364^Jubón de cuero harapiento
+@i^1368^Guantes de cuero harapiento
 @i^1374^Zapatos deshilachados
+@i^1378^Pantalones deshilachados
 @i^1381^Un mensaje misterioso
 @i^1411^Bastón seco
 @i^1412^Espada bastarda rudimentaria
@@ -643,6 +646,7 @@ GoldScout-export 11^pwsidb6h13vc^81
 @i^1990^Gran maza de grava del campeón
 @i^2034^Togas de erudito
 @i^2078^Espada corta septentrional del oso
+@i^2211^Escudo grande doblado
 @i^2214^Rodela de madera
 @i^2215^Escudo de madera
 @i^2216^Rodela simple
@@ -724,10 +728,12 @@ GoldScout-export 11^pwsidb6h13vc^81
 @i^3196^Espada afilada bastarda del águila
 @i^3208^Martillo porrazo del médico
 @i^3292^Túnica ancestral
+@i^3297^Musgovil
 @i^3299^Canino fracturado
 @i^3300^Pata de conejo
 @i^3301^Canino afilado
 @i^3356^Sangrerregia
+@i^3363^Cinturón deshilachado
 @i^3374^Cinturón percal
 @i^3375^Brazales percal
 @i^3377^Brazales de retal
@@ -1068,6 +1074,7 @@ GoldScout-export 11^pwsidb6h13vc^81
 @i^10413^Guantes del Colmillo
 @i^10441^Fragmento resplandeciente
 @i^10605^Esquema: gafas extremas de hechizo de poder
+@i^10639^Champiñón jacinto
 @i^10763^Barbuta de metal de hielo
 @i^10764^Armadura Fríomortal
 @i^10770^Calavera inerte Mordresh
@@ -1314,7 +1321,9 @@ GoldScout-export 11^pwsidb6h13vc^81
 @q^1288^1:7:1
 @q^1292^3:2:0
 @q^1364^0:4:0
+@q^1368^0:4:0
 @q^1374^0:4:0
+@q^1378^0:4:0
 @q^1381^1:12:0
 @q^1411^0:2:0
 @q^1412^0:2:0
@@ -1394,6 +1403,7 @@ GoldScout-export 11^pwsidb6h13vc^81
 @q^1990^2:2:0
 @q^2034^3:4:0
 @q^2078^2:2:0
+@q^2211^0:4:0
 @q^2214^0:4:0
 @q^2215^0:4:0
 @q^2216^0:4:0
@@ -1475,10 +1485,12 @@ GoldScout-export 11^pwsidb6h13vc^81
 @q^3196^2:2:0
 @q^3208^2:2:0
 @q^3292^2:4:0
+@q^3297^1:12:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3301^0:15:0
 @q^3356^1:7:1
+@q^3363^0:4:0
 @q^3374^0:4:0
 @q^3375^0:4:0
 @q^3377^0:4:0
@@ -1819,6 +1831,7 @@ GoldScout-export 11^pwsidb6h13vc^81
 @q^10413^3:4:0
 @q^10441^1:12:0
 @q^10605^3:9:0
+@q^10639^1:12:0
 @q^10763^3:4:0
 @q^10764^3:4:0
 @q^10770^3:4:0
@@ -4422,7 +4435,8 @@ GoldScout-export 11^pwsidb6h13vc^81
 @a^1907^224:1,225:2,244:4,245:18
 @a^1909^74:1
 @a^1984^171:2,191:2
-@a^1985^151:1
+@a^1985^151:6
+@a^1989^150:9,151:1
 @a^2000^127:1
 @a^2015^147:4,167:1
 @a^2017^127:1,147:2,167:2
@@ -4694,7 +4708,8 @@ GoldScout-export 11^pwsidb6h13vc^81
 @t^1653^2:70
 @t^1907^25:869
 @t^1984^3:52
-@t^1985^1:184
+@t^1985^5:319
+@t^1989^10:219
 @t^2015^4:144
 @t^2017^4:96
 @t^2018^9:311
@@ -4871,7 +4886,7 @@ GoldScout-export 11^pwsidb6h13vc^81
 @s^923^2^1015:2:2,3402:1:1
 @s^949^1^1081:1:1,2251:1:1,3174:1:1
 @s^1731^1^818:1:1
-@s^1985^1^117:1:1,1374:1:1
+@s^1985^6^117:2:2,1368:1:1,1374:1:1,1378:1:1,3363:1:1,4865:3:3,7098:3:3
 @s^2031^4^4865:2:2,7073:1:1,7074:2:2
 @s^2164^1^11406:1:1
 @s^2384^2^3731:1:1,5136:2:2

@@ -1,4 +1,4 @@
-GoldScout-export 11^ksfgrocff1af^6
+GoldScout-export 11^ksfgrocff1af^7
 5229^3^0^40^41^1444^0.7516^0.2887^3^Oger der Gordunni^4306:1:1,4338:1:2,15158:1:1^
 5232^2^0^42^43^1444^0.7491^0.2605^2^Schläger der Gordunni^4338:1:1^
 5237^7^0^41^42^1444^0.7506^0.2801^7^Ogermagier der Gordunni^4338:1:2,4599:1:1^
@@ -31,6 +31,11 @@ GoldScout-export 11^ksfgrocff1af^6
 7606^1^0^0^0^0^0.0000^0.0000^0^^^
 7795^1^0^0^0^0^0.0000^0.0000^0^^9234:1:1,10661:1:1,274653:1:1^
 7797^1^0^0^0^0^0.0000^0.0000^0^^274654:1:1^
+7855^16^0^44^45^1446^0.7219^0.4498^16^Pirat der Südmeerfreibeuter^3927:1:1,3928:1:1,4306:1:1,4338:5:7,6149:1:1,8623:1:1,9276:1:1,20519:7:7^
+7856^10^0^44^45^1446^0.7193^0.4472^10^Seeräuber der Südmeerfreibeuter^1645:1:1,3927:1:1,3968:1:1,4306:2:2,4338:5:8,9260:2:2,20519:3:3^
+7857^11^0^44^45^1446^0.7404^0.4668^11^Dockarbeiter der Südmeerfreibeuter^4026:1:1,4306:2:4,4338:4:6,9260:2:2,20519:6:6^
+7858^7^0^44^45^1446^0.7400^0.4619^7^Schwadroneur der Südmeerfreibeuter^4338:2:3,20519:3:3^
+7883^1^0^45^45^1446^0.7334^0.4648^1^Andre Feuerbart^9246:1:1^
 8120^1^0^0^0^0^0.0000^0.0000^0^^16043:1:1^
 255898^11^0^38^39^2548^0.7615^0.6998^11^Murlocorakel^3780:1:1,4603:2:4,5524:3:3,268344:5:6^
 255899^6^0^37^38^2548^0.7504^0.6686^6^Murlocgezeitenläufer^268344:3:3^
@@ -47,13 +52,17 @@ GoldScout-export 11^ksfgrocff1af^6
 @i^3010^Feiner Sand
 @i^3780^Langläufige Muskete
 @i^3864^Citrin
+@i^3927^Feiner alter Cheddar
+@i^3928^Überragender Heiltrank
 @i^3939^Häkelumhang
 @i^3940^Häkelhandschuhe
+@i^3968^Dicke Ledertunika
 @i^3986^Schutzpavese
 @i^4018^Gewetztes Claymore
 @i^4021^Stumpfer Streitkolben
 @i^4022^Schmetterschlägel
 @i^4024^Schwerer Kriegsstab
+@i^4026^Schildwachenmuskete
 @i^4092^Prismabasiliskenschuppe
 @i^4234^Schweres Leder
 @i^4304^Dickes Leder
@@ -81,6 +90,9 @@ GoldScout-export 11^ksfgrocff1af^6
 @i^9237^Mähne eines Waldpfotengnolls
 @i^9238^Unbeschädigte Skarabäusschale
 @i^9242^Uralte Schrifttafel
+@i^9246^Feuerbarts Kopf
+@i^9260^Flüchtiger Rum
+@i^9276^Piraten-Schließkiste
 @i^9369^Schillernder Grimmlingflitzerflügel
 @i^9437^Ungetestete Basilisken-Probe
 @i^9439^Ungetestete Hyänenprobe
@@ -107,6 +119,7 @@ GoldScout-export 11^ksfgrocff1af^6
 @i^16043^Bauplan: Thoriumgewehr
 @i^17057^Glänzende Fischschuppen
 @i^19937^Kleine Skorpidklaue
+@i^20519^Südmeerpiratenhut
 @i^213543^Schriftrolle: UPDOG
 @i^213546^Schriftrolle: SCHUBIDU
 @i^248691^Abgefangene Kiste: Blühende Kräuter des Experten
@@ -125,13 +138,17 @@ GoldScout-export 11^ksfgrocff1af^6
 @q^3010^0:15:0
 @q^3780^0:2:0
 @q^3864^2:7:1
+@q^3927^1:0:0
+@q^3928^1:0:0
 @q^3939^0:4:0
 @q^3940^0:4:0
+@q^3968^0:4:0
 @q^3986^0:4:0
 @q^4018^0:2:0
 @q^4021^0:2:0
 @q^4022^0:2:0
 @q^4024^0:2:0
+@q^4026^0:2:0
 @q^4092^0:15:0
 @q^4234^1:7:1
 @q^4304^1:7:1
@@ -159,6 +176,9 @@ GoldScout-export 11^ksfgrocff1af^6
 @q^9237^1:12:0
 @q^9238^1:12:0
 @q^9242^0:15:0
+@q^9246^1:12:0
+@q^9260^1:0:0
+@q^9276^1:15:0
 @q^9369^1:12:0
 @q^9437^1:12:0
 @q^9439^1:12:0
@@ -185,6 +205,7 @@ GoldScout-export 11^ksfgrocff1af^6
 @q^16043^2:9:0
 @q^17057^1:15:0
 @q^19937^0:15:0
+@q^20519^1:12:0
 @q^213543^1:0:0
 @q^213546^1:0:0
 @q^248691^1:0:1
@@ -841,6 +862,11 @@ GoldScout-export 11^ksfgrocff1af^6
 @a^5422^131:2
 @a^5425^111:1,131:3
 @a^7584^155:1,193:1,214:1
+@a^7855^174:8,194:8
+@a^7856^174:6,194:4
+@a^7857^194:11
+@a^7858^194:7
+@a^7883^194:1
 @a^255898^274:4,295:7
 @a^255899^255:2,275:3,294:1
 @a^256801^255:1,274:2,275:1,295:2
@@ -851,6 +877,11 @@ GoldScout-export 11^ksfgrocff1af^6
 @a^257910^117:1,136:1,156:1,157:2,158:1,176:4
 @a^257915^118:1,135:2,155:3,158:3,178:1
 @a^257916^115:1,117:2,135:5,158:3
+@t^7855^16:431
+@t^7856^9:291
+@t^7857^11:328
+@t^7858^7:316
+@t^7883^1:5
 @s^5422^1^12037:1:1,19937:1:1
 @s^5648^2^4306:1:4,9523:1:1
 @s^5649^3^9523:3:3
