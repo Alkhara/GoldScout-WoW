@@ -236,11 +236,26 @@ def merge_fish(submissions, max_per_player):
     return merged
 
 
+# Everything skinning gives: leather, hides and scraps by level (GoldScout/Data.lua's ns.SKINNING), then the
+# rarer skins, the same list as GoldScout/Learn.lua's ns.SKIN_ITEMS, which says how it was made.
+SKIN_ITEMS = frozenset((
+    783, 2318, 2319, 2934, 4232, 4234, 4235, 4304, 8169, 8170, 8171,
+    7286, 7287, 7392, 7428, 8154, 8165, 8167, 8368, 11512, 12731, 15408, 15410, 15412, 15414, 15415, 15416,
+    15417, 15419, 15422, 15423, 17012, 20381, 20498, 20499, 20500, 20501, 248824, 248825, 249427, 249428,
+    249429))
+
+
 def merge_skins(submissions, max_per_player):
-    """Every player's skinning, per mob: {npc: {"n": skins, "i": {item: [times, quantity]}}}."""
+    """Every player's skinning, per mob: {npc: {"n": skins, "i": {item: [times, quantity]}}}.
+
+    Add-ons from v0.12.96 to v0.12.112 also took other corpses' ordinary loot for skins (Orb of Deception off a
+    furbolg nobody can skin). A player's record of a mob with anything but skins in it is left out whole: its count
+    of skins has those corpses in it too, so what's left would make real skins look too rare."""
     merged = {}
     for skins in submissions:
         for skin in skins:
+            if not SKIN_ITEMS.issuperset(skin.i):
+                continue
             entry = merged.setdefault(skin.npc, {"n": 0, "i": defaultdict(lambda: [0, 0])})
             entry["n"] += min(skin.n, max_per_player)
             for item, (d, q) in _scaled(skin.i, min(1.0, max_per_player / skin.n)).items():

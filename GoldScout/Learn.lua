@@ -80,14 +80,14 @@ local judgedDeaths = {}
 -- that kill with no drops would pull every rate down. A death before such a window isn't counted.
 local lastBlindWindow
 
--- When you last cast Skinning, Herb Gathering or Mining: a corpse's loot
--- window that opens right after is gathering, not the mob's drops. (Some
--- creatures can be herb-gathered or mined, not only skinned.) Skinning is
--- recorded per mob (RecordSkin); herbs and ore from a corpse aren't.
+-- When you last cast Herb Gathering or Mining: a corpse's loot window that
+-- opens right after is gathering, not the mob's drops, and isn't recorded.
+-- (Some creatures can be herb-gathered or mined, not only skinned.) Skinning
+-- isn't told by its cast but by what the window holds (ReadWindow): the next
+-- corpse you loot after skinning one opens within GATHER_SECONDS too.
 local GATHER_SPELLS = {
-  [8613] = "skin",    -- Skinning
-  [2366] = "gather",  -- Herb Gathering
-  [2575] = "gather",  -- Mining
+  [2366] = true,  -- Herb Gathering
+  [2575] = true,  -- Mining
 }
 local GATHER_SECONDS = 3
 -- A gap between kills longer than PACE_GAP is a break, and the kill after it isn't timed (NotePace), unless
@@ -96,7 +96,6 @@ local GATHER_SECONDS = 3
 local PACE_GAP = 180
 local HUNT_GAP = 600
 local lastGatherCast = -math.huge
-local lastGatherKind -- "skin" or "gather", from GATHER_SPELLS
 
 -- Pick Pocket, cast at a mob: [guid] = { at = GetTime() of the cast, window = a pickpocket loot window was
 -- read, leftover = that window closed with loot still in it }. Rogues often macro Pick Pocket with Cheap Shot
@@ -140,9 +139,47 @@ local function IsGatherProduct(itemID)
   return gatherProducts[itemID] == true or Learn.IsSkinProduct(itemID)
 end
 
--- What skinning gives: leather, hides and scraps, and anything players have skinned (Warbear Leather,
--- Devilsaur Leather, scales...). A creature loot window holding only these is a skin, even if the cast went
--- unseen; before GoldScout knew the rarer ones, such a window counted as a kill that dropped them.
+-- What skinning gives besides the leather and hides in ns.SKINNING and Ruined Leather Scraps. Each of these came
+-- out of a skinned corpse at least 98% of the times players recorded it (2,984 exports, 2026-12-21); nothing
+-- else passed 44%. A fixed list, never learned from ns.COMMUNITY_SKIN or your own skins: when it was, one mob's
+-- ordinary loot taken for a skin made every corpse holding only that item a skin as well.
+-- tools/merge_data.py's SKIN_ITEMS has the same list.
+ns.SKIN_ITEMS = {
+  [7286] = true,   -- Black Whelp Scale
+  [7287] = true,   -- Red Whelp Scale
+  [7392] = true,   -- Green Whelp Scale
+  [7428] = true,   -- Shadowcat Hide
+  [8154] = true,   -- Scorpid Scale
+  [8165] = true,   -- Worn Dragonscale
+  [8167] = true,   -- Turtle Scale
+  [8368] = true,   -- Thick Wolfhide
+  [11512] = true,  -- Patch of Tainted Skin
+  [12731] = true,  -- Pristine Hide of the Beast
+  [15408] = true,  -- Heavy Scorpid Scale
+  [15410] = true,  -- Scale of Onyxia
+  [15412] = true,  -- Green Dragonscale
+  [15414] = true,  -- Red Dragonscale
+  [15415] = true,  -- Blue Dragonscale
+  [15416] = true,  -- Black Dragonscale
+  [15417] = true,  -- Devilsaur Leather
+  [15419] = true,  -- Warbear Leather
+  [15422] = true,  -- Frostsaber Leather
+  [15423] = true,  -- Chimera Leather
+  [17012] = true,  -- Core Leather (Molten Core; not recorded yet)
+  [20381] = true,  -- Dreamscale (world dragons; not recorded yet)
+  [20498] = true,  -- Silithid Chitin
+  [20499] = true,  -- Broken Silithid Chitin
+  [20500] = true,  -- Light Silithid Carapace
+  [20501] = true,  -- Heavy Silithid Carapace
+  [248824] = true, -- Fel Hide
+  [248825] = true, -- Fel Leather
+  [249427] = true, -- Pristine Leather
+  [249428] = true, -- Pristine Hide
+  [249429] = true, -- Pristine Scale
+}
+
+-- A creature loot window holding only what skinning gives is a skin, whether or not the
+-- cast was seen: a kill's own loot never holds them.
 local skinProducts
 function Learn.IsSkinProduct(itemID)
   if not skinProducts then
@@ -153,15 +190,30 @@ function Learn.IsSkinProduct(itemID)
         skinProducts[band.hide] = true
       end
     end
-    for _, list in ipairs({ ns.COMMUNITY_SKIN or {}, (ns.db and ns.db.skins) or {} }) do
-      for _, entry in pairs(list) do
-        for skinned in pairs(entry.i or {}) do
-          skinProducts[skinned] = true
-        end
-      end
+    for itemID in pairs(ns.SKIN_ITEMS) do
+      skinProducts[itemID] = true
     end
   end
   return skinProducts[itemID] == true
+end
+
+-- Whether one mob's skinning ({ n, i }) holds nothing but skins. Up to v0.12.112 other corpses' ordinary loot
+-- got in, and a record with any of it counts those corpses as skins too, so it's no use at all.
+function Learn.IsRealSkinning(entry)
+  for itemID in pairs(entry.i or {}) do
+    if not Learn.IsSkinProduct(itemID) then
+      return false
+    end
+  end
+  return true
+end
+
+function Learn.DropFalseSkins(skins)
+  for npcID, entry in pairs(skins) do
+    if not Learn.IsRealSkinning(entry) then
+      skins[npcID] = nil
+    end
+  end
 end
 
 -- Mobs a player puts down with an item (Engineering's target dummies): where and how often they're killed says
@@ -698,10 +750,11 @@ ns.Listen("DB_READY", function()
   ns.COMMUNITY_RARE = ns.COMMUNITY_RARE or {}
   Learn.FreshDungeons(db)
   Learn.FreshPace(db)
+  Learn.DropFalseSkins(db.skins)
+  Learn.DropFalseSkins(ns.COMMUNITY_SKIN)
   ns.COMMUNITY_FISH = ns.COMMUNITY_FISH or {}
   Learn.ownShared = ns.Community.RemoveOwn(ns.COMMUNITY, ns.COMMUNITY_SOURCES, ns.COMMUNITY_CAP,
     db.installID, db.exports, db.drops, ns.COMMUNITY_FISH, db.fish, ns.COMMUNITY_SKIN, db.skins)
-  skinProducts = nil   -- built again from the data as it is now
   -- Recorded before GoldScout knew to leave them out.
   for npcID in pairs(ns.PLAYER_DEPLOYED) do
     if db.drops then
@@ -927,9 +980,6 @@ local function RecordDrop(npcID, role, itemID, quantity)
     end
     stat.d = stat.d + 1
     stat.q = stat.q + quantity
-    if skinProducts then
-      skinProducts[itemID] = true
-    end
     return
   end
   local entry = Entry(npcID, true)
@@ -1003,23 +1053,28 @@ local function ReadWindow()
   -- If the game hides whether the target is dead, assume it's a corpse.
   local targetAlive = targetGUID ~= nil and ns.Plain(UnitIsDead("target")) == false
   local fishing = (IsFishingLoot and IsFishingLoot()) or false
-  local gathering = GetTime() - lastGatherCast <= GATHER_SECONDS and lastGatherKind or nil
+  local gathering = GetTime() - lastGatherCast <= GATHER_SECONDS and "gather" or nil
   local result = { slots = {}, sources = {}, fishing = fishing, spot = OPEN_WATER }
 
-  -- A window holding only gathering products is gathering as well: skinning if they're all skins.
-  local count, allGathered, allSkins = GetNumLootItems() or 0, true, true
+  -- A window holding only gathering products is gathering as well: skinning if they're all skins. Skins next to
+  -- anything else are no kill's loot, but may be more than one corpse's, so they aren't recorded.
+  local count, allGathered, allSkins, anySkin = GetNumLootItems() or 0, true, true, false
   for slot = 1, count do
     local link = GetLootSlotType(slot) == ITEM_SLOT and GetLootSlotLink(slot)
     local itemID = link and tonumber(link:match("item:(%d+)"))
     if not itemID or not IsGatherProduct(itemID) then
       allGathered = false
     end
-    if not itemID or not Learn.IsSkinProduct(itemID) then
+    if itemID and Learn.IsSkinProduct(itemID) then
+      anySkin = true
+    else
       allSkins = false
     end
   end
-  if not gathering and count > 0 and allGathered then
-    gathering = allSkins and "skin" or "gather"
+  if count > 0 and allSkins then
+    gathering = "skin"
+  elseif count > 0 and (allGathered or anySkin) then
+    gathering = "gather"
   end
 
   for slot = 1, count do
@@ -1199,7 +1254,7 @@ ns.On("LOOT_CLOSED", function()
 end)
 
 ---------------------------------------------------------------------------
--- Gathering casts (Skinning, Herb Gathering, Mining)
+-- Gathering casts (Herb Gathering, Mining)
 ---------------------------------------------------------------------------
 local function SpellName(spellID)
   local name = C_Spell and C_Spell.GetSpellName and C_Spell.GetSpellName(spellID)
@@ -1211,23 +1266,22 @@ end
 
 -- The gathering spells' names in this client's language, so higher ranks and
 -- this client's own spell IDs match too.
--- Returns the spell's kind ("skin" or "gather"), or nil for any other spell.
 local gatherNames
-local function GatherKind(spellID)
+local function IsGatherCast(spellID)
   if GATHER_SPELLS[spellID] then
-    return GATHER_SPELLS[spellID]
+    return true
   end
   if not gatherNames then
     gatherNames = {}
-    for id, kind in pairs(GATHER_SPELLS) do
+    for id in pairs(GATHER_SPELLS) do
       local name = SpellName(id)
       if type(name) == "string" then
-        gatherNames[name] = kind
+        gatherNames[name] = true
       end
     end
   end
   local name = SpellName(spellID)
-  return type(name) == "string" and gatherNames[name] or nil
+  return type(name) == "string" and gatherNames[name] == true
 end
 
 -- Pick Pocket casts. The cast names its mob only by name (UNIT_SPELLCAST_SENT), so the mob is whichever unit
@@ -1281,9 +1335,8 @@ ns.On("UNIT_SPELLCAST_SUCCEEDED", function(unit, castGUID, spellID)
   if type(spellID) ~= "number" then
     return
   end
-  local kind = GatherKind(spellID)
-  if kind then
-    lastGatherCast, lastGatherKind = GetTime(), kind
+  if IsGatherCast(spellID) then
+    lastGatherCast = GetTime()
   end
   local cast = ns.Plain(castGUID)
   if pickCast and (pickCast.cast == nil or pickCast.cast == cast) and IsPickPocket(spellID) then
