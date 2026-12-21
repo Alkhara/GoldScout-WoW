@@ -121,6 +121,9 @@ while it lasts, and when it clears (`src/alerts.js`). It watches:
   (right away), or open 2 hours for any other reason
 - no uploads from players for 12 hours
 - new community data waiting 30 hours for a release
+- the newest release still without its Windows or Mac companion, or not
+  GitHub's Latest release, after 3 hours (`tools/latest_release.py`; the
+  hourly data merge re-runs a failed companion build up to three times)
 - GoldScout errors reported by 3 or more players in a day
 
 Once a day, from 16:00 UTC, it also posts a short all-clear (or how many

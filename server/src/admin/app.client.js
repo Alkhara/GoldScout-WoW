@@ -396,7 +396,7 @@
       }
     });
     // Things that stop quietly (server/src/alerts.js alerts the same): workflows running short, no uploads,
-    // community data waiting for a release.
+    // community data waiting for a release, a release without its companion apps.
     flows.forEach(function (w) {
       if (w.expected_24h >= 2 && (w.runs_24h || 0) < w.expected_24h / 2) {
         checks.push(["critical", w.name + ": " + num(w.runs_24h || 0) + " runs in 24 h, about " +
@@ -416,6 +416,13 @@
     if (waitingData && now - waitingData >= 30 * HOUR) {
       checks.push(["critical", "New community data has waited " + ago(now - waitingData) + " for a release",
         "https://github.com/Alkhara/GoldScout-WoW/actions/workflows/data-release.yml", "Open Data release"]);
+    }
+    var behind = snap && snap.held_release;
+    if (behind && now - behind.published >= 3 * HOUR) {
+      checks.push(["critical", behind.tag + ((behind.missing || []).length
+        ? " has no " + behind.missing.join(" or ") + " companion" : " isn't GitHub's Latest release") +
+        "; downloads are on " + (behind.latest || "an older release"),
+        "https://github.com/Alkhara/GoldScout-WoW/actions/workflows/release.yml", "Open the Release runs"]);
     }
     // Community data: red when it needs a person (server/src/alerts.js alerts the same).
     var pr = snap && snap.data_pr;

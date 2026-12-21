@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **The companion's download links always work:** when a release came out without its Mac app, the website's Mac download led to a missing page until a later release had one. The links and the companion's own updates now move to a new release only once both its Windows and Mac apps are there.
+
 ## v0.12.113
 
 - **False skins are gone:** the Farm tab listed ordinary loot as skins, even from mobs nobody can skin: Orb of Deception "per skin" off a Deadwood Fel-Tender. A corpse you looted right after skinning another counted as skinned too, and items recorded that way then made more corpses count. GoldScout now goes by what's in the loot window: only leather, hides, scales and the other things skinning really gives. Records with anything else in them are cleared from your game and from the shared data, so some rare skins start over with fewer skins behind them.
