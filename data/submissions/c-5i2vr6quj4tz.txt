@@ -1,4 +1,4 @@
-GoldScout-export 11^5i2vr6quj4tz^29
+GoldScout-export 11^5i2vr6quj4tz^30
 6^10^0^1^2^1429^0.4781^0.3680^10^Kobold Vermin^159:1:1,755:4:4,1367:1:1,1370:1:1,2589:3:3,2649:1:1,2654:1:1,247834:1:1^
 69^1^0^2^2^1429^0.4647^0.4123^1^Timber Wolf^750:1:1,7074:1:1^
 95^21^0^11^12^1436^0.4628^0.2921^21^Defias Smuggler^829:5:5,858:2:2,1497:1:1,2214:1:1,2589:9:21,3013:1:1^
@@ -70,6 +70,10 @@ GoldScout-export 11^5i2vr6quj4tz^29
 2371^11^0^31^32^1424^0.5807^0.6818^11^Daggerspine Siren^1205:1:1,7072:2:2,7561:1:1,17057:4:4,17058:2:2,213547:1:1^
 2376^17^0^30^31^1424^0.4124^0.6844^17^Torn Fin Oracle^1827:1:1,1830:1:1,3716:3:3,5524:4:4,6308:1:3,17057:7:7,17058:2:2,248693:1:1,249881:1:1^
 2377^18^0^31^32^1424^0.4189^0.6811^18^Torn Fin Tidehunter^1205:1:1,3716:7:7,5524:5:5,5785:2:2,6308:1:2,15225:1:1,15231:1:1,17057:4:4,17058:2:2^
+2618^1^0^33^34^1417^0.6066^0.5896^1^Hammerfall Peon^4306:1:1^
+2619^2^0^34^35^1417^0.6010^0.5651^2^Hammerfall Grunt^4306:1:2^
+2714^1^0^35^35^1417^0.6066^0.5896^1^Forsaken Courier^3809:1:1,4482:1:1^
+2721^7^0^35^35^1417^0.5010^0.5456^7^Forsaken Bodyguard^1708:1:1,3795:1:1,4306:2:4,4607:2:2,8746:1:1^
 3947^2^0^0^0^0^0.0000^0.0000^0^^1793:1:1,2589:1:4^
 3989^3^0^18^19^1442^0.7445^0.5918^3^Venture Co. Logger^1767:1:1,2592:1:2^
 3999^1^0^22^22^1442^0.7428^0.5900^1^Windshear Digger^1206:1:1,2592:1:2^
@@ -303,18 +307,23 @@ GoldScout-export 11^5i2vr6quj4tz^29
 @i^3783^Light Scimitar
 @i^3785^Keen Axe
 @i^3793^Interlaced Boots
+@i^3795^Interlaced Cloak
 @i^3798^Interlaced Shoulderpads
+@i^3809^Double Mail Boots
 @i^3857^Coal
 @i^4064^Emblazoned Buckler
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4359^Handful of Copper Bolts
 @i^4363^Copper Modulator
+@i^4482^Sealed Folder
 @i^4541^Freshly Baked Bread
 @i^4542^Moist Cornbread
 @i^4564^Spiked Club of the Bear
 @i^4567^Merc Sword of Stamina
 @i^4582^Soft Bushy Tail
+@i^4584^Large Trophy Paw
+@i^4607^Delicious Cave Mold
 @i^4634^Iron Lockbox
 @i^4695^Burnished Cloak
 @i^4716^Combat Cloak
@@ -380,6 +389,7 @@ GoldScout-export 11^5i2vr6quj4tz^29
 @i^7561^Schematic: Goblin Jumper Cables
 @i^7997^Red Defias Mask
 @i^8146^Wicked Claw
+@i^8746^Interlaced Cowl
 @i^9277^Techbot's Memory Core
 @i^9308^Grime-Encrusted Object
 @i^9309^Robo-mechanical Guts
@@ -584,18 +594,23 @@ GoldScout-export 11^5i2vr6quj4tz^29
 @q^3783^0:2:0
 @q^3785^0:2:0
 @q^3793^0:4:0
+@q^3795^0:4:0
 @q^3798^0:4:0
+@q^3809^0:4:0
 @q^3857^1:7:1
 @q^4064^2:4:0
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4359^1:7:1
 @q^4363^1:7:1
+@q^4482^1:12:0
 @q^4541^1:0:0
 @q^4542^1:0:0
 @q^4564^2:2:0
 @q^4567^2:2:0
 @q^4582^1:12:0
+@q^4584^0:15:0
+@q^4607^1:0:0
 @q^4634^2:15:0
 @q^4695^2:4:0
 @q^4716^2:4:0
@@ -661,6 +676,7 @@ GoldScout-export 11^5i2vr6quj4tz^29
 @q^7561^1:9:0
 @q^7997^0:4:0
 @q^8146^1:7:1
+@q^8746^0:4:0
 @q^9277^1:12:0
 @q^9308^1:12:0
 @q^9309^1:12:0
@@ -749,6 +765,7 @@ GoldScout-export 11^5i2vr6quj4tz^29
 @q^279472^1:12:0
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1424^Hillsbrad Foothills
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
@@ -1728,6 +1745,10 @@ GoldScout-export 11^5i2vr6quj4tz^29
 @a^2371^251:1,271:6,291:4
 @a^2376^249:1,267:4,268:11,288:1
 @a^2377^249:1,267:1,268:15,269:1
+@a^2618^232:1
+@a^2619^232:2
+@a^2714^232:1
+@a^2721^164:2,232:5
 @a^3989^234:3
 @a^3999^234:1
 @a^4022^167:1,187:2,246:1
@@ -1830,6 +1851,9 @@ GoldScout-export 11^5i2vr6quj4tz^29
 @t^2371^5:230
 @t^2376^12:884
 @t^2377^16:800
+@t^2618^1:11
+@t^2714^1:3
+@t^2721^3:447
 @t^3989^2:9
 @t^3999^1:4
 @t^4022^3:367
@@ -1904,6 +1928,7 @@ GoldScout-export 11^5i2vr6quj4tz^29
 @t^272228^1:538
 @f^1453^0^5^20^6289:3:3,6291:1:1,6308:1:1^271:5
 @s^767^1^1688:1:1
+@s^2924^1^4584:1:1
 @s^259055^4^1688:3:3,5637:2:2
 @s^263307^1^6444:1:1
 @r^1424^rare

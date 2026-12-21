@@ -1,4 +1,4 @@
-GoldScout-export 11^dii9hrsife8s^50
+GoldScout-export 11^dii9hrsife8s^51
 232^1^0^23^23^1424^0.3381^0.3510^1^Farmer Ray^4538:1:1^
 1493^1^0^50^50^1434^0.2336^0.7219^1^Mok'rash^3985:1:1,4338:1:3^
 1827^1^0^56^56^1422^0.4789^0.2181^1^Scarlet Sentinel^^
@@ -137,6 +137,7 @@ GoldScout-export 11^dii9hrsife8s^50
 4490^2^0^31^31^1441^0.2703^0.5490^2^Grenka Bloodscreech^5843:1:1^
 4493^2^0^56^57^1422^0.5475^0.2357^2^Scarlet Avenger^^
 4494^27^0^57^58^1422^0.5501^0.2419^27^Scarlet Spellbinder^8932:1:1,13446:1:1,14047:11:24,14504:1:1,248699:1:1^
+4499^1^0^30^30^1441^0.2067^0.3912^1^Rok'Alim the Pounder^4784:1:1,5741:1:1,5844:1:1,15533:1:1^
 4627^3^0^0^0^0^0.0000^0.0000^0^^5943:1:1,6438:2:2^
 4798^2^0^0^0^0^0.0000^0.0000^0^^^
 4802^1^0^21^21^1414^0.4384^0.3511^1^Blackfathom Tide Priestess^16790:1:1^
@@ -344,8 +345,14 @@ GoldScout-export 11^dii9hrsife8s^50
 10596^2^0^0^0^0^0.0000^0.0000^0^^13213:1:1^
 10617^1^0^26^26^1441^0.3851^0.3102^1^Galak Messenger^12564:1:1^
 10678^9^0^0^0^0^0.0000^0.0000^0^^4460:1:1,4557:1:1,7909:1:1,15281:1:1^
-10720^2^0^27^28^1441^0.2145^0.3210^2^Galak Assassin^^
+10720^3^0^27^28^1441^0.2123^0.3206^3^Galak Assassin^^
 10757^1^0^27^28^1441^0.3495^0.3315^1^Boiling Elemental^9451:1:1^
+10758^4^0^25^26^1441^0.3487^0.3043^4^Grimtotem Bandit^2592:1:1^
+10759^2^0^26^27^1441^0.3778^0.2984^2^Grimtotem Stomper^3385:1:1,4306:1:2^
+10760^7^0^25^27^1441^0.3729^0.3242^7^Grimtotem Geomancer^2592:1:2,4306:1:1^
+10761^1^0^28^28^1441^0.3777^0.2653^1^Grimtotem Reaver^^
+10882^1^0^28^28^1441^0.3794^0.3554^1^Arikara^6444:1:1,12925:1:1^
+10896^1^0^29^29^1441^0.3811^0.2690^1^Arnak Grimtotem^12884:1:1^
 10901^2^0^0^0^0^0.0000^0.0000^0^^18683:1:1,20520:1:1^
 10992^1^0^30^30^1441^0.2292^0.2439^1^Enraged Panther^12946:1:1,262888:1:1^
 11121^2^0^0^0^0^0.0000^0.0000^0^^12058:1:1,18783:1:1,276456:2:2^
@@ -645,12 +652,14 @@ GoldScout-export 11^dii9hrsife8s^50
 @i^5524^Thick-shelled Clam
 @i^5575^Large Green Sack
 @i^5635^Sharp Claw
+@i^5741^Rock Chip
 @i^5759^Thorium Lockbox
 @i^5760^Eternium Lockbox
 @i^5784^Slimy Murloc Scale
 @i^5837^Steelsnap's Rib
 @i^5842^Unrefined Ore Sample
 @i^5843^Grenka's Claw
+@i^5844^Fragments of Rok'Alim
 @i^5867^Etched Phial
 @i^5881^Head of Kelris
 @i^5943^Rift Bracers
@@ -669,6 +678,7 @@ GoldScout-export 11^dii9hrsife8s^50
 @i^6375^Formula: Enchant Bracer - Lesser Spirit
 @i^6392^Belt of Arugal
 @i^6438^Dull Elemental Bracer
+@i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6562^Shimmering Boots of Stamina
 @i^6565^Shimmering Gloves of the Owl
@@ -837,6 +847,8 @@ GoldScout-export 11^dii9hrsife8s^50
 @i^12808^Essence of Undeath
 @i^12833^Plans: Hammer of the Titans
 @i^12843^Corruptor's Scourgestone
+@i^12884^Arnak's Hoof
+@i^12925^Arikara Serpent Skin
 @i^12946^Hypercapacitor Gizmo
 @i^13008^Dalewind Trousers
 @i^13040^Heartseeking Crossbow
@@ -935,6 +947,7 @@ GoldScout-export 11^dii9hrsife8s^50
 @i^15301^Grizzly Slippers
 @i^15333^Wrangler's Cloak of the Tiger
 @i^15436^Supreme Bracers of the Bandit
+@i^15533^Sentry's Headdress of the Beast
 @i^15776^Pattern: Runic Leather Armor
 @i^15939^Councillor's Scepter of Spirit
 @i^16043^Schematic: Thorium Rifle
@@ -1325,12 +1338,14 @@ GoldScout-export 11^dii9hrsife8s^50
 @q^5524^1:7:0
 @q^5575^1:1:0
 @q^5635^1:7:1
+@q^5741^0:15:0
 @q^5759^2:15:0
 @q^5760^2:15:0
 @q^5784^1:7:1
 @q^5837^1:12:0
 @q^5842^1:12:0
 @q^5843^1:12:0
+@q^5844^1:12:0
 @q^5867^1:12:0
 @q^5881^1:12:0
 @q^5943^2:4:0
@@ -1349,6 +1364,7 @@ GoldScout-export 11^dii9hrsife8s^50
 @q^6375^2:9:0
 @q^6392^3:4:0
 @q^6438^0:15:0
+@q^6444^0:15:0
 @q^6530^1:0:0
 @q^6562^2:4:0
 @q^6565^2:4:0
@@ -1517,6 +1533,8 @@ GoldScout-export 11^dii9hrsife8s^50
 @q^12808^2:7:1
 @q^12833^3:9:0
 @q^12843^2:12:0
+@q^12884^1:0:0
+@q^12925^1:12:0
 @q^12946^1:12:0
 @q^13008^3:4:0
 @q^13040^3:2:0
@@ -1615,6 +1633,7 @@ GoldScout-export 11^dii9hrsife8s^50
 @q^15301^1:4:0
 @q^15333^2:4:0
 @q^15436^2:4:0
+@q^15533^2:4:0
 @q^15776^2:9:0
 @q^15939^2:4:0
 @q^16043^2:9:0
@@ -3685,6 +3704,7 @@ GoldScout-export 11^dii9hrsife8s^50
 @a^4490^205:1,225:1
 @a^4493^90:2
 @a^4494^90:17,91:8,130:1,131:1
+@a^4499^144:1
 @a^4802^148:1
 @a^5255^169:1
 @a^5295^230:1
@@ -3715,8 +3735,14 @@ GoldScout-export 11^dii9hrsife8s^50
 @a^9524^108:2
 @a^9605^168:1
 @a^10617^127:1
-@a^10720^124:2
+@a^10720^124:3
 @a^10757^126:1
+@a^10758^106:2,127:1,147:1
+@a^10759^107:1,127:1
+@a^10760^107:2,126:1,127:1,147:3
+@a^10761^107:1
+@a^10882^147:1
+@a^10896^107:1
 @a^10992^84:1
 @a^11442^112:2,132:3
 @a^11443^112:1
@@ -3852,8 +3878,11 @@ GoldScout-export 11^dii9hrsife8s^50
 @t^8542^1:25
 @t^8762^1:385
 @t^10617^1:34
-@t^10720^1:23
+@t^10720^2:350
 @t^10757^1:236
+@t^10758^1:12
+@t^10760^2:171
+@t^10761^1:86
 @t^11735^3:213
 @t^11736^3:220
 @t^11738^23:1814
@@ -3891,7 +3920,7 @@ GoldScout-export 11^dii9hrsife8s^50
 @s^4107^4^2319:2:2,5137:1:1,249428:1:3
 @s^4109^2^2319:1:1,5137:1:1
 @s^4119^1^17056:1:1
-@s^4124^1^5137:1:1
+@s^4124^2^5137:2:2
 @s^4128^4^783:1:1,3301:1:1,3402:2:2
 @s^4249^2^3402:2:2
 @s^4548^1^5837:1:1
