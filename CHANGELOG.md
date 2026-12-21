@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+## v0.12.114
+
 - **Unlearned professions leave the Craft tab:** GoldScout kept listing the recipes of a profession you had unlearned. They now go as soon as you unlearn it. Learn it again and open its window once to bring them up to date.
 
 ## v0.12.113
