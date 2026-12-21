@@ -25,6 +25,24 @@ local function AddSkill(found, skillID, rank, maxRank, name)
   }
 end
 
+-- Every character has the Defense and Unarmed skills, so once the game knows either, its skills are loaded: no
+-- professions among them then means there are none, not that it's too early to ask.
+local ALWAYS_KNOWN = { 95, 162 }
+local skillsRead = false -- this session
+local function SkillsLoaded()
+  if not C_SkillInfo or not C_SkillInfo.GetSkillLineInfoByID then
+    return false
+  end
+  for _, skillID in ipairs(ALWAYS_KNOWN) do
+    local ok, info = pcall(C_SkillInfo.GetSkillLineInfoByID, skillID)
+    local rank = ok and type(info) == "table" and Plain(info.rank)
+    if type(rank) == "number" and rank > 0 then
+      return true
+    end
+  end
+  return false
+end
+
 -- Forever has a classic-style skills list (C_SkillInfo); fall back to the
 -- retail professions API if that returns nothing.
 function Professions:ReadSkills()
@@ -68,7 +86,8 @@ function Professions:ReadSkills()
     end
   end
 
-  if next(found) then
+  if next(found) or SkillsLoaded() then
+    skillsRead = true
     ns.cdb.skills = found
   end
   ns.Fire("SKILLS_UPDATED")
@@ -175,6 +194,21 @@ function Professions:CaptureRecipes()
     list = list,
   }
   ns.Fire("RECIPES_UPDATED", professionID, count)
+end
+
+-- The recipes of the professions you have: { [professionID] = profession }, as CaptureRecipes saves them. Recipes
+-- stay saved when you unlearn a profession, but aren't listed: nothing is lost if the game's skills were read too
+-- early. A recipe window that isn't one of the skills GoldScout reads (Poisons) always counts, and so do all of
+-- them until your skills have been read.
+function Professions:Recipes()
+  local skills = self:Skills()
+  local known = {}
+  for professionID, profession in pairs((ns.cdb and ns.cdb.recipes) or {}) do
+    if skills[professionID] or not ns.SKILL_NAME[professionID] or not skillsRead then
+      known[professionID] = profession
+    end
+  end
+  return known
 end
 
 ---------------------------------------------------------------------------

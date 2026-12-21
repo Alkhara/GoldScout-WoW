@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **Unlearned professions leave the Craft tab:** GoldScout kept listing the recipes of a profession you had unlearned. They now go as soon as you unlearn it. Learn it again and open its window once to bring them up to date.
+
 ## v0.12.113
 
 - **False skins are gone:** the Farm tab listed ordinary loot as skins, even from mobs nobody can skin: Orb of Deception "per skin" off a Deadwood Fel-Tender. A corpse you looted right after skinning another counted as skinned too, and items recorded that way then made more corpses count. GoldScout now goes by what's in the loot window: only leather, hides, scales and the other things skinning really gives. Records with anything else in them are cleared from your game and from the shared data, so some rare skins start over with fewer skins behind them.
