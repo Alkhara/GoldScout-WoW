@@ -247,6 +247,17 @@ class FarmRulesTests(unittest.TestCase):
         mob = next(m for m in self.ns.Engine.MobFarms(self.ns.Engine, farms).values() if m.npc == 7443)
         self.assertEqual(mob.per, "skin")                          # By mob: apart from the mob's drops
 
+    def test_a_mob_skinnable_only_in_an_event_is_no_farm(self):
+        # Stormwind Royal Guards turn into dragonkin in Onyxia's event: 17 Black Dragonscales in 64 skins.
+        self.skinner()
+        self.fake.level = 60
+        self.item(15416, price=8000, ilvl=60, name="Black Dragonscale")
+        self.drops(1756, kills=800, items={}, name="Stormwind Royal Guard", levels=(60, 60))
+        self.ns.COMMUNITY_SKIN[1756] = self.lua.eval("{ n = 64, i = { [15416] = { d = 17, q = 17 } } }")
+        self.assertNotIn(("Skin", 15416), self.rows())
+        self.settings.showRareSpawns = True
+        self.assertIn(("Skin", 15416), self.rows())
+
     def test_skin_rows_follow_skill_and_levels(self):
         self.item(15419, price=50000, ilvl=55, name="Warbear Leather")
         self.drops(7443, kills=20, items={}, name="Shardtooth Mauler", levels=(55, 56))

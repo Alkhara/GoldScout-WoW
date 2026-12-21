@@ -266,7 +266,9 @@ def merge_skins(submissions, max_per_player):
 
 # Rare spawns players have confirmed, flagged before enough exports say so: 7:XT. GoldScout/Learn.lua's
 # ns.RARE_SPAWNS has the same list.
-RARE_SPAWNS = frozenset((14224,))
+# Stormwind Royal Guards (1756) are on it too: only the ones that turn into dragonkin in Onyxia's Stormwind event
+# can be skinned for dragonscales.
+RARE_SPAWNS = frozenset((14224, 1756))
 RARE_MIN_PLAYERS = 1        # players whose game called a mob rare before it's left out of farms for everyone
 # One-off mobs: named quest targets and single spawns the game doesn't call rare (The Husk, Kurdros, Deepmoss
 # Matriarch). Players who loot a lot still killed them about once each, and nobody has ever farmed one. A
