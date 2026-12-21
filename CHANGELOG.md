@@ -7,6 +7,9 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **False skins are gone:** the Farm tab listed ordinary loot as skins, even from mobs nobody can skin: Orb of Deception "per skin" off a Deadwood Fel-Tender. A corpse you looted right after skinning another counted as skinned too, and items recorded that way then made more corpses count. GoldScout now goes by what's in the loot window: only leather, hides, scales and the other things skinning really gives. Records with anything else in them are cleared from your game and from the shared data, so some rare skins start over with fewer skins behind them.
+- **Drop rates recover:** loot that was taken for skins was missing from those mobs' drops, so some rates ran a little low. New kills count in full again.
+
 ## v0.12.103
 
 - **One-off mobs are no longer farms:** named quest targets and single spawns like Deepmoss Matriarch, Kurdros and Infernal Bodyguard are now left out of the Farm tab with rare spawns. Players who loot a lot have killed each of them about once, and nobody has farmed one, so a few lucky drops had made some look like top farms. A mob comes back on its own once players start farming it. **Show rare spawns** lists them anyway.

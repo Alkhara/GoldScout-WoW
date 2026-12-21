@@ -3,6 +3,7 @@ Data_Community.lua's ns.COMMUNITY_SKIN, wait out a new install's probation, and 
 item pages. The add-on side (recording, the export, Farm rows) is in test_community_lua.py and
 test_engine_lua.py."""
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -95,6 +96,27 @@ class MergeTests(unittest.TestCase):
         self.assertIn("ns.COMMUNITY_SKIN = {\n  [7443] = { n = 1010, i = { [8170] = { d = 1010, q = 2020 }, "
                       "[15419] = { d = 102, q = 102 } } },\n}", text)
         self.assertNotIn("[1216]", text)                        # 3 skins: under --min-attempts
+
+    def test_a_record_with_anything_but_skins_is_left_out(self):
+        def player(install, *lines):
+            result = submission.parse("\n".join(["GoldScout-export 11^%s^1" % install] + list(lines)) + "\n")
+            assert result.ok, result.errors
+            return result.skins
+
+        merged = merge_data.merge_skins([
+            player("aaaaaaaaaaaa", "@s^252096^5^14047:1:3,1973:1:1", "@s^7443^40^8170:30:30,15419:4:4,12037:9:9"),
+            player("bbbbbbbbbbbb", "@s^7443^10^8170:9:9,15419:1:1")], 1000)
+        self.assertEqual({npc: (e["n"], dict(e["i"])) for npc, e in merged.items()},
+                         {7443: (10, {8170: [9, 9], 15419: [1, 1]})})
+
+    def test_the_addon_has_the_same_list_of_skins(self):
+        learn = (ROOT / "GoldScout" / "Learn.lua").read_text(encoding="utf-8")
+        data = (ROOT / "GoldScout" / "Data.lua").read_text(encoding="utf-8")
+        rare = re.search(r"\nns\.SKIN_ITEMS = \{\n(.*?)\n\}", learn, re.S).group(1)
+        regular = re.search(r"\nns\.SKINNING = \{\n(.*?)\n\}", data, re.S).group(1)
+        listed = {int(i) for i in re.findall(r"\[(\d+)\] = true", rare)}
+        listed |= {int(i) for i in re.findall(r"(?:leather|hide) = (\d+)", regular)} | {2934}
+        self.assertEqual(listed, set(merge_data.SKIN_ITEMS))
 
     def test_a_new_install_waits_to_add_skinning_nobody_else_has(self):
         now = 1_800_000_000

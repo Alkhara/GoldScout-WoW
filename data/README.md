@@ -72,7 +72,10 @@ any one mob. A player over that has their item counts scaled down to match, so
 What players skinned from each mob (export version 10 and later): `n` is
 skins, `i` items as above (chance per skin is `d / n`). A mob's skins aren't
 its kills: a group's corpses can be skinned too. Each player counts for at
-most `ns.COMMUNITY_CAP` skins of one mob.
+most `ns.COMMUNITY_CAP` skins of one mob. Only what skinning gives counts
+(`SKIN_ITEMS` in `tools/merge_data.py`): add-ons from v0.12.96 to v0.12.112 also
+took other corpses' loot for skins, so a player's record of a mob with anything
+else in it is left out.
 
 ### `ns.COMMUNITY_RARE[npcID]`: rare spawns and one-off mobs
 

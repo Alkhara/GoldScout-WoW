@@ -436,16 +436,48 @@ class LootCountingLuaTests(unittest.TestCase):
         self.assertIsNone(self.skins())
         self.assertEqual(self.bear(), (None, {}))
 
-    def test_a_rare_skin_without_the_cast_is_a_skin_once_players_have_skinned_it(self):
+    def test_a_rare_skin_alone_is_a_skin_without_the_cast(self):
         self.game.now = 500
-        self.loot(BEAR, self.WARBEAR)                # nobody has skinned it yet: a kill that dropped it
-        self.assertEqual(self.bear(), (1, {self.WARBEAR: 1}))
-        self.ns.COMMUNITY_SKIN[7443] = self.lua.eval("{ n = 10, i = { [15419] = { d = 1, q = 1 } } }")
-        self.ns.handlers["DB_READY"]()
-        self.game.now = 600
-        self.loot(BEAR2, self.WARBEAR)               # now a skin, not a second kill
-        self.assertEqual(self.bear(), (1, {self.WARBEAR: 1}))
+        self.loot(BEAR, self.WARBEAR)
+        self.assertEqual(self.bear(), (None, {}))
         self.assertEqual(self.skins(), (1, {self.WARBEAR: (1, 1)}))
+
+    def test_a_corpse_looted_right_after_skinning_another_is_a_kill(self):
+        # A Deadwood Fel-Tender looted within seconds of skinning a bear: Runecloth isn't a skin.
+        self.skin_cast()
+        self.loot(BEAR, 2318)
+        self.loot(BEAR2, 14047, 3730)
+        self.assertEqual(self.bear(), (1, {14047: 1, 3730: 1}))
+        self.assertEqual(self.skins(), (1, {2318: (1, 1)}))
+
+    def test_what_counts_as_a_skin_is_never_learned_from_records(self):
+        bad = "{ n = 5, i = { [14047] = { d = 5, q = 9 } } }"
+        self.ns.COMMUNITY_SKIN[7443] = self.lua.eval(bad)
+        self.ns.db.skins[7443] = self.lua.eval(bad)
+        self.assertFalse(self.ns.Learn.IsSkinProduct(14047))
+        self.loot(BEAR, 14047)                       # nothing but Runecloth: still a kill
+        self.assertEqual(self.bear(), (1, {14047: 1}))
+        self.assertIsNone(self.skins())
+
+    def test_skins_mixed_with_other_loot_are_not_recorded(self):
+        self.loot(BEAR, 2318, 3730)
+        self.assertEqual(self.bear(), (None, {}))
+        self.assertIsNone(self.skins())
+
+    def test_records_with_false_skins_are_dropped_on_load(self):
+        for skins in (self.ns.db.skins, self.ns.COMMUNITY_SKIN):
+            skins[7443] = self.lua.eval("{ n = 9, i = { [15419] = { d = 1, q = 1 }, [14047] = { d = 4, q = 8 } } }")
+            skins[7444] = self.lua.eval("{ n = 9, i = { [15419] = { d = 1, q = 1 }, [2318] = { d = 8, q = 8 } } }")
+        self.ns.handlers["DB_READY"]()
+        for skins in (self.ns.db.skins, self.ns.COMMUNITY_SKIN):
+            self.assertEqual(sorted(skins.keys()), [7444])
+
+    def test_false_skins_you_shared_are_not_taken_out_of_the_community_data(self):
+        # tools/merge_data.py left them out, so there's nothing of yours in it for that mob.
+        community = self.lua.eval("{ [7443] = { n = 50, i = { [15419] = { d = 5, q = 5 } } } }")
+        own = self.lua.eval("{ [7443] = { n = 10, i = { [15419] = { d = 2, q = 2 }, [14047] = { d = 1, q = 1 } } } }")
+        self.ns.Community.SubtractSkins(community, own, 1000)
+        self.assertEqual((community[7443].n, community[7443].i[15419].d), (50, 5))
 
     def test_skinning_goes_out_in_the_export(self):
         self.skin_cast()

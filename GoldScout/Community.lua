@@ -182,12 +182,13 @@ function Community.SubtractFish(community, fishing, cap)
 end
 
 -- Takes one player's skinning back out of ns.COMMUNITY_SKIN, in place, after
--- the same per-player cap tools/merge_data.py applies.
+-- the same per-player cap tools/merge_data.py applies. A mob whose record holds
+-- anything but skins isn't in the community data, so there's nothing to take out.
 function Community.SubtractSkins(community, skins, cap)
   cap = cap or Community.DEFAULT_CAP
   for npcID, own in pairs(skins or {}) do
     local entry = community and community[npcID]
-    if entry and (own.n or 0) > 0 then
+    if entry and (own.n or 0) > 0 and ns.Learn.IsRealSkinning(own) then
       entry.n = math.max(0, (entry.n or 0) - math.min(own.n, cap))
       SubtractItems(entry.i, Scaled(own.i, math.min(1, cap / own.n)))
       if entry.n == 0 then
