@@ -1,4 +1,4 @@
-GoldScout-export 11^8cmye8zbt6c6^32
+GoldScout-export 11^8cmye8zbt6c6^33
 114^3^0^14^15^1436^0.3626^0.5072^3^Erntebehüter^732:1:1,814:2:2,1274:2:2,255007:1:1^
 157^6^0^14^15^1436^0.3521^0.3411^6^Geiferzahn^769:4:7,2677:1:1,3171:1:1,3172:3:3,9759:1:1^
 232^1^0^23^23^1424^0.3354^0.3593^1^Bauer Ray^^
@@ -363,6 +363,8 @@ GoldScout-export 11^8cmye8zbt6c6^32
 12897^4^0^21^22^1440^0.6526^0.7524^4^Krieger der Silverwing^1749:1:1,1802:1:1,2592:2:3,4538:1:1^
 12902^1^0^0^0^0^0.0000^0.0000^0^^273843:1:1^
 209797^2^0^20^20^1413^0.6464^0.3929^2^Bruuz^253710:2:2^
+250873^3^0^1^1^2521^0.4421^0.2590^3^Junger Vuldren^1370:1:1,7073:1:1^
+251169^8^0^1^1^2521^0.4585^0.2825^8^Lästige Zirrusfliege^2210:1:1,2654:1:1,251927:4:4,251928:4:4^
 259433^2^0^10^11^1420^0.1317^0.6600^2^Befleckte Fanatikerin^2589:1:1,2774:1:1^
 259434^2^0^10^11^1420^0.1390^0.6604^2^Befleckte Akkordarbeiterin^2070:1:1,2140:1:1,2589:1:1^
 260396^1^0^13^13^1420^0.0869^0.6029^1^Flüsternder Schrecken^268812:1:1^
@@ -914,6 +916,8 @@ GoldScout-export 11^8cmye8zbt6c6^32
 @i^248707^Abgefangene Kiste: Bauteile des Gesellen
 @i^250187^Rezept: Schmackhafte Raptorenhappen
 @i^251352^Pläne: Kettenhelm des Beschützers
+@i^251927^Abgesplitterter Zirrusfliegenstachel
+@i^251928^Zerrissener Insektenflügel
 @i^253710^Bruuz' Rückenflosse
 @i^255007^Golemisofeder
 @i^262888^Versiegelte Verfügung des Gesellen
@@ -1467,6 +1471,8 @@ GoldScout-export 11^8cmye8zbt6c6^32
 @q^248707^2:0:1
 @q^250187^1:9:0
 @q^251352^3:9:0
+@q^251927^0:15:0
+@q^251928^0:15:0
 @q^253710^1:12:0
 @q^255007^1:7:1
 @q^262888^3:0:0
@@ -1502,6 +1508,7 @@ GoldScout-export 11^8cmye8zbt6c6^32
 @m^1441^Tausend Nadeln
 @m^1442^Steinkrallengebirge
 @m^1458^Undercity
+@m^2521^Insel Zephras
 @c^118^
 @c^724^
 @c^733^
@@ -2731,6 +2738,8 @@ GoldScout-export 11^8cmye8zbt6c6^32
 @a^12896^312:1,313:1
 @a^12897^293:1,312:1,313:2
 @a^209797^152:2
+@a^250873^108:2,109:1
+@a^251169^108:1,109:7
 @a^259433^262:2
 @a^259434^262:2
 @a^260396^241:1
@@ -2821,6 +2830,8 @@ GoldScout-export 11^8cmye8zbt6c6^32
 @t^3461^2:61
 @t^3467^1:28
 @t^10359^1:128
+@t^250873^2:167
+@t^251169^8:217
 @t^259433^2:534
 @t^259434^1:45
 @t^260428^1:43
@@ -2862,6 +2873,7 @@ GoldScout-export 11^8cmye8zbt6c6^32
 @s^4007^9^1081:2:2,1475:2:2,3174:5:5,3182:1:1,248704:1:1
 @s^4127^3^3301:3:3
 @s^4129^1^3301:1:1
+@s^250873^10^1364:1:1,2672:1:1,4865:3:3,7073:6:6,7074:3:3
 @s^267308^1^2589:1:2
 @r^2283^rare
 @r^5800^rareelite
