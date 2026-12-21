@@ -1,4 +1,4 @@
-GoldScout-export 11^ypubufhjwgg6^49
+GoldScout-export 11^ypubufhjwgg6^50
 1501^8^0^1^1^1420^0.3125^0.6253^8^Mindless Zombie^1380:1:1,2589:2:2^
 1502^9^0^1^2^1420^0.3194^0.6208^9^Wretched Zombie^1370:1:1,2589:2:2,2651:1:1,2656:1:1,4604:4:4^
 1504^10^0^2^3^1420^0.2871^0.5856^10^Young Night Web Spider^1366:1:1,1476:2:2,2649:1:1,2654:2:2,7100:3:3,7101:6:6^
@@ -337,6 +337,9 @@ GoldScout-export 11^ypubufhjwgg6^49
 6519^3^0^53^53^1449^0.4615^0.1739^3^Tar Lord^11018:1:1^
 6668^1^0^23^23^1413^0.4706^0.8585^1^Lord Cyrik Blackforge^^
 7360^8^0^30^30^1424^0.3064^0.5599^8^Dun Garok Soldier^^
+7435^6^0^55^56^1452^0.5476^0.5153^6^Cobalt Wyrmkin^8952:1:1^
+7436^9^0^56^57^1452^0.5525^0.5155^9^Cobalt Scalebane^3972:1:1,13444:1:1^
+7437^16^0^57^58^1452^0.5633^0.5111^16^Cobalt Mageweaver^13444:1:1,13497:1:1,13822:1:1,248697:1:1^
 9524^2^0^16^17^1413^0.4489^0.2717^2^Kolkar Invader^2589:1:1^
 10469^1^0^0^0^0^0.0000^0.0000^0^^^
 10477^1^0^0^0^0^0.0000^0.0000^0^^10280:1:1^
@@ -346,6 +349,10 @@ GoldScout-export 11^ypubufhjwgg6^49
 10489^1^0^0^0^0^0.0000^0.0000^0^^^
 10500^1^0^0^0^0^0.0000^0.0000^0^^14047:1:4^
 10617^1^0^26^26^1441^0.1979^0.2639^1^Galak Messenger^12564:1:1^
+10659^8^0^54^55^1452^0.5500^0.5036^8^Cobalt Whelp^8146:1:1^
+10660^10^0^55^56^1452^0.5576^0.5018^10^Cobalt Broodling^4460:1:1,4557:1:1^
+10661^6^0^54^56^1452^0.5513^0.5029^6^Spell Eater^4460:2:2,4557:1:1^
+10663^4^0^58^58^1452^0.5335^0.5393^4^Manaclaw^8146:1:1^
 10678^2^0^0^0^0^0.0000^0.0000^0^^13920:1:1^
 10720^2^0^28^28^1441^0.2130^0.3178^2^Galak Assassin^^
 10756^2^0^28^29^1441^0.3488^0.3393^2^Scalding Elemental^7070:1:1,9451:1:1^
@@ -673,6 +680,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @i^3866^Plans: Jade Serpentblade
 @i^3931^Poisoned Spider Fang
 @i^3948^Twill Gloves
+@i^3972^Smooth Cloak
 @i^4065^Combat Shield
 @i^4072^Glimmering Mail Gauntlets
 @i^4093^Large Basilisk Tail
@@ -681,6 +689,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @i^4338^Mageweave Cloth
 @i^4364^Coarse Blasting Powder
 @i^4382^Bronze Framework
+@i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
 @i^4495^Bloodstone Amulet
 @i^4512^Highland Raptor Eye
@@ -690,6 +699,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @i^4542^Moist Cornbread
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4557^Fiery Gland
 @i^4562^Severing Axe of Spirit
 @i^4564^Spiked Club of the Boar
 @i^4567^Merc Sword of the Wolf
@@ -900,7 +910,10 @@ GoldScout-export 11^ypubufhjwgg6^49
 @i^12946^Hypercapacitor Gizmo
 @i^13062^Thunderwood
 @i^13131^Sparkleshell Mantle
+@i^13444^Major Mana Potion
+@i^13497^Recipe: Greater Arcane Protection Potion
 @i^13542^Demon Box
+@i^13822^Spiked Dagger
 @i^13823^Stout War Staff
 @i^13873^Viewing Room Key
 @i^13920^Healthy Dragon Scale
@@ -988,6 +1001,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248693^Waylaid Crate: Expert Textiles
+@i^248697^Waylaid Crate: Artisan Ore
 @i^248698^Waylaid Crate: Artisan Textiles
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248703^Waylaid Crate: Apprentice Ingots
@@ -1272,6 +1286,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @q^3866^2:9:0
 @q^3931^0:15:0
 @q^3948^0:4:0
+@q^3972^0:4:0
 @q^4065^2:4:0
 @q^4072^2:4:0
 @q^4093^0:15:0
@@ -1280,6 +1295,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @q^4338^1:7:1
 @q^4364^1:7:1
 @q^4382^1:7:1
+@q^4460^0:15:0
 @q^4461^1:7:1
 @q^4495^1:12:0
 @q^4512^1:12:0
@@ -1289,6 +1305,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @q^4542^1:0:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4557^0:15:0
 @q^4562^2:2:0
 @q^4564^2:2:0
 @q^4567^2:2:0
@@ -1499,7 +1516,10 @@ GoldScout-export 11^ypubufhjwgg6^49
 @q^12946^1:12:0
 @q^13062^3:2:0
 @q^13131^3:4:0
+@q^13444^1:0:0
+@q^13497^2:9:0
 @q^13542^1:12:0
+@q^13822^0:2:0
 @q^13823^0:2:0
 @q^13873^1:13:0
 @q^13920^1:12:0
@@ -1587,6 +1607,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @q^248688^1:0:1
 @q^248690^1:0:1
 @q^248693^1:0:1
+@q^248697^1:0:1
 @q^248698^1:0:1
 @q^248702^2:0:1
 @q^248703^2:0:1
@@ -1641,6 +1662,7 @@ GoldScout-export 11^ypubufhjwgg6^49
 @m^1443^Desolace
 @m^1449^Un'Goro Crater
 @m^1451^Silithus
+@m^1452^Winterspring
 @m^1454^Orgrimmar
 @c^118^
 @c^724^
@@ -2882,8 +2904,15 @@ GoldScout-export 11^ypubufhjwgg6^49
 @a^6519^69:3
 @a^6668^349:1
 @a^7360^226:8
+@a^7435^191:1,210:5
+@a^7436^190:1,191:2,210:5,211:1
+@a^7437^190:2,191:3,192:1,210:6,211:3,212:1
 @a^9524^108:1,109:1
 @a^10617^103:1
+@a^10659^190:1,191:1,210:6
+@a^10660^190:2,191:2,210:3,211:3
+@a^10661^190:2,210:2,211:2
+@a^10663^210:4
 @a^10720^124:2
 @a^10756^126:2
 @a^10757^126:1
