@@ -1,4 +1,4 @@
-GoldScout-export 11^9sia3f89ruyd^114
+GoldScout-export 11^9sia3f89ruyd^116
 36^28^0^11^12^1436^0.4951^0.4357^28^Golem des moissons^732:9:9,814:12:12,818:1:1,1274:8:8,2763:1:1,2883:1:1,4359:1:1,9758:1:1,211787:1:1,255007:8:8,255010:1:1^
 46^11^0^9^10^1429^0.7839^0.6956^11^Fourrageur murloc^118:3:3,159:1:1,779:2:2,1433:1:1,2963:1:1^
 95^45^0^11^12^1436^0.4756^0.3456^45^Contrebandière défias^414:1:1,829:10:10,1179:2:2,1495:2:2,1501:2:2,1731:1:1,2455:1:1,2589:15:29,2972:1:1,6509:1:1,7997:3:3,9752:1:1,10316:1:1,211787:2:2^
@@ -505,6 +505,9 @@ GoldScout-export 11^9sia3f89ruyd^114
 7361^1^0^0^0^0^0.0000^0.0000^0^^9445:1:1,251354:1:1^
 7603^30^0^0^0^0^0.0000^0.0000^0^^1205:1:1,2592:2:3,4306:1:2,4542:2:2,6395:1:1,6612:1:1,7410:1:1,9309:8:8,9800:1:1,248687:1:1^
 7800^2^0^0^0^0^0.0000^0.0000^0^^7353:1:1,9461:1:1,9864:1:1^
+7872^7^0^33^34^1413^0.4782^0.9320^6^Sectateur de la Tête de Mort^2592:1:3,3864:1:1,4306:3:8,11996:1:1,15355:1:1^
+7873^11^5^33^34^1413^0.4814^0.9382^11^Garde de guerre de Tranchebauge^1710:1:1,1711:1:1,4306:1:4,4539:1:1,8747:1:1^5429:1:1
+7874^10^3^33^34^1413^0.4783^0.9293^9^Tisseur d'épines de Tranchebauge^3827:1:1,4306:4:10,213546:1:1,248708:1:1^3771:1:1,16883:1:1
 8886^3^0^0^0^0^0.0000^0.0000^0^^6391:1:1,6443:2:2^
 10323^1^0^19^19^1439^0.3542^0.7755^1^Fondeboue^730:1:1^
 11559^1^0^39^39^2652^0.3419^0.1635^1^Nécromancien renégat^4306:1:2^
@@ -1419,6 +1422,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @i^8184^Boute-flammes
 @i^8186^Baguette redoutable
 @i^8746^Capuche entrelacée
+@i^8747^Casque en cuir durci
 @i^9260^Rhum explosif
 @i^9277^Mémoire de Techbot
 @i^9279^Carte perforée blanche
@@ -1497,6 +1501,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @i^11968^Anneau d'ambre d'endurance
 @i^11985^Anneau céruléen de l'épervier
 @i^11987^Anneau d'iridium de l'aigle
+@i^11996^Anneau basaltique du loup
 @i^12006^Anneau des steppes de protection contre l'ombre
 @i^12037^Viande mystère
 @i^12047^Collier spectral de la bête
@@ -1553,6 +1558,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @i^15343^Gants de guide de prophétie
 @i^15347^Ceinture de guide de brigandage
 @i^15348^Brassards de guide du gorille
+@i^15355^Mitaines de chasseur de têtes d'agilité
 @i^15488^Surcot maculé de sang de force
 @i^15493^Pantalon maculé de sang du loup
 @i^15498^Mules d'estafette de défense
@@ -1607,6 +1613,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @i^248694^Caisse détournée : curiosités d'expert
 @i^248703^Caisse détournée : lingots d'apprenti
 @i^248705^Caisse détournée : étoffes de compagnon
+@i^248708^Caisse détournée : étoffes d'expert
 @i^248709^Caisse détournée : lingots d'expert
 @i^249695^Chair gangrenée
 @i^250375^Recette : élixir magesang mineur
@@ -2522,6 +2529,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @q^8184^2:2:0
 @q^8186^2:2:0
 @q^8746^0:4:0
+@q^8747^0:4:0
 @q^9260^1:0:0
 @q^9277^1:12:0
 @q^9279^1:12:0
@@ -2600,6 +2608,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @q^11968^2:4:0
 @q^11985^2:4:0
 @q^11987^2:4:0
+@q^11996^2:4:0
 @q^12006^2:4:0
 @q^12037^1:7:1
 @q^12047^2:4:0
@@ -2656,6 +2665,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @q^15343^2:4:0
 @q^15347^2:4:0
 @q^15348^2:4:0
+@q^15355^2:4:0
 @q^15488^2:4:0
 @q^15493^2:4:0
 @q^15498^2:4:0
@@ -2710,6 +2720,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @q^248694^1:0:1
 @q^248703^2:0:1
 @q^248705^2:0:1
+@q^248708^2:0:1
 @q^248709^2:0:1
 @q^249695^1:12:0
 @q^250375^1:9:0
@@ -5518,6 +5529,9 @@ GoldScout-export 11^9sia3f89ruyd^114
 @a^6231^208:2
 @a^6412^169:1,189:1
 @a^6523^69:2
+@a^7872^369:5,389:1
+@a^7873^369:8,389:3
+@a^7874^369:8,389:1
 @a^10323^307:1
 @a^11559^66:1
 @a^11561^26:1,46:1,86:4,105:2,106:5,126:1,127:1
@@ -5774,6 +5788,9 @@ GoldScout-export 11^9sia3f89ruyd^114
 @t^6132^2:190
 @t^6221^12:1239
 @t^6412^2:119
+@t^7872^7:432
+@t^7873^10:822
+@t^7874^10:610
 @t^10323^1:35
 @t^14270^1:254
 @t^14357^2:1246
@@ -5810,6 +5827,7 @@ GoldScout-export 11^9sia3f89ruyd^114
 @t^276003^8:550
 @t^276009^2:180
 @f^1429^0^19^1^6289:6:6,6291:13:13^246:19
+@f^1439^0^2^1^6303:1:1,6361:1:1^166:2
 @f^1453^0^12^20^6289:9:9,6291:2:2,6308:1:1^194:12
 @s^505^1^1081:1:1,3174:1:1
 @s^588^1^3771:1:1

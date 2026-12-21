@@ -1,4 +1,4 @@
-GoldScout-export 11^iu111ohnkr4j^26
+GoldScout-export 11^iu111ohnkr4j^27
 3^2^0^24^24^1431^0.2244^0.3881^2^Flesh Eater^1129:1:1,5529:1:1^
 202^15^0^23^24^1431^0.2268^0.4589^15^Skeletal Horror^1598:5:5,2378:1:1,2589:1:1,2592:4:7,281146:1:1^
 205^2^0^29^29^1431^0.6656^0.4731^2^Nightbane Dark Runner^^
@@ -72,6 +72,9 @@ GoldScout-export 11^iu111ohnkr4j^26
 1845^1^0^59^59^1422^0.4838^0.3095^1^High Protector Tarsen^^
 1884^1^0^55^55^1422^0.4832^0.3189^1^Scarlet Lumberjack^14047:1:1^
 2089^6^0^25^26^1437^0.2155^0.2187^6^Giant Wetlands Crocolisk^770:1:1,3348:6:6,3667:3:3^
+2374^2^1^28^29^1424^0.3466^0.6929^2^Torn Fin Muckdweller^17057:1:1,17058:1:1^
+2376^20^11^30^31^1424^0.4159^0.6785^20^Torn Fin Oracle^865:1:1,3783:1:1,5524:11:11,5785:1:1,6407:1:1,17057:3:3,17058:5:5^5377:2:2,6308:2:2,16882:2:2
+2377^25^4^31^32^1424^0.4203^0.6787^25^Torn Fin Tidehunter^929:1:1,3385:1:1,3716:4:4,5524:7:7,11152:1:1,17057:9:9,17058:8:8^
 4062^6^4^30^31^1417^0.4973^0.8875^6^Dark Iron Bombardier^3827:1:1,4306:1:2^16882:2:2
 4463^4^0^22^23^1433^0.2393^0.1414^4^Blackrock Summoner^1712:1:1,3770:1:1,11993:1:1^
 4472^3^0^57^58^1422^0.6122^0.5931^3^Haunting Vision^7972:1:1,14047:1:3^
@@ -206,6 +209,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @i^770^Pointy Crocolisk Tooth
 @i^783^Light Hide
 @i^814^Flask of Oil
+@i^865^Leaden Mace of Arcane Protection
 @i^887^Pound of Flesh
 @i^893^Dire Wolf Fang
 @i^929^Healing Potion
@@ -251,6 +255,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @i^3337^Dragonmaw War Banner
 @i^3348^Giant Crocolisk Skin
 @i^3349^Sida's Bag
+@i^3385^Lesser Mana Potion
 @i^3402^Soft Patch of Fur
 @i^3514^Mor'Ladim's Skull
 @i^3619^Snellig's Snuffbox
@@ -261,8 +266,10 @@ GoldScout-export 11^iu111ohnkr4j^26
 @i^3670^Large Slimy Bone
 @i^3676^Slimy Ichor
 @i^3685^Raptor Egg
+@i^3716^Murloc Head
 @i^3730^Big Bear Meat
 @i^3770^Mutton Chop
+@i^3783^Light Scimitar
 @i^3810^Double Mail Bracers
 @i^3821^Goldthorn
 @i^3827^Mana Potion
@@ -300,14 +307,18 @@ GoldScout-export 11^iu111ohnkr4j^26
 @i^5373^Lucky Charm
 @i^5374^Small Pocket Watch
 @i^5375^Scratching Stick
+@i^5377^Scallop Shell
 @i^5524^Thick-shelled Clam
 @i^5529^Tomb Dust
 @i^5635^Sharp Claw
 @i^5636^Delicate Feather
 @i^5758^Mithril Lockbox
 @i^5784^Slimy Murloc Scale
+@i^5785^Thick Murloc Scale
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
+@i^6308^Raw Bristle Whisker Catfish
+@i^6407^Nightsky Wristbands
 @i^6432^Imperial Cloak
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
@@ -356,6 +367,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @i^10601^Schematic: Bright-Eye Goggles
 @i^11018^Un'Goro Soil
 @i^11080^Gor'tesh's Lopped Off Head
+@i^11152^Formula: Enchant Gloves - Fishing
 @i^11172^Silvery Claws
 @i^11173^Irontree Heart
 @i^11395^Bat Ear
@@ -425,6 +437,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @i^15798^Chipped Ogre Teeth
 @i^16882^Battered Junkbox
 @i^17057^Shiny Fish Scales
+@i^17058^Fish Oil
 @i^17346^Encrusted Silithid Object
 @i^18512^Larval Acid
 @i^19441^Huge Venom Sac
@@ -467,6 +480,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @q^770^0:15:0
 @q^783^1:7:1
 @q^814^1:7:1
+@q^865^2:2:0
 @q^887^0:15:0
 @q^893^0:15:0
 @q^929^1:0:0
@@ -512,6 +526,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @q^3337^1:12:0
 @q^3348^1:12:0
 @q^3349^1:12:0
+@q^3385^1:0:0
 @q^3402^0:15:0
 @q^3514^1:12:0
 @q^3619^1:12:0
@@ -522,8 +537,10 @@ GoldScout-export 11^iu111ohnkr4j^26
 @q^3670^0:15:0
 @q^3676^0:15:0
 @q^3685^1:7:1
+@q^3716^1:12:0
 @q^3730^1:7:1
 @q^3770^1:0:0
+@q^3783^0:2:0
 @q^3810^0:4:0
 @q^3821^1:7:1
 @q^3827^1:0:0
@@ -561,14 +578,18 @@ GoldScout-export 11^iu111ohnkr4j^26
 @q^5373^1:15:1
 @q^5374^0:15:0
 @q^5375^0:15:0
+@q^5377^0:15:0
 @q^5524^1:7:0
 @q^5529^0:15:0
 @q^5635^1:7:1
 @q^5636^0:15:0
 @q^5758^2:15:0
 @q^5784^1:7:1
+@q^5785^1:7:1
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^6308^1:7:1
+@q^6407^2:4:0
 @q^6432^2:4:0
 @q^6444^0:15:0
 @q^6530^1:0:0
@@ -617,6 +638,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @q^10601^2:9:0
 @q^11018^1:12:0
 @q^11080^1:12:0
+@q^11152^2:9:0
 @q^11172^1:12:0
 @q^11173^1:12:0
 @q^11395^0:15:0
@@ -686,6 +708,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @q^15798^0:15:0
 @q^16882^1:15:0
 @q^17057^1:15:0
+@q^17058^1:15:0
 @q^17346^1:12:0
 @q^18512^1:7:1
 @q^19441^1:7:1
@@ -728,6 +751,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @m^1417^Arathi Highlands
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
+@m^1424^Hillsbrad Foothills
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
 @m^1431^Duskwood
@@ -2094,6 +2118,9 @@ GoldScout-export 11^iu111ohnkr4j^26
 @a^1845^129:1
 @a^1884^129:1
 @a^2089^83:2,84:4
+@a^2374^266:1,267:1
+@a^2376^249:1,267:6,268:13
+@a^2377^248:1,266:1,267:4,268:18,288:1
 @a^4062^349:5,350:1
 @a^4463^44:3,64:1
 @a^4472^232:2,252:1
@@ -2259,6 +2286,9 @@ GoldScout-export 11^iu111ohnkr4j^26
 @t^1845^1:46
 @t^1884^1:184
 @t^2089^6:299
+@t^2374^1:50
+@t^2376^9:559
+@t^2377^9:796
 @t^4062^5:584
 @t^4463^1:20
 @t^4472^2:121
@@ -2352,7 +2382,7 @@ GoldScout-export 11^iu111ohnkr4j^26
 @s^569^1^3174:1:1
 @s^628^3^2319:1:1,3402:1:1,5635:2:2
 @s^681^16^1686:1:1,1687:1:1,2319:6:6,4234:2:2,12202:7:7
-@s^683^6^1686:2:2,2319:1:1,4234:3:3
+@s^683^13^1686:3:3,1687:1:1,2319:5:5,4234:4:4
 @s^898^2^2319:1:1,4234:1:1
 @s^920^2^2319:1:1,4234:1:1
 @s^923^19^783:1:1,1015:3:3,2318:5:8,2319:7:7,3301:1:1,3402:2:2,5635:1:1
@@ -2371,6 +2401,8 @@ GoldScout-export 11^iu111ohnkr4j^26
 @s^1150^1^2319:1:1
 @s^1400^7^2318:4:5,2319:3:3
 @s^2089^6^2318:3:6,2319:1:1,4232:2:2
+@s^2376^2^5524:2:2
+@s^2377^2^3716:1:1,17058:1:1
 @s^6553^2^6302:1:1,11018:1:1
 @s^7156^1^14047:1:1
 @s^7157^1^8766:1:1
