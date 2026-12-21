@@ -1,4 +1,4 @@
-GoldScout-export 11^9sia3f89ruyd^112
+GoldScout-export 11^9sia3f89ruyd^113
 36^28^0^11^12^1436^0.4951^0.4357^28^Golem des moissons^732:9:9,814:12:12,818:1:1,1274:8:8,2763:1:1,2883:1:1,4359:1:1,9758:1:1,211787:1:1,255007:8:8,255010:1:1^
 46^11^0^9^10^1429^0.7839^0.6956^11^Fourrageur murloc^118:3:3,159:1:1,779:2:2,1433:1:1,2963:1:1^
 95^45^0^11^12^1436^0.4756^0.3456^45^Contrebandière défias^414:1:1,829:10:10,1179:2:2,1495:2:2,1501:2:2,1731:1:1,2455:1:1,2589:15:29,2972:1:1,6509:1:1,7997:3:3,9752:1:1,10316:1:1,211787:2:2^
@@ -273,8 +273,10 @@ GoldScout-export 11^9sia3f89ruyd^112
 2546^1^0^48^48^1434^0.3067^0.8993^1^Amiral Firallon^3927:1:1^
 2548^1^0^47^47^1434^0.2915^0.8836^1^Capitaine Keelhaul^^
 2577^1^0^32^32^1417^0.4897^0.8810^1^Exhalombre Sombrefer^^
-2742^1^0^38^39^1418^0.4287^0.2935^1^Psalmodieur Ombreforge^^
-2743^7^0^38^39^1418^0.4338^0.3022^7^Guerrier Ombreforge^3827:1:1,4306:3:4,4338:1:1,213544:1:1^
+2723^17^0^38^39^1418^0.4146^0.2800^17^Golem de pierre^4552:1:1,4636:1:1,7912:7:10,8150:1:1,15233:1:1^
+2742^21^12^38^39^1418^0.4138^0.2837^21^Psalmodieur Ombreforge^4306:5:9,4338:1:1^4539:2:2,5431:2:2
+2743^31^25^38^39^1418^0.4202^0.2891^31^Guerrier Ombreforge^1710:1:1,3827:1:1,4306:9:18,4338:2:2,213544:1:1^1707:2:2,1710:1:1,4544:1:1,5431:6:6,16883:2:2
+2744^1^1^40^40^1418^0.4106^0.2576^1^Commandant Ombreforge^4306:1:1,282555:1:1^4544:1:1
 3246^1^0^13^13^1413^0.4879^0.3357^1^Trotteur des plaines fugitif^17056:1:1^
 3273^1^0^13^14^1413^0.4647^0.3697^1^Légion-tempête kolkar^^
 3560^1^0^37^37^1434^0.2557^0.1077^1^Gardien Guérisseur^^
@@ -1154,6 +1156,7 @@ GoldScout-export 11^9sia3f89ruyd^112
 @i^4541^Pain sorti du four
 @i^4542^Pain de maïs moelleux
 @i^4544^Pain épicé de Mulgore
+@i^4552^Fragment de pierre lisse
 @i^4553^Morceau de pierre délabré
 @i^4555^Epaisse queue écailleuse
 @i^4556^Fragment de carapace moucheté
@@ -1398,9 +1401,11 @@ GoldScout-export 11^9sia3f89ruyd^112
 @i^7714^Lame hypnotique
 @i^7909^Aigue-marine
 @i^7910^Rubis étoilé
+@i^7912^Pierre solide
 @i^7997^Masque rouge de Défias
 @i^8144^Espauliers chromites
 @i^8146^Serre cruelle
+@i^8150^Sel de Fonderoc
 @i^8151^Flacon de mojo
 @i^8153^Sauvageonne
 @i^8169^Peau épaisse
@@ -1531,6 +1536,7 @@ GoldScout-export 11^9sia3f89ruyd^112
 @i^15222^Marteau clouté de courroux sacré
 @i^15223^Marteau dentelé de courroux sacré
 @i^15230^Fendeuse crénelée de l'ours
+@i^15233^Hache sauvage d'endurance
 @i^15241^Couteau de combat du sanglier
 @i^15243^Kris mortel de guérison
 @i^15249^Zweihander polie de l'épervier
@@ -1730,6 +1736,7 @@ GoldScout-export 11^9sia3f89ruyd^112
 @i^280103^Incisive de tranchegueule
 @i^280331^Chair de griffe pourrie malveillante
 @i^280426^Sac de poissons
+@i^282555^Bouclier ombreforge
 @i^282658^Linceul de bataille gueule-de-dragon
 @i^283259^Poignes de fer en peau d'ours
 @i^284845^Peau de raptor des fourrés
@@ -2250,6 +2257,7 @@ GoldScout-export 11^9sia3f89ruyd^112
 @q^4541^1:0:0
 @q^4542^1:0:0
 @q^4544^1:0:0
+@q^4552^0:15:0
 @q^4553^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
@@ -2494,9 +2502,11 @@ GoldScout-export 11^9sia3f89ruyd^112
 @q^7714^3:2:0
 @q^7909^2:7:1
 @q^7910^2:7:1
+@q^7912^1:7:1
 @q^7997^0:4:0
 @q^8144^2:4:0
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8151^1:7:1
 @q^8153^1:7:1
 @q^8169^1:7:1
@@ -2627,6 +2637,7 @@ GoldScout-export 11^9sia3f89ruyd^112
 @q^15222^2:2:0
 @q^15223^2:2:0
 @q^15230^2:2:0
+@q^15233^2:2:0
 @q^15241^2:2:0
 @q^15243^2:2:0
 @q^15249^2:2:0
@@ -2826,6 +2837,7 @@ GoldScout-export 11^9sia3f89ruyd^112
 @q^280103^1:12:0
 @q^280331^1:12:0
 @q^280426^1:12:0
+@q^282555^2:4:0
 @q^282658^2:4:0
 @q^283259^2:4:0
 @q^284845^1:12:0
@@ -5433,8 +5445,10 @@ GoldScout-export 11^9sia3f89ruyd^112
 @a^2546^346:1
 @a^2548^345:1
 @a^2577^349:1
-@a^2742^108:1
-@a^2743^108:4,128:2,129:1
+@a^2723^108:17
+@a^2742^108:19,128:2
+@a^2743^108:24,128:6,129:1
+@a^2744^108:1
 @a^3246^129:1
 @a^3273^149:1
 @a^3560^45:1
@@ -5718,8 +5732,10 @@ GoldScout-export 11^9sia3f89ruyd^112
 @t^2408^11:844
 @t^2434^1:3
 @t^2577^1:1
-@t^2742^1:88
-@t^2743^6:115
+@t^2723^17:1746
+@t^2742^21:2097
+@t^2743^29:2361
+@t^2744^1:217
 @t^3560^1:26
 @t^3712^1:33
 @t^3713^6:229
@@ -5825,6 +5841,7 @@ GoldScout-export 11^9sia3f89ruyd^112
 @s^2406^2^4234:2:2
 @s^2407^2^3731:2:2
 @s^2408^12^3712:4:6,4555:4:4,4556:1:1,5524:8:8
+@s^2723^1^4552:1:1
 @s^3631^1^6444:1:1,17056:1:1
 @s^3637^4^5124:4:4,6470:1:1
 @s^3809^4^2940:2:2,3730:2:2,11406:2:2
@@ -5891,6 +5908,7 @@ GoldScout-export 11^9sia3f89ruyd^112
 @r^599^rareelite
 @r^616^rare
 @r^1137^rare
+@r^2744^rare
 @r^12432^rare
 @r^14269^rare
 @r^14270^rare

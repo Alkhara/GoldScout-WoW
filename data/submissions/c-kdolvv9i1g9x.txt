@@ -1,8 +1,15 @@
-GoldScout-export 11^kdolvv9i1g9x^8
+GoldScout-export 11^kdolvv9i1g9x^9
 2762^3^0^38^39^1417^0.5156^0.5158^3^Thundering Exile^4480:2:2,7069:1:1^
 2965^1^0^11^11^1412^0.3363^0.3528^1^Windfury Matriarch^4776:1:1^
 4465^2^0^45^46^1425^0.6685^0.6640^2^Vilebranch Warrior^4338:1:3,8152:1:1,9259:1:1^
+@i^2772^Iron Ore
+@i^2838^Heavy Stone
+@i^3577^Gold Bar
 @i^3712^Turtle Meat
+@i^3858^Mithril Ore
+@i^3860^Mithril Bar
+@i^4234^Heavy Leather
+@i^4235^Heavy Hide
 @i^4338^Mageweave Cloth
 @i^4480^Thundering Charm
 @i^4555^Thick Scaly Tail
@@ -13,14 +20,27 @@ GoldScout-export 11^kdolvv9i1g9x^8
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
 @i^6362^Raw Rockscale Cod
+@i^6370^Blackmouth Oil
+@i^6643^Bloated Brilliant Smallfish
+@i^6645^Bloated Mud Snapper
 @i^7069^Elemental Air
 @i^7912^Solid Stone
 @i^7973^Big-mouth Clam
 @i^8152^Flask of Big Mojo
+@i^8169^Thick Hide
 @i^8365^Raw Mithril Head Trout
+@i^8366^Bloated Mithril Head Trout
+@i^8836^Arthas' Tears
+@i^8839^Blindweed
+@i^8845^Ghost Mushroom
+@i^8925^Crystal Vial
 @i^9259^Troll Tribal Necklace
 @i^9945^Abjurer's Sash of the Eagle
+@i^10620^Thorium Ore
+@i^12359^Thorium Bar
 @i^13422^Stonescale Eel
+@i^13423^Stonescale Oil
+@i^13465^Mountain Silversage
 @i^13754^Raw Glossy Mightfish
 @i^13755^Raw Winter Squid
 @i^13757^Lightning Eel
@@ -29,12 +49,22 @@ GoldScout-export 11^kdolvv9i1g9x^8
 @i^13760^Raw Sunscale Salmon
 @i^13874^Heavy Crate
 @i^13876^40 Pound Yellowtail
+@i^13881^Bloated Redgill
 @i^13885^34 Pound Redgill
 @i^13886^37 Pound Redgill
 @i^13889^Raw Whitescale Salmon
 @i^13890^Raw Plated Armorfish
+@i^16204^Illusion Dust
+@i^21163^Bloated Firefin Snapper
 @i^248694^Waylaid Crate: Expert Curiosities
+@q^2772^1:7:1
+@q^2838^1:7:1
+@q^3577^2:7:1
 @q^3712^1:7:1
+@q^3858^1:7:1
+@q^3860^1:7:1
+@q^4234^1:7:1
+@q^4235^1:7:1
 @q^4338^1:7:1
 @q^4480^1:0:0
 @q^4555^0:15:0
@@ -45,14 +75,27 @@ GoldScout-export 11^kdolvv9i1g9x^8
 @q^6358^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
+@q^6370^1:7:1
+@q^6643^2:15:0
+@q^6645^2:15:0
 @q^7069^1:7:1
 @q^7912^1:7:1
 @q^7973^1:7:0
 @q^8152^1:7:1
+@q^8169^1:7:1
 @q^8365^1:7:1
+@q^8366^2:15:0
+@q^8836^1:7:1
+@q^8839^1:7:1
+@q^8845^1:7:1
+@q^8925^1:7:1
 @q^9259^1:15:0
 @q^9945^2:4:0
+@q^10620^1:7:1
+@q^12359^1:7:1
 @q^13422^1:7:1
+@q^13423^1:7:1
+@q^13465^1:7:1
 @q^13754^1:7:1
 @q^13755^1:0:1
 @q^13757^1:7:1
@@ -61,10 +104,13 @@ GoldScout-export 11^kdolvv9i1g9x^8
 @q^13760^1:7:1
 @q^13874^1:15:0
 @q^13876^1:15:0
+@q^13881^2:15:0
 @q^13885^1:15:0
 @q^13886^1:15:0
 @q^13889^1:7:1
 @q^13890^1:12:1
+@q^16204^1:7:1
+@q^21163^2:15:0
 @q^248694^1:0:1
 @m^1412^Mulgore
 @m^1417^Arathi Highlands
@@ -452,7 +498,7 @@ GoldScout-export 11^kdolvv9i1g9x^8
 @a^2762^210:3
 @a^2965^146:1
 @a^4465^273:2
-@f^1444^0^293^235^4603:64:64,6358:7:7,6359:17:17,6362:19:19,7973:18:18,8365:8:8,9945:1:1,13422:12:25,13754:15:15,13755:27:27,13757:10:10,13758:54:54,13759:2:2,13760:30:30,13874:1:1,13876:1:1,13885:1:1,13886:1:1,13889:4:4,13890:1:1^29:11,89:106,168:121,209:55
+@f^1444^0^475^235^2772:1:1,2838:1:1,3577:1:1,3858:1:1,3860:1:1,4234:2:2,4235:1:1,4338:1:1,4603:64:64,6358:7:7,6359:17:17,6362:19:19,6370:1:1,6643:1:1,6645:3:3,7912:1:3,7973:18:18,8169:1:1,8365:8:8,8366:1:1,8836:2:2,8839:1:1,8845:1:1,8925:1:1,9945:1:1,10620:2:2,12359:1:1,13422:12:25,13423:1:1,13465:1:1,13754:15:15,13755:27:27,13757:10:10,13758:61:61,13759:59:59,13760:30:30,13874:1:1,13876:1:1,13881:1:1,13885:1:1,13886:1:1,13889:69:69,13890:54:54,16204:1:1,21163:1:1^29:193,89:106,168:121,209:55
 @f^1446^0^263^271^4603:131:131,6359:18:18,6362:18:18,7973:23:23,13422:17:36,13754:27:27,13755:27:27,13874:1:1,13876:1:1^93:263
 @s^2505^7^3712:4:4,4555:2:2,4556:5:5,4603:1:1,7973:4:4
 @s^2592^2^4784:2:2,7912:1:1
