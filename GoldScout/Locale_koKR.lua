@@ -303,7 +303,7 @@ ns.AddLocale("koKR", {
   ["Turn on enemy nameplates (V) to see the markers."] = "표시를 보려면 적 이름표를 켜세요(V).",
   ["Add farm info to mob tooltips"] = "몹 툴팁에 파밍 정보 추가",
   ["Farm list"] = "파밍 목록",
-  ["More filters are the checkboxes at the top of the GoldScout window."] = "다른 필터는 GoldScout 창 위쪽의 체크박스에 있습니다.",
+  ["More filters are the switches at the top of the GoldScout window."] = "다른 필터는 GoldScout 창 위쪽의 스위치에 있습니다.",
   ["Show cloth from humanoids"] = "인간형 몹의 옷감 표시",
   ["Other loot per kill"] = "처치당 기타 획득품",
   ["Includes the mob's other loot, vendor trash too, from %d kills (not coin)."] = "이 몹의 기타 획득품(잡템 포함)을 %d번의 처치 기록으로 포함합니다(골드 제외).",

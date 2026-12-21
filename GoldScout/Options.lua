@@ -37,7 +37,7 @@ local RIGHT = {
     { key = "huntMap", label = L["Shade the hunting area on the world map"] },
     { key = "unitTooltips", label = L["Add farm info to mob tooltips"] },
   } },
-  { title = L["Farm list"], note = L["More filters are the checkboxes at the top of the GoldScout window."], items = {
+  { title = L["Farm list"], note = L["More filters are the switches at the top of the GoldScout window."], items = {
     { key = "showCloth", label = L["Show cloth from humanoids"] },
     { key = "allLoot", label = L["Count all loot in gold per hour"],
       tip = L["In the By mob view, a mob's row also counts everything else it drops, vendor trash too, from your loot and other players'. Coin isn't counted."] },

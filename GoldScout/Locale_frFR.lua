@@ -302,7 +302,7 @@ ns.AddLocale("frFR", {
   ["Turn on enemy nameplates (V) to see the markers."] = "Activez les barres de nom ennemies (V) pour voir les marques.",
   ["Add farm info to mob tooltips"] = "Ajouter les infos de farm aux infobulles des monstres",
   ["Farm list"] = "Liste des farms",
-  ["More filters are the checkboxes at the top of the GoldScout window."] = "D'autres filtres sont les cases en haut de la fenêtre GoldScout.",
+  ["More filters are the switches at the top of the GoldScout window."] = "D'autres filtres sont les interrupteurs en haut de la fenêtre GoldScout.",
   ["Show cloth from humanoids"] = "Afficher le tissu des humanoïdes",
   ["Other loot per kill"] = "Autre butin par victime",
   ["Includes the mob's other loot, vendor trash too, from %d kills (not coin)."] = "Inclut l'autre butin du monstre, camelote comprise, sur %d victimes (sans les pièces).",

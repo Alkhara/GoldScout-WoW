@@ -303,7 +303,7 @@ ns.AddLocale("zhTW", {
   ["Turn on enemy nameplates (V) to see the markers."] = "開啟敵方名條（V）才能看到標記。",
   ["Add farm info to mob tooltips"] = "在怪物滑鼠提示中加入刷點資訊",
   ["Farm list"] = "刷點清單",
-  ["More filters are the checkboxes at the top of the GoldScout window."] = "更多篩選是 GoldScout 視窗上方的勾選框。",
+  ["More filters are the switches at the top of the GoldScout window."] = "更多篩選是 GoldScout 視窗上方的開關。",
   ["Show cloth from humanoids"] = "顯示人型生物的布料",
   ["Other loot per kill"] = "每次擊殺的其他掉落",
   ["Includes the mob's other loot, vendor trash too, from %d kills (not coin)."] = "包含此怪物的其他掉落（含垃圾物品），依 %d 次擊殺計算（不含金錢）。",

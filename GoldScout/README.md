@@ -181,7 +181,7 @@ set up, ticking itself off as you go (`/gscout welcome` shows it again):
 | `/gscout set minimap off` | Hide the minimap button (click it for the Farm tab, right-click for Craft, drag to move) |
 | `/gscout set companionhint on` | Bring back the Farm tab line about GoldScout Companion (its Hide button turns it off) |
 | `/gscout set learn off` | Stop learning drop rates from your loot |
-| `/gscout set raredrops on` | Show BoE gear, recipes and gems (same as the **Rare drops** checkbox) |
+| `/gscout set raredrops on` | Show BoE gear, recipes and gems (same as the **Rare drops** switch) |
 | `/gscout set cloth on` | Show rough per-kill cloth rows for humanoids |
 | `/gscout set allloot on` | By mob: a mob's gold per hour also counts its other loot, vendor trash too (not coin). On by default |
 | `/gscout reset prices` | Forget this faction's saved prices |
