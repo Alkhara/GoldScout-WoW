@@ -1,4 +1,4 @@
-GoldScout-export 11^5t3uy0dzsvxt^41
+GoldScout-export 11^5t3uy0dzsvxt^43
 30^1^0^5^6^1429^0.3227^0.5691^1^Waldspinne^1476:1:1^
 97^1^0^8^8^1429^0.3176^0.8160^1^Wicht der Flusspfoten^2589:1:2^
 98^6^0^17^18^1436^0.5999^0.7224^6^Zuchtmeister der Flusspfoten^1742:1:1,1792:1:1,2589:1:2^
@@ -106,6 +106,11 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 2619^3^0^34^35^1417^0.6097^0.5566^3^Grunzer von Hammerfall^4306:1:2^
 2635^1^0^38^38^1434^0.2222^0.1958^1^Alter Salzwasserkrokilisk^770:1:1,4105:1:1,12037:1:1^
 2714^1^0^35^35^1417^0.6051^0.5852^1^Kurier der Verlassenen^4482:1:1^
+2732^1^0^38^39^1418^0.5100^0.6247^1^Kammjägerin^^
+2735^11^0^37^39^1418^0.1928^0.4275^11^Kleiner Felselementar^4552:1:1,4553:2:2,4626:7:7,4784:8:8,7067:4:4,7912:3:4,8150:3:3^
+2893^13^0^39^40^1418^0.5148^0.6651^13^Knochenknacker der Steingrufttroggs^3385:1:1,4306:1:3,4338:1:1,211269:1:1,213544:1:1^
+2894^1^0^40^41^1418^0.5041^0.6719^1^Schamane der Steingrufttroggs^^
+2945^1^0^42^42^1418^0.4970^0.6668^1^Murdaloc^^
 3236^1^0^19^19^1413^0.4543^0.7361^1^Brachlandkodo^3196:1:1^
 3237^1^0^25^25^1413^0.4543^0.7361^1^Wollkodo^5082:1:1,5467:1:1^
 3560^7^0^33^37^1417^0.6879^0.6621^6^Heilungszauberschutz^^
@@ -383,6 +388,8 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @i^4538^Schnappranken-Wassermelone
 @i^4542^Saftiges Maisbrot
 @i^4544^Gewürzbrot aus Mulgore
+@i^4552^Glattes Steinbruchstück
+@i^4553^Gezacktes Steinstück
 @i^4555^Dicker geschuppter Schwanz
 @i^4556^Getupftes Muschelschalenfragment
 @i^4575^Medizinstab der Intelligenz
@@ -391,9 +398,11 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @i^4586^Glatte Raptorenhaut
 @i^4603^Roher Tüpfelgelbschwanz
 @i^4606^Schwammerl
+@i^4626^Kleiner Steinsplitter
 @i^4707^Züngelnder Schuppengurt
 @i^4713^Silberfadenumhang
 @i^4727^Oberbrigadiergurt
+@i^4784^Lebloser Stein
 @i^4791^Verzaubertes Wasser
 @i^5007^Band der Dornen
 @i^5040^Schattenjägermesser
@@ -435,14 +444,17 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @i^6889^Kleines Ei
 @i^6893^Werkstattschlüssel
 @i^6986^Purpurroter Lotus
+@i^7067^Elementarerde
 @i^7070^Elementarwasser
 @i^7072^Nagaschuppe
 @i^7073^Zerbrochener Fangzahn
 @i^7286^Schwarzwelpenschuppe
 @i^7353^Gefütterte Ältestenrüstung des feurigen Zorns
 @i^7428^Schattenkatzenbalg
+@i^7912^Robuster Stein
 @i^7973^Großmaulmuschel
 @i^8146^Tückische Klaue
+@i^8150^Tiefsteinsalz
 @i^8184^Feuerteufel
 @i^8188^Explosive Schrotflinte
 @i^8365^Rohe Mithrilkopfforelle
@@ -496,8 +508,10 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @i^21150^Eisenbeschlagener Koffer
 @i^21151^Schwarzer Rumsey Rum
 @i^21153^Roher großer Weisenfisch
+@i^211269^Einfache Zeichnung
 @i^211854^Schriftrolle: OMIT KESA
 @i^213543^Schriftrolle: UPDOG
+@i^213544^Schriftrolle: TOPAZ YORAK
 @i^213545^Schriftrolle: ZAEHLEZ STARKDEUTIEN
 @i^213546^Schriftrolle: SCHUBIDU
 @i^216483^Schlaghammer der Witherbark
@@ -718,6 +732,8 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @q^4538^1:0:0
 @q^4542^1:0:0
 @q^4544^1:0:0
+@q^4552^0:15:0
+@q^4553^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^4575^2:2:0
@@ -726,9 +742,11 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @q^4586^0:15:0
 @q^4603^1:7:1
 @q^4606^1:0:0
+@q^4626^1:12:0
 @q^4707^2:4:0
 @q^4713^2:4:0
 @q^4727^2:4:0
+@q^4784^0:15:0
 @q^4791^1:0:0
 @q^5007^2:4:0
 @q^5040^1:2:0
@@ -770,14 +788,17 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @q^6889^1:7:1
 @q^6893^1:13:0
 @q^6986^0:15:0
+@q^7067^1:7:1
 @q^7070^1:7:1
 @q^7072^1:7:1
 @q^7073^0:15:0
 @q^7286^1:7:1
 @q^7353^2:4:0
 @q^7428^1:7:1
+@q^7912^1:7:1
 @q^7973^1:7:0
 @q^8146^1:7:1
+@q^8150^1:7:1
 @q^8184^2:2:0
 @q^8188^2:2:0
 @q^8365^1:7:1
@@ -831,8 +852,10 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @q^21150^1:15:0
 @q^21151^1:0:0
 @q^21153^1:7:1
+@q^211269^1:12:0
 @q^211854^1:0:0
 @q^213543^1:0:0
+@q^213544^1:0:0
 @q^213545^1:0:0
 @q^213546^1:0:0
 @q^216483^1:0:0
@@ -886,6 +909,7 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @m^1415^Östliche Königreiche
 @m^1416^Alteracgebirge
 @m^1417^Arathihochland
+@m^1418^Ödland
 @m^1424^Vorgebirge von Hillsbrad
 @m^1429^Wald von Elwynn
 @m^1431^Dämmerwald
@@ -1262,6 +1286,11 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @a^2619^212:2,232:1
 @a^2635^64:1
 @a^2714^232:1
+@a^2732^250:1
+@a^2735^143:1,163:5,164:3,184:2
+@a^2893^250:5,270:6,290:2
+@a^2894^270:1
+@a^2945^269:1
 @a^3236^289:1
 @a^3237^289:1
 @a^3560^253:1,254:1,273:2,274:1,293:1
@@ -1410,6 +1439,8 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @t^2618^1:214
 @t^2619^1:54
 @t^2635^1:96
+@t^2735^9:438
+@t^2893^12:426
 @t^3236^1:4
 @t^3237^1:7
 @t^3560^7:264
@@ -1512,6 +1543,10 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @s^2559^1^2319:1:1
 @s^2560^4^4234:3:3,4235:1:1
 @s^2635^1^4234:1:1
+@s^2728^1^4234:1:1
+@s^2732^2^1688:1:1,4304:1:1
+@s^2735^9^4552:1:1,4784:5:5,7912:4:5,8150:3:3
+@s^2791^1^4552:1:1,7912:1:1
 @s^3235^1^5467:1:1
 @s^3236^1^2318:1:2
 @s^3237^1^2318:1:2
@@ -1535,7 +1570,7 @@ GoldScout-export 11^5t3uy0dzsvxt^41
 @s^259046^13^770:3:3,4234:5:5,4304:1:1,268632:6:6
 @s^259054^23^1686:1:1,1688:3:3,4234:15:15,4304:3:3,266888:2:2
 @s^259055^34^1688:5:5,4234:21:21,4304:4:4,249428:1:2,266888:5:5
-@s^259263^8^4234:2:2,4235:2:2,4304:2:2,4583:1:1,248690:1:1
+@s^259263^10^4234:2:2,4235:2:2,4304:4:4,4583:1:1,248690:1:1
 @s^259267^22^4234:4:4,4304:9:9,4582:3:3,4583:1:1,5637:3:3,12203:4:4,249428:1:3,271432:3:3
 @s^259269^1^11418:1:1
 @s^260235^1^4304:1:1

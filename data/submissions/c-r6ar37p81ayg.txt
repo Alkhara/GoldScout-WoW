@@ -1,4 +1,4 @@
-GoldScout-export 9^r6ar37p81ayg^35
+GoldScout-export 9^r6ar37p81ayg^36
 36^13^0^11^12^1436^0.4871^0.4915^13^Gólem de la cosecha^732:5:5,814:3:3,1274:3:3,2961:1:1,4361:1:1,8180:1:1,255007:5:5,255010:1:1^
 95^32^0^11^12^1436^0.4553^0.2762^32^Contrabandista Defias^414:1:1,829:5:5,1179:1:1,1495:1:1,1497:1:1,1513:1:1,2214:1:1,2589:12:23,7997:1:1^
 114^42^0^14^15^1436^0.4350^0.4141^42^Vigía de la cosecha^732:20:20,814:16:16,1274:11:11,1515:1:1,1735:1:1,2977:1:1,2987:1:1,3375:1:1,4359:1:1,4361:2:2,4363:1:1,248704:1:1,255007:17:17,255010:4:4^
@@ -115,6 +115,8 @@ GoldScout-export 9^r6ar37p81ayg^35
 1083^2^0^16^16^1433^0.4181^0.6830^2^Rompeolas múrloc^730:1:1,1468:2:2,5784:1:1^
 1109^16^0^13^14^1436^0.4023^0.6081^16^Desgarrador^555:12:12,729:5:5,3399:9:9,4775:2:2,5114:2:2,6889:10:10,9750:1:1,17056:3:3^
 1111^10^0^21^22^1437^0.5552^0.6479^10^Acechador sanguijuela^878:1:1,1081:3:3,1288:1:1,2251:2:2,3174:3:3,3182:2:2,4428:2:2,280319:1:1^
+1115^13^0^8^9^1426^0.7090^0.5347^13^Aplastacráneos Comepiedras^117:2:2,818:1:1,1412:1:1,2589:2:4,2591:4:4,2959:1:1^
+1117^11^0^9^10^1426^0.7145^0.5302^11^Cascahuesos Comepiedras^1411:1:1,2212:1:1,2589:4:6,2591:2:2,2644:1:1,2773:1:1,2962:1:1,4677:1:1,268548:1:1^
 1120^3^0^7^7^1426^0.2616^0.5085^3^Trol Peloescarcha^^
 1121^9^3^8^9^1426^0.2941^0.4639^9^Zancanieve Peloescarcha^117:2:2,2589:1:2,2774:1:1^
 1122^8^0^9^10^1426^0.2276^0.5333^8^Desollador Peloescarcha^2212:1:1,2589:2:3^
@@ -400,11 +402,13 @@ GoldScout-export 9^r6ar37p81ayg^35
 @i^2455^Poción de maná menor
 @i^2555^Receta: poción de presteza
 @i^2589^Paño de lino
+@i^2591^Paño trogg sucio
 @i^2592^Paño de lana
 @i^2598^Patrón: toga de lino rojo
 @i^2629^Llave de caja fuerte de El Intrépido
 @i^2632^Daga curva de protección de Escarcha
 @i^2643^Brazales de anillas sueltas
+@i^2644^Capa de anillas sueltas
 @i^2648^Jubón de anillas sueltas
 @i^2649^Cinturón de anillas endeble
 @i^2650^Botas de anillas endebles
@@ -418,6 +422,7 @@ GoldScout-export 9^r6ar37p81ayg^35
 @i^2764^Daga pequeña
 @i^2770^Mena de cobre
 @i^2771^Mena de estaño
+@i^2773^Arco corto rajado
 @i^2774^Trabuco cubierto de herrumbre
 @i^2777^Arco corto débil
 @i^2778^Trabuco barato
@@ -430,7 +435,9 @@ GoldScout-export 9^r6ar37p81ayg^35
 @i^2874^Una carta sin enviar
 @i^2886^Costilla de jabalí del risco
 @i^2940^Pata de oso sangrienta
+@i^2959^Botas de oficial
 @i^2961^Jubón de cuero quemado
+@i^2962^Calzones de cuero quemado
 @i^2970^Pantalones Vinculahechizo
 @i^2972^Guantes Vinculahechizo
 @i^2976^Guantes de caza
@@ -518,6 +525,7 @@ GoldScout-export 9^r6ar37p81ayg^35
 @i^4577^Escopeta compacta
 @i^4605^Champiñón con motas rojas
 @i^4606^Colmenilla esponjosa
+@i^4677^Capa de veterano
 @i^4683^Capa Vinculahechizo
 @i^4684^Cinturón Vinculahechizo
 @i^4700^Bufas de cuero grabado
@@ -665,6 +673,7 @@ GoldScout-export 9^r6ar37p81ayg^35
 @i^255010^Giroestabilizador de cosechador
 @i^262888^Libranza de oficial lacrada
 @i^262889^Libranza de experto lacrada
+@i^268548^Tonel de pólvora vacío
 @i^270260^Leotardos de Martillo Funesto
 @i^271095^Colmillo de Magmatus
 @i^271096^Brazales fatuoéter
@@ -849,11 +858,13 @@ GoldScout-export 9^r6ar37p81ayg^35
 @q^2455^1:0:0
 @q^2555^2:9:0
 @q^2589^1:7:1
+@q^2591^0:15:0
 @q^2592^1:7:1
 @q^2598^2:9:0
 @q^2629^1:13:0
 @q^2632^2:2:0
 @q^2643^0:4:0
+@q^2644^0:4:0
 @q^2648^0:4:0
 @q^2649^0:4:0
 @q^2650^0:4:0
@@ -867,6 +878,7 @@ GoldScout-export 9^r6ar37p81ayg^35
 @q^2764^0:2:0
 @q^2770^1:7:1
 @q^2771^1:7:1
+@q^2773^0:2:0
 @q^2774^0:2:0
 @q^2777^0:2:0
 @q^2778^0:2:0
@@ -879,7 +891,9 @@ GoldScout-export 9^r6ar37p81ayg^35
 @q^2874^1:12:0
 @q^2886^1:7:1
 @q^2940^0:15:0
+@q^2959^1:4:0
 @q^2961^2:4:0
+@q^2962^2:4:0
 @q^2970^2:4:0
 @q^2972^1:4:0
 @q^2976^2:4:0
@@ -967,6 +981,7 @@ GoldScout-export 9^r6ar37p81ayg^35
 @q^4577^2:2:0
 @q^4605^1:0:0
 @q^4606^1:0:0
+@q^4677^1:4:0
 @q^4683^1:4:0
 @q^4684^1:4:0
 @q^4700^1:4:0
@@ -1114,6 +1129,7 @@ GoldScout-export 9^r6ar37p81ayg^35
 @q^255010^1:12:0
 @q^262888^3:0:0
 @q^262889^3:0:0
+@q^268548^1:12:0
 @q^270260^3:4:0
 @q^271095^3:2:0
 @q^271096^3:4:0
@@ -2694,6 +2710,8 @@ GoldScout-export 9^r6ar37p81ayg^35
 @a^1083^268:2
 @a^1109^146:1,168:1,208:1,228:1,230:1,247:3,248:1,267:6,268:1
 @a^1111^250:3,251:3,271:4
+@a^1115^214:10,234:3
+@a^1117^214:8,234:3
 @a^1120^205:3
 @a^1121^147:1,148:2,204:4,205:2
 @a^1122^204:8
@@ -2846,6 +2864,8 @@ GoldScout-export 9^r6ar37p81ayg^35
 @t^1083^2:117
 @t^1109^13:539
 @t^1111^10:605
+@t^1115^12:179
+@t^1117^11:231
 @t^1120^3:106
 @t^1121^9:338
 @t^1122^8:265
