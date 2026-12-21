@@ -1,4 +1,4 @@
-GoldScout-export 6^c9q1t5aqnuwj^10
+GoldScout-export 6^c9q1t5aqnuwj^11
 1111^7^0^21^22^1437^0.5076^0.6205^7^Leech Stalker^1081:4:4,2251:3:3,3174:5:5,3182:2:2,4428:2:2^
 1765^3^0^10^11^1421^0.4715^0.4608^3^Worg^2672:3:3^
 2529^2^0^0^0^0^0.0000^0.0000^0^^248689:1:1^
@@ -60,8 +60,11 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 260801^4^0^0^0^0^0.0000^0.0000^0^^1697:2:2,11995:1:1,271100:1:1^
 260803^13^0^27^28^1437^0.5156^0.6368^12^Highland Spider^1074:6:6,1759:1:1,1784:1:1,1830:1:1,2221:1:1,2251:2:2,2786:1:1,3182:2:2,3380:1:1,6598:1:1,6599:1:1^
 260809^1^0^26^26^0^0.0000^0.0000^0^Highland Tortoise^3055:1:1^
+264079^4^0^27^28^1412^0.3309^0.0947^4^Gloomrise Hatchling^3167:4:4^
+264081^9^0^28^28^1412^0.3320^0.0955^9^Gloomrise Spinner^878:4:4,1081:6:6,1475:3:3,3182:3:3,3931:1:1,273181:3:3^
 264082^1^0^30^30^1412^0.3341^0.0760^1^Broodmother Valraxx^273658:1:1^
-264083^1^0^28^29^1412^0.3486^0.1140^1^Gloomrise Soldier^3174:1:1^
+264083^3^0^28^29^1412^0.3394^0.1021^3^Gloomrise Soldier^1081:2:2,1475:1:1,3174:2:2^
+264096^2^0^28^29^1412^0.3359^0.0925^2^Gnawed Corpse^6530:2:2,273001:1:1^
 268622^1^0^23^23^1413^0.4898^0.7695^1^Encroaching Soldier^422:1:1,2592:1:1^
 268623^1^0^23^23^1413^0.4897^0.7697^1^Outraged Pillager^14157:1:1^
 275044^1^0^0^0^0^0.0000^0.0000^0^^4306:1:1^
@@ -70,6 +73,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @i^422^Dwarven Mild
 @i^730^Murloc Eye
 @i^770^Pointy Crocolisk Tooth
+@i^878^Fist-sized Spinneret
 @i^955^Scroll of Intellect
 @i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
@@ -79,6 +83,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @i^1210^Shadowgem
 @i^1292^Butcher's Cleaver
 @i^1468^Murloc Fin
+@i^1475^Small Venom Sac
 @i^1697^Keen Raptor Tooth
 @i^1712^Scroll of Spirit II
 @i^1748^Linked Chain Bracers
@@ -103,6 +108,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @i^2786^Oiled Blunderbuss
 @i^3049^Lambent Scale Breastplate
 @i^3055^Forest Leather Chestpiece
+@i^3167^Thick Spider Hair
 @i^3174^Spider Ichor
 @i^3180^Flecked Raptor Scale
 @i^3182^Spider's Silk
@@ -118,6 +124,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @i^3712^Turtle Meat
 @i^3748^Feline Mantle
 @i^3770^Mutton Chop
+@i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
 @i^4352^Pattern: Boots of the Enchanter
 @i^4428^Spider Palp
@@ -137,6 +144,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @i^6324^Robes of Arugal
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
+@i^6530^Nightcrawlers
 @i^6583^Scouting Bracers of the Bear
 @i^6598^Dervish Buckler of Strength
 @i^6599^Battleforge Shield of Frost Protection
@@ -166,13 +174,16 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @i^262888^Sealed Journeyman's Writ
 @i^270866^Titan Relic
 @i^271100^Thicket Raptor Meat
+@i^273001^Gloomrise Toxin Sample
 @i^273025^Raptorclaw Greaves
+@i^273181^Crystalline Silk
 @i^273658^Bloody Parchment
 @i^273842^Treacherous Treads
 @i^284844^Dragonmaw Dispatch
 @q^422^1:0:0
 @q^730^1:7:1
 @q^770^0:15:0
+@q^878^0:7:0
 @q^955^1:0:0
 @q^1074^0:15:0
 @q^1081^1:7:1
@@ -182,6 +193,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @q^1210^2:7:1
 @q^1292^3:2:0
 @q^1468^1:7:1
+@q^1475^1:7:1
 @q^1697^0:15:0
 @q^1712^1:0:0
 @q^1748^0:4:0
@@ -206,6 +218,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @q^2786^0:2:0
 @q^3049^2:4:0
 @q^3055^2:4:0
+@q^3167^0:15:0
 @q^3174^1:7:1
 @q^3180^0:15:0
 @q^3182^1:7:1
@@ -221,6 +234,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @q^3712^1:7:1
 @q^3748^3:4:0
 @q^3770^1:0:0
+@q^3931^0:15:0
 @q^4306^1:7:1
 @q^4352^2:9:0
 @q^4428^0:15:0
@@ -240,6 +254,7 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @q^6324^3:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
+@q^6530^1:0:0
 @q^6583^2:4:0
 @q^6598^2:4:0
 @q^6599^2:4:0
@@ -269,7 +284,9 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @q^262888^3:0:0
 @q^270866^1:12:0
 @q^271100^1:12:0
+@q^273001^1:12:0
 @q^273025^3:4:0
+@q^273181^1:12:0
 @q^273658^1:15:0
 @q^273842^3:4:0
 @q^284844^1:12:0
@@ -1055,8 +1072,11 @@ GoldScout-export 6^c9q1t5aqnuwj^10
 @a^11917^371:6,372:1
 @a^11918^371:13
 @a^260803^250:10,270:2
+@a^264079^26:4
+@a^264081^26:9
 @a^264082^26:1
-@a^264083^46:1
+@a^264083^26:2,46:1
+@a^264096^26:2
 @a^268622^309:1
 @a^268623^309:1
 @l^0^enUS
