@@ -1,4 +1,4 @@
-GoldScout-export 9^j5c3kzpnjzpt^190
+GoldScout-export 9^j5c3kzpnjzpt^191
 3^1^0^24^24^1431^0.2693^0.3342^1^Flesh Eater^^
 6^18^0^1^2^1429^0.4951^0.3628^18^Kobold Vermin^755:4:4,1380:1:1,2589:6:6,2651:1:1,3365:1:1,4536:3:3,247834:1:1,247839:2:2^
 38^17^0^3^4^1429^0.5438^0.4437^17^Defias Thug^159:2:2,752:12:12,1364:1:1,1369:1:1,1376:1:1,1377:1:1,1378:1:1,2070:3:3,2589:8:8,2652:1:1^
@@ -570,7 +570,9 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 5862^3^0^49^50^1427^0.2556^0.2594^3^Twilight Geomancer^4602:1:1^
 5928^1^0^27^27^1442^0.4762^0.3347^1^Sorrow Wing^5137:1:1,5635:1:1,6611:1:1^
 5931^1^0^24^24^1442^0.6640^0.4706^1^Foreman Rigger^2589:1:4,284400:1:1^
+6117^3^0^46^47^1447^0.1523^0.7209^3^Highborne Lichling^4338:1:2,251438:1:1^
 6123^2^0^10^11^1426^0.7716^0.6205^2^Dark Iron Spy^159:1:1^
+6125^3^0^45^46^1447^0.2155^0.6112^3^Haldarr Satyr^213545:1:1^
 6132^1^0^24^24^1413^0.4327^0.9029^1^Razorfen Servitor^2592:1:2,4538:1:1^
 6168^1^0^0^0^0^0.0000^0.0000^0^^274149:1:1^
 6180^12^0^17^18^1436^0.4222^0.8856^12^Defias Raider^414:2:2,1813:1:1,2589:5:11,2970:1:1^
@@ -585,6 +587,9 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 7012^2^0^0^0^0^0.0000^0.0000^0^^9391:1:1^
 7030^1^0^0^0^0^0.0000^0.0000^0^^4544:1:1^
 7078^3^0^0^0^0^0.0000^0.0000^0^^12037:2:2,19938:1:1^
+7153^23^0^48^49^1448^0.4837^0.9200^23^Deadwood Warrior^3963:1:1,4022:1:1,4338:9:14,21377:8:8^
+7154^11^0^48^49^1448^0.4839^0.9160^11^Deadwood Gardener^3928:1:1,3943:1:1,4338:2:6,21377:3:3,251440:1:1^
+7155^8^0^49^50^1448^0.4825^0.9173^8^Deadwood Pathfinder^4338:1:1,21377:1:1^
 7175^2^0^0^0^0^0.0000^0.0000^0^^^
 7206^1^0^0^0^0^0.0000^0.0000^0^^9410:1:1^
 7228^1^0^0^0^0^0.0000^0.0000^0^^9408:1:1^
@@ -1180,8 +1185,10 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @i^3938^Crochet Bracers
 @i^3941^Crochet Pants
 @i^3942^Crochet Shoulderpads
+@i^3943^Crochet Vest
 @i^3961^Thick Leather Belt
 @i^3962^Thick Leather Boots
+@i^3963^Thick Leather Bracers
 @i^3966^Thick Leather Pants
 @i^3967^Thick Leather Shoulderpads
 @i^3986^Protective Pavise
@@ -1609,6 +1616,7 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @i^20763^Broken Weapon
 @i^21150^Iron Bound Trunk
 @i^21153^Raw Greater Sagefish
+@i^21377^Deadwood Headdress Feather
 @i^211784^Scroll: WUBBA WUBBA
 @i^211786^Scroll: CHAP BALK WELLES
 @i^211853^Scroll: VOCE WELL
@@ -1646,7 +1654,9 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @i^250188^Recipe: Breakfast Omelette
 @i^251340^Plans: Veteran's Chain Shirt
 @i^251351^Plans: Guard's Chain Helm
+@i^251438^Plans: Blessed Plate Pauldrons
 @i^251439^Plans: Blessed Plate Boots
+@i^251440^Plans: Blessed Plate Gauntlet
 @i^251457^Plans: Steel Spear
 @i^251961^Arcane Mote
 @i^252793^Pattern: Trapper's Leather Pants
@@ -2178,8 +2188,10 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @q^3938^0:4:0
 @q^3941^0:4:0
 @q^3942^0:4:0
+@q^3943^0:4:0
 @q^3961^0:4:0
 @q^3962^0:4:0
+@q^3963^0:4:0
 @q^3966^0:4:0
 @q^3967^0:4:0
 @q^3986^0:4:0
@@ -2607,6 +2619,7 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @q^20763^0:15:0
 @q^21150^1:15:0
 @q^21153^1:7:1
+@q^21377^1:12:0
 @q^211784^1:0:0
 @q^211786^1:0:0
 @q^211853^1:0:0
@@ -2644,7 +2657,9 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @q^250188^1:9:0
 @q^251340^3:9:0
 @q^251351^3:9:0
+@q^251438^2:9:0
 @q^251439^2:9:0
+@q^251440^2:9:0
 @q^251457^2:9:0
 @q^251961^1:12:0
 @q^252793^3:9:0
@@ -2809,6 +2824,8 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
+@m^1447^Azshara
+@m^1448^Felwood
 @m^1453^Stormwind City
 @m^2548^Riverglades
 @m^2652^Shen'dralas
@@ -5556,12 +5573,17 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @a^5862^104:1,105:2
 @a^5928^129:1
 @a^5931^193:1
+@a^6117^282:2,283:1
 @a^6123^255:2
+@a^6125^244:3
 @a^6132^368:1
 @a^6180^348:12
 @a^6497^149:1
 @a^6788^150:1
 @a^6789^150:1
+@a^7153^349:2,369:21
+@a^7154^349:2,369:9
+@a^7155^349:1,369:7
 @a^7847^152:1
 @a^7848^211:7
 @a^8337^173:4,212:2
@@ -5922,8 +5944,13 @@ GoldScout-export 9^j5c3kzpnjzpt^190
 @t^5862^3:122
 @t^5928^1:168
 @t^5931^1:50
+@t^6117^3:351
 @t^6123^1:14
+@t^6125^2:4
 @t^6180^12:276
+@t^7153^5:129
+@t^7154^2:215
+@t^7155^3:105
 @t^7847^1:64
 @t^7848^6:380
 @t^8337^6:393
