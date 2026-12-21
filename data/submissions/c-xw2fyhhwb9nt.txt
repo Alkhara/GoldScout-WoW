@@ -1,4 +1,4 @@
-GoldScout-export 11^xw2fyhhwb9nt^22
+GoldScout-export 11^xw2fyhhwb9nt^23
 92^9^0^39^40^1418^0.3737^0.7205^9^Rock Elemental^4552:3:3,4553:2:2,4627:3:3,4784:3:3,7067:1:1,7848:3:3,7912:2:2,8150:2:2^
 588^11^0^34^35^1434^0.2500^0.1088^11^Bloodscalp Scout^2738:1:1,2744:1:1,3915:2:2,4306:3:5,6409:1:1,11970:1:1,262889:1:1^
 595^11^0^34^35^1434^0.2495^0.1101^11^Bloodscalp Hunter^2738:1:1,2748:1:1,3915:4:4,4306:4:7^
@@ -127,8 +127,8 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 4392^1^0^40^40^1445^0.5430^0.5628^1^Corrosive Swamp Ooze^3676:1:1,20763:1:1^
 4393^1^0^40^41^1445^0.5218^0.5950^1^Acidic Swamp Ooze^^
 4403^1^0^41^41^1445^0.5863^0.6886^1^Muckshell Pincer^1645:1:1^
-4404^4^0^42^43^1445^0.5659^0.6562^4^Muckshell Scrabbler^7973:2:2^
-4405^1^0^43^43^1445^0.5677^0.6103^1^Muckshell Razorclaw^7973:1:1^
+4404^11^0^42^43^1445^0.5600^0.6409^11^Muckshell Scrabbler^1645:1:1,4422:1:1,7973:6:6^
+4405^12^0^43^44^1445^0.5549^0.6292^12^Muckshell Razorclaw^3967:1:1,4026:1:1,7973:6:6^
 4411^4^0^36^37^1445^0.4126^0.3526^4^Darkfang Lurker^1074:2:2,4585:2:2,5959:2:2,12205:1:1,14594:1:1^
 4412^2^0^38^38^1445^0.4350^0.4854^2^Darkfang Creeper^4585:1:1,5959:2:2,10285:1:1,12205:2:2^
 4414^4^0^37^38^1445^0.4468^0.4336^4^Darkfang Venomspitter^4585:2:2,5637:1:1,10285:1:1,12205:3:3^
@@ -143,6 +143,7 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 4702^3^0^36^37^1443^0.4973^0.5939^3^Ancient Kodo^5122:3:3,12204:1:1^
 4723^1^0^38^38^1434^0.4219^0.1866^1^Foreman Cozzle^3917:1:1,5851:1:1^
 4834^9^0^35^36^1445^0.4062^0.2804^9^Theramore Infiltrator^1707:1:1,3798:1:1,4306:4:7^
+4841^1^0^45^45^1445^0.4766^0.5442^1^Deadmire^5945:1:1^
 5044^2^0^36^36^1445^0.4257^0.3788^2^Theramore Skirmisher^4306:1:1^
 5045^1^0^36^36^1445^0.4251^0.3809^1^Private Hallan^4306:1:3^
 5046^1^0^37^37^1445^0.4261^0.3741^1^Lieutenant Caldwell^^
@@ -292,9 +293,11 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @i^3917^Singing Blue Crystal
 @i^3918^Singing Crystal Shard
 @i^3928^Superior Healing Potion
+@i^3967^Thick Leather Shoulderpads
 @i^3968^Thick Leather Tunic
 @i^4004^Overlinked Chain Gloves
 @i^4016^Zanzil's Mixture
+@i^4026^Sentinel Musket
 @i^4059^Glyphed Bracers
 @i^4067^Glyphed Buckler
 @i^4079^Chief Brigadier Leggings
@@ -307,6 +310,7 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @i^4338^Mageweave Cloth
 @i^4382^Bronze Framework
 @i^4402^Small Flame Sac
+@i^4422^Scroll of Stamina III
 @i^4424^Scroll of Spirit III
 @i^4459^Brittle Dragon Bone
 @i^4460^Ripped Wing Webbing
@@ -350,6 +354,7 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @i^5847^Mirefin Head
 @i^5851^Cozzle's Key
 @i^5884^Unpopped Darkmist Eye
+@i^5945^Deadmire's Tooth
 @i^5959^Acidic Venom Sac
 @i^6080^Shadow Panther Heart
 @i^6149^Greater Mana Potion
@@ -567,9 +572,11 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @q^3917^1:12:0
 @q^3918^1:12:0
 @q^3928^1:0:0
+@q^3967^0:4:0
 @q^3968^0:4:0
 @q^4004^0:4:0
 @q^4016^1:12:0
+@q^4026^0:2:0
 @q^4059^2:4:0
 @q^4067^2:4:0
 @q^4079^2:4:0
@@ -582,6 +589,7 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @q^4338^1:7:1
 @q^4382^1:7:1
 @q^4402^1:7:1
+@q^4422^1:0:0
 @q^4424^1:0:0
 @q^4459^0:15:0
 @q^4460^0:15:0
@@ -625,6 +633,7 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @q^5847^1:12:0
 @q^5851^1:13:0
 @q^5884^1:12:0
+@q^5945^1:12:0
 @q^5959^1:12:0
 @q^6080^1:12:0
 @q^6149^1:0:0
@@ -1243,8 +1252,8 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @a^4392^230:1
 @a^4393^230:1
 @a^4403^271:1
-@a^4404^271:4
-@a^4405^251:1
+@a^4404^250:1,251:5,271:5
+@a^4405^250:3,251:9
 @a^4411^87:1,147:1,168:1,169:1
 @a^4412^188:2
 @a^4414^168:1,169:2,188:1
@@ -1257,6 +1266,7 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @a^4702^229:2,230:1
 @a^4723^68:1
 @a^4834^87:2,107:1,108:3,128:1,148:2
+@a^4841^209:1
 @a^5044^148:2
 @a^5045^148:1
 @a^5046^148:1
@@ -1397,8 +1407,8 @@ GoldScout-export 11^xw2fyhhwb9nt^22
 @t^4392^1:105
 @t^4393^1:43
 @t^4403^1:27
-@t^4404^3:296
-@t^4405^1:75
+@t^4404^10:886
+@t^4405^12:604
 @t^4411^4:210
 @t^4412^1:22
 @t^4414^4:165
