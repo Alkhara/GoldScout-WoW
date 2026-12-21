@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **A gold look for GoldScout's windows:** dark windows with thin gold borders, bronze buttons and pill switches in place of the checkboxes. The tab and view you're on light up. It's based on a player's own version of the window. After updating, restart the game fully, or the new borders and switches won't show.
+
 ## v0.12.114
 
 - **Unlearned professions leave the Craft tab:** GoldScout kept listing the recipes of a profession you had unlearned. They now go as soon as you unlearn it. Learn it again and open its window once to bring them up to date.

@@ -1265,6 +1265,7 @@ class MobDropsTests(unittest.TestCase):
         UnitGUID = function(unit) return FAKE.units[unit] end
         Menu = { ModifyMenu = function(tag, fn) FAKE.menus[tag] = fn end }
         """)
+        self.run_file("Theme.lua")
         self.run_file("MobDrops.lua")
         self.drop_rows = self.ns.MobDrops.Rows
 
@@ -1348,6 +1349,7 @@ class MobDropsTests(unittest.TestCase):
               if key == "Show" then rawset(self, "shown", true) end
               if key == "Hide" then rawset(self, "shown", false) end
               if key == "IsShown" then return rawget(self, "shown") end
+              if key == "GetFrameLevel" then return 1 end
               if key == "CreateFontString" or key == "CreateTexture" then return Widget() end
             end
           end })

@@ -4,6 +4,7 @@
 -- /gscout drops for your current target.
 local _, ns = ...
 local L = ns.L
+local Theme = ns.Theme
 
 local MobDrops = {}
 ns.MobDrops = MobDrops
@@ -109,12 +110,7 @@ local function CreateRow(parent, index)
   row:SetHeight(ROW_HEIGHT)
   row:SetPoint("TOPLEFT", parent, "TOPLEFT", 0, -(index - 1) * ROW_HEIGHT)
   row:SetPoint("RIGHT", parent, "RIGHT", 0, 0)
-  local stripe = row:CreateTexture(nil, "BACKGROUND")
-  stripe:SetAllPoints()
-  stripe:SetColorTexture(1, 1, 1, (index % 2 == 0) and 0.05 or 0)
-  local highlight = row:CreateTexture(nil, "HIGHLIGHT")
-  highlight:SetAllPoints()
-  highlight:SetColorTexture(1, 0.82, 0, 0.12)
+  Theme.Row(row, index)
   row.icon = row:CreateTexture(nil, "ARTWORK")
   row.icon:SetSize(ROW_HEIGHT - 2, ROW_HEIGHT - 2)
   row.icon:SetPoint("LEFT", 0, 0)
@@ -125,6 +121,7 @@ local function CreateRow(parent, index)
     cell:SetWidth(column.width)
     cell:SetJustifyH(column.align)
     cell:SetWordWrap(false)
+    cell:SetTextColor(unpack(Theme.TEXT))
     row.cells[i] = cell
   end
   row:RegisterForClicks("LeftButtonUp")
@@ -161,7 +158,7 @@ end
 -- The mob's page on the website, in a box to copy from: typing can't change
 -- it, and clicking selects all of it. Only mobs in the shared data have one.
 local function CreateLinkBox(f)
-  local box = CreateFrame("EditBox", nil, f, "InputBoxTemplate")
+  local box = Theme.EditBox(f)
   box:SetAutoFocus(false)
   box:SetFontObject(ChatFontNormal)
   box:SetPoint("LEFT", f.linkLabel, "RIGHT", 10, 0)
@@ -208,20 +205,10 @@ local function CreateFrameOnce()
   f:RegisterForDrag("LeftButton")
   f:SetScript("OnDragStart", f.StartMoving)
   f:SetScript("OnDragStop", f.StopMovingOrSizing)
-  f:SetBackdrop({
-    bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background-Dark",
-    edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
-    tile = true, tileSize = 32, edgeSize = 32,
-    insets = { left = 11, right = 12, top = 12, bottom = 11 },
-  })
+  Theme.Window(f)
   table.insert(UISpecialFrames, "GoldScoutDropsFrame")
 
-  local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
-  close:SetPoint("TOPRIGHT", -6, -6)
-  -- Hidden directly: the template's handler is blocked for addons in combat.
-  close:SetScript("OnClick", function()
-    f:Hide()
-  end)
+  Theme.CloseButton(f)
 
   f.title = f:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
   f.title:SetPoint("TOP", 0, -18)
@@ -243,12 +230,14 @@ local function CreateFrameOnce()
     text:SetWidth(column.width)
     text:SetJustifyH(column.align)
     text:SetText(headings[i])
+    text:SetTextColor(unpack(Theme.HEADING))
     f.headings[i] = text
   end
 
   local scroll = CreateFrame("ScrollFrame", nil, f, "UIPanelScrollFrameTemplate")
   scroll:SetPoint("TOPLEFT", 22, -102)
   scroll:SetPoint("BOTTOMRIGHT", -42, 74)
+  Theme.ListBox(scroll, 4)
   f.list = CreateFrame("Frame", nil, scroll)
   f.list:SetSize(LIST_WIDTH, ROW_HEIGHT)
   scroll:SetScrollChild(f.list)

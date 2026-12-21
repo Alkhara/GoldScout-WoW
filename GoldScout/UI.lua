@@ -1,6 +1,7 @@
 -- GoldScout window, item tooltips and slash commands.
 local _, ns = ...
 local L = ns.L
+local Theme = ns.Theme
 
 local UI = { tab = "farm", offset = 0, rows = {}, data = {}, expanded = {} }
 ns.UI = UI
@@ -583,17 +584,11 @@ local function CreateRow(parent, index)
   row:SetPoint("TOPLEFT", parent, "TOPLEFT", 0, -(index - 1) * ROW_HEIGHT)
   row:SetPoint("RIGHT", parent, "RIGHT", 0, 0)
 
-  local stripe = row:CreateTexture(nil, "BACKGROUND")
-  stripe:SetAllPoints()
-  stripe:SetColorTexture(1, 1, 1, (index % 2 == 0) and 0.05 or 0)
-
-  local highlight = row:CreateTexture(nil, "HIGHLIGHT")
-  highlight:SetAllPoints()
-  highlight:SetColorTexture(1, 0.82, 0, 0.12)
+  Theme.Row(row, index)
 
   row.selected = row:CreateTexture(nil, "BORDER")
   row.selected:SetAllPoints()
-  row.selected:SetColorTexture(0.25, 0.6, 1, 0.25)
+  row.selected:SetColorTexture(unpack(Theme.SELECTED))
   row.selected:Hide()
 
   row.icon = row:CreateTexture(nil, "ARTWORK")
@@ -619,6 +614,7 @@ local function CreateRow(parent, index)
   for i = 1, MAX_COLUMNS do
     local cell = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
     cell:SetWordWrap(false)
+    cell:SetTextColor(unpack(Theme.TEXT))
     row.cells[i] = cell
   end
 
@@ -632,7 +628,7 @@ end
 -- A one-line box holding text to copy. Typing can't change it, and clicking
 -- selects all of it.
 local function CreateCopyBox(parent, text)
-  local box = CreateFrame("EditBox", nil, parent, "InputBoxTemplate")
+  local box = Theme.EditBox(parent)
   box:SetAutoFocus(false)
   box:SetFontObject(ChatFontNormal)
   box:SetText(text)
@@ -657,7 +653,7 @@ local function CreateCopyBox(parent, text)
 end
 
 local function CreateTabButton(frame, text, tab, x)
-  local button = CreateFrame("Button", nil, frame, "UIPanelButtonTemplate")
+  local button = Theme.Button(frame)
   button:SetSize(TAB_WIDTH, 22)
   button:SetPoint("TOPLEFT", x, -64)
   button:SetText(text)
@@ -668,11 +664,10 @@ local function CreateTabButton(frame, text, tab, x)
 end
 
 local function CreateCheckbox(frame, x)
-  local check = CreateFrame("CheckButton", nil, frame, "UICheckButtonTemplate")
-  check:SetSize(24, 24)
+  local check = Theme.Switch(frame)
   check:SetPoint("TOPLEFT", x, -63)
   check.label = check:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
-  check.label:SetPoint("LEFT", check, "RIGHT", 2, 0)
+  check.label:SetPoint("LEFT", check, "RIGHT", 4, 0)
   check.label:SetWordWrap(false)
   check:SetScript("OnClick", function(self)
     if self.setting then
@@ -691,14 +686,8 @@ local function CreateCheckbox(frame, x)
 end
 
 local function CreateArrow(frame, direction, x)
-  local button = CreateFrame("Button", nil, frame)
-  button:SetSize(24, 24)
-  button:SetPoint("BOTTOMRIGHT", x, 12)
-  local prefix = "Interface\\Buttons\\UI-ScrollBar-Scroll" .. direction .. "Button-"
-  button:SetNormalTexture(prefix .. "Up")
-  button:SetPushedTexture(prefix .. "Down")
-  button:SetDisabledTexture(prefix .. "Disabled")
-  button:SetHighlightTexture(prefix .. "Highlight", "ADD")
+  local button = Theme.ArrowButton(frame, direction)
+  button:SetPoint("BOTTOMRIGHT", x, 13)
   return button
 end
 
@@ -720,14 +709,7 @@ function UI:Create()
     frame:StopMovingOrSizing()
     frame.autoShown = false -- the player placed it; don't auto-hide it
   end)
-  f:SetBackdrop({
-    bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background-Dark",
-    edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
-    tile = true,
-    tileSize = 32,
-    edgeSize = 32,
-    insets = { left = 11, right = 12, top = 12, bottom = 11 },
-  })
+  Theme.Window(f)
   f:SetScript("OnShow", function()
     UI:Refresh()
     UI:UpdateIntro()
@@ -735,13 +717,7 @@ function UI:Create()
   f:Hide()
   table.insert(UISpecialFrames, "GoldScoutFrame") -- Escape closes it
 
-  local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
-  close:SetPoint("TOPRIGHT", -6, -6)
-  -- The template's own handler goes through Blizzard's panel manager, which the
-  -- game blocks for addons in combat ("Interface action failed"). Hide directly.
-  close:SetScript("OnClick", function()
-    f:Hide()
-  end)
+  Theme.CloseButton(f)
 
   local title = f:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
   title:SetPoint("TOP", 0, -18)
@@ -761,7 +737,7 @@ function UI:Create()
   end)
   f.settingsButton:SetScript("OnLeave", HideTip)
 
-  f.scanButton = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+  f.scanButton = Theme.Button(f)
   f.scanButton:SetSize(110, 22)
   f.scanButton:SetPoint("TOPRIGHT", -38, -15)
   f.scanButton:SetText(L["Scan AH"])
@@ -776,7 +752,7 @@ function UI:Create()
 
   -- GoldScout Companion saves Blizzard's hourly auction snapshot as an addon
   -- file, which the game only reads at login or /reload.
-  f.reloadButton = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+  f.reloadButton = Theme.Button(f)
   f.reloadButton:SetSize(140, 22)
   f.reloadButton:SetPoint("TOPRIGHT", f.scanButton, "TOPLEFT", -6, 0)
   f.reloadButton:SetText(L["Load newer prices"])
@@ -797,7 +773,7 @@ function UI:Create()
   f.reloadButton:SetScript("OnLeave", HideTip)
   f.reloadButton:Hide()
 
-  f.huntButton = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+  f.huntButton = Theme.Button(f)
   f.huntButton:SetSize(HUNT_WIDTH, 22)
   f.huntButton:SetPoint("TOPRIGHT", -HUNT_RIGHT, -64)
   f.huntButton:SetText(L["Hunt"])
@@ -816,6 +792,7 @@ function UI:Create()
   f.charText:SetPoint("RIGHT", f, "RIGHT", -22, 0)
   f.charText:SetJustifyH("LEFT")
   f.charText:SetWordWrap(false)
+  f.charText:SetTextColor(unpack(Theme.MUTED))
 
   f.farmTab = CreateTabButton(f, L["Farm"], "farm", 18)
   f.craftTab = CreateTabButton(f, L["Craft"], "craft", 18 + TAB_WIDTH + 4)
@@ -825,7 +802,7 @@ function UI:Create()
 
   -- Farm tab: one row per item, or one row per mob.
   local function ViewButton(text, view, tip, width)
-    local button = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+    local button = Theme.Button(f)
     button:SetSize(width or 76, 20)
     button:SetText(text)
     button:SetScript("OnClick", function()
@@ -853,6 +830,7 @@ function UI:Create()
   f.infoText:SetPoint("RIGHT", f.itemView, "LEFT", -10, 0)
   f.infoText:SetJustifyH("LEFT")
   f.infoText:SetWordWrap(false)
+  f.infoText:SetTextColor(unpack(Theme.TEXT))
 
   local list = CreateFrame("Frame", nil, f)
   list:SetPoint("TOPLEFT", 16, -134)
@@ -862,6 +840,7 @@ function UI:Create()
     UI:Scroll(-delta * 3)
   end)
   f.list = list
+  Theme.ListBox(list)
 
   local header = CreateFrame("Frame", nil, f)
   header:SetPoint("BOTTOMLEFT", list, "TOPLEFT", 0, 4)
@@ -870,6 +849,7 @@ function UI:Create()
   for i = 1, MAX_COLUMNS do
     local cell = header:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
     cell:SetWordWrap(false)
+    cell:SetTextColor(unpack(Theme.HEADING))
     header.cells[i] = cell
   end
   f.header = header
@@ -886,6 +866,7 @@ function UI:Create()
   f.statusText = f:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
   f.statusText:SetPoint("BOTTOMLEFT", 22, 19)
   f.statusText:SetJustifyH("LEFT")
+  f.statusText:SetTextColor(unpack(Theme.MUTED))
 
   f.upButton = CreateArrow(f, "Up", -46)
   f.downButton = CreateArrow(f, "Down", -20)
@@ -899,6 +880,7 @@ function UI:Create()
   f.pageText = f:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
   f.pageText:SetPoint("BOTTOMRIGHT", -76, 19)
   f.pageText:SetJustifyH("RIGHT")
+  f.pageText:SetTextColor(unpack(Theme.MUTED))
 
   -- A line pointing players to GoldScout Companion, until they hide it or their
   -- data is in the community data (see UI:UpdateCompanionHint).
@@ -912,7 +894,7 @@ function UI:Create()
   hint.link = CreateCopyBox(hint, COMPANION_URL)
   hint.link:SetSize(180, 18)
   hint.link:SetPoint("LEFT", hint.text, "RIGHT", 12, 0)
-  hint.hide = CreateFrame("Button", nil, hint, "UIPanelButtonTemplate")
+  hint.hide = Theme.Button(hint)
   hint.hide:SetSize(54, 18)
   hint.hide:SetPoint("RIGHT", 0, 0)
   hint.hide:SetText(L["Hide"])
@@ -933,12 +915,11 @@ function UI:Create()
 
   -- First run: a setup checklist over the list until dismissed (UI:UpdateIntro fills it in).
   local intro = CreateFrame("Frame", nil, f, "BackdropTemplate")
-  intro:SetPoint("TOPLEFT", 14, -86)
-  intro:SetPoint("BOTTOMRIGHT", -14, 14)
+  Theme.Window(intro, 1)
+  intro:SetPoint("TOPLEFT", 12, -90)
+  intro:SetPoint("BOTTOMRIGHT", -12, 10)
   intro:SetFrameLevel(f:GetFrameLevel() + 20)
   intro:EnableMouse(true)
-  intro:SetBackdrop({ bgFile = "Interface\\ChatFrame\\ChatFrameBackground" })
-  intro:SetBackdropColor(0.03, 0.05, 0.07, 0.96)
   intro.title = intro:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
   intro.title:SetPoint("TOP", 0, -28)
   intro.title:SetText(L["Welcome to GoldScout"])
@@ -962,7 +943,7 @@ function UI:Create()
   intro.settings:SetWidth(560)
   intro.settings:SetJustifyH("LEFT")
   intro.settings:SetText(L["Settings are behind the gear in the top-left corner, or in Options > AddOns > GoldScout."])
-  intro.done = CreateFrame("Button", nil, intro, "UIPanelButtonTemplate")
+  intro.done = Theme.Button(intro)
   intro.done:SetSize(140, 24)
   intro.done:SetScript("OnClick", function()
     ns.db.seenIntro = true
@@ -1039,20 +1020,12 @@ function UI:SetTab(tab)
   end
   self:LayoutColumns()
   for name, button in pairs({ farm = f.farmTab, craft = f.craftTab, flip = f.flipTab }) do
-    if name == tab then
-      button:LockHighlight()
-    else
-      button:UnlockHighlight()
-    end
+    Theme.Choose(button, name == tab)
   end
   local view = self:FarmView()
   for name, button in pairs({ item = f.itemView, mob = f.mobView, wanted = f.wantedView }) do
     button:SetShown(tab == "farm")
-    if name == view then
-      button:LockHighlight()
-    else
-      button:UnlockHighlight()
-    end
+    Theme.Choose(button, name == view)
   end
   for i, check in ipairs(f.checks) do
     local option = TAB_OPTIONS[tab][i]
@@ -1739,21 +1712,10 @@ local function CreateExportFrame()
   f:RegisterForDrag("LeftButton")
   f:SetScript("OnDragStart", f.StartMoving)
   f:SetScript("OnDragStop", f.StopMovingOrSizing)
-  f:SetBackdrop({
-    bgFile = "Interface\\DialogFrame\\UI-DialogBox-Background-Dark",
-    edgeFile = "Interface\\DialogFrame\\UI-DialogBox-Border",
-    tile = true, tileSize = 32, edgeSize = 32,
-    insets = { left = 11, right = 12, top = 12, bottom = 11 },
-  })
+  Theme.Window(f)
   table.insert(UISpecialFrames, "GoldScoutExportFrame")
 
-  local close = CreateFrame("Button", nil, f, "UIPanelCloseButton")
-  close:SetPoint("TOPRIGHT", -6, -6)
-  -- The template's own handler goes through Blizzard's panel manager, which the
-  -- game blocks for addons in combat ("Interface action failed"). Hide directly.
-  close:SetScript("OnClick", function()
-    f:Hide()
-  end)
+  Theme.CloseButton(f)
 
   local title = f:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
   title:SetPoint("TOP", 0, -18)

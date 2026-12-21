@@ -636,15 +636,7 @@ local function CreatePanel()
     local point, _, relativePoint, x, y = self:GetPoint()
     ns.db.settings.huntPanelPos = { point, relativePoint, x, y }
   end)
-  panel:SetBackdrop({
-    bgFile = "Interface\\Tooltips\\UI-Tooltip-Background",
-    edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border",
-    tile = true,
-    tileSize = 16,
-    edgeSize = 16,
-    insets = { left = 4, right = 4, top = 4, bottom = 4 },
-  })
-  panel:SetBackdropColor(0, 0, 0, 0.85)
+  ns.Theme.Window(panel, 0.88)
 
   panel.icon = panel:CreateTexture(nil, "ARTWORK")
   panel.icon:SetSize(30, 30)
@@ -668,7 +660,7 @@ local function CreatePanel()
   panel.body:SetJustifyH("LEFT")
   panel.body:SetSpacing(3)
 
-  panel.stop = CreateFrame("Button", nil, panel, "UIPanelButtonTemplate")
+  panel.stop = ns.Theme.Button(panel)
   panel.stop:SetSize(70, 20)
   panel.stop:SetPoint("BOTTOMRIGHT", -8, 8)
   panel.stop:SetText(L["Stop"])
@@ -676,7 +668,7 @@ local function CreatePanel()
     Hunt:Stop()
   end)
 
-  panel.retarget = CreateFrame("Button", nil, panel, "UIPanelButtonTemplate")
+  panel.retarget = ns.Theme.Button(panel)
   panel.retarget:SetSize(84, 20)
   panel.retarget:SetPoint("RIGHT", panel.stop, "LEFT", -4, 0)
   panel.retarget:SetText(L["Waypoint"])
