@@ -1,4 +1,4 @@
-GoldScout-export 11^8rzimslq4y81^38
+GoldScout-export 11^8rzimslq4y81^39
 674^26^0^40^41^1434^0.4156^0.4418^26^Venture Co. Strip Miner^1630:6:6,1708:1:1,2289:1:1,2735:1:1,2745:1:1,2772:1:3,3917:7:7,4306:8:19,4338:2:2,11203:1:1^
 675^3^0^42^42^1434^0.4162^0.4427^3^Venture Co. Foreman^1630:1:1,2738:1:1,3917:1:1,4599:1:1^
 676^2^0^41^42^1434^0.4126^0.4328^2^Venture Co. Surveyor^^
@@ -312,10 +312,13 @@ GoldScout-export 11^8rzimslq4y81^38
 10041^1^0^56^56^1449^0.4376^0.8062^1^Gorishi Hive Queen^6300:1:1,11835:1:1,22435:1:2^
 10802^1^0^51^51^1425^0.5712^0.8622^1^Hitah'ya the Keeper^19064:1:1^
 10928^6^0^42^43^1434^0.3035^0.8172^6^Succubus Minion^^
-11735^3^0^54^55^1451^0.6101^0.2978^3^Stonelash Scorpid^12037:1:1,19933:1:1,20373:2:2^
-11738^5^0^56^56^1451^0.6505^0.3497^5^Sand Skitterer^4585:2:2,10285:2:2,12205:1:1,14227:1:3,20376:1:1^
+11735^21^0^54^55^1451^0.6334^0.3536^21^Stonelash Scorpid^12037:10:10,14299:1:1,19933:6:6,19934:9:9,20373:8:8^
+11738^19^0^55^56^1451^0.6228^0.3439^19^Sand Skitterer^1074:1:1,4337:1:1,4585:5:5,5758:1:1,10285:3:3,12205:10:10,14227:3:7,20376:8:8^
 11740^14^0^55^56^1451^0.5965^0.2219^14^Dredge Striker^3669:10:10,3676:6:6,20424:5:5^
+12178^2^0^55^56^1451^0.6406^0.4751^2^Tortured Druid^^
+12179^2^0^56^57^1451^0.6224^0.5187^2^Tortured Sentinel^3996:1:1^
 12922^5^0^42^57^1447^0.2029^0.6200^3^Imp Minion^^
+13136^1^0^57^58^1451^0.6110^0.4889^1^Hive'Ashi Drone^6300:1:1^
 14123^1^0^42^43^1446^0.6568^0.2467^1^Steeljaw Snapper^4555:1:1^
 14661^1^0^47^47^1444^0.7605^0.6097^1^Stinglasher^18961:1:1,18962:1:1^
 14748^1^0^49^49^1425^0.8447^0.4105^1^Vilebranch Kidnapper^19034:1:1^
@@ -523,6 +526,7 @@ GoldScout-export 11^8rzimslq4y81^38
 @i^3986^Protective Pavise
 @i^3989^Blocking Targe
 @i^3993^Laminated Scale Boots
+@i^3996^Laminated Scale Gloves
 @i^4000^Overlinked Chain Belt
 @i^4004^Overlinked Chain Gloves
 @i^4006^Overlinked Chain Shoulderpads
@@ -598,6 +602,7 @@ GoldScout-export 11^8rzimslq4y81^38
 @i^5635^Sharp Claw
 @i^5637^Large Fang
 @i^5741^Rock Chip
+@i^5758^Mithril Lockbox
 @i^5789^Pattern: Murloc Scale Bracers
 @i^5805^Heart of Zeal
 @i^5829^Razor-sharp Beak
@@ -781,6 +786,7 @@ GoldScout-export 11^8rzimslq4y81^38
 @i^14227^Ironweb Spider Silk
 @i^14244^Darkmist Wraps of the Channeler
 @i^14290^Arachnidian Footpads of Stamina
+@i^14299^Bonecaster's Boots of the Channeler
 @i^14424^Silksand Legwraps
 @i^14425^Silksand Wraps
 @i^14432^Windchaser Amice
@@ -824,10 +830,14 @@ GoldScout-export 11^8rzimslq4y81^38
 @i^19064^Shackle Key
 @i^19509^Dusty Mail Boots
 @i^19933^Glowing Scorpid Blood
+@i^19934^Large Scorpid Claw
 @i^19936^Dried Scorpid Carapace
 @i^20373^Stonelash Scorpid Stinger
 @i^20376^Sand Skitterer Fang
 @i^20424^Sandworm Meat
+@i^20498^Silithid Chitin
+@i^20499^Broken Silithid Chitin
+@i^20500^Light Silithid Carapace
 @i^20519^Southsea Pirate Hat
 @i^20741^Deadwood Ritual Totem
 @i^20763^Broken Weapon
@@ -865,6 +875,7 @@ GoldScout-export 11^8rzimslq4y81^38
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
 @i^248710^Waylaid Crate: Expert Parts
+@i^249429^Pristine Scale
 @i^249514^Formula: Enchant Bracer - Greater Agility
 @i^249882^Recipe: Triage Tea
 @i^251462^Plans: Mithril Claymore
@@ -1026,6 +1037,7 @@ GoldScout-export 11^8rzimslq4y81^38
 @q^3986^0:4:0
 @q^3989^0:4:0
 @q^3993^0:4:0
+@q^3996^0:4:0
 @q^4000^0:4:0
 @q^4004^0:4:0
 @q^4006^0:4:0
@@ -1101,6 +1113,7 @@ GoldScout-export 11^8rzimslq4y81^38
 @q^5635^1:7:1
 @q^5637^1:7:1
 @q^5741^0:15:0
+@q^5758^2:15:0
 @q^5789^2:9:0
 @q^5805^1:12:0
 @q^5829^0:15:0
@@ -1284,6 +1297,7 @@ GoldScout-export 11^8rzimslq4y81^38
 @q^14227^1:7:1
 @q^14244^2:4:0
 @q^14290^2:4:0
+@q^14299^2:4:0
 @q^14424^2:4:0
 @q^14425^2:4:0
 @q^14432^2:4:0
@@ -1327,10 +1341,14 @@ GoldScout-export 11^8rzimslq4y81^38
 @q^19064^1:12:0
 @q^19509^3:4:0
 @q^19933^1:15:0
+@q^19934^0:15:0
 @q^19936^0:15:0
 @q^20373^1:12:0
 @q^20376^1:12:0
 @q^20424^1:7:1
+@q^20498^1:7:1
+@q^20499^0:15:0
+@q^20500^1:7:1
 @q^20519^1:12:0
 @q^20741^1:15:0
 @q^20763^0:15:0
@@ -1368,6 +1386,7 @@ GoldScout-export 11^8rzimslq4y81^38
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^248710^2:0:1
+@q^249429^2:7:1
 @q^249514^2:9:0
 @q^249882^1:9:0
 @q^251462^2:9:0
@@ -2982,10 +3001,13 @@ GoldScout-export 11^8rzimslq4y81^38
 @a^10041^328:1
 @a^10802^351:1
 @a^10928^306:1,325:3,326:1,345:1
-@a^11735^91:1,131:1,134:1
-@a^11738^50:1,132:1,154:1,173:1,193:1
+@a^11735^91:1,110:1,111:1,112:4,131:1,132:1,134:1,152:1,153:2,172:3,173:4,192:1
+@a^11738^50:1,70:1,110:1,111:1,112:1,113:1,131:2,132:2,152:1,154:1,172:3,173:2,192:1,193:1
 @a^11740^52:1,70:3,71:2,72:2,91:1,92:2,131:1,153:2
+@a^12178^192:1,193:1
+@a^12179^192:1,212:1
 @a^12922^224:1,243:2
+@a^13136^192:1
 @a^14123^93:1
 @a^14661^255:1
 @a^14748^176:1
@@ -3302,10 +3324,13 @@ GoldScout-export 11^8rzimslq4y81^38
 @t^9879^2:155
 @t^10041^1:221
 @t^10928^6:434
-@t^11735^3:224
-@t^11738^5:202
+@t^11735^21:1543
+@t^11738^19:1335
 @t^11740^13:616
+@t^12178^2:156
+@t^12179^1:85
 @t^12922^5:207
+@t^13136^1:1
 @t^14123^1:74
 @t^14661^1:53
 @t^15685^1:59
@@ -3422,7 +3447,8 @@ GoldScout-export 11^8rzimslq4y81^38
 @s^9164^3^4304:2:2,8170:1:1
 @s^9167^2^4304:1:1,8170:1:1
 @s^9622^3^4304:2:2,8170:1:1
-@s^11735^12^4304:2:2,8170:7:7,15408:3:4
+@s^11735^56^4304:6:6,8169:1:1,8170:25:25,15408:22:32,249429:2:4
+@s^13136^13^20498:5:6,20499:5:8,20500:2:2,249429:1:2
 @s^222580^1^4304:1:1
 @s^255851^1^4234:1:1
 @r^1552^rare
