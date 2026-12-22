@@ -1,4 +1,4 @@
-GoldScout-export 11^hqfr22q42van^99
+GoldScout-export 11^hqfr22q42van^100
 94^1^0^5^6^1429^0.4323^0.5665^1^Defias Cutpurse^1425:1:1^
 1161^19^0^11^12^1432^0.3253^0.7420^19^Stonesplinter Trogg^858:1:1,2287:1:1,2536:4:4,2589:4:8,2763:1:1,9758:1:1^
 1162^16^0^11^12^1432^0.3291^0.7259^16^Stonesplinter Scout^858:1:1,1179:1:1,1504:1:1,2536:4:4,2589:5:6,5109:1:1^
@@ -91,6 +91,12 @@ GoldScout-export 11^hqfr22q42van^99
 2338^20^0^16^17^1439^0.3890^0.8639^20^Twilight Disciple^858:1:1,1768:1:1,2217:1:1,2589:2:4,2592:2:3,279279:1:1^
 2339^17^0^17^18^1439^0.3894^0.8634^17^Twilight Thug^858:1:1,2287:1:1,2589:3:6,2592:2:3,5352:1:1,14364:1:1^
 2356^1^0^25^26^1424^0.6183^0.5092^1^Elder Gray Bear^^
+2640^1^0^46^46^1425^0.4728^0.6997^1^Vilebranch Witch Doctor^1645:1:1,4338:1:3,9259:1:1^
+2651^2^0^42^43^1425^0.3119^0.5879^2^Witherbark Hideskinner^1520:1:1,4338:1:1,8151:1:1,9259:1:1^
+2655^3^0^46^47^1425^0.5743^0.4230^3^Green Sludge^3676:1:1,20767:1:1^
+2656^1^0^47^48^1425^0.5800^0.4265^1^Jade Ooze^3676:1:1^
+2923^1^0^42^42^1425^0.1859^0.5416^1^Mangy Silvermane^4583:1:1^
+2926^1^0^47^48^1425^0.6457^0.4975^1^Silvermane Stalker^4584:1:1^
 3272^1^0^12^13^1413^0.4863^0.4026^1^Kolkar Wrangler^^
 3560^1^0^17^17^1439^0.5282^0.3329^1^Healing Ward^^
 3619^1^0^19^19^1439^0.5898^0.2121^1^Ghost Saber^5135:1:1^
@@ -550,6 +556,7 @@ GoldScout-export 11^hqfr22q42van^99
 @i^1513^Old Greatsword
 @i^1516^Worn Hatchet
 @i^1520^Troll Sweat
+@i^1645^Moonberry Juice
 @i^1688^Long Soft Tail
 @i^1730^Worn Mail Belt
 @i^1742^Laced Mail Gloves
@@ -616,6 +623,7 @@ GoldScout-export 11^hqfr22q42van^99
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
 @i^3674^Decomposed Boot
+@i^3676^Slimy Ichor
 @i^3730^Big Bear Meat
 @i^3794^Interlaced Bracers
 @i^3819^Wintersbite
@@ -764,6 +772,7 @@ GoldScout-export 11^hqfr22q42van^99
 @i^8086^Light Plate Shoulderpads
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
+@i^8151^Flask of Mojo
 @i^8250^Imperial Red Mantle
 @i^8276^Valorous Gauntlets
 @i^8288^Arcane Pads
@@ -789,6 +798,7 @@ GoldScout-export 11^hqfr22q42van^99
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
+@i^9259^Troll Tribal Necklace
 @i^9402^Earthborn Kilt
 @i^9747^Simple Britches of the Owl
 @i^9748^Simple Robe of Stamina
@@ -1229,6 +1239,7 @@ GoldScout-export 11^hqfr22q42van^99
 @i^20404^Encrypted Twilight Text
 @i^20520^Dark Rune
 @i^20742^Winterfall Ritual Totem
+@i^20767^Scum Covered Bag
 @i^20770^Bubbling Green Ichor
 @i^22225^Dragonskin Cowl of Nature Resistance
 @i^22232^Marksman's Girdle
@@ -1417,6 +1428,7 @@ GoldScout-export 11^hqfr22q42van^99
 @q^1513^0:2:0
 @q^1516^0:2:0
 @q^1520^0:15:0
+@q^1645^1:0:0
 @q^1688^0:15:0
 @q^1730^0:4:0
 @q^1742^0:4:0
@@ -1483,6 +1495,7 @@ GoldScout-export 11^hqfr22q42van^99
 @q^3669^0:15:0
 @q^3670^0:15:0
 @q^3674^0:15:0
+@q^3676^0:15:0
 @q^3730^1:7:1
 @q^3794^0:4:0
 @q^3819^1:7:1
@@ -1631,6 +1644,7 @@ GoldScout-export 11^hqfr22q42van^99
 @q^8086^0:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
+@q^8151^1:7:1
 @q^8250^2:4:0
 @q^8276^2:4:0
 @q^8288^2:4:0
@@ -1656,6 +1670,7 @@ GoldScout-export 11^hqfr22q42van^99
 @q^8950^1:0:0
 @q^8952^1:0:0
 @q^8953^1:0:0
+@q^9259^1:15:0
 @q^9402^3:4:0
 @q^9747^2:4:0
 @q^9748^2:4:0
@@ -2096,6 +2111,7 @@ GoldScout-export 11^hqfr22q42van^99
 @q^20404^1:12:0
 @q^20520^2:7:1
 @q^20742^1:15:0
+@q^20767^1:15:0
 @q^20770^0:15:0
 @q^22225^3:4:0
 @q^22232^3:4:0
@@ -2241,6 +2257,7 @@ GoldScout-export 11^hqfr22q42van^99
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1424^Hillsbrad Foothills
+@m^1425^The Hinterlands
 @m^1426^Dun Morogh
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
@@ -3088,6 +3105,12 @@ GoldScout-export 11^hqfr22q42van^99
 @a^2338^347:20
 @a^2339^347:17
 @a^2356^212:1
+@a^2640^269:1
+@a^2651^226:2
+@a^2655^171:3
+@a^2656^171:1
+@a^2923^203:1
+@a^2926^192:1
 @a^3272^169:1
 @a^3560^130:1
 @a^3619^91:1
@@ -3253,6 +3276,11 @@ GoldScout-export 11^hqfr22q42van^99
 @t^2336^18:919
 @t^2338^20:500
 @t^2339^17:641
+@t^2640^1:835
+@t^2651^1:197
+@t^2655^2:18
+@t^2656^1:14
+@t^2923^1:186
 @t^3560^1:92
 @t^3619^1:77
 @t^6377^4:200

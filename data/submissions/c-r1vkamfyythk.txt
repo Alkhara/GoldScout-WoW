@@ -1,4 +1,4 @@
-GoldScout-export 11^r1vkamfyythk^129
+GoldScout-export 11^r1vkamfyythk^130
 232^1^0^23^23^1424^0.3285^0.3828^1^Granjero Ray^211855:1:1^
 432^1^0^24^24^1433^0.7273^0.4482^1^Tosco Pielsombra^^
 598^5^0^0^0^0^0.0000^0.0000^0^^1811:1:1,2589:1:1,9776:1:1^
@@ -254,6 +254,9 @@ GoldScout-export 11^r1vkamfyythk^129
 3129^11^0^6^7^1411^0.5867^0.5690^11^Marinero Kul Tiras^774:1:1,2589:3:3,4870:2:2^
 3183^1^0^5^5^1411^0.4269^0.5301^1^Yarrog Sombróseo^4859:1:1^
 3192^1^0^8^8^1411^0.5971^0.5803^1^Teniente Benedict^4882:1:1^
+3205^1^0^10^10^1411^0.6699^0.8728^1^Zalazane^4866:1:1^
+3206^8^0^8^9^1411^0.6629^0.8632^8^Trol de vudú^117:1:1,1427:1:1,2212:1:1,2589:2:4,4563:1:1,15474:1:1,211786:1:1^
+3207^8^0^8^9^1411^0.6655^0.8598^8^Trol maléfico^2589:1:1^
 3225^1^0^10^10^1411^0.3903^0.2354^1^Jabalí jaspeado corrupto^769:1:1,771:1:1^
 3226^1^0^11^11^1411^0.5070^0.1319^1^Escórpido corrupto^^
 3238^6^0^22^23^1413^0.4681^0.8068^6^Tormentero^5128:1:1,5133:4:4,5470:3:3^
@@ -770,6 +773,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @i^1414^Trineo rajado
 @i^1419^Botas de cuero desgastadas
 @i^1422^Guantes de cuero desgastados
+@i^1427^Zapatos de retales
 @i^1430^Guantes de retales
 @i^1431^Pantalones de retales
 @i^1464^Talón de águila ratonera
@@ -843,6 +847,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @i^2138^Abrecartas afilado
 @i^2210^Rodela maltrecha
 @i^2211^Escudo grande doblado
+@i^2212^Rodela rajada
 @i^2213^Escudo grande desgastado
 @i^2214^Rodela de madera
 @i^2216^Rodela simple
@@ -1129,6 +1134,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @i^4859^Medallón de hoja ardiente
 @i^4862^Cola de escórpido obrero
 @i^4865^Pelambre estropeada
+@i^4866^Cabeza de Zalazane
 @i^4867^Pata de escórpido rota
 @i^4870^Retales de retal
 @i^4873^Percebe seco y duro
@@ -1514,6 +1520,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @i^15323^Pistola de percusión de fuerza
 @i^15370^Botas de Caballero Lobo de protección contra el Fuego
 @i^15420^Plumahierro
+@i^15474^Ataduras de cargador
 @i^15481^Restos de grebas
 @i^15489^Escarpes salpicados de sangre de espíritu
 @i^15492^Fajín salpicado de sangre de fuerza
@@ -1735,6 +1742,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @q^1414^0:2:0
 @q^1419^0:4:0
 @q^1422^0:4:0
+@q^1427^0:4:0
 @q^1430^0:4:0
 @q^1431^0:4:0
 @q^1464^0:15:0
@@ -1808,6 +1816,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @q^2138^0:2:0
 @q^2210^0:4:0
 @q^2211^0:4:0
+@q^2212^0:4:0
 @q^2213^0:4:0
 @q^2214^0:4:0
 @q^2216^0:4:0
@@ -2094,6 +2103,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @q^4859^1:12:0
 @q^4862^1:12:0
 @q^4865^0:15:0
+@q^4866^1:12:0
 @q^4867^0:15:0
 @q^4870^1:12:0
 @q^4873^0:15:0
@@ -2479,6 +2489,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @q^15323^2:2:0
 @q^15370^2:4:0
 @q^15420^1:7:1
+@q^15474^1:4:0
 @q^15481^1:4:0
 @q^15489^2:4:0
 @q^15492^2:4:0
@@ -4050,6 +4061,9 @@ GoldScout-export 11^r1vkamfyythk^129
 @a^3129^211:1,231:10
 @a^3183^208:1
 @a^3192^231:1
+@a^3205^353:1
+@a^3206^333:1,353:7
+@a^3207^353:8
 @a^3225^87:1
 @a^3226^50:1
 @a^3238^308:1,329:5
@@ -4467,6 +4481,9 @@ GoldScout-export 11^r1vkamfyythk^129
 @t^3128^21:685
 @t^3129^11:407
 @t^3192^1:50
+@t^3205^1:27
+@t^3206^7:239
+@t^3207^8:243
 @t^3238^6:517
 @t^3239^2:130
 @t^3249^1:27
@@ -4526,7 +4543,7 @@ GoldScout-export 11^r1vkamfyythk^129
 @s^3099^4^769:2:2,2934:2:2,3171:1:1
 @s^3102^14^2934:7:7,4865:4:4,7073:1:1,7074:5:5
 @s^3121^6^2318:2:2,2934:2:2,4814:2:2
-@s^3122^2^2318:1:1,2934:1:1
+@s^3122^3^2318:1:1,2934:2:2
 @s^3124^8^2934:8:8
 @s^3125^6^2318:3:3,2934:3:3
 @s^5224^1^6826:1:1
