@@ -1,4 +1,4 @@
-GoldScout-export 11^jwbwjhidyfo8^151
+GoldScout-export 11^jwbwjhidyfo8^152
 92^11^0^39^40^1418^0.2074^0.4590^11^Elémentaire de roche^4552:3:3,4553:3:3,4627:3:3,4784:5:5,7067:1:1,7848:1:1,7912:4:6,8150:4:4^
 598^26^0^0^0^0^0.0000^0.0000^0^^955:1:1,1179:1:1,1768:1:1,1788:1:1,2589:4:10,2592:3:5,2770:1:4,2838:1:1,7997:1:1,211855:1:1^
 622^5^0^0^0^0^0.0000^0.0000^0^^2589:3:9^
@@ -54,7 +54,11 @@ GoldScout-export 11^jwbwjhidyfo8^151
 1492^1^0^47^47^1434^0.3655^0.6926^1^Gorlash^3932:1:1^
 1493^1^0^50^50^1434^0.2322^0.7211^1^Mok'rash^2730:1:1,3985:1:1,7973:1:1^
 1494^1^0^52^52^1434^0.3250^0.8146^1^Negolash^2734:1:1,3928:1:1,3935:1:1,7973:1:1^
+1501^10^0^1^1^1420^0.3149^0.6322^10^Zombie lunatique^2211:1:1,2589:6:6,3365:1:1^
+1502^9^0^1^2^1420^0.3213^0.6242^9^Zombie décharné^159:1:1,1366:1:1,1367:1:1,4604:1:1^
+1508^10^0^1^1^1420^0.3037^0.6327^10^Jeune charognard^1369:1:1,1370:1:1,2210:1:1,2211:1:1,2649:1:1,3265:5:5,4865:3:3,7073:5:5,7074:2:2^
 1511^1^0^41^42^1434^0.3512^0.6056^1^Dos argenté enragé^2799:1:1^
+1512^7^0^1^2^1420^0.3008^0.6617^7^Chauve-souris du crépuscule^1369:1:1,1374:1:1,3264:1:1,3365:1:1,4865:3:3,7073:3:3,7074:1:1^
 1514^1^0^44^44^1434^0.3505^0.6084^1^Mokk le Sauvage^2797:1:1^
 1520^8^0^6^7^1420^0.4760^0.3887^8^Soldat Cliquethorax^1425:1:1,2213:1:1,2589:2:3,3162:2:2,4604:2:2^
 1522^10^0^7^8^1420^0.4563^0.3567^10^Ossomancien Sombroeil^1420:1:1,2213:1:1,2589:4:7,3163:3:3,3190:1:1^
@@ -1102,7 +1106,11 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @i^1205^Jus de melon
 @i^1207^Murphstar de l'épervier
 @i^1210^Oeil ténébreux
+@i^1366^Pantalon rapiécé en cuir
+@i^1367^Bottes rapiécées en cuir
 @i^1368^Gants rapiécés en cuir
+@i^1369^Ceinture rapiécée en cuir
+@i^1370^Brassards rapiécés en cuir
 @i^1374^Chaussures râpées
 @i^1414^Masse craquelée
 @i^1416^Hachette rouillée
@@ -1198,6 +1206,8 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @i^2073^Hachette naine de puissance
 @i^2164^Déchiqueteuse
 @i^2169^Lame sifflante
+@i^2210^Targe endommagée
+@i^2211^Grand bouclier endommagé
 @i^2212^Targe craquelée
 @i^2213^Grand bouclier usé
 @i^2214^Targe en bois
@@ -1215,6 +1225,7 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @i^2592^Etoffe de laine
 @i^2635^Ceinture en anneaux distendus
 @i^2645^Gants en anneaux distendus
+@i^2649^Ceinture en anneaux fins
 @i^2672^Viande de loup maigre
 @i^2675^Pince de clampant
 @i^2677^Côtes de sanglier
@@ -1285,10 +1296,13 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @i^3253^Coeur de vieil ours
 @i^3254^Sang du Grouillement
 @i^3258^Tumeur durcie
+@i^3264^Aile de chauve-souris du crépuscule
+@i^3265^Patte de charognard
 @i^3299^Canine cassée
 @i^3300^Patte de lapin
 @i^3307^Bottes barbares en tissu
 @i^3319^Sabre court
+@i^3365^Brassards râpés
 @i^3370^Ceinture en patchwork
 @i^3373^Brassards en patchwork
 @i^3375^Brassards en calicot
@@ -2378,7 +2392,11 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @q^1205^1:0:0
 @q^1207^2:2:0
 @q^1210^2:7:1
+@q^1366^0:4:0
+@q^1367^0:4:0
 @q^1368^0:4:0
+@q^1369^0:4:0
+@q^1370^0:4:0
 @q^1374^0:4:0
 @q^1414^0:2:0
 @q^1416^0:2:0
@@ -2474,6 +2492,8 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @q^2073^2:2:0
 @q^2164^4:2:0
 @q^2169^3:2:0
+@q^2210^0:4:0
+@q^2211^0:4:0
 @q^2212^0:4:0
 @q^2213^0:4:0
 @q^2214^0:4:0
@@ -2491,6 +2511,7 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @q^2592^1:7:1
 @q^2635^0:4:0
 @q^2645^0:4:0
+@q^2649^0:4:0
 @q^2672^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
@@ -2561,10 +2582,13 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @q^3253^1:12:0
 @q^3254^1:12:0
 @q^3258^1:12:0
+@q^3264^1:12:0
+@q^3265^1:12:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3307^2:4:0
 @q^3319^1:2:0
+@q^3365^0:4:0
 @q^3370^0:4:0
 @q^3373^0:4:0
 @q^3375^0:4:0
@@ -4588,7 +4612,11 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @a^1492^267:1
 @a^1493^284:1
 @a^1494^326:1
+@a^1501^246:10
+@a^1502^246:8,266:1
+@a^1508^226:1,246:5,265:4
 @a^1511^247:1
+@a^1512^246:2,265:3,266:1,286:1
 @a^1514^247:1
 @a^1520^149:6,169:2
 @a^1522^128:3,129:2,148:3,149:1,169:1
@@ -5164,6 +5192,10 @@ GoldScout-export 11^jwbwjhidyfo8^151
 @t^1490^8:337
 @t^1491^9:390
 @t^1492^1:215
+@t^1501^10:134
+@t^1502^9:259
+@t^1508^10:208
+@t^1512^5:144
 @t^1520^8:228
 @t^1522^9:404
 @t^1523^8:123
