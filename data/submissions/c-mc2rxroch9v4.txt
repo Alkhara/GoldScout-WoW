@@ -1,4 +1,4 @@
-GoldScout-export 11^mc2rxroch9v4^13
+GoldScout-export 11^mc2rxroch9v4^14
 2242^1^0^36^36^1416^0.6012^0.4146^1^Syndicate Spy^^
 2243^9^0^36^37^1416^0.5325^0.2528^9^Syndicate Sentry^3794:1:1,4306:4:7,4338:1:1,5113:1:1,255727:2:2^
 2245^4^0^37^38^1416^0.5825^0.2964^4^Syndicate Saboteur^3786:1:1,4306:2:4,5113:1:1^
@@ -38,6 +38,8 @@ GoldScout-export 11^mc2rxroch9v4^13
 3815^1^0^27^27^1440^0.5779^0.6750^1^Blink Dragon^^
 4147^1^0^31^31^1441^0.7485^0.6272^1^Saltstone Basilisk^^
 4151^1^0^32^33^1441^0.7650^0.6440^1^Saltstone Crystalhide^^
+4396^7^0^36^37^1445^0.6237^0.2847^7^Mudrock Tortoise^4555:3:3,4556:2:2,5883:5:5,6362:1:1^
+4397^8^0^37^38^1445^0.6321^0.3487^8^Mudrock Spikeshell^3712:3:3,4555:4:4,4556:3:3,5883:3:3,6362:2:4^
 254560^5^0^39^40^2548^0.4663^0.4764^5^Twilight Shadowmancer^3787:1:1,4306:2:6^
 255769^5^0^37^38^2548^0.2622^0.6659^5^Redridge Brute^^
 255770^14^0^36^37^2548^0.2311^0.6820^14^Redridge Mystic^3808:1:1,4306:4:8,9355:1:1,20763:2:2,213545:1:1^
@@ -84,6 +86,7 @@ GoldScout-export 11^mc2rxroch9v4^13
 @i^3671^Lifeless Skull
 @i^3672^Head of Nagaz
 @i^3684^Perenolde Tiara
+@i^3712^Turtle Meat
 @i^3771^Wild Hog Shank
 @i^3779^Hefty War Axe
 @i^3780^Long-barreled Musket
@@ -108,6 +111,8 @@ GoldScout-export 11^mc2rxroch9v4^13
 @i^4469^Rod of Order
 @i^4481^Cresting Charm
 @i^4539^Goldenbark Apple
+@i^4555^Thick Scaly Tail
+@i^4556^Speckled Shell Fragment
 @i^4582^Soft Bushy Tail
 @i^4589^Long Elegant Feather
 @i^4590^Curved Yellow Bill
@@ -122,6 +127,7 @@ GoldScout-export 11^mc2rxroch9v4^13
 @i^5128^Shed Lizard Skin
 @i^5429^A Pretty Rock
 @i^5524^Thick-shelled Clam
+@i^5883^Forked Mudrock Tongue
 @i^6149^Greater Mana Potion
 @i^6362^Raw Rockscale Cod
 @i^6438^Dull Elemental Bracer
@@ -179,6 +185,7 @@ GoldScout-export 11^mc2rxroch9v4^13
 @q^3671^0:15:0
 @q^3672^1:12:0
 @q^3684^1:12:0
+@q^3712^1:7:1
 @q^3771^1:0:0
 @q^3779^0:2:0
 @q^3780^0:2:0
@@ -203,6 +210,8 @@ GoldScout-export 11^mc2rxroch9v4^13
 @q^4469^1:12:0
 @q^4481^1:0:0
 @q^4539^1:0:0
+@q^4555^0:15:0
+@q^4556^0:15:0
 @q^4582^1:12:0
 @q^4589^1:7:1
 @q^4590^0:15:0
@@ -217,6 +226,7 @@ GoldScout-export 11^mc2rxroch9v4^13
 @q^5128^0:15:0
 @q^5429^0:15:0
 @q^5524^1:7:0
+@q^5883^1:12:0
 @q^6149^1:0:0
 @q^6362^1:7:1
 @q^6438^0:15:0
@@ -264,6 +274,7 @@ GoldScout-export 11^mc2rxroch9v4^13
 @m^1425^The Hinterlands
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
+@m^1445^Dustwallow Marsh
 @m^2548^Riverglades
 @c^118^
 @c^724^
@@ -1022,6 +1033,8 @@ GoldScout-export 11^mc2rxroch9v4^13
 @a^3815^271:1
 @a^4147^254:1
 @a^4151^255:1
+@a^4396^92:2,112:2,132:2,152:1
+@a^4397^92:1,112:1,132:1,152:2,172:3
 @a^254560^188:1,189:4
 @a^255769^225:1,264:1,265:1,266:1,284:1
 @a^255770^225:1,246:1,264:2,266:3,283:5,284:2
@@ -1086,6 +1099,8 @@ GoldScout-export 11^mc2rxroch9v4^13
 @t^2776^3:248
 @t^2946^4:44
 @t^4151^1:68
+@t^4396^7:438
+@t^4397^7:427
 @t^254560^5:149
 @t^255769^3:485
 @t^255770^12:678

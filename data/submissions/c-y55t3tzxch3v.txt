@@ -1,4 +1,4 @@
-GoldScout-export 11^y55t3tzxch3v^35
+GoldScout-export 11^y55t3tzxch3v^36
 1501^2^0^1^1^1420^0.3199^0.6400^2^Zombi descerebrado^1372:1:1,2589:1:1^
 1502^1^0^1^2^1420^0.3191^0.6607^1^Zombi espantoso^^
 1504^1^0^2^3^1420^0.2915^0.5794^1^Nocturácnida joven^7101:1:1^
@@ -78,11 +78,12 @@ GoldScout-export 11^y55t3tzxch3v^35
 3268^6^0^10^11^1413^0.5561^0.2684^6^Tejespina Crines de Acero^1501:1:1,2589:2:4,4537:1:1^
 3269^6^0^12^13^1413^0.5777^0.2498^6^Geomántica Crines de Acero^2589:3:6,15297:1:1^
 3379^1^0^10^10^1413^0.4773^0.1916^1^Truhán Filo Ardiente^^
-3381^1^0^12^13^1413^0.6354^0.4329^1^Salteador de los Mares del Sur^2589:1:3^
-3382^1^0^14^14^1413^0.6294^0.4404^1^Cañonero de los Mares del Sur^^
+3381^2^0^12^13^1413^0.6378^0.4524^2^Salteadora de los Mares del Sur^2589:1:3^
+3382^2^0^13^14^1413^0.6327^0.4507^2^Cañonero de los Mares del Sur^1513:1:1,2589:1:1^
 3384^1^0^15^15^1413^0.6180^0.4553^1^Corsario de los Mares del Sur^^
 3426^1^0^18^18^1413^0.6030^0.3352^1^Destrero zhebra^^
 3438^2^0^15^15^1413^0.5859^0.2711^2^Kreenig Gruñucico^2589:2:4,5063:2:2^
+3467^1^0^16^16^1413^0.6401^0.4720^1^Barón Longavera^2592:1:1,5084:1:1^
 3939^6^0^7^8^1413^0.5601^0.2598^6^Lobo Crines de Acero^^
 11318^7^0^0^0^0^0.0000^0.0000^0^^1505:1:1,2214:1:1,2589:1:1,4570:1:1,5071:1:1,15308:1:1^
 11319^3^0^0^0^0^0.0000^0.0000^0^^774:1:1,3283:1:1^
@@ -157,6 +158,7 @@ GoldScout-export 11^y55t3tzxch3v^35
 @i^1509^Jubón de cuero combado
 @i^1510^Martillo pesado
 @i^1512^Hacha de batalla rudimentaria
+@i^1513^Espada magna vieja
 @i^1514^Martillo de guerra herrumbrado
 @i^1734^Guantes de malla desgastados
 @i^1787^Cinturón de cuero con remiendos
@@ -246,6 +248,7 @@ GoldScout-export 11^y55t3tzxch3v^35
 @i^5062^Cabeza de raptor
 @i^5063^Colmillo de Kreenig Gruñucico
 @i^5071^Varita de las Sombras
+@i^5084^Cabeza del barón Longavera
 @i^5086^Pezuñas de zhebra
 @i^5087^Pico de zancudo de llanura
 @i^5118^Diente plano grande
@@ -329,6 +332,7 @@ GoldScout-export 11^y55t3tzxch3v^35
 @q^1509^0:4:0
 @q^1510^0:2:0
 @q^1512^0:2:0
+@q^1513^0:2:0
 @q^1514^0:2:0
 @q^1734^0:4:0
 @q^1787^0:4:0
@@ -418,6 +422,7 @@ GoldScout-export 11^y55t3tzxch3v^35
 @q^5062^1:12:0
 @q^5063^1:12:0
 @q^5071^2:2:0
+@q^5084^1:12:0
 @q^5086^1:12:0
 @q^5087^1:12:0
 @q^5118^0:15:0
@@ -1351,11 +1356,12 @@ GoldScout-export 11^y55t3tzxch3v^35
 @a^3268^111:6
 @a^3269^91:3,111:3
 @a^3379^69:1
-@a^3381^172:1
-@a^3382^172:1
+@a^3381^172:1,192:1
+@a^3382^172:1,192:1
 @a^3384^192:1
 @a^3426^132:1
 @a^3438^111:2
+@a^3467^192:1
 @a^3939^91:1,111:5
 @a^246143^245:1
 @a^250283^223:1
@@ -1432,10 +1438,12 @@ GoldScout-export 11^y55t3tzxch3v^35
 @t^3267^7:237
 @t^3268^4:380
 @t^3269^6:173
+@t^3381^1:3
 @t^3382^1:62
 @t^3384^1:111
 @t^3426^1:135
 @t^3438^2:219
+@t^3467^1:157
 @t^3939^5:315
 @t^259433^4:66
 @t^259434^6:290
