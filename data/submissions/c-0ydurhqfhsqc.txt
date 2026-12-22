@@ -1,4 +1,4 @@
-GoldScout-export 11^0ydurhqfhsqc^4
+GoldScout-export 11^0ydurhqfhsqc^5
 36^3^0^11^12^1436^0.4893^0.3359^3^Gólem de la cosecha^814:1:1,4361:1:1,255007:1:1^
 95^7^0^11^12^1436^0.4926^0.4554^7^Contrabandista Defias^1179:1:1,2589:4:4^
 114^50^0^14^15^1436^0.4601^0.3630^50^Vigilante de la cosecha^732:16:16,814:12:12,1274:16:16,1516:1:1,2777:1:1,3207:1:1,4359:4:4,4361:2:2,4363:1:1,9763:1:1,9764:1:1,9788:1:1,211780:1:1,255007:15:15,255010:5:5^
@@ -44,6 +44,10 @@ GoldScout-export 11^0ydurhqfhsqc^4
 4416^12^0^0^0^0^0.0000^0.0000^0^^2589:3:5,6547:1:1,6553:1:1,7997:1:1^
 4417^3^0^0^0^0^0.0000^0.0000^0^^2589:1:4,6545:1:1,10401:1:1^
 4418^2^0^0^0^0^0.0000^0.0000^0^^2589:1:4,2592:1:4,3377:1:1^
+261306^1^0^0^0^0^0.0000^0.0000^0^^271096:1:1^
+263389^15^0^0^0^0^0.0000^0.0000^0^^1210:1:1,1499:2:2,1509:1:1,1510:1:1,1512:1:1,1515:1:1,2589:4:14,6555:1:1,275895:1:1^
+263390^14^0^0^0^0^0.0000^0.0000^0^^818:1:1,1505:1:1,1511:1:1,1732:1:1,2589:5:16,2778:1:1,3375:1:1,4569:1:1,4683:1:1,275895:2:2^
+263396^1^0^0^0^0^0.0000^0.0000^0^^2589:1:5,6549:1:1^
 @i^414^Pincho Dalaran
 @i^725^Garra gnoll
 @i^729^Carne fibrosa de buitre
@@ -75,12 +79,19 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @i^1429^Capa de retales
 @i^1475^Glándula de veneno pequeña
 @i^1495^Zapatos percal
+@i^1499^Pantalones percal
 @i^1501^Túnica percal
+@i^1505^Capa combada
 @i^1507^Pantalones de cuero combados
+@i^1509^Jubón de cuero combado
+@i^1510^Martillo pesado
+@i^1511^Espada de plebeyo
+@i^1512^Hacha de batalla rudimentaria
 @i^1514^Martillo de guerra herrumbrado
 @i^1515^Bastón de madera basta
 @i^1516^Hachuela desgastada
 @i^1730^Cinturón de malla desgastado
+@i^1732^Brazales de malla desgastados
 @i^1735^Pantalones de malla desgastados
 @i^1740^Brazales de malla con encaje
 @i^1745^Jubón de malla con encaje
@@ -117,6 +128,7 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @i^3207^Brazales de caza
 @i^3211^Brazales bruñidos
 @i^3301^Canino afilado
+@i^3375^Brazales percal
 @i^3377^Brazales de retal
 @i^3402^Parche de pelaje suave
 @i^3645^Puños de profeta
@@ -125,6 +137,8 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @i^4363^Modulador de cobre
 @i^4364^Pólvora burda
 @i^4428^Pulpa de araña
+@i^4569^Martillo acérrimo de cólera Sagrada
+@i^4683^Capa Vinculahechizo
 @i^4701^Capa grabada
 @i^4776^Pluma erizada
 @i^5196^Atracador de acometida
@@ -139,7 +153,9 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @i^6542^Manteo de sauce de poder
 @i^6545^Armadura de soldado del halcón
 @i^6547^Guanteletes de soldado de agilidad
+@i^6549^Capa de soldado
 @i^6553^Pantalones de bardo de cólera Arcana
+@i^6555^Capa de bardo
 @i^6561^Armadura acolchada de profeta
 @i^6562^Botas fulgurantes de intelecto
 @i^7365^Dentrituradora goblin
@@ -161,7 +177,9 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @i^255007^Isomuelle de gólem
 @i^255010^Giroestabilizador de cosechador
 @i^255154^Giroestabilizador inservible
+@i^271096^Brazales de fuego fatuo del éter
 @i^273289^Taparrabos de ogro
+@i^275895^Eco evanescente
 @i^280911^Collera con pinchos
 @q^414^1:0:0
 @q^725^1:12:0
@@ -194,12 +212,19 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @q^1429^0:4:0
 @q^1475^1:7:1
 @q^1495^0:4:0
+@q^1499^0:4:0
 @q^1501^0:4:0
+@q^1505^0:4:0
 @q^1507^0:4:0
+@q^1509^0:4:0
+@q^1510^0:2:0
+@q^1511^0:2:0
+@q^1512^0:2:0
 @q^1514^0:2:0
 @q^1515^0:2:0
 @q^1516^0:2:0
 @q^1730^0:4:0
+@q^1732^0:4:0
 @q^1735^0:4:0
 @q^1740^0:4:0
 @q^1745^0:4:0
@@ -236,6 +261,7 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @q^3207^1:4:0
 @q^3211^2:4:0
 @q^3301^0:15:0
+@q^3375^0:4:0
 @q^3377^0:4:0
 @q^3402^0:15:0
 @q^3645^2:4:0
@@ -244,6 +270,8 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @q^4363^1:7:1
 @q^4364^1:7:1
 @q^4428^0:15:0
+@q^4569^2:2:0
+@q^4683^1:4:0
 @q^4701^2:4:0
 @q^4776^0:15:0
 @q^5196^3:2:0
@@ -258,7 +286,9 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @q^6542^2:4:0
 @q^6545^2:4:0
 @q^6547^2:4:0
+@q^6549^1:4:0
 @q^6553^2:4:0
+@q^6555^1:4:0
 @q^6561^2:4:0
 @q^6562^2:4:0
 @q^7365^1:12:0
@@ -280,7 +310,9 @@ GoldScout-export 11^0ydurhqfhsqc^4
 @q^255007^1:7:1
 @q^255010^1:12:0
 @q^255154^0:15:0
+@q^271096^3:4:0
 @q^273289^3:4:0
+@q^275895^0:15:0
 @q^280911^1:12:0
 @m^1415^Reinos del Este
 @m^1431^Bosque del Ocaso
