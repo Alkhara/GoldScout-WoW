@@ -1,4 +1,4 @@
-GoldScout-export 11^96aevdigkiqh^57
+GoldScout-export 11^96aevdigkiqh^58
 232^2^0^23^23^1424^0.3298^0.3487^2^Farmer Ray^2589:1:3^
 587^31^0^33^34^1434^0.2960^0.1955^31^Bloodscalp Warrior^1519:7:7,1520:4:4,2592:1:3,2735:1:1,2740:2:2,3771:2:2,3785:1:1,3915:6:6,4306:8:11,4338:3:3,213547:1:1^
 588^3^0^34^35^1434^0.2416^0.1163^3^Bloodscalp Scout^3915:2:2,7444:1:1^
@@ -84,6 +84,8 @@ GoldScout-export 11^96aevdigkiqh^57
 2587^26^0^32^33^1417^0.3216^0.2884^26^Syndicate Pathstalker^1708:2:2,1710:1:1,2592:4:12,3784:1:1,4306:10:15,4495:8:8,6407:1:1,213543:1:1,213544:1:1,248689:1:1^
 2589^32^0^31^32^1417^0.3237^0.2874^32^Syndicate Mercenary^1477:1:1,1708:2:2,2592:1:2,3779:1:1,3864:1:1,4306:9:15,4338:1:1,4495:11:11,5113:6:6,6986:1:1,248686:1:1,255723:2:2^
 2600^1^0^34^34^1417^0.3224^0.3094^1^Singer^4306:1:1,5180:1:1^
+2955^9^0^1^2^1412^0.4637^0.7743^9^Plainstrider^1372:2:2,4739:7:7,4740:7:7,4757:4:4,7096:5:5,7097:2:2^
+2961^22^0^3^3^1412^0.4320^0.8726^22^Mountain Cougar^1374:1:1,1380:1:1,2649:2:2,2652:1:1,4742:10:10,4865:4:4,7073:9:9,7074:11:11^
 3250^2^0^20^21^1413^0.4383^0.6960^2^Silithid Creeper^7119:2:2^
 3251^2^0^20^20^1413^0.4429^0.6989^2^Silithid Grub^5269:1:1,7119:2:2^
 3252^1^0^21^21^1413^0.4382^0.6959^1^Silithid Swarmer^7119:1:1^
@@ -367,6 +369,9 @@ GoldScout-export 11^96aevdigkiqh^57
 @i^1206^Moss Agate
 @i^1207^Murphstar of the Eagle
 @i^1288^Large Venom Sac
+@i^1372^Ragged Cloak
+@i^1374^Frayed Shoes
+@i^1380^Frayed Robe
 @i^1464^Buzzard Talon
 @i^1465^Tigerbane
 @i^1477^Scroll of Agility II
@@ -437,6 +442,8 @@ GoldScout-export 11^96aevdigkiqh^57
 @i^2295^Large Boar Tusk
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2649^Flimsy Chain Belt
+@i^2652^Flimsy Chain Cloak
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
 @i^2677^Boar Ribs
@@ -561,8 +568,13 @@ GoldScout-export 11^96aevdigkiqh^57
 @i^4723^Humbert's Pants
 @i^4726^Chief Brigadier Cloak
 @i^4727^Chief Brigadier Girdle
+@i^4739^Plainstrider Meat
+@i^4740^Plainstrider Feather
+@i^4742^Mountain Cougar Pelt
+@i^4757^Cracked Egg Shells
 @i^4784^Lifeless Stone
 @i^4791^Enchanted Water
+@i^4865^Ruined Pelt
 @i^5003^Crystal Starfire Medallion
 @i^5006^Khazgorm's Journal
 @i^5017^Nitroglycerin
@@ -649,7 +661,11 @@ GoldScout-export 11^96aevdigkiqh^57
 @i^7069^Elemental Air
 @i^7070^Elemental Water
 @i^7072^Naga Scale
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7090^Pattern: Green Silk Armor
+@i^7096^Plucked Feather
+@i^7097^Leg Meat
 @i^7119^Twitching Antenna
 @i^7127^Powdered Azurite
 @i^7354^Elder's Boots of the Physician
@@ -877,6 +893,9 @@ GoldScout-export 11^96aevdigkiqh^57
 @q^1206^2:7:1
 @q^1207^2:2:0
 @q^1288^1:7:1
+@q^1372^0:4:0
+@q^1374^0:4:0
+@q^1380^0:4:0
 @q^1464^0:15:0
 @q^1465^2:2:0
 @q^1477^1:0:0
@@ -947,6 +966,8 @@ GoldScout-export 11^96aevdigkiqh^57
 @q^2295^0:15:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2649^0:4:0
+@q^2652^0:4:0
 @q^2674^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
@@ -1071,8 +1092,13 @@ GoldScout-export 11^96aevdigkiqh^57
 @q^4723^2:4:0
 @q^4726^2:4:0
 @q^4727^2:4:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4742^1:12:0
+@q^4757^0:15:0
 @q^4784^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5003^2:4:0
 @q^5006^1:12:0
 @q^5017^1:12:0
@@ -1159,7 +1185,11 @@ GoldScout-export 11^96aevdigkiqh^57
 @q^7069^1:7:1
 @q^7070^1:7:1
 @q^7072^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7090^2:9:0
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7119^1:12:0
 @q^7127^1:0:0
 @q^7354^2:4:0
@@ -2720,6 +2750,8 @@ GoldScout-export 11^96aevdigkiqh^57
 @a^2587^106:17,126:9
 @a^2589^106:27,126:5
 @a^2600^126:1
+@a^2955^309:8,328:1
+@a^2961^328:4,348:16,368:2
 @a^3250^268:2
 @a^3251^269:1,288:1
 @a^3252^268:1
@@ -2918,6 +2950,8 @@ GoldScout-export 11^96aevdigkiqh^57
 @t^2582^12:414
 @t^2587^6:202
 @t^2589^8:279
+@t^2955^8:175
+@t^2961^22:868
 @t^3250^2:97
 @t^3251^1:22
 @t^3252^1:2

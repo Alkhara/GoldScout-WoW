@@ -1,4 +1,4 @@
-GoldScout-export 11^aet6soadu9wm^44
+GoldScout-export 11^aet6soadu9wm^45
 587^24^0^33^34^1434^0.2926^0.1969^24^Guerrier Bloodscalp^1519:3:3,1520:3:3,2592:2:3,2742:1:1,3771:4:4,3783:1:1,3901:4:4,3915:10:10,4306:11:17^
 588^6^0^34^35^1434^0.2536^0.1046^6^Eclaireur Bloodscalp^2592:1:2,3800:1:1,4306:2:3^
 595^6^0^34^35^1434^0.2585^0.1039^6^Chasseur Bloodscalp^2732:1:1,4306:1:2,213545:1:1^
@@ -173,6 +173,7 @@ GoldScout-export 11^aet6soadu9wm^44
 7873^4^0^33^34^1413^0.4692^0.9066^4^Garde de guerre de Tranchebauge^4306:1:4,15137:1:1^
 7874^3^0^33^34^1413^0.4721^0.9051^3^Tisseur d'épines de Tranchebauge^4306:1:3,15536:1:1^
 8127^2^0^0^0^0^0.0000^0.0000^0^^1645:1:1,8151:1:1,9640:1:1,9641:1:1,252869:1:1^
+8761^12^0^52^53^1447^0.5266^0.2966^12^Coursier Sabots-de-mousse^5471:2:2,5566:2:2,20027:4:4^
 8996^3^0^42^43^1446^0.6003^0.2399^3^Sbire marcheur du Vide^^
 10928^11^0^42^43^1434^0.2956^0.8117^11^Succube démoniaque^^
 11561^1^0^42^42^2652^0.4488^0.3304^1^Ravageur mort-vivant^^
@@ -509,11 +510,15 @@ GoldScout-export 11^aet6soadu9wm^44
 @i^4791^Eau enchantée
 @i^5079^Oeil de basilic Oeil-de-glace
 @i^5116^Longue plume de queue
+@i^5119^Fin cheveu flottant
+@i^5120^Long poil de queue
 @i^5128^Peau de lézard dépouillée
 @i^5215^Baguette de braise d'esprit
 @i^5429^Un joli caillou
 @i^5431^Flasque vide
+@i^5471^Viande de cerf
 @i^5524^Palourde à coque épaisse
+@i^5566^Ramure brisée
 @i^5569^Algue
 @i^5636^Plume délicate
 @i^5637^Grand croc
@@ -691,6 +696,7 @@ GoldScout-export 11^aet6soadu9wm^44
 @i^19508^Brassards en cuir marqué
 @i^19937^Petite griffe de scorpide
 @i^19938^Patte de scorpide épaisse
+@i^20027^Glande de coursier en bonne santé
 @i^20763^Arme brisée
 @i^21150^Malle cerclée de fer
 @i^21151^Rhum de Rumsey label noir
@@ -967,11 +973,15 @@ GoldScout-export 11^aet6soadu9wm^44
 @q^4791^1:0:0
 @q^5079^2:4:0
 @q^5116^1:7:1
+@q^5119^0:15:0
+@q^5120^0:15:0
 @q^5128^0:15:0
 @q^5215^2:2:0
 @q^5429^0:15:0
 @q^5431^0:15:0
+@q^5471^1:7:1
 @q^5524^1:7:0
+@q^5566^0:15:0
 @q^5569^0:15:0
 @q^5636^0:15:0
 @q^5637^1:7:1
@@ -1149,6 +1159,7 @@ GoldScout-export 11^aet6soadu9wm^44
 @q^19508^3:4:0
 @q^19937^0:15:0
 @q^19938^0:15:0
+@q^20027^1:12:0
 @q^20763^0:15:0
 @q^21150^1:15:0
 @q^21151^1:0:0
@@ -1268,6 +1279,7 @@ GoldScout-export 11^aet6soadu9wm^44
 @m^1444^Féralas
 @m^1445^Marécage d'Âprefange
 @m^1446^Tanaris
+@m^1447^Azshara
 @m^1449^Cratère d'Un'Goro
 @m^2548^Rives Claires
 @m^2652^Shen'dralas
@@ -2065,6 +2077,7 @@ GoldScout-export 11^aet6soadu9wm^44
 @a^7768^247:2,266:4,267:3
 @a^7873^349:1,369:3
 @a^7874^349:1,369:2
+@a^8761^90:1,110:3,130:8
 @a^8996^91:1,92:2
 @a^10928^306:1,325:6,326:4
 @a^11561^128:1
@@ -2168,6 +2181,7 @@ GoldScout-export 11^aet6soadu9wm^44
 @t^6511^2:137
 @t^6512^1:132
 @t^7768^9:1156
+@t^8761^11:580
 @t^8996^3:86
 @t^11561^1:261
 @t^11785^1:40
@@ -2229,6 +2243,7 @@ GoldScout-export 11^aet6soadu9wm^44
 @s^7286^1^9523:1:1
 @s^7796^1^9523:1:4
 @s^8095^1^1702:1:1,11387:1:1
+@s^8761^16^5119:5:5,5120:5:5,5471:10:10,5566:7:7,262890:1:1
 @s^11783^11^4552:4:4,4554:3:3,4784:6:6,7910:2:2,7912:2:3,262890:1:1
 @s^11784^2^4552:1:1,4784:2:2,8150:1:1
 @s^11785^1^1701:1:1,11386:1:1
