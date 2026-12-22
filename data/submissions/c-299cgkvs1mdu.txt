@@ -1,4 +1,4 @@
-GoldScout-export 11^299cgkvs1mdu^119
+GoldScout-export 11^299cgkvs1mdu^120
 587^16^0^33^34^1434^0.2954^0.1974^16^Bloodscalp Warrior^1519:3:3,1520:1:1,3771:1:1,3901:4:4,3915:6:6,4306:3:6,4634:1:1,9833:1:1^
 588^9^0^34^35^1434^0.2513^0.1161^9^Bloodscalp Scout^2592:3:5,3787:1:1,3915:2:2,4306:2:4^
 589^1^0^15^15^1436^0.4534^0.7026^1^Defias Pillager^^
@@ -88,6 +88,10 @@ GoldScout-export 11^299cgkvs1mdu^119
 1512^2^0^1^2^1420^0.3289^0.6837^2^Duskbat^3264:2:2,7073:2:2^
 1513^4^0^3^4^1420^0.3510^0.6593^4^Mangy Duskbat^1377:1:1,3264:4:4,4865:2:2,7073:1:1,7074:2:2^
 1514^1^0^44^44^1434^0.3460^0.6232^1^Mokk the Savage^2797:1:1^
+1525^6^0^5^6^1420^0.5327^0.5124^6^Rotting Dead^1372:1:1,1378:1:1,1411:1:1,2589:2:3,2855:3:3^
+1526^11^0^6^7^1420^0.5324^0.4931^11^Ravaged Corpse^118:1:1,766:1:1,1415:1:1,2589:2:4,2855:4:4,4604:1:1,211780:1:1^
+1547^3^0^5^5^1420^0.6098^0.5536^3^Decrepit Darkhound^828:1:1,2672:1:1,2858:3:3,3299:1:1^
+1548^2^0^7^8^1420^0.5687^0.6049^2^Cursed Darkhound^2672:1:1,2858:2:2,3300:1:1^
 1550^1^0^41^42^1434^0.4103^0.5006^1^Thrashtail Basilisk^4092:1:1,11386:1:1^
 1551^3^0^44^44^1434^0.4271^0.4950^3^Ironjaw Basilisk^3911:3:3,4092:1:1,8146:1:1,11386:1:1^
 1557^12^0^40^41^1434^0.3299^0.6554^12^Elder Mistvale Gorilla^2799:6:6,3919:6:6,4096:5:5,4097:1:1,5637:2:2,248690:1:1^
@@ -123,6 +127,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 1923^7^0^16^17^1421^0.4908^0.8167^7^Bloodsnout Worg^2672:7:10^
 1934^1^0^6^6^1420^0.3562^0.5109^1^Tirisfal Farmer^^
 1935^1^0^6^6^1420^0.3518^0.5079^1^Tirisfal Farmhand^^
+1941^10^0^6^7^1420^0.5449^0.4226^10^Rot Hide Graverobber^774:2:2,2589:3:3,2646:1:1,2834:8:8^
 2120^1^0^22^22^1421^0.6346^0.6430^1^Archmage Ataeric^2592:1:2^
 2240^1^0^33^33^1416^0.4745^0.8008^1^Syndicate Footpad^^
 2241^2^0^33^33^1416^0.5268^0.7517^2^Syndicate Thief^3601:1:1,4306:1:2^
@@ -892,6 +897,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 @i^727^Notched Shortsword of Healing
 @i^729^Stringy Vulture Meat
 @i^765^Silverleaf
+@i^766^Flanged Mace
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
 @i^771^Chipped Boar Tusk
@@ -899,6 +905,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 @i^790^Forester's Axe of Power
 @i^814^Flask of Oil
 @i^818^Tigerseye
+@i^828^Small Blue Pouch
 @i^858^Lesser Healing Potion
 @i^878^Fist-sized Spinneret
 @i^929^Healing Potion
@@ -1038,6 +1045,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 @i^2643^Loose Chain Bracers
 @i^2644^Loose Chain Cloak
 @i^2645^Loose Chain Gloves
+@i^2646^Loose Chain Pants
 @i^2648^Loose Chain Vest
 @i^2649^Flimsy Chain Belt
 @i^2650^Flimsy Chain Boots
@@ -1073,8 +1081,11 @@ GoldScout-export 11^299cgkvs1mdu^119
 @i^2783^Shoddy Blunderbuss
 @i^2797^Heart of Mokk
 @i^2799^Gorilla Fang
+@i^2834^Embalming Ichor
 @i^2836^Coarse Stone
 @i^2838^Heavy Stone
+@i^2855^Putrid Claw
+@i^2858^Darkhound Blood
 @i^2885^Scarlet Crusade Documents
 @i^2912^Claw of the Shadowmancer
 @i^2934^Ruined Leather Scraps
@@ -1958,6 +1969,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 @q^727^2:2:0
 @q^729^1:7:1
 @q^765^1:7:1
+@q^766^1:2:0
 @q^769^1:7:1
 @q^770^0:15:0
 @q^771^0:15:0
@@ -1965,6 +1977,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 @q^790^2:2:0
 @q^814^1:7:1
 @q^818^2:7:1
+@q^828^1:1:0
 @q^858^1:0:0
 @q^878^0:7:0
 @q^929^1:0:0
@@ -2104,6 +2117,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 @q^2643^0:4:0
 @q^2644^0:4:0
 @q^2645^0:4:0
+@q^2646^0:4:0
 @q^2648^0:4:0
 @q^2649^0:4:0
 @q^2650^0:4:0
@@ -2139,8 +2153,11 @@ GoldScout-export 11^299cgkvs1mdu^119
 @q^2783^0:2:0
 @q^2797^1:12:0
 @q^2799^1:12:0
+@q^2834^1:12:0
 @q^2836^1:7:1
 @q^2838^1:7:1
+@q^2855^1:12:0
+@q^2858^1:12:0
 @q^2885^1:12:0
 @q^2912^3:2:0
 @q^2934^1:7:1
@@ -4974,6 +4991,10 @@ GoldScout-export 11^299cgkvs1mdu^119
 @a^1512^266:2
 @a^1513^247:1,266:3
 @a^1514^246:1
+@a^1525^190:3,210:2,230:1
+@a^1526^190:7,210:4
+@a^1547^212:2,231:1
+@a^1548^231:1,250:1
 @a^1550^208:1
 @a^1551^188:3
 @a^1557^246:3,266:9
@@ -5008,6 +5029,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 @a^1923^309:1,329:5,330:1
 @a^1934^207:1
 @a^1935^207:1
+@a^1941^170:8,171:2
 @a^2120^252:1
 @a^2240^329:1
 @a^2241^271:1,329:1
@@ -5695,6 +5717,10 @@ GoldScout-export 11^299cgkvs1mdu^119
 @t^1507^1:23
 @t^1512^2:321
 @t^1513^4:147
+@t^1525^6:404
+@t^1526^11:674
+@t^1547^2:551
+@t^1548^2:97
 @t^1667^2:45
 @t^1726^2:249
 @t^1727^5:180
@@ -5709,6 +5735,7 @@ GoldScout-export 11^299cgkvs1mdu^119
 @t^1923^7:1436
 @t^1934^1:110
 @t^1935^1:332
+@t^1941^10:363
 @t^2120^1:39
 @t^2251^2:101
 @t^2505^11:1156
