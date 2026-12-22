@@ -1,4 +1,4 @@
-GoldScout-export 11^gbliqi8kqgxq^32
+GoldScout-export 11^gbliqi8kqgxq^33
 587^3^0^33^34^1434^0.3093^0.1787^3^Bloodscalp Warrior^1519:2:2,3901:2:2,3915:1:1^
 588^16^0^34^35^1434^0.2443^0.1236^16^Bloodscalp Scout^1710:1:1,2738:1:1,2749:1:1,3771:1:1,3915:1:1,4306:2:4,213543:1:1^
 595^21^0^34^35^1434^0.2489^0.1235^21^Bloodscalp Hunter^1519:1:1,1708:1:1,1710:1:1,2750:1:1,3771:1:1,3915:2:2,4306:8:12^
@@ -221,6 +221,9 @@ GoldScout-export 11^gbliqi8kqgxq^32
 5046^1^0^37^37^1445^0.4219^0.3802^1^Lieutenant Caldwell^^
 5184^2^0^35^36^1445^0.4193^0.3022^2^Theramore Sentry^4306:1:2^
 5477^1^0^39^39^1435^0.5198^0.3864^1^Noboru the Cudgel^6196:1:1^
+5616^11^0^40^41^1446^0.6290^0.3016^11^Wastewander Thief^3927:1:1,4022:1:1,4306:1:2,4338:7:9,8398:1:1,8483:4:4,264215:1:1^
+5617^4^0^42^43^1446^0.6310^0.2792^4^Wastewander Shadow Mage^4338:3:5,8483:1:1^
+5618^15^0^41^42^1446^0.6346^0.3207^15^Wastewander Bandit^4338:5:8,8395:1:1,8483:6:6,248691:1:1^
 5832^1^0^24^24^1413^0.4760^0.8159^1^Thunderstomp^5470:1:1,6587:1:1^
 6035^1^0^0^0^0^0.0000^0.0000^0^^1783:1:1,4306:1:2,14573:1:1^
 6575^4^0^0^0^0^0.0000^0.0000^0^^1760:1:1,2221:1:1,4306:1:1,23192:1:1^
@@ -243,6 +246,7 @@ GoldScout-export 11^gbliqi8kqgxq^32
 7873^3^0^33^34^1413^0.4728^0.9144^3^Razorfen Battleguard^^
 7874^1^0^33^34^1413^0.4766^0.8878^1^Razorfen Thornweaver^3805:1:1^
 8567^1^0^0^0^0^0.0000^0.0000^0^^10772:1:1^
+8996^2^0^42^43^1446^0.6397^0.2903^2^Voidwalker Minion^^
 10928^13^0^42^43^1434^0.2347^0.5393^13^Succubus Minion^^
 11576^1^0^32^34^1443^0.5735^0.6944^1^Whirlwind Ripper^7069:1:1^
 11577^2^0^35^37^1443^0.5228^0.5292^2^Whirlwind Stormwalker^7069:1:1,248692:1:1^
@@ -513,6 +517,7 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @i^4001^Overlinked Chain Boots
 @i^4016^Zanzil's Mixture
 @i^4018^Whetted Claymore
+@i^4022^Crushing Maul
 @i^4023^Fine Pointed Dagger
 @i^4024^Heavy War Staff
 @i^4026^Sentinel Musket
@@ -617,6 +622,9 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @i^8151^Flask of Mojo
 @i^8152^Flask of Big Mojo
 @i^8153^Wildvine
+@i^8395^Pattern: Tough Scorpid Breastplate
+@i^8398^Pattern: Tough Scorpid Gloves
+@i^8483^Wastewander Water Pouch
 @i^8748^Double Mail Coif
 @i^9260^Volatile Rum
 @i^9298^Recipe: Elixir of Giants
@@ -705,6 +713,7 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
 @i^263972^Woodworker's Axe
+@i^264215^Schematic: SAF-T Bomb
 @i^265357^Snargl's Snout
 @i^265358^Stolen Ore
 @i^265745^Twilight Missive
@@ -923,6 +932,7 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @q^4001^0:4:0
 @q^4016^1:12:0
 @q^4018^0:2:0
+@q^4022^0:2:0
 @q^4023^0:2:0
 @q^4024^0:2:0
 @q^4026^0:2:0
@@ -1027,6 +1037,9 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @q^8151^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8395^2:9:0
+@q^8398^2:9:0
+@q^8483^1:12:0
 @q^8748^0:4:0
 @q^9260^1:0:0
 @q^9298^2:9:0
@@ -1115,6 +1128,7 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @q^262888^3:0:0
 @q^262889^3:0:0
 @q^263972^1:12:0
+@q^264215^1:9:0
 @q^265357^1:12:0
 @q^265358^1:12:0
 @q^265745^1:12:0
@@ -1158,6 +1172,7 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @m^1440^Ashenvale
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^1456^Thunder Bluff
 @m^2548^Riverglades
 @c^118^
@@ -2228,12 +2243,16 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @a^5046^148:1
 @a^5184^128:2
 @a^5477^150:1
+@a^5616^92:2,112:1,132:7,133:1
+@a^5617^92:1,112:3
+@a^5618^112:1,132:14
 @a^5832^329:1
 @a^7327^290:2
 @a^7332^290:1
 @a^7872^349:1
 @a^7873^369:3
 @a^7874^349:1
+@a^8996^112:2
 @a^10928^204:11,224:2
 @a^11576^271:1
 @a^11577^188:1,232:1
@@ -2405,6 +2424,10 @@ GoldScout-export 11^gbliqi8kqgxq^32
 @t^5045^1:3
 @t^5046^1:4
 @t^5184^1:2
+@t^5616^10:425
+@t^5617^4:151
+@t^5618^15:433
+@t^8996^2:525
 @t^10928^13:1351
 @t^11577^1:214
 @t^11937^5:263

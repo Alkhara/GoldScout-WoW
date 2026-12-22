@@ -1,4 +1,4 @@
-GoldScout-export 11^gysy01xywjyo^4
+GoldScout-export 11^gysy01xywjyo^5
 1125^1^0^6^6^1426^0.3084^0.5785^1^Crag Boar^^
 1126^2^0^6^7^1426^0.4049^0.4805^2^Large Crag Boar^^
 1128^1^0^5^5^1426^0.4322^0.4542^1^Young Black Bear^^
@@ -10,6 +10,21 @@ GoldScout-export 11^gysy01xywjyo^4
 6010^1^0^54^55^1419^0.5382^0.5259^1^Felhound^^
 6011^2^0^54^55^1419^0.5374^0.5389^2^Felguard Sentry^3970:1:1,14047:1:2^
 6113^1^0^11^11^1426^0.2771^0.5779^1^Vejrek^6799:1:1^
+8889^3^0^0^0^0^0.0000^0.0000^0^^4089:1:1,14047:2:6^
+8890^7^0^0^0^0^0.0000^0.0000^0^^3989:1:1,4003:1:1,14047:3:6,18945:1:5^
+8891^12^0^0^0^0^0.0000^0.0000^0^^4017:1:1,10062:1:1,11078:2:2,14047:3:12,17682:1:1,18945:2:7^
+8892^3^0^0^0^0^0.0000^0.0000^0^^14047:1:2,18945:1:7^
+8893^3^0^0^0^0^0.0000^0.0000^0^^18945:1:7^
+8894^1^0^0^0^0^0.0000^0.0000^0^^14047:1:4^
+8895^1^0^0^0^0^0.0000^0.0000^0^^^
+8909^2^0^0^0^0^0.0000^0.0000^0^^3857:1:1,4787:1:1,8134:1:1^
+8912^5^0^0^0^0^0.0000^0.0000^0^^4026:1:1,14047:1:4^
+8921^1^0^0^0^0^0.0000^0.0000^0^^10186:1:1^
+9016^1^0^0^0^0^0.0000^0.0000^0^^11807:1:1^
+9025^1^0^0^0^0^0.0000^0.0000^0^^11630:1:200,11813:1:1,22234:1:1^
+9028^1^0^0^0^0^0.0000^0.0000^0^^11610:1:1,22270:1:1^
+9319^1^0^0^0^0^0.0000^0.0000^0^^11629:1:1^
+222525^1^0^0^0^0^0.0000^0.0000^0^^4069:1:1^
 249229^1^0^59^59^2482^0.4693^0.3322^1^Felguard Sentinel^^
 276003^2^0^7^8^1426^0.5295^0.4346^2^Minor Ice Elemental^1425:1:1,5446:1:1^
 @i^769^Chunk of Boar Meat
@@ -21,21 +36,45 @@ GoldScout-export 11^gysy01xywjyo^4
 @i^3169^Chipped Bear Tooth
 @i^3299^Fractured Canine
 @i^3371^Empty Vial
+@i^3857^Coal
 @i^3970^Smooth Leather Boots
+@i^3989^Blocking Targe
+@i^4003^Overlinked Chain Cloak
+@i^4017^Sharp Shortsword
+@i^4026^Sentinel Musket
+@i^4069^Blackforge Buckler
+@i^4089^Ricochet Blunderbuss of the Bandit
+@i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
+@i^4787^Burning Pitch
 @i^4865^Ruined Pelt
 @i^5446^Broken Elemental Bracer
+@i^5758^Mithril Lockbox
 @i^6370^Blackmouth Oil
 @i^6371^Fire Oil
 @i^6645^Bloated Mud Snapper
 @i^6647^Bloated Bristle Whisker Catfish
 @i^6799^Vejrek's Head
 @i^7067^Elemental Earth
+@i^7909^Aquamarine
+@i^8134^Myrmidon's Defender
 @i^8146^Wicked Claw
 @i^8170^Rugged Leather
+@i^10062^Duskwoven Gloves of the Sorcerer
+@i^10186^Swashbuckler's Gloves of Intellect
 @i^10620^Thorium Ore
+@i^11078^Relic Coffer Key
 @i^11174^Lesser Nether Essence
 @i^11176^Dream Dust
+@i^11610^Plans: Dark Iron Pulverizer
+@i^11629^Houndmaster's Rifle
+@i^11630^Rockshard Pellets
+@i^11754^Black Diamond
+@i^11807^Sash of the Burning Heart
+@i^11813^Formula: Smoking Heart of the Mountain
+@i^12037^Mystery Meat
+@i^12203^Red Wolf Meat
+@i^12208^Tender Wolf Meat
 @i^12359^Thorium Bar
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
@@ -49,9 +88,13 @@ GoldScout-export 11^gysy01xywjyo^4
 @i^13901^15 Pound Salmon
 @i^14047^Runecloth
 @i^16204^Illusion Dust
+@i^17682^Book: Gift of the Wild
+@i^18945^Dark Iron Residue
 @i^21162^Bloated Oily Blackmouth
 @i^21163^Bloated Firefin Snapper
 @i^21164^Bloated Rockscale Cod
+@i^22234^Mantle of Lost Hope
+@i^22270^Entrenching Boots
 @q^769^1:7:1
 @q^1425^0:4:0
 @q^2318^1:7:1
@@ -61,21 +104,45 @@ GoldScout-export 11^gysy01xywjyo^4
 @q^3169^0:15:0
 @q^3299^0:15:0
 @q^3371^1:7:1
+@q^3857^1:7:1
 @q^3970^0:4:0
+@q^3989^0:4:0
+@q^4003^0:4:0
+@q^4017^0:2:0
+@q^4026^0:2:0
+@q^4069^2:4:0
+@q^4089^2:2:0
+@q^4583^0:15:0
 @q^4584^0:15:0
+@q^4787^0:15:0
 @q^4865^0:15:0
 @q^5446^0:15:0
+@q^5758^2:15:0
 @q^6370^1:7:1
 @q^6371^1:7:1
 @q^6645^2:15:0
 @q^6647^2:15:0
 @q^6799^1:12:0
 @q^7067^1:7:1
+@q^7909^2:7:1
+@q^8134^2:4:0
 @q^8146^1:7:1
 @q^8170^1:7:1
+@q^10062^2:4:0
+@q^10186^2:4:0
 @q^10620^1:7:1
+@q^11078^1:13:0
 @q^11174^2:7:1
 @q^11176^1:7:1
+@q^11610^3:9:0
+@q^11629^3:2:0
+@q^11630^3:6:0
+@q^11754^2:12:1
+@q^11807^3:4:0
+@q^11813^2:9:0
+@q^12037^1:7:1
+@q^12203^1:7:1
+@q^12208^1:7:1
 @q^12359^1:7:1
 @q^13443^1:0:0
 @q^13446^1:0:0
@@ -89,9 +156,13 @@ GoldScout-export 11^gysy01xywjyo^4
 @q^13901^1:15:0
 @q^14047^1:7:1
 @q^16204^1:7:1
+@q^17682^3:9:0
+@q^18945^1:12:0
 @q^21162^2:15:0
 @q^21163^2:15:0
 @q^21164^2:15:0
+@q^22234^3:4:0
+@q^22270^3:4:0
 @m^1419^Blasted Lands
 @m^1426^Dun Morogh
 @m^2482^Mount Hyjal
@@ -474,5 +545,12 @@ GoldScout-export 11^gysy01xywjyo^4
 @s^1196^1^2318:1:1
 @s^6010^1^8146:1:1
 @s^8675^1^4584:1:1
+@s^8889^1^11754:1:1
+@s^8890^1^14047:1:1
+@s^8891^1^11754:1:1
+@s^8892^2^5758:1:1,7909:1:1
+@s^8910^1^18945:1:4
+@s^8921^20^4583:4:4,8146:1:1,11754:2:2,12203:7:7,12208:13:13,18945:2:8
+@s^8926^1^12037:1:1
 @r^8298^rare
 @l^0^enUS
