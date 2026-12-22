@@ -1,5 +1,8 @@
-GoldScout-export 11^fn009loklt67^5
-767^10^0^36^37^1435^0.4179^0.4244^10^Swamp Jaguar^^
+GoldScout-export 11^fn009loklt67^6
+757^1^0^35^35^1435^0.5311^0.2764^1^Lost One Fisherman^3385:1:1^
+759^4^0^36^37^1435^0.5541^0.2717^4^Lost One Hunter^4306:1:1,216523:1:1^
+761^2^0^37^38^1435^0.6091^0.2380^2^Lost One Seer^4306:1:1^
+767^13^0^36^37^1435^0.4186^0.4291^13^Swamp Jaguar^1688:1:1,9871:1:1^
 858^3^0^36^37^1435^0.4015^0.4506^3^Sorrow Spinner^7458:1:1,12205:1:1^
 4286^4^0^0^0^0^0.0000^0.0000^0^^2592:1:3,4306:2:8^
 4289^1^0^0^0^0^0.0000^0.0000^0^^4306:1:3^
@@ -38,7 +41,9 @@ GoldScout-export 11^fn009loklt67^5
 257901^10^0^41^42^2548^0.8666^0.3318^10^Eastsea Buccaneer^4306:1:1^
 257910^12^0^42^43^2548^0.8596^0.3196^12^Eastsea Musketeer^4025:1:1,4338:4:5^
 257916^1^0^43^43^2548^0.7847^0.2973^1^Eastsea Bombardier^^
+@i^770^Pointy Crocolisk Tooth
 @i^818^Tigerseye
+@i^1074^Hard Spider Leg Tip
 @i^1180^Scroll of Stamina
 @i^1497^Calico Cloak
 @i^1502^Warped Leather Belt
@@ -65,6 +70,8 @@ GoldScout-export 11^fn009loklt67^5
 @i^2977^Veteran Armor
 @i^3167^Thick Spider Hair
 @i^3207^Hunting Bracers
+@i^3385^Lesser Mana Potion
+@i^3667^Tender Crocolisk Meat
 @i^3806^Hardened Leather Shoulderpads
 @i^3931^Poisoned Spider Fang
 @i^4025^Balanced Long Bow
@@ -73,15 +80,20 @@ GoldScout-export 11^fn009loklt67^5
 @i^4338^Mageweave Cloth
 @i^4585^Dripping Spider Mandible
 @i^4605^Red-speckled Mushroom
+@i^5637^Large Fang
 @i^6537^Willow Boots of Nature Protection
 @i^6546^Soldier's Leggings of Intellect
 @i^6550^Soldier's Wristguards of the Whale
 @i^7441^Sentinel Cap of the Bandit
 @i^7458^Knight's Boots of the Whale
 @i^9748^Simple Robe of Nature Protection
+@i^9871^Renegade Leggings of the Knight
+@i^10285^Shadow Silk
+@i^12037^Mystery Meat
 @i^12205^White Spider Meat
 @i^15243^Deadly Kris of the Sorcerer
 @i^215373^Silver Hand Training Hammer
+@i^216523^Rusted Cage Key
 @i^248684^Waylaid Crate: Apprentice Textiles
 @i^248703^Waylaid Crate: Apprentice Ingots
 @i^248708^Waylaid Crate: Expert Fabrics
@@ -91,7 +103,9 @@ GoldScout-export 11^fn009loklt67^5
 @i^271216^Scepter of the Abandoned
 @i^273085^Blueprint: Fermenter
 @i^286980^Rotmender's Sash
+@q^770^0:15:0
 @q^818^2:7:1
+@q^1074^0:15:0
 @q^1180^1:0:0
 @q^1497^0:4:0
 @q^1502^0:4:0
@@ -118,6 +132,8 @@ GoldScout-export 11^fn009loklt67^5
 @q^2977^2:4:0
 @q^3167^0:15:0
 @q^3207^1:4:0
+@q^3385^1:0:0
+@q^3667^1:7:1
 @q^3806^0:4:0
 @q^3931^0:15:0
 @q^4025^0:2:0
@@ -126,15 +142,20 @@ GoldScout-export 11^fn009loklt67^5
 @q^4338^1:7:1
 @q^4585^0:15:0
 @q^4605^1:0:0
+@q^5637^1:7:1
 @q^6537^2:4:0
 @q^6546^2:4:0
 @q^6550^2:4:0
 @q^7441^2:4:0
 @q^7458^2:4:0
 @q^9748^2:4:0
+@q^9871^2:4:0
+@q^10285^1:7:1
+@q^12037^1:7:1
 @q^12205^1:7:1
 @q^15243^2:2:0
 @q^215373^1:2:0
+@q^216523^1:13:0
 @q^248684^1:0:1
 @q^248703^2:0:1
 @q^248708^2:0:1
@@ -344,15 +365,20 @@ GoldScout-export 11^fn009loklt67^5
 @c^279964^
 @c^279970^
 @c^279990^
-@a^767^147:1,167:3,168:2,169:1,170:1,187:1,188:1
+@a^757^110:1
+@a^759^110:1,111:3
+@a^761^92:2
+@a^767^147:1,167:3,168:5,169:1,170:1,187:1,188:1
 @a^858^167:1,168:1,187:1
 @a^257901^137:9,157:1
 @a^257910^136:4,137:8
 @a^257916^115:1
-@t^767^8:1415
+@t^767^9:2150
 @t^858^2:424
-@s^767^34^1686:7:7,1688:27:27
-@s^858^5^4337:1:1,4585:3:3,12205:3:3
+@s^767^105^1686:24:24,1688:81:81,5637:2:2
+@s^858^12^1074:3:3,4337:1:1,4585:5:5,10285:1:1,12205:5:5
+@s^1082^1^770:1:1
+@s^1084^3^770:2:2,3667:1:1,12037:1:1
 @s^3977^1^1708:1:1
 @s^4308^1^1710:1:1
 @r^259758^rareelite
