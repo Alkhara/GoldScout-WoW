@@ -1,4 +1,4 @@
-GoldScout-export 11^sykfzatti3hc^99
+GoldScout-export 11^sykfzatti3hc^100
 589^3^0^14^15^1436^0.4349^0.6771^3^Defias Pillager^6542:1:1^
 667^6^0^39^40^1434^0.4567^0.3993^6^Skullsplitter Warrior^1520:2:2,1524:1:1,1710:1:1,3916:2:2,4306:1:2,8151:1:1,8153:1:2^
 669^8^0^41^42^1434^0.4554^0.4124^8^Skullsplitter Hunter^1520:3:3,1524:2:2,2749:1:1,3916:3:3,4338:3:3,8151:1:1^
@@ -295,6 +295,10 @@ GoldScout-export 11^sykfzatti3hc^99
 4301^6^0^0^0^0^0.0000^0.0000^0^^4306:2:7,4636:1:1,10331:2:2^
 4302^3^0^0^0^0^0.0000^0.0000^0^^1710:1:1^
 4303^2^0^0^0^0^0.0000^0.0000^0^^4306:1:1^
+4323^53^0^41^42^1445^0.4272^0.7808^53^Searing Hatchling^4402:7:7,4460:9:9,4637:1:1,6444:9:9,8146:1:1,12239:2:2,15152:1:1^
+4324^80^0^42^43^1445^0.4192^0.7753^80^Searing Whelp^866:1:1,4402:9:9,4460:20:20,6444:12:12,8146:5:5,10822:1:1,15369:1:1,213547:1:1,248710:1:1,262889:2:2^
+4329^1^0^41^42^1445^0.4218^0.7483^1^Firemane Scout^10312:1:1^
+4331^2^0^42^43^1445^0.4081^0.6951^2^Firemane Ash Tail^^
 4343^1^0^37^38^1445^0.4527^0.4255^1^Drywallow Snapper^770:1:2^
 4363^7^0^37^38^1445^0.6201^0.0788^7^Mirefin Oracle^4639:1:1,5785:1:1,17057:1:1,17058:3:3^
 4415^1^0^41^41^1445^0.4924^0.4524^1^Giant Darkfang Spider^1074:1:1^
@@ -1080,6 +1084,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @i^858^Lesser Healing Potion
 @i^863^Gloom Reaper of the Bandit
 @i^864^Knightly Longsword of the Bandit
+@i^866^Monk's Staff of the Falcon
 @i^878^Fist-sized Spinneret
 @i^955^Scroll of Intellect
 @i^1074^Hard Spider Leg Tip
@@ -1362,6 +1367,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
+@i^4402^Small Flame Sac
 @i^4419^Scroll of Intellect III
 @i^4421^Scroll of Protection III
 @i^4422^Scroll of Stamina III
@@ -1720,6 +1726,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @i^10305^Scroll of Protection IV
 @i^10306^Scroll of Spirit IV
 @i^10307^Scroll of Stamina IV
+@i^10312^Pattern: Red Mageweave Gloves
 @i^10320^Pattern: Red Mageweave Headband
 @i^10331^Scarlet Gauntlets
 @i^10365^Emerald Shield of the Owl
@@ -1752,6 +1759,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @i^10801^Slitherscale Boots
 @i^10805^Eater of the Dead
 @i^10808^Gloves of the Atal'ai Prophet
+@i^10822^Dark Whelpling
 @i^10828^Dire Nail of the Gorilla
 @i^10835^Crest of Supremacy
 @i^10836^Rod of Corrosion
@@ -1839,6 +1847,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @i^12223^Meaty Bat Wing
 @i^12230^Felwood Slime Sample
 @i^12235^Un'Goro Slime Sample
+@i^12239^Recipe: Dragonbreath Chili
 @i^12336^Gemstone of Spirestone
 @i^12359^Thorium Bar
 @i^12466^Dawnspire Cord
@@ -1969,6 +1978,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @i^15119^Highborne Pants
 @i^15146^Ghostwalker Crown of the Eagle
 @i^15151^Ghostwalker Legguards of the Wolf
+@i^15152^Nocturnal Shoes of Power
 @i^15162^Imposing Boots of Spirit
 @i^15169^Imposing Shoulders of the Owl
 @i^15173^Potent Cape of the Wolf
@@ -1993,6 +2003,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @i^15304^Grizzly Jerkin of the Bear
 @i^15355^Headhunter's Mitts of the Sorcerer
 @i^15365^Trickster's Handwraps of the Prophet
+@i^15369^Wolf Rider's Belt of Power
 @i^15370^Wolf Rider's Boots of the Beast
 @i^15382^Rageclaw Cloak of the Whale
 @i^15384^Rageclaw Helm of the Elder
@@ -2357,6 +2368,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @q^858^1:0:0
 @q^863^2:2:0
 @q^864^2:2:0
+@q^866^2:2:0
 @q^878^0:7:0
 @q^955^1:0:0
 @q^1074^0:15:0
@@ -2639,6 +2651,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
+@q^4402^1:7:1
 @q^4419^1:0:0
 @q^4421^1:0:0
 @q^4422^1:0:0
@@ -2997,6 +3010,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @q^10305^1:0:0
 @q^10306^1:0:0
 @q^10307^1:0:0
+@q^10312^2:9:0
 @q^10320^2:9:0
 @q^10331^3:4:0
 @q^10365^2:4:0
@@ -3029,6 +3043,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @q^10801^3:4:0
 @q^10805^3:2:0
 @q^10808^3:4:0
+@q^10822^1:15:0
 @q^10828^3:2:0
 @q^10835^3:4:0
 @q^10836^3:2:0
@@ -3116,6 +3131,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @q^12223^1:7:1
 @q^12230^1:12:0
 @q^12235^1:12:0
+@q^12239^1:9:0
 @q^12336^2:12:0
 @q^12359^1:7:1
 @q^12466^3:4:0
@@ -3246,6 +3262,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @q^15119^2:4:0
 @q^15146^2:4:0
 @q^15151^2:4:0
+@q^15152^2:4:0
 @q^15162^2:4:0
 @q^15169^2:4:0
 @q^15173^2:4:0
@@ -3270,6 +3287,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @q^15304^2:4:0
 @q^15355^2:4:0
 @q^15365^2:4:0
+@q^15369^2:4:0
 @q^15370^2:4:0
 @q^15382^2:4:0
 @q^15384^2:4:0
@@ -5218,6 +5236,10 @@ GoldScout-export 11^sykfzatti3hc^99
 @a^4130^333:1
 @a^4133^353:1
 @a^4249^213:1
+@a^4323^287:7,288:10,307:1,308:13,328:12,329:10
+@a^4324^287:18,288:11,307:3,308:20,328:20,329:8
+@a^4329^288:1
+@a^4331^247:1,288:1
 @a^4343^169:1
 @a^4363^31:2,32:5
 @a^4415^189:1
@@ -5780,6 +5802,7 @@ GoldScout-export 11^sykfzatti3hc^99
 @s^3244^3^5087:1:1,5469:2:2
 @s^3246^7^2318:1:1,2934:2:2,5114:1:1,5469:4:4,17056:1:1
 @s^3265^1^2589:1:2
+@s^4324^3^4460:1:1,6444:1:1,8146:1:1,262889:1:1
 @s^6575^1^2592:1:1
 @s^7286^1^1520:1:1
 @s^7440^1^8754:1:1,8766:1:1
