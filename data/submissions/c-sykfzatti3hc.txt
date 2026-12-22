@@ -1,4 +1,4 @@
-GoldScout-export 11^sykfzatti3hc^100
+GoldScout-export 11^sykfzatti3hc^101
 589^3^0^14^15^1436^0.4349^0.6771^3^Defias Pillager^6542:1:1^
 667^6^0^39^40^1434^0.4567^0.3993^6^Skullsplitter Warrior^1520:2:2,1524:1:1,1710:1:1,3916:2:2,4306:1:2,8151:1:1,8153:1:2^
 669^8^0^41^42^1434^0.4554^0.4124^8^Skullsplitter Hunter^1520:3:3,1524:2:2,2749:1:1,3916:3:3,4338:3:3,8151:1:1^
@@ -34,7 +34,7 @@ GoldScout-export 11^sykfzatti3hc^100
 941^1^0^34^35^1434^0.4828^0.0840^1^Kurzen Headshrinker^2633:1:1^
 1059^1^0^45^45^1434^0.4434^0.4487^1^Ana'thek the Cruel^1520:1:1,3909:1:1,8152:1:1^
 1060^1^0^44^44^1434^0.4758^0.4434^1^Mogh the Undying^4644:1:1^
-1096^1^0^35^36^1434^0.4248^0.1905^1^Venture Co. Geologist^^
+1096^4^0^35^36^1434^0.4470^0.2155^4^Venture Co. Geologist^2735:1:1^
 1097^1^0^35^35^1434^0.4222^0.1906^1^Venture Co. Mechanic^^
 1169^1^0^19^19^1437^0.6309^0.7712^1^Dark Iron Insurgent^^
 1380^1^0^10^10^1432^0.5058^0.7195^1^Saean^^
@@ -284,6 +284,7 @@ GoldScout-export 11^sykfzatti3hc^100
 4130^1^0^32^33^1441^0.6731^0.8483^1^Silithid Searcher^6300:1:1^
 4133^1^0^33^34^1441^0.6932^0.8536^1^Silithid Hive Drone^6302:1:1^
 4249^1^0^28^28^1441^0.6779^0.5150^1^Pesterhide Snarler^3402:1:1,15547:1:1^
+4260^6^0^37^37^1434^0.4558^0.2121^6^Venture Co. Shredder^1708:1:1,2289:1:1,2748:1:1,7191:2:2^
 4286^14^0^0^0^0^0.0000^0.0000^0^^1707:2:2,3804:1:1,4306:5:12^
 4289^4^0^0^0^0^0.0000^0.0000^0^^3786:1:1,3793:1:1,7447:1:1,248693:1:1^
 4290^4^0^0^0^0^0.0000^0.0000^0^^4306:1:1,4338:1:2^
@@ -1200,6 +1201,7 @@ GoldScout-export 11^sykfzatti3hc^100
 @i^2730^Green Hills of Stranglethorn - Page 6
 @i^2732^Green Hills of Stranglethorn - Page 8
 @i^2734^Green Hills of Stranglethorn - Page 10
+@i^2735^Green Hills of Stranglethorn - Page 11
 @i^2738^Green Hills of Stranglethorn - Page 14
 @i^2740^Green Hills of Stranglethorn - Page 16
 @i^2742^Green Hills of Stranglethorn - Page 18
@@ -1576,6 +1578,7 @@ GoldScout-export 11^sykfzatti3hc^100
 @i^7099^Severed Pincer
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
+@i^7191^Fused Wiring
 @i^7353^Elder's Padded Armor of Spirit
 @i^7436^Twilight Cape of the Bandit
 @i^7443^Sentinel Gloves of the Knight
@@ -2484,6 +2487,7 @@ GoldScout-export 11^sykfzatti3hc^100
 @q^2730^1:12:0
 @q^2732^1:12:0
 @q^2734^1:12:0
+@q^2735^1:12:0
 @q^2738^1:12:0
 @q^2740^1:12:0
 @q^2742^1:12:0
@@ -2860,6 +2864,7 @@ GoldScout-export 11^sykfzatti3hc^100
 @q^7099^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
+@q^7191^1:7:1
 @q^7353^2:4:0
 @q^7436^2:4:0
 @q^7443^2:4:0
@@ -5000,7 +5005,7 @@ GoldScout-export 11^sykfzatti3hc^100
 @a^941^29:1
 @a^1059^168:1
 @a^1060^169:1
-@a^1096^68:1
+@a^1096^68:1,88:1,89:2
 @a^1097^68:1
 @a^1169^312:1
 @a^1380^290:1
@@ -5236,6 +5241,7 @@ GoldScout-export 11^sykfzatti3hc^100
 @a^4130^333:1
 @a^4133^353:1
 @a^4249^213:1
+@a^4260^69:1,88:2,89:3
 @a^4323^287:7,288:10,307:1,308:13,328:12,329:10
 @a^4324^287:18,288:11,307:3,308:20,328:20,329:8
 @a^4329^288:1
@@ -5559,6 +5565,7 @@ GoldScout-export 11^sykfzatti3hc^100
 @t^672^1:2
 @t^691^4:131
 @t^1060^1:19
+@t^1096^1:16
 @t^1529^8:104
 @t^1532^8:258
 @t^1544^4:230
@@ -5641,6 +5648,7 @@ GoldScout-export 11^sykfzatti3hc^100
 @t^3283^1:23
 @t^3286^2:41
 @t^3633^2:59
+@t^4260^1:42
 @t^4466^13:1170
 @t^4467^13:1142
 @t^4472^2:111
