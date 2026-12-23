@@ -1,4 +1,4 @@
-GoldScout-export 11^l9gak64g6mpl^13
+GoldScout-export 11^l9gak64g6mpl^14
 95^2^0^12^12^1436^0.4439^0.2655^2^Defias Smuggler^2589:1:2,2778:1:1,9755:1:1^
 126^2^0^12^12^1436^0.4338^0.0852^2^Murloc Coastrunner^1515:1:1,5523:1:1^
 171^22^0^15^16^1436^0.3038^0.3032^22^Murloc Warrior^730:8:8,1513:1:1,2215:1:1,2780:1:1,2980:1:1,4701:1:1,5523:6:6,5784:6:6,6289:1:1,9786:1:1,211854:1:1^
@@ -241,8 +241,8 @@ GoldScout-export 11^l9gak64g6mpl^13
 10761^2^0^28^28^1441^0.3877^0.3434^2^Grimtotem Reaver^1761:1:1,2592:1:2^
 10896^4^0^29^29^1441^0.3847^0.2736^4^Arnak Grimtotem^1786:1:1,12884:1:1^
 10992^1^0^30^30^1441^0.2269^0.2404^1^Enraged Panther^12946:1:1^
-11562^59^0^33^34^1443^0.2004^0.8126^59^Drysnap Crawler^1708:1:1,3778:1:1,3787:1:1,3827:2:2,6362:2:4,15878:1:1,17057:16:16^
-11563^14^0^34^35^1443^0.2099^0.7980^14^Drysnap Pincer^3827:1:1,14199:1:1,17057:7:7,262889:1:1^
+11562^110^0^33^34^1443^0.2002^0.8185^110^Drysnap Crawler^1708:2:2,1710:1:1,1726:1:1,3778:1:1,3779:1:1,3787:1:1,3797:1:1,3827:3:3,6362:3:5,8746:1:1,8747:1:1,14219:1:1,15878:1:1,17057:27:27^
+11563^22^0^34^35^1443^0.2054^0.8083^22^Drysnap Pincer^3827:1:1,6362:1:3,14199:1:1,17057:9:9,262889:1:1^
 12369^1^0^38^38^1443^0.2822^0.0641^1^Lord Kragaru^7072:1:1,15803:1:1^
 12433^1^0^15^15^1421^0.3474^0.1027^1^Krethis Shadowspinner^2073:1:1,3254:1:1,5465:1:1^
 12860^1^0^24^24^1440^0.6473^0.7532^1^Duriel Moonfire^^
@@ -332,6 +332,7 @@ GoldScout-export 11^l9gak64g6mpl^13
 @i^1516^Worn Hatchet
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
+@i^1726^Poison-tipped Bone Spear
 @i^1735^Worn Mail Pants
 @i^1737^Worn Mail Vest
 @i^1738^Laced Mail Belt
@@ -454,7 +455,9 @@ GoldScout-export 11^l9gak64g6mpl^13
 @i^3730^Big Bear Meat
 @i^3770^Mutton Chop
 @i^3778^Taut Compound Bow
+@i^3779^Hefty War Axe
 @i^3787^Stone Club
+@i^3797^Interlaced Pants
 @i^3811^Double-Stitched Cloak
 @i^3820^Stranglekelp
 @i^3827^Mana Potion
@@ -570,6 +573,8 @@ GoldScout-export 11^l9gak64g6mpl^13
 @i^7074^Chipped Claw
 @i^7997^Red Defias Mask
 @i^8365^Raw Mithril Head Trout
+@i^8746^Interlaced Cowl
+@i^8747^Hardened Leather Helm
 @i^9749^Simple Blouse of the Whale
 @i^9755^Nomad Gloves
 @i^9757^Nomad Tunic of Arcane Wrath
@@ -594,6 +599,7 @@ GoldScout-export 11^l9gak64g6mpl^13
 @i^14166^Buccaneer's Bracers of Spirit
 @i^14174^Buccaneer's Boots of Spirit
 @i^14199^Thistlefur Gloves of the Sorcerer
+@i^14219^Geomancer's Cloak of the Bandit
 @i^14364^Mystic's Slippers
 @i^14406^Resilient Cord
 @i^14573^Bristlebark Amice
@@ -722,6 +728,7 @@ GoldScout-export 11^l9gak64g6mpl^13
 @q^1516^0:2:0
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^1726^3:2:0
 @q^1735^0:4:0
 @q^1737^0:4:0
 @q^1738^0:4:0
@@ -844,7 +851,9 @@ GoldScout-export 11^l9gak64g6mpl^13
 @q^3730^1:7:1
 @q^3770^1:0:0
 @q^3778^0:2:0
+@q^3779^0:2:0
 @q^3787^0:2:0
+@q^3797^0:4:0
 @q^3811^0:4:0
 @q^3820^1:7:1
 @q^3827^1:0:0
@@ -960,6 +969,8 @@ GoldScout-export 11^l9gak64g6mpl^13
 @q^7074^0:15:0
 @q^7997^0:4:0
 @q^8365^1:7:1
+@q^8746^0:4:0
+@q^8747^0:4:0
 @q^9749^2:4:0
 @q^9755^1:4:0
 @q^9757^2:4:0
@@ -984,6 +995,7 @@ GoldScout-export 11^l9gak64g6mpl^13
 @q^14166^2:4:0
 @q^14174^2:4:0
 @q^14199^2:4:0
+@q^14219^2:4:0
 @q^14364^2:4:0
 @q^14406^2:4:0
 @q^14573^2:4:0
@@ -2072,8 +2084,8 @@ GoldScout-export 11^l9gak64g6mpl^13
 @a^10761^107:1,167:1
 @a^10896^107:4
 @a^10992^84:1
-@a^11562^126:1,283:3,284:1,303:2,304:1,323:11,324:22,343:18
-@a^11563^127:1,303:1,323:4,324:4,343:4
+@a^11562^126:1,283:3,284:1,303:3,304:6,323:23,324:44,343:29
+@a^11563^127:1,303:1,304:3,323:5,324:5,343:7
 @a^12369^25:1
 @a^12433^46:1
 @a^12860^312:1
@@ -2308,8 +2320,8 @@ GoldScout-export 11^l9gak64g6mpl^13
 @t^10760^5:373
 @t^10761^2:571
 @t^10896^3:111
-@t^11562^54:6231
-@t^11563^14:1592
+@t^11562^103:10454
+@t^11563^21:2382
 @t^12433^1:2
 @t^12860^1:2
 @t^12897^2:28
