@@ -1,4 +1,4 @@
-GoldScout-export 9^47fegt5qmpkh^52
+GoldScout-export 11^47fegt5qmpkh^53
 3^11^0^24^25^1431^0.2304^0.3541^11^Flesh Eater^887:1:1,929:1:1,1129:5:5,1205:1:1,2592:2:2,6530:1:1^
 36^1^0^12^12^1436^0.4646^0.6476^1^Harvest Golem^^
 46^6^0^9^10^1429^0.7687^0.8627^6^Murloc Forager^159:1:1,768:1:1,779:1:1,780:2:2,211786:1:1^
@@ -95,8 +95,11 @@ GoldScout-export 9^47fegt5qmpkh^52
 2149^2^0^14^14^1432^0.6319^0.6569^2^Dark Iron Raider^1505:1:1^
 3823^1^0^19^19^1440^0.2756^0.2782^1^Ghostpaw Runner^3402:1:1^
 4065^6^0^21^22^1433^0.6210^0.5665^6^Blackrock Sentry^1819:1:1,2589:1:5,2592:1:2^
+4143^1^0^34^35^1441^0.8502^0.6907^1^Sparkleshell Snapper^3712:1:1^
+4147^2^0^30^31^1441^0.7071^0.6304^2^Saltstone Basilisk^1702:1:1,11384:1:1,11385:1:1^
 4462^3^0^23^24^1433^0.6408^0.5636^3^Blackrock Hunter^790:1:1,1818:1:1^
 4464^1^0^24^25^1433^0.6401^0.5469^1^Blackrock Gladiator^2592:1:4^
+4728^1^0^31^32^1443^0.6736^0.4091^1^Gritjaw Basilisk^1702:1:1^
 214519^1^0^23^23^1433^0.7142^0.8414^1^Incinerator Gar'im^271872:1:1^
 248278^2^0^11^11^1429^0.7656^0.8609^2^Croaky^779:1:1,247826:2:2^
 248299^1^0^12^12^1429^0.8449^0.8667^1^Elmpaw^247862:1:1^
@@ -152,6 +155,7 @@ GoldScout-export 9^47fegt5qmpkh^52
 @i^1505^Warped Cloak
 @i^1507^Warped Leather Pants
 @i^1598^Rot Blossom
+@i^1702^Intact Basilisk Spine
 @i^1731^Worn Mail Boots
 @i^1732^Worn Mail Bracers
 @i^1733^Worn Cloak
@@ -176,6 +180,7 @@ GoldScout-export 9^47fegt5qmpkh^52
 @i^2266^Stonesplinter Dagger
 @i^2287^Haunch of Meat
 @i^2296^Great Goretusk Snout
+@i^2319^Medium Leather
 @i^2378^Skeleton Finger
 @i^2455^Minor Mana Potion
 @i^2561^Chok'sul's Head
@@ -227,8 +232,10 @@ GoldScout-export 9^47fegt5qmpkh^52
 @i^3645^Seer's Cuffs
 @i^3647^Bright Bracers
 @i^3667^Tender Crocolisk Meat
+@i^3712^Turtle Meat
 @i^3770^Mutton Chop
 @i^3931^Poisoned Spider Fang
+@i^4234^Heavy Leather
 @i^4306^Silk Cloth
 @i^4428^Spider Palp
 @i^4571^War Knife of Power
@@ -264,6 +271,8 @@ GoldScout-export 9^47fegt5qmpkh^52
 @i^9749^Simple Blouse of the Eagle
 @i^9778^Bandit Buckler of Strength
 @i^10405^Bandit Shoulders
+@i^11384^Broken Basilisk Teeth
+@i^11385^Basilisk Scale
 @i^11406^Rotting Bear Carcass
 @i^11981^Lead Band of the Wolf
 @i^14167^Buccaneer's Cape of Holy Wrath
@@ -279,6 +288,7 @@ GoldScout-export 9^47fegt5qmpkh^52
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248704^Waylaid Crate: Apprentice Parts
+@i^249428^Pristine Hide
 @i^250188^Recipe: Breakfast Omelette
 @i^255007^Golem Isospring
 @i^271872^Broken Staff of Incinerator Gar'im
@@ -335,6 +345,7 @@ GoldScout-export 9^47fegt5qmpkh^52
 @q^1505^0:4:0
 @q^1507^0:4:0
 @q^1598^1:12:0
+@q^1702^0:15:0
 @q^1731^0:4:0
 @q^1732^0:4:0
 @q^1733^0:4:0
@@ -359,6 +370,7 @@ GoldScout-export 9^47fegt5qmpkh^52
 @q^2266^2:2:0
 @q^2287^1:0:0
 @q^2296^1:7:0
+@q^2319^1:7:1
 @q^2378^1:12:0
 @q^2455^1:0:0
 @q^2561^1:12:0
@@ -410,8 +422,10 @@ GoldScout-export 9^47fegt5qmpkh^52
 @q^3645^2:4:0
 @q^3647^2:4:0
 @q^3667^1:7:1
+@q^3712^1:7:1
 @q^3770^1:0:0
 @q^3931^0:15:0
+@q^4234^1:7:1
 @q^4306^1:7:1
 @q^4428^0:15:0
 @q^4571^2:2:0
@@ -447,6 +461,8 @@ GoldScout-export 9^47fegt5qmpkh^52
 @q^9749^2:4:0
 @q^9778^2:4:0
 @q^10405^1:4:0
+@q^11384^0:15:0
+@q^11385^0:15:0
 @q^11406^0:15:0
 @q^11981^2:4:0
 @q^14167^2:4:0
@@ -462,6 +478,7 @@ GoldScout-export 9^47fegt5qmpkh^52
 @q^248683^1:0:1
 @q^248702^2:0:1
 @q^248704^2:0:1
+@q^249428^2:7:1
 @q^250188^1:9:0
 @q^255007^1:7:1
 @q^271872^1:12:0
@@ -473,6 +490,8 @@ GoldScout-export 9^47fegt5qmpkh^52
 @m^1436^Westfall
 @m^1437^Wetlands
 @m^1440^Ashenvale
+@m^1441^Thousand Needles
+@m^1443^Desolace
 @m^1453^Stormwind City
 @c^118^
 @c^724^
@@ -934,8 +953,11 @@ GoldScout-export 9^47fegt5qmpkh^52
 @a^2149^272:2
 @a^3823^105:1
 @a^4065^212:1,232:5
+@a^4143^277:1
+@a^4147^254:1,274:1
 @a^4462^232:3
 @a^4464^212:1
+@a^4728^173:1
 @a^214519^334:1
 @a^248278^355:2
 @a^248299^356:1
@@ -959,5 +981,14 @@ GoldScout-export 9^47fegt5qmpkh^52
 @t^1236^4:207
 @t^1426^6:400
 @t^2044^1:114
+@t^4147^2:785
 @f^1453^0^22^1^6289:14:14,6291:3:3,6308:5:5^271:21,373:1
+@s^4139^1^2319:1:1
+@s^4140^13^2319:6:6,4234:6:6,249428:1:2
+@s^4142^4^2319:2:2,4234:2:2
+@s^4143^6^2319:4:4,4234:2:2
+@s^4147^10^2319:10:10
+@s^4150^3^2319:1:1,4234:2:2
+@s^4151^7^2319:3:3,4234:4:4
+@s^4728^3^2319:2:2,4234:1:1
 @l^0^enUS
