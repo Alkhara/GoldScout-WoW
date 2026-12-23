@@ -38,6 +38,7 @@ import data_pages  # noqa: E402
 import latest_release as latest_flag  # noqa: E402
 import merge_data  # noqa: E402
 import stats  # noqa: E402
+import wait_for_tests  # noqa: E402
 
 DAY = 86400
 REPO = os.environ.get("GITHUB_REPOSITORY", "Alkhara/GoldScout-WoW")
@@ -310,8 +311,40 @@ def coverage(results, merged, prices=None):
     }
 
 
-def workflow_health(runs_by_workflow, now):
-    """Latest run and the last 24 hours, per workflow."""
+def no_machine(runs, jobs_of, now):
+    """When the latest run failed only because GitHub had no machine free for a job (it gives up on a Mac after 15
+    minutes): {"jobs": their names, "since": when the first run in a row went without, "failed": the run where one
+    of those jobs last really failed, if it hasn't passed since}. None when the latest run is fine, unfinished or
+    really failed. runs come newest first; jobs_of(run) is asked for no more than a day of them."""
+    latest = runs[0] if runs else None
+    if not latest or latest.get("status") != "completed" or latest.get("conclusion") != "failure":
+        return None
+    bad = [job for job in jobs_of(latest) if job["conclusion"] not in ("success", "skipped")]
+    if not bad or not all(wait_for_tests.no_runner(job) for job in bad):
+        return None
+    out = {"jobs": sorted(job["name"] for job in bad), "since": parse_time(latest["created_at"]), "failed": None}
+    waiting = set(out["jobs"])
+    for run in runs[1:]:
+        if run.get("head_branch") != latest.get("head_branch") or run.get("status") != "completed":
+            continue
+        if run.get("conclusion") == "success" or now - out["since"] >= DAY:
+            break
+        for job in jobs_of(run):
+            if job["name"] not in waiting or wait_for_tests.no_runner(job):
+                continue
+            if job["conclusion"] == "success":
+                waiting.discard(job["name"])
+            elif job["conclusion"] not in ("cancelled", "skipped"):
+                out["failed"] = run.get("html_url")
+                return out
+        if not waiting:
+            break
+        out["since"] = parse_time(run["created_at"])
+    return out
+
+
+def workflow_health(runs_by_workflow, now, no_machines=None):
+    """Latest run and the last 24 hours, per workflow. no_machines is no_machine() per workflow file."""
     out = []
     for file, name, expected in WORKFLOWS:
         runs = runs_by_workflow.get(file, [])
@@ -325,7 +358,7 @@ def workflow_health(runs_by_workflow, now):
             "latest": None if not latest else {
                 "status": latest.get("status"), "conclusion": latest.get("conclusion"),
                 "event": latest.get("event"), "created": parse_time(latest["created_at"]),
-                "url": latest.get("html_url")},
+                "url": latest.get("html_url"), "no_machine": (no_machines or {}).get(file)},
         })
     return out
 
@@ -461,7 +494,10 @@ def build(now, api, admin, mine):
         found = attempt("workflow " + file, lambda f=file: github(
             "/actions/workflows/%s/runs?per_page=100" % f).get("workflow_runs", []))
         runs[file] = found or []
-    snapshot["workflows"] = workflow_health(runs, now)
+    # If the jobs can't be read, the run counts as failed, as it did before.
+    no_machines = {file: attempt("jobs of " + file, lambda r=found: no_machine(r, lambda run: github(
+        "/actions/runs/%d/jobs?per_page=100" % run["id"])["jobs"], now)) for file, found in runs.items()}
+    snapshot["workflows"] = workflow_health(runs, now, no_machines)
     snapshot["requests"] = request_counts(now, attempt)
     snapshot["traffic"] = request_counts(now, attempt, fetch=site_traffic, name="Cloudflare web analytics")
     pulls = attempt("data pull request", lambda: github(

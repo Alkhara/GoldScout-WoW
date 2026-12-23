@@ -347,6 +347,7 @@
       var last = w.latest;
       if (!last) { return status("none", "no runs"); }
       if (last.status !== "completed") { return status("warning", last.status.replace("_", " ")); }
+      if (last.no_machine && !last.no_machine.failed) { return status("warning", "no machine free"); }
       return last.conclusion === "success" ? status("good", "success") : status("critical", last.conclusion || "failed");
     }
     return section("automation", "Automation", "GitHub Actions, as of the statistics snapshot", [

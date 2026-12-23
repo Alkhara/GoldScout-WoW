@@ -19,6 +19,10 @@
 // missing a day), and the server failing to start workflows on GitHub
 // (recordDispatchFailure, from index.js).
 //
+// A run that failed only because GitHub had no machine free for a job (often
+// a Mac) isn't a problem by itself: it alerts once that job has gone a day
+// without running, or when the job really failed the last time it ran.
+//
 // Once a day, after 16:00 UTC, a short all-clear (or "N problems open") with
 // the day's upload and install counts goes out, so a silent channel means
 // the alerts themselves broke. Key "_checked" records each completed check;
@@ -36,6 +40,7 @@ const DATA_PR_ALERT = 2 * HOUR; // a clean data pull request merges within its r
 const UPLOAD_ALERT = 12 * HOUR; // with dozens of companions sharing, half a day of nothing means a break
 const RELEASE_ALERT = 30 * HOUR; // the daily data release ships changes within about 24 h
 const HELD_RELEASE_ALERT = 3 * HOUR; // both apps are built within about an hour, and a failed build is retried hourly
+const NO_MACHINE_ALERT = 24 * HOUR; // jobs GitHub finds no machine for usually get one within a few runs
 const DAILY_LATE = 26 * HOUR;   // a once-a-day workflow (the backup) that hasn't started in this long missed a day
 const DISPATCH_FRESH = 2 * HOUR; // a failed workflow start counts until starts have worked this long
 const DAILY_HOUR = 16;          // UTC hour from which the daily summary goes out (after the 15:00 release)
@@ -97,8 +102,17 @@ export function findProblems(data, now) {
   for (const flow of (data.snapshot && data.snapshot.workflows) || []) {
     const last = flow.latest;
     if (last && last.status === "completed" && FAILED.has(last.conclusion)) {
-      found["workflow:" + flow.file] = `${flow.name}: the last run ended as ${last.conclusion}.` +
-        (last.url ? " " + last.url : "");
+      const without = last.no_machine;   // tools/admin_stats.py no_machine()
+      if (!without) {
+        found["workflow:" + flow.file] = `${flow.name}: the last run ended as ${last.conclusion}.` +
+          (last.url ? " " + last.url : "");
+      } else if (without.failed) {
+        found["workflow:" + flow.file] = `${flow.name}: ${without.jobs.join(", ")} failed the last time it ran, and ` +
+          `GitHub has had no machine free for it since. ${without.failed}`;
+      } else if (now - without.since >= NO_MACHINE_ALERT) {
+        found["workflow:" + flow.file] = `${flow.name}: ${without.jobs.join(", ")} hasn't run for ` +
+          `${hours(now - without.since)}, because GitHub had no machine free for it.` + (last.url ? " " + last.url : "");
+      }
     }
     // Running short: the server's cron (or GitHub's backup schedule) isn't starting it as often as it should.
     const expected = flow.expected_24h || 0;

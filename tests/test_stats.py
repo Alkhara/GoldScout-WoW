@@ -132,6 +132,69 @@ class HeldReleaseTests(unittest.TestCase):
         self.assertEqual(admin_stats.held_release([self.release("v0.12.10", *both), old], "v0.12.9")["missing"], [])
 
 
+class NoMachineTests(unittest.TestCase):
+    """Runs that failed only because GitHub had no machine free (server/src/alerts.js stays quiet about them)."""
+    NOW = 1794860934                                  # 2026-11-16T20:28:54Z
+    MAC = "companion (macos-latest)"
+
+    def run_of(self, number, hour, mac="none", test="success", **changes):
+        """A finished Tests run and its jobs; mac "none" got no machine."""
+        jobs = [{"name": "test", "conclusion": test, "runner_name": "GitHub Actions 1", "steps": [{}]},
+                {"name": self.MAC, "conclusion": "cancelled", "runner_name": "", "steps": []} if mac == "none" else
+                {"name": self.MAC, "conclusion": mac, "runner_name": "GitHub Actions 2", "steps": [{}]}]
+        good = mac == test == "success"
+        return dict({"id": number, "status": "completed", "conclusion": "success" if good else "failure",
+                     "head_branch": "main", "created_at": hour, "html_url": "run/%d" % number, "jobs": jobs}, **changes)
+
+    def found(self, *runs, now=NOW):
+        import admin_stats
+        self.asked = []
+
+        def jobs_of(run):
+            self.asked.append(run["id"])
+            return run["jobs"]
+        return admin_stats.no_machine(list(runs), jobs_of, now)
+
+    def test_only_a_missing_machine_counts(self):
+        at = "2026-11-16T20:00:00Z"
+        self.assertEqual(self.found(self.run_of(1, at)), {"jobs": [self.MAC], "since": 1794859200, "failed": None})
+        self.assertIsNone(self.found())
+        self.assertIsNone(self.found(self.run_of(1, at, mac="success")))
+        self.assertEqual(self.asked, [])                                       # a run that passed costs no request
+        self.assertIsNone(self.found(self.run_of(1, at, mac="failure")))       # the Mac tests really failed
+        self.assertIsNone(self.found(self.run_of(1, at, test="failure")))      # another job did
+        self.assertIsNone(self.found(self.run_of(1, at, status="in_progress", conclusion=None)))
+
+    def test_since_the_first_run_in_a_row(self):
+        runs = [self.run_of(4, "2026-11-16T20:00:00Z"), self.run_of(3, "2026-11-16T19:00:00Z", head_branch="other"),
+                self.run_of(2, "2026-11-16T18:00:00Z"), self.run_of(1, "2026-11-16T17:00:00Z", mac="success"),
+                self.run_of(0, "2026-11-16T16:00:00Z")]
+        self.assertEqual(self.found(*runs)["since"], 1794859200 - 7200)
+        self.assertEqual(self.asked, [4, 2])
+        # The Mac tests passing counts even when another job failed that time.
+        runs[3] = self.run_of(1, "2026-11-16T17:00:00Z", mac="success", test="failure")
+        self.assertEqual(self.found(*runs)["since"], 1794859200 - 7200)
+
+    def test_an_earlier_real_failure_still_counts(self):
+        found = self.found(self.run_of(3, "2026-11-16T20:00:00Z"), self.run_of(2, "2026-11-16T19:00:00Z"),
+                           self.run_of(1, "2026-11-16T18:00:00Z", mac="failure"))
+        self.assertEqual(found["failed"], "run/1")
+
+    def test_looks_back_a_day_at_most(self):
+        runs = [self.run_of(9 - day, "2026-11-%02dT20:00:00Z" % (16 - day)) for day in range(9)]
+        self.assertEqual(self.found(*runs)["since"], 1794859200 - 86400)
+        self.assertEqual(self.asked, [9, 8])
+
+    def test_in_the_workflow_list(self):
+        import admin_stats
+        lacks = {"jobs": [self.MAC], "since": 1, "failed": None}
+        rows = admin_stats.workflow_health({"tests.yml": [self.run_of(1, "2026-11-16T20:00:00Z")]}, self.NOW,
+                                           {"tests.yml": lacks})
+        latest = {row["file"]: row["latest"] for row in rows}
+        self.assertEqual(latest["tests.yml"]["no_machine"], lacks)
+        self.assertIsNone(latest["release.yml"])
+
+
 class HeldUploadsTests(unittest.TestCase):
     def test_from_the_merge_workflow_only(self):
         import admin_stats

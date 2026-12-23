@@ -72,6 +72,20 @@ class FindProblemsTests(unittest.TestCase):
         self.assertEqual(problems(healthy(snapshot=flow("cancelled"))), {})
         self.assertEqual(problems(healthy(snapshot=None)), {})
 
+    def test_a_run_that_only_lacked_a_machine_alerts_after_a_day(self):
+        def flow(since, failed=None):
+            return healthy(snapshot={"workflows": [{"file": "tests.yml", "name": "Tests", "latest": {
+                "status": "completed", "conclusion": "failure", "url": "https://github.com/x/runs/9",
+                "no_machine": {"jobs": ["companion (macos-latest)"], "since": since, "failed": failed}}}]})
+        self.assertEqual(problems(flow(NOW - 23 * HOUR)), {})
+        self.assertEqual(problems(flow(NOW - 25 * HOUR)), {
+            "workflow:tests.yml": "Tests: companion (macos-latest) hasn't run for 25 h, because GitHub had no machine "
+                                  "free for it. https://github.com/x/runs/9"})
+        # A real failure isn't forgotten when the next run gets no machine.
+        found = problems(flow(NOW - HOUR, "https://github.com/x/runs/7"))["workflow:tests.yml"]
+        self.assertIn("failed the last time it ran", found)
+        self.assertIn("runs/7", found)
+
     def test_a_stuck_data_pull_request_alerts_after_two_hours(self):
         def pr(**fields):
             return {"workflows": [], "data_pr": dict({"number": 147, "url": "https://github.com/x/pull/147",
