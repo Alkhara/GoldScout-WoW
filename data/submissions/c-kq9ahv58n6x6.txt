@@ -1,4 +1,4 @@
-GoldScout-export 11^kq9ahv58n6x6^21
+GoldScout-export 11^kq9ahv58n6x6^22
 1526^1^0^6^7^1420^0.5361^0.5716^1^Ravaged Corpse^118:1:1^
 3560^7^0^56^57^2482^0.2506^0.6538^7^Healing Ward^^
 5267^1^0^0^0^0^0.0000^0.0000^0^^6181:1:1^
@@ -167,7 +167,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 12178^9^0^55^56^1451^0.6154^0.5038^9^Tortured Druid^8766:1:1,14047:3:6,21937:8:8,281016:1:1,281017:1:1^
 12179^4^0^56^57^1451^0.6156^0.5045^4^Tortured Sentinel^14047:1:1,21937:4:4^
 13021^5^0^0^0^0^0.0000^0.0000^0^^18289:1:1,18332:1:1^
-13022^1^0^0^0^0^0.0000^0.0000^0^^10286:1:1^
+13022^54^0^0^0^0^0.0000^0.0000^0^^765:1:1,785:1:1,2449:1:1,2450:2:2,3358:2:2,4608:11:11,8838:1:1,10286:23:23,12803:3:3,13464:2:2,15187:1:1,15280:1:1,15389:1:1,18222:6:9,18223:2:2,18224:7:16,248697:1:1,281016:1:1^
 13136^6^0^57^58^1451^0.6151^0.5048^6^Hive'Ashi Drone^6302:1:1,14800:1:1^
 13196^3^0^0^0^0^0.0000^0.0000^0^^10286:2:2,13466:1:1,18224:2:2^
 13197^1^0^0^0^0^0.0000^0.0000^0^^18223:1:1^
@@ -225,8 +225,11 @@ GoldScout-export 11^kq9ahv58n6x6^21
 278137^4^0^55^56^2482^0.6596^0.7187^4^Fungal Bloom^^
 278644^3^0^0^0^0^0.0000^0.0000^0^^8150:1:1,15280:1:1,281017:1:1^
 @i^118^Minor Healing Potion
+@i^765^Silverleaf
+@i^785^Mageroyal
 @i^1074^Hard Spider Leg Tip
 @i^1645^Moonberry Juice
+@i^2449^Earthroot
 @i^2450^Briarthorn
 @i^2662^Ribbly's Quiver
 @i^3358^Khadgar's Whisker
@@ -267,6 +270,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @i^4585^Dripping Spider Mandible
 @i^4601^Soft Banana Bread
 @i^4602^Moon Harvest Pumpkin
+@i^4608^Raw Black Truffle
 @i^4638^Reinforced Steel Lockbox
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
@@ -303,6 +307,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @i^8752^Laminated Scale Circlet
 @i^8754^Twill Cover
 @i^8766^Morning Glory Dew
+@i^8838^Sungrass
 @i^8845^Ghost Mushroom
 @i^8932^Alterac Swiss
 @i^8948^Dried King Bolete
@@ -398,6 +403,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @i^13443^Superior Mana Potion
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
+@i^13464^Golden Sansam
 @i^13466^Plaguebloom
 @i^13816^Fine Longsword
 @i^13817^Tapered Greatsword
@@ -415,13 +421,15 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @i^14506^Pattern: Felcloth Robe
 @i^14789^Protector Breastplate
 @i^14800^Bloodlust Buckler
+@i^15187^Praetorian Pauldrons of the Beast
 @i^15252^Tusker Sword of the Eagle
 @i^15263^Royal Mallet of Nature Protection
 @i^15264^Backbreaker of Defense
 @i^15274^Diviner Long Staff of the Physician
 @i^15276^Magus Long Staff of Fire Protection
-@i^15280^Wizard's Hand of the Elder
+@i^15280^Wizard's Hand of the Owl
 @i^15295^Quillfire Bow of the Eagle
+@i^15389^Jadefire Sabatons of the Sorcerer
 @i^15392^Jadefire Cloak of the Elder
 @i^15420^Ironfeather
 @i^15647^Ironhide Pauldrons of the Prophet
@@ -434,6 +442,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @i^17413^Codex: Prayer of Fortitude
 @i^17662^Stolen Treats
 @i^18043^Coal Miner Boots
+@i^18222^Thorny Vine
 @i^18223^Serrated Petal
 @i^18224^Lasher Root
 @i^18249^Crescent Key
@@ -543,8 +552,11 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @i^282028^Broken Frond of Celastrus
 @i^282712^Libram of Binding
 @q^118^1:0:0
+@q^765^1:7:1
+@q^785^1:7:1
 @q^1074^0:15:0
 @q^1645^1:0:0
+@q^2449^1:7:1
 @q^2450^1:7:1
 @q^2662^2:11:0
 @q^3358^1:7:1
@@ -585,6 +597,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @q^4585^0:15:0
 @q^4601^1:0:0
 @q^4602^1:0:0
+@q^4608^1:0:0
 @q^4638^2:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
@@ -621,6 +634,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @q^8752^0:4:0
 @q^8754^0:4:0
 @q^8766^1:0:0
+@q^8838^1:7:1
 @q^8845^1:7:1
 @q^8932^1:0:0
 @q^8948^1:0:0
@@ -716,6 +730,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @q^13443^1:0:0
 @q^13444^1:0:0
 @q^13446^1:0:0
+@q^13464^1:7:1
 @q^13466^1:7:1
 @q^13816^0:2:0
 @q^13817^0:2:0
@@ -733,6 +748,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @q^14506^2:9:0
 @q^14789^2:4:0
 @q^14800^2:4:0
+@q^15187^2:4:0
 @q^15252^2:2:0
 @q^15263^2:2:0
 @q^15264^2:2:0
@@ -740,6 +756,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @q^15276^2:2:0
 @q^15280^2:2:0
 @q^15295^2:2:0
+@q^15389^2:4:0
 @q^15392^2:4:0
 @q^15420^1:7:1
 @q^15647^2:4:0
@@ -752,6 +769,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @q^17413^3:9:0
 @q^17662^1:12:0
 @q^18043^3:4:0
+@q^18222^0:15:0
 @q^18223^0:15:0
 @q^18224^0:15:0
 @q^18249^1:13:0
@@ -2056,6 +2074,7 @@ GoldScout-export 11^kq9ahv58n6x6^21
 @s^11736^3^12037:1:1,19933:1:1,19934:2:2,22381:2:2
 @s^11737^17^12037:5:5,19933:4:4,19934:8:8,22381:8:8
 @s^11739^6^1074:1:1,4337:1:1,4585:2:2,12205:4:4,14227:3:6,19441:1:1,22381:3:3
+@s^13022^1^248698:1:1
 @s^13136^6^6300:2:2,6302:4:4
 @s^236028^2^6300:1:1,6302:1:1,213546:1:1
 @s^248041^9^5119:1:1,5120:2:2,5471:6:6,5566:2:2
