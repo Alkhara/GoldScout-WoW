@@ -1,4 +1,4 @@
-GoldScout-export 11^40o01hdryvej^108
+GoldScout-export 11^40o01hdryvej^109
 3^4^0^24^25^1431^0.2512^0.3308^4^Fleischfresser^884:1:1,887:1:1,1129:1:1,1751:1:1,2592:1:1,4606:1:1^
 6^22^0^1^2^1429^0.4825^0.3615^22^Koboldgezücht^159:3:3,755:7:7,1367:3:3,1378:1:1,2589:5:5,2650:1:1,2654:1:1,2656:1:1,4536:1:1,247834:1:1,247839:1:1^
 38^25^0^3^4^1429^0.5288^0.4960^25^Rohling der Defias^159:4:4,752:11:11,1370:2:2,1374:1:1,1380:1:1,2070:4:4,2589:6:6,2650:1:1,2651:1:1,2652:1:1,2654:1:1^
@@ -665,8 +665,8 @@ GoldScout-export 11^40o01hdryvej^108
 7396^7^0^0^0^0^0.0000^0.0000^0^^1645:1:1,4306:1:2,4338:1:1^
 7397^1^0^0^0^0^0.0000^0.0000^0^^^
 7405^1^0^0^0^0^0.0000^0.0000^0^^12037:1:1^
-7428^21^0^59^60^1452^0.6139^0.6936^21^Frosthagelriese^8766:1:1,8952:1:1,12436:3:3,13446:1:1^
-7429^14^0^59^60^1452^0.6117^0.6947^14^Frosthagelbewahrer^8766:1:1,10308:1:1,12436:1:1,13817:1:1,13823:1:1,14688:1:1^
+7428^41^0^59^60^1452^0.6159^0.6888^41^Frosthagelriese^8766:3:3,8952:2:2,12436:3:3,13446:1:1,13495:1:1,15272:1:1^
+7429^29^0^59^60^1452^0.6123^0.6876^29^Frosthagelbewahrer^8081:1:1,8766:1:1,8952:1:1,10305:1:1,10308:1:1,12436:2:2,13817:1:1,13823:1:1,14688:1:1,248696:1:1,281015:1:1^
 7448^3^0^55^57^1452^0.5838^0.4136^3^Eiswindschimäre^6826:1:1,281241:3:3^
 7452^1^0^57^57^1452^0.6381^0.5938^1^Wahnsinnige Eulenbestie^^
 7453^1^0^58^58^1452^0.6416^0.5944^1^Mondbestrahlte Eulenbestie^5636:1:1,8146:1:1,12524:1:1^
@@ -1732,6 +1732,7 @@ GoldScout-export 11^40o01hdryvej^108
 @i^7989^Pläne: Mithrilsporen
 @i^8009^Dentrium-Kraftstein
 @i^8052^An'Alleum-Kraftstein
+@i^8081^Leichter Plattengürtel
 @i^8083^Leichte Plattenarmschienen
 @i^8084^Leichte Plattenhandschuhe
 @i^8124^Heroldische Schiftung
@@ -1991,6 +1992,7 @@ GoldScout-export 11^40o01hdryvej^108
 @i^13446^Erheblicher Heiltrank
 @i^13463^Traumblatt
 @i^13491^Rezept: Elixier des Mungos
+@i^13495^Rezept: Großer Frostschutztrank
 @i^13514^Wehklage der Banshee
 @i^13524^Schädel des brennenden Schatten
 @i^13534^Bansheefinger
@@ -2057,6 +2059,7 @@ GoldScout-export 11^40o01hdryvej^108
 @i^15259^Kräftiger Kampfhammer der Verteidigung
 @i^15262^Großer Schlägel der Macht
 @i^15270^Gigantische Kriegsaxt des Ritters
+@i^15272^Schneidenaxt des Gorillas
 @i^15278^Sonnenwendstab des heiligen Zorns
 @i^15286^Rotholz-Langbogen
 @i^15291^Harpyienstachler des Banditen
@@ -2976,6 +2979,7 @@ GoldScout-export 11^40o01hdryvej^108
 @q^7989^2:9:0
 @q^8009^1:12:0
 @q^8052^1:12:0
+@q^8081^0:4:0
 @q^8083^0:4:0
 @q^8084^0:4:0
 @q^8124^2:4:0
@@ -3235,6 +3239,7 @@ GoldScout-export 11^40o01hdryvej^108
 @q^13446^1:0:0
 @q^13463^1:7:1
 @q^13491^2:9:0
+@q^13495^2:9:0
 @q^13514^2:0:0
 @q^13524^3:4:0
 @q^13534^3:2:0
@@ -3301,6 +3306,7 @@ GoldScout-export 11^40o01hdryvej^108
 @q^15259^2:2:0
 @q^15262^2:2:0
 @q^15270^2:2:0
+@q^15272^2:2:0
 @q^15278^2:2:0
 @q^15286^2:2:0
 @q^15291^2:2:0
@@ -5442,8 +5448,8 @@ GoldScout-export 11^40o01hdryvej^108
 @a^7156^32:7,52:3
 @a^7157^32:2
 @a^7158^32:3
-@a^7428^271:5,272:10,291:1,292:5
-@a^7429^271:3,272:7,292:4
+@a^7428^252:1,271:7,272:23,291:1,292:9
+@a^7429^252:2,271:7,272:14,292:5,293:1
 @a^7448^151:1,171:1,192:1
 @a^7452^232:1
 @a^7453^232:1
@@ -6004,8 +6010,8 @@ GoldScout-export 11^40o01hdryvej^108
 @t^7155^5:344
 @t^7156^1:273
 @t^7157^1:37
-@t^7428^5:574
-@t^7429^3:261
+@t^7428^25:2536
+@t^7429^17:1725
 @t^7448^3:265
 @t^7452^1:411
 @t^7453^1:18
