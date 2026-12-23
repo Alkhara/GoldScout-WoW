@@ -1,4 +1,4 @@
-GoldScout-export 11^r1ar5hq00lgh^53
+GoldScout-export 11^r1ar5hq00lgh^54
 1501^7^0^1^1^1420^0.3276^0.6404^7^Mindless Zombie^1372:1:1,2589:3:3,4604:1:1^
 1502^10^0^1^2^1420^0.3253^0.6388^10^Wretched Zombie^159:1:1,2589:1:1,3365:1:1,4604:1:1^
 1504^6^0^2^3^1420^0.2797^0.5857^6^Young Night Web Spider^7100:2:2,7101:4:4^
@@ -80,6 +80,10 @@ GoldScout-export 11^r1ar5hq00lgh^53
 3197^3^0^9^10^1411^0.5242^0.0860^3^Burning Blade Fanatic^159:1:1,2589:1:1,14544:1:1^
 3198^3^0^10^11^1411^0.5274^0.0860^3^Burning Blade Apprentice^727:1:1,2589:2:2^
 3204^1^0^14^14^1411^0.5149^0.0961^1^Gazz'uz^4903:1:1^
+3244^8^0^11^12^1413^0.4935^0.2680^8^Greater Plainstrider^5087:4:4,5114:2:2,5469:6:6,17056:3:3^
+3246^7^0^12^13^1413^0.5250^0.3507^7^Fleeting Plainstrider^4775:1:1,5087:3:3,5115:1:1,5469:4:4,17056:3:3^
+3254^1^0^13^13^1413^0.4813^0.2534^1^Sunscale Lashtail^5062:1:1,5165:1:1^
+3255^4^0^13^15^1413^0.5389^0.3534^4^Sunscale Screecher^5062:4:4,5165:2:2,250187:1:1^
 3560^5^0^56^57^2482^0.3602^0.6850^5^Healing Ward^^
 4474^4^0^53^54^1422^0.4603^0.5308^4^Rotting Cadaver^8297:1:1,8766:1:1,14047:1:1,262890:1:1^
 4475^8^0^52^53^1422^0.4624^0.5337^8^Blighted Zombie^6530:1:1,7972:1:1,10305:1:1,14047:2:3^
@@ -623,15 +627,22 @@ GoldScout-export 11^r1ar5hq00lgh^53
 @i^4608^Raw Black Truffle
 @i^4625^Firebloom
 @i^4689^Hunting Cloak
+@i^4775^Cracked Bill
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4865^Ruined Pelt
 @i^4903^Eye of Burning Shadow
+@i^5062^Raptor Head
 @i^5069^Fire Wand
+@i^5087^Plainstrider Beak
+@i^5114^Severed Talon
+@i^5115^Broken Wishbone
 @i^5117^Vibrant Plume
 @i^5119^Fine Loose Hair
 @i^5133^Seeping Gizzard
+@i^5165^Sunscale Feather
 @i^5465^Small Spider Leg
+@i^5469^Strider Meat
 @i^5471^Stag Meat
 @i^5523^Small Barnacled Clam
 @i^5566^Broken Antler
@@ -878,6 +889,7 @@ GoldScout-export 11^r1ar5hq00lgh^53
 @i^16677^Beaststalker's Cap
 @i^16681^Beaststalker's Bindings
 @i^16727^Lightforge Helm
+@i^17056^Light Feather
 @i^18222^Thorny Vine
 @i^18224^Lasher Root
 @i^18249^Crescent Key
@@ -945,6 +957,7 @@ GoldScout-export 11^r1ar5hq00lgh^53
 @i^249695^Fel-Tainted Flesh
 @i^249696^Tusks of the Unbroken
 @i^249697^Claws of the Great Bear
+@i^250187^Recipe: Tasty Raptor Bites
 @i^251403^Plans: Officer's Gloves
 @i^251440^Plans: Blessed Plate Gauntlet
 @i^251446^Plans: Blessed Plate Chest
@@ -1194,15 +1207,22 @@ GoldScout-export 11^r1ar5hq00lgh^53
 @q^4608^1:0:0
 @q^4625^1:7:1
 @q^4689^1:4:0
+@q^4775^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4865^0:15:0
 @q^4903^1:12:0
+@q^5062^1:12:0
 @q^5069^2:2:0
+@q^5087^1:12:0
+@q^5114^0:15:0
+@q^5115^0:15:0
 @q^5117^1:12:0
 @q^5119^0:15:0
 @q^5133^0:15:0
+@q^5165^1:12:0
 @q^5465^1:7:1
+@q^5469^1:7:1
 @q^5471^1:7:1
 @q^5523^1:7:0
 @q^5566^0:15:0
@@ -1449,6 +1469,7 @@ GoldScout-export 11^r1ar5hq00lgh^53
 @q^16677^3:4:0
 @q^16681^3:4:0
 @q^16727^3:4:0
+@q^17056^1:15:1
 @q^18222^0:15:0
 @q^18224^0:15:0
 @q^18249^1:13:0
@@ -1516,6 +1537,7 @@ GoldScout-export 11^r1ar5hq00lgh^53
 @q^249695^1:12:0
 @q^249696^1:12:0
 @q^249697^1:12:0
+@q^250187^1:9:0
 @q^251403^3:9:0
 @q^251440^2:9:0
 @q^251446^2:9:0
@@ -2467,6 +2489,10 @@ GoldScout-export 11^r1ar5hq00lgh^53
 @a^3197^30:3
 @a^3198^30:3
 @a^3204^30:1
+@a^3244^89:1,109:5,110:2
+@a^3246^109:1,130:2,150:4
+@a^3254^109:1
+@a^3255^130:1,150:3
 @a^3560^266:2,267:2,287:1
 @a^4474^209:4
 @a^4475^209:7,229:1
