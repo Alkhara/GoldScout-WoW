@@ -2,12 +2,15 @@
 # GoldScout/Data_Community.lua or the companion's pinned dependencies
 # (companion/requirements*.txt, kept current by Dependabot) changed since the
 # latest version tag, or that tag is three weeks old, and the Tests workflow
-# passed on this exact commit,
-# it tags the next patch version (v0.4.0 -> v0.4.1) and starts the Release
-# workflow on that tag, which publishes to GitHub and CurseForge.
-# Otherwise it does nothing. The three-week rule keeps the regional price
-# estimates each release bundles fresh: the addon stops using them after 30
-# days (Blizzard's API terms; tools/bundle_prices.py).
+# passed on this exact commit, it tags the next patch version (v0.4.0 ->
+# v0.4.1) and starts the Release workflow on that tag, which publishes to
+# GitHub and CurseForge.
+# Otherwise it does nothing. If Tests are still running, or GitHub had no Mac
+# free for them, it waits and runs that job again (tools/wait_for_tests.py),
+# then releases the commit it waited for, even if main has moved on since.
+# The three-week rule keeps the regional price estimates each release bundles
+# fresh: the addon stops using them after 30 days (Blizzard's API terms;
+# tools/bundle_prices.py).
 #
 # A tag pushed with the workflow token doesn't start other workflows by
 # itself, so this starts Release explicitly.
@@ -17,8 +20,8 @@ on:
   schedule:
     # The server's cron starts this every day at 15:00 UTC (GitHub skips
     # scheduled runs on the hour). This later one is a backup; a second run
-    # finds the data already tagged and does nothing. It also catches a day
-    # when Tests were still running on the latest data merge at 15:00.
+    # finds the data already tagged and does nothing. It also tries again on
+    # main's newest commit when the first run gave up waiting for Tests.
     - cron: "41 15 * * *"
   workflow_dispatch:
 
@@ -32,7 +35,7 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 85 # tools/wait_for_tests.py waits up to 70
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -64,11 +67,16 @@ jobs:
             reason="$last is three weeks old, so its price estimates need refreshing"
           fi
           head=$(git rev-parse HEAD)
-          tests=$(gh run list --workflow tests.yml --branch main --limit 20 \
-            --json headSha,status,conclusion \
-            --jq "map(select(.headSha == \"$head\")) | .[0] | \"\(.status) \(.conclusion)\"")
-          if [ "$tests" != "completed success" ]; then
-            summary "Ready to release ($reason), but Tests haven't passed on ${head:0:7} (${tests:-no run}); not releasing."
+          if ! tests=$(python3 tools/wait_for_tests.py "$head"); then
+            summary "Ready to release ($reason), but not releasing: ${tests:-the wait for Tests stopped with an error}"
+            exit 0
+          fi
+          summary "$tests"
+          # Someone may have released by hand during the wait.
+          git fetch --quiet --tags origin
+          newest=$(git tag --list 'v[0-9]*' --sort=-v:refname | sed -n 1p)
+          if [ "$newest" != "$last" ]; then
+            summary "$newest came out while this waited for Tests, so no release."
             exit 0
           fi
           version=${last#v}
@@ -83,15 +91,17 @@ jobs:
               | sed 's/^/- /' | head -50
           } | tee -a "$GITHUB_STEP_SUMMARY"
           echo "tag=$next" >> "$GITHUB_OUTPUT"
+          echo "commit=$head" >> "$GITHUB_OUTPUT"
 
       - name: Tag and start the release
         if: steps.decide.outputs.tag != ''
         env:
           TAG: ${{ steps.decide.outputs.tag }}
+          COMMIT: ${{ steps.decide.outputs.commit }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git tag -a "$TAG" -m "GoldScout $TAG: community data and price update"
+          git tag -a "$TAG" -m "GoldScout $TAG: community data and price update" "$COMMIT"
           git push origin "$TAG"
           gh workflow run release.yml --ref "$TAG"
           echo "Tagged $TAG and started the Release workflow." | tee -a "$GITHUB_STEP_SUMMARY"
