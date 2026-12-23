@@ -295,6 +295,8 @@ class OutlierTests(unittest.TestCase):
     def test_items_whose_rate_depends_on_the_player_are_not_compared(self):
         # Mote of Unstable Magic: some players get it 50-70% of the time, most under 10%.
         self.assertIn(274964, submission.NOT_COMPARED)
+        # The "Scroll: ..." items: likewise, from under a third to over three times the average.
+        self.assertLessEqual({211780, 211855, 213543, 213547, 281015, 281018}, submission.NOT_COMPARED)
         big = (CLATTERING.replace("3812^11^0", "3812^100^0").replace("^11^Clattering", "^100^Clattering")
                .replace("2674:4:4", "2674:90:90"))
         export = submission.parse("GoldScout-export 2^abcdefghijkl^3\n" + big)

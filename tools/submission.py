@@ -700,8 +700,18 @@ PLAYER_DEPLOYED = frozenset((
 # compare() skips them like quest items. Mote of Unstable Magic: among 351 players with 100+ kills of the mobs
 # that drop it, 215 got it under 10% of the time and 11 got it 50 to 70% (checked 2026-12-10). It held four
 # uploads in two weeks, each from a player whose earlier accepted data showed the same high rate.
+# The "Scroll: ..." items: of 1,789 players whose kills should have given 8 or more at the average rate, 142 got
+# over three times that many and 173 under a third (checked 2026-12-23). They held two uploads of 600+ mobs.
 NOT_COMPARED = frozenset((
     274964,                       # Mote of Unstable Magic
+    # KWYJIBO, WUBBA WUBBA, CWAL, CHAP BALK WELLES, LOWER PING WHOMEVER
+    211780, 211784, 211785, 211786, 211787,
+    # VOCE WELL, OMIT KESA, STHENIC LUNATE
+    211853, 211854, 211855,
+    # UPDOG, TOPAZ YORAK, PEATCHY ATTAX, SHOOBEEDOOP, THAW WORDS
+    213543, 213544, 213545, 213546, 213547,
+    # DOST OREM, FORGOT HOOF THUD, KEEP CLEF FOCI, RARE SERVICHI RADAR
+    281015, 281016, 281017, 281018,
 ))
 
 class Outlier:
