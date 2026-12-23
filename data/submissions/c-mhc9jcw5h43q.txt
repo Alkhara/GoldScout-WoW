@@ -1,4 +1,4 @@
-GoldScout-export 11^mhc9jcw5h43q^9
+GoldScout-export 11^mhc9jcw5h43q^10
 1527^2^0^7^8^1420^0.6892^0.4169^2^Hungering Dead^^
 1528^2^0^8^9^1420^0.6857^0.4196^2^Shambling Horror^2589:2:2^
 1538^2^0^9^10^1420^0.7937^0.2616^2^Scarlet Friar^2589:1:2^
@@ -47,6 +47,12 @@ GoldScout-export 11^mhc9jcw5h43q^9
 3578^1^0^16^16^1421^0.6256^0.6353^1^Dalaran Miner^2589:1:3^
 4127^1^0^15^16^1413^0.4164^0.2115^1^Hecklefang Hyena^3299:1:1,15494:1:1^
 9524^2^0^16^17^1413^0.4530^0.2845^2^Kolkar Invader^2589:1:3,2592:1:2^
+11318^7^0^0^0^0^0.0000^0.0000^0^^1499:1:1,1505:1:1,2589:2:6,14110:1:1^
+11319^3^0^0^0^0^0.0000^0.0000^0^^15487:1:1^
+11321^2^0^0^0^0^0.0000^0.0000^0^^818:1:1,5741:1:1,14109:1:1^
+11322^4^0^0^0^0^0.0000^0.0000^0^^2589:1:3,4570:1:1,14396:1:1^
+11323^4^0^0^0^0^0.0000^0.0000^0^^1511:2:2,2589:1:4,15012:1:1^
+11324^4^0^0^0^0^0.0000^0.0000^0^^1515:1:1,2589:3:9,14395:1:1,15490:1:1^
 268624^1^0^19^19^1413^0.5050^0.5072^1^Razormane Raider^4306:1:1^
 @i^414^Dalaran Sharp
 @i^769^Chunk of Boar Meat
@@ -58,7 +64,9 @@ GoldScout-export 11^mhc9jcw5h43q^9
 @i^1179^Ice Cold Milk
 @i^1431^Patchwork Pants
 @i^1498^Calico Gloves
+@i^1499^Calico Pants
 @i^1501^Calico Tunic
+@i^1505^Warped Cloak
 @i^1507^Warped Leather Pants
 @i^1509^Warped Leather Vest
 @i^1511^Commoner's Sword
@@ -96,10 +104,12 @@ GoldScout-export 11^mhc9jcw5h43q^9
 @i^3374^Calico Belt
 @i^3375^Calico Bracers
 @i^3634^Head of Grimson
+@i^3669^Gelatinous Goo
 @i^4306^Silk Cloth
 @i^4561^Scalping Tomahawk of Strength
 @i^4567^Merc Sword of Arcane Protection
 @i^4569^Staunch Hammer of the Falcon
+@i^4570^Birchwood Maul of Magic
 @i^4571^War Knife of Intellect
 @i^4577^Compact Shotgun
 @i^4686^Barbaric Cloth Cloak
@@ -126,15 +136,22 @@ GoldScout-export 11^mhc9jcw5h43q^9
 @i^5165^Sunscale Feather
 @i^5469^Strider Meat
 @i^5635^Sharp Claw
+@i^5741^Rock Chip
 @i^6293^Dried Bat Blood
 @i^6663^Recipe: Elixir of Giant Growth
 @i^7293^Dalaran Mana Gem
 @i^9763^Cadet Leggings of the Tiger
 @i^9764^Cadet Shield of the Prophet
 @i^12223^Meaty Bat Wing
-@i^14109^Native Robe of Strength
+@i^14109^Native Robe of Agility
+@i^14110^Native Sandals
 @i^14123^Ritual Cape of Shadow Wrath
 @i^14365^Mystic's Cape
+@i^14395^Spells of Shadow
+@i^14396^Incantations from the Nether
+@i^15012^Lupine Slippers of Nature's Wrath
+@i^15487^War Torn Tunic of Agility
+@i^15490^Bloodspattered Cloak
 @i^15494^Bloodspattered Shield of the Whale
 @i^15933^Simple Branch of the Eagle
 @i^17056^Light Feather
@@ -156,7 +173,9 @@ GoldScout-export 11^mhc9jcw5h43q^9
 @q^1179^1:0:0
 @q^1431^0:4:0
 @q^1498^0:4:0
+@q^1499^0:4:0
 @q^1501^0:4:0
+@q^1505^0:4:0
 @q^1507^0:4:0
 @q^1509^0:4:0
 @q^1511^0:2:0
@@ -194,10 +213,12 @@ GoldScout-export 11^mhc9jcw5h43q^9
 @q^3374^0:4:0
 @q^3375^0:4:0
 @q^3634^1:12:0
+@q^3669^0:15:0
 @q^4306^1:7:1
 @q^4561^2:2:0
 @q^4567^2:2:0
 @q^4569^2:2:0
+@q^4570^2:2:0
 @q^4571^2:2:0
 @q^4577^2:2:0
 @q^4686^1:4:0
@@ -224,6 +245,7 @@ GoldScout-export 11^mhc9jcw5h43q^9
 @q^5165^1:12:0
 @q^5469^1:7:1
 @q^5635^1:7:1
+@q^5741^0:15:0
 @q^6293^0:15:0
 @q^6663^2:9:0
 @q^7293^1:12:0
@@ -231,8 +253,14 @@ GoldScout-export 11^mhc9jcw5h43q^9
 @q^9764^2:4:0
 @q^12223^1:7:1
 @q^14109^2:4:0
+@q^14110^1:4:0
 @q^14123^2:4:0
 @q^14365^2:4:0
+@q^14395^1:12:0
+@q^14396^1:12:0
+@q^15012^2:4:0
+@q^15487^2:4:0
+@q^15490^1:4:0
 @q^15494^2:4:0
 @q^15933^2:4:0
 @q^17056^1:15:1
@@ -684,6 +712,7 @@ GoldScout-export 11^mhc9jcw5h43q^9
 @s^3415^3^4813:1:1,5134:2:2
 @s^3425^1^5134:1:1
 @s^4127^2^3301:2:2
+@s^11320^1^3669:1:1
 @r^5798^rareelite
 @r^5799^rareelite
 @r^5800^rareelite
