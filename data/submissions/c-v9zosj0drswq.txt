@@ -1,4 +1,4 @@
-GoldScout-export 11^v9zosj0drswq^46
+GoldScout-export 11^v9zosj0drswq^47
 202^18^0^23^24^1431^0.2074^0.4504^18^Skeletal Horror^1598:4:4,1746:1:1,1776:1:1,2589:4:7,2592:1:1,281146:1:1^
 345^1^0^24^24^1433^0.1278^0.4848^1^Bellygrub^3631:1:1^
 431^2^0^25^25^1433^0.7308^0.4149^2^Shadowhide Slayer^1075:1:1,4306:1:1^
@@ -64,10 +64,14 @@ GoldScout-export 11^v9zosj0drswq^46
 1716^1^0^0^0^0^0.0000^0.0000^0^^2926:1:1,253984:1:1,273829:1:1^
 1717^1^0^0^0^0^0.0000^0.0000^0^^273809:1:1^
 1755^1^0^30^30^1453^0.7249^0.3563^1^Marzon the Silent Blade^1205:1:1^
+1767^3^0^12^13^1421^0.5666^0.2595^3^Vile Fin Shredder^3258:1:1,5523:1:1^
+1768^1^0^14^14^1421^0.5533^0.2860^1^Vile Fin Tidehunter^^
 1780^12^0^12^13^1421^0.3543^0.1568^12^Moss Stalker^1475:1:1,3167:6:6,3174:6:6,3254:6:6,5465:7:10,9763:1:1^
 1797^15^0^12^13^1421^0.3966^0.1754^15^Giant Grizzled Bear^818:1:1,3169:3:3,3170:4:4,3173:9:9,3253:6:6,11406:2:2^
 1890^11^0^2^3^1420^0.3206^0.6047^11^Rattlecage Skeleton^1377:1:1,2589:5:5,4604:2:2^
 1919^1^0^5^5^1420^0.3659^0.6147^1^Samuel Fipps^16333:1:1^
+1953^7^0^15^16^1421^0.7181^0.3620^7^Lake Skulker^765:1:1,2449:1:1,2452:1:1,3256:3:3,4605:1:1^
+1954^2^0^16^17^1421^0.7213^0.3611^2^Elder Lake Skulker^3256:1:1^
 2089^6^0^25^26^1437^0.2091^0.2424^6^Giant Wetlands Crocolisk^770:1:1,3348:6:6,3667:3:3^
 2091^1^0^32^32^1437^0.5293^0.5528^1^Chieftain Nek'rosh^3625:1:1^
 3035^1^0^8^8^1412^0.5679^0.6371^1^Flatland Cougar^^
@@ -214,6 +218,7 @@ GoldScout-export 11^v9zosj0drswq^46
 @i^414^Dalaran Sharp
 @i^422^Dwarven Mild
 @i^730^Murloc Eye
+@i^765^Silverleaf
 @i^770^Pointy Crocolisk Tooth
 @i^818^Tigerseye
 @i^828^Small Blue Pouch
@@ -288,6 +293,8 @@ GoldScout-export 11^v9zosj0drswq^46
 @i^2213^Worn Large Shield
 @i^2280^Kam's Walking Stick
 @i^2287^Haunch of Meat
+@i^2449^Earthroot
+@i^2452^Swiftthistle
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2590^Forest Spider Webbing
@@ -328,6 +335,8 @@ GoldScout-export 11^v9zosj0drswq^46
 @i^3198^Battering Hammer of the Falcon
 @i^3253^Grizzled Bear Heart
 @i^3254^Skittering Blood
+@i^3256^Lake Skulker Moss
+@i^3258^Hardened Tumor
 @i^3263^Webbed Pants
 @i^3264^Duskbat Wing
 @i^3280^Battle Chain Bracers
@@ -369,6 +378,7 @@ GoldScout-export 11^v9zosj0drswq^46
 @i^4566^Sturdy Quarterstaff of the Whale
 @i^4577^Compact Shotgun
 @i^4604^Forest Mushroom Cap
+@i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
 @i^4668^Battle Chain Cloak
 @i^4672^Ancestral Belt
@@ -536,6 +546,7 @@ GoldScout-export 11^v9zosj0drswq^46
 @q^414^1:0:0
 @q^422^1:0:0
 @q^730^1:7:1
+@q^765^1:7:1
 @q^770^0:15:0
 @q^818^2:7:1
 @q^828^1:1:0
@@ -610,6 +621,8 @@ GoldScout-export 11^v9zosj0drswq^46
 @q^2213^0:4:0
 @q^2280^3:2:0
 @q^2287^1:0:0
+@q^2449^1:7:1
+@q^2452^1:7:1
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2590^0:15:0
@@ -650,6 +663,8 @@ GoldScout-export 11^v9zosj0drswq^46
 @q^3198^2:2:0
 @q^3253^1:12:0
 @q^3254^1:12:0
+@q^3256^1:12:0
+@q^3258^1:12:0
 @q^3263^1:4:0
 @q^3264^1:12:0
 @q^3280^1:4:0
@@ -691,6 +706,7 @@ GoldScout-export 11^v9zosj0drswq^46
 @q^4566^2:2:0
 @q^4577^2:2:0
 @q^4604^1:0:0
+@q^4605^1:0:0
 @q^4606^1:0:0
 @q^4668^1:4:0
 @q^4672^1:4:0
@@ -1611,10 +1627,14 @@ GoldScout-export 11^v9zosj0drswq^46
 @a^1529^255:1
 @a^1532^255:1
 @a^1755^154:1
+@a^1767^111:3
+@a^1768^111:1
 @a^1780^47:1,66:2,67:9
 @a^1797^66:1,67:6,68:6,88:2
 @a^1890^226:2,246:9
 @a^1919^247:1
+@a^1953^154:7
+@a^1954^154:2
 @a^2089^84:4,103:2
 @a^2091^230:1
 @a^3035^251:1
@@ -1784,9 +1804,12 @@ GoldScout-export 11^v9zosj0drswq^46
 @t^1508^7:108
 @t^1512^5:143
 @t^1529^1:1
+@t^1767^3:57
 @t^1780^12:256
 @t^1797^12:488
 @t^1890^10:134
+@t^1953^7:411
+@t^1954^2:2
 @t^2089^6:233
 @t^3098^9:528
 @t^3100^2:525
