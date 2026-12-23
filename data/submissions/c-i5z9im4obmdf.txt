@@ -1,4 +1,4 @@
-GoldScout-export 11^i5z9im4obmdf^25
+GoldScout-export 11^i5z9im4obmdf^26
 587^1^0^33^34^1434^0.2896^0.1957^1^Bloodscalp Warrior^2744:1:1^
 588^11^0^34^35^1434^0.2474^0.1231^11^Bloodscalp Scout^1708:1:1,1710:1:1,2725:1:1,2749:2:2,4306:5:8^
 595^6^0^34^35^1434^0.2463^0.1191^6^Bloodscalp Hunter^2749:1:1,3816:1:1^
@@ -57,6 +57,10 @@ GoldScout-export 11^i5z9im4obmdf^25
 4457^1^0^35^36^1434^0.3538^0.1985^1^Murkgill Forager^17057:1:1,17058:1:1^
 4458^1^0^35^35^1434^0.3650^0.2013^1^Murkgill Hunter^17057:1:1^
 4461^1^0^35^36^1434^0.3571^0.1961^1^Murkgill Warrior^^
+4655^2^0^37^38^1443^0.3469^0.5340^2^Maraudine Wrangler^4306:1:1^
+4695^5^0^35^37^1443^0.4875^0.6122^5^Carrion Horror^1464:4:4,3404:2:2,5116:1:1,5636:2:2,11416:2:2,12037:2:2^
+4701^1^0^35^36^1443^0.4609^0.6096^1^Dying Kodo^12204:1:1^
+12976^2^0^33^34^1443^0.6820^0.4897^2^Kolkar Waylayer^^
 @i^117^Tough Jerky
 @i^159^Refreshing Spring Water
 @i^729^Stringy Vulture Meat
@@ -66,6 +70,7 @@ GoldScout-export 11^i5z9im4obmdf^25
 @i^1368^Ragged Leather Gloves
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
+@i^1464^Buzzard Talon
 @i^1476^Snapped Spider Limb
 @i^1520^Troll Sweat
 @i^1686^Bristly Whisker
@@ -105,6 +110,7 @@ GoldScout-export 11^i5z9im4obmdf^25
 @i^3357^Liferoot
 @i^3363^Frayed Belt
 @i^3365^Frayed Bracers
+@i^3404^Buzzard Wing
 @i^3667^Tender Crocolisk Meat
 @i^3685^Raptor Egg
 @i^3712^Turtle Meat
@@ -139,9 +145,11 @@ GoldScout-export 11^i5z9im4obmdf^25
 @i^4729^Aurora Mantle
 @i^4791^Enchanted Water
 @i^4865^Ruined Pelt
+@i^5116^Long Tail Feather
 @i^5166^Webwood Venom Sac
 @i^5213^Scorching Wand
 @i^5524^Thick-shelled Clam
+@i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5785^Thick Murloc Scale
 @i^5847^Mirefin Head
@@ -165,9 +173,11 @@ GoldScout-export 11^i5z9im4obmdf^25
 @i^7610^Aurora Sphere
 @i^10285^Shadow Silk
 @i^10639^Hyacinth Mushroom
+@i^11416^Delicate Ribcage
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
 @i^12202^Tiger Meat
+@i^12204^Heavy Kodo Meat
 @i^12205^White Spider Meat
 @i^14208^Vital Headband of Shadow Protection
 @i^15213^Mercenary Blade of Agility
@@ -198,6 +208,7 @@ GoldScout-export 11^i5z9im4obmdf^25
 @q^1368^0:4:0
 @q^1377^0:4:0
 @q^1378^0:4:0
+@q^1464^0:15:0
 @q^1476^0:15:0
 @q^1520^0:15:0
 @q^1686^0:15:0
@@ -237,6 +248,7 @@ GoldScout-export 11^i5z9im4obmdf^25
 @q^3357^1:7:1
 @q^3363^0:4:0
 @q^3365^0:4:0
+@q^3404^1:7:1
 @q^3667^1:7:1
 @q^3685^1:7:1
 @q^3712^1:7:1
@@ -271,9 +283,11 @@ GoldScout-export 11^i5z9im4obmdf^25
 @q^4729^2:4:0
 @q^4791^1:0:0
 @q^4865^0:15:0
+@q^5116^1:7:1
 @q^5166^1:12:0
 @q^5213^2:2:0
 @q^5524^1:7:0
+@q^5636^0:15:0
 @q^5637^1:7:1
 @q^5785^1:7:1
 @q^5847^1:12:0
@@ -297,9 +311,11 @@ GoldScout-export 11^i5z9im4obmdf^25
 @q^7610^2:4:0
 @q^10285^1:7:1
 @q^10639^1:12:0
+@q^11416^0:15:0
 @q^12037^1:7:1
 @q^12184^1:7:1
 @q^12202^1:7:1
+@q^12204^1:7:1
 @q^12205^1:7:1
 @q^14208^2:4:0
 @q^15213^2:2:0
@@ -331,6 +347,7 @@ GoldScout-export 11^i5z9im4obmdf^25
 @m^1438^Teldrassil
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
+@m^1443^Desolace
 @m^1445^Dustwallow Marsh
 @m^1453^Stormwind City
 @c^118^
@@ -1152,6 +1169,10 @@ GoldScout-export 11^i5z9im4obmdf^25
 @a^4457^67:1
 @a^4458^87:1
 @a^4461^67:1
+@a^4655^206:2
+@a^4695^249:4,250:1
+@a^4701^249:1
+@a^12976^193:1,213:1
 @t^681^1:235
 @t^682^5:2103
 @t^686^25:2143
@@ -1184,6 +1205,10 @@ GoldScout-export 11^i5z9im4obmdf^25
 @t^4396^7:1116
 @t^4397^4:229
 @t^4457^1:485
+@t^4655^1:164
+@t^4695^5:641
+@t^4701^1:573
+@t^12976^1:130
 @f^1411^0^1^151^6303:1:1^329:1
 @f^1429^0^70^7^6289:24:24,6291:46:46^269:70
 @f^1440^0^136^130^3827:1:1,6289:52:52,6308:83:83^269:134,270:2
@@ -1205,6 +1230,8 @@ GoldScout-export 11^i5z9im4obmdf^25
 @s^4150^1^2319:1:1
 @s^4151^2^2319:1:1,4234:1:1
 @s^4458^1^
+@s^4700^1^2319:1:1
+@s^4701^1^4304:1:1
 @r^5798^rareelite
 @r^5799^rareelite
 @l^0^enUS
