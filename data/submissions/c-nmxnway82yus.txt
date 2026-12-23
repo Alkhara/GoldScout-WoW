@@ -1,9 +1,10 @@
-GoldScout-export 11^nmxnway82yus^108
+GoldScout-export 11^nmxnway82yus^109
 1493^1^0^50^50^1434^0.2330^0.7194^1^Mok'rash^3985:1:1^
 1494^1^0^52^52^1434^0.3227^0.8253^1^Negolash^3935:1:1,7973:1:1^
 1559^1^0^51^51^1434^0.4062^0.8471^1^King Mukla^^
 1811^1^0^56^58^1422^0.6274^0.8292^1^Plaguewing Vulture^5117:1:1,11420:1:1,12037:1:1,12207:1:1^
 1853^4^0^0^0^0^0.0000^0.0000^0^^12843:2:2,13398:1:1,13938:1:1,13964:1:1,14514:1:1,16667:1:1,16677:1:1,16693:1:1,16727:1:1,19276:1:1,21525:2:2,22433:1:1,248697:1:1^
+1889^1^0^19^19^1421^0.6511^0.7622^1^Dalaran Wizard^^
 2505^13^0^49^50^1425^0.7934^0.6246^13^Saltwater Snapjaw^3712:2:2,4555:3:3,4556:1:1,7973:1:1^
 2522^3^0^50^50^1434^0.3754^0.8172^3^Jaguero Stalker^4580:1:1^
 2640^2^0^46^47^1425^0.6869^0.6927^2^Vilebranch Witch Doctor^9259:1:1^
@@ -35,6 +36,7 @@ GoldScout-export 11^nmxnway82yus^108
 2926^15^0^47^48^1425^0.6214^0.5338^15^Silvermane Stalker^12203:3:3,12208:2:2,262890:1:1^
 2929^21^0^46^47^1425^0.5700^0.5023^21^Savage Owlbeast^4599:1:1,12207:6:6^
 2931^1^0^56^56^1418^0.3623^0.6654^1^Zaricotl^3404:1:1,5117:1:1,10224:1:1,11420:1:1,12207:1:1,282559:1:1^
+3123^1^0^8^10^1411^0.3698^0.5020^1^Bloodtalon Scythemaw^4877:1:1^
 3560^10^0^56^57^2482^0.3287^0.6985^10^Healing Ward^^
 4196^5^0^0^0^1446^0.5542^0.7001^5^Silithid Swarm^^
 4465^4^0^45^46^1425^0.6730^0.6658^4^Vilebranch Warrior^1645:1:1,3940:1:1,9259:1:1^
@@ -437,6 +439,7 @@ GoldScout-export 11^nmxnway82yus^108
 278137^4^0^55^56^2482^0.6571^0.7310^4^Fungal Bloom^^
 @i^765^Silverleaf
 @i^1074^Hard Spider Leg Tip
+@i^1081^Crisp Spider Meat
 @i^1464^Buzzard Talon
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
@@ -448,6 +451,7 @@ GoldScout-export 11^nmxnway82yus^108
 @i^2452^Swiftthistle
 @i^2453^Bruiseweed
 @i^2799^Gorilla Fang
+@i^3182^Spider's Silk
 @i^3208^Conk Hammer of the Eagle
 @i^3357^Liferoot
 @i^3404^Buzzard Wing
@@ -555,6 +559,7 @@ GoldScout-export 11^nmxnway82yus^108
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4877^Stone Arrowhead
 @i^5117^Vibrant Plume
 @i^5120^Long Tail Hair
 @i^5128^Shed Lizard Skin
@@ -663,6 +668,7 @@ GoldScout-export 11^nmxnway82yus^108
 @i^11018^Un'Goro Soil
 @i^11114^Dinosaur Bone
 @i^11116^A Mangled Journal
+@i^11407^Torn Bear Pelt
 @i^11408^Bear Jaw
 @i^11409^Bear Flank
 @i^11410^Savage Bear Claw
@@ -1128,6 +1134,7 @@ GoldScout-export 11^nmxnway82yus^108
 @i^284871^Recipe: Transmute Legionite
 @q^765^1:7:1
 @q^1074^0:15:0
+@q^1081^1:7:1
 @q^1464^0:15:0
 @q^1520^0:15:0
 @q^1645^1:0:0
@@ -1139,6 +1146,7 @@ GoldScout-export 11^nmxnway82yus^108
 @q^2452^1:7:1
 @q^2453^1:7:1
 @q^2799^1:12:0
+@q^3182^1:7:1
 @q^3208^2:2:0
 @q^3357^1:7:1
 @q^3404^1:7:1
@@ -1246,6 +1254,7 @@ GoldScout-export 11^nmxnway82yus^108
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4877^0:15:0
 @q^5117^1:12:0
 @q^5120^0:15:0
 @q^5128^0:15:0
@@ -1354,6 +1363,7 @@ GoldScout-export 11^nmxnway82yus^108
 @q^11018^1:12:0
 @q^11114^1:12:0
 @q^11116^2:15:0
+@q^11407^1:12:0
 @q^11408^0:15:0
 @q^11409^0:15:0
 @q^11410^0:15:0
@@ -1817,10 +1827,12 @@ GoldScout-export 11^nmxnway82yus^108
 @q^282559^0:15:0
 @q^284228^2:4:0
 @q^284871^1:9:0
+@m^1411^Durotar
 @m^1414^Kalimdor
 @m^1417^Arathi Highlands
 @m^1418^Badlands
 @m^1419^Blasted Lands
+@m^1421^Silverpine Forest
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1425^The Hinterlands
@@ -2677,6 +2689,7 @@ GoldScout-export 11^nmxnway82yus^108
 @a^1494^326:1
 @a^1559^328:1
 @a^1811^332:1
+@a^1889^313:1
 @a^2505^196:1,216:1,236:3,256:1,257:1,274:2,275:2,295:2
 @a^2522^327:3
 @a^2640^273:2
@@ -2708,6 +2721,7 @@ GoldScout-export 11^nmxnway82yus^108
 @a^2926^190:2,192:5,210:1,211:2,212:1,254:4
 @a^2929^172:1,190:4,191:2,192:4,210:3,211:4,212:1,230:2
 @a^2931^267:1
+@a^3123^207:1
 @a^3560^226:2,284:1,286:4,287:2,307:1
 @a^4196^271:3,291:2
 @a^4465^253:1,273:3
@@ -2941,6 +2955,8 @@ GoldScout-export 11^nmxnway82yus^108
 @t^12418^2:136
 @t^14340^9:488
 @t^16093^4:143
+@s^2356^1^3730:1:1,11407:1:1
+@s^2565^1^1081:1:1,3182:1:1
 @s^9096^1^16681:1:1
 @s^9819^1^10372:1:1
 @s^10264^1^12609:1:1
