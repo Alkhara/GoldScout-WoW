@@ -1,4 +1,4 @@
-GoldScout-export 11^zcrc8icjyi93^30
+GoldScout-export 11^zcrc8icjyi93^31
 6^26^0^1^2^1429^0.4820^0.3619^26^Koboldgezücht^159:2:2,755:10:10,1367:2:2,1370:1:1,1372:1:1,1374:1:1,1378:1:1,2589:6:6,2649:1:1,2651:1:1,4536:2:2,247834:2:2,247839:4:4^
 38^35^0^3^4^1429^0.5341^0.4876^35^Rohling der Defias^159:1:1,752:11:11,1364:1:1,1367:1:1,1369:1:1,1372:1:1,1376:1:1,2057:1:1,2070:1:1,2210:1:1,2589:10:10,2649:1:1,2650:1:1,2651:2:2,2654:1:1,3363:2:2^
 69^3^0^2^2^1429^0.4988^0.4097^3^Wilder Waldwolf^750:1:1,1370:1:1,1372:1:1,7073:1:1,7074:1:1^
@@ -47,6 +47,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 7274^6^0^0^0^0^0.0000^0.0000^0^^3937:1:1,4338:3:7,4638:1:1,8444:6:6,15618:1:1^
 7275^6^0^0^0^0^0.0000^0.0000^0^^1520:1:1,1645:1:1,4338:1:2,9473:2:2,9474:3:3,9475:1:1,254098:1:1^
 7286^26^0^0^0^0^0.0000^0.0000^0^^1520:1:1,1645:1:1,3928:1:1,4306:1:3,4599:2:2,6149:1:1,8151:4:4^
+7429^50^0^59^60^1452^0.6150^0.6870^50^Frosthagelbewahrer^3945:1:1,8952:2:2,10306:1:1,12026:1:1,12436:5:5,13446:1:1,13817:1:1,13820:1:1,14307:1:1,14798:1:1,262890:3:3^
 7458^13^0^55^56^1452^0.5894^0.3143^13^Eisdistelyeti^8082:1:1,8146:2:2,8766:1:1,258323:4:4^
 7604^6^0^0^0^0^0.0000^0.0000^0^^3927:1:1,4306:1:2,9242:6:6,252846:1:1,274646:4:4,274648:2:2^
 7605^5^0^0^0^0^0.0000^0.0000^0^^3187:1:1,3966:1:1,4020:1:1,4338:1:2^
@@ -69,7 +70,6 @@ GoldScout-export 11^zcrc8icjyi93^30
 8911^1^0^0^0^0^0.0000^0.0000^0^^4787:1:1^
 8956^23^0^47^48^1448^0.5089^0.7997^23^Wutklauenbär^^
 8958^17^0^49^50^1448^0.4362^0.6399^17^Wutklauenraufer^11408:1:1,11515:1:1,14291:1:1,248696:1:1^
-8959^62^0^47^48^1448^0.5258^0.8378^62^Teufelspfotenwolf^^
 8960^5^0^49^50^1448^0.4435^0.6651^5^Teufelspfotenaasfresser^^
 9017^1^0^0^0^0^0.0000^0.0000^0^^11764:1:1^
 9019^1^0^0^0^0^0.0000^0.0000^0^^11933:1:1,11934:1:1,21524:1:1^
@@ -321,6 +321,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @i^3939^Häkelumhang
 @i^3940^Häkelhandschuhe
 @i^3942^Häkelschulterpolster
+@i^3945^Köperstiefel
 @i^3946^Köperarmschienen
 @i^3948^Köperhandschuhe
 @i^3950^Köperschulterpolster
@@ -335,6 +336,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @i^3993^Laminierte Schuppenstiefel
 @i^3994^Laminierte Schuppenarmschienen
 @i^3995^Laminierter Schuppenumhang
+@i^3998^Laminierte Schuppenschulterstücke
 @i^3999^Laminierte Schuppenrüstung
 @i^4001^Doppelverbundkettenstiefel
 @i^4017^Scharfes Kurzschwert
@@ -480,8 +482,10 @@ GoldScout-export 11^zcrc8icjyi93^30
 @i^11999^Leitsteinreifen des Wals
 @i^12015^Sumpfring des Tigers
 @i^12016^Dschungelring des Affen
+@i^12026^Quecksilberanhänger der Konzentration
 @i^12045^Sumpfanhänger des Entgehens
 @i^12382^Schlüssel zur Stadt
+@i^12436^E'ko der Frosthagelriesen
 @i^12469^Verstümmler
 @i^12470^Sandpirscherknöchelschutz
 @i^12583^Schwarzfausts Verdammnissäge
@@ -550,6 +554,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @i^13409^Tränensteinarmschienen der Ausdauer
 @i^13444^Erheblicher Manatrank
 @i^13446^Erheblicher Heiltrank
+@i^13495^Rezept: Großer Frostschutztrank
 @i^13498^Handgefertigte Meisterschmiedgamaschen
 @i^13520^Rezept: Fläschchen mit destillierter Weisheit
 @i^13522^Rezept: Fläschchen mit chromatischem Widerstand
@@ -577,10 +582,12 @@ GoldScout-export 11^zcrc8icjyi93^30
 @i^14258^Blutgewebte Kordel des Wals
 @i^14280^Opulentes Cape des Kanalisierers
 @i^14291^Arachnidenarmreifen der Intelligenz
+@i^14307^Knochenwerfers Krone des Zauberers
 @i^14323^Prächtige Stulpen des Kanalisierers
 @i^14325^Prächtige Schulterklappen des Feuerschutzes
 @i^14330^Ewige Bindungen des Adlers
 @i^14337^Ewige Kordel der Intelligenz
+@i^14458^Elunarische Stiefel
 @i^14461^Elunarischer Handschutz
 @i^14462^Elunarischer Sarong
 @i^14465^Elunarischer Gürtel
@@ -596,6 +603,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @i^14626^Robe des Totenbeschwörers
 @i^14633^Mantel des Totenbeschwörers
 @i^14640^Leichenhafte Handschuhe
+@i^14798^Kampfrauschbrustplatte
 @i^14906^Derber Gürtel des Propheten
 @i^14911^Derbe Stiefel des Wolfs
 @i^14947^Kriegshetzerschild des Affen
@@ -604,7 +612,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @i^15218^Kristallschwert des Zauberers
 @i^15235^Sichelschneide des Bären
 @i^15238^Kriegsherrenaxt des Banditen
-@i^15257^Schienbeinklinge der Bestie
+@i^15257^Schienbeinklinge des Banditen
 @i^15265^Peinbringer der Beweglichkeit
 @i^15267^Schlägerstreitkolben der Heilung
 @i^15272^Schneidenaxt des Banditen
@@ -904,6 +912,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @q^3939^0:4:0
 @q^3940^0:4:0
 @q^3942^0:4:0
+@q^3945^0:4:0
 @q^3946^0:4:0
 @q^3948^0:4:0
 @q^3950^0:4:0
@@ -918,6 +927,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @q^3993^0:4:0
 @q^3994^0:4:0
 @q^3995^0:4:0
+@q^3998^0:4:0
 @q^3999^0:4:0
 @q^4001^0:4:0
 @q^4017^0:2:0
@@ -1063,8 +1073,10 @@ GoldScout-export 11^zcrc8icjyi93^30
 @q^11999^2:4:0
 @q^12015^2:4:0
 @q^12016^2:4:0
+@q^12026^2:4:0
 @q^12045^2:4:0
 @q^12382^2:13:0
+@q^12436^1:12:0
 @q^12469^3:2:0
 @q^12470^3:4:0
 @q^12583^3:2:0
@@ -1133,6 +1145,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @q^13409^3:4:0
 @q^13444^1:0:0
 @q^13446^1:0:0
+@q^13495^2:9:0
 @q^13498^3:4:0
 @q^13520^2:9:0
 @q^13522^2:9:0
@@ -1160,10 +1173,12 @@ GoldScout-export 11^zcrc8icjyi93^30
 @q^14258^2:4:0
 @q^14280^2:4:0
 @q^14291^2:4:0
+@q^14307^2:4:0
 @q^14323^2:4:0
 @q^14325^2:4:0
 @q^14330^2:4:0
 @q^14337^2:4:0
+@q^14458^2:4:0
 @q^14461^2:4:0
 @q^14462^2:4:0
 @q^14465^2:4:0
@@ -1179,6 +1194,7 @@ GoldScout-export 11^zcrc8icjyi93^30
 @q^14626^3:4:0
 @q^14633^3:4:0
 @q^14640^3:4:0
+@q^14798^2:4:0
 @q^14906^2:4:0
 @q^14911^2:4:0
 @q^14947^2:4:0
@@ -2188,12 +2204,12 @@ GoldScout-export 11^zcrc8icjyi93^30
 @a^3560^304:1
 @a^7048^112:1
 @a^7109^348:1
+@a^7429^251:2,252:1,271:10,272:24,273:2,291:2,292:7,293:2
 @a^7458^111:3,130:1,131:3,132:6
 @a^8597^212:1
 @a^8606^212:1
 @a^8956^289:6,309:5,330:2,331:9,370:1
 @a^8958^228:1,248:10,268:6
-@a^8959^289:1,309:2,329:4,330:36,350:18,351:1
 @a^8960^228:1,268:1,269:3
 @a^10717^249:2
 @a^243509^328:1
@@ -2223,11 +2239,11 @@ GoldScout-export 11^zcrc8icjyi93^30
 @t^1794^3:429
 @t^3560^1:13
 @t^7109^1:204
+@t^7429^44:2939
 @t^7458^10:722
 @t^8597^1:1
 @t^8956^23:1558
 @t^8958^16:1308
-@t^8959^61:2942
 @t^8960^5:172
 @t^10717^2:328
 @t^243509^1:238
@@ -2245,4 +2261,5 @@ GoldScout-export 11^zcrc8icjyi93^30
 @t^260444^1:105
 @t^264306^1:73
 @r^8978^rare
+@r^10198^rareelite
 @l^0^deDE
