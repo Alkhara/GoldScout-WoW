@@ -1,4 +1,4 @@
-GoldScout-export 11^xxmixinufefx^42
+GoldScout-export 11^xxmixinufefx^43
 3^2^0^24^24^1431^0.2516^0.3893^2^Flesh Eater^887:1:1,5529:1:1^
 36^11^0^11^12^1436^0.5296^0.4680^11^Harvest Golem^732:4:4,814:2:2,1274:3:3,1497:1:1,3374:1:1,4361:1:1,255007:4:4,255010:1:1^
 40^23^0^6^7^1429^0.4901^0.6922^23^Kobold Miner^159:1:1,772:3:3,773:1:1,1389:1:1,1415:1:1,2212:1:1,2589:7:10,2770:1:2,2773:1:1,4536:2:2,211780:1:1^
@@ -163,6 +163,14 @@ GoldScout-export 11^xxmixinufefx^42
 1732^4^0^0^0^0^0.0000^0.0000^0^^414:1:1^
 1763^1^0^0^0^0^0.0000^0.0000^0^^1156:1:1,273086:1:1^
 1922^1^0^7^8^1429^0.7157^0.6444^1^Gray Forest Wolf^^
+1984^10^0^1^2^1438^0.5922^0.4214^10^Young Thistle Boar^117:3:3,1372:1:1,1378:1:1,2210:2:2,2211:1:1,4865:4:4,7098:5:5^
+1985^7^0^2^3^1438^0.5982^0.3568^7^Thistle Boar^117:2:2,1368:1:1,1370:1:1,1380:1:1,2651:1:1,4865:2:2,7098:6:6^
+1986^20^0^3^4^1438^0.5622^0.2943^20^Webwood Spider^1364:1:1,1366:1:1,1374:1:1,1476:6:6,2650:1:1,2656:2:2,5166:8:8,7100:9:9,7101:9:9,10640:1:1^
+1988^15^0^2^3^1438^0.5643^0.4549^15^Grell^117:2:2,159:2:2,1372:1:1,1376:1:1,1378:2:2,2589:3:3,3297:8:8,3363:1:1,10639:1:1^
+1989^1^0^3^4^1438^0.5956^0.3605^1^Grellkin^^
+1994^1^0^5^5^1438^0.5685^0.2660^1^Githyiss the Vile^7100:1:1,277190:1:1^
+2031^7^0^1^1^1438^0.6178^0.4238^7^Young Nightsaber^1364:1:1,4865:3:3,7073:4:4,7074:2:2^
+2032^7^0^2^2^1438^0.5986^0.3537^7^Mangy Nightsaber^1370:1:1,1380:1:1,2650:1:1,4865:3:3,7073:2:2,7074:2:2^
 2462^2^0^25^25^1431^0.2507^0.3902^2^Flesh Eating Worm^^
 3261^1^0^18^18^1413^0.5297^0.5268^1^Bristleback Thornweaver^^
 3263^1^0^20^20^1413^0.5227^0.5330^1^Bristleback Geomancer^2592:1:2,5075:1:2^
@@ -502,12 +510,15 @@ GoldScout-export 11^xxmixinufefx^42
 @i^1307^Gold Pickup Schedule
 @i^1357^Captain Sander's Treasure Map
 @i^1364^Ragged Leather Vest
+@i^1366^Ragged Leather Pants
 @i^1367^Ragged Leather Boots
+@i^1368^Ragged Leather Gloves
 @i^1370^Ragged Leather Bracers
 @i^1372^Ragged Cloak
 @i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
 @i^1378^Frayed Pants
+@i^1380^Frayed Robe
 @i^1381^A Mysterious Message
 @i^1389^Kobold Mining Mallet
 @i^1399^Magic Candle
@@ -634,6 +645,7 @@ GoldScout-export 11^xxmixinufefx^42
 @i^2886^Crag Boar Rib
 @i^2909^Red Wool Bandana
 @i^2926^Head of Bazil Thredd
+@i^2934^Ruined Leather Scraps
 @i^2957^Journeyman's Vest
 @i^2970^Spellbinder Pants
 @i^2974^Hunting Pants
@@ -660,9 +672,11 @@ GoldScout-export 11^xxmixinufefx^42
 @i^3196^Edged Bastard Sword of Healing
 @i^3214^Warrior's Bracers
 @i^3233^Gnoll Hide Sack
+@i^3297^Fel Moss
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3301^Sharp Canine
+@i^3363^Frayed Belt
 @i^3365^Frayed Bracers
 @i^3373^Patchwork Bracers
 @i^3374^Calico Belt
@@ -730,6 +744,7 @@ GoldScout-export 11^xxmixinufefx^42
 @i^4865^Ruined Pelt
 @i^5075^Blood Shard
 @i^5133^Seeping Gizzard
+@i^5166^Webwood Venom Sac
 @i^5201^Emberstone Staff
 @i^5202^Corsair's Overshirt
 @i^5212^Blazing Wand
@@ -780,6 +795,8 @@ GoldScout-export 11^xxmixinufefx^42
 @i^7079^Globe of Water
 @i^7080^Essence of Water
 @i^7098^Splintered Tusk
+@i^7100^Sticky Ichor
+@i^7101^Bug Eye
 @i^7230^Smite's Mighty Hammer
 @i^7365^Gnoam Sprecklesprocket
 @i^7909^Aquamarine
@@ -844,6 +861,8 @@ GoldScout-export 11^xxmixinufefx^42
 @i^10387^Hyperion Girdle of the Tiger
 @i^10399^Blackened Defias Armor
 @i^10403^Blackened Defias Belt
+@i^10639^Hyacinth Mushroom
+@i^10640^Webwood Ichor
 @i^10803^Blade of the Wretched
 @i^10805^Eater of the Dead
 @i^10807^Kilt of the Atal'ai Prophet
@@ -1086,6 +1105,7 @@ GoldScout-export 11^xxmixinufefx^42
 @i^277175^Corrupted Tangleclaw Shard
 @i^277178^Corrupted Sorrowful Shard
 @i^277179^Corrupted Amethrax Shard
+@i^277190^Fang of Githyiss
 @i^278206^Dreamcaller's Visage
 @i^278210^Moonwake Bands
 @i^278551^Matron's Call
@@ -1198,12 +1218,15 @@ GoldScout-export 11^xxmixinufefx^42
 @q^1307^1:12:0
 @q^1357^1:12:0
 @q^1364^0:4:0
+@q^1366^0:4:0
 @q^1367^0:4:0
+@q^1368^0:4:0
 @q^1370^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
 @q^1376^0:4:0
 @q^1378^0:4:0
+@q^1380^0:4:0
 @q^1381^1:12:0
 @q^1389^1:2:0
 @q^1399^1:0:0
@@ -1330,6 +1353,7 @@ GoldScout-export 11^xxmixinufefx^42
 @q^2886^1:7:1
 @q^2909^1:12:0
 @q^2926^1:12:0
+@q^2934^1:7:1
 @q^2957^2:4:0
 @q^2970^2:4:0
 @q^2974^2:4:0
@@ -1356,9 +1380,11 @@ GoldScout-export 11^xxmixinufefx^42
 @q^3196^2:2:0
 @q^3214^1:4:0
 @q^3233^1:1:0
+@q^3297^1:12:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3301^0:15:0
+@q^3363^0:4:0
 @q^3365^0:4:0
 @q^3373^0:4:0
 @q^3374^0:4:0
@@ -1426,6 +1452,7 @@ GoldScout-export 11^xxmixinufefx^42
 @q^4865^0:15:0
 @q^5075^1:12:0
 @q^5133^0:15:0
+@q^5166^1:12:0
 @q^5201^3:2:0
 @q^5202^3:4:0
 @q^5212^2:2:0
@@ -1476,6 +1503,8 @@ GoldScout-export 11^xxmixinufefx^42
 @q^7079^1:7:1
 @q^7080^2:7:1
 @q^7098^0:15:0
+@q^7100^0:15:0
+@q^7101^0:15:0
 @q^7230^3:2:0
 @q^7365^1:12:0
 @q^7909^2:7:1
@@ -1540,6 +1569,8 @@ GoldScout-export 11^xxmixinufefx^42
 @q^10387^2:4:0
 @q^10399^3:4:0
 @q^10403^3:4:0
+@q^10639^1:12:0
+@q^10640^1:12:0
 @q^10803^3:2:0
 @q^10805^3:2:0
 @q^10807^3:4:0
@@ -1782,6 +1813,7 @@ GoldScout-export 11^xxmixinufefx^42
 @q^277175^3:15:0
 @q^277178^3:15:0
 @q^277179^3:15:0
+@q^277190^1:12:0
 @q^278206^4:4:0
 @q^278210^4:4:0
 @q^278551^4:2:0
@@ -1841,6 +1873,7 @@ GoldScout-export 11^xxmixinufefx^42
 @m^1431^Duskwood
 @m^1433^Redridge Mountains
 @m^1436^Westfall
+@m^1438^Teldrassil
 @m^1451^Silithus
 @m^1452^Winterspring
 @m^1453^Stormwind City
@@ -2850,6 +2883,14 @@ GoldScout-export 11^xxmixinufefx^42
 @a^1426^186:2,205:2
 @a^1718^266:1,267:4,286:1
 @a^1922^254:1
+@a^1984^171:6,172:4
+@a^1985^132:1,151:5,152:1
+@a^1986^91:1,111:11,130:1,131:7
+@a^1988^171:3,172:1,191:11
+@a^1989^151:1
+@a^1994^111:1
+@a^2031^172:7
+@a^2032^132:1,151:4,152:2
 @a^2462^145:2
 @a^3261^210:1
 @a^3263^210:1
@@ -3008,6 +3049,14 @@ GoldScout-export 11^xxmixinufefx^42
 @t^1426^4:449
 @t^1718^6:295
 @t^1922^1:313
+@t^1984^9:122
+@t^1985^7:233
+@t^1986^20:1014
+@t^1988^15:527
+@t^1989^1:19
+@t^1994^1:47
+@t^2031^7:88
+@t^2032^7:92
 @t^2462^2:35
 @t^3261^1:46
 @t^3263^1:75
@@ -3040,6 +3089,9 @@ GoldScout-export 11^xxmixinufefx^42
 @t^272291^3:299
 @f^1426^0^76^1^2455:2:2,6289:28:28,6291:46:46^167:76
 @f^1455^0^108^75^6289:67:67,6291:23:23,6308:18:18^69:108
+@s^1984^4^2934:4:4
+@s^1985^7^2934:7:7
+@s^2031^6^2934:6:6
 @s^4328^1^4234:1:2
 @s^4334^2^4304:2:4
 @s^5277^3^4304:2:2,15412:1:1

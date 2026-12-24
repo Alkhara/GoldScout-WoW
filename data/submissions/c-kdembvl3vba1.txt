@@ -1,4 +1,4 @@
-GoldScout-export 9^kdembvl3vba1^11
+GoldScout-export 11^kdembvl3vba1^12
 92^3^0^39^40^1418^0.1320^0.3465^3^Rock Elemental^4552:1:1,4627:3:3,4784:2:2^
 667^13^0^39^40^1434^0.4606^0.3591^13^Skullsplitter Warrior^1520:3:3,1524:4:4,1708:1:1,1710:1:1,2744:1:1,2748:1:1,2750:1:1,3771:1:1,4306:4:6,4338:1:1,8151:1:1,8153:1:3^
 669^2^0^42^42^1434^0.4741^0.3985^2^Skullsplitter Hunter^1520:1:1^
@@ -275,6 +275,7 @@ GoldScout-export 9^kdembvl3vba1^11
 11559^1^0^40^40^2652^0.3173^0.2407^1^Outcast Necromancer^4306:1:3^
 11560^8^0^38^39^2652^0.3216^0.3023^8^Centaur Spectre^15849:8:8^
 11561^29^0^37^42^2652^0.3271^0.2536^29^Undead Ravager^1710:1:1,4306:9:21,4338:2:2,4607:1:1,213543:1:1^
+11744^39^0^55^57^1451^0.1973^0.2749^39^Dust Stormer^7069:16:16,7081:11:11,7082:10:10,14295:1:1,15181:1:1,15271:1:1,248698:1:1,248713:1:1^
 12046^1^0^49^49^1446^0.4130^0.5760^1^Gor'marok the Ravager^^
 12902^1^0^0^0^0^0.0000^0.0000^0^^4306:1:1,273841:1:1^
 12922^6^0^38^43^1434^0.2910^0.8329^5^Imp Minion^^
@@ -521,7 +522,10 @@ GoldScout-export 9^kdembvl3vba1^11
 @i^6911^Moss Cinch
 @i^7067^Elemental Earth
 @i^7068^Elemental Fire
+@i^7069^Elemental Air
 @i^7075^Core of Earth
+@i^7081^Breath of Wind
+@i^7082^Essence of Air
 @i^7091^Pattern: Truefaith Gloves
 @i^7360^Pattern: Dark Leather Gloves
 @i^7479^Ranger Helm of the Gorilla
@@ -635,6 +639,7 @@ GoldScout-export 9^kdembvl3vba1^11
 @i^14260^Bloodwoven Bracers of the Eagle
 @i^14266^Bloodwoven Pads of the Prophet
 @i^14270^Gaea's Cloak of the Owl
+@i^14295^Arachnidian Legguards of Intellect
 @i^14373^Sanguine Belt
 @i^14376^Sanguine Cape
 @i^14377^Sanguine Handwraps
@@ -652,11 +657,13 @@ GoldScout-export 9^kdembvl3vba1^11
 @i^14946^Warbringer's Spaulders of the Tiger
 @i^15161^Imposing Belt of the Eagle
 @i^15163^Imposing Bracers of Strength
+@i^15181^Praetorian Boots of Intellect
 @i^15213^Mercenary Blade of the Boar
 @i^15215^Furious Falchion of the Eagle
 @i^15241^Battle Knife of Stamina
 @i^15249^Polished Zweihander of Frost Protection
 @i^15251^Headstriker Sword of the Bandit
+@i^15271^Colossal Great Axe of the Physician
 @i^15375^Wolf Rider's Shoulder Pads of the Bandit
 @i^15503^Outrunner's Legguards of Power
 @i^15552^Thick Scale Shield of the Champion
@@ -696,10 +703,12 @@ GoldScout-export 9^kdembvl3vba1^11
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248697^Waylaid Crate: Artisan Ore
+@i^248698^Waylaid Crate: Artisan Textiles
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248709^Waylaid Crate: Expert Ingots
 @i^248710^Waylaid Crate: Expert Parts
 @i^248711^Waylaid Crate: Artisan Fabrics
+@i^248713^Waylaid Crate: Artisan Parts
 @i^251350^Plans: Veteran's Chain Helm
 @i^251395^Plans: Shining Mithril Helm
 @i^251400^Plans: Warder's Boots
@@ -983,7 +992,10 @@ GoldScout-export 9^kdembvl3vba1^11
 @q^6911^3:4:0
 @q^7067^1:7:1
 @q^7068^1:7:1
+@q^7069^1:7:1
 @q^7075^1:7:1
+@q^7081^1:7:1
+@q^7082^2:7:1
 @q^7091^2:9:0
 @q^7360^2:9:0
 @q^7479^2:4:0
@@ -1097,6 +1109,7 @@ GoldScout-export 9^kdembvl3vba1^11
 @q^14260^2:4:0
 @q^14266^2:4:0
 @q^14270^2:4:0
+@q^14295^2:4:0
 @q^14373^2:4:0
 @q^14376^2:4:0
 @q^14377^2:4:0
@@ -1114,11 +1127,13 @@ GoldScout-export 9^kdembvl3vba1^11
 @q^14946^2:4:0
 @q^15161^2:4:0
 @q^15163^2:4:0
+@q^15181^2:4:0
 @q^15213^2:2:0
 @q^15215^2:2:0
 @q^15241^2:2:0
 @q^15249^2:2:0
 @q^15251^2:2:0
+@q^15271^2:2:0
 @q^15375^2:4:0
 @q^15503^2:4:0
 @q^15552^2:4:0
@@ -1158,10 +1173,12 @@ GoldScout-export 9^kdembvl3vba1^11
 @q^248693^1:0:1
 @q^248694^1:0:1
 @q^248697^1:0:1
+@q^248698^1:0:1
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^248710^2:0:1
 @q^248711^2:0:1
+@q^248713^2:0:1
 @q^251350^3:9:0
 @q^251395^3:9:0
 @q^251400^3:9:0
@@ -1215,6 +1232,7 @@ GoldScout-export 9^kdembvl3vba1^11
 @m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1449^Un'Goro Crater
+@m^1451^Silithus
 @m^1453^Stormwind City
 @m^2652^Shen'dralas
 @c^118^
@@ -2167,6 +2185,7 @@ GoldScout-export 9^kdembvl3vba1^11
 @a^11559^86:1
 @a^11560^126:8
 @a^11561^46:1,66:1,86:13,87:1,105:2,106:5,107:1,126:5
+@a^11744^63:1,83:3,84:3,103:11,104:10,123:7,124:4
 @a^12046^228:1
 @a^12922^325:3,326:1,345:1
 @a^253272^106:1,126:1
@@ -2231,6 +2250,7 @@ GoldScout-export 9^kdembvl3vba1^11
 @t^9165^1:78
 @t^9683^2:297
 @t^10928^1:26
+@t^11744^35:4213
 @t^12046^1:425
 @t^12922^1:554
 @l^0^enUS

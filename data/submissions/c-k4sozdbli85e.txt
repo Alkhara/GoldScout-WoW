@@ -1,4 +1,4 @@
-GoldScout-export 11^k4sozdbli85e^37
+GoldScout-export 11^k4sozdbli85e^38
 205^11^0^28^29^1431^0.6330^0.4698^11^Nightbane Dark Runner^1205:1:1,1705:1:1,1785:1:1,1786:1:1,5635:1:1^
 206^9^0^29^30^1431^0.5768^0.7729^9^Nightbane Vile Fang^1809:1:1,3385:1:1,5637:2:2,248689:1:1^
 210^2^0^26^27^1431^0.2553^0.3257^2^Bone Chewer^884:1:1,1129:1:1,4306:1:1,211855:1:1^
@@ -291,6 +291,12 @@ GoldScout-export 11^k4sozdbli85e^37
 16093^2^0^60^60^1455^0.4118^0.5321^2^Spectral Stalker^^
 203138^9^0^48^49^1427^0.2808^0.8576^8^Anvilrage Overseer^4020:1:1,8766:2:2,8950:1:1,11446:1:1,11754:1:1,14047:4:11^
 222525^2^0^0^0^0^0.0000^0.0000^0^^14047:1:2,14478:1:1,221314:1:1^
+244525^2^0^55^56^2482^0.7489^0.4481^2^Hyjal Bear^11408:2:2^
+248041^3^0^56^57^2482^0.7486^0.3779^3^Hyjal Stag^5120:1:1,5471:2:2,5566:1:1^
+249474^2^0^57^57^2482^0.7342^0.3146^2^Rustleaf Fox^4583:2:2^
+249490^2^0^58^59^2482^0.7333^0.3154^2^Wildbreath Chimaerok^6444:2:2^
+249491^4^0^58^59^2482^0.7680^0.4071^4^Mountain Squallclimber^5117:1:1,10450:1:1,11420:1:1,15420:3:8^
+249493^4^0^58^59^2482^0.7263^0.3166^4^Nightsaber Guardian^1688:1:1,4580:2:2,4581:1:1,12202:4:4^
 259867^1^0^0^0^0^0.0000^0.0000^0^^277172:1:1,278666:1:1^
 260152^2^0^0^0^0^0.0000^0.0000^0^^13816:1:1,14979:1:1,17202:1:1^
 260325^1^0^0^0^0^0.0000^0.0000^0^^273027:1:1^
@@ -438,8 +444,12 @@ GoldScout-export 11^k4sozdbli85e^37
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
+@i^5117^Vibrant Plume
+@i^5120^Long Tail Hair
+@i^5471^Stag Meat
 @i^5524^Thick-shelled Clam
 @i^5529^Tomb Dust
+@i^5566^Broken Antler
 @i^5635^Sharp Claw
 @i^5637^Large Fang
 @i^5758^Mithril Lockbox
@@ -586,13 +596,16 @@ GoldScout-export 11^k4sozdbli85e^37
 @i^10380^Commander's Gauntlets of the Champion
 @i^10385^Hyperion Greaves of the Eagle
 @i^10386^Hyperion Gauntlets of Strength
+@i^10450^Undamaged Hippogryph Feather
 @i^11078^Relic Coffer Key
 @i^11384^Broken Basilisk Teeth
 @i^11385^Basilisk Scale
+@i^11408^Bear Jaw
 @i^11409^Bear Flank
 @i^11410^Savage Bear Claw
 @i^11411^Large Bear Bone
 @i^11416^Delicate Ribcage
+@i^11420^Elegant Writing Tool
 @i^11446^A Crumpled Up Note
 @i^11464^Marshal Windsor's Lost Information
 @i^11465^Marshal Windsor's Lost Information
@@ -785,6 +798,7 @@ GoldScout-export 11^k4sozdbli85e^37
 @i^15281^Glowstar Rod of the Whale
 @i^15324^Burnside Rifle of the Beast
 @i^15325^Sharpshooter Harquebus of Defense
+@i^15420^Ironfeather
 @i^15540^Wicked Chain Helmet of the Boar
 @i^15765^Pattern: Runic Leather Pants
 @i^15894^Bristlebark Buckler
@@ -908,6 +922,7 @@ GoldScout-export 11^k4sozdbli85e^37
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^248713^Waylaid Crate: Artisan Parts
+@i^248825^Fel Leather
 @i^249521^Formula: Dormant Heart of the Mountain
 @i^249524^Formula: Enchant Bracer - Superior Agility
 @i^251451^Plans: Stalwart Helm
@@ -1070,8 +1085,12 @@ GoldScout-export 11^k4sozdbli85e^37
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
+@q^5117^1:12:0
+@q^5120^0:15:0
+@q^5471^1:7:1
 @q^5524^1:7:0
 @q^5529^0:15:0
+@q^5566^0:15:0
 @q^5635^1:7:1
 @q^5637^1:7:1
 @q^5758^2:15:0
@@ -1218,13 +1237,16 @@ GoldScout-export 11^k4sozdbli85e^37
 @q^10380^2:4:0
 @q^10385^2:4:0
 @q^10386^2:4:0
+@q^10450^1:12:0
 @q^11078^1:13:0
 @q^11384^0:15:0
 @q^11385^0:15:0
+@q^11408^0:15:0
 @q^11409^0:15:0
 @q^11410^0:15:0
 @q^11411^0:2:0
 @q^11416^0:15:0
+@q^11420^0:15:0
 @q^11446^1:12:0
 @q^11464^1:12:0
 @q^11465^1:12:0
@@ -1417,6 +1439,7 @@ GoldScout-export 11^k4sozdbli85e^37
 @q^15281^2:2:0
 @q^15324^2:2:0
 @q^15325^2:2:0
+@q^15420^1:7:1
 @q^15540^2:4:0
 @q^15765^2:9:0
 @q^15894^2:4:0
@@ -1540,6 +1563,7 @@ GoldScout-export 11^k4sozdbli85e^37
 @q^248711^2:0:1
 @q^248712^2:0:1
 @q^248713^2:0:1
+@q^248825^1:7:1
 @q^249521^3:9:0
 @q^249524^2:9:0
 @q^251451^4:9:0
@@ -1591,6 +1615,7 @@ GoldScout-export 11^k4sozdbli85e^37
 @m^1452^Winterspring
 @m^1453^Stormwind City
 @m^1455^Ironforge
+@m^2482^Mount Hyjal
 @c^118^
 @c^724^
 @c^733^
@@ -3186,6 +3211,12 @@ GoldScout-export 11^k4sozdbli85e^37
 @a^16043^227:1
 @a^16093^208:1,227:1
 @a^203138^325:2,345:5,346:1
+@a^244525^175:1,194:1
+@a^248041^134:1,155:1,174:1
+@a^249474^134:2
+@a^249490^93:1,155:1
+@a^249491^115:1,175:1,195:1,196:1
+@a^249493^114:1,134:3
 @a^271334^131:1,152:1
 @a^271336^113:1
 @a^272284^264:1
@@ -3251,6 +3282,12 @@ GoldScout-export 11^k4sozdbli85e^37
 @t^8890^2:208
 @t^16043^1:52
 @t^203138^8:1397
+@t^244525^1:66
+@t^248041^3:202
+@t^249474^2:101
+@t^249490^2:107
+@t^249491^4:279
+@t^249493^4:133
 @t^271334^2:159
 @t^272284^1:314
 @s^8602^1^8170:1:1
@@ -3259,4 +3296,10 @@ GoldScout-export 11^k4sozdbli85e^37
 @s^10220^1^8170:1:5
 @s^10221^9^4304:5:7,8170:3:3,8171:1:1
 @s^10268^3^8170:3:10
+@s^244525^4^8170:1:1,248825:3:3
+@s^248041^5^8170:3:3,248825:2:2
+@s^249474^4^8170:2:2,248825:2:2
+@s^249490^2^8170:1:2,248825:1:1
+@s^249491^5^8170:1:1,248825:4:4
+@s^249493^6^8170:1:1,8171:2:2,248825:3:3
 @l^0^enUS
