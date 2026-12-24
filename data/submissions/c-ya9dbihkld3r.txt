@@ -1,4 +1,4 @@
-GoldScout-export 11^ya9dbihkld3r^10
+GoldScout-export 11^ya9dbihkld3r^11
 92^34^0^39^40^1418^0.1419^0.3494^34^Rock Elemental^4553:14:14,4627:3:3,4784:6:6,5011:1:1,7067:6:6,7912:5:9,8150:6:6,15929:1:1,213543:1:1^
 587^3^0^33^34^1434^0.3017^0.1809^3^Bloodscalp Warrior^3771:1:1,3816:1:1^
 674^12^0^40^41^1434^0.4146^0.4239^12^Venture Co. Strip Miner^1630:4:4,2750:1:1,3771:2:2,3917:8:8,4306:2:2,4338:1:1^
@@ -124,10 +124,14 @@ GoldScout-export 11^ya9dbihkld3r^10
 255069^2^0^0^0^1416^0.0000^0.0000^0^^^
 255070^1^0^0^0^1416^0.0000^0.0000^0^^1806:1:1^
 255072^3^0^0^0^1416^0.0000^0.0000^0^^2766:1:1,248707:1:1^
+255851^8^0^38^39^2548^0.6954^0.3163^8^Mature Paletusk^769:2:2,3403:2:2,213545:1:1,268632:6:6^
+259046^1^0^38^39^2548^0.6079^0.4154^1^Freshwater Crocolisk^268632:1:1^
 262397^23^0^36^38^1434^0.2302^0.2668^23^Brinescale Skirmisher^2725:1:1,2732:1:1,2738:1:1,2742:1:1,3787:1:1,5524:7:7,17058:5:5,213546:1:1,270305:10:10^
 266357^1^0^36^36^1416^0.6328^0.4530^1^Barton^2592:1:1^
+266862^4^0^33^34^2548^0.6960^0.2638^4^Juvenile Paletusk^3801:1:1,268632:3:3^
 269134^7^0^0^0^1416^0.0000^0.0000^0^^1785:1:1^
 269756^1^0^42^42^1418^0.3805^0.4714^1^Malevolent Mirage^262889:1:1,278744:1:1^
+@i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
 @i^785^Mageroyal
 @i^1081^Crisp Spider Meat
@@ -172,6 +176,7 @@ GoldScout-export 11^ya9dbihkld3r^10
 @i^2816^Death Speaker Scepter
 @i^2838^Heavy Stone
 @i^3385^Lesser Mana Potion
+@i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
 @i^3456^Dog Whistle
 @i^3626^Head of Baron Vardus
@@ -305,6 +310,7 @@ GoldScout-export 11^ya9dbihkld3r^10
 @i^252814^Pattern: Brawler's Leather Helm
 @i^255723^Manual: Greater Healing Potion
 @i^262889^Sealed Expert's Writ
+@i^268632^Beast Entrails
 @i^270305^Brinescale Trident
 @i^273041^Slitherwrap Girdle
 @i^273047^Unstable Crystalline Shoulderpads
@@ -316,6 +322,7 @@ GoldScout-export 11^ya9dbihkld3r^10
 @i^276160^Mana Fragment
 @i^278515^Mus'hale's Stolen Supplies
 @i^278744^Mirage Mirror
+@q^769^1:7:1
 @q^770^0:15:0
 @q^785^1:7:1
 @q^1081^1:7:1
@@ -360,6 +367,7 @@ GoldScout-export 11^ya9dbihkld3r^10
 @q^2816^3:2:0
 @q^2838^1:7:1
 @q^3385^1:0:0
+@q^3403^0:15:0
 @q^3404^1:7:1
 @q^3456^3:4:0
 @q^3626^1:12:0
@@ -493,6 +501,7 @@ GoldScout-export 11^ya9dbihkld3r^10
 @q^252814^3:9:0
 @q^255723^2:9:0
 @q^262889^3:0:0
+@q^268632^1:12:0
 @q^270305^1:12:0
 @q^273041^3:4:0
 @q^273047^3:4:0
@@ -514,6 +523,7 @@ GoldScout-export 11^ya9dbihkld3r^10
 @m^1441^Thousand Needles
 @m^1445^Dustwallow Marsh
 @m^1456^Thunder Bluff
+@m^2548^Riverglades
 @c^118^
 @c^724^
 @c^733^
@@ -1313,8 +1323,11 @@ GoldScout-export 11^ya9dbihkld3r^10
 @a^9377^354:1
 @a^13602^186:1
 @a^14492^227:1
+@a^255851^113:1,133:1,134:6
+@a^259046^172:1
 @a^262397^84:4,104:19
 @a^266357^192:1
+@a^266862^113:3,114:1
 @a^269756^187:1
 @t^92^34:1298
 @t^587^3:134
