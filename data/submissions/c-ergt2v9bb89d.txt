@@ -1,4 +1,4 @@
-GoldScout-export 11^ergt2v9bb89d^88
+GoldScout-export 11^ergt2v9bb89d^90
 92^15^0^39^40^1418^0.4231^0.8128^15^Rock Elemental^4552:3:3,4553:5:5,4784:8:8,7067:3:3,7483:1:1,7848:5:5,7912:5:8,8150:1:1^
 587^3^0^33^34^1434^0.3021^0.1895^3^Bloodscalp Warrior^1519:2:2,1708:1:1,4306:2:2,4338:1:1^
 588^12^0^34^35^1434^0.2509^0.1158^12^Bloodscalp Scout^1519:4:4,2592:1:2,2738:1:1,3771:1:1,4306:1:1,8747:1:1^
@@ -543,6 +543,8 @@ GoldScout-export 11^ergt2v9bb89d^88
 203138^0^1^48^49^0^0.0000^0.0000^0^Anvilrage Overseer^^4602:1:1,16884:1:1
 222525^1^1^0^0^0^0.0000^0.0000^0^^14047:1:2,221314:1:1,274964:1:1^16884:1:1
 237736^2^4^50^51^1447^0.4352^0.2499^2^Blackmaw Shaman^4602:1:1^5430:1:1,19775:1:1
+244525^2^0^55^56^2482^0.8018^0.7050^2^Hyjal Bear^11408:1:1,11409:1:1,11410:1:1^
+248041^5^0^56^57^2482^0.7677^0.7537^5^Hyjal Stag^5120:3:3,5471:2:2,5566:1:1,251641:2:2,281015:1:1^
 252711^7^0^42^43^2652^0.4388^0.3436^7^Decrepit Pylon Protector^260348:1:1,260349:1:1,260350:1:1,260351:1:1,260352:1:1,260353:1:1,260354:1:1^
 253274^0^1^45^45^0^0.0000^0.0000^0^Magram Necrokhan^^
 253524^2^0^42^43^2652^0.6919^0.2424^2^Bristleback Nomad^4338:1:1^
@@ -797,6 +799,7 @@ GoldScout-export 11^ergt2v9bb89d^88
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
+@i^5120^Long Tail Hair
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5374^Small Pocket Watch
@@ -808,8 +811,10 @@ GoldScout-export 11^ergt2v9bb89d^88
 @i^5432^Hickory Pipe
 @i^5433^Rag Doll
 @i^5435^Shiny Dinglehopper
+@i^5471^Stag Meat
 @i^5516^Threshadon Fang
 @i^5524^Thick-shelled Clam
+@i^5566^Broken Antler
 @i^5569^Seaweed
 @i^5637^Large Fang
 @i^5758^Mithril Lockbox
@@ -882,6 +887,7 @@ GoldScout-export 11^ergt2v9bb89d^88
 @i^8153^Wildvine
 @i^8169^Thick Hide
 @i^8170^Rugged Leather
+@i^8171^Rugged Hide
 @i^8250^Imperial Red Mantle
 @i^8251^Imperial Red Pants
 @i^8253^Imperial Red Sash
@@ -1247,6 +1253,8 @@ GoldScout-export 11^ergt2v9bb89d^88
 @i^248710^Waylaid Crate: Expert Parts
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^248713^Waylaid Crate: Artisan Parts
+@i^248825^Fel Leather
+@i^249428^Pristine Hide
 @i^250370^Recipe: Elixir of Fortitude
 @i^251399^Plans: Sentinel's Boots
 @i^251404^Plans: Sentinel's Gloves
@@ -1254,6 +1262,7 @@ GoldScout-export 11^ergt2v9bb89d^88
 @i^251406^Plans: Prefect's Gloves
 @i^251444^Plans: Blessed Plate Belt
 @i^251467^Plans: Thorium Poleaxe
+@i^251641^Hyjal Venison Cut
 @i^252846^Pattern: Skycaller's Leather Shoes
 @i^252869^Pattern: Warden's Leather Gauntlets
 @i^252882^Pattern: Tooled Leather Crown
@@ -1517,6 +1526,7 @@ GoldScout-export 11^ergt2v9bb89d^88
 @q^5115^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
+@q^5120^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5374^0:15:0
@@ -1528,8 +1538,10 @@ GoldScout-export 11^ergt2v9bb89d^88
 @q^5432^0:15:0
 @q^5433^0:15:0
 @q^5435^0:15:0
+@q^5471^1:7:1
 @q^5516^0:2:0
 @q^5524^1:7:0
+@q^5566^0:15:0
 @q^5569^0:15:0
 @q^5637^1:7:1
 @q^5758^2:15:0
@@ -1602,6 +1614,7 @@ GoldScout-export 11^ergt2v9bb89d^88
 @q^8153^1:7:1
 @q^8169^1:7:1
 @q^8170^1:7:1
+@q^8171^1:7:1
 @q^8250^2:4:0
 @q^8251^2:4:0
 @q^8253^2:4:0
@@ -1967,6 +1980,8 @@ GoldScout-export 11^ergt2v9bb89d^88
 @q^248710^2:0:1
 @q^248712^2:0:1
 @q^248713^2:0:1
+@q^248825^1:7:1
+@q^249428^2:7:1
 @q^250370^1:9:0
 @q^251399^3:9:0
 @q^251404^3:9:0
@@ -1974,6 +1989,7 @@ GoldScout-export 11^ergt2v9bb89d^88
 @q^251406^3:9:0
 @q^251444^2:9:0
 @q^251467^3:9:0
+@q^251641^1:12:0
 @q^252846^3:9:0
 @q^252869^3:9:0
 @q^252882^2:9:0
@@ -2080,6 +2096,7 @@ GoldScout-export 11^ergt2v9bb89d^88
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
 @m^1451^Silithus
+@m^2482^Mount Hyjal
 @m^2548^Riverglades
 @m^2652^Shen'dralas
 @c^118^
@@ -3197,6 +3214,8 @@ GoldScout-export 11^ergt2v9bb89d^88
 @a^15200^145:2
 @a^15213^73:2,93:3
 @a^237736^88:1,108:1
+@a^244525^275:1,296:1
+@a^248041^295:1,315:4
 @a^252711^128:6,148:1
 @a^253524^93:1,114:1
 @a^253526^94:1
@@ -3374,6 +3393,8 @@ GoldScout-export 11^ergt2v9bb89d^88
 @t^15200^2:76
 @t^15213^5:413
 @t^237736^1:19
+@t^244525^1:118
+@t^248041^5:379
 @t^252711^6:218
 @t^253524^1:493
 @t^253526^1:55
@@ -3399,8 +3420,11 @@ GoldScout-export 11^ergt2v9bb89d^88
 @s^1815^1^15419:1:1
 @s^8957^4^4304:1:1,8170:2:2,11512:2:2,15419:1:1
 @s^8961^7^4304:1:1,8170:6:6,11512:5:5
+@s^11724^1^20499:1:2
 @s^11735^18^4304:2:2,8169:1:1,8170:9:9,15408:6:10
 @s^11736^9^4304:1:1,8170:4:4,15408:4:5
 @s^11737^15^4304:1:1,8170:10:10,15408:4:6
 @s^13136^31^20498:10:14,20499:14:22,20500:7:7
+@s^244525^8^8170:3:3,248825:5:5
+@s^248041^5^8170:1:1,8171:1:1,248825:2:2,249428:1:2
 @l^0^enUS
