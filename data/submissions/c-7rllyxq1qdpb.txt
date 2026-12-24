@@ -1,4 +1,4 @@
-GoldScout-export 11^7rllyxq1qdpb^103
+GoldScout-export 11^7rllyxq1qdpb^104
 92^1^0^39^39^1418^0.1629^0.3568^1^Rock Elemental^4553:1:1,7848:1:1^
 232^2^0^23^23^1424^0.3385^0.3487^2^Farmer Ray^1774:1:1,2592:1:2,248687:1:1^
 587^1^0^34^34^1434^0.3259^0.1397^1^Bloodscalp Warrior^1519:1:1,4306:1:1^
@@ -503,6 +503,11 @@ GoldScout-export 11^7rllyxq1qdpb^103
 5258^6^0^43^44^1444^0.7104^0.5575^6^Woodpaw Alpha^4306:2:3,4338:1:1^
 5278^10^0^43^45^1444^0.6843^0.4781^10^Sprite Darter^4402:2:2,4460:1:1,6444:1:1,8146:1:1,9369:7:11,11474:1:1^
 5286^1^0^40^41^1444^0.7241^0.4304^1^Longtooth Runner^^
+5292^5^0^43^44^1444^0.5333^0.5696^5^Feral Scar Yeti^8973:2:2^
+5293^15^0^45^46^1444^0.5159^0.5960^15^Hulking Feral Scar^4599:1:1,8146:2:2,8973:4:4^
+5295^9^0^44^45^1444^0.5172^0.5863^9^Enraged Feral Scar^8146:1:1,8973:4:4^
+5300^1^0^43^43^1444^0.5603^0.6191^1^Frayfeather Hippogryph^^
+5305^3^0^45^46^1444^0.5551^0.7235^3^Frayfeather Skystormer^^
 5425^1^0^41^42^1446^0.6573^0.2008^1^Starving Blisterpaw^4583:1:1,12203:1:1,12208:1:1^
 5477^1^0^39^39^1435^0.3723^0.3813^1^Noboru the Cudgel^4306:1:3,6196:1:1^
 5648^5^0^0^0^0^0.0000^0.0000^0^^1520:2:2,3964:1:1,4306:1:2,9243:1:1,9523:1:1^
@@ -1345,6 +1350,7 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
+@i^5117^Vibrant Plume
 @i^5118^Large Flat Tooth
 @i^5120^Long Tail Hair
 @i^5123^Steel Arrowhead
@@ -1541,6 +1547,7 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @i^8749^Crochet Hat
 @i^8750^Thick Leather Hat
 @i^8751^Overlinked Coif
+@i^8973^Thick Yeti Hide
 @i^9234^Tiara of the Deep
 @i^9237^Woodpaw Gnoll Mane
 @i^9238^Uncracked Scarab Shell
@@ -1637,6 +1644,7 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @i^11407^Torn Bear Pelt
 @i^11408^Bear Jaw
 @i^11416^Delicate Ribcage
+@i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
 @i^11474^Sprite Darter Egg
 @i^11970^Spinel Ring of Regeneration
@@ -1795,6 +1803,7 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
+@i^248698^Waylaid Crate: Artisan Textiles
 @i^248702^Waylaid Crate: Apprentice Fabrics
 @i^248703^Waylaid Crate: Apprentice Ingots
 @i^248705^Waylaid Crate: Journeyman Fabrics
@@ -2523,6 +2532,7 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @q^5114^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
+@q^5117^1:12:0
 @q^5118^0:15:0
 @q^5120^0:15:0
 @q^5123^0:15:0
@@ -2719,6 +2729,7 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @q^8749^0:4:0
 @q^8750^0:4:0
 @q^8751^0:4:0
+@q^8973^1:12:0
 @q^9234^1:12:0
 @q^9237^1:12:0
 @q^9238^1:12:0
@@ -2815,6 +2826,7 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @q^11407^1:12:0
 @q^11408^0:15:0
 @q^11416^0:15:0
+@q^11417^0:15:0
 @q^11418^0:15:0
 @q^11474^1:15:0
 @q^11970^2:4:0
@@ -2973,6 +2985,7 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^248698^1:0:1
 @q^248702^2:0:1
 @q^248703^2:0:1
 @q^248705^2:0:1
@@ -5346,6 +5359,11 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @a^5258^213:1,233:1,234:4
 @a^5278^193:9,194:1
 @a^5286^174:1
+@a^5292^230:4,231:1
+@a^5293^230:8,250:7
+@a^5295^230:8,250:1
+@a^5300^251:1
+@a^5305^290:1,291:2
 @a^5425^93:1
 @a^5477^147:1
 @a^5836^31:1
@@ -5597,6 +5615,11 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @t^5255^3:342
 @t^5258^2:125
 @t^5278^9:541
+@t^5292^5:185
+@t^5293^15:676
+@t^5295^9:250
+@t^5300^1:179
+@t^5305^2:100
 @t^5477^1:54
 @t^6020^1:672
 @t^6494^1:2
@@ -5649,6 +5672,9 @@ GoldScout-export 11^7rllyxq1qdpb^103
 @s^4863^2^1701:1:1,1702:1:1
 @s^5268^1^11408:1:1
 @s^5286^1^12203:1:1
+@s^5293^2^4599:1:1,8146:1:1
+@s^5300^1^5829:1:1
+@s^5305^3^5117:1:1,5829:1:1,11417:1:1,11418:1:1,248698:1:1
 @s^5649^1^4637:1:1
 @s^7269^5^6300:2:2,6302:3:3
 @s^7405^11^12037:10:10,19936:1:1,19937:1:1
