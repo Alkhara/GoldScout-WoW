@@ -1,4 +1,4 @@
-GoldScout-export 11^95bh44p9dbcp^22
+GoldScout-export 11^95bh44p9dbcp^23
 667^4^5^39^40^1434^0.4561^0.3277^4^Guerrero Machacacráneos^1520:3:3,1524:1:1,3771:1:1^5427:1:1
 686^2^0^35^36^1434^0.3806^0.2724^2^Raptor colazote^3685:1:1,12184:2:2,248693:1:1^
 687^9^0^40^41^1434^0.2541^0.4931^9^Acechador de la selva^4461:8:8,4586:3:3,4587:3:3,12184:4:4^
@@ -40,9 +40,9 @@ GoldScout-export 11^95bh44p9dbcp^22
 4475^2^0^52^53^1422^0.4613^0.5248^2^Zombi apestado^6530:1:1,12840:1:1,14047:1:1^
 4493^1^0^56^56^1422^0.5714^0.3542^1^Vengador Escarlata^^
 4494^1^0^58^58^1422^0.5707^0.3544^1^Vinculador de hechizos escarlata^248698:1:1^
-5292^1^0^43^44^1444^0.5554^0.5485^1^Yeti Fierescara^3928:1:1^
-5293^4^0^45^46^1444^0.5066^0.5866^4^Fierescara descomunal^8973:1:1^
-5295^4^0^44^45^1444^0.5094^0.5912^4^Fierescara enfurecido^4004:1:1,4599:1:1,6149:1:1,8751:1:1^
+5292^21^0^43^44^1444^0.5432^0.5687^21^Yeti Fierescara^3928:3:3,4599:1:1,8146:1:1^
+5293^43^0^45^46^1444^0.5174^0.5947^43^Fierescara descomunal^1645:1:1,3943:1:1,4005:1:1,4599:1:1,4637:1:1,7990:1:1,8973:1:1,262889:1:1^
+5295^31^0^44^45^1444^0.5171^0.5853^31^Fierescara enfurecido^1645:1:1,3928:1:1,3967:1:1,4004:1:1,4422:1:1,4424:1:1,4599:1:1,6149:3:3,7909:1:1,8751:1:1^
 5843^19^5^45^47^1427^0.4023^0.3432^19^Trabajador esclavo^4306:2:2,4338:2:4,4419:1:1^
 5844^14^8^45^46^1427^0.4378^0.3234^14^Esclavista Hierro Negro^4022:1:1,4338:4:7,21547:1:1^3927:1:1,3928:1:1
 5846^20^18^47^48^1427^0.4406^0.3049^20^Capataz Hierro Negro^1645:1:1,4021:1:1,4338:12:28,4638:1:1^3927:1:1,4602:1:1,5432:1:1
@@ -231,25 +231,31 @@ GoldScout-export 11^95bh44p9dbcp^22
 @i^3919^Tripas de Velo de Bruma
 @i^3927^Queso cheddar curado bueno
 @i^3928^Poción de curación excelente
+@i^3943^Jubón de ganchillo
 @i^3946^Brazales sarga
 @i^3948^Guantes sarga
 @i^3949^Pantalones sarga
+@i^3967^Hombreras de cuero grueso
 @i^3969^Cinturón de cuero liso
 @i^3975^Hombreras de cuero liso
 @i^3987^Torre desviada
 @i^3994^Brazales de escamas laminadas
 @i^3996^Guantes de escamas laminadas
 @i^4004^Guantes de anillas superpuestas
+@i^4005^Pantalones de anillas superpuestas
 @i^4021^Maza contundente
 @i^4022^Gran maza aplastante
 @i^4096^Pelo de gorila burdo
 @i^4097^Diente de gorila astillado
 @i^4234^Cuero pesado
+@i^4235^Pellejo pesado
 @i^4304^Cuero grueso
 @i^4306^Paño de seda
 @i^4337^Seda de araña espesa
 @i^4338^Tela de paño mágico
 @i^4419^Pergamino de Intelecto III
+@i^4422^Pergamino de Aguante III
+@i^4424^Pergamino de Espíritu III
 @i^4425^Pergamino de Agilidad III
 @i^4461^Pellejo de raptor
 @i^4480^Talismán del trueno
@@ -265,6 +271,7 @@ GoldScout-export 11^95bh44p9dbcp^22
 @i^4599^Filete de jamón curado
 @i^4602^Calabaza de cosecha lunar
 @i^4625^Flor de Fuego
+@i^4637^Arcón de acero
 @i^4638^Arcón de acero reforzado
 @i^4784^Piedra inerte
 @i^4787^Brea ardiente
@@ -288,14 +295,17 @@ GoldScout-export 11^95bh44p9dbcp^22
 @i^7068^Elemental de Fuego
 @i^7069^Elemental de aire
 @i^7078^Esencia de Fuego
+@i^7909^Aguamarina
 @i^7912^Piedra sólida
 @i^7972^Icor de no-muerto
+@i^7990^Diseño: yelmo de mitril pesado
 @i^8081^Cinturón de placas ligeras
 @i^8083^Brazales de placas ligeras
 @i^8146^Garra maligna
 @i^8150^Sal de roca
 @i^8152^Frasco de gran mojo
 @i^8153^Atriplex salvaje
+@i^8169^Pellejo grueso
 @i^8170^Cuero basto
 @i^8171^Pellejo basto
 @i^8306^Cinturón de héroe
@@ -452,10 +462,12 @@ GoldScout-export 11^95bh44p9dbcp^22
 @i^248699^Cajón saqueado: curiosidades de artesano
 @i^248824^Pellejo vil
 @i^248825^Cuero vil
+@i^249428^Pellejo prístino
 @i^249796^Bayas de Hyjal
 @i^251641^Corte de venado de Hyjal
 @i^253341^Pluma de búho de Hyjal
 @i^258323^Correo perdido
+@i^262889^Libranza del experto sellada
 @i^262890^Libranza del artesano sellada
 @i^263028^Amuleto de arpía encantado
 @i^263439^Cuentas tribales Muertobosque
@@ -509,25 +521,31 @@ GoldScout-export 11^95bh44p9dbcp^22
 @q^3919^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
+@q^3943^0:4:0
 @q^3946^0:4:0
 @q^3948^0:4:0
 @q^3949^0:4:0
+@q^3967^0:4:0
 @q^3969^0:4:0
 @q^3975^0:4:0
 @q^3987^0:4:0
 @q^3994^0:4:0
 @q^3996^0:4:0
 @q^4004^0:4:0
+@q^4005^0:4:0
 @q^4021^0:2:0
 @q^4022^0:2:0
 @q^4096^1:15:0
 @q^4097^0:15:0
 @q^4234^1:7:1
+@q^4235^1:7:1
 @q^4304^1:7:1
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
 @q^4419^1:0:0
+@q^4422^1:0:0
+@q^4424^1:0:0
 @q^4425^1:0:0
 @q^4461^1:7:1
 @q^4480^1:0:0
@@ -543,6 +561,7 @@ GoldScout-export 11^95bh44p9dbcp^22
 @q^4599^1:0:0
 @q^4602^1:0:0
 @q^4625^1:7:1
+@q^4637^2:15:0
 @q^4638^2:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
@@ -566,14 +585,17 @@ GoldScout-export 11^95bh44p9dbcp^22
 @q^7068^1:7:1
 @q^7069^1:7:1
 @q^7078^2:7:1
+@q^7909^2:7:1
 @q^7912^1:7:1
 @q^7972^1:7:1
+@q^7990^2:9:0
 @q^8081^0:4:0
 @q^8083^0:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8152^1:7:1
 @q^8153^1:7:1
+@q^8169^1:7:1
 @q^8170^1:7:1
 @q^8171^1:7:1
 @q^8306^2:4:0
@@ -730,10 +752,12 @@ GoldScout-export 11^95bh44p9dbcp^22
 @q^248699^1:0:1
 @q^248824^1:7:1
 @q^248825^1:7:1
+@q^249428^2:7:1
 @q^249796^1:0:0
 @q^251641^1:12:0
 @q^253341^1:12:0
 @q^258323^1:12:0
+@q^262889^3:0:0
 @q^262890^3:0:0
 @q^263028^1:12:0
 @q^263439^1:12:0
@@ -1609,9 +1633,9 @@ GoldScout-export 11^95bh44p9dbcp^22
 @a^4475^209:2
 @a^4493^151:1
 @a^4494^151:1
-@a^5292^211:1
-@a^5293^230:4
-@a^5295^230:4
+@a^5292^211:1,230:10,231:10
+@a^5293^230:21,250:22
+@a^5295^230:30,231:1
 @a^5843^87:2,88:3,107:1,108:2,147:4,148:1,167:3,169:2,208:1
 @a^5844^108:1,109:5,128:6,167:2
 @a^5846^109:10,127:1,128:6,147:2,148:1
@@ -1736,8 +1760,9 @@ GoldScout-export 11^95bh44p9dbcp^22
 @t^2762^11:1723
 @t^4493^1:22
 @t^4494^1:24
-@t^5293^4:132
-@t^5295^4:676
+@t^5292^20:1210
+@t^5293^43:2167
+@t^5295^30:3241
 @t^5843^17:4239
 @t^5844^14:1329
 @t^5846^19:2194
@@ -1819,6 +1844,9 @@ GoldScout-export 11^95bh44p9dbcp^22
 @s^2659^1^4304:1:1
 @s^2923^1^4234:1:1
 @s^2926^1^4304:1:1
+@s^5292^64^4234:28:28,4304:34:34,8169:1:1,249428:1:2
+@s^5293^54^4234:23:23,4235:2:2,4304:26:26,8169:3:3
+@s^5295^62^4234:18:18,4235:1:1,4304:39:39,8169:4:4
 @s^7443^1^8170:1:1
 @s^7458^4^4304:1:1,8170:2:2,8171:1:1
 @s^244525^3^8170:1:1,8171:1:1,248825:1:1
