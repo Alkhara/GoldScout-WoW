@@ -416,4 +416,5 @@ ns.AddLocale("deDE", {
   ["Long shots"] = "Risiko-Flips",
   ["Also list flips that sell here for over %d times the item's usual price in your region, after the others. Some are real gaps between the factions; many are one listing nobody will buy."] = "Auch Flips zeigen, die hier für mehr als das %d-Fache des üblichen Preises in deiner Region verkauft werden, nach den anderen. Manche sind echte Unterschiede zwischen den Fraktionen, viele nur ein Angebot, das niemand kauft.",
   ["Long shot: it usually sells for about %s in your region. A price far above that may never sell: check how many are listed before buying."] = "Risiko-Flip: In deiner Region kostet es meist etwa %s. Ein Preis weit darüber wird vielleicht nie bezahlt: Prüf vor dem Kauf, wie viele angeboten werden.",
+  ["GoldScout was updated with new files, and the game only loads those when it starts. Close the game completely and open it again: /reload isn't enough."] = "GoldScout wurde mit neuen Dateien aktualisiert, und das Spiel lädt sie nur beim Start. Schließ das Spiel ganz und öffne es wieder: /reload reicht nicht.",
 })

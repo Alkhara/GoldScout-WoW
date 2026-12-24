@@ -135,7 +135,8 @@ stays in your own SavedVariables.
    `C:\Program Files (x86)\`)
    (the result should be `...\AddOns\GoldScout\GoldScout.toc`).
 2. If the game is running, exit it completely and start it again. WoW only
-   finds new addon folders at startup; after that, `/reload` picks up changes.
+   finds new addon folders at startup; after that, `/reload` picks up changes, unless an update added a
+   file: GoldScout then asks you to restart the game.
 3. Make sure GoldScout is enabled in the AddOns list on the character screen.
 
 ## First run

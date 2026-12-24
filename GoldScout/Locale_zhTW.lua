@@ -417,4 +417,5 @@ ns.AddLocale("zhTW", {
   ["Long shots"] = "高風險",
   ["Also list flips that sell here for over %d times the item's usual price in your region, after the others. Some are real gaps between the factions; many are one listing nobody will buy."] = "也在其他項目之後列出此處售價超過該物品在你地區平常價格 %d 倍的轉賣。有些是陣營之間真正的價差；許多只是一筆沒人會買的拍賣。",
   ["Long shot: it usually sells for about %s in your region. A price far above that may never sell: check how many are listed before buying."] = "高風險：在你的地區通常約 %s 售出。遠高於此的價格可能永遠賣不掉：購買前先看看有多少在拍賣。",
+  ["GoldScout was updated with new files, and the game only loads those when it starts. Close the game completely and open it again: /reload isn't enough."] = "GoldScout 更新時加入了新檔案，而遊戲只在啟動時載入新檔案。請完全關閉遊戲再重新開啟：只用 /reload 是不夠的。",
 })

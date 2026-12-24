@@ -1463,6 +1463,9 @@ function UI:QueueRefresh()
 end
 
 function UI:Show(tab)
+  if ns.NeedsRestart() then
+    return
+  end
   self:Create()
   if tab and tab ~= self.tab then
     self:SetTab(tab)
@@ -1581,6 +1584,9 @@ ns.Listen("AH_SHOWN", function()
     return
   end
   C_Timer.After(0.1, function()
+    if ns.NeedsRestart() then
+      return
+    end
     local f = UI:Create()
     if not f:IsShown() then
       f:ClearAllPoints()
@@ -1752,6 +1758,9 @@ local function CreateExportFrame()
 end
 
 function UI:ShowExport()
+  if ns.NeedsRestart() then
+    return
+  end
   local text, count, spots = ns.Learn:ExportString()
   if count + (spots or 0) == 0 then
     ns.Print(L["Nothing to share yet; loot some mobs first."])

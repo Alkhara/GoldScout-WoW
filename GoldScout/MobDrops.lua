@@ -310,7 +310,7 @@ end
 
 -- Opens the window on a mob (a creature ID).
 function MobDrops:Show(npcID)
-  if not npcID then
+  if not npcID or ns.NeedsRestart() then
     return
   end
   frame = frame or CreateFrameOnce()

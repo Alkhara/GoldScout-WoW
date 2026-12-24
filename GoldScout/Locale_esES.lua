@@ -416,6 +416,7 @@ local strings = {
   ["Long shots"] = "Arriesgadas",
   ["Also list flips that sell here for over %d times the item's usual price in your region, after the others. Some are real gaps between the factions; many are one listing nobody will buy."] = "Mostrar también, después de las demás, las reventas que se venden aquí por más de %d veces el precio habitual del objeto en tu región. Algunas son diferencias reales entre facciones; muchas son un solo anuncio que nadie comprará.",
   ["Long shot: it usually sells for about %s in your region. A price far above that may never sell: check how many are listed before buying."] = "Arriesgada: suele venderse por unos %s en tu región. Un precio muy por encima puede no venderse nunca: mira cuántos hay a la venta antes de comprar.",
+  ["GoldScout was updated with new files, and the game only loads those when it starts. Close the game completely and open it again: /reload isn't enough."] = "GoldScout se ha actualizado con archivos nuevos, y el juego solo los carga al iniciarse. Cierra el juego por completo y vuelve a abrirlo: /reload no basta.",
 }
 ns.AddLocale("esES", strings)
 ns.AddLocale("esMX", strings)

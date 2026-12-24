@@ -124,6 +124,64 @@ for name in dir(engine.FarmRulesTests):
         setattr(ThemeTests, name, None)
 
 
+@unittest.skipIf(engine.lua51 is None, "lupa is not installed")
+class RestartTests(unittest.TestCase):
+    """An update that adds a file, picked up with /reload: the game runs the new code without that file (v0.12.116's
+    Theme.lua), so GoldScout asks for a restart instead of opening half a window."""
+    setUp = engine.FarmRulesTests.setUp
+    run_lua, run_file, item, drops = (engine.FarmRulesTests.run_lua, engine.FarmRulesTests.run_file,
+                                      engine.FarmRulesTests.item, engine.FarmRulesTests.drops)
+
+    def load(self, *left_out):
+        self.run_lua(WIDGETS)
+        self.printed = []
+        self.lua.globals().print = lambda *parts: self.printed.append(" ".join(map(str, parts)))
+        self.run_lua("ItemRefTooltip = CreateFrame('Frame'); C_AddOns = nil")
+        for part in ("Bags", "Options"):               # not loaded by these tests
+            self.ns[part] = self.ns[part] or self.lua.table()
+        for name in ("Theme.lua", "Hunt.lua", "UI.lua", "MobDrops.lua"):
+            if name not in left_out:
+                self.run_file(name)
+        self.ns.Scanner = self.ns.Scanner or self.lua.eval("{ IsScanning = function() return false end }")
+
+    def asked(self):
+        found = [line for line in self.printed if "Close the game completely" in line]
+        self.printed.clear()
+        return len(found)
+
+    def test_no_window_opens_without_a_new_file(self):
+        self.load("Theme.lua")
+        self.fake.frame.scripts["OnEvent"](None, "PLAYER_LOGIN")
+        self.assertEqual(self.asked(), 1)
+        ui = self.ns.UI
+        self.drops(3000, 30, {5000: 6})
+        for name, opens in (("show", lambda: ui.Show(ui, "farm")), ("toggle", lambda: ui.Toggle(ui)),
+                            ("minimap", lambda: ui.ToggleTab(ui, "craft")), ("export", lambda: ui.ShowExport(ui)),
+                            ("auction house", lambda: self.ns.Fire("AH_SHOWN")),
+                            ("drops", lambda: self.ns.MobDrops.Show(self.ns.MobDrops, 3000)),
+                            ("hunt", lambda: self.ns.Hunt.ShowPanel(self.ns.Hunt))):
+            with self.subTest(name):
+                opens()                                # no error
+                self.assertEqual(self.asked(), 1)
+                self.assertIsNone(ui.frame)
+
+    def test_nothing_is_said_when_every_file_loaded(self):
+        self.load()
+        self.assertFalse(self.ns.NeedsRestart())
+        self.assertEqual(self.asked(), 0)
+
+    def test_every_code_file_is_checked(self):
+        """A file added later must be in ns.PARTS, or an update with it breaks the same way."""
+        toc = [line.strip() for line in (ADDON / "GoldScout.toc").read_text(encoding="utf-8").splitlines()]
+        parts = set(self.ns.PARTS.values())
+        files = [name for name in toc if name.endswith(".lua") and not name.startswith(("Locale", "Data"))
+                 and name != "Core.lua"]
+        self.assertGreater(len(files), 8)
+        for name in files:
+            source = (ADDON / name).read_text(encoding="utf-8")
+            self.assertTrue(set(re.findall(r"^ns\.(\w+) = ", source, re.M)) & parts, name)
+
+
 class TextureTests(unittest.TestCase):
     def test_every_texture_is_there_and_loadable(self):
         source = (ADDON / "Theme.lua").read_text(encoding="utf-8")

@@ -7,6 +7,9 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **GoldScout tells you when an update needs a restart:** the gold look added new files, and the game only loads those when it starts. After updating with the game open and typing `/reload`, GoldScout's window came up broken. GoldScout now asks you in chat to restart the game instead.
+- **Fewer "script ran too long" errors from the Farm tab:** the list was already built a few milliseconds at a time, except for looking up which mobs drop what and sorting the finished list, which took longer as players shared more. Those now pause like the rest.
+
 ## v0.12.116
 
 - **A gold look for GoldScout's windows:** dark windows with thin gold borders, bronze buttons and pill switches in place of the checkboxes. The tab and view you're on light up. It's based on a player's own version of the window. After updating, restart the game fully, or the new borders and switches won't show.

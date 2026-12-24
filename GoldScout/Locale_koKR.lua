@@ -417,4 +417,5 @@ ns.AddLocale("koKR", {
   ["Long shots"] = "고위험",
   ["Also list flips that sell here for over %d times the item's usual price in your region, after the others. Some are real gaps between the factions; many are one listing nobody will buy."] = "이곳 판매가가 지역 평소 가격의 %d배를 넘는 되팔기도 다른 항목 뒤에 표시합니다. 일부는 진영 간 실제 가격 차이지만, 대부분은 아무도 사지 않을 매물 하나입니다.",
   ["Long shot: it usually sells for about %s in your region. A price far above that may never sell: check how many are listed before buying."] = "고위험: 지역에서 보통 약 %s에 팔립니다. 그보다 훨씬 높은 가격은 팔리지 않을 수 있으니, 사기 전에 등록된 수량을 확인하세요.",
+  ["GoldScout was updated with new files, and the game only loads those when it starts. Close the game completely and open it again: /reload isn't enough."] = "GoldScout이 새 파일과 함께 업데이트되었습니다. 새 파일은 게임을 시작할 때만 불러옵니다. 게임을 완전히 종료한 뒤 다시 실행하세요. /reload로는 충분하지 않습니다.",
 })

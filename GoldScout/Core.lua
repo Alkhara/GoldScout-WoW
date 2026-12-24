@@ -165,6 +165,28 @@ function ns.Print(...)
   print("|cffffd200GoldScout|r:", ...)
 end
 
+---------------------------------------------------------------------------
+-- Updates that add a file
+---------------------------------------------------------------------------
+-- What each code file after this one leaves on ns. The game reads the add-on's file list only when it starts, so
+-- updating with the game open and typing /reload runs the new code without any file the update added. When
+-- Theme.lua was new, that left half a window that failed on every refresh. A new file adds its table here
+-- (tests/test_theme_lua.py checks).
+ns.PARTS = { "Theme", "Community", "Prices", "Scanner", "Professions", "Learn", "Engine", "Hunt", "UI", "MobDrops",
+  "Bags", "Options" }
+
+-- Whether a file didn't load, saying so in chat. Everything that opens a window asks first.
+function ns.NeedsRestart()
+  for _, part in ipairs(ns.PARTS) do
+    if ns[part] == nil then
+      ns.Print(L["GoldScout was updated with new files, and the game only loads those when it starts. "
+        .. "Close the game completely and open it again: /reload isn't enough."])
+      return true
+    end
+  end
+  return false
+end
+
 local GOLD = "|cffffd700g|r"
 local SILVER = "|cffc7c7cfs|r"
 local COPPER = "|cffeda55fc|r"
@@ -821,5 +843,6 @@ ns.On("PLAYER_LOGIN", function()
   elseif ns.savedData == "failed" then
     ns.Print(L["Couldn't finish updating your saved GoldScout data; it will try again next login. /gscout errors shows why."])
   end
+  ns.NeedsRestart()
   ns.Fire("LOGIN")
 end)

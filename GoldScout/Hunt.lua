@@ -737,6 +737,9 @@ function Hunt:UpdatePanel()
 end
 
 function Hunt:ShowPanel()
+  if ns.NeedsRestart() then
+    return
+  end
   if not panel then
     CreatePanel()
   end
