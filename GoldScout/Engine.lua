@@ -320,6 +320,66 @@ local function ReagentFacts(itemID)
   return facts
 end
 
+-- Building the Farm list can take longer than WoW lets one script run on a slow PC ("script ran too long",
+-- wherever it happens to be). So the window builds it a few milliseconds per frame (Engine:FarmsInSteps):
+-- the build calls Yield() in its long loops, which hands the frame back once this step has used
+-- Engine.STEP_MS. Outside such a build (Engine:Farms, the tests) Yield does nothing.
+Engine.STEP_MS = 8
+local clock = debugprofilestop or function() return (GetTime and GetTime() or 0) * 1000 end
+local stepStart
+
+local function Yield()
+  if stepStart and clock() - stepStart >= Engine.STEP_MS then
+    coroutine.yield()
+  end
+end
+
+-- table.sort for the build's long lists, which pauses too: Lua can't pause inside table.sort, and sorting 12,000
+-- farms in one go took longer than any other step. Sorts short runs, then merges them pair by pair.
+local SORT_RUN = 256
+
+local function SortInSteps(list, before)
+  local count = #list
+  if count <= SORT_RUN then
+    table.sort(list, before)
+    return
+  end
+  for first = 1, count, SORT_RUN do
+    Yield()
+    local run = {}
+    for i = first, math.min(first + SORT_RUN - 1, count) do
+      run[#run + 1] = list[i]
+    end
+    table.sort(run, before)
+    for i, value in ipairs(run) do
+      list[first + i - 1] = value
+    end
+  end
+  local from, into, size = list, {}, SORT_RUN
+  while size < count do
+    for first = 1, count, 2 * size do
+      local left, right = first, math.min(first + size, count + 1)
+      local leftEnd, rightEnd = right, math.min(first + 2 * size, count + 1)
+      for i = first, rightEnd - 1 do
+        if i % SORT_RUN == 0 then
+          Yield()
+        end
+        if left < leftEnd and (right >= rightEnd or not before(from[right], from[left])) then
+          into[i], left = from[left], left + 1
+        else
+          into[i], right = from[right], right + 1
+        end
+      end
+    end
+    from, into, size = into, from, 2 * size
+  end
+  if from ~= list then
+    for i = 1, count do
+      list[i] = from[i]
+    end
+  end
+end
+
 -- Which mobs have dropped each item, listed in one pass over every mob the first time a Farm list build asks
 -- (looking through every mob for each item took a pass per item).
 local sightings
@@ -327,8 +387,15 @@ local sightings
 local function IndexSightings()
   local index = {}
   for _, source in ipairs({ ns.db.drops or {}, ns.COMMUNITY }) do
-    for npcID, entry in pairs(source) do
-      if entry.i and (entry.k or 0) > 0 then
+    -- The mobs first: looting can add one to the player's own drops while this waits for the next frame.
+    local mobs = {}
+    for npcID in pairs(source) do
+      mobs[#mobs + 1] = npcID
+    end
+    for _, npcID in ipairs(mobs) do
+      Yield()
+      local entry = source[npcID]
+      if entry and entry.i and (entry.k or 0) > 0 then
         for itemID in pairs(entry.i) do
           local list = index[itemID]
           if not list then
@@ -397,23 +464,10 @@ end
 -- so the waypoint still leads to that mob.
 local UNKNOWN_ZONE = L["where players loot it"]
 
--- Building the Farm list can take longer than WoW lets one script run on a slow PC ("script ran too long",
--- wherever it happens to be). So the window builds it a few milliseconds per frame (Engine:FarmsInSteps):
--- the build calls Yield() in its long loops, which hands the frame back once this step has used
--- Engine.STEP_MS. Outside such a build (Engine:Farms, the tests) Yield does nothing.
-Engine.STEP_MS = 8
-local clock = debugprofilestop or function() return (GetTime and GetTime() or 0) * 1000 end
-local stepStart
-
-local function Yield()
-  if stepStart and clock() - stepStart >= Engine.STEP_MS then
-    coroutine.yield()
-  end
-end
-
 local function ShareHunts(rows)
   local places = {}
   for _, row in ipairs(rows) do
+    Yield()
     local hunt = row.hunt
     -- Same zone: the map of the mob's first known spot, else the zone's name.
     local map = hunt and hunt.spots and hunt.spots[1] and hunt.spots[1][1]
@@ -1280,9 +1334,10 @@ local function BuildFarms(self)
   -- rows much faster than comparing fields: rows with an hourly estimate sit above SORT_HOUR, which no
   -- per-hour or per-item value reaches.
   for _, row in ipairs(shown) do
+    Yield()
     row.sortKey = row.hour and (SORT_HOUR + row.hour) or (row.each or 0)
   end
-  table.sort(shown, function(a, b)
+  SortInSteps(shown, function(a, b)
     if a.sortKey ~= b.sortKey then
       return a.sortKey > b.sortKey
     end
@@ -1414,6 +1469,7 @@ end
 function Engine:MobFarms(rows)
   local groups, order = {}, {}
   for _, row in ipairs(rows) do
+    Yield()
     local key
     if row.npc then
       key = ((row.per == "pick" and "Pick:") or (row.per == "skin" and "Skin:") or "Mob:") .. row.npc
@@ -1483,7 +1539,7 @@ function Engine:MobFarms(rows)
       list[#list + 1] = group
     end
   end
-  table.sort(list, function(a, b)
+  SortInSteps(list, function(a, b)
     if a.hour or b.hour then
       if a.hour and b.hour and a.hour ~= b.hour then
         return a.hour > b.hour

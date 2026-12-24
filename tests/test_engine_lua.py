@@ -790,6 +790,50 @@ class StepTests(unittest.TestCase):
         self.assertEqual([(row.kind, row.npc, row.item, row.hour) for row in by_mob.values()], mobs)
         self.assertIsNone(self.ns.BuildCache())   # the cache ends with the build
 
+    def finish(self, between=lambda count: None):
+        """Runs a build to its end; returns (steps, rows, by-mob rows)."""
+        step, steps = self.ns.Engine.FarmsInSteps(self.ns.Engine), 0
+        while True:
+            steps += 1
+            result = step()
+            if isinstance(result, tuple):
+                return steps, list(result[1].values()), list(result[2].values())
+            self.assertLess(steps, 100000)
+            between(steps)
+
+    def test_long_lists_are_sorted_in_steps_too(self):
+        for npc in range(3000, 3900):         # several sorted runs, merged, the last one short; many ties
+            self.item(5000 + npc, price=10000 + npc * 7919 % 500)
+            self.drops(npc, 30, {5000 + npc: 6}, name="Mob %d" % npc)
+        engine = self.ns.Engine
+        whole = [row.item for row in engine.Farms(engine).values()]
+        engine.STEP_MS = -1
+        steps, rows, by_mob = self.finish()
+        self.assertGreater(len(rows), 890)
+        self.assertEqual([row.item for row in rows], whole)
+        self.assertEqual(len({row.item for row in rows}), len(rows))        # none lost or doubled
+        for shown in (rows, by_mob):
+            hours = [row.hour for row in shown if row.hour]
+            self.assertEqual(hours, sorted(hours, reverse=True))
+
+    def test_looking_up_which_mobs_drop_what_pauses(self):
+        # An item on the auction house no mob is ranked for: its Market row looks among every mob's drops.
+        self.item(5000, ilvl=25)
+        for npc in range(4000, 4200):
+            self.ns.COMMUNITY[npc] = self.lua.eval("{ k = 0, p = 0, i = {}, pi = {} }")
+        self.ns.Engine.STEP_MS = -1
+        steps = self.finish()[0]
+        self.ns.db.settings.knownRatesOnly = True                            # no Market rows, so no lookup
+        self.assertGreaterEqual(steps - self.finish()[0], 200)               # once per mob
+        self.ns.db.settings.knownRatesOnly = False
+
+        # New mobs looted while it waits for the next frame don't break it.
+        def loot(count):
+            for npc in range(20):
+                self.drops(100000 + count * 20 + npc, 1, {5000: 1})
+        rows = [row for row in self.finish(loot)[1] if row.kind == "Market"]
+        self.assertEqual([row.item for row in rows], [5000])
+
     def test_an_error_ends_the_build_without_rows(self):
         self.farm_data()
         reported = []
