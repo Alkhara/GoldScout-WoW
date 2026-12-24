@@ -1,4 +1,4 @@
-GoldScout-export 11^tabdw1rpd4yg^29
+GoldScout-export 11^tabdw1rpd4yg^30
 597^2^0^36^37^1434^0.2324^0.1068^2^Bloodscalp Berserker^^
 660^1^0^37^37^1434^0.2430^0.1066^1^Bloodscalp Witch Doctor^^
 671^10^0^36^37^1434^0.2369^0.1029^10^Bloodscalp Headhunter^1532:10:20,3771:1:1,4306:5:9^
@@ -49,7 +49,11 @@ GoldScout-export 11^tabdw1rpd4yg^29
 5045^1^0^36^36^1445^0.4256^0.3815^1^Private Hallan^4306:1:2^
 5046^1^0^37^37^1445^0.4257^0.3815^1^Lieutenant Caldwell^^
 5422^1^0^40^40^1446^0.6330^0.2399^1^Scorpid Hunter^9442:1:1^
-5425^1^0^42^42^1446^0.6330^0.2399^1^Starving Blisterpaw^^
+5423^1^0^44^44^1446^0.5774^0.4845^1^Scorpid Tail Lasher^19937:1:1^
+5425^2^0^42^42^1446^0.5628^0.2758^2^Starving Blisterpaw^12037:1:1^
+5429^2^0^43^45^1446^0.5526^0.4602^2^Fire Roc^3404:1:1,11418:1:1^
+5455^2^0^47^48^1446^0.3560^0.3965^2^Centipaar Wasp^8587:2:2^
+5456^7^0^48^49^1446^0.3609^0.4000^7^Centipaar Stinger^6300:1:1,6302:4:4,8587:3:3^
 5615^2^0^44^44^1446^0.6240^0.3705^2^Wastewander Rogue^4306:1:1,4424:1:1,8483:1:1^
 5645^1^0^42^42^1446^0.4126^0.2832^1^Sandfury Hideskinner^4338:1:2,6149:1:1,8151:1:1^
 7327^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2,4539:1:1^
@@ -274,6 +278,8 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @i^6289^Raw Longjaw Mud Snapper
 @i^6291^Raw Brilliant Smallfish
 @i^6292^10 Pound Mud Snapper
+@i^6300^Husk Fragment
+@i^6302^Delicate Insect Wing
 @i^6308^Raw Bristle Whisker Catfish
 @i^6362^Raw Rockscale Cod
 @i^6416^Aurora Boots
@@ -287,11 +293,13 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @i^7496^Field Plate Shield of the Channeler
 @i^7556^Twilight Orb of Arcane Protection
 @i^8151^Flask of Mojo
+@i^8154^Scorpid Scale
 @i^8162^Jouster's Legplates
 @i^8165^Worn Dragonscale
 @i^8169^Thick Hide
 @i^8387^Pattern: Big Voodoo Mask
 @i^8483^Wastewander Water Pouch
+@i^8587^Centipaar Insect Parts
 @i^8723^Caliph Scorpidsting's Head
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
@@ -339,6 +347,7 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @i^17009^Ambassador Malcin's Head
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
+@i^19937^Small Scorpid Claw
 @i^20519^Southsea Pirate Hat
 @i^20763^Broken Weapon
 @i^213543^Scroll: UPDOG
@@ -497,6 +506,8 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @q^6289^1:7:1
 @q^6291^1:7:1
 @q^6292^1:15:0
+@q^6300^0:15:0
+@q^6302^0:15:0
 @q^6308^1:7:1
 @q^6362^1:7:1
 @q^6416^2:4:0
@@ -510,11 +521,13 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @q^7496^2:4:0
 @q^7556^2:4:0
 @q^8151^1:7:1
+@q^8154^1:7:1
 @q^8162^2:4:0
 @q^8165^1:7:1
 @q^8169^1:7:1
 @q^8387^2:9:0
 @q^8483^1:12:0
+@q^8587^1:12:0
 @q^8723^1:12:0
 @q^8746^0:4:0
 @q^8747^0:4:0
@@ -562,6 +575,7 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @q^17009^1:12:0
 @q^17057^1:15:0
 @q^17058^1:15:0
+@q^19937^0:15:0
 @q^20519^1:12:0
 @q^20763^0:15:0
 @q^213543^1:0:0
@@ -1439,7 +1453,11 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @a^5045^148:1
 @a^5046^148:1
 @a^5422^92:1
-@a^5425^92:1
+@a^5423^191:1
+@a^5425^92:1,129:1
+@a^5429^170:1,191:1
+@a^5455^147:1,167:1
+@a^5456^146:1,147:1,167:5
 @a^5615^152:2
 @a^5645^108:1
 @a^7847^152:1
@@ -1549,7 +1567,11 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @t^5044^2:3
 @t^5045^1:2
 @t^5046^1:142
+@t^5423^1:25
 @t^5425^1:504
+@t^5429^2:652
+@t^5455^2:279
+@t^5456^7:542
 @t^5615^2:7
 @t^7847^1:358
 @t^7855^8:473
@@ -1615,6 +1637,10 @@ GoldScout-export 11^tabdw1rpd4yg^29
 @s^4355^2^4234:1:1,4304:1:1
 @s^4356^3^4234:3:3
 @s^5419^1^4304:1:1
+@s^5422^2^4304:1:1,8154:1:1
+@s^5423^1^8154:1:1
+@s^5425^1^4304:1:1
+@s^5426^1^4304:1:1
 @s^258331^1^4234:1:1
 @s^259054^2^4234:2:2
 @s^262477^7^4234:3:4,4304:4:7
