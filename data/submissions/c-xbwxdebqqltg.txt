@@ -1,5 +1,10 @@
-GoldScout-export 11^xbwxdebqqltg^11
+GoldScout-export 11^xbwxdebqqltg^13
 1853^3^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13398:2:2,16707:1:1,21525:1:1,272023:1:1^
+1984^6^0^1^2^1438^0.6088^0.4257^6^Junger Disteleber^117:2:2,4865:3:3,7098:2:2^
+1985^9^0^2^3^1438^0.5671^0.3801^9^Disteleber^1374:1:1,1380:1:1,4865:2:2,7098:7:7^
+1986^13^0^3^4^1438^0.5614^0.2896^13^Waldweberspinne^1368:1:1,1370:1:1,1374:1:1,1376:1:1,1476:10:10,5166:10:10,7100:4:4,7101:4:4,10640:1:1^
+1989^9^0^3^4^1438^0.5456^0.3903^9^Grellkin^117:1:1,2210:1:1,2211:1:1,2589:2:2,3297:8:8,10639:1:1^
+2031^7^0^1^1^1438^0.6137^0.4382^7^Junger Nachtsäbler^1376:1:1,1380:1:1,4865:4:4,7073:2:2,7074:2:2^
 7027^1^0^57^57^1428^0.4203^0.5389^1^Töter der Blackrock^14047:1:3^
 8525^6^0^55^56^1423^0.5135^0.5923^6^Wärter der Geißel^7972:1:1,8766:1:1,8948:1:1,14047:2:3^
 8526^2^0^56^57^1423^0.5164^0.6013^2^Dunkler Zauberer^^
@@ -196,7 +201,18 @@ GoldScout-export 11^xbwxdebqqltg^11
 16093^1^0^60^60^1455^0.4338^0.5118^1^Spektraler Pirscher^^
 16097^1^0^0^0^0^0.0000^0.0000^0^^22304:1:1^
 260235^1^0^42^42^2548^0.8018^0.5432^1^Fallenklaue^^
+@i^117^Zähes Stockfleisch
 @i^1074^Harte Spinnenbeinspitze
+@i^1368^Struppige Lederhandschuhe
+@i^1370^Struppige Lederarmschienen
+@i^1374^Ausgefranste Schuhe
+@i^1376^Ausgefranster Umhang
+@i^1380^Ausgefranste Robe
+@i^1476^Abgeknicktes Spinnengliedmaß
+@i^2210^Ramponierter Rundschild
+@i^2211^Gebogener großer Schild
+@i^2589^Leinenstoff
+@i^3297^Teufelsmoos
 @i^3944^Köpergürtel
 @i^3946^Köperarmschienen
 @i^3947^Köperumhang
@@ -215,10 +231,17 @@ GoldScout-export 11^xbwxdebqqltg^11
 @i^4584^Große Trophäentatze
 @i^4585^Tropfender Spinnenunterkiefer
 @i^4787^Brennendes Pech
+@i^4865^Verdorbener Pelz
+@i^5166^Waldwebergiftbeutel
 @i^5759^Thoriumschließkassette
 @i^6300^Hüllenfragment
 @i^6302^Zierlicher Insektenflügel
 @i^6530^Nachtkriecher
+@i^7073^Zerbrochener Fangzahn
+@i^7074^Gesplitterte Klaue
+@i^7098^Abgesplitterter Hauer
+@i^7100^Klebriges Sekret
+@i^7101^Käferauge
 @i^7909^Aquamarin
 @i^7910^Sternrubin
 @i^7972^Sekret des Untodes
@@ -277,6 +300,8 @@ GoldScout-export 11^xbwxdebqqltg^11
 @i^10376^Kommandanten-Stiefel der Willenskraft
 @i^10379^Kommandanten-Helm des Verteidigers
 @i^10382^Kommandanten-Gamaschen des Champions
+@i^10639^Hyazinth-Pilz
+@i^10640^Waldwebersekret
 @i^11078^Reliktkastenschlüssel
 @i^11732^Buchband des Nachsinnens
 @i^11754^Schwarzer Diamant
@@ -503,7 +528,18 @@ GoldScout-export 11^xbwxdebqqltg^11
 @i^281017^Schriftrolle: KEF RANKE FUGE
 @i^281018^Schriftrolle: ENTEN RAGE GRIFFE TORE
 @i^282712^Buchband der Bindung
+@q^117^1:0:0
 @q^1074^0:15:0
+@q^1368^0:4:0
+@q^1370^0:4:0
+@q^1374^0:4:0
+@q^1376^0:4:0
+@q^1380^0:4:0
+@q^1476^0:15:0
+@q^2210^0:4:0
+@q^2211^0:4:0
+@q^2589^1:7:1
+@q^3297^1:12:0
 @q^3944^0:4:0
 @q^3946^0:4:0
 @q^3947^0:4:0
@@ -522,10 +558,17 @@ GoldScout-export 11^xbwxdebqqltg^11
 @q^4584^0:15:0
 @q^4585^0:15:0
 @q^4787^0:15:0
+@q^4865^0:15:0
+@q^5166^1:12:0
 @q^5759^2:15:0
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6530^1:0:0
+@q^7073^0:15:0
+@q^7074^0:15:0
+@q^7098^0:15:0
+@q^7100^0:15:0
+@q^7101^0:15:0
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7972^1:7:1
@@ -584,6 +627,8 @@ GoldScout-export 11^xbwxdebqqltg^11
 @q^10376^2:4:0
 @q^10379^2:4:0
 @q^10382^2:4:0
+@q^10639^1:12:0
+@q^10640^1:12:0
 @q^11078^1:13:0
 @q^11732^2:9:0
 @q^11754^2:12:1
@@ -812,6 +857,7 @@ GoldScout-export 11^xbwxdebqqltg^11
 @q^282712^2:9:0
 @m^1423^Östliche Pestländer
 @m^1428^Brennende Steppe
+@m^1438^Teldrassil
 @m^1444^Feralas
 @m^1455^Ironforge
 @m^2548^Flusslande
@@ -1183,6 +1229,11 @@ GoldScout-export 11^xbwxdebqqltg^11
 @c^279982^
 @c^279990^
 @c^286152^
+@a^1984^171:2,172:4
+@a^1985^151:8,152:1
+@a^1986^111:9,131:4
+@a^1989^150:8,151:1
+@a^2031^172:6,192:1
 @a^7027^208:1
 @a^8525^230:4,250:2
 @a^8526^230:1,250:1
@@ -1204,6 +1255,11 @@ GoldScout-export 11^xbwxdebqqltg^11
 @a^16043^227:1
 @a^16093^208:1
 @a^260235^216:1
+@t^1984^4:52
+@t^1985^9:246
+@t^1986^13:625
+@t^1989^9:248
+@t^2031^7:86
 @t^7027^1:68
 @t^8525^6:319
 @t^8526^2:54
