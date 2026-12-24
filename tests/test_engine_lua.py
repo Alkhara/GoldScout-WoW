@@ -1311,6 +1311,7 @@ class MobDropsTests(unittest.TestCase):
         """)
         self.run_file("Theme.lua")
         self.run_file("MobDrops.lua")
+        self.ns.PARTS = self.lua.table("Theme", "MobDrops")   # the rest of the files stay out of these tests
         self.drop_rows = self.ns.MobDrops.Rows
 
     def shared(self, npc, kills, items, picks=0, picked=None):
