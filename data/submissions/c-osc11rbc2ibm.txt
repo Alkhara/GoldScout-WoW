@@ -1,4 +1,4 @@
-GoldScout-export 11^osc11rbc2ibm^53
+GoldScout-export 11^osc11rbc2ibm^55
 36^1^0^11^11^1436^0.4831^0.3239^1^Harvest Golem^732:1:1,814:1:1,255007:1:1,255010:1:1^
 46^10^0^9^10^1429^0.7754^0.7565^10^Murloc Forager^779:3:3,1427:1:1,6303:3:7^
 48^10^0^21^22^1431^0.7926^0.7040^10^Skeletal Warrior^1205:1:1,1795:1:1,1820:1:1,2378:4:4,2592:3:3,4306:2:2^
@@ -169,6 +169,10 @@ GoldScout-export 11^osc11rbc2ibm^53
 1871^3^0^31^31^1431^0.2897^0.3083^3^Eliza's Guard^^
 1922^4^0^7^8^1429^0.7429^0.6656^4^Gray Forest Wolf^2672:3:3,3300:2:2,211785:1:1^
 1961^2^0^11^11^1426^0.7943^0.3659^2^Mangeclaw^3170:2:2,3173:1:1,3183:2:2,11406:1:1^
+1984^3^0^1^2^1438^0.5757^0.4264^3^Young Thistle Boar^^
+1986^7^0^3^4^1438^0.5669^0.3219^7^Webwood Spider^1476:3:3,2210:1:1,5166:4:4,7100:4:4,7101:2:2,10640:1:1^
+1989^1^0^4^4^1438^0.5688^0.3556^1^Grellkin^1380:1:1,3297:1:1,10639:1:1^
+2031^3^0^1^1^1438^0.5981^0.4536^3^Young Nightsaber^1367:1:1,1370:2:2,4865:3:3,7074:1:1^
 2089^1^0^26^26^1437^0.1788^0.2344^1^Giant Wetlands Crocolisk^770:1:1,3348:1:1^
 2156^1^0^18^18^1439^0.3572^0.8563^1^Cracked Golem^^
 2158^1^0^19^19^1439^0.3514^0.8491^1^Gravelflint Scout^6391:1:1^
@@ -542,6 +546,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @i^1288^Large Venom Sac
 @i^1364^Ragged Leather Vest
 @i^1366^Ragged Leather Pants
+@i^1367^Ragged Leather Boots
 @i^1368^Ragged Leather Gloves
 @i^1369^Ragged Leather Belt
 @i^1370^Ragged Leather Bracers
@@ -558,6 +563,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @i^1427^Patchwork Shoes
 @i^1468^Murloc Fin
 @i^1475^Small Venom Sac
+@i^1476^Snapped Spider Limb
 @i^1478^Scroll of Protection II
 @i^1483^Face Smasher
 @i^1495^Calico Shoes
@@ -728,6 +734,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @i^3206^Cavalier Two-hander of the Beast
 @i^3230^Black Wolf Bracers
 @i^3287^Tribal Pants
+@i^3297^Fel Moss
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3301^Sharp Canine
@@ -837,6 +844,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @i^5135^Thin Black Claw
 @i^5136^Torn Furry Ear
 @i^5137^Bright Eyeball
+@i^5166^Webwood Venom Sac
 @i^5192^Thief's Blade
 @i^5194^Taskmaster Axe
 @i^5200^Impaling Harpoon
@@ -945,6 +953,8 @@ GoldScout-export 11^osc11rbc2ibm^53
 @i^7081^Breath of Wind
 @i^7082^Essence of Air
 @i^7098^Splintered Tusk
+@i^7100^Sticky Ichor
+@i^7101^Bug Eye
 @i^7108^Infantry Shield of the Whale
 @i^7288^Pattern: Rugged Leather Pants
 @i^7350^Disciple's Bracers
@@ -1011,6 +1021,8 @@ GoldScout-export 11^osc11rbc2ibm^53
 @i^10402^Blackened Defias Boots
 @i^10410^Leggings of the Fang
 @i^10441^Glowing Shard
+@i^10639^Hyacinth Mushroom
+@i^10640^Webwood Ichor
 @i^11039^Formula: Enchant Cloak - Minor Agility
 @i^11078^Relic Coffer Key
 @i^11098^Formula: Enchant Cloak - Lesser Shadow Resistance
@@ -1284,6 +1296,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @q^1288^1:7:1
 @q^1364^0:4:0
 @q^1366^0:4:0
+@q^1367^0:4:0
 @q^1368^0:4:0
 @q^1369^0:4:0
 @q^1370^0:4:0
@@ -1300,6 +1313,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @q^1427^0:4:0
 @q^1468^1:7:1
 @q^1475^1:7:1
+@q^1476^0:15:0
 @q^1478^1:0:0
 @q^1483^3:2:0
 @q^1495^0:4:0
@@ -1470,6 +1484,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @q^3206^2:2:0
 @q^3230^3:4:0
 @q^3287^2:4:0
+@q^3297^1:12:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3301^0:15:0
@@ -1579,6 +1594,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @q^5135^0:15:0
 @q^5136^0:15:0
 @q^5137^0:15:0
+@q^5166^1:12:0
 @q^5192^3:2:0
 @q^5194^3:2:0
 @q^5200^3:2:0
@@ -1687,6 +1703,8 @@ GoldScout-export 11^osc11rbc2ibm^53
 @q^7081^1:7:1
 @q^7082^2:7:1
 @q^7098^0:15:0
+@q^7100^0:15:0
+@q^7101^0:15:0
 @q^7108^2:4:0
 @q^7288^2:9:0
 @q^7350^1:4:0
@@ -1753,6 +1771,8 @@ GoldScout-export 11^osc11rbc2ibm^53
 @q^10402^3:4:0
 @q^10410^3:4:0
 @q^10441^1:12:0
+@q^10639^1:12:0
+@q^10640^1:12:0
 @q^11039^2:9:0
 @q^11078^1:13:0
 @q^11098^2:9:0
@@ -1997,6 +2017,7 @@ GoldScout-export 11^osc11rbc2ibm^53
 @m^1434^Stranglethorn Vale
 @m^1436^Westfall
 @m^1437^Wetlands
+@m^1438^Teldrassil
 @m^1439^Darkshore
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
@@ -4008,6 +4029,10 @@ GoldScout-export 11^osc11rbc2ibm^53
 @a^1871^125:3
 @a^1922^274:4
 @a^1961^155:2
+@a^1984^171:2,172:1
+@a^1986^131:7
+@a^1989^151:1
+@a^2031^172:1,191:2
 @a^2089^83:1
 @a^2156^347:1
 @a^2158^327:1
@@ -4260,6 +4285,10 @@ GoldScout-export 11^osc11rbc2ibm^53
 @t^1871^3:272
 @t^1922^4:109
 @t^1961^1:27
+@t^1984^2:366
+@t^1986^7:172
+@t^1989^1:89
+@t^2031^3:136
 @t^2089^1:141
 @t^2163^1:520
 @t^2164^12:527
@@ -4388,6 +4417,9 @@ GoldScout-export 11^osc11rbc2ibm^53
 @s^1023^5^1697:3:3,3685:4:4
 @s^1111^1^878:1:1,1081:1:1,2251:1:1,3174:1:1,4428:1:1
 @s^1417^4^770:3:3,1210:1:1,3667:1:1
+@s^1984^5^4865:2:2,7098:3:3
+@s^1985^1^4865:1:1
+@s^2031^8^2210:1:1,4865:4:4,7073:2:2,7074:2:2
 @s^2323^2^4775:1:1,5114:1:1,5469:1:1,7498:1:1
 @s^2406^4^1686:2:2,3731:2:2,5637:1:1
 @s^2407^2^1687:1:1,3731:1:1
