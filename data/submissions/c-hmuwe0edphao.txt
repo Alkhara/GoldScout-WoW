@@ -1,7 +1,10 @@
-GoldScout-export 11^hmuwe0edphao^99
+GoldScout-export 11^hmuwe0edphao^100
+202^1^0^23^23^1431^0.8188^0.5689^1^Skeletal Horror^^
 232^2^0^23^23^1424^0.3382^0.3540^2^Farmer Ray^4538:1:1^
 681^1^0^30^31^1434^0.3367^0.1209^1^Young Stranglethorn Tiger^^
 689^1^0^34^35^1434^0.2630^0.1833^1^Crystal Spine Basilisk^^
+767^25^0^36^37^1435^0.3872^0.4203^25^Swamp Jaguar^1686:5:5,1688:20:20,1990:1:1^
+858^1^0^36^37^1435^0.4036^0.4162^1^Sorrow Spinner^1074:1:1,4337:1:1,12205:1:1^
 1765^1^0^10^11^1421^0.4648^0.4486^1^Worg^2672:1:1^
 1779^8^0^12^13^1421^0.5659^0.4695^8^Moonrage Glutton^1179:1:1,1731:1:1,1735:1:1^
 1782^3^0^13^14^1421^0.5820^0.4488^3^Moonrage Darksoul^^
@@ -442,6 +445,7 @@ GoldScout-export 11^hmuwe0edphao^99
 @i^1514^Rusty Warhammer
 @i^1516^Worn Hatchet
 @i^1686^Bristly Whisker
+@i^1688^Long Soft Tail
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1707^Stormwind Brie
@@ -494,6 +498,7 @@ GoldScout-export 11^hmuwe0edphao^99
 @i^1823^Bludgeoning Cudgel
 @i^1824^Shiny War Axe
 @i^1828^Stone War Axe
+@i^1990^Ballast Maul of Power
 @i^2077^Magician Staff of Intellect
 @i^2078^Northern Shortsword of Magic
 @i^2215^Wooden Shield
@@ -598,6 +603,7 @@ GoldScout-export 11^hmuwe0edphao^99
 @i^4232^Medium Hide
 @i^4234^Heavy Leather
 @i^4306^Silk Cloth
+@i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
 @i^4346^Pattern: Heavy Woolen Cloak
 @i^4409^Schematic: Small Seaforium Charge
@@ -806,6 +812,7 @@ GoldScout-export 11^hmuwe0edphao^99
 @i^12028^Basalt Necklace of the Prophet
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
+@i^12205^White Spider Meat
 @i^12564^Assassination Note
 @i^12884^Arnak's Hoof
 @i^12925^Arikara Serpent Skin
@@ -963,6 +970,7 @@ GoldScout-export 11^hmuwe0edphao^99
 @q^1514^0:2:0
 @q^1516^0:2:0
 @q^1686^0:15:0
+@q^1688^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1707^1:0:0
@@ -1015,6 +1023,7 @@ GoldScout-export 11^hmuwe0edphao^99
 @q^1823^0:2:0
 @q^1824^0:2:0
 @q^1828^0:2:0
+@q^1990^2:2:0
 @q^2077^2:2:0
 @q^2078^2:2:0
 @q^2215^0:4:0
@@ -1119,6 +1128,7 @@ GoldScout-export 11^hmuwe0edphao^99
 @q^4232^1:7:1
 @q^4234^1:7:1
 @q^4306^1:7:1
+@q^4337^1:7:1
 @q^4338^1:7:1
 @q^4346^2:9:0
 @q^4409^2:9:0
@@ -1327,6 +1337,7 @@ GoldScout-export 11^hmuwe0edphao^99
 @q^12028^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
+@q^12205^1:7:1
 @q^12564^1:12:0
 @q^12884^1:0:0
 @q^12925^1:12:0
@@ -1443,7 +1454,9 @@ GoldScout-export 11^hmuwe0edphao^99
 @m^1417^Arathi Highlands
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
+@m^1431^Duskwood
 @m^1434^Stranglethorn Vale
+@m^1435^Swamp of Sorrows
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
@@ -3756,9 +3769,12 @@ GoldScout-export 11^hmuwe0edphao^99
 @c^285280^
 @c^285281^
 @c^286152^
+@a^202^236:1
 @a^232^146:2
 @a^681^46:1
 @a^689^65:1
+@a^767^127:2,145:1,147:7,166:1,168:9,187:5
+@a^858^168:1
 @a^1765^169:1
 @a^1779^171:3,191:5
 @a^1782^171:3
@@ -4130,6 +4146,8 @@ GoldScout-export 11^hmuwe0edphao^99
 @a^270094^232:1
 @a^275767^232:1
 @t^232^2:90
+@t^767^24:682
+@t^858^1:1
 @t^1779^3:95
 @t^1867^3:436
 @t^1888^8:357
