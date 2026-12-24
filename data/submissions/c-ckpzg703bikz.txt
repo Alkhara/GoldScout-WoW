@@ -1,4 +1,4 @@
-GoldScout-export 11^ckpzg703bikz^73
+GoldScout-export 11^ckpzg703bikz^74
 92^1^0^39^40^1418^0.3595^0.7635^1^Rock Elemental^4553:1:1,4784:1:1^
 587^2^0^34^34^1434^0.3063^0.1865^2^Bloodscalp Warrior^2592:1:3,4306:1:1^
 588^1^0^35^35^1434^0.2639^0.1335^1^Bloodscalp Scout^4306:1:1^
@@ -108,6 +108,12 @@ GoldScout-export 11^ckpzg703bikz^73
 1935^1^0^5^5^1420^0.3484^0.5030^1^Tirisfal Farmhand^^
 1941^9^0^6^7^1420^0.5482^0.4153^9^Rot Hide Graverobber^159:1:1,774:1:1,2589:5:8,2834:5:5,4604:2:2^
 2347^1^0^40^40^1424^0.8715^0.4254^1^Wild Gryphon^213526:1:1^
+2349^1^0^25^25^1424^0.6939^0.2287^1^Giant Moss Creeper^3477:1:1^
+2350^3^0^20^21^1424^0.6883^0.0977^3^Forest Moss Creeper^2251:2:2,4428:1:1^
+2351^13^0^21^22^1424^0.6397^0.2480^13^Gray Bear^2940:4:4,3039:1:1,3476:7:7,3702:3:3,3730:3:3,11406:4:4^
+2354^5^0^23^23^1424^0.4952^0.3367^5^Vicious Gray Bear^2940:3:3,3476:3:3,3730:1:1,11406:1:1,11407:1:1^
+2356^1^0^25^26^1424^0.6951^0.2231^1^Elder Gray Bear^2940:1:1,3730:1:1^
+2384^3^0^23^24^1424^0.4973^0.3339^3^Starving Mountain Lion^3731:1:1,5136:2:2^
 2505^15^0^49^50^1425^0.7725^0.6428^15^Saltwater Snapjaw^3712:5:5,4555:8:8,4556:13:13,4603:2:3,7973:5:5^
 2530^3^0^41^41^1434^0.3906^0.5838^3^Yenniku^1645:1:1,4016:1:1,8153:2:3^
 2534^2^0^46^46^1434^0.3946^0.5847^2^Zanzil the Outcast^3927:1:1,4016:1:1,4338:1:2^
@@ -871,6 +877,7 @@ GoldScout-export 11^ckpzg703bikz^73
 @i^2214^Wooden Buckler
 @i^2215^Wooden Shield
 @i^2217^Rectangular Shield
+@i^2251^Gooey Spider Leg
 @i^2287^Haunch of Meat
 @i^2289^Scroll of Strength II
 @i^2295^Large Boar Tusk
@@ -931,10 +938,12 @@ GoldScout-export 11^ckpzg703bikz^73
 @i^2876^Duskbat Pelt
 @i^2885^Scarlet Crusade Documents
 @i^2934^Ruined Leather Scraps
+@i^2940^Bloody Bear Paw
 @i^3010^Fine Sand
 @i^3013^Scroll of Protection
 @i^3036^Heavy Shortbow
 @i^3037^Whipwood Recurve Bow
+@i^3039^Short Ash Bow
 @i^3162^Notched Rib
 @i^3163^Blackened Skull
 @i^3264^Duskbat Wing
@@ -959,14 +968,18 @@ GoldScout-export 11^ckpzg703bikz^73
 @i^3385^Lesser Mana Potion
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
+@i^3476^Gray Bear Tongue
+@i^3477^Creeper Ichor
 @i^3635^Maggot Eye's Paw
 @i^3642^Ancestral Bracers
 @i^3644^Barbaric Cloth Bracers
 @i^3667^Tender Crocolisk Meat
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
+@i^3702^Bear Gall Bladder
 @i^3712^Turtle Meat
 @i^3730^Big Bear Meat
+@i^3731^Lion Meat
 @i^3771^Wild Hog Shank
 @i^3778^Taut Compound Bow
 @i^3780^Long-barreled Musket
@@ -1048,6 +1061,7 @@ GoldScout-export 11^ckpzg703bikz^73
 @i^4099^Tuft of Gorilla Hair
 @i^4106^Tumbled Crystal
 @i^4232^Medium Hide
+@i^4234^Heavy Leather
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
@@ -1057,6 +1071,7 @@ GoldScout-export 11^ckpzg703bikz^73
 @i^4424^Scroll of Spirit III
 @i^4425^Scroll of Agility III
 @i^4426^Scroll of Strength III
+@i^4428^Spider Palp
 @i^4440^Sigil of Strom
 @i^4450^Sigil Fragment
 @i^4460^Ripped Wing Webbing
@@ -1190,6 +1205,7 @@ GoldScout-export 11^ckpzg703bikz^73
 @i^5125^Charged Scale
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
+@i^5136^Torn Furry Ear
 @i^5143^Thunder Lizard Blood
 @i^5164^Thunderhawk Wings
 @i^5165^Sunscale Feather
@@ -1350,6 +1366,8 @@ GoldScout-export 11^ckpzg703bikz^73
 @i^11148^Samophlange Manual Page
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
+@i^11406^Rotting Bear Carcass
+@i^11407^Torn Bear Pelt
 @i^11408^Bear Jaw
 @i^11409^Bear Flank
 @i^11410^Savage Bear Claw
@@ -1798,6 +1816,7 @@ GoldScout-export 11^ckpzg703bikz^73
 @q^2214^0:4:0
 @q^2215^0:4:0
 @q^2217^0:4:0
+@q^2251^1:7:1
 @q^2287^1:0:0
 @q^2289^1:0:0
 @q^2295^0:15:0
@@ -1858,10 +1877,12 @@ GoldScout-export 11^ckpzg703bikz^73
 @q^2876^1:12:0
 @q^2885^1:12:0
 @q^2934^1:7:1
+@q^2940^0:15:0
 @q^3010^0:15:0
 @q^3013^1:0:0
 @q^3036^2:2:0
 @q^3037^2:2:0
+@q^3039^2:2:0
 @q^3162^1:12:0
 @q^3163^1:12:0
 @q^3264^1:12:0
@@ -1886,14 +1907,18 @@ GoldScout-export 11^ckpzg703bikz^73
 @q^3385^1:0:0
 @q^3403^0:15:0
 @q^3404^1:7:1
+@q^3476^1:12:0
+@q^3477^1:12:0
 @q^3635^1:12:0
 @q^3642^1:4:0
 @q^3644^1:4:0
 @q^3667^1:7:1
 @q^3671^0:15:0
 @q^3676^0:15:0
+@q^3702^0:15:0
 @q^3712^1:7:1
 @q^3730^1:7:1
+@q^3731^1:7:1
 @q^3771^1:0:0
 @q^3778^0:2:0
 @q^3780^0:2:0
@@ -1975,6 +2000,7 @@ GoldScout-export 11^ckpzg703bikz^73
 @q^4099^0:15:0
 @q^4106^1:12:0
 @q^4232^1:7:1
+@q^4234^1:7:1
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4338^1:7:1
@@ -1984,6 +2010,7 @@ GoldScout-export 11^ckpzg703bikz^73
 @q^4424^1:0:0
 @q^4425^1:0:0
 @q^4426^1:0:0
+@q^4428^0:15:0
 @q^4440^1:12:0
 @q^4450^1:12:0
 @q^4460^0:15:0
@@ -2117,6 +2144,7 @@ GoldScout-export 11^ckpzg703bikz^73
 @q^5125^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
+@q^5136^0:15:0
 @q^5143^1:12:0
 @q^5164^1:12:0
 @q^5165^1:12:0
@@ -2277,6 +2305,8 @@ GoldScout-export 11^ckpzg703bikz^73
 @q^11148^1:0:0
 @q^11386^0:15:0
 @q^11387^0:15:0
+@q^11406^0:15:0
+@q^11407^1:12:0
 @q^11408^0:15:0
 @q^11409^0:15:0
 @q^11410^0:15:0
@@ -4521,6 +4551,12 @@ GoldScout-export 11^ckpzg703bikz^73
 @a^1935^206:1
 @a^1941^151:1,170:5,171:3
 @a^2347^177:1
+@a^2349^93:1
+@a^2350^33:1,34:1,53:1
+@a^2351^52:1,53:2,72:1,73:2,93:1,131:2,151:1,152:3
+@a^2354^129:1,130:2,149:2
+@a^2356^93:1
+@a^2384^130:2,149:1
 @a^2505^235:3,255:6,274:2,275:2,294:1,295:1
 @a^2530^227:3
 @a^2534^227:2
@@ -5112,6 +5148,11 @@ GoldScout-export 11^ckpzg703bikz^73
 @t^1831^1:32
 @t^1835^3:335
 @t^1941^8:217
+@t^2349^1:22
+@t^2350^3:111
+@t^2351^12:466
+@t^2354^5:106
+@t^2384^3:114
 @t^2505^14:630
 @t^2926^1:109
 @t^2928^19:961
@@ -5516,7 +5557,12 @@ GoldScout-export 11^ckpzg703bikz^73
 @f^2482^0^87^254^3820:1:1,13757:7:7,13758:4:4,13759:14:14,13760:11:11,13889:39:39,13890:9:9,13902:1:1,21228:1:1^154:13,187:54,246:1,264:19
 @f^2548^0^15^194^3820:1:3,6308:1:1,6358:3:3,6359:2:2,8365:4:4,21150:1:1,21153:2:2,21228:1:1^117:6,131:5,172:3,210:1
 @s^1778^1^2318:1:2
-@s^2356^2^2318:2:3
+@s^2248^3^2319:3:3
+@s^2351^22^2318:11:18,2319:11:11
+@s^2354^5^2318:2:4,2319:2:2,4232:1:1
+@s^2356^3^2318:2:3,2319:1:1
+@s^2384^5^2318:4:7,2319:1:1
+@s^2408^5^2319:2:2,4232:1:1,4234:2:2
 @s^3099^11^2318:5:5,2934:6:6
 @s^3100^1^2934:1:1
 @s^3110^4^2318:2:2,2934:2:2
