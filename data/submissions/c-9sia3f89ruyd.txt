@@ -1,4 +1,4 @@
-GoldScout-export 11^9sia3f89ruyd^138
+GoldScout-export 11^9sia3f89ruyd^139
 36^28^0^11^12^1436^0.4951^0.4357^28^Golem des moissons^732:9:9,814:12:12,818:1:1,1274:8:8,2763:1:1,2883:1:1,4359:1:1,9758:1:1,211787:1:1,255007:8:8,255010:1:1^
 46^11^0^9^10^1429^0.7839^0.6956^11^Fourrageur murloc^118:3:3,159:1:1,779:2:2,1433:1:1,2963:1:1^
 92^19^0^39^40^1418^0.4140^0.8037^19^Elémentaire de roche^4552:5:5,4553:5:5,4784:12:12,7067:2:2,7848:5:5,7912:8:14,8150:5:5^
@@ -386,7 +386,13 @@ GoldScout-export 11^9sia3f89ruyd^138
 3974^2^0^0^0^0^0.0000^0.0000^0^^2592:1:3,3785:1:1,7710:1:1,274292:1:1^
 3975^1^0^0^0^0^0.0000^0.0000^0^^274295:1:1^
 3987^1^0^25^25^1440^0.3736^0.3495^1^Dal Griffesang^5544:1:1^
+3988^5^0^19^20^1442^0.6365^0.5344^5^Opérateur de la KapitalRisk^1179:1:1,2592:2:3,5734:1:1^
+3989^9^0^18^19^1442^0.6471^0.5464^9^Déboiseur de la KapitalRisk^1768:1:1,2217:1:1,2589:2:4^
+3991^10^0^19^20^1442^0.6469^0.5305^10^Défricheur de la KapitalRisk^858:1:1,955:1:1,2589:2:5,2592:3:4,2780:1:1^
 4006^2^0^19^20^1442^0.7596^0.4781^2^Tisseuse des mousses profondes^3174:1:1,3931:1:1^
+4007^1^0^17^18^1442^0.6079^0.6447^1^Venimeux des mousses profondes^1081:1:1^
+4012^6^0^21^22^1442^0.4661^0.4559^6^Wyverne Aile-fière^5136:2:2,5808:2:2,277917:4:4^
+4014^4^0^22^23^1442^0.4714^0.4346^4^Concubine Aile-fière^5136:1:1,5808:3:3,277917:1:1^
 4023^1^0^25^26^1442^0.3688^0.6805^1^Volplume Rougefurie^^
 4027^5^0^26^27^1442^0.3548^0.6829^5^Sorcière des tempêtes Rougefurie^2592:3:4,3857:1:1,5116:1:1,17056:1:1^
 4028^2^0^25^26^1442^0.3188^0.7326^2^Ancien calciné^2453:1:1^
@@ -1014,6 +1020,7 @@ GoldScout-export 11^9sia3f89ruyd^138
 @i^2214^Targe en bois
 @i^2215^Bouclier en bois
 @i^2216^Targe simple
+@i^2217^Bouclier rectangulaire
 @i^2219^Petit bouclier rond
 @i^2220^Bouclier carré
 @i^2222^Pavois
@@ -1421,11 +1428,13 @@ GoldScout-export 11^9sia3f89ruyd^138
 @i^5635^Griffe aiguisée
 @i^5636^Plume délicate
 @i^5637^Grand croc
+@i^5734^Plan du Super-Découpeur 6000
 @i^5741^Morceau de rocher
 @i^5771^Patron : Sac rouge en lin
 @i^5784^Ecailles de murloc visqueuses
 @i^5785^Ecailles de murloc épaisses
 @i^5792^Médaillon de Trancheflanc
+@i^5808^Glande à venin d'Aile-fière
 @i^5825^Pendentif de Treshala
 @i^5829^Bec acéré
 @i^5871^Grand sabot
@@ -1961,6 +1970,7 @@ GoldScout-export 11^9sia3f89ruyd^138
 @i^276158^Éclat cristallisé
 @i^276160^Fragment de mana
 @i^276894^Idole antique des Gurubashi
+@i^277917^Paquet de fournitures des Serres-Rocheuses
 @i^277957^Clé primitive
 @i^278402^Artéfact non étudié
 @i^279046^Pince de crabe craquelée
@@ -2223,6 +2233,7 @@ GoldScout-export 11^9sia3f89ruyd^138
 @q^2214^0:4:0
 @q^2215^0:4:0
 @q^2216^0:4:0
+@q^2217^0:4:0
 @q^2219^0:4:0
 @q^2220^0:4:0
 @q^2222^0:4:0
@@ -2630,11 +2641,13 @@ GoldScout-export 11^9sia3f89ruyd^138
 @q^5635^1:7:1
 @q^5636^0:15:0
 @q^5637^1:7:1
+@q^5734^1:12:0
 @q^5741^0:15:0
 @q^5771^1:9:0
 @q^5784^1:7:1
 @q^5785^1:7:1
 @q^5792^1:12:0
+@q^5808^1:12:0
 @q^5825^1:12:0
 @q^5829^0:15:0
 @q^5871^0:15:0
@@ -3170,6 +3183,7 @@ GoldScout-export 11^9sia3f89ruyd^138
 @q^276158^0:15:0
 @q^276160^0:15:0
 @q^276894^1:12:0
+@q^277917^1:12:0
 @q^277957^1:12:0
 @q^278402^1:12:0
 @q^279046^0:15:0
@@ -5868,7 +5882,13 @@ GoldScout-export 11^9sia3f89ruyd^138
 @a^3943^41:3
 @a^3944^41:1
 @a^3987^127:1
+@a^3988^212:3,213:2
+@a^3989^213:4,232:4,233:1
+@a^3991^212:5,213:4,233:1
 @a^4006^175:1,215:1
+@a^4007^252:1
+@a^4012^169:1,170:1,188:1,189:3
+@a^4014^149:1,169:1,189:2
 @a^4023^267:1
 @a^4027^266:3,267:2
 @a^4028^286:2
@@ -6213,7 +6233,12 @@ GoldScout-export 11^9sia3f89ruyd^138
 @t^3943^1:1
 @t^3944^1:170
 @t^3987^1:227
+@t^3988^5:240
+@t^3989^9:580
+@t^3991^10:858
 @t^4006^2:219
+@t^4012^6:353
+@t^4014^4:534
 @t^4023^1:74
 @t^4027^1:17
 @t^4040^12:246
@@ -6325,6 +6350,7 @@ GoldScout-export 11^9sia3f89ruyd^138
 @r^616^rare
 @r^1137^rare
 @r^2744^rare
+@r^5931^rareelite
 @r^12432^rare
 @r^14269^rare
 @r^14270^rare
