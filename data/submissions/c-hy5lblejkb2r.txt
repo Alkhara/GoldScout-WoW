@@ -1,24 +1,37 @@
-GoldScout-export 11^hy5lblejkb2r^3
+GoldScout-export 11^hy5lblejkb2r^4
 921^2^0^34^35^1434^0.4326^0.1869^2^Venture Co. Lumberjack^^
 1096^24^0^35^36^1434^0.4444^0.1844^24^Venture Co. Geologist^1477:1:1,1630:2:2,2744:1:1,3782:1:1,4106:8:8,4306:5:6^
 1097^1^0^34^34^1434^0.4273^0.1844^1^Venture Co. Mechanic^4306:1:1^
 1151^1^0^36^36^1434^0.2910^0.2200^1^Saltwater Crocolisk^3667:1:1^
 1193^55^0^12^13^1432^0.4897^0.1771^55^Loch Frenzy^537:13:13,818:1:1,1210:1:1,4874:7:7,5069:1:1,6267:1:1,6268:1:1,6317:29:29,6361:11:16,9755:1:1^
-2958^2^0^5^5^1412^0.5050^0.6571^2^Prairie Wolf^2672:2:2^
+2949^10^0^5^6^1412^0.4742^0.7301^10^Palemane Tanner^1366:1:1,1369:1:1,1427:1:1,2212:1:1,2589:5:6^
+2950^9^0^6^7^1412^0.4701^0.7356^9^Palemane Skinner^117:1:1,159:1:1,1420:2:2,2589:1:1,3013:1:1^
+2951^3^0^7^8^1412^0.5209^0.7364^3^Palemane Poacher^2589:1:1,8179:1:1^
+2958^3^0^5^6^1412^0.4970^0.6767^3^Prairie Wolf^2672:3:3^
 2975^2^0^6^6^1412^0.5158^0.6820^2^Venture Co. Hireling^2589:1:1^
 4260^1^0^37^37^1434^0.4396^0.1997^1^Venture Co. Shredder^4306:1:1^
 4723^2^0^38^38^1434^0.4256^0.1836^2^Foreman Cozzle^1630:1:1^
+5786^1^0^9^9^1412^0.4770^0.7327^1^Snagglespear^3233:1:1^
+@i^117^Tough Jerky
+@i^159^Refreshing Spring Water
 @i^537^Dull Frenzy Scale
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^1210^Shadowgem
+@i^1366^Ragged Leather Pants
+@i^1369^Ragged Leather Belt
+@i^1420^Worn Leather Bracers
+@i^1427^Patchwork Shoes
 @i^1477^Scroll of Agility II
 @i^1630^Broken Electro-lantern
+@i^2212^Cracked Buckler
 @i^2318^Light Leather
 @i^2589^Linen Cloth
 @i^2672^Stringy Wolf Meat
 @i^2744^Green Hills of Stranglethorn - Page 20
 @i^2934^Ruined Leather Scraps
+@i^3013^Scroll of Protection
+@i^3233^Gnoll Hide Sack
 @i^3667^Tender Crocolisk Meat
 @i^3782^Large War Club
 @i^4106^Tumbled Crystal
@@ -32,18 +45,28 @@ GoldScout-export 11^hy5lblejkb2r^3
 @i^6308^Raw Bristle Whisker Catfish
 @i^6317^Raw Loch Frenzy
 @i^6361^Raw Rainbow Fin Albacore
+@i^8179^Cadet's Bow
 @i^9755^Nomad Gloves
+@q^117^1:0:0
+@q^159^1:0:0
 @q^537^0:15:0
 @q^818^2:7:1
 @q^858^1:0:0
 @q^1210^2:7:1
+@q^1366^0:4:0
+@q^1369^0:4:0
+@q^1420^0:4:0
+@q^1427^0:4:0
 @q^1477^1:0:0
 @q^1630^0:15:0
+@q^2212^0:4:0
 @q^2318^1:7:1
 @q^2589^1:7:1
 @q^2672^1:7:1
 @q^2744^1:12:0
 @q^2934^1:7:1
+@q^3013^1:0:0
+@q^3233^1:1:0
 @q^3667^1:7:1
 @q^3782^0:2:0
 @q^4106^1:12:0
@@ -57,6 +80,7 @@ GoldScout-export 11^hy5lblejkb2r^3
 @q^6308^1:7:1
 @q^6317^1:7:1
 @q^6361^1:7:1
+@q^8179^1:2:0
 @q^9755^1:4:0
 @m^1412^Mulgore
 @m^1432^Loch Modan
@@ -431,22 +455,29 @@ GoldScout-export 11^hy5lblejkb2r^3
 @a^1097^68:1
 @a^1151^85:1
 @a^1193^48:2,50:6,68:7,69:14,70:14,88:6,89:2,90:1,91:1,111:2
-@a^2958^270:2
+@a^2949^289:10
+@a^2950^289:9
+@a^2951^290:3
+@a^2958^270:2,289:1
 @a^2975^270:2
 @a^4260^68:1
 @a^4723^68:2
+@a^5786^289:1
 @t^921^2:145
 @t^1096^23:1466
 @t^1097^1:9
 @t^1151^1:266
 @t^1193^54:3967
-@t^2958^2:123
+@t^2949^6:316
+@t^2950^7:391
+@t^2958^3:327
 @t^2975^1:37
 @t^4260^1:60
 @t^4723^2:169
 @f^1432^0^55^158^858:1:1,6289:23:23,6291:3:3,6308:11:11,6317:17:17^90:5,91:46,111:4
 @s^2956^1^2934:1:1
-@s^2958^2^2318:1:1,2934:1:1
+@s^2958^4^2318:1:1,2934:3:3
 @s^2960^1^2934:1:1
 @s^3566^3^2318:3:3
+@r^5786^rare
 @l^0^enUS
