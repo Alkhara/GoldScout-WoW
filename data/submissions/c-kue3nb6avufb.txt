@@ -1,4 +1,4 @@
-GoldScout-export 11^kue3nb6avufb^186
+GoldScout-export 11^kue3nb6avufb^187
 92^4^0^39^40^1418^0.1499^0.3388^4^Rock Elemental^4553:4:4,4784:3:3,7912:1:2^
 587^3^0^33^34^1434^0.2924^0.1940^3^Bloodscalp Warrior^1520:1:1,2592:1:3^
 588^9^0^34^35^1434^0.2563^0.1037^9^Bloodscalp Scout^2749:1:1,3901:2:2,4055:1:1,4306:4:4^
@@ -668,6 +668,10 @@ GoldScout-export 11^kue3nb6avufb^186
 11561^1^0^37^39^2652^0.3601^0.7204^1^Undead Ravager^^
 11686^1^0^40^41^1414^0.3839^0.5803^1^Ghostly Raider^3771:1:1^
 11697^5^0^29^30^1440^0.8895^0.7756^5^Mannoroc Lasher^2592:2:3,4306:1:2,4606:2:2,16646:1:1^
+11735^1^0^54^55^1451^0.5494^0.3370^1^Stonelash Scorpid^19934:1:1^
+11738^3^0^55^56^1451^0.5513^0.1952^3^Sand Skitterer^4585:3:3,10285:1:1,12205:1:1,20376:1:1^
+11740^1^0^55^56^1451^0.5651^0.2488^1^Dredge Striker^3676:1:1^
+11744^1^0^55^57^1451^0.5435^0.3383^1^Dust Stormer^7069:1:1^
 11777^3^0^40^41^1414^0.3819^0.5712^3^Shadowshard Rumbler^4553:2:2,4784:3:3,7912:1:1,14897:1:1,17756:3:3^
 11778^5^0^41^42^1414^0.3829^0.5711^5^Shadowshard Smasher^4552:1:1,4554:1:1,4784:4:4,7909:1:1,7912:1:1,17756:2:2^
 11781^2^0^40^41^1414^0.3909^0.5824^2^Ambershard Crusher^14769:1:1,15158:1:1^
@@ -1595,6 +1599,7 @@ GoldScout-export 11^kue3nb6avufb^186
 @i^10184^Swashbuckler's Bracers of Healing
 @i^10202^Overlord's Vambraces of the Tiger
 @i^10240^Heavy Lamellar Chestpiece of the Beast
+@i^10285^Shadow Silk
 @i^10286^Heart of the Wild
 @i^10301^Pattern: White Bandit Mask
 @i^10316^Pattern: Colorful Kilt
@@ -1789,10 +1794,12 @@ GoldScout-export 11^kue3nb6avufb^186
 @i^19025^Skylord Plume
 @i^19034^Lard's Lunch
 @i^19507^Inquisitor's Shawl
+@i^19934^Large Scorpid Claw
 @i^19935^Empty Venom Sac
 @i^19936^Dried Scorpid Carapace
 @i^19937^Small Scorpid Claw
 @i^20015^Elder Raptor Feathers
+@i^20376^Sand Skitterer Fang
 @i^20519^Southsea Pirate Hat
 @i^20741^Deadwood Ritual Totem
 @i^20763^Broken Weapon
@@ -2702,6 +2709,7 @@ GoldScout-export 11^kue3nb6avufb^186
 @q^10184^2:4:0
 @q^10202^2:4:0
 @q^10240^2:4:0
+@q^10285^1:7:1
 @q^10286^1:7:1
 @q^10301^2:9:0
 @q^10316^2:9:0
@@ -2896,10 +2904,12 @@ GoldScout-export 11^kue3nb6avufb^186
 @q^19025^1:12:0
 @q^19034^1:12:0
 @q^19507^3:4:0
+@q^19934^0:15:0
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
 @q^20015^0:15:0
+@q^20376^1:12:0
 @q^20519^1:12:0
 @q^20741^1:15:0
 @q^20763^0:15:0
@@ -3115,6 +3125,7 @@ GoldScout-export 11^kue3nb6avufb^186
 @m^1447^Azshara
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
+@m^1451^Silithus
 @m^2548^Riverglades
 @m^2652^Shen'dralas
 @c^118^
@@ -4365,6 +4376,10 @@ GoldScout-export 11^kue3nb6avufb^186
 @a^11561^287:1
 @a^11686^227:1
 @a^11697^317:5
+@a^11735^130:1
+@a^11738^51:2,130:1
+@a^11740^91:1
+@a^11744^130:1
 @a^11777^227:3
 @a^11778^227:5
 @a^11781^227:2
@@ -4828,6 +4843,10 @@ GoldScout-export 11^kue3nb6avufb^186
 @t^10356^1:192
 @t^10928^1:344
 @t^11697^4:100
+@t^11735^1:64
+@t^11738^2:196
+@t^11740^1:279
+@t^11744^1:22
 @t^11777^2:371
 @t^11778^1:224
 @t^11858^1:54
