@@ -1,5 +1,9 @@
-GoldScout-export 11^gz8naba3v3uf^5
+GoldScout-export 11^gz8naba3v3uf^6
 1502^1^0^1^1^1420^0.3192^0.6627^1^Wretched Zombie^^
+1924^1^0^15^15^1421^0.4762^0.7665^1^Moonrage Bloodhowler^^
+2053^6^0^18^19^1421^0.4583^0.8404^6^Haggard Refugee^2592:1:1,6545:1:1^
+2054^2^0^19^19^1421^0.4627^0.8266^2^Sickly Refugee^2455:1:1,2589:1:3^
+2332^1^0^21^21^1421^0.4556^0.8392^1^Valdred Moray^2592:1:1,3613:1:1^
 3239^1^0^21^21^1413^0.4519^0.6516^1^Thunderhead^5470:1:1^
 3251^2^0^20^20^1413^0.4372^0.7107^2^Silithid Grub^5269:2:2^
 3252^2^0^21^22^1413^0.4314^0.7006^2^Silithid Swarmer^5268:1:1,5269:1:1^
@@ -13,7 +17,10 @@ GoldScout-export 11^gz8naba3v3uf^5
 4263^3^0^14^14^1442^0.4792^0.4545^3^Deepmoss Hatchling^^
 209797^1^0^20^20^1413^0.6467^0.3970^1^Bruuz^12006:1:1,253710:1:1^
 @i^929^Healing Potion
+@i^2455^Minor Mana Potion
+@i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^3613^Valdred's Hands
 @i^3857^Coal
 @i^4784^Lifeless Stone
 @i^5104^Heart of Isha Awak
@@ -23,13 +30,17 @@ GoldScout-export 11^gz8naba3v3uf^5
 @i^5470^Thunder Lizard Tail
 @i^5516^Threshadon Fang
 @i^5741^Rock Chip
+@i^6545^Soldier's Armor of the Bear
 @i^11385^Basilisk Scale
 @i^12006^Meadow Ring of the Tiger
 @i^15351^Headhunter's Bands of the Bandit
 @i^17056^Light Feather
 @i^253710^Bruuz's Dorsal Fin
 @q^929^1:0:0
+@q^2455^1:0:0
+@q^2589^1:7:1
 @q^2592^1:7:1
+@q^3613^1:12:0
 @q^3857^1:7:1
 @q^4784^0:15:0
 @q^5104^1:12:0
@@ -39,6 +50,7 @@ GoldScout-export 11^gz8naba3v3uf^5
 @q^5470^1:7:1
 @q^5516^0:2:0
 @q^5741^0:15:0
+@q^6545^2:4:0
 @q^11385^0:15:0
 @q^12006^2:4:0
 @q^15351^2:4:0
@@ -46,6 +58,7 @@ GoldScout-export 11^gz8naba3v3uf^5
 @q^253710^1:12:0
 @m^1413^The Barrens
 @m^1420^Tirisfal Glades
+@m^1421^Silverpine Forest
 @m^1442^Stonetalon Mountains
 @c^724^
 @c^733^
@@ -737,6 +750,10 @@ GoldScout-export 11^gz8naba3v3uf^5
 @c^279987^
 @c^286152^
 @a^1502^266:1
+@a^1924^309:1
+@a^2053^329:6
+@a^2054^329:2
+@a^2332^329:1
 @a^3239^269:1
 @a^3251^268:1,288:1
 @a^3252^268:1,288:1
@@ -749,6 +766,8 @@ GoldScout-export 11^gz8naba3v3uf^5
 @a^4196^268:6,288:15
 @a^4263^169:1,189:2
 @a^209797^152:1
+@t^2053^1:39
+@t^2054^1:93
 @t^3251^2:174
 @t^3252^2:7
 @t^4022^1:132
