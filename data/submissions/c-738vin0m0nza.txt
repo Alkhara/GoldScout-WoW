@@ -1,4 +1,4 @@
-GoldScout-export 11^738vin0m0nza^133
+GoldScout-export 11^738vin0m0nza^134
 3^14^0^24^25^1431^0.2395^0.3727^14^Flesh Eater^887:1:1,929:1:1,1129:3:3,2589:1:3,2592:5:8,5529:1:1,6530:2:2^
 48^13^0^21^22^1431^0.7922^0.7104^13^Skeletal Warrior^1821:1:1,1824:1:1,2378:7:7,2592:6:8,3385:1:1,4606:1:1,251336:1:1^
 98^1^0^17^18^1436^0.6063^0.7408^1^Riverpaw Taskmaster^^
@@ -151,9 +151,17 @@ GoldScout-export 11^738vin0m0nza^133
 1158^9^0^27^28^1437^0.1433^0.2742^9^Cursed Marine^1205:1:1,1705:1:1,1827:1:1,4306:3:5,4713:1:1^
 1159^1^0^29^29^1437^0.1387^0.2939^1^First Mate Snellig^4306:1:1^
 1160^1^0^30^30^1437^0.1557^0.2341^1^Captain Halyndor^^
+1161^1^0^11^11^1432^0.2643^0.5663^1^Stonesplinter Trogg^1505:1:1,2589:1:3^
+1172^10^0^10^11^1432^0.2528^0.3392^10^Tunnel Rat Vermin^2455:1:1,2589:4:10,3110:3:3^
+1173^11^0^10^11^1432^0.2523^0.3283^11^Tunnel Rat Scout^768:1:1,2282:1:1,2589:3:6,3110:5:5,4537:1:1^
+1176^5^0^11^12^1432^0.2566^0.4400^5^Tunnel Rat Forager^2589:2:2,3110:1:1^
+1186^10^0^11^12^1432^0.2978^0.3837^10^Elder Black Bear^3169:4:4,3170:5:5,3173:4:4,4564:1:1,9744:1:1^
+1190^3^0^10^11^1432^0.2939^0.4241^3^Mountain Boar^769:3:3,3171:1:1^
+1195^5^0^10^11^1432^0.2943^0.3057^5^Forest Lurker^1081:3:3,3174:2:2,5465:2:4^
 1196^5^0^7^8^1426^0.3594^0.4851^5^Ice Claw Bear^3169:1:1,3170:1:1,4562:1:1,4865:2:2,6952:1:1,7073:1:1^
 1199^1^0^5^5^1426^0.3850^0.6130^1^Juvenile Snow Leopard^4814:1:1^
 1201^8^0^7^8^1426^0.3613^0.5012^8^Snow Leopard^767:1:1,4813:2:2,4814:5:5^
+1202^5^0^11^12^1432^0.2594^0.4344^5^Tunnel Rat Kobold^2589:1:3,3110:3:3^
 1211^30^0^8^10^1426^0.2509^0.4358^30^Leper Gnome^118:1:1,159:1:1,774:1:1,1418:1:1,2589:11:18,3083:8:8,3084:8:8,3373:1:1,4540:2:2,9745:1:1^
 1251^1^0^29^29^1431^0.3406^0.6997^1^Splinter Fist Firemonger^^
 1258^2^0^25^26^1431^0.6363^0.2986^2^Black Ravager Mastiff^1015:1:1,3402:1:1^
@@ -391,6 +399,7 @@ GoldScout-export 11^738vin0m0nza^133
 @i^750^Tough Wolf Meat
 @i^765^Silverleaf
 @i^767^Long Bo Staff
+@i^768^Lumberjack Axe
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
 @i^771^Chipped Boar Tusk
@@ -438,6 +447,7 @@ GoldScout-export 11^738vin0m0nza^133
 @i^1468^Murloc Fin
 @i^1477^Scroll of Agility II
 @i^1478^Scroll of Protection II
+@i^1505^Warped Cloak
 @i^1519^Bloodscalp Ear
 @i^1520^Troll Sweat
 @i^1598^Rot Blossom
@@ -507,6 +517,7 @@ GoldScout-export 11^738vin0m0nza^133
 @i^2221^Targe Shield
 @i^2251^Gooey Spider Leg
 @i^2260^Frostmane Hand Axe
+@i^2282^Rodentia Shortsword
 @i^2287^Haunch of Meat
 @i^2290^Scroll of Intellect II
 @i^2295^Large Boar Tusk
@@ -562,9 +573,11 @@ GoldScout-export 11^738vin0m0nza^133
 @i^3066^Bright Gloves
 @i^3083^Restabilization Cog
 @i^3084^Gyromechanic Gear
+@i^3110^Tunnel Rat Ear
 @i^3169^Chipped Bear Tooth
 @i^3170^Large Bear Tooth
 @i^3171^Broken Boar Tusk
+@i^3173^Bear Meat
 @i^3174^Spider Ichor
 @i^3175^Ruined Dragonhide
 @i^3176^Small Claw
@@ -671,6 +684,7 @@ GoldScout-export 11^738vin0m0nza^133
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
 @i^4562^Severing Axe of the Monkey
+@i^4564^Spiked Club of the Tiger
 @i^4568^Grunt Axe of Power
 @i^4576^Light Bow
 @i^4582^Soft Bushy Tail
@@ -800,6 +814,7 @@ GoldScout-export 11^738vin0m0nza^133
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
 @i^9355^Hoop Earring
+@i^9744^Simple Bands
 @i^9745^Simple Cape
 @i^9778^Bandit Buckler of the Falcon
 @i^9781^Bandit Pants of Shadow Protection
@@ -947,6 +962,7 @@ GoldScout-export 11^738vin0m0nza^133
 @q^750^1:12:0
 @q^765^1:7:1
 @q^767^1:2:0
+@q^768^1:2:0
 @q^769^1:7:1
 @q^770^0:15:0
 @q^771^0:15:0
@@ -994,6 +1010,7 @@ GoldScout-export 11^738vin0m0nza^133
 @q^1468^1:7:1
 @q^1477^1:0:0
 @q^1478^1:0:0
+@q^1505^0:4:0
 @q^1519^1:12:0
 @q^1520^0:15:0
 @q^1598^1:12:0
@@ -1063,6 +1080,7 @@ GoldScout-export 11^738vin0m0nza^133
 @q^2221^0:4:0
 @q^2251^1:7:1
 @q^2260^1:2:0
+@q^2282^1:2:0
 @q^2287^1:0:0
 @q^2290^1:0:0
 @q^2295^0:15:0
@@ -1118,9 +1136,11 @@ GoldScout-export 11^738vin0m0nza^133
 @q^3066^2:4:0
 @q^3083^1:12:0
 @q^3084^1:12:0
+@q^3110^1:12:0
 @q^3169^0:15:0
 @q^3170^0:15:0
 @q^3171^0:15:0
+@q^3173^1:7:1
 @q^3174^1:7:1
 @q^3175^0:15:0
 @q^3176^0:15:0
@@ -1227,6 +1247,7 @@ GoldScout-export 11^738vin0m0nza^133
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^4562^2:2:0
+@q^4564^2:2:0
 @q^4568^2:2:0
 @q^4576^2:2:0
 @q^4582^1:12:0
@@ -1356,6 +1377,7 @@ GoldScout-export 11^738vin0m0nza^133
 @q^8746^0:4:0
 @q^8747^0:4:0
 @q^9355^0:15:0
+@q^9744^1:4:0
 @q^9745^1:4:0
 @q^9778^2:4:0
 @q^9781^2:4:0
@@ -1501,6 +1523,7 @@ GoldScout-export 11^738vin0m0nza^133
 @m^1426^Dun Morogh
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
+@m^1432^Loch Modan
 @m^1433^Redridge Mountains
 @m^1434^Stranglethorn Vale
 @m^1436^Westfall
@@ -3504,9 +3527,17 @@ GoldScout-export 11^738vin0m0nza^133
 @a^1158^82:2,83:1,102:4,122:2
 @a^1159^102:1
 @a^1160^83:1
+@a^1161^225:1
+@a^1172^104:1,124:5,125:2,165:2
+@a^1173^104:2,124:5,125:2,165:1,185:1
+@a^1176^165:5
+@a^1186^106:4,145:2,165:1,205:3
+@a^1190^126:1,185:2
+@a^1195^85:1,86:2,145:1,206:1
 @a^1196^165:1,167:1,185:2,251:1
 @a^1199^247:1
 @a^1201^165:1,185:3,205:1,209:1,229:1,231:1
+@a^1202^165:5
 @a^1211^144:1,145:1,164:15,165:11,185:2
 @a^1251^266:1
 @a^1258^112:1,132:1
