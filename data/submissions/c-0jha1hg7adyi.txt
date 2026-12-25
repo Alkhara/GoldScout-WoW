@@ -1,4 +1,4 @@
-GoldScout-export 11^0jha1hg7adyi^53
+GoldScout-export 11^0jha1hg7adyi^54
 122^2^0^18^18^1436^0.3679^0.8345^2^Defias Highwayman^858:1:1^
 124^1^0^15^15^1436^0.3167^0.6888^1^Riverpaw Brute^^
 210^3^0^26^26^1431^0.2211^0.2914^3^Bone Chewer^2592:1:1,3385:1:1,6530:1:1^
@@ -279,6 +279,12 @@ GoldScout-export 11^0jha1hg7adyi^53
 12940^1^0^22^22^1440^0.0967^0.2745^1^Vorsha the Lasher^5569:1:1^
 185333^1^0^22^22^1421^0.6359^0.6554^1^Avelina Lilly^2592:1:2,190179:1:1^
 185334^1^0^22^22^1413^0.6188^0.3853^1^Isaac Pearson^190180:1:1^
+250874^1^0^10^10^2521^0.5964^0.6455^1^Vuldren Alpha^3300:1:1^
+251245^2^0^5^6^2521^0.4307^0.4888^2^Prideclaw^252671:2:2^
+251707^1^0^8^8^2521^0.6331^0.6855^1^Ornery Galestrider^4775:1:1^
+253195^1^0^8^8^2521^0.6059^0.6575^1^Al'Aketh Preacher^2589:1:1,252030:1:2^
+253511^3^0^8^9^2521^0.6280^0.6374^3^Al'Aketh Pillager^2589:2:2,3013:1:1,252022:1:2,252030:1:2^
+254588^2^0^8^9^2521^0.5599^0.5604^2^Windsong Crawler^2675:2:2,4873:1:1,4874:1:1,257941:1:1^
 260325^1^0^0^0^0^0.0000^0.0000^0^^273025:1:1^
 260326^1^0^0^0^0^0.0000^0.0000^0^^270866:1:1,273029:1:1^
 260796^1^0^0^0^0^0.0000^0.0000^0^^1806:1:1,3667:1:1^
@@ -371,6 +377,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2672^Stringy Wolf Meat
+@i^2675^Crawler Claw
 @i^2765^Hunting Knife
 @i^2780^Light Hunting Bow
 @i^2782^Mishandled Recurve Bow
@@ -381,6 +388,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @i^2940^Bloody Bear Paw
 @i^3010^Fine Sand
 @i^3012^Scroll of Agility
+@i^3013^Scroll of Protection
 @i^3036^Heavy Shortbow
 @i^3048^Lambent Scale Legguards
 @i^3078^Naga Heartpiercer
@@ -446,6 +454,8 @@ GoldScout-export 11^0jha1hg7adyi^53
 @i^4706^Lambent Scale Cloak
 @i^4775^Cracked Bill
 @i^4784^Lifeless Stone
+@i^4873^Dry Hardened Barnacle
+@i^4874^Clean Fishbones
 @i^4878^Broken Bloodstained Bow
 @i^5006^Khazgorm's Journal
 @i^5017^Nitroglycerin
@@ -636,8 +646,12 @@ GoldScout-export 11^0jha1hg7adyi^53
 @i^251345^Plans: Veteran's Chain Leggings
 @i^251347^Plans: Protector's Chain Leggings
 @i^251353^Plans: Acolyte's Chain Helm
+@i^252022^Galestrider Jerky
+@i^252030^Pungent Skycheddar
+@i^252671^Hoarder's Foot
 @i^252815^Pattern: Trapper's Leather Helm
 @i^253910^Pattern: Filigreed Pearly Gown
+@i^257941^Windsong Crawler Meat
 @i^262888^Sealed Journeyman's Writ
 @i^270866^Titan Relic
 @i^271343^Note Scrap
@@ -732,6 +746,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2672^1:7:1
+@q^2675^1:7:1
 @q^2765^0:2:0
 @q^2780^0:2:0
 @q^2782^0:2:0
@@ -742,6 +757,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @q^2940^0:15:0
 @q^3010^0:15:0
 @q^3012^1:0:0
+@q^3013^1:0:0
 @q^3036^2:2:0
 @q^3048^2:4:0
 @q^3078^3:2:0
@@ -807,6 +823,8 @@ GoldScout-export 11^0jha1hg7adyi^53
 @q^4706^2:4:0
 @q^4775^0:15:0
 @q^4784^0:15:0
+@q^4873^0:15:0
+@q^4874^0:15:0
 @q^4878^0:15:0
 @q^5006^1:12:0
 @q^5017^1:12:0
@@ -997,8 +1015,12 @@ GoldScout-export 11^0jha1hg7adyi^53
 @q^251345^3:9:0
 @q^251347^3:9:0
 @q^251353^3:9:0
+@q^252022^1:0:0
+@q^252030^1:0:0
+@q^252671^0:15:0
 @q^252815^3:9:0
 @q^253910^3:9:0
+@q^257941^1:12:0
 @q^262888^3:0:0
 @q^270866^1:12:0
 @q^271343^1:15:0
@@ -1028,6 +1050,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @m^1442^Stonetalon Mountains
 @m^1443^Desolace
 @m^1454^Orgrimmar
+@m^2521^Zephras Isle
 @c^118^
 @c^724^
 @c^733^
@@ -1086,6 +1109,9 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^2684^
 @c^2685^
 @c^2687^
+@c^2840^
+@c^2841^
+@c^2842^
 @c^2888^
 @c^2996^
 @c^2997^
@@ -1102,6 +1128,8 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^3391^
 @c^3530^
 @c^3531^
+@c^3575^
+@c^3576^
 @c^3577^
 @c^3662^
 @c^3663^
@@ -1120,6 +1148,8 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^3827^
 @c^3828^
 @c^3829^
+@c^3859^
+@c^3860^
 @c^3928^
 @c^4231^
 @c^4233^
@@ -1558,6 +1588,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^11287^
 @c^11288^
 @c^11289^
+@c^11371^
 @c^11590^
 @c^11811^
 @c^11825^
@@ -1573,6 +1604,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^12217^
 @c^12218^
 @c^12224^
+@c^12359^
 @c^12360^
 @c^12624^
 @c^12632^
@@ -1754,6 +1786,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^17716^
 @c^17721^
 @c^17723^
+@c^17771^
 @c^17967^
 @c^18045^
 @c^18168^
@@ -2046,6 +2079,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^234000^
 @c^234001^
 @c^234002^
+@c^234003^
 @c^234005^
 @c^234009^
 @c^234294^
@@ -2165,6 +2199,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^249469^
 @c^249470^
 @c^249473^
+@c^249726^
 @c^249865^
 @c^249866^
 @c^249867^
@@ -2246,6 +2281,7 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^250954^
 @c^250955^
 @c^251290^
+@c^251291^
 @c^251525^
 @c^252424^
 @c^252425^
@@ -2772,12 +2808,15 @@ GoldScout-export 11^0jha1hg7adyi^53
 @c^279941^
 @c^279943^
 @c^279945^
+@c^279948^
 @c^279949^
 @c^279950^
 @c^279951^
+@c^279952^
 @c^279956^
 @c^279957^
 @c^279959^
+@c^279960^
 @c^279961^
 @c^279965^
 @c^279966^
@@ -3010,6 +3049,12 @@ GoldScout-export 11^0jha1hg7adyi^53
 @a^12940^101:1
 @a^185333^272:1
 @a^185334^152:1
+@a^250874^251:1
+@a^251245^188:2
+@a^251707^272:1
+@a^253195^272:1
+@a^253511^252:3
+@a^254588^231:2
 @a^270094^231:1
 @a^277882^31:1
 @t^122^1:28
@@ -3177,6 +3222,11 @@ GoldScout-export 11^0jha1hg7adyi^53
 @t^12897^1:38
 @t^12940^1:33
 @t^185333^1:32
+@t^250874^1:63
+@t^251245^2:266
+@t^253195^1:49
+@t^253511^3:397
+@t^254588^2:195
 @t^277882^1:79
 @f^1413^0^60^90^6289:14:14,6303:8:8,6308:4:4,6353:1:1,6358:3:3,6361:19:19,6522:11:11^89:7,149:22,152:31
 @f^1424^0^15^128^21071:14:14,21113:1:1^73:2,112:5,131:4,132:4
