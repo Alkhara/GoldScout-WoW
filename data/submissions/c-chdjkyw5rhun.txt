@@ -1,4 +1,4 @@
-GoldScout-export 11^chdjkyw5rhun^57
+GoldScout-export 11^chdjkyw5rhun^59
 6^17^0^1^2^1429^0.4901^0.3632^17^Alimaña kóbold^159:2:2,755:6:6,1366:1:1,1370:1:1,1377:1:1,1378:1:1,1380:1:1,2589:4:4,3363:1:1,4536:2:2,247834:1:1,247839:3:3^
 38^39^0^3^4^1429^0.5415^0.4849^39^Matón Defias^159:4:4,752:12:12,1364:2:2,1370:1:1,1377:1:1,2057:2:2,2070:5:5,2211:1:1,2589:8:8,2649:1:1,2652:3:3,3363:2:2,3365:3:3^
 40^33^0^6^7^1429^0.4499^0.7437^33^Minero klbold^159:3:3,772:4:4,773:7:7,774:1:1,1389:2:2,1425:1:1,1431:1:1,2212:1:1,2589:11:18,3013:1:1,4536:3:3,248001:5:5^
@@ -58,7 +58,10 @@ GoldScout-export 11^chdjkyw5rhun^57
 2831^3^0^39^41^1418^0.2748^0.7429^3^Águila ratonera gigante^1464:2:2,3404:2:2,11416:1:1,11418:1:1,12037:1:1^
 2929^1^0^46^46^1425^0.6106^0.5714^1^Lechubestia salvaje^^
 2978^2^0^8^9^1412^0.5765^0.5398^2^Trabajador de Ventura y Cía.^2589:1:1^
+3240^32^0^18^19^1413^0.4649^0.5093^32^Morrotormenta^1210:1:1,5125:3:3,5128:12:12,5470:20:20,14161:1:1,14722:1:1^
+3247^1^0^18^20^1413^0.4942^0.5516^1^Trampedor Truenalcón^6445:1:1^
 3273^1^0^13^13^1413^0.5701^0.4116^1^Tormento Kolkar^^
+3463^1^0^19^19^1413^0.4688^0.4952^1^Girafa de los Baldíos deambulante^5120:1:1^
 3560^1^0^34^34^1443^0.3446^0.0994^1^Guarda de sanación^^
 3634^1^0^15^15^1414^0.5188^0.5501^1^Acechador descarriado^3311:1:1,5124:1:1^
 3636^15^0^0^0^0^0.0000^0.0000^0^^3180:3:3,5124:12:12,6470:3:3,14160:1:1^
@@ -320,6 +323,7 @@ GoldScout-export 11^chdjkyw5rhun^57
 @i^4877^Punta de flecha de piedra
 @i^5113^Marca de la Hermandad
 @i^5116^Pluma de cola larga
+@i^5120^Pelo de cola larga
 @i^5124^Diente de raptor pequeño
 @i^5125^Escama cargada
 @i^5128^Muda de piel de lagarto
@@ -418,7 +422,9 @@ GoldScout-export 11^chdjkyw5rhun^57
 @i^13760^Salmón escama de sol crudo
 @i^13875^Cofre cerrado recubierto de hierro
 @i^14160^Sortijas paganas de la ballena
+@i^14161^Manteo pagano de intelecto
 @i^14367^Guantes de místico
+@i^14722^Tobilleras pintura de guerra
 @i^14727^Musleras pintura de guerra
 @i^15018^Jubón lupino de intelecto
 @i^15111^Mocasines rígidos de espíritu
@@ -650,6 +656,7 @@ GoldScout-export 11^chdjkyw5rhun^57
 @q^4877^0:15:0
 @q^5113^0:15:0
 @q^5116^1:7:1
+@q^5120^0:15:0
 @q^5124^0:15:0
 @q^5125^0:15:0
 @q^5128^0:15:0
@@ -748,7 +755,9 @@ GoldScout-export 11^chdjkyw5rhun^57
 @q^13760^1:7:1
 @q^13875^1:15:0
 @q^14160^2:4:0
+@q^14161^2:4:0
 @q^14367^2:4:0
+@q^14722^2:4:0
 @q^14727^2:4:0
 @q^15018^2:4:0
 @q^15111^2:4:0
@@ -2626,7 +2635,10 @@ GoldScout-export 11^chdjkyw5rhun^57
 @a^2831^286:1,304:2
 @a^2929^232:1
 @a^2978^211:2
+@a^3240^188:2,189:12,208:1,209:9,210:2,228:3,229:3
+@a^3247^229:1
 @a^3273^171:1
+@a^3463^189:1
 @a^3560^26:1
 @a^3634^230:1
 @a^3655^210:1
@@ -2766,6 +2778,9 @@ GoldScout-export 11^chdjkyw5rhun^57
 @t^2829^5:107
 @t^2831^3:529
 @t^2978^2:389
+@t^3240^30:3447
+@t^3247^1:70
+@t^3463^1:44
 @t^3560^1:11
 @t^3655^1:74
 @t^4357^2:188
