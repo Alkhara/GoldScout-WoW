@@ -1,4 +1,4 @@
-GoldScout-export 11^7q3xqrdai9bc^44
+GoldScout-export 11^7q3xqrdai9bc^45
 598^12^0^0^0^0^0.0000^0.0000^0^^1789:1:1,2455:1:1,2592:2:4,4699:1:1^
 639^1^0^0^0^0^0.0000^0.0000^0^^2592:1:1,5202:1:1^
 641^4^0^0^0^0^0.0000^0.0000^0^^1790:1:1,3377:1:1,6379:1:1,6994:1:1^
@@ -136,6 +136,9 @@ GoldScout-export 11^7q3xqrdai9bc^44
 2503^3^0^27^28^1424^0.2861^0.5542^3^Supervisor de Trabalomas^422:1:1,4306:1:2^
 2540^7^0^14^15^1421^0.5904^0.6165^7^Serpiente de Dalaran^^
 2623^4^0^32^32^1416^0.2551^0.5691^4^Espíritu de lo antiguo^^
+2955^6^0^1^2^1412^0.4719^0.8017^6^Zancudo de llanura^2649:1:1,2650:1:1,4739:6:6,4740:5:5,4757:3:3,7096:2:2,7097:1:1^
+2961^10^0^3^3^1412^0.4212^0.8556^10^Puma montés^1364:1:1,1368:1:1,1369:1:1,2654:1:1,4742:8:8,4865:7:7,7073:4:4,7074:2:2^
+2966^2^0^3^4^1412^0.5523^0.8708^2^Jabaguerrero^1369:1:1,1378:1:1,4865:2:2^
 3100^1^0^9^9^1411^0.5314^0.1061^1^Jabalí jaspeado mayor^769:1:1^
 3122^3^0^6^6^1411^0.4255^0.3415^3^Colazote Garrasangre^4877:2:2,4878:1:1^
 3123^2^0^9^10^1411^0.3601^0.4895^2^Rojomorro Garrasangre^4877:2:2^
@@ -415,9 +418,11 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @i^1206^Ágata musgosa
 @i^1210^Gema de las Sombras
 @i^1288^Glándula de veneno grande
+@i^1364^Jubón de cuero harapiento
 @i^1366^Pantalones de cuero harapiento
 @i^1367^Botas de cuero harapiento
 @i^1368^Guantes de cuero harapiento
+@i^1369^Cinturón de cuero harapiento
 @i^1370^Brazales de cuero harapiento
 @i^1372^Capa harapienta
 @i^1374^Zapatos deshilachados
@@ -527,6 +532,7 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @i^2650^Botas de anillas endebles
 @i^2651^Brazales de anillas endebles
 @i^2653^Guantes de anillas endebles
+@i^2654^Pantalones de anillas endebles
 @i^2656^Jubón de anillas endeble
 @i^2672^Carne de lobo fibrosa
 @i^2677^Costillas de jabalí
@@ -653,6 +659,10 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @i^4693^Cinturón de cuero ceremonial
 @i^4699^Cinturón de vidente
 @i^4707^Faja de escamas luminiscentes
+@i^4739^Carne de zancudo de llanura
+@i^4740^Pluma de zancudo de llanura
+@i^4742^Pelambre de puma montés
+@i^4757^Cáscaras de huevo rotas
 @i^4768^Guantes de adepto
 @i^4775^Pico roto
 @i^4776^Pluma erizada
@@ -802,6 +812,8 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @i^7072^Escama naga
 @i^7073^Colmillo roto
 @i^7074^Garra astillada
+@i^7096^Pluma arrancada
+@i^7097^Carne de pata
 @i^7100^Icor pegajoso
 @i^7101^Ojo de insecto
 @i^7108^Escudo de infantería del tigre
@@ -962,9 +974,11 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @q^1206^2:7:1
 @q^1210^2:7:1
 @q^1288^1:7:1
+@q^1364^0:4:0
 @q^1366^0:4:0
 @q^1367^0:4:0
 @q^1368^0:4:0
+@q^1369^0:4:0
 @q^1370^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
@@ -1074,6 +1088,7 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @q^2650^0:4:0
 @q^2651^0:4:0
 @q^2653^0:4:0
+@q^2654^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
 @q^2677^1:7:1
@@ -1200,6 +1215,10 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @q^4693^1:4:0
 @q^4699^2:4:0
 @q^4707^2:4:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4742^1:12:0
+@q^4757^0:15:0
 @q^4768^3:4:0
 @q^4775^0:15:0
 @q^4776^0:15:0
@@ -1349,6 +1368,8 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @q^7072^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7100^0:15:0
 @q^7101^0:15:0
 @q^7108^2:4:0
@@ -1482,6 +1503,7 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @q^280438^1:15:0
 @q^284320^2:4:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1413^Los Baldíos
 @m^1414^Kalimdor
 @m^1416^Montañas de Alterac
@@ -2309,6 +2331,9 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @a^2503^205:1,206:1,225:1
 @a^2540^231:1,251:3,252:3
 @a^2623^225:4
+@a^2955^309:2,329:4
+@a^2961^328:4,348:6
+@a^2966^350:1,351:1
 @a^3100^50:1
 @a^3122^128:3
 @a^3123^187:2
@@ -2524,6 +2549,9 @@ GoldScout-export 11^7q3xqrdai9bc^44
 @t^2406^3:373
 @t^2408^2:143
 @t^2623^4:22
+@t^2955^5:204
+@t^2961^9:436
+@t^2966^2:261
 @t^3122^2:54
 @t^3123^2:385
 @t^3241^6:541
