@@ -1,10 +1,11 @@
-GoldScout-export 11^hmuwe0edphao^100
+GoldScout-export 11^hmuwe0edphao^101
 202^1^0^23^23^1431^0.8188^0.5689^1^Skeletal Horror^^
 232^2^0^23^23^1424^0.3382^0.3540^2^Farmer Ray^4538:1:1^
 681^1^0^30^31^1434^0.3367^0.1209^1^Young Stranglethorn Tiger^^
 689^1^0^34^35^1434^0.2630^0.1833^1^Crystal Spine Basilisk^^
-767^25^0^36^37^1435^0.3872^0.4203^25^Swamp Jaguar^1686:5:5,1688:20:20,1990:1:1^
-858^1^0^36^37^1435^0.4036^0.4162^1^Sorrow Spinner^1074:1:1,4337:1:1,12205:1:1^
+767^96^0^36^37^1435^0.3757^0.4330^96^Swamp Jaguar^1686:16:16,1688:80:80,1990:1:1,5637:4:4^
+858^7^0^36^37^1435^0.3402^0.4538^7^Sorrow Spinner^1074:1:1,1988:1:1,4337:2:2,4585:3:3,10285:2:2,12205:2:2^
+1084^3^0^35^36^1435^0.3070^0.4444^3^Young Sawtooth Crocolisk^770:1:1,3667:1:1,12037:2:2^
 1765^1^0^10^11^1421^0.4648^0.4486^1^Worg^2672:1:1^
 1779^8^0^12^13^1421^0.5659^0.4695^8^Moonrage Glutton^1179:1:1,1731:1:1,1735:1:1^
 1782^3^0^13^14^1421^0.5820^0.4488^3^Moonrage Darksoul^^
@@ -401,6 +402,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @i^159^Refreshing Spring Water
 @i^414^Dalaran Sharp
 @i^422^Dwarven Mild
+@i^770^Pointy Crocolisk Tooth
 @i^774^Malachite
 @i^783^Light Hide
 @i^790^Forester's Axe of Healing
@@ -498,6 +500,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @i^1823^Bludgeoning Cudgel
 @i^1824^Shiny War Axe
 @i^1828^Stone War Axe
+@i^1988^Chief Brigadier Gauntlets
 @i^1990^Ballast Maul of Power
 @i^2077^Magician Staff of Intellect
 @i^2078^Northern Shortsword of Magic
@@ -571,6 +574,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @i^3613^Valdred's Hands
 @i^3634^Head of Grimson
 @i^3654^Brackwater Shield
+@i^3667^Tender Crocolisk Meat
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
 @i^3674^Decomposed Boot
@@ -621,6 +625,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @i^4564^Spiked Club of Magic
 @i^4568^Grunt Axe of Agility
 @i^4577^Compact Shotgun
+@i^4585^Dripping Spider Mandible
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4669^Battle Chain Girdle
@@ -799,6 +804,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @i^9822^Durable Cape of the Bandit
 @i^9861^Archer's Gloves of Power
 @i^9867^Renegade Cloak of the Falcon
+@i^10285^Shadow Silk
 @i^10338^Fresh Zhevra Carcass
 @i^10410^Leggings of the Fang
 @i^10441^Glowing Shard
@@ -926,6 +932,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @q^159^1:0:0
 @q^414^1:0:0
 @q^422^1:0:0
+@q^770^0:15:0
 @q^774^2:7:1
 @q^783^1:7:1
 @q^790^2:2:0
@@ -1023,6 +1030,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @q^1823^0:2:0
 @q^1824^0:2:0
 @q^1828^0:2:0
+@q^1988^2:4:0
 @q^1990^2:2:0
 @q^2077^2:2:0
 @q^2078^2:2:0
@@ -1096,6 +1104,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @q^3613^1:12:0
 @q^3634^1:12:0
 @q^3654^2:4:0
+@q^3667^1:7:1
 @q^3669^0:15:0
 @q^3670^0:15:0
 @q^3674^0:15:0
@@ -1146,6 +1155,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @q^4564^2:2:0
 @q^4568^2:2:0
 @q^4577^2:2:0
+@q^4585^0:15:0
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4669^1:4:0
@@ -1324,6 +1334,7 @@ GoldScout-export 11^hmuwe0edphao^100
 @q^9822^2:4:0
 @q^9861^2:4:0
 @q^9867^2:4:0
+@q^10285^1:7:1
 @q^10338^1:12:0
 @q^10410^3:4:0
 @q^10441^1:12:0
@@ -3773,8 +3784,9 @@ GoldScout-export 11^hmuwe0edphao^100
 @a^232^146:2
 @a^681^46:1
 @a^689^65:1
-@a^767^127:2,145:1,147:7,166:1,168:9,187:5
-@a^858^168:1
+@a^767^107:1,125:3,127:2,145:1,146:1,147:20,148:3,164:2,166:3,167:4,168:22,185:2,187:23,188:2,206:3,207:4
+@a^858^107:1,168:1,185:2,187:1,206:1,207:1
+@a^1084^146:1,164:1,207:1
 @a^1765^169:1
 @a^1779^171:3,191:5
 @a^1782^171:3
@@ -4146,8 +4158,9 @@ GoldScout-export 11^hmuwe0edphao^100
 @a^270094^232:1
 @a^275767^232:1
 @t^232^2:90
-@t^767^24:682
-@t^858^1:1
+@t^767^93:3289
+@t^858^7:194
+@t^1084^3:80
 @t^1779^3:95
 @t^1867^3:436
 @t^1888^8:357
