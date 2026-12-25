@@ -1,4 +1,4 @@
-GoldScout-export 11^wdclutwta2pg^127
+GoldScout-export 11^wdclutwta2pg^129
 98^1^0^18^18^1436^0.6358^0.7024^1^Riverpaw Taskmaster^^
 452^5^0^16^17^1436^0.6353^0.6987^5^Riverpaw Bandit^2592:1:2^
 594^2^0^15^15^1415^0.4109^0.7943^2^Defias Henchman^818:1:1,1510:1:1,6543:1:1^
@@ -490,6 +490,8 @@ GoldScout-export 11^wdclutwta2pg^127
 250076^2^0^0^0^0^0.0000^0.0000^0^^278240:1:1,278248:1:1,278511:1:1,279485:1:1^
 250077^2^0^0^0^0^0.0000^0.0000^0^^278229:1:1,278445:1:1,279028:2:2,279029:1:1,279030:1:1^
 250081^2^0^0^0^0^0.0000^0.0000^0^^278255:1:1,278266:1:1,278526:1:1,279489:1:1^
+250873^8^0^1^1^2521^0.4451^0.2605^8^Juvenile Vuldren^2654:1:1,2672:3:3,4865:2:2,7073:5:5,7074:2:2^
+251169^8^0^1^1^2521^0.4667^0.2734^8^Pesky Cirrusfly^1370:2:2,251927:4:4,251928:4:4^
 252457^1^0^60^60^2482^0.5044^0.3968^1^Mazzogore the Weak^8948:1:2^
 253201^1^0^0^0^1414^0.0000^0.0000^0^^280009:1:2^
 253214^1^0^0^0^1414^0.0000^0.0000^0^^12184:1:1^
@@ -645,7 +647,9 @@ GoldScout-export 11^wdclutwta2pg^127
 @i^2608^Threshadon Ambergris
 @i^2646^Loose Chain Pants
 @i^2652^Flimsy Chain Cloak
+@i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
+@i^2672^Stringy Wolf Meat
 @i^2764^Small Dagger
 @i^2770^Copper Ore
 @i^2771^Tin Ore
@@ -796,6 +800,7 @@ GoldScout-export 11^wdclutwta2pg^127
 @i^7068^Elemental Fire
 @i^7070^Elemental Water
 @i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7076^Essence of Earth
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
@@ -1570,6 +1575,8 @@ GoldScout-export 11^wdclutwta2pg^127
 @i^251444^Plans: Blessed Plate Belt
 @i^251451^Plans: Stalwart Helm
 @i^251453^Plans: Breastplate of Salvation
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
 @i^252867^Pattern: Prowler's Leather Gauntlets
 @i^252868^Pattern: Skulker's Leather Gauntlets
 @i^252869^Pattern: Warden's Leather Gauntlets
@@ -1804,7 +1811,9 @@ GoldScout-export 11^wdclutwta2pg^127
 @q^2608^0:15:0
 @q^2646^0:4:0
 @q^2652^0:4:0
+@q^2654^0:4:0
 @q^2656^0:4:0
+@q^2672^1:7:1
 @q^2764^0:2:0
 @q^2770^1:7:1
 @q^2771^1:7:1
@@ -1955,6 +1964,7 @@ GoldScout-export 11^wdclutwta2pg^127
 @q^7068^1:7:1
 @q^7070^1:7:1
 @q^7073^0:15:0
+@q^7074^0:15:0
 @q^7076^2:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
@@ -2729,6 +2739,8 @@ GoldScout-export 11^wdclutwta2pg^127
 @q^251444^2:9:0
 @q^251451^4:9:0
 @q^251453^4:9:0
+@q^251927^0:15:0
+@q^251928^0:15:0
 @q^252867^3:9:0
 @q^252868^3:9:0
 @q^252869^3:9:0
@@ -2909,6 +2921,7 @@ GoldScout-export 11^wdclutwta2pg^127
 @m^1452^Winterspring
 @m^1454^Orgrimmar
 @m^2482^Mount Hyjal
+@m^2521^Zephras Isle
 @c^118^
 @c^724^
 @c^733^
@@ -4137,6 +4150,8 @@ GoldScout-export 11^wdclutwta2pg^127
 @a^249491^93:2,94:4,115:1,128:1,155:2,176:2,194:1,195:1,196:1
 @a^249493^94:1,114:1,154:2
 @a^249551^93:1,114:2,134:2,135:2,154:3,174:1,175:2,194:1
+@a^250873^108:8
+@a^251169^109:8
 @a^252457^150:1
 @a^255691^205:1
 @a^256809^166:3,167:4,186:2,187:4
@@ -4267,6 +4282,8 @@ GoldScout-export 11^wdclutwta2pg^127
 @t^249491^1:69
 @t^249493^1:199
 @t^249551^1:380
+@t^250873^6:128
+@t^251169^8:111
 @t^256809^5:353
 @t^264570^1:34
 @t^264867^1:54
