@@ -1,4 +1,4 @@
-GoldScout-export 11^0vgohkzjndup^12
+GoldScout-export 11^0vgohkzjndup^13
 285^1^0^7^7^1429^0.5636^0.6689^1^Murloc^1416:1:1^
 431^1^0^26^26^1433^0.7595^0.3889^1^Shadowhide Slayer^^
 432^2^0^23^24^1433^0.7527^0.3979^2^Shadowhide Brute^1962:1:1,4306:1:1,6578:1:1^
@@ -44,8 +44,12 @@ GoldScout-export 11^0vgohkzjndup^12
 2554^10^0^32^33^1417^0.6517^0.6901^10^Witherbark Axe Thrower^3778:1:1,4306:2:3,4503:5:5,216483:2:2^
 2555^6^0^33^34^1417^0.6734^0.6919^6^Witherbark Witch Doctor^2592:2:5,3771:1:1,4503:1:1,4522:4:4^
 2556^6^0^34^35^1417^0.6542^0.7138^6^Witherbark Headhunter^2592:1:3,3771:1:1,4306:1:1,4503:4:4,216483:1:1^
+2560^1^0^33^33^1417^0.1725^0.4762^1^Highland Thrasher^1696:1:1,3685:1:1,4461:1:1^
 2561^1^0^36^37^1417^0.5477^0.6505^1^Highland Fleshstalker^3685:1:1^
-2563^2^0^32^33^1417^0.4826^0.5432^2^Plains Creeper^1074:2:2,1081:1:1,5007:1:1^
+2563^3^0^32^33^1417^0.3790^0.5210^3^Plains Creeper^1074:3:3,1081:2:2,5007:1:1^
+2586^10^0^30^31^1417^0.3361^0.2800^10^Syndicate Highwayman^1707:1:1,1708:1:1,4306:5:9,6986:2:2^
+2587^3^0^32^33^1417^0.3315^0.2779^3^Syndicate Pathstalker^^
+2589^7^0^31^32^1417^0.3306^0.2750^7^Syndicate Mercenary^4306:4:6,5113:1:1,6986:1:1^
 3560^1^0^33^34^1417^0.6558^0.6903^1^Healing Ward^^
 3712^1^0^20^20^1440^0.1181^0.2857^1^Wrathtail Razortail^5490:1:1^
 3713^6^0^18^19^1440^0.1469^0.2486^6^Wrathtail Wave Rider^929:1:1,1712:1:1,1766:2:2,5490:6:6,5523:3:3^
@@ -110,6 +114,8 @@ GoldScout-export 11^0vgohkzjndup^12
 @i^1468^Murloc Fin
 @i^1696^Curved Raptor Talon
 @i^1697^Keen Raptor Tooth
+@i^1707^Stormwind Brie
+@i^1708^Sweet Nectar
 @i^1712^Scroll of Spirit II
 @i^1754^Reinforced Chain Belt
 @i^1766^Canvas Cloak
@@ -173,6 +179,7 @@ GoldScout-export 11^0vgohkzjndup^12
 @i^4306^Silk Cloth
 @i^4364^Coarse Blasting Powder
 @i^4402^Small Flame Sac
+@i^4461^Raptor Hide
 @i^4503^Witherbark Tusk
 @i^4522^Witherbark Medicine Pouch
 @i^4538^Snapvine Watermelon
@@ -181,6 +188,7 @@ GoldScout-export 11^0vgohkzjndup^12
 @i^4555^Thick Scaly Tail
 @i^5001^Heart Ring
 @i^5007^Band of Thorns
+@i^5113^Mark of the Syndicate
 @i^5373^Lucky Charm
 @i^5374^Small Pocket Watch
 @i^5490^Wrathtail Head
@@ -197,6 +205,7 @@ GoldScout-export 11^0vgohkzjndup^12
 @i^6577^Defender Gauntlets of Frost Protection
 @i^6578^Defender Leggings of Agility
 @i^6612^Sage's Boots of the Whale
+@i^6986^Crimson Lotus
 @i^7191^Fused Wiring
 @i^7287^Red Whelp Scale
 @i^8186^Dire Wand
@@ -260,6 +269,8 @@ GoldScout-export 11^0vgohkzjndup^12
 @q^1468^1:7:1
 @q^1696^0:15:0
 @q^1697^0:15:0
+@q^1707^1:0:0
+@q^1708^1:0:0
 @q^1712^1:0:0
 @q^1754^0:4:0
 @q^1766^0:4:0
@@ -323,6 +334,7 @@ GoldScout-export 11^0vgohkzjndup^12
 @q^4306^1:7:1
 @q^4364^1:7:1
 @q^4402^1:7:1
+@q^4461^1:7:1
 @q^4503^1:12:0
 @q^4522^1:12:0
 @q^4538^1:0:0
@@ -331,6 +343,7 @@ GoldScout-export 11^0vgohkzjndup^12
 @q^4555^0:15:0
 @q^5001^2:4:0
 @q^5007^2:4:0
+@q^5113^0:15:0
 @q^5373^1:15:1
 @q^5374^0:15:0
 @q^5490^1:12:0
@@ -347,6 +360,7 @@ GoldScout-export 11^0vgohkzjndup^12
 @q^6577^2:4:0
 @q^6578^2:4:0
 @q^6612^2:4:0
+@q^6986^0:15:0
 @q^7191^1:7:1
 @q^7287^1:7:1
 @q^8186^2:2:0
@@ -1503,8 +1517,12 @@ GoldScout-export 11^0vgohkzjndup^12
 @a^2554^253:2,272:1,273:2,292:4,293:1
 @a^2555^254:1,273:1,274:1,292:1,293:2
 @a^2556^272:1,292:3,293:2
+@a^2560^183:1
 @a^2561^270:1
-@a^2563^130:1,308:1
+@a^2563^130:1,183:1,308:1
+@a^2586^106:6,126:4
+@a^2587^106:2,126:1
+@a^2589^106:6,126:1
 @a^3560^273:1
 @a^3712^102:1
 @a^3713^82:2,83:1,102:1,103:2
@@ -1553,8 +1571,12 @@ GoldScout-export 11^0vgohkzjndup^12
 @t^2554^10:313
 @t^2555^6:223
 @t^2556^6:175
+@t^2560^1:15
 @t^2561^1:158
 @t^2563^1:153
+@t^2586^10:359
+@t^2587^3:340
+@t^2589^7:189
 @t^3560^1:3
 @t^3713^6:704
 @t^3717^12:657
