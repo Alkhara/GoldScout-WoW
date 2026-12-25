@@ -1,4 +1,4 @@
-GoldScout-export 11^40noj4yt1hjm^53
+GoldScout-export 11^40noj4yt1hjm^54
 92^7^0^39^40^1418^0.3917^0.7635^7^Felselementar^4552:1:1,4553:4:4,4784:4:4,7067:3:3,7440:1:1,7848:5:5,7912:1:2,8150:1:1^
 334^1^0^26^26^1433^0.6447^0.5571^1^Gath'Ilzogg^^
 335^1^0^24^24^1433^0.6459^0.5586^1^Singe^3176:1:1^
@@ -325,6 +325,11 @@ GoldScout-export 11^40noj4yt1hjm^53
 7396^4^0^0^0^0^0.0000^0.0000^0^^7486:1:1^
 7397^1^0^0^0^0^0.0000^0.0000^0^^^
 7405^1^0^0^0^0^0.0000^0.0000^0^^12037:1:1,213547:1:1^
+7440^8^0^55^56^1452^0.4025^0.4332^8^Höhlenbehüter der Winterfelle^12820:1:1,14047:3:5,15765:1:1^
+7441^8^0^54^55^1452^0.4061^0.4318^8^Totemiker der Winterfelle^12820:1:1,14047:3:5,15761:1:1,262890:1:1^
+7442^8^0^53^54^1452^0.4126^0.4334^8^Pfadfinder der Winterfelle^3945:1:1,12771:1:1,12820:1:1,14047:2:4,281015:1:1^
+7444^1^0^54^54^1452^0.3067^0.4035^1^Splitterzahnbär^11409:1:1^
+7457^1^0^54^55^1452^0.2993^0.3843^1^Wilder Eisdistelyeti^8146:1:1^
 7603^29^0^0^0^0^0.0000^0.0000^0^^1826:1:1,2592:4:6,3385:1:1,4306:8:15,6597:1:1,9309:3:3,9821:1:1,9822:1:1,211853:1:1,211854:1:1^
 7604^6^0^0^0^0^0.0000^0.0000^0^^4306:1:1,8548:1:1,9242:1:1,251401:1:1,252845:1:1,274646:1:1,274647:4:4^
 7605^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -722,6 +727,7 @@ GoldScout-export 11^40noj4yt1hjm^53
 @i^3940^Häkelhandschuhe
 @i^3942^Häkelschulterpolster
 @i^3943^Häkelweste
+@i^3945^Köperstiefel
 @i^3948^Köperhandschuhe
 @i^3949^Köperhose
 @i^3951^Köperweste
@@ -1063,7 +1069,9 @@ GoldScout-export 11^40noj4yt1hjm^53
 @i^12469^Verstümmler
 @i^12470^Sandpirscherknöchelschutz
 @i^12662^Dämonische Rune
+@i^12771^Leeres Feuerwasserfläschchen
 @i^12803^Essenz des Lebens
+@i^12820^Feuerwasser der Winterfelle
 @i^13058^Khoospitze
 @i^13245^Kreshs Rücken
 @i^13443^Überragender Manatrank
@@ -1139,6 +1147,8 @@ GoldScout-export 11^40noj4yt1hjm^53
 @i^15626^Greifenpanzerschienbeinschützer des Naturzorns
 @i^15643^Eisenhautumhang des Banditen
 @i^15731^Muster: Runenverzierte Lederstulpen
+@i^15761^Muster: Frostsäblerhandschuhe
+@i^15765^Muster: Runenverzierte Lederhose
 @i^15798^Gesplitterter Ogerzahn
 @i^15933^Einfacher Zweig des Schattenzorns
 @i^16051^Bauplan: Thoriumpatronen
@@ -1493,6 +1503,7 @@ GoldScout-export 11^40noj4yt1hjm^53
 @q^3940^0:4:0
 @q^3942^0:4:0
 @q^3943^0:4:0
+@q^3945^0:4:0
 @q^3948^0:4:0
 @q^3949^0:4:0
 @q^3951^0:4:0
@@ -1834,7 +1845,9 @@ GoldScout-export 11^40noj4yt1hjm^53
 @q^12469^3:2:0
 @q^12470^3:4:0
 @q^12662^2:7:1
+@q^12771^1:12:0
 @q^12803^2:7:1
+@q^12820^1:0:0
 @q^13058^3:2:0
 @q^13245^3:4:0
 @q^13443^1:0:0
@@ -1910,6 +1923,8 @@ GoldScout-export 11^40noj4yt1hjm^53
 @q^15626^2:4:0
 @q^15643^2:4:0
 @q^15731^2:9:0
+@q^15761^2:9:0
+@q^15765^2:9:0
 @q^15798^0:15:0
 @q^15933^2:4:0
 @q^16051^2:9:0
@@ -2127,6 +2142,7 @@ GoldScout-export 11^40noj4yt1hjm^53
 @m^1447^Azshara
 @m^1448^Teufelswald
 @m^1449^Un'Goro-Krater
+@m^1452^Winterspring
 @m^2548^Flusslande
 @m^2652^Shen'dralas
 @c^118^
@@ -2515,6 +2531,11 @@ GoldScout-export 11^40noj4yt1hjm^53
 @a^7327^290:1
 @a^7332^290:1
 @a^7335^290:2
+@a^7440^167:4,168:4
+@a^7441^167:2,168:6
+@a^7442^167:1,168:7
+@a^7444^166:1
+@a^7457^145:1
 @a^7847^151:1
 @a^7855^174:7,194:6
 @a^7856^174:6,194:5
@@ -2672,6 +2693,10 @@ GoldScout-export 11^40noj4yt1hjm^53
 @t^7156^5:205
 @t^7157^4:142
 @t^7158^3:120
+@t^7440^8:529
+@t^7441^8:367
+@t^7442^8:801
+@t^7444^1:87
 @t^7847^1:178
 @t^7855^8:693
 @t^7856^11:779
