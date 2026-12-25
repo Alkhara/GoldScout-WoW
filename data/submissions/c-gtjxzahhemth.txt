@@ -1,4 +1,4 @@
-GoldScout-export 11^gtjxzahhemth^83
+GoldScout-export 11^gtjxzahhemth^84
 92^21^0^38^40^1418^0.3871^0.7711^21^Felselementar^4552:4:4,4553:13:13,4627:3:3,4784:10:10,7067:3:3,7912:4:6,8150:2:2,213546:1:1^
 232^1^0^23^23^1424^0.3402^0.3509^1^Bauer Ray^1746:1:1^
 587^7^0^33^34^1434^0.3067^0.1808^7^Krieger der Bloodscalp^1477:1:1,1519:4:4,2730:1:1,3771:1:1,3901:1:1,3915:3:3,4306:2:4^
@@ -255,7 +255,13 @@ GoldScout-export 11^gtjxzahhemth^83
 3112^7^0^7^8^1411^0.4961^0.4879^7^Späher der Grimmhauer^2212:1:1,2589:3:6,4536:1:1,4562:1:1^
 3113^5^0^8^9^1411^0.4370^0.4096^5^Staubläufer der Grimmhauer^2589:2:4,4536:1:1^
 3114^5^0^9^10^1411^0.4376^0.4077^5^Schlachtwache der Grimmhauer^2138:1:1,2589:1:1^
+3115^4^0^7^8^1411^0.4980^0.2577^4^Harpyie der Staubschwingen^2635:1:1,3013:1:1,4775:1:1^
+3116^2^0^7^8^1411^0.4908^0.2143^2^Plünderin der Staubschwingen^4775:1:1^
+3117^7^0^9^10^1411^0.5351^0.2444^7^Wilde der Staubschwingen^2589:1:2,4775:1:1^
+3118^3^0^10^11^1411^0.5224^0.2092^3^Sturmhexe der Staubschwingen^277661:1:1^
 3122^1^0^7^7^1411^0.4620^0.4675^1^Blutkrallenschwanzpeitscher^4878:1:1^
+3130^3^0^9^10^1411^0.3900^0.2798^3^Donnerechse^4880:2:2,277665:2:2^
+3131^4^0^10^11^1411^0.4066^0.2443^4^Blitzechse^4879:3:3,277665:3:3^
 3197^1^0^10^10^1411^0.5382^0.0872^1^Fanatikerin der Burning Blade^117:1:1,14544:1:1^
 3198^2^0^10^11^1411^0.5417^0.0869^2^Lehrling der Burning Blade^^
 3205^1^0^10^10^1411^0.6779^0.8580^1^Zalazane^^
@@ -619,6 +625,7 @@ GoldScout-export 11^gtjxzahhemth^83
 271486^1^0^8^8^1426^0.4218^0.4901^1^Wendigoschamane^2635:1:1^
 275437^8^0^10^12^1420^0.6811^0.6477^8^Dunkler Vollstrecker^117:1:1,1417:1:1,1502:1:1,2215:1:1,2589:4:8,6512:1:1,275851:3:3^
 275767^1^0^11^11^1412^0.6052^0.5976^1^Herak der Plünderer^2589:1:2,286075:1:1^
+276194^1^0^12^12^1411^0.5125^0.1978^1^Eierhüterin der Staubschwingen^277661:1:1^
 @i^117^Zähes Stockfleisch
 @i^118^Schwacher Heiltrank
 @i^159^Erfrischendes Quellwasser
@@ -1073,6 +1080,8 @@ GoldScout-export 11^gtjxzahhemth^83
 @i^4849^Kampfeberflanke
 @i^4865^Verdorbener Pelz
 @i^4878^Zerbrochener blutbefleckter Bogen
+@i^4879^Zerquetschtes Hasengerippe
+@i^4880^Zerbrochener Speer
 @i^4893^Savannenlöwenhauer
 @i^4894^Ebenenschreiter-Niere
 @i^4905^Sarkoths zerstückelte Klaue
@@ -1521,6 +1530,8 @@ GoldScout-export 11^gtjxzahhemth^83
 @i^275851^Nekrotisches Kristallfragment
 @i^275895^Schwindendes Echo
 @i^276894^Uralter Götze der Gurubashi
+@i^277661^Matte Sturmkugel
+@i^277665^Geladenes Donnerechsenorgan
 @i^277957^Primitiver Schlüssel
 @i^278515^Mus'hales gestohlene Vorräte
 @i^279046^Zerbrochene Krabbenschere
@@ -1985,6 +1996,8 @@ GoldScout-export 11^gtjxzahhemth^83
 @q^4849^1:12:0
 @q^4865^0:15:0
 @q^4878^0:15:0
+@q^4879^0:15:0
+@q^4880^0:15:0
 @q^4893^1:12:0
 @q^4894^1:12:0
 @q^4905^1:12:0
@@ -2433,6 +2446,8 @@ GoldScout-export 11^gtjxzahhemth^83
 @q^275851^1:12:0
 @q^275895^0:15:0
 @q^276894^1:12:0
+@q^277661^1:12:0
+@q^277665^1:12:0
 @q^277957^1:12:0
 @q^278515^1:12:0
 @q^279046^0:15:0
@@ -4746,7 +4761,13 @@ GoldScout-export 11^gtjxzahhemth^83
 @a^3112^189:6,190:1
 @a^3113^168:5
 @a^3114^168:5
+@a^3115^89:1,109:2,110:1
+@a^3116^89:2
+@a^3117^90:4,110:3
+@a^3118^90:3
 @a^3122^189:1
+@a^3130^107:2,127:1
+@a^3131^87:1,88:2,107:1
 @a^3197^30:1
 @a^3198^30:2
 @a^3205^353:1
@@ -4921,6 +4942,7 @@ GoldScout-export 11^gtjxzahhemth^83
 @a^271486^188:1
 @a^275437^253:5,273:3
 @a^275767^232:1
+@a^276194^70:1
 @t^92^21:2388
 @t^232^1:74
 @t^587^7:564
@@ -5117,7 +5139,12 @@ GoldScout-export 11^gtjxzahhemth^83
 @t^3112^7:442
 @t^3113^5:149
 @t^3114^5:277
+@t^3115^4:374
+@t^3116^1:46
+@t^3117^3:106
 @t^3122^1:131
+@t^3130^3:451
+@t^3131^4:162
 @t^3197^1:49
 @t^3198^1:4
 @t^3206^4:166
@@ -5311,4 +5338,5 @@ GoldScout-export 11^gtjxzahhemth^83
 @r^12433^rare
 @r^14488^rare
 @r^276109^rare
+@r^276194^rare
 @l^0^deDE
