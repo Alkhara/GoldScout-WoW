@@ -1,4 +1,4 @@
-GoldScout-export 11^vbmutokpnva7^54
+GoldScout-export 11^vbmutokpnva7^55
 61^1^0^11^11^1429^0.5060^0.8266^1^Thuros Lightfingers^3013:1:1,6202:1:1^
 92^29^0^39^40^1418^0.4330^0.8355^29^Felselementar^4552:4:4,4553:16:16,4784:15:15,7067:5:5,7912:5:7,8150:5:5,15234:1:1,248690:1:1^
 99^1^0^10^10^1429^0.3085^0.6491^1^Morgaine die Verschlagene^2589:1:2,5571:1:1^
@@ -92,8 +92,11 @@ GoldScout-export 11^vbmutokpnva7^54
 7049^1^0^55^56^1428^0.2658^0.5469^1^Flammenschuppenbrutling^^
 7051^1^0^23^23^1436^0.6966^0.7548^1^Missgestaltete Drohne der Defias^^
 7105^2^0^49^50^1448^0.3928^0.8367^2^Jadefeuersatyr^^
+7107^2^0^53^53^1448^0.4205^0.1923^2^Jadefeuerschwindler^^
+7108^1^0^52^52^1448^0.4273^0.2017^1^Jadefeuerverräter^13443:1:1^
+7111^1^0^54^54^1448^0.4135^0.1892^1^Jadefeuerhöllenrufer^14047:1:2^
 7138^1^0^52^52^1448^0.4637^0.2380^1^Wanderer der Eisenstämme^^
-7139^1^0^52^53^1448^0.4640^0.2384^1^Donnerstampfer der Eisenstämme^^
+7139^2^0^52^53^1448^0.4970^0.2390^2^Donnerstampfer der Eisenstämme^^
 7157^1^0^54^54^1448^0.6269^0.1130^1^Rächer der Totenwaldfelle^14047:1:1^
 7430^3^0^55^56^1452^0.5446^0.1476^3^Frostsäblerjunges^1688:1:1,4580:1:1,4581:1:1,12202:1:1,21928:1:1^
 7431^6^0^56^57^1452^0.5525^0.1454^6^Frostsäbler^1688:2:2,4580:3:3,8146:1:1,12202:3:3,21928:3:3^
@@ -673,6 +676,7 @@ GoldScout-export 11^vbmutokpnva7^54
 @i^13402^Timmys Galoschen
 @i^13403^Grimmblutschlinge
 @i^13404^Maske des Unverziehenen
+@i^13443^Überragender Manatrank
 @i^13444^Erheblicher Manatrank
 @i^13446^Erheblicher Heiltrank
 @i^13501^Rezept: Erheblicher Manatrank
@@ -1227,6 +1231,7 @@ GoldScout-export 11^vbmutokpnva7^54
 @q^13402^3:4:0
 @q^13403^3:4:0
 @q^13404^3:4:0
+@q^13443^1:0:0
 @q^13444^1:0:0
 @q^13446^1:0:0
 @q^13501^2:9:0
@@ -2427,8 +2432,11 @@ GoldScout-export 11^vbmutokpnva7^54
 @a^7049^205:1
 @a^7051^313:1
 @a^7105^327:2
+@a^7107^68:2
+@a^7108^88:1
+@a^7111^68:1
 @a^7138^89:1
-@a^7139^89:1
+@a^7139^89:1,90:1
 @a^7157^52:1
 @a^7430^50:1,51:2
 @a^7431^50:1,51:2,70:1,71:2
@@ -2543,6 +2551,9 @@ GoldScout-export 11^vbmutokpnva7^54
 @t^7047^3:306
 @t^7049^1:261
 @t^7105^1:25
+@t^7107^2:61
+@t^7108^1:140
+@t^7111^1:28
 @t^7139^1:2
 @t^7430^3:207
 @t^7431^6:286
