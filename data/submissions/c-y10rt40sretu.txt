@@ -1,4 +1,4 @@
-GoldScout-export 11^y10rt40sretu^79
+GoldScout-export 11^y10rt40sretu^80
 92^1^0^39^39^1418^0.1445^0.3495^1^Rock Elemental^4553:1:1^
 122^2^0^17^18^1436^0.3878^0.8232^2^Defias Highwayman^3645:1:1^
 587^7^0^33^34^1434^0.3287^0.1614^7^Bloodscalp Warrior^2738:1:1,2750:1:1,3901:2:2,3915:3:3,4306:3:5,213545:1:1^
@@ -304,6 +304,10 @@ GoldScout-export 11^y10rt40sretu^79
 4344^1^0^38^38^1445^0.3767^0.5964^1^Mottled Drywallow Crocolisk^770:1:2,3667:1:1^
 4358^4^0^35^36^1445^0.5739^0.2148^4^Mirefin Puddlejumper^213543:1:1^
 4359^6^0^35^36^1445^0.5733^0.2162^6^Mirefin Murloc^5785:1:1,17058:3:3^
+4360^26^0^37^38^1445^0.6022^0.0885^26^Mirefin Warrior^1477:1:1,1710:1:1,3816:1:1,4421:1:1,5785:2:2,15260:1:1,17057:5:5,17058:11:11^
+4361^3^0^36^37^1445^0.5421^0.1536^3^Mirefin Muckdweller^17057:1:1^
+4362^3^0^36^37^1445^0.5421^0.1536^3^Mirefin Coastrunner^4421:1:1,17057:1:1,17058:1:1,213544:1:1^
+4363^25^0^37^38^1445^0.6094^0.0874^25^Mirefin Oracle^5785:3:3,6362:1:3,15561:1:1,15570:1:1,17057:10:10,17058:7:7,213546:1:1,213547:1:1^
 4391^2^0^37^39^1445^0.4786^0.5698^2^Swamp Ooze^3676:1:1^
 4392^3^0^38^40^1445^0.4783^0.5312^3^Corrosive Swamp Ooze^^
 4404^3^0^42^43^1445^0.5530^0.6268^3^Muckshell Scrabbler^7973:1:1^
@@ -750,6 +754,7 @@ GoldScout-export 11^y10rt40sretu^79
 @i^1416^Rusty Hatchet
 @i^1430^Patchwork Gloves
 @i^1464^Buzzard Talon
+@i^1477^Scroll of Agility II
 @i^1495^Calico Shoes
 @i^1497^Calico Cloak
 @i^1499^Calico Pants
@@ -915,6 +920,7 @@ GoldScout-export 11^y10rt40sretu^79
 @i^3810^Double Mail Bracers
 @i^3811^Double-Stitched Cloak
 @i^3815^Double Mail Vest
+@i^3816^Reflective Heater
 @i^3817^Reinforced Buckler
 @i^3819^Wintersbite
 @i^3820^Stranglekelp
@@ -1369,7 +1375,7 @@ GoldScout-export 11^y10rt40sretu^79
 @i^15242^Honed Stiletto of the Eagle
 @i^15248^Gleaming Claymore of the Wolf
 @i^15249^Polished Zweihander of Spirit
-@i^15260^Stone Hammer of the Eagle
+@i^15260^Stone Hammer of Strength
 @i^15270^Gigantic War Axe of Arcane Protection
 @i^15287^Crusader Bow of the Bandit
 @i^15339^Pathfinder Hat of Spirit
@@ -1381,7 +1387,9 @@ GoldScout-export 11^y10rt40sretu^79
 @i^15510^Grunt's Belt of Shadow Protection
 @i^15525^Sentry's Slippers of the Knight
 @i^15560^Pillager's Gloves of the Eagle
+@i^15561^Pillager's Leggings of the Physician
 @i^15569^Marauder's Crest of Spirit
+@i^15570^Marauder's Gauntlets of Shadow Protection
 @i^15599^Ancient Greaves of the Tiger
 @i^15629^Formidable Bracers of Agility
 @i^15652^Merciless Cloak of the Elder
@@ -1586,6 +1594,7 @@ GoldScout-export 11^y10rt40sretu^79
 @q^1416^0:2:0
 @q^1430^0:4:0
 @q^1464^0:15:0
+@q^1477^1:0:0
 @q^1495^0:4:0
 @q^1497^0:4:0
 @q^1499^0:4:0
@@ -1751,6 +1760,7 @@ GoldScout-export 11^y10rt40sretu^79
 @q^3810^0:4:0
 @q^3811^0:4:0
 @q^3815^0:4:0
+@q^3816^0:4:0
 @q^3817^0:4:0
 @q^3819^1:7:1
 @q^3820^1:7:1
@@ -2217,7 +2227,9 @@ GoldScout-export 11^y10rt40sretu^79
 @q^15510^2:4:0
 @q^15525^2:4:0
 @q^15560^2:4:0
+@q^15561^2:4:0
 @q^15569^2:4:0
+@q^15570^2:4:0
 @q^15599^2:4:0
 @q^15629^2:4:0
 @q^15652^2:4:0
@@ -3636,6 +3648,10 @@ GoldScout-export 11^y10rt40sretu^79
 @a^4344^227:1
 @a^4358^91:4
 @a^4359^91:6
+@a^4360^31:7,32:11,51:8
+@a^4361^70:3
+@a^4362^70:3
+@a^4363^31:3,32:13,51:9
 @a^4391^229:2
 @a^4392^189:1,209:2
 @a^4404^250:2,251:1
@@ -3919,6 +3935,10 @@ GoldScout-export 11^y10rt40sretu^79
 @t^4249^2:326
 @t^4358^3:82
 @t^4359^6:237
+@t^4360^26:1001
+@t^4361^3:6
+@t^4362^2:4
+@t^4363^25:1665
 @t^4467^2:87
 @t^4499^1:841
 @t^4658^1:304
