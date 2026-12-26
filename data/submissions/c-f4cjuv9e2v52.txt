@@ -1,4 +1,4 @@
-GoldScout-export 11^f4cjuv9e2v52^125
+GoldScout-export 11^f4cjuv9e2v52^127
 6^20^0^1^2^1429^0.4961^0.3643^20^Kobold Vermin^159:2:2,755:7:7,1364:2:2,1368:1:1,1370:1:1,1378:1:1,2210:1:1,2211:1:1,2589:5:5,2653:1:1,4536:1:1,247834:2:2,247839:4:4^
 30^5^0^5^6^1429^0.4181^0.7298^5^Forest Spider^1476:1:1,2590:3:3,5465:2:2^
 38^27^0^3^4^1429^0.5379^0.4901^27^Defias Thug^159:2:2,752:12:12,1368:1:1,1377:1:1,1380:1:1,2070:1:1,2589:9:9,2652:1:1,2653:3:3,3363:1:1^
@@ -286,9 +286,10 @@ GoldScout-export 11^f4cjuv9e2v52^125
 4861^4^0^0^0^0^0.0000^0.0000^0^^11392:3:3,11393:4:4^
 5043^16^0^20^20^1453^0.5179^0.6924^16^Defias Rioter^^
 5839^2^0^43^44^1427^0.6371^0.6083^2^Dark Iron Geologist^4338:1:2^
+5840^1^0^46^46^1427^0.3746^0.4833^1^Dark Iron Steamsmith^4338:1:3,8750:1:1^
 5853^1^0^45^47^1427^0.6695^0.3563^1^Tempered War Golem^4552:1:1,7912:1:2^
-5854^1^0^49^49^1427^0.4199^0.4185^1^Heavy War Golem^7912:1:1^
-5858^1^0^48^48^1427^0.3842^0.3357^1^Searing Lava Spider^4337:1:1,4585:1:1^
+5854^20^0^47^49^1427^0.4056^0.4325^20^Heavy War Golem^4552:7:7,4554:3:3,7912:10:13,8150:4:4,9938:1:1,248695:1:1^
+5858^7^0^47^49^1427^0.2915^0.4424^7^Searing Lava Spider^1074:1:1,4337:1:1,4585:2:2,12205:4:4,14227:1:3^
 6238^1^0^33^33^1413^0.6879^0.4874^1^Big Will^4306:1:2^
 6240^14^0^26^27^1413^0.6863^0.4849^14^Affray Challenger^^
 6412^6^0^24^25^1437^0.4935^0.4851^6^Skeleton^^
@@ -941,6 +942,7 @@ GoldScout-export 11^f4cjuv9e2v52^125
 @i^9890^Huntsman's Cape of Defense
 @i^9907^Royal Boots of Frost Protection
 @i^9929^Brigade Cloak of Power
+@i^9938^Abjurer's Cloak of the Elder
 @i^10091^Gothic Plate Leggings of the Owl
 @i^10301^Pattern: White Bandit Mask
 @i^11386^Squishy Basilisk Eye
@@ -961,6 +963,7 @@ GoldScout-export 11^f4cjuv9e2v52^125
 @i^12238^Darkshore Grouper
 @i^12977^Magefist Gloves
 @i^14172^Buccaneer's Robes of Magic
+@i^14227^Ironweb Spider Silk
 @i^15013^Lupine Cuffs
 @i^15210^Raider Shortsword of the Eagle
 @i^15213^Mercenary Blade of the Bandit
@@ -1005,6 +1008,7 @@ GoldScout-export 11^f4cjuv9e2v52^125
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
+@i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248704^Waylaid Crate: Apprentice Parts
 @i^248705^Waylaid Crate: Journeyman Fabrics
 @i^248708^Waylaid Crate: Expert Fabrics
@@ -1594,6 +1598,7 @@ GoldScout-export 11^f4cjuv9e2v52^125
 @q^9890^2:4:0
 @q^9907^2:4:0
 @q^9929^2:4:0
+@q^9938^2:4:0
 @q^10091^2:4:0
 @q^10301^2:9:0
 @q^11386^0:15:0
@@ -1614,6 +1619,7 @@ GoldScout-export 11^f4cjuv9e2v52^125
 @q^12238^1:0:0
 @q^12977^3:4:0
 @q^14172^2:4:0
+@q^14227^1:7:1
 @q^15013^1:4:0
 @q^15210^2:2:0
 @q^15213^2:2:0
@@ -1658,6 +1664,7 @@ GoldScout-export 11^f4cjuv9e2v52^125
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^248695^1:0:1
 @q^248704^2:0:1
 @q^248705^2:0:1
 @q^248708^2:0:1
@@ -4120,9 +4127,10 @@ GoldScout-export 11^f4cjuv9e2v52^125
 @a^4413^91:1
 @a^5043^270:16
 @a^5839^252:2
+@a^5840^187:1
 @a^5853^153:1
-@a^5854^168:1
-@a^5858^127:1
+@a^5854^149:2,150:1,166:1,167:3,168:6,169:2,186:2,187:3
+@a^5858^127:1,165:2,185:3,205:1
 @a^6238^193:1
 @a^6240^193:14
 @a^6412^189:3,190:1,210:2
@@ -4388,8 +4396,10 @@ GoldScout-export 11^f4cjuv9e2v52^125
 @t^4358^7:380
 @t^5043^14:39
 @t^5839^2:63
+@t^5840^1:27
 @t^5853^1:52
-@t^5854^1:41
+@t^5854^19:882
+@t^5858^5:131
 @t^6238^1:26
 @t^6240^12:310
 @t^6412^6:415
