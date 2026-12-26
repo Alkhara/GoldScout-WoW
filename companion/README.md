@@ -22,13 +22,20 @@ once per version, and it waits until World of Warcraft is closed. Click the tray
 icon to open the window, which shows what GoldScout has learned and when it
 last shared. **Quit** in the window (or the tray menu) stops the companion until
 you start it again. The tray menu can pause automatic sharing, turn auction prices off,
-turn off starting with Windows, check for updates, or quit. Closing the window keeps the companion running in the tray.
+turn off starting with Windows, check for updates, turn on automatic updates, or quit. Closing the window keeps the companion running in the tray.
 
 **Updates are one click.** When a new version is out, the window and the tray
-menu show **Update**. The companion downloads it, checks it's the genuine signed
-release, replaces itself in place and restarts, keeping your settings. If the new
-version doesn't start, it puts the old one back. (Versions before 0.6.2 can't
-update themselves: download the new exe once and replace the old one.)
+menu show **Update**. The companion looks for the latest version, downloads it,
+checks it's the genuine signed release, replaces itself in place and restarts,
+keeping your settings. If the new version doesn't start, it puts the old one back.
+(Versions before 0.6.2 can't update themselves: download the new exe once and
+replace the old one.)
+
+**Or let it update itself:** tick **Update automatically** in the window or the tray
+menu (it's off until you do). New versions then install the same way, with the same
+checks, while the companion's window and World of Warcraft are closed, and the
+companion goes straight back to the tray. A version that didn't start is never
+retried on its own. This updates the companion, not the GoldScout addon.
 
 If you choose **Not now**, nothing is uploaded. **Share now** then opens the
 Share drop data form on GitHub with your export filled in instead.
@@ -88,7 +95,7 @@ opens like any other app. On a Mac:
 - There's no tray icon. Closing the window keeps the companion running in the
   Dock; click its Dock icon to open the window again. **Settings** in the
   window holds what the tray menu has on Windows: automatic sharing, auction
-  prices, **Open at login**, and checking for updates.
+  prices, **Open at login**, and **Update automatically**.
 - It looks for WoW in `/Applications/World of Warcraft` and
   `~/Applications/World of Warcraft`; elsewhere, click **Change...**.
 - It keeps its settings in `~/Library/Application Support/GoldScout Companion`.

@@ -1,6 +1,6 @@
 # GoldScout Privacy Policy
 
-*Last updated: December 13, 2026*
+*Last updated: December 26, 2026*
 
 This policy covers the GoldScout addon and the drop data players share with it.
 GoldScout is maintained by GitHub user Alkhara ("we" below).
@@ -44,9 +44,10 @@ window). On macOS, starting at login is a file in
 it off.
 
 To offer updates, the companion asks GitHub for the latest GoldScout release
-shortly after it starts and every few hours (the request carries only the
-companion's version). It downloads an update only when you click Update, and
-uses it only if the file matches the release's published hash and is code-signed
+shortly after it starts, every few hours and when it's about to update (the
+request carries only the companion's version). It downloads an update only when
+you click Update, or by itself if you turn on **Update automatically** (off
+unless you do), and uses it only if the file matches the release's published hash and is code-signed
 by GoldScout's publisher (on macOS: signed with GoldScout's Apple Developer ID
 and notarized by Apple). GitHub sees your IP address for these requests, as
 described in its [privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).

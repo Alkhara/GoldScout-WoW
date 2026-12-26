@@ -324,6 +324,177 @@ class CheckButtonTests(unittest.TestCase):
         self.assertFalse(self.shown(packaged=False))
 
 
+class SameThread:
+    """threading.Thread that does its work in start(), so a test sees the result."""
+    def __init__(self, target, daemon=None):
+        self.start = target
+
+
+@unittest.skipUnless(app, "tkinter isn't available")
+class UpdateFlowTests(unittest.TestCase):
+    """Update installs the latest version, not the one found hours ago; and with
+    Update automatically on, it happens by itself while nobody's busy."""
+
+    def setUp(self):
+        self.latest = self.release("0.12.123")   # what GitHub says now
+        self.state, self.game, self.writable = "withdrawn", False, True
+        self.downloaded, self.launched, self.cleaned, self.told = [], [], [], []
+        self.during_download = lambda: None
+        window = self.window = app.App.__new__(app.App)   # no window, tray or timers
+        window.root = mock.Mock()
+        window.root.state.side_effect = lambda: self.state
+        window.root.after.side_effect = lambda ms, job: (ms, job)
+        window.config, window.events = {}, app.queue.Queue()
+        window.update, window.updating, window.checking = self.release("0.12.121"), False, False
+        window.uploading = window.pricing = window.sending_errors = False
+        window.tray = window.instance = window.notify_timer = None
+        window.update_label = mock.Mock()
+        window.can_update = lambda: True
+        window.exe = lambda: Path("companion") / "GoldScoutCompanion.exe"
+        window.set_update_text = lambda text, button=None: setattr(self, "shown", (text, button))
+        window.update_controls = lambda: None
+        window.wait_for_handover = lambda deadline: None
+        window.notify_update = lambda: self.told.append(window.update and window.update.version)
+        for target, name, value in (
+                (app.threading, "Thread", SameThread), (app, "save_config", lambda config: None),
+                (app.updater, "check", self.check), (app.updater, "download", self.download),
+                (app.updater, "prepare", lambda new, folder: new), (app.updater, "verify", lambda new: None),
+                (app.updater, "can_install", lambda: True),
+                (app.updater, "can_write", lambda folder: self.writable),
+                (app.updater, "swap", lambda current, new: None),
+                (app.updater, "clean_up", self.cleaned.append),
+                (app.updater, "launch", lambda exe, args: self.launched.append(args)),
+                (app.system, "game_running", lambda: self.game),
+                (app.webbrowser, "open", mock.Mock()), (app.messagebox, "showinfo", mock.Mock())):
+            patch = mock.patch.object(target, name, value)
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    @staticmethod
+    def release(version):
+        return app.updater.Update(version, "https://example.invalid/exe", 1, "0" * 64, "page of " + version)
+
+    def check(self, current):
+        if isinstance(self.latest, Exception):
+            raise self.latest
+        return self.latest
+
+    def download(self, update, folder, current, progress=None):
+        self.downloaded.append(update.version)
+        self.during_download()
+        return Path(folder) / "new.exe"
+
+    def run_events(self):
+        while not self.window.events.empty():
+            self.window.events.get_nowait()()
+
+    def found(self, version):
+        self.window.update_found(self.release(version))
+        self.run_events()
+
+    # -- clicking Update
+    def test_update_installs_the_latest_version_not_the_one_on_offer(self):
+        self.window.start_update()
+        self.run_events()
+        self.assertEqual(self.downloaded, ["0.12.123"])
+        self.assertEqual(self.shown, ("Starting 0.12.123...", None))
+        self.assertEqual(self.launched, [["--after-update", "--tray"]])
+
+    def test_a_second_click_during_the_check_does_nothing(self):
+        self.window.start_update()
+        self.window.start_update()
+        self.run_events()
+        self.assertEqual(self.downloaded, ["0.12.123"])
+
+    def test_github_not_answering_still_tries_the_known_version(self):
+        self.latest = app.updater.UpdateError("offline")
+        self.window.start_update()
+        self.run_events()
+        self.assertEqual(self.downloaded, ["0.12.121"])
+
+    def test_a_withdrawn_release_isnt_installed(self):
+        self.latest = None
+        self.window.start_update()
+        self.run_events()
+        self.assertEqual(self.downloaded, [])
+        self.assertEqual(self.shown, ("You have the latest version.", None))
+        self.assertFalse(self.window.updating)
+
+    def test_where_it_cant_replace_itself_the_latest_versions_page_opens(self):
+        self.writable = False
+        self.window.start_update()
+        self.run_events()
+        app.webbrowser.open.assert_called_once_with("page of 0.12.123")
+        self.assertEqual(self.downloaded, [])
+        self.assertFalse(self.window.updating)
+
+    # -- Update automatically
+    def test_off_unless_turned_on(self):
+        self.assertFalse(self.window.auto_update())
+        self.found("0.12.121")
+        self.assertEqual((self.downloaded, self.told), ([], ["0.12.121"]))
+
+    def test_installs_the_latest_by_itself_and_stays_in_the_tray(self):
+        self.window.config["auto_update"] = True
+        self.state = "iconic"
+        self.found("0.12.121")
+        self.assertEqual((self.downloaded, self.told), (["0.12.123"], []))
+        self.assertEqual(self.launched, [["--after-update", "--tray"]])
+
+    def test_waits_while_someone_or_something_is_busy(self):
+        self.window.config["auto_update"] = True
+        for busy in ("window", "game", "uploading", "pricing", "sending_errors"):
+            self.state, self.game = "normal" if busy == "window" else "withdrawn", busy == "game"
+            for name in ("uploading", "pricing", "sending_errors"):
+                setattr(self.window, name, busy == name)
+            self.found("0.12.121")
+            self.assertEqual((self.downloaded, self.told), ([], []), busy)
+            self.assertEqual(self.window.notify_timer[0], app.GAME_CHECK_MS, busy)
+        self.window.sending_errors = False
+        self.window.notify_timer[1]()   # a minute later, all quiet
+        self.run_events()
+        self.assertEqual(self.downloaded, ["0.12.123"])
+
+    def test_opening_the_game_during_the_download_puts_it_off(self):
+        self.window.config["auto_update"] = True
+        self.during_download = lambda: setattr(self, "game", True)
+        self.found("0.12.121")
+        self.assertEqual((self.launched, self.cleaned), ([], [Path("companion")]))
+        self.assertFalse(self.window.updating)
+        self.assertEqual(self.shown, ("Version 0.12.123 is available.", "Update"))
+        self.assertEqual(self.window.notify_timer[0], app.GAME_CHECK_MS)
+
+    def test_a_version_that_didnt_start_isnt_retried_by_itself(self):
+        self.window.config.update(auto_update=True, update_failed="0.12.123")
+        self.found("0.12.121")   # an older one on offer leads to the failed one
+        self.found("0.12.123")
+        self.assertEqual((self.downloaded, self.told), ([], ["0.12.123", "0.12.123"]))
+        self.assertFalse(self.window.updating)
+        self.window.start_update()   # by hand it is
+        self.run_events()
+        self.assertEqual(self.downloaded, ["0.12.123"])
+
+    def test_where_it_cant_replace_itself_it_only_tells(self):
+        self.window.config["auto_update"] = True
+        self.writable = False
+        self.found("0.12.121")
+        self.assertEqual((self.downloaded, self.told), ([], ["0.12.121"]))
+        app.webbrowser.open.assert_not_called()
+
+    def test_turning_it_on_installs_a_waiting_update_and_off_stops_waiting(self):
+        self.game = True
+        self.window.set_auto_update(True)
+        timer = self.window.notify_timer
+        self.assertEqual((timer[0], self.downloaded), (app.GAME_CHECK_MS, []))
+        self.window.set_auto_update(False)
+        self.window.root.after_cancel.assert_called_once_with(timer)
+        self.assertIsNone(self.window.notify_timer)
+        self.game = False
+        self.window.set_auto_update(True)
+        self.run_events()
+        self.assertEqual(self.downloaded, ["0.12.123"])
+
+
 class _Window:
     def __init__(self, values):
         self.__dict__.update(values)

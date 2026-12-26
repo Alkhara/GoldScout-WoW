@@ -7,6 +7,9 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **The companion can update itself:** tick **Update automatically** in its window or tray menu, and new versions install while the window and the game are closed. It's off unless you turn it on.
+- **Update always installs the latest version:** the companion looks for updates every few hours, so **Update** could install a version that had already been replaced and then offer the next one straight away. It now checks for the latest version first.
+
 ## v0.12.120
 
 - **GoldScout tells you when an update needs a restart:** the gold look added new files, and the game only loads those when it starts. After updating with the game open and typing `/reload`, GoldScout's window came up broken. GoldScout now asks you in chat to restart the game instead.

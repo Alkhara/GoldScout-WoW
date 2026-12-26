@@ -53,7 +53,7 @@ PRICE_SPREAD = 15 * 60   # each check at a random point in :25-:40, so companion
                          # server in the same minute
 PRICE_RETRY_SECONDS = 600
 FIRST_PRICE_MS = 8000
-GAME_CHECK_MS = 60000    # while WoW is open, look again this often before telling about an update
+GAME_CHECK_MS = 60000    # while WoW is open, look again this often before telling about (or installing) an update
 NOTIFY_EVERY_SECONDS = 7 * 86400   # data releases come daily; a desktop notice about them at most weekly
 RANK_EVERY_SECONDS = 1800          # scores change at most hourly (the data merge workflow)
 CONFIG_DIR = system.config_dir()
@@ -148,7 +148,7 @@ class App:
         self.ranking = False
 
         root.title("GoldScout Companion")
-        root.minsize(560, 420)
+        root.minsize(580, 420)
         try:
             if system.WINDOWS:
                 root.iconbitmap(str(HERE / "icon.ico"))
@@ -209,6 +209,16 @@ class App:
         self.update_share_status()
         if enabled:
             self.maybe_upload()
+
+    def auto_update(self):
+        """Off until the player turns it on."""
+        return bool(self.config.get("auto_update", False))
+
+    def set_auto_update(self, enabled):
+        self.config["auto_update"] = bool(enabled)
+        save_config(self.config)
+        self.update_controls()
+        self.plan_update()   # one may be waiting already
 
     def set_start_at_login(self, enabled):
         try:
@@ -319,6 +329,8 @@ class App:
         self.copy_button.pack(side="left", padx=8)
         ttk.Button(buttons, text="Refresh", command=self.refresh).pack(side="left")
         ttk.Button(buttons, text="Quit", command=self.quit).pack(side="right")
+        self.auto_update_choice = tk.BooleanVar(value=False)
+        self.auto_update_check = self.auto_update_box(buttons)   # in Settings instead when there's no tray icon
 
         # Settings in the window, when there's no tray icon to hold them (macOS).
         self.settings = ttk.LabelFrame(frame, text="Settings", padding=8)
@@ -337,6 +349,8 @@ class App:
         ttk.Checkbutton(self.settings, text="Send error reports", variable=self.errors_choice,
                         command=lambda: self.set_error_reports(self.errors_choice.get())).grid(
                             row=1, column=0, sticky="w", pady=(8, 0))
+        if self.can_update():
+            self.auto_update_box(self.settings).grid(row=1, column=1, sticky="w", padx=(16, 0), pady=(8, 0))
 
         self.prices_label = ttk.Label(frame, text="", style=theme.MUTED, wraplength=520, justify="left")
         self.prices_label.grid(row=6, column=0, sticky="w", pady=(10, 0))
@@ -353,6 +367,10 @@ class App:
             "prices: Blizzard Entertainment Game Data API; GoldScout isn't affiliated with or endorsed "
             "by Blizzard. Companion " + VERSION)).grid(row=7, column=0, sticky="w", pady=(12, 0))
         return frame
+
+    def auto_update_box(self, parent):
+        return ttk.Checkbutton(parent, text="Update automatically", variable=self.auto_update_choice,
+                               command=lambda: self.set_auto_update(self.auto_update_choice.get()))
 
     def show_welcome(self):
         self.main.pack_forget()
@@ -416,6 +434,9 @@ class App:
                 lambda: self.set_start_at_login(not system.start_at_login_enabled())),
                 checked=lambda _: system.start_at_login_enabled(),
                 enabled=lambda _: system.can_start_at_login()),
+            pystray.MenuItem("Update automatically", lambda: self.events.put(
+                lambda: self.set_auto_update(not self.auto_update())), checked=lambda _: self.auto_update(),
+                visible=lambda _: self.can_update()),
             pystray.MenuItem(lambda _: "Update to %s" % (self.update.version if self.update else ""),
                              lambda: self.events.put(self.start_update),
                              visible=lambda _: bool(self.update) and not self.updating),
@@ -430,7 +451,10 @@ class App:
     def update_controls(self):
         """Brings the tray menu, or the window's Settings, up to date."""
         self.show_check_button()
+        self.auto_update_choice.set(self.auto_update())
         if self.tray:
+            if self.can_update():
+                self.auto_update_check.pack(side="right", padx=8)
             self.tray.update_menu()
             return
         self.share_choice.set(self.auto_share())
@@ -502,19 +526,53 @@ class App:
             self.checking = False
         if self.updating:
             return
-        if self.notify_timer:
-            self.root.after_cancel(self.notify_timer)
-            self.notify_timer = None
         self.update = update
         if update:
-            note = "  (it didn't start last time)" if self.config.get("update_failed") == update.version else ""
-            self.set_update_text("Version %s is available.%s" % (update.version, note), "Update")
+            self.show_waiting_update()
         elif problem:
             self.set_update_text(problem)
         elif manual:
             self.set_update_text("You have the latest version.")
         self.update_controls()
-        self.notify_update()
+        self.plan_update()
+
+    def show_waiting_update(self):
+        note = "  (it didn't start last time)" if self.config.get("update_failed") == self.update.version else ""
+        self.set_update_text("Version %s is available.%s" % (self.update.version, note), "Update")
+
+    def plan_update(self):
+        """What to do about a waiting update: install it when nobody's busy, if
+        the player chose that, or tell them about it."""
+        if self.notify_timer:
+            self.root.after_cancel(self.notify_timer)
+            self.notify_timer = None
+        if self.updates_itself():
+            self.update_when_quiet()
+        else:
+            self.notify_update()
+
+    def updates_itself(self):
+        """Whether the waiting update installs on its own: not a version that
+        already failed to start, and not where only a manual download works."""
+        return bool(self.update and self.auto_update() and self.can_update() and updater.can_install()
+                    and self.config.get("update_failed") != self.update.version
+                    and updater.can_write(self.exe().parent))
+
+    def quiet(self):
+        """Restarting now would interrupt nobody: the window and WoW are closed,
+        and nothing is being sent or saved."""
+        return (self.root.state() in ("withdrawn", "iconic")
+                and not (self.uploading or self.pricing or self.sending_errors)
+                and not system.game_running())
+
+    def update_when_quiet(self):
+        self.notify_timer = None
+        if self.updating:
+            return
+        if self.quiet():
+            self.start_update(automatic=True)
+        else:
+            self.notify_timer = self.root.after(GAME_CHECK_MS, self.update_when_quiet)
 
     def notify_update(self):
         """At most one notification a week (data releases ship daily), and
@@ -547,11 +605,38 @@ class App:
         self.config["update_notified_at"] = int(time.time())
         save_config(self.config)
 
-    def start_update(self):
+    def start_update(self, automatic=False):
+        """Looks for the latest version first: the one on offer can be hours old,
+        and installing it would only bring up the next update."""
         if not self.update or self.updating:
+            return
+        self.updating = True
+        self.set_update_text("Checking for the latest version...")
+        self.update_controls()
+        known = self.update
+
+        def work():
+            try:
+                latest = updater.check(VERSION)
+            except updater.UpdateError:
+                latest = known   # GitHub didn't answer; the download may still work
+            self.events.put(lambda: self.download_update(latest, automatic))
+        threading.Thread(target=work, daemon=True).start()
+
+    def download_update(self, latest, automatic=False):
+        self.updating = False
+        self.update = latest
+        if not latest:   # the release was withdrawn
+            self.set_update_text("You have the latest version.")
+            self.update_controls()
+            return
+        if automatic and not self.updates_itself():   # turned off meanwhile, or this one failed before
+            self.update_found(latest)
             return
         folder = self.exe().parent
         if not self.can_update() or not updater.can_install() or not updater.can_write(folder):
+            self.show_waiting_update()
+            self.update_controls()
             webbrowser.open(self.update.page)
             if system.MAC:
                 how = "download %s, open it and drag GoldScout Companion into Applications" % updater.MAC_ASSET
@@ -581,13 +666,18 @@ class App:
                     updater.remove(new)
                     updater.clean_up(folder)
                     raise
-                self.events.put(lambda: self.install_update(new))
+                self.events.put(lambda: self.install_update(new, automatic))
             except updater.UpdateError as error:
                 message = str(error)
                 self.events.put(lambda: self.update_failed(message))
         threading.Thread(target=work, daemon=True).start()
 
-    def install_update(self, new):
+    def install_update(self, new, automatic=False):
+        if automatic and not self.quiet():   # the game or the window opened meanwhile
+            updater.clean_up(self.exe().parent)
+            self.updating = False
+            self.update_found(self.update)
+            return
         try:
             updater.swap(self.exe(), new)
         except updater.UpdateError as error:
@@ -595,7 +685,7 @@ class App:
             self.update_failed(str(error))
             return
         self.set_update_text("Starting %s..." % self.update.version)
-        hidden = self.root.state() == "withdrawn"
+        hidden = automatic or self.root.state() == "withdrawn"
         if self.tray:
             self.tray.stop()
             self.tray = None
