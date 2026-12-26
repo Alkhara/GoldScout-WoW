@@ -1,4 +1,4 @@
-GoldScout-export 11^uvbp7e3iokup^71
+GoldScout-export 11^uvbp7e3iokup^72
 46^3^0^9^10^1429^0.7781^0.7494^3^Murloc Forager^3192:1:1,6303:1:3,6517:1:1^
 95^1^0^11^12^1436^0.4468^0.2051^1^Defias Smuggler^829:1:1,2589:1:2^
 114^1^0^14^15^1436^0.5118^0.2405^1^Harvest Watcher^732:1:1,4569:1:1^
@@ -8,7 +8,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 213^1^0^19^20^1431^0.1348^0.2526^1^Starving Dire Wolf^1015:1:1^
 215^3^0^24^25^1431^0.4937^0.7161^3^Defias Night Runner^2589:1:1^
 217^2^0^20^20^1431^0.1835^0.4244^2^Venom Web Spider^1081:1:1,2251:1:1,4428:1:1^
-428^1^0^19^19^1433^0.4684^0.3999^1^Dire Condor^4776:1:1,6889:1:1^
+428^2^0^18^19^1433^0.5429^0.5779^2^Dire Condor^4775:1:1,4776:1:1,6545:1:1,6889:1:1^
 441^2^0^17^18^1433^0.4484^0.3853^2^Black Dragon Whelp^^
 475^2^0^5^6^1429^0.3688^0.8199^2^Kobold Tunneler^2650:1:1^
 480^1^0^9^10^1436^0.5803^0.1700^1^Rusty Harvest Golem^1274:1:1,255007:1:1^
@@ -28,6 +28,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 923^9^0^23^24^1431^0.4808^0.7285^9^Young Black Ravager^1015:5:5,3301:3:3,5635:2:2^
 930^16^0^24^25^1431^0.3450^0.5345^16^Black Widow Hatchling^878:3:3,1081:6:6,1130:5:5,1288:2:2,2251:4:4,3174:8:8,3182:2:2,4428:5:5^
 949^1^0^26^26^1431^0.1655^0.4330^1^Carrion Recluse^2251:1:1,3174:1:1,4428:1:1^
+1083^1^0^16^17^1433^0.4382^0.7187^1^Murloc Shorestriker^^
 1110^1^0^28^28^1431^0.1824^0.3334^1^Skeletal Raider^1205:1:1^
 1117^1^0^9^10^1426^0.7716^0.6049^1^Rockjaw Bonesnapper^^
 1118^1^0^12^12^1426^0.7976^0.5599^1^Rockjaw Backbreaker^2589:1:2^
@@ -561,6 +562,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 @i^4585^Dripping Spider Mandible
 @i^4587^Tribal Raptor Feathers
 @i^4601^Soft Banana Bread
+@i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4787^Burning Pitch
 @i^4865^Ruined Pelt
@@ -583,6 +585,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 @i^6515^Disciple's Gloves
 @i^6517^Pioneer Belt
 @i^6530^Nightcrawlers
+@i^6545^Soldier's Armor of Spirit
 @i^6565^Shimmering Gloves of the Whale
 @i^6889^Small Egg
 @i^7068^Elemental Fire
@@ -1416,6 +1419,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 @q^4585^0:15:0
 @q^4587^0:15:0
 @q^4601^1:0:0
+@q^4775^0:15:0
 @q^4776^0:15:0
 @q^4787^0:15:0
 @q^4865^0:15:0
@@ -1438,6 +1442,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 @q^6515^1:4:0
 @q^6517^1:4:0
 @q^6530^1:0:0
+@q^6545^2:4:0
 @q^6565^2:4:0
 @q^6889^1:7:1
 @q^7068^1:7:1
@@ -3443,7 +3448,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 @a^213^102:1
 @a^215^289:3
 @a^217^104:1,222:1
-@a^428^149:1
+@a^428^149:1,312:1
 @a^441^148:1,149:1
 @a^475^307:1,327:1
 @a^480^71:1
@@ -3463,6 +3468,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 @a^923^270:1,288:2,289:3,290:2,309:1
 @a^930^166:1,186:1,205:2,206:5,215:1,225:2,226:4
 @a^949^163:1
+@a^1083^288:1
 @a^1110^123:1
 @a^1117^255:1
 @a^1118^235:1
@@ -3547,7 +3553,7 @@ GoldScout-export 11^uvbp7e3iokup^71
 @t^213^1:319
 @t^215^3:296
 @t^217^2:152
-@t^428^1:47
+@t^428^2:572
 @t^441^1:71
 @t^475^1:196
 @t^505^16:1279
@@ -3601,4 +3607,5 @@ GoldScout-export 11^uvbp7e3iokup^71
 @s^261898^1^8170:1:1
 @s^279811^1^4304:1:1
 @r^1425^rare
+@r^14271^rare
 @l^0^enUS
