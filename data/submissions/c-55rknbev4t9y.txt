@@ -1,4 +1,6 @@
-GoldScout-export 11^55rknbev4t9y^30
+GoldScout-export 11^55rknbev4t9y^31
+1529^6^0^9^10^1420^0.7607^0.6082^6^Bleeding Horror^118:1:1,159:2:2,2589:2:2,2648:1:1,2968:1:1^
+1532^6^0^10^11^1420^0.7585^0.6074^6^Wandering Spirit^818:1:1,1431:1:1,2589:1:1,4604:1:1^
 1827^1^0^56^56^1422^0.4847^0.2171^1^Scarlet Sentinel^^
 1836^3^0^57^58^1422^0.4240^0.1492^3^Scarlet Cavalier^^
 1846^1^0^61^61^1422^0.4717^0.2058^1^High Protector Lorik^^
@@ -156,6 +158,7 @@ GoldScout-export 11^55rknbev4t9y^30
 9938^3^0^0^0^0^0.0000^0.0000^0^^11746:1:1,22208:1:1,22400:1:1^
 9956^2^0^0^0^0^0.0000^0.0000^0^^11885:2:2,14047:1:2^
 10319^2^0^0^0^0^0.0000^0.0000^0^^8081:1:1^
+10358^1^0^12^12^1420^0.7551^0.5934^1^Fellicent's Shade^805:1:1^
 10363^1^0^0^0^0^0.0000^0.0000^0^^13519:1:1,16721:1:1,22268:1:1,22269:1:1^
 10366^2^0^0^0^0^0.0000^0.0000^0^^^
 10372^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -276,10 +279,12 @@ GoldScout-export 11^55rknbev4t9y^30
 275662^12^0^9^10^1411^0.5880^0.2797^12^Spitelash Scout^1425:1:1,2138:1:1,2213:1:1,2589:3:4,286008:4:4^
 275663^8^0^10^11^1411^0.5893^0.2829^8^Spitelash Attendant^159:2:2,1504:1:1,2589:4:5,286008:4:4^
 275666^1^0^11^11^1411^0.5890^0.1695^1^Aggor the Young^4605:1:1,15010:1:1,286009:1:1^
+276020^1^0^13^13^1420^0.8419^0.4399^1^Riptear^286326:1:1^
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
 @i^774^Malachite
+@i^805^Small Red Pouch
 @i^814^Flask of Oil
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
@@ -364,6 +369,7 @@ GoldScout-export 11^55rknbev4t9y^30
 @i^2777^Feeble Shortbow
 @i^2780^Light Hunting Bow
 @i^2781^Dirty Blunderbuss
+@i^2968^Warrior's Gloves
 @i^3013^Scroll of Protection
 @i^3281^Battle Chain Gloves
 @i^3284^Tribal Boots
@@ -406,6 +412,7 @@ GoldScout-export 11^55rknbev4t9y^30
 @i^4577^Compact Shotgun
 @i^4580^Sabertooth Fang
 @i^4585^Dripping Spider Mandible
+@i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4680^Brackwater Cloak
 @i^4686^Barbaric Cloth Cloak
@@ -740,10 +747,12 @@ GoldScout-export 11^55rknbev4t9y^30
 @i^280079^Lunarlight Robe
 @i^286008^Naga Spinefin
 @i^286009^Aggor's Belt
+@i^286326^Riptear's Heart
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
 @q^774^2:7:1
+@q^805^1:1:0
 @q^814^1:7:1
 @q^818^2:7:1
 @q^858^1:0:0
@@ -828,6 +837,7 @@ GoldScout-export 11^55rknbev4t9y^30
 @q^2777^0:2:0
 @q^2780^0:2:0
 @q^2781^0:2:0
+@q^2968^1:4:0
 @q^3013^1:0:0
 @q^3281^1:4:0
 @q^3284^1:4:0
@@ -870,6 +880,7 @@ GoldScout-export 11^55rknbev4t9y^30
 @q^4577^2:2:0
 @q^4580^0:15:0
 @q^4585^0:15:0
+@q^4604^1:0:0
 @q^4605^1:0:0
 @q^4680^1:4:0
 @q^4686^1:4:0
@@ -1204,8 +1215,10 @@ GoldScout-export 11^55rknbev4t9y^30
 @q^280079^3:4:0
 @q^286008^1:12:0
 @q^286009^1:12:0
+@q^286326^1:12:0
 @m^1411^Durotar
 @m^1413^The Barrens
+@m^1420^Tirisfal Glades
 @m^1422^Western Plaguelands
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
@@ -2415,6 +2428,8 @@ GoldScout-export 11^55rknbev4t9y^30
 @c^285277^
 @c^285278^
 @c^286152^
+@a^1529^235:1,254:1,255:4
+@a^1532^254:2,255:4
 @a^1827^89:1
 @a^1836^48:2,68:1
 @a^1846^89:1
@@ -2523,6 +2538,7 @@ GoldScout-export 11^55rknbev4t9y^30
 @a^9457^108:3
 @a^9523^108:5
 @a^9524^108:15
+@a^10358^235:1
 @a^10608^89:2
 @a^11611^90:1
 @a^12128^90:1
@@ -2567,6 +2583,9 @@ GoldScout-export 11^55rknbev4t9y^30
 @a^275662^111:12
 @a^275663^111:8
 @a^275666^71:1
+@a^276020^176:1
+@t^1529^6:118
+@t^1532^5:92
 @t^1827^1:31
 @t^1836^2:63
 @t^1846^1:208
@@ -2670,6 +2689,7 @@ GoldScout-export 11^55rknbev4t9y^30
 @t^9457^3:21
 @t^9523^5:85
 @t^9524^15:345
+@t^10358^1:11
 @t^10608^2:33
 @t^11611^1:27
 @t^12128^1:104
@@ -2705,5 +2725,6 @@ GoldScout-export 11^55rknbev4t9y^30
 @r^5799^rareelite
 @r^5837^rare
 @r^5841^rareelite
+@r^10358^rare
 @r^249226^rareelite
 @l^0^enUS
