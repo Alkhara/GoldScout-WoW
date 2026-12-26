@@ -1,4 +1,4 @@
-GoldScout-export 11^nb50rrg8o58a^27
+GoldScout-export 11^nb50rrg8o58a^28
 92^3^0^39^40^1418^0.3612^0.7398^3^Rock Elemental^4553:2:2,4627:3:3,4784:3:3,7067:1:1,7912:1:2^
 597^8^0^36^37^1434^0.2368^0.0973^8^Bloodscalp Berserker^2738:1:1,4306:6:12^
 660^6^0^37^37^1434^0.2385^0.0868^6^Bloodscalp Witch Doctor^3808:1:1,4306:1:1,4338:1:1^
@@ -23,6 +23,9 @@ GoldScout-export 11^nb50rrg8o58a^27
 1061^1^0^41^41^1434^0.2342^0.0925^1^Gan'zulah^3904:1:1^
 1062^2^0^40^40^1434^0.2338^0.0963^2^Nezzliok the Dire^1520:1:1,3905:1:1,4306:1:2,4636:1:1^
 1082^2^0^38^39^1435^0.6341^0.2592^2^Sawtooth Crocolisk^770:2:2^
+1766^10^0^11^12^1421^0.5714^0.1359^10^Mottled Worg^2140:1:1,2672:9:9,3164:3:3,3299:4:4,211780:1:1^
+1767^3^0^12^13^1421^0.5846^0.1729^3^Vile Fin Shredder^730:1:1,5523:2:2^
+1768^3^0^13^14^1421^0.5902^0.1754^3^Vile Fin Tidehunter^730:2:2,5523:1:1^
 2242^2^0^35^36^1416^0.6190^0.4107^2^Syndicate Spy^4306:1:2^
 2243^1^0^36^37^1416^0.5315^0.2599^1^Syndicate Sentry^^
 2245^3^0^37^38^1416^0.5428^0.2658^3^Syndicate Saboteur^4306:2:3^
@@ -324,10 +327,12 @@ GoldScout-export 11^nb50rrg8o58a^27
 @i^1820^Wooden Maul
 @i^1823^Bludgeoning Cudgel
 @i^1824^Shiny War Axe
+@i^2140^Carving Knife of the Eagle
 @i^2289^Scroll of Strength II
 @i^2319^Medium Leather
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2672^Stringy Wolf Meat
 @i^2677^Boar Ribs
 @i^2728^Green Hills of Stranglethorn - Page 4
 @i^2730^Green Hills of Stranglethorn - Page 6
@@ -342,7 +347,9 @@ GoldScout-export 11^nb50rrg8o58a^27
 @i^3010^Fine Sand
 @i^3012^Scroll of Agility
 @i^3021^Ranger Bow
+@i^3164^Discolored Worg Heart
 @i^3172^Boar Intestines
+@i^3299^Fractured Canine
 @i^3370^Patchwork Belt
 @i^3379^Brocade Bracers
 @i^3385^Lesser Mana Potion
@@ -464,6 +471,7 @@ GoldScout-export 11^nb50rrg8o58a^27
 @i^5470^Thunder Lizard Tail
 @i^5471^Stag Meat
 @i^5481^Satyr Horns
+@i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5566^Broken Antler
 @i^5569^Seaweed
@@ -587,6 +595,7 @@ GoldScout-export 11^nb50rrg8o58a^27
 @i^17058^Fish Oil
 @i^20763^Broken Weapon
 @i^211269^Primitive Drawing
+@i^211780^Scroll: KWYJIBO
 @i^211855^Scroll: STHENIC LUNATE
 @i^213127^Partial Mystical Notes
 @i^213421^Singed Note
@@ -690,10 +699,12 @@ GoldScout-export 11^nb50rrg8o58a^27
 @q^1820^0:2:0
 @q^1823^0:2:0
 @q^1824^0:2:0
+@q^2140^2:2:0
 @q^2289^1:0:0
 @q^2319^1:7:1
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2672^1:7:1
 @q^2677^1:7:1
 @q^2728^1:12:0
 @q^2730^1:12:0
@@ -708,7 +719,9 @@ GoldScout-export 11^nb50rrg8o58a^27
 @q^3010^0:15:0
 @q^3012^1:0:0
 @q^3021^3:2:0
+@q^3164^1:12:0
 @q^3172^1:7:1
+@q^3299^0:15:0
 @q^3370^0:4:0
 @q^3379^0:4:0
 @q^3385^1:0:0
@@ -830,6 +843,7 @@ GoldScout-export 11^nb50rrg8o58a^27
 @q^5470^1:7:1
 @q^5471^1:7:1
 @q^5481^1:12:0
+@q^5523^1:7:0
 @q^5524^1:7:0
 @q^5566^0:15:0
 @q^5569^0:15:0
@@ -953,6 +967,7 @@ GoldScout-export 11^nb50rrg8o58a^27
 @q^17058^1:15:0
 @q^20763^0:15:0
 @q^211269^1:12:0
+@q^211780^1:0:0
 @q^211855^1:0:0
 @q^213127^1:15:0
 @q^213421^1:15:0
@@ -1017,6 +1032,7 @@ GoldScout-export 11^nb50rrg8o58a^27
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
 @m^1418^Badlands
+@m^1421^Silverpine Forest
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1440^Ashenvale
@@ -2283,6 +2299,9 @@ GoldScout-export 11^nb50rrg8o58a^27
 @a^1061^24:1
 @a^1062^24:1,44:1
 @a^1082^112:2
+@a^1766^31:3,51:3,71:4
+@a^1767^71:3
+@a^1768^71:3
 @a^2242^172:2
 @a^2243^110:1
 @a^2245^110:3
@@ -2525,6 +2544,9 @@ GoldScout-export 11^nb50rrg8o58a^27
 @t^780^18:515
 @t^1062^1:38
 @t^1082^2:147
+@t^1766^9:197
+@t^1767^3:45
+@t^1768^3:24
 @t^2242^1:31
 @t^2243^1:8
 @t^2245^3:418
