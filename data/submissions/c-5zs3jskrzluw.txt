@@ -1,5 +1,8 @@
-GoldScout-export 11^5zs3jskrzluw^35
+GoldScout-export 11^5zs3jskrzluw^36
 1853^1^0^0^0^0^0.0000^0.0000^0^^22433:1:1^
+3100^7^0^8^9^1411^0.4383^0.1699^7^Elder Mottled Boar^769:7:7,3171:3:3,8182:1:1,15006:1:1^
+3127^2^0^9^10^1411^0.4251^0.1959^2^Venomtail Scorpid^4872:1:1,5466:1:1^
+3227^1^0^10^10^1411^0.4164^0.1716^1^Corrupted Bloodtalon Scythemaw^3192:1:1^
 4323^10^0^41^42^1445^0.4588^0.6678^10^Searing Hatchling^4460:5:5,6444:1:1,14262:1:1^
 4324^8^0^42^43^1445^0.4635^0.6658^8^Searing Whelp^4402:1:1,4460:2:2,4637:1:1^
 4329^5^0^41^42^1445^0.4529^0.6574^5^Firemane Scout^4599:1:1^
@@ -192,6 +195,7 @@ GoldScout-export 11^5zs3jskrzluw^35
 274259^2^0^62^62^1452^0.4881^0.4973^2^Deepscar Yeti^13820:1:1^
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^769^Chunk of Boar Meat
 @i^774^Malachite
 @i^1074^Hard Spider Leg Tip
 @i^1181^Scroll of Spirit
@@ -232,6 +236,8 @@ GoldScout-export 11^5zs3jskrzluw^35
 @i^2773^Cracked Shortbow
 @i^2774^Rust-covered Blunderbuss
 @i^3013^Scroll of Protection
+@i^3171^Broken Boar Tusk
+@i^3192^Short Bastard Sword of Power
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3363^Frayed Belt
@@ -282,8 +288,10 @@ GoldScout-export 11^5zs3jskrzluw^35
 @i^4776^Ruffled Feather
 @i^4791^Enchanted Water
 @i^4865^Ruined Pelt
+@i^4872^Dry Scorpid Eye
 @i^5119^Fine Loose Hair
 @i^5363^Folded Handkerchief
+@i^5466^Scorpid Stinger
 @i^5469^Strider Meat
 @i^5471^Stag Meat
 @i^5566^Broken Antler
@@ -316,6 +324,7 @@ GoldScout-export 11^5zs3jskrzluw^35
 @i^8170^Rugged Leather
 @i^8171^Rugged Hide
 @i^8177^Practice Sword
+@i^8182^Pellet Rifle
 @i^8391^Snickerfang Jowl
 @i^8393^Scorpok Pincer
 @i^8396^Vulture Gizzard
@@ -417,6 +426,7 @@ GoldScout-export 11^5zs3jskrzluw^35
 @i^14916^Jade Deflector of the Tiger
 @i^14964^High Chief's Shield of the Wolf
 @i^14976^Exalted Gauntlets of Stamina
+@i^15006^Primal Buckler
 @i^15190^Grand Cloak of Arcane Wrath
 @i^15247^Bloodstrike Dagger of Holy Wrath
 @i^15267^Brutehammer of the Wolf
@@ -517,6 +527,7 @@ GoldScout-export 11^5zs3jskrzluw^35
 @i^285238^Chipped Spellstaff
 @q^118^1:0:0
 @q^159^1:0:0
+@q^769^1:7:1
 @q^774^2:7:1
 @q^1074^0:15:0
 @q^1181^1:0:0
@@ -557,6 +568,8 @@ GoldScout-export 11^5zs3jskrzluw^35
 @q^2773^0:2:0
 @q^2774^0:2:0
 @q^3013^1:0:0
+@q^3171^0:15:0
+@q^3192^2:2:0
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3363^0:4:0
@@ -607,8 +620,10 @@ GoldScout-export 11^5zs3jskrzluw^35
 @q^4776^0:15:0
 @q^4791^1:0:0
 @q^4865^0:15:0
+@q^4872^0:15:0
 @q^5119^0:15:0
 @q^5363^0:15:0
+@q^5466^1:7:1
 @q^5469^1:7:1
 @q^5471^1:7:1
 @q^5566^0:15:0
@@ -641,6 +656,7 @@ GoldScout-export 11^5zs3jskrzluw^35
 @q^8170^1:7:1
 @q^8171^1:7:1
 @q^8177^1:2:0
+@q^8182^1:2:0
 @q^8391^1:12:0
 @q^8393^1:12:0
 @q^8396^1:12:0
@@ -742,6 +758,7 @@ GoldScout-export 11^5zs3jskrzluw^35
 @q^14916^2:4:0
 @q^14964^2:4:0
 @q^14976^2:4:0
+@q^15006^1:4:0
 @q^15190^2:4:0
 @q^15247^2:2:0
 @q^15267^2:2:0
@@ -840,6 +857,7 @@ GoldScout-export 11^5zs3jskrzluw^35
 @q^279511^4:4:0
 @q^281018^1:0:0
 @q^285238^2:2:0
+@m^1411^Durotar
 @m^1419^Blasted Lands
 @m^1423^Eastern Plaguelands
 @m^1445^Dustwallow Marsh
@@ -1711,6 +1729,9 @@ GoldScout-export 11^5zs3jskrzluw^35
 @c^279985^
 @c^279987^
 @c^286152^
+@a^3100^68:6,69:1
+@a^3127^68:2
+@a^3227^68:1
 @a^4323^248:1,249:1,268:1,269:7
 @a^4324^248:1,249:1,269:6
 @a^4329^249:1,268:2,269:2
@@ -1768,6 +1789,8 @@ GoldScout-export 11^5zs3jskrzluw^35
 @a^257521^149:16
 @a^274258^209:1
 @a^274259^189:1,209:1
+@t^3100^1:37
+@t^3227^1:69
 @t^5979^1:68
 @t^5982^15:1427
 @t^5984^28:1965
