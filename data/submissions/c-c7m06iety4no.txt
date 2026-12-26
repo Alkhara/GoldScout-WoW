@@ -1,4 +1,4 @@
-GoldScout-export 11^c7m06iety4no^5
+GoldScout-export 11^c7m06iety4no^6
 1561^8^0^40^41^1434^0.2787^0.6968^8^Bloodsail Raider^1708:2:2,2735:1:1,4306:1:2,8749:1:1^
 1562^4^0^40^41^1434^0.2766^0.6967^4^Bloodsail Mage^4306:2:5,213547:1:1^
 1995^2^0^5^6^1438^0.5131^0.5555^2^Strigid Owl^4775:1:1,6889:1:1,7096:1:1^
@@ -44,6 +44,11 @@ GoldScout-export 11^c7m06iety4no^5
 4412^1^0^38^39^1445^0.4005^0.5509^1^Darkfang Creeper^4585:1:1^
 4413^4^0^35^36^1445^0.5073^0.2687^4^Darkfang Spider^4337:1:1,4585:2:2,5637:1:1,10285:1:1,12205:2:2^
 4414^3^0^37^38^1445^0.4468^0.4881^3^Darkfang Venomspitter^1074:1:1,4337:1:1,4585:1:1,12205:2:2^
+6116^1^0^46^46^1447^0.1368^0.7242^1^Highborne Apparition^^
+6190^1^0^47^47^1447^0.2575^0.4939^1^Spitelash Warrior^1645:1:1^
+6193^1^0^47^48^1447^0.2662^0.5492^1^Spitelash Screamer^^
+6375^3^0^46^48^1447^0.1731^0.5350^3^Thunderhead Hippogryph^4589:2:2,10450:2:2,15980:1:1^
+8759^1^0^45^47^1447^0.1979^0.5576^1^Mosshoof Runner^5119:1:1,5566:1:1^
 10159^1^0^12^12^1439^0.4189^0.4592^1^Young Moonkin^1734:1:1^
 11690^4^0^8^8^1438^0.5049^0.5555^4^Gnarlpine Instigator^^
 12138^1^0^12^12^1439^0.4341^0.4597^1^Lunaclaw^1179:1:1,6889:1:1,17056:1:1^
@@ -67,6 +72,7 @@ GoldScout-export 11^c7m06iety4no^5
 @i^1465^Tigerbane
 @i^1476^Snapped Spider Limb
 @i^1477^Scroll of Agility II
+@i^1645^Moonberry Juice
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1708^Sweet Nectar
@@ -89,15 +95,18 @@ GoldScout-export 11^c7m06iety4no^5
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
 @i^4587^Tribal Raptor Feathers
+@i^4589^Long Elegant Feather
 @i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4813^Small Leather Collar
 @i^4814^Discolored Fang
+@i^5119^Fine Loose Hair
 @i^5220^Gnarlpine Fang
 @i^5221^Melenas' Head
 @i^5465^Small Spider Leg
 @i^5523^Small Barnacled Clam
+@i^5566^Broken Antler
 @i^5637^Large Fang
 @i^5785^Thick Murloc Scale
 @i^5847^Mirefin Head
@@ -111,10 +120,12 @@ GoldScout-export 11^c7m06iety4no^5
 @i^7096^Plucked Feather
 @i^8749^Crochet Hat
 @i^10285^Shadow Silk
+@i^10450^Undamaged Hippogryph Feather
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
 @i^12205^White Spider Meat
 @i^12238^Darkshore Grouper
+@i^15980^Darkmist Orb of the Channeler
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
@@ -142,6 +153,7 @@ GoldScout-export 11^c7m06iety4no^5
 @q^1465^2:2:0
 @q^1476^0:15:0
 @q^1477^1:0:0
+@q^1645^1:0:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1708^1:0:0
@@ -164,15 +176,18 @@ GoldScout-export 11^c7m06iety4no^5
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4587^0:15:0
+@q^4589^1:7:1
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4813^0:15:0
 @q^4814^0:15:0
+@q^5119^0:15:0
 @q^5220^1:12:0
 @q^5221^1:12:0
 @q^5465^1:7:1
 @q^5523^1:7:0
+@q^5566^0:15:0
 @q^5637^1:7:1
 @q^5785^1:7:1
 @q^5847^1:12:0
@@ -186,10 +201,12 @@ GoldScout-export 11^c7m06iety4no^5
 @q^7096^0:15:0
 @q^8749^0:4:0
 @q^10285^1:7:1
+@q^10450^1:12:0
 @q^12037^1:7:1
 @q^12184^1:7:1
 @q^12205^1:7:1
 @q^12238^1:0:0
+@q^15980^2:4:0
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
@@ -204,6 +221,7 @@ GoldScout-export 11^c7m06iety4no^5
 @m^1439^Darkshore
 @m^1441^Thousand Needles
 @m^1445^Dustwallow Marsh
+@m^1447^Azshara
 @m^1457^Darnassus
 @c^118^
 @c^724^
@@ -977,6 +995,11 @@ GoldScout-export 11^c7m06iety4no^5
 @a^4412^228:1
 @a^4413^88:1,89:1,110:1,131:1
 @a^4414^148:1,228:1,229:1
+@a^6116^282:1
+@a^6190^185:1
+@a^6193^205:1
+@a^6375^203:2,223:1
+@a^8759^223:1
 @a^10159^188:1
 @a^11690^230:4
 @a^12138^188:1
@@ -1024,6 +1047,9 @@ GoldScout-export 11^c7m06iety4no^5
 @t^4412^1:24
 @t^4413^3:303
 @t^4414^3:187
+@t^6193^1:464
+@t^6375^3:404
+@t^8759^1:567
 @t^10159^1:77
 @t^11690^4:53
 @t^12138^1:257
