@@ -1,4 +1,4 @@
-GoldScout-export 11^horiubjuiwyn^39
+GoldScout-export 11^horiubjuiwyn^41
 95^6^0^11^12^1436^0.4837^0.4701^6^Defias Smuggler^1504:1:1,1515:1:1,2589:2:5^
 157^5^0^14^15^1436^0.4585^0.4771^5^Goretusk^723:2:2,731:3:3,769:3:6,771:1:1,2677:2:2,3171:1:1,3172:2:2,4690:1:1,9755:1:1^
 199^2^0^10^11^1436^0.5478^0.4190^2^Young Fleshripper^729:1:1,4757:1:1,4775:1:1,17056:2:2^
@@ -206,6 +206,9 @@ GoldScout-export 11^horiubjuiwyn^39
 11552^1^0^52^54^1414^0.5229^0.2291^1^Timbermaw Mystic^14047:1:1^
 11553^1^0^52^53^1450^0.3549^0.7185^1^Timbermaw Woodbender^^
 11611^1^0^57^57^1422^0.5497^0.2316^1^Cavalier Durgen^^
+248395^9^0^55^56^2482^0.6159^0.7205^9^Tainted Shrubbery^2450:1:1,247892:8:8,248695:1:1,281017:1:1^
+249247^1^0^58^58^2482^0.2114^0.5801^1^Forgotten Soldier^6530:1:1,14047:1:3^
+249491^1^0^58^58^2482^0.6125^0.6963^1^Mountain Squallclimber^11419:1:1,15420:1:1^
 255262^11^0^0^0^0^0.0000^0.0000^0^^2100:1:1,4338:2:5,14439:1:1,213543:1:1^
 255267^1^0^0^0^0^0.0000^0.0000^0^^287021:1:1^
 255271^2^0^0^0^0^0.0000^0.0000^0^^4023:1:1,4338:1:1^
@@ -231,6 +234,7 @@ GoldScout-export 11^horiubjuiwyn^39
 260042^1^0^0^0^0^0.0000^0.0000^0^^274603:1:1^
 260202^1^0^0^0^0^0.0000^0.0000^0^^274614:1:1^
 260243^1^0^0^0^0^0.0000^0.0000^0^^271718:1:1,274609:1:1^
+261914^1^0^55^55^2482^0.7867^0.7289^1^Tainted Hyjal Owl^12207:1:1^
 263196^1^0^0^0^0^0.0000^0.0000^0^^4306:1:3^
 271784^2^0^0^0^0^0.0000^0.0000^0^^4338:2:7^
 @i^414^Dalaran Sharp
@@ -249,6 +253,7 @@ GoldScout-export 11^horiubjuiwyn^39
 @i^1645^Moonberry Juice
 @i^2100^Precisely Calibrated Boomstick
 @i^2295^Large Boar Tusk
+@i^2450^Briarthorn
 @i^2453^Bruiseweed
 @i^2589^Linen Cloth
 @i^2673^Coyote Meat
@@ -432,6 +437,7 @@ GoldScout-export 11^horiubjuiwyn^39
 @i^11409^Bear Flank
 @i^11411^Large Bear Bone
 @i^11417^Feathery Wing
+@i^11419^Mysterious Unhatched Egg
 @i^11480^Un'Goro Thunderer Pelt
 @i^11509^Ravasaur Pheromone Gland
 @i^11668^Flute of Xavaric
@@ -507,6 +513,7 @@ GoldScout-export 11^horiubjuiwyn^39
 @i^221359^Pristine Owlbeast Quill
 @i^221360^Farraki Papyrus
 @i^235256^Severed Legashi Horn
+@i^247892^Verdant Leaves
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
@@ -564,6 +571,7 @@ GoldScout-export 11^horiubjuiwyn^39
 @q^1645^1:0:0
 @q^2100^4:2:0
 @q^2295^0:15:0
+@q^2450^1:7:1
 @q^2453^1:7:1
 @q^2589^1:7:1
 @q^2673^1:7:1
@@ -747,6 +755,7 @@ GoldScout-export 11^horiubjuiwyn^39
 @q^11409^0:15:0
 @q^11411^0:2:0
 @q^11417^0:15:0
+@q^11419^0:15:0
 @q^11480^1:12:0
 @q^11509^1:12:0
 @q^11668^1:12:0
@@ -822,6 +831,7 @@ GoldScout-export 11^horiubjuiwyn^39
 @q^221359^1:12:0
 @q^221360^1:12:0
 @q^235256^1:12:0
+@q^247892^1:12:0
 @q^248694^1:0:1
 @q^248695^1:0:1
 @q^248696^1:0:1
@@ -880,6 +890,7 @@ GoldScout-export 11^horiubjuiwyn^39
 @m^1449^Un'Goro Crater
 @m^1450^Moonglade
 @m^1452^Winterspring
+@m^2482^Mount Hyjal
 @c^2568^
 @c^2569^
 @c^2570^
@@ -1591,6 +1602,10 @@ GoldScout-export 11^horiubjuiwyn^39
 @a^11552^90:1
 @a^11553^287:1
 @a^11611^90:1
+@a^248395^272:3,291:3,293:2,311:1
+@a^249247^224:1
+@a^249491^272:1
+@a^261914^295:1
 @t^504^1:26
 @t^1783^3:439
 @t^1787^12:770
