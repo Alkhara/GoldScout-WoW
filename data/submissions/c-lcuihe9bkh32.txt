@@ -1,4 +1,4 @@
-GoldScout-export 11^lcuihe9bkh32^26
+GoldScout-export 11^lcuihe9bkh32^27
 588^5^0^34^35^1434^0.2452^0.1163^5^Bloodscalp Scout^1708:1:1,3385:1:1,3782:1:1,4306:2:3^
 595^17^0^34^35^1434^0.2411^0.1227^17^Bloodscalp Hunter^1708:2:2,1710:2:2,2592:2:3,2751:1:1,3812:1:1,4306:8:14,9859:1:1^
 597^5^0^36^37^1434^0.2368^0.1038^5^Bloodscalp Berserker^1708:1:1,2289:1:1,3771:1:1,3784:1:1,4306:2:3,6413:1:1^
@@ -85,7 +85,11 @@ GoldScout-export 11^lcuihe9bkh32^26
 3452^1^0^20^20^1413^0.3952^0.1248^1^Serena Bloodfeather^5067:1:1,17056:1:1^
 3560^2^0^37^37^1434^0.2321^0.0921^2^Healing Ward^^
 3939^3^0^7^8^1413^0.5425^0.2593^3^Razormane Wolf^^
+4005^4^0^16^17^1442^0.5679^0.7612^4^Deepmoss Creeper^1081:2:2,3174:3:3,3931:2:2,4571:1:1^
+4007^7^0^17^18^1442^0.5282^0.7461^7^Deepmoss Venomspitter^1081:6:6,1475:2:2,3174:2:2,3931:2:2^
 4127^1^0^15^16^1413^0.5463^0.1067^1^Hecklefang Hyena^3301:1:1^
+4263^4^0^14^14^1442^0.5279^0.7442^4^Deepmoss Hatchling^^
+4264^1^0^22^22^1442^0.5308^0.7438^1^Deepmoss Matriarch^1081:1:1^
 4283^1^0^30^31^1420^0.8408^0.3205^1^Scarlet Sentry^4306:1:2^
 4287^3^0^0^0^0^0.0000^0.0000^0^^8747:1:1,213546:1:1^
 4291^4^0^0^0^0^0.0000^0.0000^0^^2290:1:1,2592:1:1,7417:1:1,248691:1:1^
@@ -147,8 +151,10 @@ GoldScout-export 11^lcuihe9bkh32^26
 @i^771^Chipped Boar Tusk
 @i^783^Light Hide
 @i^1074^Hard Spider Leg Tip
+@i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1464^Buzzard Talon
+@i^1475^Small Venom Sac
 @i^1477^Scroll of Agility II
 @i^1505^Warped Cloak
 @i^1510^Heavy Hammer
@@ -179,6 +185,7 @@ GoldScout-export 11^lcuihe9bkh32^26
 @i^2934^Ruined Leather Scraps
 @i^3010^Fine Sand
 @i^3171^Broken Boar Tusk
+@i^3174^Spider Ichor
 @i^3301^Sharp Canine
 @i^3385^Lesser Mana Potion
 @i^3404^Buzzard Wing
@@ -199,6 +206,7 @@ GoldScout-export 11^lcuihe9bkh32^26
 @i^3876^Fang of Bhag'thera
 @i^3904^Gan'zulah's Head
 @i^3905^Nezzliok's Head
+@i^3931^Poisoned Spider Fang
 @i^3937^Crochet Boots
 @i^4097^Chipped Gorilla Tooth
 @i^4105^Elder Crocolisk Skin
@@ -215,6 +223,7 @@ GoldScout-export 11^lcuihe9bkh32^26
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4563^Billy Club
+@i^4571^War Knife of Frost Protection
 @i^4585^Dripping Spider Mandible
 @i^4599^Cured Ham Steak
 @i^4603^Raw Spotted Yellowtail
@@ -324,8 +333,10 @@ GoldScout-export 11^lcuihe9bkh32^26
 @q^771^0:15:0
 @q^783^1:7:1
 @q^1074^0:15:0
+@q^1081^1:7:1
 @q^1179^1:0:0
 @q^1464^0:15:0
+@q^1475^1:7:1
 @q^1477^1:0:0
 @q^1505^0:4:0
 @q^1510^0:2:0
@@ -356,6 +367,7 @@ GoldScout-export 11^lcuihe9bkh32^26
 @q^2934^1:7:1
 @q^3010^0:15:0
 @q^3171^0:15:0
+@q^3174^1:7:1
 @q^3301^0:15:0
 @q^3385^1:0:0
 @q^3404^1:7:1
@@ -376,6 +388,7 @@ GoldScout-export 11^lcuihe9bkh32^26
 @q^3876^1:12:0
 @q^3904^1:12:0
 @q^3905^1:12:0
+@q^3931^0:15:0
 @q^3937^0:4:0
 @q^4097^0:15:0
 @q^4105^1:12:0
@@ -392,6 +405,7 @@ GoldScout-export 11^lcuihe9bkh32^26
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4563^1:2:0
+@q^4571^2:2:0
 @q^4585^0:15:0
 @q^4599^1:0:0
 @q^4603^1:7:1
@@ -1982,7 +1996,11 @@ GoldScout-export 11^lcuihe9bkh32^26
 @a^3452^47:1
 @a^3560^24:2
 @a^3939^110:3
+@a^4005^311:4
+@a^4007^290:5,310:2
 @a^4127^50:1
+@a^4263^290:4
+@a^4264^290:1
 @a^4283^136:1
 @a^4341^70:1,107:7
 @a^4342^148:1
@@ -2105,7 +2123,11 @@ GoldScout-export 11^lcuihe9bkh32^26
 @t^3452^1:41
 @t^3560^2:6
 @t^3939^3:157
+@t^4005^3:97
+@t^4007^7:474
 @t^4127^1:42
+@t^4263^4:120
+@t^4264^1:25
 @t^4341^6:1770
 @t^4342^1:27
 @t^4351^1:2

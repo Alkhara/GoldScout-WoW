@@ -1,4 +1,4 @@
-GoldScout-export 11^fn9s5hmr0qug^52
+GoldScout-export 11^fn9s5hmr0qug^53
 598^5^0^0^0^0^0.0000^0.0000^0^^^
 622^1^0^0^0^0^0.0000^0.0000^0^^^
 634^3^0^0^0^0^0.0000^0.0000^0^^^
@@ -11,6 +11,10 @@ GoldScout-export 11^fn9s5hmr0qug^52
 647^1^0^0^0^0^0.0000^0.0000^0^^5201:1:1^
 657^8^0^0^0^0^0.0000^0.0000^0^^1179:1:1,1811:2:2,2592:3:7,4575:1:1^
 1046^1^0^58^59^1437^0.8358^0.4983^1^Vermis rojo^^
+1501^9^0^1^1^1420^0.3283^0.6369^9^Zombi descerebrado^1367:1:1,1376:1:1,1377:1:1,1380:1:1,2589:3:3,2656:1:1,4604:2:2^
+1502^3^0^1^2^1420^0.3266^0.6424^3^Zombi desdichado^1378:1:1,4604:1:1^
+1504^1^0^3^3^1420^0.3071^0.5647^1^Nocturácnida joven^1476:1:1,2653:1:1,7100:1:1^
+1512^3^0^1^2^1420^0.3180^0.5789^3^Murciumbrío^3264:3:3,4865:1:1,7073:2:2^
 1725^1^0^0^0^0^0.0000^0.0000^0^^2781:1:1^
 1731^4^0^0^0^0^0.0000^0.0000^0^^814:1:1,1789:1:1,2589:1:1,2592:1:1^
 1732^4^0^0^0^0^0.0000^0.0000^0^^1210:1:1,1815:1:1,2589:1:5,2592:1:3^
@@ -38,6 +42,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 1841^1^0^60^60^1422^0.4560^0.1877^1^Ejecutor Escarlata^10142:1:1^
 1853^3^0^0^0^0^0.0000^0.0000^0^^7909:1:1,12843:1:1,13944:1:1,13953:1:1,16667:1:1,16677:1:1,16698:1:1,21525:1:1,22433:1:1^
 1883^1^0^56^56^1422^0.4446^0.1835^1^Trabajadora Escarlata^^
+1890^5^0^2^3^1420^0.3240^0.6131^5^Esqueleto armadóseo^2589:1:1,2650:1:1,2653:1:1^
 2473^1^0^40^40^1424^0.8387^0.3230^1^Granistad^4589:1:1^
 2505^19^0^49^50^1425^0.7741^0.6687^19^Quijaforte Aguasalada^3712:9:9,4555:11:11,4556:12:12,4603:3:4,7973:8:8^
 2635^1^0^38^38^1434^0.2911^0.2232^1^Crocolisco de agua salada viejo^770:1:1^
@@ -661,7 +666,14 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @i^1074^Punta de pata de araña dura
 @i^1179^Leche fría como el hielo
 @i^1210^Gema de las Sombras
+@i^1367^Botas de cuero harapiento
+@i^1368^Guantes de cuero harapiento
+@i^1376^Capa deshilachada
+@i^1377^Guantes deshilachados
+@i^1378^Pantalones deshilachados
+@i^1380^Toga deshilachada
 @i^1464^Talón de águila ratonera
+@i^1476^Miembro de araña partido
 @i^1507^Pantalones de cuero combados
 @i^1509^Jubón de cuero combado
 @i^1510^Martillo pesado
@@ -689,12 +701,17 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @i^2453^Hierba cardenal
 @i^2589^Paño de lino
 @i^2592^Paño de lana
+@i^2650^Botas de anillas endebles
+@i^2653^Guantes de anillas endebles
+@i^2656^Jubón de anillas endeble
 @i^2764^Daga pequeña
 @i^2780^Arco de caza ligero
 @i^2781^Trabuco sucio
 @i^2799^Colmillo de gorila
 @i^3010^Arena fina
 @i^3167^Cerda de araña espesa
+@i^3264^Ala de Murciumbrío
+@i^3265^Garra de carroñero
 @i^3357^Vidarraíz
 @i^3358^Mostacho de Khadgar
 @i^3403^Cuerno de jabalí de marfil
@@ -772,6 +789,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @i^4601^Pan de plátano tierno
 @i^4602^Calabaza de cosecha lunar
 @i^4603^Serviola moteada cruda
+@i^4604^Champiñón de bosque
 @i^4605^Champiñón con motas rojas
 @i^4606^Colmenilla esponjosa
 @i^4607^Moho de cueva delicado
@@ -780,6 +798,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @i^4784^Piedra inerte
 @i^4787^Brea ardiente
 @i^4791^Agua encantada
+@i^4865^Pelambre estropeada
 @i^5071^Varita de las Sombras
 @i^5117^Pluma vibrante
 @i^5119^Pelo suelto refinado
@@ -814,6 +833,8 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @i^7068^Elemental de Fuego
 @i^7069^Elemental de aire
 @i^7070^Elemental de agua
+@i^7073^Colmillo roto
+@i^7074^Garra astillada
 @i^7075^Núcleo de tierra
 @i^7076^Esencia de tierra
 @i^7077^Corazón de fuego
@@ -821,6 +842,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @i^7079^Globo de agua
 @i^7080^Esencia de agua
 @i^7082^Esencia de aire
+@i^7100^Icor pegajoso
 @i^7469^Leotardos majestuosos de espíritu
 @i^7471^Guantes majestuosos de intelecto
 @i^7523^Hombreras delicadas de aguante
@@ -1490,7 +1512,14 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @q^1074^0:15:0
 @q^1179^1:0:0
 @q^1210^2:7:1
+@q^1367^0:4:0
+@q^1368^0:4:0
+@q^1376^0:4:0
+@q^1377^0:4:0
+@q^1378^0:4:0
+@q^1380^0:4:0
 @q^1464^0:15:0
+@q^1476^0:15:0
 @q^1507^0:4:0
 @q^1509^0:4:0
 @q^1510^0:2:0
@@ -1518,12 +1547,17 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @q^2453^1:7:1
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2650^0:4:0
+@q^2653^0:4:0
+@q^2656^0:4:0
 @q^2764^0:2:0
 @q^2780^0:2:0
 @q^2781^0:2:0
 @q^2799^1:12:0
 @q^3010^0:15:0
 @q^3167^0:15:0
+@q^3264^1:12:0
+@q^3265^1:12:0
 @q^3357^1:7:1
 @q^3358^1:7:1
 @q^3403^0:15:0
@@ -1601,6 +1635,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @q^4601^1:0:0
 @q^4602^1:0:0
 @q^4603^1:7:1
+@q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
 @q^4607^1:0:0
@@ -1609,6 +1644,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5071^2:2:0
 @q^5117^1:12:0
 @q^5119^0:15:0
@@ -1643,6 +1679,8 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @q^7068^1:7:1
 @q^7069^1:7:1
 @q^7070^1:7:1
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7075^1:7:1
 @q^7076^2:7:1
 @q^7077^1:7:1
@@ -1650,6 +1688,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @q^7079^1:7:1
 @q^7080^2:7:1
 @q^7082^2:7:1
+@q^7100^0:15:0
 @q^7469^2:4:0
 @q^7471^2:4:0
 @q^7523^2:4:0
@@ -2314,6 +2353,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @q^287018^3:4:0
 @m^1414^Kalimdor
 @m^1419^Las Tierras Devastadas
+@m^1420^Claros de Tirisfal
 @m^1422^Tierras de la Peste del Oeste
 @m^1423^Tierras de la Peste del Este
 @m^1424^Laderas de Trabalomas
@@ -3067,6 +3107,10 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @c^279982^
 @c^286152^
 @a^1046^196:1
+@a^1501^246:9
+@a^1502^246:3
+@a^1504^226:1
+@a^1512^226:3
 @a^1783^207:8,227:17,309:1
 @a^1784^207:9,227:6
 @a^1787^248:1,268:1,288:1
@@ -3090,6 +3134,7 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @a^1840^90:1
 @a^1841^69:1
 @a^1883^68:1
+@a^1890^246:5
 @a^2473^136:1
 @a^2505^255:9,274:1,275:6,294:1,295:1,335:1
 @a^2635^85:1
@@ -3588,6 +3633,8 @@ GoldScout-export 11^fn9s5hmr0qug^52
 @t^260822^5:296
 @f^1424^0^2^176^21071:2:2^113:2
 @s^1046^1^8170:1:1
+@s^1508^3^1368:1:1,3265:2:2,4865:1:1,7073:1:1,7074:1:1
+@s^1512^1^4865:1:1,7074:1:1
 @s^4324^1^4304:1:1
 @s^4328^7^4234:2:2,4304:3:4
 @s^4329^2^4234:1:1,8165:1:2
