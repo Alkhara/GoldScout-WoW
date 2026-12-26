@@ -1,4 +1,4 @@
-GoldScout-export 11^hhkrnao20f2j^16
+GoldScout-export 11^hhkrnao20f2j^17
 1867^1^0^13^13^1421^0.5252^0.5671^1^Aprendiz de Dalaran^858:1:1^
 1923^1^0^16^16^1421^0.5420^0.8202^1^Huargo Sangrocico^2672:1:1,248685:1:1^
 1924^1^0^16^16^1421^0.5424^0.8200^1^Aullasangre Furia Lunar^^
@@ -22,8 +22,9 @@ GoldScout-export 11^hhkrnao20f2j^16
 2413^1^0^33^33^1416^0.1921^0.9170^1^Dermot^3691:1:1^
 2414^1^0^33^33^1416^0.1636^0.8993^1^Kegan Darkmar^3688:1:1^
 2415^1^0^33^33^1416^0.1719^0.8844^1^Celadora Belamoore^3711:1:1,3714:1:1,3813:1:1,4306:1:2^
-2559^1^0^30^31^1417^0.3731^0.4778^1^Zancudo de las Tierras Altas^3685:1:1^
+2559^4^0^30^31^1417^0.6243^0.3773^4^Zancudo de las Tierras Altas^3685:3:3,4461:1:1,4512:2:2,4586:1:1,12184:1:1^
 2562^9^0^32^33^1417^0.3640^0.4469^9^Ogro Puño de Roca^2592:1:3,4306:2:2,262889:1:1^
+2563^4^0^32^33^1417^0.7051^0.3586^4^Trepador de las llanuras^1081:1:1,2251:2:2,4585:1:1,5637:1:1,278225:3:3^
 2564^10^0^33^34^1417^0.3442^0.4421^10^Déspota Puño de Roca^1708:2:2,1710:1:1,4306:3:4^
 2581^5^0^31^32^1417^0.5503^0.3786^5^Miliciano Dabyrie^1529:1:1,2592:1:3,3827:1:1,4306:2:2^
 2582^3^0^30^31^1417^0.5416^0.3943^3^Obrero Dabyrie^4306:1:1^
@@ -113,9 +114,13 @@ GoldScout-export 11^hhkrnao20f2j^16
 @i^4071^Coraza de malla de luz trémula
 @i^4093^Cola de basilisco grande
 @i^4306^Paño de seda
+@i^4461^Pellejo de raptor
+@i^4512^Ojo de raptor de las Tierras Altas
 @i^4538^Sandía Viñarrota
 @i^4555^Cola escamosa espesa
 @i^4556^Fragmento de caparazón moteado
+@i^4585^Mandíbula de araña chorreando
+@i^4586^Piel de raptor lisa
 @i^4633^Arcón de bronce pesado
 @i^4877^Punta de flecha de piedra
 @i^4879^Cadáver de conejo aplastado
@@ -142,6 +147,7 @@ GoldScout-export 11^hhkrnao20f2j^16
 @i^11406^Cadáver de oso en descomposición
 @i^11416^Caja torácica delicada
 @i^12037^Carne misteriosa
+@i^12184^Carne de raptor
 @i^14406^Cordón resistente
 @i^14579^Botas Dokebi
 @i^15482^Restos de braciles
@@ -162,6 +168,7 @@ GoldScout-export 11^hhkrnao20f2j^16
 @i^273106^Plano: invernadero
 @i^273181^Seda cristalina
 @i^273658^Papiro sangriento
+@i^278225^Seda de araña quirúrgica
 @i^284844^Informe Faucedraco
 @q^729^1:7:1
 @q^770^0:15:0
@@ -214,9 +221,13 @@ GoldScout-export 11^hhkrnao20f2j^16
 @q^4071^2:4:0
 @q^4093^0:15:0
 @q^4306^1:7:1
+@q^4461^1:7:1
+@q^4512^1:12:0
 @q^4538^1:0:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4585^0:15:0
+@q^4586^0:15:0
 @q^4633^2:15:0
 @q^4877^0:15:0
 @q^4879^0:15:0
@@ -243,6 +254,7 @@ GoldScout-export 11^hhkrnao20f2j^16
 @q^11406^0:15:0
 @q^11416^0:15:0
 @q^12037^1:7:1
+@q^12184^1:7:1
 @q^14406^2:4:0
 @q^14579^2:4:0
 @q^15482^1:4:0
@@ -263,6 +275,7 @@ GoldScout-export 11^hhkrnao20f2j^16
 @q^273106^2:9:0
 @q^273181^1:12:0
 @q^273658^1:15:0
+@q^278225^1:12:0
 @q^284844^1:12:0
 @m^1411^Durotar
 @m^1412^Mulgore
@@ -1017,8 +1030,9 @@ GoldScout-export 11^hhkrnao20f2j^16
 @a^2413^363:1
 @a^2414^343:1
 @a^2415^343:1
-@a^2559^187:1
+@a^2559^134:3,187:1
 @a^2562^167:6,187:3
+@a^2563^134:2,154:2
 @a^2564^166:9,167:1
 @a^2581^151:3,170:2
 @a^2582^151:1,170:2
@@ -1066,7 +1080,9 @@ GoldScout-export 11^hhkrnao20f2j^16
 @t^2413^1:45
 @t^2414^1:69
 @t^2415^1:49
+@t^2559^1:25
 @t^2562^9:378
+@t^2563^4:360
 @t^2564^10:336
 @t^2581^5:315
 @t^2582^3:113
