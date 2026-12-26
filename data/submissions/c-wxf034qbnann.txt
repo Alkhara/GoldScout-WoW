@@ -1,4 +1,4 @@
-GoldScout-export 11^wxf034qbnann^32
+GoldScout-export 11^wxf034qbnann^33
 113^5^0^5^6^1429^0.4249^0.8353^5^Stonetusk Boar^769:3:3,771:1:1,3171:2:2,286215:4:4^
 116^1^0^9^9^1429^0.4401^0.7483^1^Defias Bandit^^
 422^10^0^18^19^1433^0.4257^0.6907^10^Murloc Flesheater^730:3:3,1467:2:2,1468:2:2,1814:1:1,2455:1:1,5523:5:5,5784:2:2^
@@ -11,6 +11,7 @@ GoldScout-export 11^wxf034qbnann^32
 578^2^0^19^19^1433^0.3486^0.5514^2^Murloc Scout^1467:1:1,1468:2:2,5523:2:2^
 822^3^0^8^9^1429^0.4331^0.8214^3^Young Forest Bear^3169:1:1,4865:1:1,7074:2:2,286215:2:2^
 1083^12^0^16^17^1433^0.4452^0.6966^12^Murloc Shorestriker^730:3:3,1467:5:5,1468:3:3,1742:1:1,5523:5:5,5784:3:3,6289:2:5,6539:1:1,211853:1:1,248685:1:1^
+2231^1^0^10^10^1439^0.3615^0.4500^1^Pygmy Tide Crawler^2674:1:1,5385:1:1,5523:1:1,15008:1:1^
 2648^16^0^50^51^1425^0.5724^0.8141^16^Vilebranch Aman'zasi Guard^1520:7:7,1645:1:1,4338:6:15,8152:1:1,8153:1:1,9259:4:4,248695:1:1^
 2653^2^0^44^44^1425^0.3718^0.7096^2^Witherbark Sadist^1520:1:1,4338:1:2,4599:1:1^
 2654^2^0^45^46^1425^0.3709^0.7150^2^Witherbark Caller^4338:1:1,8151:1:1^
@@ -241,6 +242,7 @@ GoldScout-export 11^wxf034qbnann^32
 @i^2651^Flimsy Chain Bracers
 @i^2653^Flimsy Chain Gloves
 @i^2672^Stringy Wolf Meat
+@i^2674^Crawler Meat
 @i^2675^Crawler Claw
 @i^2773^Cracked Shortbow
 @i^2774^Rust-covered Blunderbuss
@@ -328,6 +330,7 @@ GoldScout-export 11^wxf034qbnann^32
 @i^5120^Long Tail Hair
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
+@i^5385^Crawler Leg
 @i^5471^Stag Meat
 @i^5523^Small Barnacled Clam
 @i^5566^Broken Antler
@@ -424,6 +427,7 @@ GoldScout-export 11^wxf034qbnann^32
 @i^14256^Felcloth
 @i^14290^Arachnidian Footpads of the Whale
 @i^14907^Brutish Helmet of Defense
+@i^15008^Primal Mitts
 @i^15216^Rune Sword of Defense
 @i^15235^Crescent Edge of the Bandit
 @i^15362^Trickster's Boots of the Monkey
@@ -545,6 +549,7 @@ GoldScout-export 11^wxf034qbnann^32
 @q^2651^0:4:0
 @q^2653^0:4:0
 @q^2672^1:7:1
+@q^2674^1:7:1
 @q^2675^1:7:1
 @q^2773^0:2:0
 @q^2774^0:2:0
@@ -632,6 +637,7 @@ GoldScout-export 11^wxf034qbnann^32
 @q^5120^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
+@q^5385^1:12:0
 @q^5471^1:7:1
 @q^5523^1:7:0
 @q^5566^0:15:0
@@ -728,6 +734,7 @@ GoldScout-export 11^wxf034qbnann^32
 @q^14256^1:7:1
 @q^14290^2:4:0
 @q^14907^2:4:0
+@q^15008^1:4:0
 @q^15216^2:2:0
 @q^15235^2:2:0
 @q^15362^2:4:0
@@ -803,6 +810,7 @@ GoldScout-export 11^wxf034qbnann^32
 @m^1428^Burning Steppes
 @m^1429^Elwynn Forest
 @m^1433^Redridge Mountains
+@m^1439^Darkshore
 @m^1443^Desolace
 @m^1444^Feralas
 @m^1446^Tanaris
@@ -2319,6 +2327,7 @@ GoldScout-export 11^wxf034qbnann^32
 @a^578^206:1,227:1
 @a^822^308:2,368:1
 @a^1083^248:1,268:2,269:4,288:3,289:2
+@a^2231^167:1
 @a^2648^271:1,311:3,330:1,331:9,351:2
 @a^2653^287:2
 @a^2654^287:2
