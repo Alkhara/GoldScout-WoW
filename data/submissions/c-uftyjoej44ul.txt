@@ -1,4 +1,4 @@
-GoldScout-export 11^uftyjoej44ul^208
+GoldScout-export 11^uftyjoej44ul^209
 232^3^0^23^23^1424^0.3308^0.3549^3^Farmer Ray^422:1:1,954:1:1,2592:1:1,4538:1:1^
 587^10^0^33^34^1434^0.3206^0.1739^10^Bloodscalp Warrior^1519:5:5,1520:1:1,3901:3:3,3915:4:4,4306:2:3^
 588^25^0^34^35^1434^0.2506^0.1150^25^Bloodscalp Scout^1519:2:2,1708:1:1,2289:1:1,2592:2:3,2732:1:1,2751:1:1,3811:1:1,3915:8:8,4306:5:7,7368:1:1^
@@ -502,6 +502,7 @@ GoldScout-export 11^uftyjoej44ul^208
 4397^3^0^37^38^1445^0.5994^0.2668^3^Mudrock Spikeshell^3712:1:1,4555:3:3,6362:1:1^
 4401^2^0^39^40^1445^0.4828^0.3806^2^Muckshell Clacker^1710:1:1,17057:1:1^
 4402^7^0^40^41^1445^0.5067^0.3887^7^Muckshell Snapclaw^3780:1:1,5942:1:1,7973:2:2^
+4404^1^0^42^42^1445^0.5670^0.6139^1^Muckshell Scrabbler^7973:1:1^
 4411^7^0^36^37^1445^0.4136^0.3867^7^Darkfang Lurker^1074:1:1,4585:2:2,5959:4:4^
 4412^1^0^38^38^1445^0.4104^0.4736^1^Darkfang Creeper^4585:1:1,5959:1:1,12205:1:1^
 4413^4^0^35^36^1445^0.3888^0.2585^4^Darkfang Spider^4585:1:1,5959:1:1^
@@ -552,6 +553,9 @@ GoldScout-export 11^uftyjoej44ul^208
 5044^4^0^36^36^1445^0.4243^0.3775^4^Theramore Skirmisher^4338:1:1^
 5045^2^0^36^36^1445^0.4228^0.3774^2^Private Hallan^^
 5046^2^0^37^37^1445^0.4243^0.3813^2^Lieutenant Caldwell^1710:1:1,3786:1:1,4306:1:2^
+5419^2^0^42^43^1446^0.5104^0.3157^2^Glasshide Basilisk^4092:1:1,11387:1:1^
+5422^2^0^40^41^1446^0.5386^0.3139^2^Scorpid Hunter^12037:1:1,19937:1:1^
+5425^2^0^41^42^1446^0.5245^0.3170^2^Starving Blisterpaw^4583:1:1,4584:1:1^
 5477^1^0^39^39^1435^0.5403^0.3866^1^Noboru the Cudgel^6196:1:1^
 5600^2^0^35^35^1443^0.7368^0.4801^2^Khan Dez'hepah^4306:1:2,6066:2:2^
 5622^1^0^37^37^1435^0.6183^0.2360^1^Ongeku^4306:1:2^
@@ -1087,6 +1091,7 @@ GoldScout-export 11^uftyjoej44ul^208
 @i^4053^Large River Crocolisk Skin
 @i^4059^Glyphed Bracers
 @i^4074^Mail Combat Armor
+@i^4092^Prismatic Basilisk Scale
 @i^4093^Large Basilisk Tail
 @i^4104^Snapjaw Crocolisk Skin
 @i^4105^Elder Crocolisk Skin
@@ -1128,6 +1133,8 @@ GoldScout-export 11^uftyjoej44ul^208
 @i^4570^Birchwood Maul of Agility
 @i^4571^War Knife of the Gorilla
 @i^4582^Soft Bushy Tail
+@i^4583^Thick Furry Mane
+@i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
 @i^4586^Smooth Raptor Skin
 @i^4587^Tribal Raptor Feathers
@@ -1378,6 +1385,7 @@ GoldScout-export 11^uftyjoej44ul^208
 @i^8150^Deeprock Salt
 @i^8151^Flask of Mojo
 @i^8153^Wildvine
+@i^8154^Scorpid Scale
 @i^8165^Worn Dragonscale
 @i^8169^Thick Hide
 @i^8178^Training Sword of the Whale
@@ -1423,6 +1431,7 @@ GoldScout-export 11^uftyjoej44ul^208
 @i^11384^Broken Basilisk Teeth
 @i^11385^Basilisk Scale
 @i^11386^Squishy Basilisk Eye
+@i^11387^Basilisk Heart
 @i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
 @i^11416^Delicate Ribcage
@@ -2051,6 +2060,7 @@ GoldScout-export 11^uftyjoej44ul^208
 @q^4053^1:12:0
 @q^4059^2:4:0
 @q^4074^2:4:0
+@q^4092^0:15:0
 @q^4093^0:15:0
 @q^4104^1:12:0
 @q^4105^1:12:0
@@ -2092,6 +2102,8 @@ GoldScout-export 11^uftyjoej44ul^208
 @q^4570^2:2:0
 @q^4571^2:2:0
 @q^4582^1:12:0
+@q^4583^0:15:0
+@q^4584^0:15:0
 @q^4585^0:15:0
 @q^4586^0:15:0
 @q^4587^0:15:0
@@ -2342,6 +2354,7 @@ GoldScout-export 11^uftyjoej44ul^208
 @q^8150^1:7:1
 @q^8151^1:7:1
 @q^8153^1:7:1
+@q^8154^1:7:1
 @q^8165^1:7:1
 @q^8169^1:7:1
 @q^8178^2:2:0
@@ -2387,6 +2400,7 @@ GoldScout-export 11^uftyjoej44ul^208
 @q^11384^0:15:0
 @q^11385^0:15:0
 @q^11386^0:15:0
+@q^11387^0:15:0
 @q^11406^0:15:0
 @q^11407^1:12:0
 @q^11416^0:15:0
@@ -2637,6 +2651,7 @@ GoldScout-export 11^uftyjoej44ul^208
 @m^1442^Stonetalon Mountains
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
+@m^1446^Tanaris
 @m^1454^Orgrimmar
 @m^2548^Riverglades
 @c^118^
@@ -5176,6 +5191,7 @@ GoldScout-export 11^uftyjoej44ul^208
 @a^4397^71:1,112:1,132:1
 @a^4401^149:1,169:1
 @a^4402^129:1,149:1,150:1,170:4
+@a^4404^251:1
 @a^4411^91:1,147:2,167:2,168:2
 @a^4412^188:1
 @a^4413^87:1,107:2,108:1
@@ -5226,6 +5242,9 @@ GoldScout-export 11^uftyjoej44ul^208
 @a^5044^148:4
 @a^5045^148:2
 @a^5046^148:2
+@a^5419^130:2
+@a^5422^130:2
+@a^5425^130:2
 @a^5477^150:1
 @a^5600^194:2
 @a^5622^92:1
@@ -5775,6 +5794,9 @@ GoldScout-export 11^uftyjoej44ul^208
 @t^5044^4:177
 @t^5045^2:12
 @t^5046^2:178
+@t^5419^2:174
+@t^5422^2:190
+@t^5425^1:109
 @t^5477^1:2
 @t^5622^1:2
 @t^5682^1:53
@@ -5893,7 +5915,12 @@ GoldScout-export 11^uftyjoej44ul^208
 @s^1114^6^4234:6:6
 @s^2635^1^4234:1:1
 @s^2727^3^2319:1:1,4234:2:2
+@s^4150^2^4234:2:2
+@s^4151^4^2319:2:2,4234:1:1,249428:1:2
 @s^4388^1^4234:1:1
+@s^5419^4^4234:1:1,4304:3:3
+@s^5422^3^4304:1:1,8154:2:2
+@s^5425^3^4234:2:2,249428:1:3
 @s^255851^3^4234:3:3
 @s^257017^8^4234:7:7,4304:1:1
 @s^259046^16^4234:10:10,4304:6:6

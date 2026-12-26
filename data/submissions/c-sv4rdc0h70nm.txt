@@ -1,4 +1,4 @@
-GoldScout-export 11^sv4rdc0h70nm^29
+GoldScout-export 11^sv4rdc0h70nm^30
 92^1^0^39^39^1418^0.1483^0.3455^1^Rock Elemental^4553:1:1,7067:1:1,7912:1:2^
 1096^2^0^35^36^1434^0.4251^0.1881^2^Venture Co. Geologist^1630:2:2,3798:1:1,4065:1:1,4338:1:1^
 1097^3^0^34^35^1434^0.4227^0.1857^3^Venture Co. Mechanic^4306:1:1^
@@ -94,9 +94,10 @@ GoldScout-export 11^sv4rdc0h70nm^29
 3436^1^0^21^21^1413^0.4462^0.7986^1^Kuz^5074:1:1^
 3438^3^0^15^15^1413^0.5853^0.2699^3^Kreenig Snarlsnout^5063:1:1,248682:1:1^
 3452^1^0^20^20^1413^0.3915^0.1238^1^Serena Bloodfeather^5067:1:1^
-3456^3^0^20^21^1413^0.4388^0.8102^3^Razormane Pathfinder^858:1:1,5093:1:1^
-3457^1^0^22^23^1413^0.4353^0.8291^1^Razormane Stalker^^
-3458^1^0^23^24^1413^0.4079^0.8081^1^Razormane Seer^^
+3456^6^0^20^21^1413^0.4396^0.8109^6^Razormane Pathfinder^858:1:1,5093:1:1^
+3457^3^0^22^23^1413^0.4262^0.8130^3^Razormane Stalker^2592:1:1^
+3458^5^0^23^24^1413^0.4132^0.8082^5^Razormane Seer^1819:1:1,2592:1:2,2783:1:1,4538:1:1,5092:1:1^
+3459^7^0^24^25^1413^0.4171^0.8050^7^Razormane Warfrenzy^1774:1:1,2589:1:2,2592:2:3,3385:1:1,4538:1:1,5094:1:1^
 3461^1^0^15^15^1413^0.5562^0.4280^1^Oasis Snapjaw^4555:1:1^
 3466^3^0^20^21^1413^0.4438^0.6218^3^Zhevra Courser^5120:2:2,14159:1:1^
 3473^2^0^24^24^1413^0.4414^0.6194^2^Owatanka^5102:2:2,5133:1:1,5470:1:1^
@@ -294,10 +295,12 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @i^1734^Worn Mail Gloves
 @i^1764^Canvas Shoes
 @i^1769^Canvas Shoulderpads
+@i^1774^Brocade Cloak
 @i^1787^Patched Leather Belt
 @i^1790^Patched Cloak
 @i^1794^Patched Leather Jerkin
 @i^1816^Unbalanced Axe
+@i^1819^Gouging Pick
 @i^1994^Ebonclaw Reaver of the Boar
 @i^2140^Carving Knife of the Bear
 @i^2287^Haunch of Meat
@@ -318,6 +321,7 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @i^2763^Fisherman Knife
 @i^2773^Cracked Shortbow
 @i^2777^Feeble Shortbow
+@i^2783^Shoddy Blunderbuss
 @i^2815^Curve-bladed Ripper
 @i^2934^Ruined Leather Scraps
 @i^2970^Spellbinder Pants
@@ -331,6 +335,7 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @i^3373^Patchwork Bracers
 @i^3374^Calico Belt
 @i^3377^Canvas Bracers
+@i^3385^Lesser Mana Potion
 @i^3645^Seer's Cuffs
 @i^3649^Tribal Buckler
 @i^3671^Lifeless Skull
@@ -386,6 +391,7 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @i^4426^Scroll of Strength III
 @i^4460^Ripped Wing Webbing
 @i^4537^Tel'Abim Banana
+@i^4538^Snapvine Watermelon
 @i^4544^Mulgore Spice Bread
 @i^4553^Jagged Piece of Stone
 @i^4554^Shiny Polished Stone
@@ -421,7 +427,9 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @i^5075^Blood Shard
 @i^5086^Zhevra Hooves
 @i^5087^Plainstrider Beak
+@i^5092^Charred Razormane Wand
 @i^5093^Razormane Backstabber
+@i^5094^Razormane War Shield
 @i^5102^Owatanka's Tailspike
 @i^5114^Severed Talon
 @i^5115^Broken Wishbone
@@ -684,10 +692,12 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @q^1734^0:4:0
 @q^1764^0:4:0
 @q^1769^0:4:0
+@q^1774^0:4:0
 @q^1787^0:4:0
 @q^1790^0:4:0
 @q^1794^0:4:0
 @q^1816^0:2:0
+@q^1819^0:2:0
 @q^1994^2:2:0
 @q^2140^2:2:0
 @q^2287^1:0:0
@@ -708,6 +718,7 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @q^2763^0:2:0
 @q^2773^0:2:0
 @q^2777^0:2:0
+@q^2783^0:2:0
 @q^2815^3:2:0
 @q^2934^1:7:1
 @q^2970^2:4:0
@@ -721,6 +732,7 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @q^3373^0:4:0
 @q^3374^0:4:0
 @q^3377^0:4:0
+@q^3385^1:0:0
 @q^3645^2:4:0
 @q^3649^1:4:0
 @q^3671^0:15:0
@@ -776,6 +788,7 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @q^4426^1:0:0
 @q^4460^0:15:0
 @q^4537^1:0:0
+@q^4538^1:0:0
 @q^4544^1:0:0
 @q^4553^0:15:0
 @q^4554^0:15:0
@@ -811,7 +824,9 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @q^5075^1:12:0
 @q^5086^1:12:0
 @q^5087^1:12:0
+@q^5092^1:2:0
 @q^5093^1:2:0
+@q^5094^1:4:0
 @q^5102^1:12:0
 @q^5114^0:15:0
 @q^5115^0:15:0
@@ -2398,9 +2413,10 @@ GoldScout-export 11^sv4rdc0h70nm^29
 @a^3436^308:1
 @a^3438^111:3
 @a^3452^47:1
-@a^3456^328:3
-@a^3457^328:1
-@a^3458^328:1
+@a^3456^328:6
+@a^3457^308:1,328:2
+@a^3458^328:5
+@a^3459^308:3,328:4
 @a^3461^171:1
 @a^3466^248:3
 @a^3473^248:2
