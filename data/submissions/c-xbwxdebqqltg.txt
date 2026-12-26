@@ -1,4 +1,4 @@
-GoldScout-export 11^xbwxdebqqltg^25
+GoldScout-export 11^xbwxdebqqltg^26
 94^1^0^6^6^1429^0.4505^0.5671^1^Taschendiebin der Defias^^
 299^1^0^1^1^1429^0.4493^0.5555^1^Junger Wolf^2672:1:1,7074:1:1^
 422^3^0^18^19^1433^0.4375^0.7089^3^Murlocfleischfresser^730:3:3,1467:1:1,1468:2:2,2764:1:1,5523:1:1^
@@ -546,6 +546,7 @@ GoldScout-export 11^xbwxdebqqltg^25
 @i^4567^Söldnerschwert der Intelligenz
 @i^4584^Große Trophäentatze
 @i^4585^Tropfender Spinnenunterkiefer
+@i^4603^Roher Tüpfelgelbschwanz
 @i^4604^Waldpilzkappe
 @i^4605^Rotgetupfter Pilz
 @i^4606^Schwammerl
@@ -594,9 +595,14 @@ GoldScout-export 11^xbwxdebqqltg^25
 @i^5759^Thoriumschließkassette
 @i^5784^Schleimige Murlocschuppe
 @i^6289^Roher Langzahniger Matschschnapper
+@i^6291^Roher glänzender Kleinfisch
 @i^6300^Hüllenfragment
 @i^6302^Zierlicher Insektenflügel
 @i^6308^Roher Stoppelfühlerwels
+@i^6310^19-pfündiger Wels
+@i^6358^Öliges Schwarzmaul
+@i^6359^Feuerflossenschnapper
+@i^6362^Roher Steinschuppenkabeljau
 @i^6392^Gürtel von Arugal
 @i^6439^Zerbrochene Bindungsarmschiene
 @i^6444^Gespaltene Zunge
@@ -1151,6 +1157,7 @@ GoldScout-export 11^xbwxdebqqltg^25
 @q^4567^2:2:0
 @q^4584^0:15:0
 @q^4585^0:15:0
+@q^4603^1:7:1
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
@@ -1199,9 +1206,14 @@ GoldScout-export 11^xbwxdebqqltg^25
 @q^5759^2:15:0
 @q^5784^1:7:1
 @q^6289^1:7:1
+@q^6291^1:7:1
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6308^1:7:1
+@q^6310^1:15:0
+@q^6358^1:7:1
+@q^6359^1:7:1
+@q^6362^1:7:1
 @q^6392^3:4:0
 @q^6439^0:15:0
 @q^6444^0:15:0
@@ -1585,9 +1597,11 @@ GoldScout-export 11^xbwxdebqqltg^25
 @m^1428^Brennende Steppe
 @m^1429^Wald von Elwynn
 @m^1433^Rotkammgebirge
+@m^1434^Schlingendorntal
 @m^1438^Teldrassil
 @m^1439^Dunkelküste
 @m^1444^Feralas
+@m^1453^Stormwind
 @m^1455^Ironforge
 @m^2548^Flusslande
 @c^118^
@@ -3025,6 +3039,8 @@ GoldScout-export 11^xbwxdebqqltg^25
 @t^260157^1:13
 @t^270298^1:121
 @t^275703^11:725
+@f^1434^0^90^150^4603:18:19,6358:18:20,6359:11:11,6362:61:73^264:88,345:2
+@f^1453^0^108^110^6289:80:91,6291:13:13,6308:30:32,6310:1:1^270:108
 @s^441^3^2318:3:4
 @s^547^8^783:2:2,2318:3:5,2319:2:2,4232:1:1
 @s^1127^1^2934:1:1
