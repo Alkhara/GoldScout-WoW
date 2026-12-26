@@ -1,4 +1,4 @@
-GoldScout-export 11^z331tggkddf1^56
+GoldScout-export 11^z331tggkddf1^57
 46^2^0^10^10^1429^0.7847^0.6795^2^Murloc Forager^779:1:1,6303:1:3^
 95^5^0^11^12^1436^0.4606^0.3869^5^Defias Smuggler^829:3:3,2589:1:1^
 114^1^0^14^15^1436^0.4417^0.3940^1^Harvest Watcher^814:1:1,255007:1:1^
@@ -111,9 +111,13 @@ GoldScout-export 11^z331tggkddf1^56
 5855^2^0^46^48^1427^0.4355^0.3841^2^Magma Elemental^4787:2:2,10509:2:2,10511:1:1^
 5858^1^0^47^48^1427^0.3717^0.3278^1^Searing Lava Spider^1074:1:1^
 5861^1^0^48^49^1427^0.2332^0.4169^1^Twilight Fire Guard^4338:1:1^
+6118^1^0^48^48^1447^0.1718^0.7281^1^Varo'then's Ghost^10079:1:1^
 6146^4^0^54^55^1447^0.5192^0.8002^4^Cliff Breaker^8150:1:1,15763:1:1,243203:1:1,262890:1:1^
 6147^3^0^53^54^1447^0.5269^0.7620^3^Cliff Thunderer^7912:2:4^
 6148^3^0^52^53^1447^0.5184^0.7482^3^Cliff Walker^7912:1:1^
+6200^44^0^51^52^1447^0.5746^0.2117^44^Legashi Satyr^8952:3:3,10305:1:1,12662:1:1,13443:1:1,14047:11:14,235256:16:16,248699:1:1^
+6201^30^0^51^53^1447^0.5744^0.2116^30^Legashi Rogue^12662:4:4,13443:1:1,13446:1:1,13491:1:1,14047:8:12,14256:1:3,235256:10:10^
+6202^55^0^52^53^1447^0.5763^0.2123^55^Legashi Hellcaller^3998:1:1,8766:2:2,8952:3:3,12662:5:5,13443:1:1,13821:1:1,14047:7:10,14256:3:8,235256:16:16^
 6377^2^0^48^50^1447^0.3744^0.4199^2^Thunderhead Stagwing^10450:2:2^
 6378^1^0^51^52^1447^0.5494^0.1903^1^Thunderhead Skystormer^11418:1:1,15420:1:1^
 6379^6^0^52^54^1447^0.5419^0.8341^6^Thunderhead Patriarch^5117:1:1,10450:5:5,11420:1:1^
@@ -553,6 +557,7 @@ GoldScout-export 11^z331tggkddf1^56
 @i^3987^Deflecting Tower
 @i^3989^Blocking Targe
 @i^3992^Laminated Scale Belt
+@i^3998^Laminated Scale Shoulderpads
 @i^3999^Laminated Scale Armor
 @i^4001^Overlinked Chain Boots
 @i^4002^Overlinked Chain Bracers
@@ -719,6 +724,7 @@ GoldScout-export 11^z331tggkddf1^56
 @i^9793^Ivycloth Bracelets of the Eagle
 @i^9818^Fortified Chain of Nature Protection
 @i^9837^Banded Bracers of Arcane Protection
+@i^10079^Lord's Cape of the Channeler
 @i^10097^Councillor's Circlet of Stamina
 @i^10100^Councillor's Shoulders of Healing
 @i^10101^Councillor's Pants of the Physician
@@ -888,6 +894,7 @@ GoldScout-export 11^z331tggkddf1^56
 @i^13463^Dreamfoil
 @i^13464^Golden Sansam
 @i^13490^Recipe: Greater Stoneshield Potion
+@i^13491^Recipe: Elixir of the Mongoose
 @i^13502^Handcrafted Mastersmith Girdle
 @i^13514^Wail of the Banshee
 @i^13515^Ramstein's Lightning Bolts
@@ -908,6 +915,7 @@ GoldScout-export 11^z331tggkddf1^56
 @i^14047^Runecloth
 @i^14227^Ironweb Spider Silk
 @i^14255^Lunar Belt of the Prophet
+@i^14256^Felcloth
 @i^14257^Lunar Leggings of the Owl
 @i^14266^Bloodwoven Pads of Stamina
 @i^14340^Freezing Lich Robes
@@ -1063,6 +1071,7 @@ GoldScout-export 11^z331tggkddf1^56
 @i^211853^Scroll: VOCE WELL
 @i^213543^Scroll: UPDOG
 @i^228165^Dragonslayer's Javelin
+@i^235256^Severed Legashi Horn
 @i^243203^Humongous Crystal
 @i^248685^Waylaid Crate: Apprentice Curiosities
 @i^248689^Waylaid Crate: Journeyman Curiosities
@@ -1318,6 +1327,7 @@ GoldScout-export 11^z331tggkddf1^56
 @q^3987^0:4:0
 @q^3989^0:4:0
 @q^3992^0:4:0
+@q^3998^0:4:0
 @q^3999^0:4:0
 @q^4001^0:4:0
 @q^4002^0:4:0
@@ -1484,6 +1494,7 @@ GoldScout-export 11^z331tggkddf1^56
 @q^9793^2:4:0
 @q^9818^2:4:0
 @q^9837^2:4:0
+@q^10079^2:4:0
 @q^10097^2:4:0
 @q^10100^2:4:0
 @q^10101^2:4:0
@@ -1653,6 +1664,7 @@ GoldScout-export 11^z331tggkddf1^56
 @q^13463^1:7:1
 @q^13464^1:7:1
 @q^13490^2:9:0
+@q^13491^2:9:0
 @q^13502^3:4:0
 @q^13514^2:0:0
 @q^13515^3:4:0
@@ -1673,6 +1685,7 @@ GoldScout-export 11^z331tggkddf1^56
 @q^14047^1:7:1
 @q^14227^1:7:1
 @q^14255^2:4:0
+@q^14256^1:7:1
 @q^14257^2:4:0
 @q^14266^2:4:0
 @q^14340^3:4:0
@@ -1828,6 +1841,7 @@ GoldScout-export 11^z331tggkddf1^56
 @q^211853^1:0:0
 @q^213543^1:0:0
 @q^228165^4:2:0
+@q^235256^1:12:0
 @q^243203^1:15:0
 @q^248685^1:0:1
 @q^248689^1:0:1
@@ -3007,9 +3021,13 @@ GoldScout-export 11^z331tggkddf1^56
 @a^5855^148:1,168:1
 @a^5858^127:1
 @a^5861^164:1
+@a^6118^283:1
 @a^6146^289:1,330:3
 @a^6147^289:1,310:1,311:1
 @a^6148^288:1,310:1,311:1
+@a^6200^70:1,91:43
+@a^6201^91:30
+@a^6202^70:1,71:4,91:50
 @a^6377^166:1,168:1
 @a^6378^70:1
 @a^6379^330:5,352:1
@@ -3111,6 +3129,9 @@ GoldScout-export 11^z331tggkddf1^56
 @t^6146^4:1273
 @t^6147^1:499
 @t^6148^2:1092
+@t^6200^17:545
+@t^6201^16:353
+@t^6202^24:1161
 @t^6377^1:1122
 @t^6379^3:877
 @t^6380^3:843
@@ -3131,4 +3152,5 @@ GoldScout-export 11^z331tggkddf1^56
 @t^247013^1:22
 @t^247033^1:448
 @t^252063^1:124
+@r^6118^rare
 @l^0^enUS
