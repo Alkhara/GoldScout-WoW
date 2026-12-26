@@ -1,4 +1,4 @@
-GoldScout-export 11^rmop6l12myj5^8
+GoldScout-export 11^rmop6l12myj5^9
 117^2^0^11^12^1436^0.4089^0.2208^2^Gnoll Zarparrío^2589:2:3^
 500^3^0^12^13^1436^0.4088^0.2218^3^Explorador Zarparrío^1179:1:1,2589:2:3,4564:1:1^
 504^1^0^12^13^1436^0.4764^0.4578^1^Trampero Defias^^
@@ -7,16 +7,32 @@ GoldScout-export 11^rmop6l12myj5^8
 833^8^0^11^12^1436^0.4066^0.2908^8^Coyote líder^1210:1:1,2140:1:1,2673:2:2,3299:2:2,211787:1:1^
 834^10^0^10^11^1436^0.5231^0.2907^10^Coyote^774:1:1,1438:1:1,2673:3:3,2971:1:1,3299:2:2,4562:1:1,5571:1:1,6506:1:1,8180:1:1,9753:1:1,211785:1:1^
 1096^3^0^35^36^1434^0.4429^0.2100^3^Geólogo de Ventura y Cía.^1630:1:1,4306:1:1^
+2949^4^0^5^6^1412^0.3371^0.6314^4^Peletero Crines Pálidas^1430:1:1,2589:1:1,2656:1:1^
+2950^7^0^6^7^1412^0.3365^0.6372^7^Desollador Crines Pálidas^117:1:1,1415:1:1,1420:1:1,2589:1:2^
+2951^3^0^7^8^1412^0.3233^0.6355^3^Furtivo Crines Pálidas^1411:1:1,2589:1:2^
+2990^1^0^8^9^1412^0.3337^0.5516^1^Tasador de Bael'dun^159:1:1^
 4260^3^0^37^37^1434^0.4509^0.2065^3^Machacador de Ventura y Cía.^4306:1:2^
 5937^1^0^35^35^1441^0.7106^0.7227^1^Aguijón vil^9864:1:1,12037:1:1,19937:1:1^
+11561^1^0^37^43^2652^0.3425^0.1974^1^Devastador no-muerto^^
+253272^1^0^42^42^2652^0.5817^0.2643^1^Nigromante Magram^^
+253394^1^0^45^45^2652^0.5831^0.2650^1^Comecarroña^259893:1:1^
+253526^3^0^42^43^2652^0.6667^0.2578^3^Trituracráneos Erizapúas^4306:1:2^
+276109^1^0^10^10^1412^0.3258^0.6279^1^Gruñucico^5572:1:1^
+@i^117^Cecina dura
+@i^159^Agua de manantial refrescante
 @i^774^Malaquita
 @i^1179^Leche fría como el hielo
 @i^1210^Gema de las Sombras
+@i^1411^Bastón seco
+@i^1415^Marra de carpintero
+@i^1420^Brazales de cuero desgastados
+@i^1430^Guantes de retales
 @i^1438^Escudo de guerrero
 @i^1630^Electrolinterna rota
 @i^1686^Bigote de cerdas
 @i^2140^Trinchante de sanación
 @i^2589^Paño de lino
+@i^2656^Jubón de anillas endeble
 @i^2673^Carne de coyote
 @i^2971^Botas Vinculahechizo
 @i^3299^Canino fracturado
@@ -25,6 +41,7 @@ GoldScout-export 11^rmop6l12myj5^8
 @i^4562^Hacha severa de cólera Sagrada
 @i^4564^Garrote con pinchos del lobo
 @i^5571^Faltriquera negra pequeña
+@i^5572^Faltriquera verde pequeña
 @i^5635^Garra afilada
 @i^5637^Colmillo grande
 @i^6289^Pargo de lodo boquilargo crudo
@@ -42,14 +59,22 @@ GoldScout-export 11^rmop6l12myj5^8
 @i^19937^Garra de escórpido pequeña
 @i^211785^Pergamino: CWAL
 @i^211787^Pergamino: MENOS MARCA CUALQUIERA
+@i^259893^Caparazón de comecarroña
+@q^117^1:0:0
+@q^159^1:0:0
 @q^774^2:7:1
 @q^1179^1:0:0
 @q^1210^2:7:1
+@q^1411^0:2:0
+@q^1415^0:2:0
+@q^1420^0:4:0
+@q^1430^0:4:0
 @q^1438^1:4:0
 @q^1630^0:15:0
 @q^1686^0:15:0
 @q^2140^2:2:0
 @q^2589^1:7:1
+@q^2656^0:4:0
 @q^2673^1:7:1
 @q^2971^1:4:0
 @q^3299^0:15:0
@@ -58,6 +83,7 @@ GoldScout-export 11^rmop6l12myj5^8
 @q^4562^2:2:0
 @q^4564^2:2:0
 @q^5571^1:1:0
+@q^5572^1:1:0
 @q^5635^1:7:1
 @q^5637^1:7:1
 @q^6289^1:7:1
@@ -75,10 +101,13 @@ GoldScout-export 11^rmop6l12myj5^8
 @q^19937^0:15:0
 @q^211785^1:0:0
 @q^211787^1:0:0
+@q^259893^1:15:0
+@m^1412^Mulgore
 @m^1434^Vega de Tuercespina
 @m^1436^Páramos de Poniente
 @m^1441^Las Mil Agujas
 @m^1454^Orgrimmar
+@m^2652^Shen'dralas
 @c^118^
 @c^724^
 @c^733^
@@ -544,8 +573,17 @@ GoldScout-export 11^rmop6l12myj5^8
 @a^833^68:1,89:1,107:1,111:1,126:1,127:1,148:1,166:1
 @a^834^71:1,90:1,91:1,108:1,111:1,112:1,132:1,146:2,152:1
 @a^1096^68:1,88:2
+@a^2949^246:4
+@a^2950^246:5,247:1,266:1
+@a^2951^246:3
+@a^2990^226:1
 @a^4260^69:1,88:2
 @a^5937^294:1
+@a^11561^66:1
+@a^253272^111:1
+@a^253394^111:1
+@a^253526^92:2,134:1
+@a^276109^246:1
 @t^117^1:975
 @t^500^3:1119
 @t^504^1:419
@@ -553,7 +591,13 @@ GoldScout-export 11^rmop6l12myj5^8
 @t^833^7:2196
 @t^834^9:2616
 @t^1096^3:233
+@t^2949^4:122
+@t^2950^6:854
+@t^2951^3:97
+@t^2990^1:499
 @t^4260^2:232
+@t^253526^1:3
+@t^276109^1:61
 @f^1454^0^33^3^6289:25:25,6291:4:4,6308:4:4^133:13,134:20
 @s^684^1^1686:1:1,5637:1:1
 @s^833^49^2673:27:27,3299:27:27,3300:8:8,5635:1:1
@@ -562,4 +606,5 @@ GoldScout-export 11^rmop6l12myj5^8
 @r^506^rare
 @r^520^rare
 @r^5937^rareelite
+@r^276109^rare
 @l^0^esMX
