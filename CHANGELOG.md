@@ -7,6 +7,8 @@ releases add their own line automatically.
 
 ## Unreleased
 
+## v0.12.124
+
 - **The companion can update itself:** tick **Update automatically** in its window or tray menu, and new versions install while the window and the game are closed. It's off unless you turn it on.
 - **Update always installs the latest version:** the companion looks for updates every few hours, so **Update** could install a version that had already been replaced and then offer the next one straight away. It now checks for the latest version first.
 
