@@ -1,4 +1,4 @@
-GoldScout-export 11^gx4m936gt8rl^52
+GoldScout-export 11^gx4m936gt8rl^53
 3^5^0^24^25^1431^0.2461^0.3584^5^Fleischfresser^884:1:1,887:2:2,2589:2:4,2592:1:1^
 48^8^0^21^22^1431^0.7972^0.7009^8^Skelettkrieger^1205:1:1,4306:2:2^
 92^13^0^39^40^1418^0.4227^0.8178^13^Felselementar^4552:2:2,4553:6:6,4784:7:7,7067:1:1,7848:5:5,7912:4:6,8150:4:4,9292:1:1^
@@ -258,6 +258,14 @@ GoldScout-export 11^gx4m936gt8rl^52
 4969^2^0^26^26^1453^0.7363^0.5954^2^Raufbold der Altstadt^^
 5245^3^0^44^45^1444^0.7517^0.6102^3^Wespe der Zukk'ash^6300:1:1,6302:1:1,221361:2:2^
 5246^8^0^44^45^1444^0.7526^0.6125^8^Arbeiter der Zukk'ash^6300:5:5,6302:1:1,213545:1:1,221361:3:3^
+5331^5^0^42^43^1444^0.2853^0.5261^5^Krieger der Hasskämme^3928:1:1,7973:1:1,9247:3:3,17058:1:1^
+5332^1^0^41^41^1444^0.2883^0.5685^1^Wellenreiter der Hasskämme^5215:1:1,7973:1:1,9247:1:1,213547:1:1^
+5333^9^0^44^45^1444^0.2605^0.6725^9^Schlangenwache der Hasskämme^3928:1:1,4603:1:1,7973:4:4,17058:3:3,213543:1:1^
+5334^12^0^43^44^1444^0.2521^0.6341^12^Myrmidone der Hasskämme^1645:1:1,7973:6:6,15610:1:1,17058:4:4^
+5335^9^0^41^42^1444^0.2857^0.5288^9^Kreischer der Hasskämme^3928:1:1,4603:1:3,7973:3:3,9247:3:3,17058:5:5^
+5336^29^0^43^44^1444^0.2615^0.6452^29^Zauberhexerin der Hasskämme^3928:1:1,4007:1:1,4603:3:7,7973:11:11,8196:1:1,14950:1:1,17058:6:6^
+5337^4^0^42^42^1444^0.2851^0.5629^4^Sirene der Hasskämme^7973:2:2,9247:3:3,17058:1:1,262889:1:1^
+5343^1^0^46^46^1444^0.2665^0.6596^1^Lady Szallah^7477:1:1^
 5456^1^0^48^49^1446^0.3651^0.4027^1^Stecher der Centipaar^8587:1:1^
 5457^1^0^49^49^1446^0.3681^0.4289^1^Schwärmer der Centipaar^6300:1:1,8587:1:1^
 5616^5^0^40^41^1446^0.6003^0.2347^5^Diebin der Wüstenläufer^4338:2:3,8483:3:3^
@@ -329,6 +337,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 7797^2^0^0^0^0^0.0000^0.0000^0^^9479:1:1,252871:1:1^
 7800^1^0^0^0^0^0.0000^0.0000^0^^9309:1:12^
 8127^1^0^0^0^0^0.0000^0.0000^0^^9640:1:1^
+8136^1^0^47^47^1444^0.2848^0.7059^1^Lord Shalzaru^9248:1:1^
 8759^2^0^45^47^1447^0.2108^0.6537^2^Mooshufläufer^5566:1:1,14266:1:1,238463:1:1^
 8996^2^0^43^43^1446^0.6030^0.2325^2^Leerwandlerdiener^^
 10082^1^0^0^0^0^0.0000^0.0000^0^^9523:1:4,213547:1:1,274658:1:1^
@@ -682,6 +691,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^3967^Dicke Lederschulterpolster
 @i^3968^Dicke Ledertunika
 @i^3986^Schutzpavese
+@i^4007^Doppelverbundkettenrüstung
 @i^4022^Schmetterschlägel
 @i^4037^Silberfadenhose
 @i^4044^Aurorahose
@@ -689,7 +699,6 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^4051^Geschmückte Stiefel
 @i^4060^Glyphenverzierte Gamaschen
 @i^4073^Gleißende Panzerschienbeinschützer
-@i^4093^Großer Basiliskenschwanz
 @i^4292^Muster: Grüne Wolltasche
 @i^4306^Seidenstoff
 @i^4338^Magiestoff
@@ -736,17 +745,14 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^5113^Mal des Syndikats
 @i^5115^Zerbrochenes Gabelbein
 @i^5116^Lange Schwanzfeder
-@i^5119^Feines loses Haar
-@i^5120^Langes Schweifhaar
 @i^5122^Dickes Kodohaar
 @i^5136^Zerrissenes pelziges Ohr
 @i^5213^Zauberstab des Versengens
-@i^5215^Glutzauberstab des Kanalisierers
+@i^5215^Glutzauberstab der Ausdauer
 @i^5427^Kunstlose Taschenuhr
 @i^5429^Ein hübscher Stein
 @i^5431^Leerer Flachmann
 @i^5465^Kleines Spinnenbein
-@i^5471^Hirschfleisch
 @i^5524^Dickschalige Muschel
 @i^5529^Grabmalstaub
 @i^5566^Zerbrochenes Geweih
@@ -828,6 +834,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^7441^Schildwachenkappe des Adlers
 @i^7445^Schildwachenschultern der Macht
 @i^7463^Schildwachenrundschild des Hierophanten
+@i^7477^Waldläufertunika des arkanen Zorns
 @i^7494^Kapitäns Taillenschutz des Banditen
 @i^7712^Mantel von Doan
 @i^7713^Illusionäre Rute
@@ -848,6 +855,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^8146^Tückische Klaue
 @i^8150^Tiefsteinsalz
 @i^8151^Fläschchen Mojo
+@i^8196^Ebenholzkrummsäbel des Zauberers
 @i^8389^Muster: Große Voodoohose
 @i^8444^Henkerschlüssel
 @i^8483^Wasserbeutel eines Wüstenläufers
@@ -859,6 +867,8 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^9238^Unbeschädigte Skarabäusschale
 @i^9242^Uralte Schrifttafel
 @i^9243^Eingetrocknetes Herz
+@i^9247^Nagaschuppe der Hasskämme
+@i^9248^Geheimnisvolles Relikt
 @i^9277^Techbots Speicherkern
 @i^9279^Weiße Lochkarte
 @i^9292^Feldplattenschulterstücke der Eule
@@ -876,7 +886,6 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^9447^Elektrokutionator-Gewindemutter
 @i^9467^Fangzahn von Gahz'rilla
 @i^9476^Große böse Schulterstücke
-@i^9478^Fetzsäge
 @i^9479^Umarmung des Lykan
 @i^9523^Trollaushärter
 @i^9640^Zwingenhandschutz der Bestie
@@ -910,8 +919,6 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^11384^Zerbrochene Basiliskenzähne
 @i^11385^Basiliskenschuppe
 @i^11386^Matschiges Basiliskenauge
-@i^11387^Basiliskenherz
-@i^11392^Abgespaltene Fledermausklaue
 @i^11393^Kleiner Fledermausschädel
 @i^11394^Fledermausherz
 @i^11406^Faulendes Bärengerippe
@@ -934,6 +941,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^14432^Amicia des Windhetzers
 @i^14439^Giftschleierarmschützer
 @i^14839^Schienbeinschützer des Tyrannen
+@i^14950^Blutgeschmiedeter Gürtel des heiligen Zorns
 @i^15212^Kämpferbreitschwert des Ältesten
 @i^15213^Söldnerklinge des Tigers
 @i^15214^Adelsmarke der Ausdauer
@@ -944,6 +952,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @i^15241^Kampfmesser des Gorillas
 @i^15242^Gewetztes Stilett der Macht
 @i^15346^Pfadfinderweste des Arkanschutzes
+@i^15610^Knochenverbundarmschienen des Arkanschutzes
 @i^15750^Szepter des Lichts
 @i^15798^Gesplitterter Ogerzahn
 @i^15803^Buch der Uralten
@@ -1326,6 +1335,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^3967^0:4:0
 @q^3968^0:4:0
 @q^3986^0:4:0
+@q^4007^0:4:0
 @q^4022^0:2:0
 @q^4037^2:4:0
 @q^4044^2:4:0
@@ -1333,7 +1343,6 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^4051^2:4:0
 @q^4060^2:4:0
 @q^4073^2:4:0
-@q^4093^0:15:0
 @q^4292^2:9:0
 @q^4306^1:7:1
 @q^4338^1:7:1
@@ -1380,8 +1389,6 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^5113^0:15:0
 @q^5115^0:15:0
 @q^5116^1:7:1
-@q^5119^0:15:0
-@q^5120^0:15:0
 @q^5122^0:15:0
 @q^5136^0:15:0
 @q^5213^2:2:0
@@ -1390,7 +1397,6 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^5429^0:15:0
 @q^5431^0:15:0
 @q^5465^1:7:1
-@q^5471^1:7:1
 @q^5524^1:7:0
 @q^5529^0:15:0
 @q^5566^0:15:0
@@ -1472,6 +1478,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^7441^2:4:0
 @q^7445^2:4:0
 @q^7463^2:4:0
+@q^7477^2:4:0
 @q^7494^2:4:0
 @q^7712^2:4:0
 @q^7713^3:2:0
@@ -1492,6 +1499,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8151^1:7:1
+@q^8196^2:2:0
 @q^8389^2:9:0
 @q^8444^1:0:0
 @q^8483^1:12:0
@@ -1503,6 +1511,8 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^9238^1:12:0
 @q^9242^0:15:0
 @q^9243^2:4:0
+@q^9247^1:12:0
+@q^9248^1:12:0
 @q^9277^1:12:0
 @q^9279^1:12:0
 @q^9292^2:4:0
@@ -1520,7 +1530,6 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^9447^3:4:0
 @q^9467^3:2:0
 @q^9476^3:4:0
-@q^9478^3:2:0
 @q^9479^3:4:0
 @q^9523^1:12:0
 @q^9640^3:4:0
@@ -1554,8 +1563,6 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^11384^0:15:0
 @q^11385^0:15:0
 @q^11386^0:15:0
-@q^11387^0:15:0
-@q^11392^0:15:0
 @q^11393^0:15:0
 @q^11394^0:15:0
 @q^11406^0:15:0
@@ -1578,6 +1585,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^14432^2:4:0
 @q^14439^2:4:0
 @q^14839^2:4:0
+@q^14950^2:4:0
 @q^15212^2:2:0
 @q^15213^2:2:0
 @q^15214^2:2:0
@@ -1588,6 +1596,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @q^15241^2:2:0
 @q^15242^2:2:0
 @q^15346^2:4:0
+@q^15610^2:4:0
 @q^15750^1:12:0
 @q^15798^0:15:0
 @q^15803^1:12:0
@@ -2693,6 +2702,14 @@ GoldScout-export 11^gx4m936gt8rl^52
 @a^4969^234:2
 @a^5245^234:1,254:1,255:1
 @a^5246^235:3,254:2,255:3
+@a^5331^205:4,225:1
+@a^5332^225:1
+@a^5333^244:2,265:6,285:1
+@a^5334^244:7,245:5
+@a^5335^205:8,225:1
+@a^5336^244:3,245:18,265:8
+@a^5337^205:1,225:3
+@a^5343^265:1
 @a^5456^167:1
 @a^5457^167:1
 @a^5616^91:2,92:3
@@ -2712,6 +2729,7 @@ GoldScout-export 11^gx4m936gt8rl^52
 @a^6231^208:2
 @a^6549^229:1
 @a^6550^229:12
+@a^8136^285:1
 @a^8759^244:1,264:1
 @a^8996^92:2
 @a^11561^85:1,86:2,87:1,105:1,106:2,126:2
@@ -2862,6 +2880,14 @@ GoldScout-export 11^gx4m936gt8rl^52
 @t^4845^1:400
 @t^5245^3:127
 @t^5246^7:542
+@t^5331^5:134
+@t^5332^1:52
+@t^5333^8:390
+@t^5334^12:612
+@t^5335^8:543
+@t^5336^29:1837
+@t^5337^4:158
+@t^5343^1:271
 @t^5457^1:94
 @t^5616^5:256
 @t^5617^2:61
@@ -2924,22 +2950,5 @@ GoldScout-export 11^gx4m936gt8rl^52
 @f^1437^0^19^119^6358:5:5,6359:4:4,6361:10:10^103:2,220:12,240:5
 @f^1439^0^39^105^6303:11:11,6358:2:2,6361:16:16,12238:10:10^146:1,166:25,167:13
 @f^1442^0^4^150^6359:4:4^213:4
-@s^4850^1^213546:1:1
-@s^4851^1^4306:1:2
-@s^4853^1^7909:1:1
-@s^4860^1^7912:1:1,8150:1:1
-@s^4861^1^11392:1:1
-@s^4863^1^4093:1:1
-@s^5456^2^6300:1:1,6302:1:1
-@s^5649^2^8151:1:1,213546:1:1
-@s^5650^1^1520:1:1
-@s^7022^1^19937:1:1
-@s^7078^4^12037:2:2,19937:1:1,19938:1:1
-@s^7267^1^9478:1:1
-@s^7269^1^6300:1:1
-@s^7405^1^12037:1:1
-@s^8095^3^1701:1:1,1702:2:2,11387:1:1
-@s^8120^1^11386:1:1,11387:1:1,213545:1:1
-@s^8127^1^9640:1:1
-@s^8759^5^5119:1:1,5120:1:1,5471:2:2,5566:3:3,238463:4:4
+@r^5343^rare
 @l^0^deDE
