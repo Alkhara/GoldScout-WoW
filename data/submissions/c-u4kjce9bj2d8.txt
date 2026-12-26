@@ -1,4 +1,4 @@
-GoldScout-export 11^u4kjce9bj2d8^72
+GoldScout-export 11^u4kjce9bj2d8^73
 587^22^0^32^34^1434^0.2931^0.1987^22^Bloodscalp Warrior^1519:6:6,1520:3:3,3771:1:1,3915:5:5,4306:7:10^
 588^2^0^34^35^1434^0.2346^0.1088^2^Bloodscalp Scout^3915:1:1,7444:1:1^
 597^4^0^36^37^1434^0.2287^0.1103^4^Bloodscalp Berserker^^
@@ -367,6 +367,9 @@ GoldScout-export 11^u4kjce9bj2d8^72
 14748^1^0^49^49^1425^0.8443^0.4104^1^Vilebranch Kidnapper^19034:1:1^
 15692^3^0^45^45^1427^0.7043^0.3545^3^Dark Iron Kidnapper^3961:1:1,4338:2:5,213543:1:1^
 222286^1^0^43^43^1444^0.6721^0.3917^1^Namida Grimtotem^4306:1:1,254877:1:1^
+244525^1^0^55^56^2482^0.7067^0.7228^1^Hyjal Bear^11409:1:1^
+248041^4^0^56^57^2482^0.6906^0.7953^4^Hyjal Stag^5471:2:2,251641:2:2^
+248042^2^0^55^55^2482^0.6305^0.7614^2^Tainted Hyjal Stag^5120:2:2,5471:1:1,14972:1:1^
 250187^4^0^0^0^0^0.0000^0.0000^0^^537:1:1,1529:1:1,3798:1:1,11971:1:1^
 250618^4^0^0^0^0^0.0000^0.0000^0^^2592:1:1^
 250622^1^0^0^0^0^0.0000^0.0000^0^^1495:1:1^
@@ -658,6 +661,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @i^5115^Broken Wishbone
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
+@i^5120^Long Tail Hair
 @i^5124^Small Raptor Tooth
 @i^5128^Shed Lizard Skin
 @i^5136^Torn Furry Ear
@@ -666,6 +670,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @i^5214^Wand of Eventide
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
+@i^5471^Stag Meat
 @i^5524^Thick-shelled Clam
 @i^5567^Silver Hook
 @i^5569^Seaweed
@@ -899,6 +904,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @i^14792^Protector Gauntlets
 @i^14802^Bloodlust Gauntlets
 @i^14930^Lofty Shield of the Champion
+@i^14972^Glorious Sabatons of the Hierophant
 @i^15130^Cutthroat's Vest of the Elder
 @i^15156^Nocturnal Cap of Stamina
 @i^15164^Imposing Vest of Spirit
@@ -992,6 +998,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @i^249882^Recipe: Triage Tea
 @i^251440^Plans: Blessed Plate Gauntlet
 @i^251457^Plans: Steel Spear
+@i^251641^Hyjal Venison Cut
 @i^252032^Red Delicious Stormapple
 @i^252844^Pattern: Skulker's Leather Shoes
 @i^252919^Pattern: Skycaller's Mail Gauntlets
@@ -1246,6 +1253,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @q^5115^0:15:0
 @q^5116^1:7:1
 @q^5117^1:12:0
+@q^5120^0:15:0
 @q^5124^0:15:0
 @q^5128^0:15:0
 @q^5136^0:15:0
@@ -1254,6 +1262,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @q^5214^2:2:0
 @q^5429^0:15:0
 @q^5431^0:15:0
+@q^5471^1:7:1
 @q^5524^1:7:0
 @q^5567^0:15:0
 @q^5569^0:15:0
@@ -1487,6 +1496,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @q^14792^2:4:0
 @q^14802^2:4:0
 @q^14930^2:4:0
+@q^14972^2:4:0
 @q^15130^2:4:0
 @q^15156^2:4:0
 @q^15164^2:4:0
@@ -1580,6 +1590,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @q^249882^1:9:0
 @q^251440^2:9:0
 @q^251457^2:9:0
+@q^251641^1:12:0
 @q^252032^1:0:0
 @q^252844^3:9:0
 @q^252919^3:9:0
@@ -1676,6 +1687,7 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @m^1449^Un'Goro Crater
 @m^1452^Winterspring
 @m^1458^Undercity
+@m^2482^Mount Hyjal
 @m^2521^Zephras Isle
 @m^2548^Riverglades
 @c^118^
@@ -2682,6 +2694,9 @@ GoldScout-export 11^u4kjce9bj2d8^72
 @a^14748^176:1
 @a^15692^154:3
 @a^222286^153:1
+@a^244525^294:1
+@a^248041^295:1,315:1,332:1,351:1
+@a^248042^292:1,312:1
 @a^250927^131:1,152:1,170:4
 @a^254560^169:6,189:11,209:3
 @a^255769^225:4,245:2,246:4,263:1,265:1,266:5,283:2
