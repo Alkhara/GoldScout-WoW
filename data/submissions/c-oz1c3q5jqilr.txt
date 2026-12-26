@@ -1,4 +1,4 @@
-GoldScout-export 11^oz1c3q5jqilr^90
+GoldScout-export 11^oz1c3q5jqilr^91
 454^1^0^12^12^1436^0.5298^0.3983^1^Young Goretusk^723:1:1,731:1:1,2677:1:1,3172:1:1^
 704^1^0^2^2^1426^0.2981^0.7470^1^Ragged Timber Wolf^1364:1:1,4865:1:1^
 705^11^0^1^1^1426^0.2920^0.7437^11^Ragged Young Wolf^750:8:8,1370:1:1,3363:1:1,4865:7:7,7073:3:3,7074:4:4^
@@ -8,6 +8,11 @@ GoldScout-export 11^oz1c3q5jqilr^90
 724^6^0^2^2^1426^0.2702^0.7279^6^Burly Rockjaw Trogg^159:2:2,2589:3:3^
 808^1^1^5^5^1426^0.3058^0.8026^1^Grik'nir the Cold^2004:1:1^
 946^0^1^4^4^0^0.0000^0.0000^0^Frostmane Novice^^
+1125^10^0^5^6^1426^0.4397^0.5552^10^Crag Boar^769:5:5,771:2:2,2886:4:4,3171:1:1^
+1126^2^0^6^7^1426^0.4140^0.5185^2^Large Crag Boar^769:1:1,2886:2:2,3171:1:1^
+1128^6^0^5^6^1426^0.4395^0.5358^6^Young Black Bear^3169:1:1,4865:2:2,6952:2:2,7073:1:1,7074:1:1^
+1196^1^0^7^8^1426^0.3200^0.4846^1^Ice Claw Bear^2898:1:1^
+1199^3^0^5^6^1426^0.4221^0.6027^3^Juvenile Snow Leopard^774:1:1,805:1:1,4813:1:1,4814:1:1^
 1718^0^6^3^4^0^0.0000^0.0000^0^Rockjaw Raider^^4540:1:1,5367:3:3
 1783^47^0^50^51^1422^0.4459^0.7003^47^Skeletal Flayer^4426:1:1,7972:3:3,8766:1:1,8948:3:3,10067:1:1,12840:8:8,13443:1:1,13446:1:1,14047:10:15,14619:9:9,213545:1:1,281017:2:2^
 1784^12^0^51^52^1422^0.3749^0.5694^12^Skeletal Sorcerer^3949:1:1,7972:1:1,8948:2:2,12840:5:5,14047:3:6,14619:3:3^
@@ -773,9 +778,12 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @i^723^Goretusk Liver
 @i^731^Goretusk Snout
 @i^750^Tough Wolf Meat
+@i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
+@i^771^Chipped Boar Tusk
 @i^774^Malachite
 @i^785^Mageroyal
+@i^805^Small Red Pouch
 @i^866^Monk's Staff of the Bandit
 @i^929^Healing Potion
 @i^1074^Hard Spider Leg Tip
@@ -813,8 +821,12 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @i^2652^Flimsy Chain Cloak
 @i^2677^Boar Ribs
 @i^2799^Gorilla Fang
+@i^2886^Crag Boar Rib
+@i^2898^Mountaineer Chestpiece
 @i^2934^Ruined Leather Scraps
 @i^3042^BKP Sparrow Smallbore
+@i^3169^Chipped Bear Tooth
+@i^3171^Broken Boar Tusk
 @i^3172^Boar Intestines
 @i^3186^Viking Sword of Holy Wrath
 @i^3357^Liferoot
@@ -931,6 +943,8 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
+@i^4813^Small Leather Collar
+@i^4814^Discolored Fang
 @i^4865^Ruined Pelt
 @i^5113^Mark of the Syndicate
 @i^5117^Vibrant Plume
@@ -957,6 +971,7 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @i^6444^Forked Tongue
 @i^6530^Nightcrawlers
 @i^6826^Brilliant Scale
+@i^6952^Thick Bear Fur
 @i^7067^Elemental Earth
 @i^7068^Elemental Fire
 @i^7070^Elemental Water
@@ -2227,9 +2242,12 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @q^723^1:7:1
 @q^731^1:7:1
 @q^750^1:12:0
+@q^769^1:7:1
 @q^770^0:15:0
+@q^771^0:15:0
 @q^774^2:7:1
 @q^785^1:7:1
+@q^805^1:1:0
 @q^866^2:2:0
 @q^929^1:0:0
 @q^1074^0:15:0
@@ -2267,8 +2285,12 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @q^2652^0:4:0
 @q^2677^1:7:1
 @q^2799^1:12:0
+@q^2886^1:7:1
+@q^2898^1:4:0
 @q^2934^1:7:1
 @q^3042^2:2:0
+@q^3169^0:15:0
+@q^3171^0:15:0
 @q^3172^1:7:1
 @q^3186^2:2:0
 @q^3357^1:7:1
@@ -2385,6 +2407,8 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4813^0:15:0
+@q^4814^0:15:0
 @q^4865^0:15:0
 @q^5113^0:15:0
 @q^5117^1:12:0
@@ -2411,6 +2435,7 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @q^6444^0:15:0
 @q^6530^1:0:0
 @q^6826^0:15:0
+@q^6952^1:12:0
 @q^7067^1:7:1
 @q^7068^1:7:1
 @q^7070^1:7:1
@@ -4847,6 +4872,11 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @a^708^264:6,284:6
 @a^724^285:6
 @a^808^326:1
+@a^1125^189:1,208:1,209:2,226:1,228:3,248:2
+@a^1126^189:1,226:1
+@a^1128^189:1,208:3,228:2
+@a^1196^186:1
+@a^1199^228:2,248:1
 @a^1783^207:3,227:16,309:3,310:13,329:8,330:4
 @a^1784^207:3,227:9
 @a^1787^248:1,269:2,289:5
@@ -5110,6 +5140,11 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @t^708^11:196
 @t^724^6:269
 @t^808^1:303
+@t^1125^9:329
+@t^1126^2:38
+@t^1128^6:185
+@t^1196^1:360
+@t^1199^3:129
 @t^4494^2:166
 @t^6196^1:459
 @t^7369^2:15
@@ -5150,6 +5185,11 @@ GoldScout-export 11^oz1c3q5jqilr^90
 @t^267182^1:160
 @t^267439^1:103
 @t^276138^3:45
-@s^1125^1^2934:1:1
+@s^1125^18^2318:7:7,2934:11:11
+@s^1126^2^2934:2:2
+@s^1128^8^2318:3:3,2934:5:5
+@s^1131^1^2318:1:1
+@s^1196^1^2318:1:1
+@s^1199^5^2318:3:3,2934:2:2
 @s^269075^2^2318:1:1,2934:1:1
 @l^0^enUS
