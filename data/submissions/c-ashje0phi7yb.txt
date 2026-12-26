@@ -1,4 +1,4 @@
-GoldScout-export 9^ashje0phi7yb^36
+GoldScout-export 9^ashje0phi7yb^37
 6^13^0^1^2^1429^0.4861^0.3644^13^Kobold Vermin^159:1:1,755:7:7,805:1:1,1367:1:1,1374:1:1,2211:2:2,2589:4:4,2656:1:1,4536:1:1,247834:1:1,247839:5:5^
 38^15^0^3^4^1429^0.5196^0.4966^15^Defias Thug^159:1:1,752:8:8,1372:1:1,2070:1:1,2589:5:5,3365:2:2^
 69^5^0^2^2^1429^0.4856^0.3999^5^Timber Wolf^750:2:2,1367:1:1,2672:2:2,3363:1:1,4865:3:3,7073:2:2^
@@ -619,6 +619,9 @@ GoldScout-export 9^ashje0phi7yb^36
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6320^Commander's Crest
+@i^6355^Sturdy Locked Chest
+@i^6357^Sealed Crate
+@i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
 @i^6362^Raw Rockscale Cod
 @i^6392^Belt of Arugal
@@ -813,6 +816,8 @@ GoldScout-export 9^ashje0phi7yb^36
 @i^13529^Husk of Nerub'enkan
 @i^13754^Raw Glossy Mightfish
 @i^13755^Raw Winter Squid
+@i^13758^Raw Redgill
+@i^13759^Raw Nightfin Snapper
 @i^13815^Some Rune
 @i^13816^Fine Longsword
 @i^13817^Tapered Greatsword
@@ -867,6 +872,10 @@ GoldScout-export 9^ashje0phi7yb^36
 @i^16692^Devout Gloves
 @i^16717^Wildheart Gloves
 @i^16725^Lightforge Boots
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris Striker
+@i^16969^Savage Coast Blue Sailfin
+@i^16970^Misty Reed Mahi Mahi
 @i^17057^Shiny Fish Scales
 @i^17684^Theradric Crystal Carving
 @i^17702^Celebrian Rod
@@ -1135,6 +1144,9 @@ GoldScout-export 9^ashje0phi7yb^36
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6320^3:4:0
+@q^6355^1:15:0
+@q^6357^1:15:0
+@q^6358^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
 @q^6392^3:4:0
@@ -1329,6 +1341,8 @@ GoldScout-export 9^ashje0phi7yb^36
 @q^13529^3:4:0
 @q^13754^1:7:1
 @q^13755^1:0:1
+@q^13758^1:7:1
+@q^13759^1:7:1
 @q^13815^1:12:0
 @q^13816^0:2:0
 @q^13817^0:2:0
@@ -1383,6 +1397,10 @@ GoldScout-export 9^ashje0phi7yb^36
 @q^16692^3:4:0
 @q^16717^3:4:0
 @q^16725^3:4:0
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^17057^1:15:0
 @q^17684^1:12:0
 @q^17702^1:12:0
@@ -1496,10 +1514,12 @@ GoldScout-export 9^ashje0phi7yb^36
 @m^1428^Burning Steppes
 @m^1429^Elwynn Forest
 @m^1434^Stranglethorn Vale
+@m^1435^Swamp of Sorrows
 @m^1438^Teldrassil
 @m^1440^Ashenvale
 @m^1443^Desolace
 @m^1444^Feralas
+@m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1447^Azshara
 @m^1448^Felwood
@@ -2821,5 +2841,10 @@ GoldScout-export 9^ashje0phi7yb^36
 @t^252096^10:762
 @t^252116^14:1230
 @t^260148^1:1
+@f^1434^0^2^225^6362:2:2,16969:1:1^265:2
+@f^1435^0^11^225^4603:5:5,6358:1:1,6359:1:1,6362:5:7,16970:1:1^297:11
+@f^1443^0^6^225^4603:3:4,6359:1:1,6362:2:2,16968:1:1^305:6
+@f^1444^0^3^225^6358:1:1,13758:2:2,13759:2:2,16967:1:1^192:3
+@f^1445^0^163^196^4603:34:36,6355:1:1,6357:1:1,6358:21:21,6359:30:31,6362:103:110^231:163
 @f^1447^0^31^191^4603:11:11,6359:4:4,6362:4:4,7973:3:3,13422:4:8,13754:2:2,13755:3:3^375:31
 @l^0^enUS

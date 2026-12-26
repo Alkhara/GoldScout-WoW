@@ -1,4 +1,4 @@
-GoldScout-export 11^qocpndkrc8va^146
+GoldScout-export 11^qocpndkrc8va^147
 92^5^0^39^40^1418^0.3242^0.6321^5^Rock Elemental^4553:4:4,4627:3:3,4784:2:2,7912:1:1,8150:1:1^
 114^1^0^15^15^1436^0.3729^0.5064^1^Harvest Watcher^732:1:1,1274:1:1^
 232^2^0^23^23^1424^0.3423^0.3467^2^Farmer Ray^4538:1:1^
@@ -795,6 +795,9 @@ GoldScout-export 11^qocpndkrc8va^146
 7440^8^0^55^56^1452^0.3222^0.3682^8^Winterfall Den Watcher^4425:1:1,12820:1:1,14047:2:4^
 7441^8^0^54^55^1452^0.3148^0.3649^8^Winterfall Totemic^12820:1:1,14047:1:1,15761:1:1^
 7442^9^0^53^54^1452^0.3180^0.3663^9^Winterfall Pathfinder^12771:1:1,12820:3:3,14047:3:5,20742:3:3^
+7443^1^0^55^56^1452^0.5740^0.4004^1^Shardtooth Mauler^11409:1:1,11410:1:1^
+7448^14^0^55^57^1452^0.6045^0.4480^14^Chillwind Chimaera^6444:2:2,6826:4:4,12025:1:1,12444:8:8,281241:5:5^
+7455^16^0^54^56^1452^0.5931^0.4314^16^Winterspring Owl^5117:6:6,11417:5:5,11420:1:1,12207:9:9,15420:7:12,281242:5:5^
 7458^5^0^55^56^1452^0.5823^0.3153^5^Ice Thistle Yeti^13821:1:1,258323:4:4^
 7523^7^0^54^55^1452^0.5388^0.4230^7^Suffering Highborne^7972:1:1,8082:1:1,8948:1:1,14047:1:1,21936:6:6,254122:1:1^
 7524^8^0^55^56^1452^0.5334^0.4296^8^Anguished Highborne^7972:1:1,14047:1:2,21936:6:6^
@@ -2186,6 +2189,7 @@ GoldScout-export 11^qocpndkrc8va^146
 @i^11416^Delicate Ribcage
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
+@i^11420^Elegant Writing Tool
 @i^11474^Sprite Darter Egg
 @i^11476^U'cha's Pelt
 @i^11477^White Ravasaur Claw
@@ -2232,6 +2236,7 @@ GoldScout-export 11^qocpndkrc8va^146
 @i^12014^Arctic Ring of the Monkey
 @i^12015^Swamp Ring of Regeneration
 @i^12020^Thallium Choker of the Beast
+@i^12025^Selenium Chain of the Hierophant
 @i^12032^Onyx Choker of the Channeler
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
@@ -2244,6 +2249,7 @@ GoldScout-export 11^qocpndkrc8va^146
 @i^12219^Unadorned Seal of Ascension
 @i^12223^Meaty Bat Wing
 @i^12337^Gemstone of Bloodaxe
+@i^12444^Uncracked Chillwind Horn
 @i^12534^Omokk's Head
 @i^12564^Assassination Note
 @i^12586^Immature Venom Sac
@@ -2803,6 +2809,8 @@ GoldScout-export 11^qocpndkrc8va^146
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
 @i^281052^Ombassa's Hide
+@i^281241^Chillwind Chimaera Fur
+@i^281242^Winterspring Owl Feather
 @i^284215^Ancient Lichen Vestments
 @i^285292^Dull Sawblade
 @i^285350^Alliance Outrunner Staff
@@ -3680,6 +3688,7 @@ GoldScout-export 11^qocpndkrc8va^146
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
+@q^11420^0:15:0
 @q^11474^1:15:0
 @q^11476^1:12:0
 @q^11477^1:12:0
@@ -3726,6 +3735,7 @@ GoldScout-export 11^qocpndkrc8va^146
 @q^12014^2:4:0
 @q^12015^2:4:0
 @q^12020^2:4:0
+@q^12025^2:4:0
 @q^12032^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
@@ -3738,6 +3748,7 @@ GoldScout-export 11^qocpndkrc8va^146
 @q^12219^1:12:0
 @q^12223^1:7:1
 @q^12337^2:12:0
+@q^12444^1:12:0
 @q^12534^1:12:0
 @q^12564^1:12:0
 @q^12586^1:0:0
@@ -4297,6 +4308,8 @@ GoldScout-export 11^qocpndkrc8va^146
 @q^281017^1:0:0
 @q^281018^1:0:0
 @q^281052^1:12:0
+@q^281241^1:12:0
+@q^281242^1:12:0
 @q^284215^3:4:0
 @q^285292^3:2:0
 @q^285350^3:2:0
@@ -6829,6 +6842,9 @@ GoldScout-export 11^qocpndkrc8va^146
 @a^7440^145:1,146:7
 @a^7441^146:8
 @a^7442^146:9
+@a^7443^171:1
+@a^7448^171:4,172:2,191:3,192:4,193:1
+@a^7455^130:1,151:2,171:4,172:3,191:3,192:2,193:1
 @a^7458^111:2,131:2,151:1
 @a^7523^170:6,171:1
 @a^7524^170:7,171:1
@@ -7725,6 +7741,9 @@ GoldScout-export 11^qocpndkrc8va^146
 @t^7440^6:210
 @t^7441^5:147
 @t^7442^3:21
+@t^7443^1:58
+@t^7448^8:310
+@t^7455^12:666
 @t^7458^3:169
 @t^7523^5:169
 @t^7524^8:283
