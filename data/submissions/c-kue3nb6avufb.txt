@@ -1,4 +1,4 @@
-GoldScout-export 11^kue3nb6avufb^202
+GoldScout-export 11^kue3nb6avufb^203
 92^4^0^39^40^1418^0.1499^0.3388^4^Rock Elemental^4553:4:4,4784:3:3,7912:1:2^
 587^3^0^33^34^1434^0.2924^0.1940^3^Bloodscalp Warrior^1520:1:1,2592:1:3^
 588^9^0^34^35^1434^0.2563^0.1037^9^Bloodscalp Scout^2749:1:1,3901:2:2,4055:1:1,4306:4:4^
@@ -704,9 +704,9 @@ GoldScout-export 11^kue3nb6avufb^202
 11561^1^0^37^39^2652^0.3601^0.7204^1^Undead Ravager^^
 11686^1^0^40^41^1414^0.3839^0.5803^1^Ghostly Raider^3771:1:1^
 11697^5^0^29^30^1440^0.8895^0.7756^5^Mannoroc Lasher^2592:2:3,4306:1:2,4606:2:2,16646:1:1^
-11735^1^0^54^55^1451^0.5494^0.3370^1^Stonelash Scorpid^19934:1:1^
-11738^3^0^55^56^1451^0.5513^0.1952^3^Sand Skitterer^4585:3:3,10285:1:1,12205:1:1,20376:1:1^
-11740^1^0^55^56^1451^0.5651^0.2488^1^Dredge Striker^3676:1:1^
+11735^10^0^54^55^1451^0.6102^0.2778^10^Stonelash Scorpid^12037:4:4,19933:2:2,19934:6:6,20373:2:2^
+11738^16^0^55^56^1451^0.5967^0.2511^16^Sand Skitterer^1074:1:1,4337:2:2,4585:8:8,10285:7:7,12205:6:6,14227:2:4,20376:3:3^
+11740^6^0^55^56^1451^0.6035^0.2091^6^Dredge Striker^3669:5:5,3676:2:2^
 11744^1^0^55^57^1451^0.5435^0.3383^1^Dust Stormer^7069:1:1^
 11777^3^0^40^41^1414^0.3819^0.5712^3^Shadowshard Rumbler^4553:2:2,4784:3:3,7912:1:1,14897:1:1,17756:3:3^
 11778^5^0^41^42^1414^0.3829^0.5711^5^Shadowshard Smasher^4552:1:1,4554:1:1,4784:4:4,7909:1:1,7912:1:1,17756:2:2^
@@ -1288,6 +1288,7 @@ GoldScout-export 11^kue3nb6avufb^202
 @i^4234^Heavy Leather
 @i^4265^Heavy Armor Kit
 @i^4306^Silk Cloth
+@i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
 @i^4352^Pattern: Boots of the Enchanter
 @i^4359^Handful of Copper Bolts
@@ -1769,6 +1770,7 @@ GoldScout-export 11^kue3nb6avufb^202
 @i^14173^Buccaneer's Cord of the Whale
 @i^14175^Buccaneer's Vest of Stamina
 @i^14223^Geomancer's Spaulders of Spirit
+@i^14227^Ironweb Spider Silk
 @i^14247^Lunar Mantle of the Hierophant
 @i^14251^Lunar Cloak of the Hierophant
 @i^14252^Lunar Coronet of the Channeler
@@ -1904,11 +1906,13 @@ GoldScout-export 11^kue3nb6avufb^202
 @i^19034^Lard's Lunch
 @i^19064^Shackle Key
 @i^19507^Inquisitor's Shawl
+@i^19933^Glowing Scorpid Blood
 @i^19934^Large Scorpid Claw
 @i^19935^Empty Venom Sac
 @i^19936^Dried Scorpid Carapace
 @i^19937^Small Scorpid Claw
 @i^20015^Elder Raptor Feathers
+@i^20373^Stonelash Scorpid Stinger
 @i^20376^Sand Skitterer Fang
 @i^20519^Southsea Pirate Hat
 @i^20741^Deadwood Ritual Totem
@@ -2479,6 +2483,7 @@ GoldScout-export 11^kue3nb6avufb^202
 @q^4234^1:7:1
 @q^4265^1:0:0
 @q^4306^1:7:1
+@q^4337^1:7:1
 @q^4338^1:7:1
 @q^4352^2:9:0
 @q^4359^1:7:1
@@ -2960,6 +2965,7 @@ GoldScout-export 11^kue3nb6avufb^202
 @q^14173^2:4:0
 @q^14175^2:4:0
 @q^14223^2:4:0
+@q^14227^1:7:1
 @q^14247^2:4:0
 @q^14251^2:4:0
 @q^14252^2:4:0
@@ -3095,11 +3101,13 @@ GoldScout-export 11^kue3nb6avufb^202
 @q^19034^1:12:0
 @q^19064^1:12:0
 @q^19507^3:4:0
+@q^19933^1:15:0
 @q^19934^0:15:0
 @q^19935^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
 @q^20015^0:15:0
+@q^20373^1:12:0
 @q^20376^1:12:0
 @q^20519^1:12:0
 @q^20741^1:15:0
@@ -4626,9 +4634,9 @@ GoldScout-export 11^kue3nb6avufb^202
 @a^11561^287:1
 @a^11686^227:1
 @a^11697^317:5
-@a^11735^130:1
-@a^11738^51:2,130:1
-@a^11740^91:1
+@a^11735^51:1,72:2,92:1,111:1,112:1,130:1,132:1,152:1,193:1
+@a^11738^31:1,51:2,71:1,90:1,92:4,93:1,110:1,111:1,130:1,152:1,154:1,193:1
+@a^11740^51:1,72:2,91:1,92:1,112:1
 @a^11744^130:1
 @a^11777^227:3
 @a^11778^227:5
@@ -5121,9 +5129,9 @@ GoldScout-export 11^kue3nb6avufb^202
 @t^10720^2:11
 @t^10928^1:344
 @t^11697^4:100
-@t^11735^1:64
-@t^11738^2:196
-@t^11740^1:279
+@t^11735^10:1273
+@t^11738^15:1921
+@t^11740^5:777
 @t^11744^1:22
 @t^11777^2:371
 @t^11778^1:224

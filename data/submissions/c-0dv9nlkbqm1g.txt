@@ -1,4 +1,4 @@
-GoldScout-export 11^0dv9nlkbqm1g^41
+GoldScout-export 11^0dv9nlkbqm1g^42
 684^6^0^37^38^1434^0.4840^0.2404^6^Shadowmaw Panther^1686:1:1,1688:5:5^
 686^10^0^35^36^1434^0.3265^0.2338^10^Lashtail Raptor^1696:1:1,3685:4:4,4461:3:3,4586:2:2,12184:6:6^
 687^9^0^40^41^1434^0.3346^0.3853^9^Jungle Stalker^4461:6:6,4586:4:4,4587:1:1,5637:2:2,12184:3:3^
@@ -10,7 +10,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 742^1^0^41^41^1435^0.6844^0.6532^1^Green Wyrmkin^^
 772^7^0^37^38^1434^0.4890^0.2358^7^Stranglethorn Tigress^1688:2:2,12202:6:6^
 854^1^0^37^37^1434^0.3222^0.4354^1^Young Jungle Stalker^3685:1:1^
-1084^1^0^35^36^1435^0.3494^0.4839^1^Young Sawtooth Crocolisk^770:1:1^
+1084^2^0^35^36^1435^0.3495^0.4830^2^Young Sawtooth Crocolisk^770:2:2^
 1096^2^0^35^36^1434^0.4239^0.1874^2^Venture Co. Geologist^^
 1097^3^0^35^35^1434^0.4226^0.1861^3^Venture Co. Mechanic^2290:1:1,4377:1:1^
 1562^1^0^41^41^1434^0.3267^0.7335^1^Bloodsail Mage^^
@@ -239,7 +239,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 13323^4^0^0^0^0^0.0000^0.0000^0^^5133:2:2,7910:1:1,14965:1:1^
 13596^1^0^0^0^0^0.0000^0.0000^0^^17728:1:1^
 13601^1^0^0^0^0^0.0000^0.0000^0^^17717:1:1^
-14448^1^0^42^42^1435^0.3490^0.4661^1^Molt Thorn^7488:1:1^
+14448^2^0^42^42^1435^0.3246^0.4545^2^Molt Thorn^3928:1:1,7488:1:1,15244:1:1,248694:1:1^
 15692^1^0^45^45^1427^0.7101^0.3580^1^Dark Iron Kidnapper^^
 236028^3^0^47^48^1447^0.1769^0.5926^3^Honey Wasp^238503:3:5^
 239939^1^0^52^52^1447^0.3563^0.5693^1^Lord Sarthiss^280610:1:1^
@@ -507,6 +507,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 @i^14947^Warbringer's Shield of Magic
 @i^14965^High Chief's Bindings of the Champion
 @i^15168^Imposing Pants of the Falcon
+@i^15244^Razor Blade of Strength
 @i^15252^Tusker Sword of the Beast
 @i^15253^Beheading Blade of Holy Wrath
 @i^15287^Crusader Bow of the Bandit
@@ -554,6 +555,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
 @i^248692^Waylaid Crate: Expert Ore
+@i^248694^Waylaid Crate: Expert Curiosities
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
@@ -837,6 +839,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 @q^14947^2:4:0
 @q^14965^2:4:0
 @q^15168^2:4:0
+@q^15244^2:2:0
 @q^15252^2:2:0
 @q^15253^2:2:0
 @q^15287^2:2:0
@@ -884,6 +887,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 @q^248690^1:0:1
 @q^248691^1:0:1
 @q^248692^1:0:1
+@q^248694^1:0:1
 @q^248695^1:0:1
 @q^248696^1:0:1
 @q^248697^1:0:1
@@ -1867,7 +1871,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 @a^742^273:1
 @a^772^89:2,90:2,109:3
 @a^854^166:1
-@a^1084^186:1
+@a^1084^186:2
 @a^1096^68:2
 @a^1097^68:3
 @a^1562^286:1
@@ -2048,7 +2052,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 @a^11685^227:1
 @a^12046^228:1
 @a^12922^224:1,243:1,244:2
-@a^14448^186:1
+@a^14448^166:1,186:1
 @a^15692^154:1
 @a^236028^223:2,243:1
 @a^239939^227:1
@@ -2229,6 +2233,7 @@ GoldScout-export 11^0dv9nlkbqm1g^41
 @t^11075^1:212
 @t^12046^1:66
 @t^12922^4:25
+@t^14448^1:409
 @t^236028^3:200
 @t^239939^1:47
 @t^239942^1:10

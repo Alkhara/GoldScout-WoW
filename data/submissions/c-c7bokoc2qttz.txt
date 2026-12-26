@@ -1,4 +1,4 @@
-GoldScout-export 11^c7bokoc2qttz^43
+GoldScout-export 11^c7bokoc2qttz^44
 92^3^0^39^40^1418^0.1330^0.3618^3^Felselementar^4553:2:2,4627:3:3,4784:2:2,7067:1:1,7912:2:3^
 587^7^0^33^34^1434^0.2966^0.1940^7^Krieger der Bloodscalp^1519:1:1,1520:1:1,2592:1:2,2749:1:1,3915:4:4,4306:2:4,4338:1:1^
 588^7^0^34^35^1434^0.2456^0.1187^7^Späher der Bloodscalp^2592:1:1,3771:1:1,4306:3:5,248705:1:1^
@@ -299,8 +299,12 @@ GoldScout-export 11^c7bokoc2qttz^43
 4861^2^0^0^0^0^0.0000^0.0000^0^^11391:2:2,11394:1:1^
 4863^1^0^0^0^0^0.0000^0.0000^0^^1702:1:1,11386:1:1^
 4872^1^0^38^38^1418^0.3976^0.1577^1^Obsidiangolem^3784:1:1,7912:1:1^
+5422^1^0^41^41^1446^0.5752^0.2454^1^Skorpidjäger^12037:1:1,19935:1:1^
+5425^1^0^41^42^1446^0.5745^0.2461^1^Verhungernde Eiterpfote^12208:1:1^
 5428^1^0^41^41^1446^0.5839^0.2581^1^Roc^1464:1:1,3404:1:1,12207:1:1^
 5477^2^0^39^39^1435^0.5579^0.3565^2^Noboru der Knüppler^4306:2:4,6196:2:2^
+5616^13^0^40^41^1446^0.6278^0.2940^13^Dieb der Wüstenläufer^1645:1:1,3796:1:1,3927:2:2,4306:3:3,4338:3:4,6149:1:1,8483:2:2^
+5618^12^0^41^42^1446^0.6291^0.2869^12^Bandit der Wüstenläufer^4306:1:2,4338:7:9,4424:1:1,8395:1:1,8483:3:3,8623:1:1^
 6035^1^0^0^0^0^0.0000^0.0000^0^^^
 6132^1^0^23^24^1413^0.4289^0.9018^1^Bediensteter von Razorfen^^
 6168^2^0^0^0^0^0.0000^0.0000^0^^274155:2:2^
@@ -663,6 +667,7 @@ GoldScout-export 11^c7bokoc2qttz^43
 @i^3792^Geflochtener Gürtel
 @i^3793^Geflochtene Stiefel
 @i^3794^Geflochtene Armschienen
+@i^3796^Geflochtene Handschuhe
 @i^3797^Geflochtene Hose
 @i^3800^Gehärteter Ledergürtel
 @i^3801^Gehärtete Lederstiefel
@@ -888,6 +893,9 @@ GoldScout-export 11^c7bokoc2qttz^43
 @i^8365^Rohe Mithrilkopfforelle
 @i^8386^Muster: Große Voodoorobe
 @i^8389^Muster: Große Voodoohose
+@i^8395^Muster: Feste Skorpidbrustplatte
+@i^8483^Wasserbeutel eines Wüstenläufers
+@i^8623^OOX-17 TN-Notsignalgeber
 @i^8746^Geflochtene Kutte
 @i^8748^Doppelpanzerhelmkappe
 @i^9260^Flüchtiger Rum
@@ -959,6 +967,7 @@ GoldScout-export 11^c7bokoc2qttz^43
 @i^12204^Schweres Kodofleisch
 @i^12206^Zartes Krebsfleisch
 @i^12207^Riesenei
+@i^12208^Zartes Wolfsfleisch
 @i^12946^Hyperkondensator-Dingsda
 @i^13019^Harpyienklauenkurzbogen
 @i^14097^Eingeborenenhose des arkanen Zorns
@@ -1014,6 +1023,7 @@ GoldScout-export 11^c7bokoc2qttz^43
 @i^17057^Glänzende Fischschuppen
 @i^17058^Fischöl
 @i^19507^Schal des Hochinquisitors
+@i^19935^Leerer Giftbeutel
 @i^19936^Getrockneter Skorpidknochenpanzer
 @i^19937^Kleine Skorpidklaue
 @i^19938^Schweres Skorpidbein
@@ -1303,6 +1313,7 @@ GoldScout-export 11^c7bokoc2qttz^43
 @q^3792^0:4:0
 @q^3793^0:4:0
 @q^3794^0:4:0
+@q^3796^0:4:0
 @q^3797^0:4:0
 @q^3800^0:4:0
 @q^3801^0:4:0
@@ -1528,6 +1539,9 @@ GoldScout-export 11^c7bokoc2qttz^43
 @q^8365^1:7:1
 @q^8386^2:9:0
 @q^8389^2:9:0
+@q^8395^2:9:0
+@q^8483^1:12:0
+@q^8623^2:12:0
 @q^8746^0:4:0
 @q^8748^0:4:0
 @q^9260^1:0:0
@@ -1599,6 +1613,7 @@ GoldScout-export 11^c7bokoc2qttz^43
 @q^12204^1:7:1
 @q^12206^1:7:1
 @q^12207^1:7:1
+@q^12208^1:7:1
 @q^12946^1:12:0
 @q^13019^3:2:0
 @q^14097^2:4:0
@@ -1654,6 +1669,7 @@ GoldScout-export 11^c7bokoc2qttz^43
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^19507^3:4:0
+@q^19935^0:15:0
 @q^19936^0:15:0
 @q^19937^0:15:0
 @q^19938^0:15:0
@@ -3283,8 +3299,12 @@ GoldScout-export 11^c7bokoc2qttz^43
 @a^4851^46:1,66:2,67:1
 @a^4856^46:2,66:2,67:1,86:2
 @a^4872^67:1
+@a^5422^91:1
+@a^5425^91:1
 @a^5428^111:1
 @a^5477^151:2
+@a^5616^91:1,92:2,112:3,132:7
+@a^5618^91:1,92:2,112:5,132:4
 @a^6132^368:1
 @a^6208^208:1
 @a^6213^208:1
@@ -3568,7 +3588,10 @@ GoldScout-export 11^c7bokoc2qttz^43
 @t^4845^2:71
 @t^4846^4:590
 @t^4851^1:133
+@t^5422^1:36
 @t^5477^2:425
+@t^5616^13:500
+@t^5618^12:570
 @t^6388^1:36
 @t^7873^11:1077
 @t^7874^7:568
