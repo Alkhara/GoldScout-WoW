@@ -1,4 +1,4 @@
-GoldScout-export 11^royfrplu9tyo^12
+GoldScout-export 11^royfrplu9tyo^13
 1501^1^0^1^1^1420^0.3220^0.6324^1^Mindless Zombie^^
 1502^1^0^2^2^1420^0.3271^0.6123^1^Wretched Zombie^1378:1:1,4604:1:1^
 1779^1^0^12^12^1421^0.4082^0.2507^1^Moonrage Glutton^^
@@ -70,12 +70,18 @@ GoldScout-export 11^royfrplu9tyo^12
 3471^1^0^16^16^1413^0.5285^0.1042^1^Tinkerer Sniggles^5089:1:1^
 3475^1^0^16^16^1413^0.5577^0.1676^1^Echeyakee^5100:1:1,5135:1:1^
 3939^5^0^7^8^1413^0.5543^0.2539^5^Razormane Wolf^^
+4005^1^0^16^16^1442^0.6881^0.8837^1^Deepmoss Creeper^1081:1:1^
 4127^3^0^15^16^1413^0.4936^0.2422^3^Hecklefang Hyena^3299:1:1,3301:2:2^
 4129^1^0^18^19^1413^0.4492^0.5883^1^Hecklefang Snarler^^
 5781^2^0^20^21^1413^0.4252^0.7060^2^Silithid Creeper Egg^^
 5837^1^0^15^15^1413^0.4686^0.2328^1^Stonearm^2589:1:3,9747:1:1^
 6606^1^0^16^16^1413^0.5648^0.0758^1^Overseer Glibby^^
 9457^1^0^17^17^1413^0.4464^0.2814^1^Horde Defender^^
+11858^1^0^18^18^1442^0.7362^0.8604^1^Grundig Darkcloud^1790:1:1^
+11910^9^0^14^15^1442^0.8227^0.8796^9^Grimtotem Ruffian^1495:1:1,2589:1:2^
+11911^9^0^14^15^1442^0.8222^0.8962^9^Grimtotem Mercenary^1179:1:1,2589:3:6,2777:1:1,3302:1:1,211786:1:1^
+11912^10^0^15^16^1442^0.7669^0.8663^10^Grimtotem Brute^858:1:1,2589:2:3,248685:1:1^
+11913^3^0^15^16^1442^0.7387^0.8778^3^Grimtotem Sorcerer^2589:2:6^
 12319^1^0^14^14^1413^0.4819^0.1886^1^Burning Blade Toxicologist^^
 12320^1^0^13^13^1413^0.4819^0.1886^1^Burning Blade Crusher^2589:1:3^
 209797^1^0^20^20^1413^0.6522^0.3927^1^Bruuz^253710:1:1^
@@ -139,6 +145,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @i^818^Tigerseye
 @i^858^Lesser Healing Potion
 @i^955^Scroll of Intellect
+@i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
 @i^1210^Shadowgem
@@ -166,6 +173,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @i^1743^Laced Mail Pants
 @i^1764^Canvas Shoes
 @i^1769^Canvas Shoulderpads
+@i^1790^Patched Cloak
 @i^1791^Patched Leather Gloves
 @i^1792^Patched Leather Pants
 @i^1815^Ornamental Mace
@@ -206,6 +214,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @i^3299^Fractured Canine
 @i^3300^Rabbit's Foot
 @i^3301^Sharp Canine
+@i^3302^Brackwater Boots
 @i^3303^Brackwater Bracers
 @i^3308^Barbaric Cloth Gloves
 @i^3314^Ceremonial Leather Gloves
@@ -326,6 +335,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @i^248682^Waylaid Crate: Apprentice Herbs
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248684^Waylaid Crate: Apprentice Textiles
+@i^248685^Waylaid Crate: Apprentice Curiosities
 @i^249427^Pristine Leather
 @i^252022^Galestrider Jerky
 @i^252028^Fresh Gustberry Bread
@@ -367,6 +377,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @q^818^2:7:1
 @q^858^1:0:0
 @q^955^1:0:0
+@q^1081^1:7:1
 @q^1179^1:0:0
 @q^1181^1:0:0
 @q^1210^2:7:1
@@ -394,6 +405,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @q^1743^0:4:0
 @q^1764^0:4:0
 @q^1769^0:4:0
+@q^1790^0:4:0
 @q^1791^0:4:0
 @q^1792^0:4:0
 @q^1815^0:2:0
@@ -434,6 +446,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @q^3299^0:15:0
 @q^3300^0:15:0
 @q^3301^0:15:0
+@q^3302^2:4:0
 @q^3303^1:4:0
 @q^3308^2:4:0
 @q^3314^2:4:0
@@ -554,6 +567,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @q^248682^1:0:1
 @q^248683^1:0:1
 @q^248684^1:0:1
+@q^248685^1:0:1
 @q^249427^2:7:1
 @q^252022^1:0:0
 @q^252028^1:0:0
@@ -590,6 +604,7 @@ GoldScout-export 11^royfrplu9tyo^12
 @m^1413^The Barrens
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
+@m^1442^Stonetalon Mountains
 @m^1450^Moonglade
 @m^1454^Orgrimmar
 @m^1456^Thunder Bluff
@@ -992,12 +1007,18 @@ GoldScout-export 11^royfrplu9tyo^12
 @a^3471^50:1
 @a^3475^71:1
 @a^3939^90:1,91:1,110:1,111:2
+@a^4005^353:1
 @a^4127^31:1,88:1,170:1
 @a^4129^228:1
 @a^5781^268:1,288:1
 @a^5837^89:1
 @a^6606^31:1
 @a^9457^108:1
+@a^11858^354:1
+@a^11910^336:2,356:4,375:1,376:1,396:1
+@a^11911^356:6,376:2,396:1
+@a^11912^354:3,355:6,375:1
+@a^11913^354:2,375:1
 @a^12319^69:1
 @a^12320^69:1
 @a^209797^153:1
@@ -1121,12 +1142,18 @@ GoldScout-export 11^royfrplu9tyo^12
 @t^3471^1:20
 @t^3475^1:333
 @t^3939^5:112
+@t^4005^1:575
 @t^4127^3:719
 @t^4129^1:61
 @t^5781^2:192
 @t^5837^1:53
 @t^6606^1:70
 @t^9457^1:461
+@t^11858^1:104
+@t^11910^9:160
+@t^11911^8:183
+@t^11912^10:395
+@t^11913^3:328
 @t^12319^1:1
 @t^250868^2:31
 @t^250874^3:36
