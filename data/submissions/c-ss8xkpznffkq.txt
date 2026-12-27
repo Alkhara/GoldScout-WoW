@@ -1,4 +1,4 @@
-GoldScout-export 11^ss8xkpznffkq^13
+GoldScout-export 11^ss8xkpznffkq^14
 4050^1^0^25^25^1442^0.2916^0.1544^1^Cenarion Caretaker^^
 4052^4^0^26^27^1442^0.2831^0.1391^4^Cenarion Druid^4306:3:5^
 4061^6^0^25^26^1442^0.2798^0.1234^6^Mirkfallon Dryad^1205:1:1,2592:1:1,4306:1:2,262888:1:1^
@@ -35,9 +35,11 @@ GoldScout-export 11^ss8xkpznffkq^13
 249223^3^0^55^56^2482^0.5490^0.6018^3^Wormwing Fledgling^5116:1:1,8754:1:1,13816:1:1,268997:3:3^
 249224^1^0^57^57^2482^0.3343^0.4787^1^Child of Tortolla^4555:1:1^
 249228^24^0^57^58^2482^0.2409^0.5259^24^Fleshflay Ravener^6530:2:2,8083:1:1,8753:1:1,8766:1:1,8948:2:2,14047:11:15,262890:1:1,272973:1:1^
-249229^1^0^59^59^2482^0.4794^0.3271^1^Felguard Sentinel^14256:1:1,274949:1:1^
+249229^12^0^58^59^2482^0.5626^0.3661^12^Felguard Sentinel^8948:1:2,12662:1:1,14047:1:1,14256:2:2,274949:3:3,284871:1:1^
+249230^8^0^58^59^2482^0.6032^0.3701^8^Defiling Hound^4583:2:2,4584:1:1,8146:1:1,271220:6:6^
 249237^9^0^57^58^2482^0.2472^0.5292^9^Eternal Sentry^6530:1:1,13444:2:2,273322:5:8^
 249247^15^0^57^58^2482^0.2411^0.5337^15^Forgotten Soldier^6530:3:3,7972:2:2,8766:1:1,12808:1:1,14047:6:13^
+249490^1^0^59^59^2482^0.7042^0.3997^1^Wildbreath Chimaerok^6444:1:1^
 249974^1^0^57^57^2482^0.3677^0.6751^1^Battlescarred Steelbeak^4589:1:1,11419:1:1^
 252063^24^0^56^57^2482^0.3262^0.7055^24^Deadwood Den Guardian^8952:1:1,14047:7:14,249796:1:1,263439:9:9^
 252096^15^0^56^57^2482^0.3487^0.7178^15^Deadwood Fel-Tender^14047:5:9,249796:2:2,263439:5:5^
@@ -63,6 +65,8 @@ GoldScout-export 11^ss8xkpznffkq^13
 @i^4306^Silk Cloth
 @i^4337^Thick Spider's Silk
 @i^4555^Thick Scaly Tail
+@i^4583^Thick Furry Mane
+@i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
 @i^4589^Long Elegant Feather
 @i^5116^Long Tail Feather
@@ -101,6 +105,7 @@ GoldScout-export 11^ss8xkpznffkq^13
 @i^12205^White Spider Meat
 @i^12207^Giant Egg
 @i^12558^Blue-feathered Necklace
+@i^12662^Demonic Rune
 @i^12808^Essence of Undeath
 @i^12820^Winterfall Firewater
 @i^13444^Major Mana Potion
@@ -140,6 +145,7 @@ GoldScout-export 11^ss8xkpznffkq^13
 @i^263439^Deadwood Tribal Beads
 @i^268997^Wormwing Pinfeather
 @i^268998^Omnuron's Spear
+@i^271220^Ephemeral Essence
 @i^272973^Drop of Stolen Life
 @i^273008^Fel-Slime Ooze
 @i^273290^Bones of Frezzlie Popwhiz
@@ -151,6 +157,7 @@ GoldScout-export 11^ss8xkpznffkq^13
 @i^281241^Chillwind Chimaera Fur
 @i^281242^Winterspring Owl Feather
 @i^282028^Broken Frond of Celastrus
+@i^284871^Recipe: Transmute Legionite
 @q^1074^0:15:0
 @q^1205^1:0:0
 @q^2447^1:7:1
@@ -162,6 +169,8 @@ GoldScout-export 11^ss8xkpznffkq^13
 @q^4306^1:7:1
 @q^4337^1:7:1
 @q^4555^0:15:0
+@q^4583^0:15:0
+@q^4584^0:15:0
 @q^4585^0:15:0
 @q^4589^1:7:1
 @q^5116^1:7:1
@@ -200,6 +209,7 @@ GoldScout-export 11^ss8xkpznffkq^13
 @q^12205^1:7:1
 @q^12207^1:7:1
 @q^12558^1:12:0
+@q^12662^2:7:1
 @q^12808^2:7:1
 @q^12820^1:0:0
 @q^13444^1:0:0
@@ -239,6 +249,7 @@ GoldScout-export 11^ss8xkpznffkq^13
 @q^263439^1:12:0
 @q^268997^1:12:0
 @q^268998^1:12:0
+@q^271220^1:12:0
 @q^272973^1:12:0
 @q^273008^1:12:0
 @q^273290^1:12:0
@@ -250,6 +261,7 @@ GoldScout-export 11^ss8xkpznffkq^13
 @q^281241^1:12:0
 @q^281242^1:12:0
 @q^282028^1:12:0
+@q^284871^1:9:0
 @m^1430^Deadwind Pass
 @m^1442^Stonetalon Mountains
 @m^1451^Silithus
@@ -1012,9 +1024,11 @@ GoldScout-export 11^ss8xkpznffkq^13
 @a^249223^230:1,231:1,251:1
 @a^249224^186:1
 @a^249228^184:6,204:8,205:4,224:5,225:1
-@a^249229^129:1
+@a^249229^129:1,130:2,150:3,151:1,152:3,172:2
+@a^249230^132:2,150:1,151:1,152:2,171:1,172:1
 @a^249237^184:1,204:3,205:3,225:1,245:1
 @a^249247^184:2,204:5,205:4,224:2,225:1,245:1
+@a^249490^154:1
 @a^249974^267:1
 @a^252063^225:3,245:1,266:5,267:5,284:1,285:1,287:2,306:1,326:5
 @a^252096^266:4,267:4,287:3,306:1,307:1,326:2
@@ -1058,7 +1072,8 @@ GoldScout-export 11^ss8xkpznffkq^13
 @t^249223^2:52
 @t^249224^1:49
 @t^249228^24:2024
-@t^249229^1:135
+@t^249229^12:596
+@t^249230^8:368
 @t^249237^8:333
 @t^249247^14:893
 @t^249974^1:440
