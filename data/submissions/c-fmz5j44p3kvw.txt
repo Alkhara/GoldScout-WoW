@@ -1,4 +1,4 @@
-GoldScout-export 11^fmz5j44p3kvw^2
+GoldScout-export 11^fmz5j44p3kvw^3
 2069^2^0^14^14^1439^0.3916^0.5857^2^Moonstalker^4813:1:1,5413:2:2^
 2070^1^0^10^10^1439^0.3829^0.4777^1^Moonstalker Runt^5134:1:1^
 2164^3^0^13^14^1439^0.3812^0.5945^3^Rabid Thistle Bear^3169:1:1,3170:2:2,3173:1:1,11406:1:1^
@@ -16,6 +16,11 @@ GoldScout-export 11^fmz5j44p3kvw^2
 2232^1^0^14^14^1439^0.4241^0.2997^1^Tide Crawler^4874:1:1^
 2324^7^0^13^14^1439^0.3972^0.5592^7^Blackwood Windtalker^858:1:1,2589:3:6^
 3667^1^0^16^16^1439^0.4172^0.6054^1^Anaya Dawnrunner^1179:1:1,2592:1:1,5382:1:1^
+6520^1^0^53^54^1449^0.4781^0.4417^1^Scorching Elemental^4787:1:1^
+6521^3^0^54^55^1449^0.4690^0.4767^3^Living Blaze^3857:1:1,7068:1:1,7078:1:1^
+7107^27^0^52^53^1448^0.4320^0.1593^27^Jadefire Trickster^8952:2:2,10306:1:1,12662:2:2,13446:1:1,14047:7:10,14256:1:1,15294:1:1^
+7108^24^0^52^53^1448^0.4341^0.1533^24^Jadefire Betrayer^8952:1:1,12662:2:2,14047:9:16^
+7111^20^0^53^54^1448^0.4307^0.1482^20^Jadefire Hellcaller^8766:1:1,8952:1:1,12662:3:3,14047:5:8^
 10158^8^0^12^13^1439^0.4519^0.4787^8^Moonkin^1180:1:1,1499:1:1,5115:1:1,6889:5:5,17056:3:3^
 10160^7^0^12^14^1439^0.4578^0.4886^7^Raging Moonkin^1179:1:1,1501:1:1,2287:1:1,3654:1:1,5114:1:1,6889:5:5,17056:3:3^
 270196^1^0^12^12^1439^0.4485^0.5855^1^Jai'vhanel^4776:1:1,6889:1:1,281038:1:1^
@@ -41,9 +46,11 @@ GoldScout-export 11^fmz5j44p3kvw^2
 @i^3173^Bear Meat
 @i^3375^Calico Bracers
 @i^3654^Brackwater Shield
+@i^3857^Coal
 @i^4537^Tel'Abim Banana
 @i^4669^Battle Chain Girdle
 @i^4776^Ruffled Feather
+@i^4787^Burning Pitch
 @i^4813^Small Leather Collar
 @i^4874^Clean Fishbones
 @i^5114^Severed Talon
@@ -57,10 +64,20 @@ GoldScout-export 11^fmz5j44p3kvw^2
 @i^5523^Small Barnacled Clam
 @i^6289^Raw Longjaw Mud Snapper
 @i^6889^Small Egg
+@i^7068^Elemental Fire
+@i^7078^Essence of Fire
+@i^8766^Morning Glory Dew
+@i^8952^Roasted Quail
 @i^9786^Raider's Cloak of Magic
+@i^10306^Scroll of Spirit IV
 @i^11406^Rotting Bear Carcass
+@i^12662^Demonic Rune
+@i^13446^Major Healing Potion
+@i^14047^Runecloth
 @i^14102^Native Handwraps
 @i^14114^Aboriginal Footwraps of Fiery Wrath
+@i^14256^Felcloth
+@i^15294^Siege Bow of the Bandit
 @i^15484^War Torn Handgrips
 @i^17056^Light Feather
 @i^211780^Scroll: KWYJIBO
@@ -88,9 +105,11 @@ GoldScout-export 11^fmz5j44p3kvw^2
 @q^3173^1:7:1
 @q^3375^0:4:0
 @q^3654^2:4:0
+@q^3857^1:7:1
 @q^4537^1:0:0
 @q^4669^1:4:0
 @q^4776^0:15:0
+@q^4787^0:15:0
 @q^4813^0:15:0
 @q^4874^0:15:0
 @q^5114^0:15:0
@@ -104,16 +123,28 @@ GoldScout-export 11^fmz5j44p3kvw^2
 @q^5523^1:7:0
 @q^6289^1:7:1
 @q^6889^1:7:1
+@q^7068^1:7:1
+@q^7078^2:7:1
+@q^8766^1:0:0
+@q^8952^1:0:0
 @q^9786^2:4:0
+@q^10306^1:0:0
 @q^11406^0:15:0
+@q^12662^2:7:1
+@q^13446^1:0:0
+@q^14047^1:7:1
 @q^14102^1:4:0
 @q^14114^2:4:0
+@q^14256^1:7:1
+@q^15294^2:2:0
 @q^15484^1:4:0
 @q^17056^1:15:1
 @q^211780^1:0:0
 @q^211787^1:0:0
 @q^281038^1:12:0
 @m^1439^Darkshore
+@m^1448^Felwood
+@m^1449^Un'Goro Crater
 @c^118^
 @c^724^
 @c^733^
@@ -968,6 +999,11 @@ GoldScout-export 11^fmz5j44p3kvw^2
 @a^2232^108:1
 @a^2324^207:1,227:6
 @a^3667^248:1
+@a^6520^169:1
+@a^6521^189:2,209:1
+@a^7107^48:6,49:3,68:17,88:1
+@a^7108^48:9,49:3,68:12
+@a^7111^48:15,68:5
 @a^10158^168:1,188:2,189:3,209:2
 @a^10160^188:1,189:4,208:1,209:1
 @a^270196^228:1
@@ -988,6 +1024,10 @@ GoldScout-export 11^fmz5j44p3kvw^2
 @t^2232^1:56
 @t^2324^7:115
 @t^3667^1:54
+@t^6521^3:119
+@t^7107^23:719
+@t^7108^17:527
+@t^7111^18:568
 @t^10158^8:289
 @t^10160^7:116
 @t^270196^1:40
