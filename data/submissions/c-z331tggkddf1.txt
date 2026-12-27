@@ -1,4 +1,4 @@
-GoldScout-export 11^z331tggkddf1^60
+GoldScout-export 11^z331tggkddf1^61
 46^2^0^10^10^1429^0.7847^0.6795^2^Murloc Forager^779:1:1,6303:1:3^
 95^5^0^11^12^1436^0.4606^0.3869^5^Defias Smuggler^829:3:3,2589:1:1^
 114^1^0^14^15^1436^0.4417^0.3940^1^Harvest Watcher^814:1:1,255007:1:1^
@@ -10,11 +10,14 @@ GoldScout-export 11^z331tggkddf1^60
 390^1^0^7^7^1429^0.6994^0.7921^1^Porcine Entourage^769:1:1,771:1:1^
 504^3^0^12^13^1436^0.4633^0.3840^3^Defias Trapper^414:1:1,829:1:1,2589:1:3,7997:1:1^
 570^1^0^28^28^1431^0.1730^0.3424^1^Brain Eater^4306:1:1^
+681^8^0^30^31^1434^0.3402^0.1140^8^Young Stranglethorn Tiger^1686:1:1,1687:1:1,5637:2:2,12202:6:6^
+683^1^0^30^31^1434^0.4120^0.0917^1^Young Panther^1686:1:1^
 732^5^0^9^10^1429^0.7774^0.7168^5^Murloc Lurker^779:4:4,2644:1:1^
 822^6^0^8^9^1429^0.7473^0.6851^6^Young Forest Bear^4865:2:2,7073:2:2,7074:2:2^
 898^1^0^27^27^1431^0.6191^0.6683^1^Nightbane Worgen^^
 920^8^0^30^31^1431^0.5998^0.7878^8^Nightbane Tainted One^3770:1:1^
 1110^2^0^27^28^1431^0.1714^0.3416^2^Skeletal Raider^^
+1150^2^0^30^31^1434^0.3508^0.0932^2^River Crocolisk^770:1:1,3667:1:1,4053:1:1,12037:1:1^
 1663^4^0^0^0^0^0.0000^0.0000^0^^2592:1:1,4306:1:1,252817:1:1,253976:1:1,273819:3:3,273820:1:1^
 1666^4^0^0^0^0^0.0000^0.0000^0^^2280:1:1,273807:3:3^
 1696^4^0^0^0^0^0.0000^0.0000^0^^2592:1:2,273804:1:1,273805:2:2,273806:1:1^
@@ -480,6 +483,8 @@ GoldScout-export 11^z331tggkddf1^60
 @i^1516^Worn Hatchet
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
+@i^1686^Bristly Whisker
+@i^1687^Retractable Claw
 @i^1688^Long Soft Tail
 @i^1702^Intact Basilisk Spine
 @i^1734^Worn Mail Gloves
@@ -531,6 +536,7 @@ GoldScout-export 11^z331tggkddf1^60
 @i^3430^Sniper Rifle of Frost Protection
 @i^3610^Plans: Gemmed Copper Gauntlets
 @i^3651^Veteran Shield
+@i^3667^Tender Crocolisk Meat
 @i^3669^Gelatinous Goo
 @i^3671^Lifeless Skull
 @i^3676^Slimy Ichor
@@ -589,6 +595,7 @@ GoldScout-export 11^z331tggkddf1^60
 @i^4022^Crushing Maul
 @i^4024^Heavy War Staff
 @i^4025^Balanced Long Bow
+@i^4053^Large River Crocolisk Skin
 @i^4089^Ricochet Blunderbuss of the Champion
 @i^4096^Coarse Gorilla Hair
 @i^4099^Tuft of Gorilla Hair
@@ -841,6 +848,7 @@ GoldScout-export 11^z331tggkddf1^60
 @i^12036^Granite Necklace of the Whale
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
+@i^12202^Tiger Meat
 @i^12203^Red Wolf Meat
 @i^12205^White Spider Meat
 @i^12208^Tender Wolf Meat
@@ -1303,6 +1311,8 @@ GoldScout-export 11^z331tggkddf1^60
 @q^1516^0:2:0
 @q^1520^0:15:0
 @q^1645^1:0:0
+@q^1686^0:15:0
+@q^1687^0:15:0
 @q^1688^0:15:0
 @q^1702^0:15:0
 @q^1734^0:4:0
@@ -1354,6 +1364,7 @@ GoldScout-export 11^z331tggkddf1^60
 @q^3430^2:2:0
 @q^3610^2:9:0
 @q^3651^2:4:0
+@q^3667^1:7:1
 @q^3669^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
@@ -1412,6 +1423,7 @@ GoldScout-export 11^z331tggkddf1^60
 @q^4022^0:2:0
 @q^4024^0:2:0
 @q^4025^0:2:0
+@q^4053^1:12:0
 @q^4089^2:2:0
 @q^4096^1:15:0
 @q^4099^0:15:0
@@ -1664,6 +1676,7 @@ GoldScout-export 11^z331tggkddf1^60
 @q^12036^2:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
+@q^12202^1:7:1
 @q^12203^1:7:1
 @q^12205^1:7:1
 @q^12208^1:7:1
@@ -2105,6 +2118,7 @@ GoldScout-export 11^z331tggkddf1^60
 @m^1427^Searing Gorge
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
+@m^1434^Stranglethorn Vale
 @m^1436^Westfall
 @m^1441^Thousand Needles
 @m^1444^Feralas
@@ -3068,11 +3082,14 @@ GoldScout-export 11^z331tggkddf1^60
 @a^390^313:1
 @a^504^149:3
 @a^570^123:1
+@a^681^26:2,46:5,47:1
+@a^683^28:1
 @a^732^216:1,235:1,315:1,335:2
 @a^822^236:1,254:1,274:2,315:1,334:1
 @a^898^272:1
 @a^920^311:5,312:3
 @a^1110^123:2
+@a^1150^27:1,46:1
 @a^1815^226:1
 @a^1817^149:1
 @a^1821^149:3,169:5,188:3,189:8,190:2,208:3,229:2,249:1,250:1
@@ -3217,8 +3234,11 @@ GoldScout-export 11^z331tggkddf1^60
 @t^205^1:31
 @t^206^10:183
 @t^570^1:207
+@t^681^8:386
+@t^683^1:139
 @t^920^5:113
 @t^1110^2:584
+@t^1150^1:222
 @t^1815^1:117
 @t^1817^1:80
 @t^1821^28:1369
