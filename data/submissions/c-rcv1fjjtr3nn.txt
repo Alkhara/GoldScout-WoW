@@ -1,4 +1,4 @@
-GoldScout-export 11^rcv1fjjtr3nn^31
+GoldScout-export 11^rcv1fjjtr3nn^32
 3^2^0^24^25^1431^0.2386^0.3386^2^Comecarnes^1129:1:1^
 48^17^0^21^22^1431^0.7928^0.7086^17^Guerrero esquelético^2378:3:3,2592:1:2,4606:1:1,6564:1:1,14171:1:1,211854:1:1^
 98^8^0^17^18^1436^0.6325^0.7224^8^Capataz Zarparrío^2589:4:9,2592:1:2^
@@ -75,6 +75,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 1110^12^0^27^28^1431^0.1570^0.3623^12^Asaltante esquelético^1805:1:1,3385:1:1,4306:6:11^
 1111^7^0^21^22^1437^0.5220^0.6301^7^Acechador sanguijuela^878:1:1,1081:2:2,1288:1:1,2251:5:5,3174:4:4,248682:1:1^
 1270^2^0^29^30^1431^0.7680^0.3606^2^Cadáver fétido^887:1:1^
+1418^18^0^28^29^1437^0.1221^0.6507^18^Asaltante Branquiazul^730:6:6,929:1:1,1468:11:11,1784:2:2,2702:4:4,4051:1:1,5524:8:8,17057:1:1,17058:5:5,211784:1:1^
 1663^2^0^0^0^0^0.0000^0.0000^0^^3628:1:1,252819:1:1,273820:2:2^
 1666^3^0^0^0^0^0.0000^0.0000^0^^2280:1:1,211784:1:1,273808:1:1^
 1696^3^0^0^0^0^0.0000^0.0000^0^^3630:1:1,252796:1:1,273805:1:1,273806:2:2^
@@ -175,6 +176,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @i^2455^Poción de maná menor
 @i^2589^Paño de lino
 @i^2592^Paño de lana
+@i^2702^Lingote Forjaluz
 @i^2765^Cuchillo de caza
 @i^2771^Mena de estaño
 @i^2782^Arco corvo maltratado
@@ -208,6 +210,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @i^3725^Cuerno conocido
 @i^3770^Pata de cordero
 @i^3931^Colmillo de araña envenenado
+@i^4051^Botas blasonadas
 @i^4306^Paño de seda
 @i^4410^Esquema: gafas de las Sombras
 @i^4428^Pulpa de araña
@@ -219,6 +222,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @i^4776^Pluma erizada
 @i^5114^Garfa cortada
 @i^5523^Percebe pequeño
+@i^5524^Almeja gruesa
 @i^5529^Polvo de tumba
 @i^5635^Garra afilada
 @i^5784^Escama de múrloc babosa
@@ -246,6 +250,8 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @i^15248^Mandoble reluciente de la ballena
 @i^15269^Hacha de batalla maciza de espíritu
 @i^17056^Pluma ligera
+@i^17057^Escamas de pez lustrosas
+@i^17058^Aceite de pescado
 @i^211784^Pergamino: WUBBA WUBBA
 @i^211787^Pergamino: MENOS MARCA CUALQUIERA
 @i^211853^Pergamino: VOCE WELL
@@ -345,6 +351,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2702^1:12:0
 @q^2765^0:2:0
 @q^2771^1:7:1
 @q^2782^0:2:0
@@ -378,6 +385,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @q^3725^0:15:0
 @q^3770^1:0:0
 @q^3931^0:15:0
+@q^4051^2:4:0
 @q^4306^1:7:1
 @q^4410^2:9:0
 @q^4428^0:15:0
@@ -389,6 +397,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @q^4776^0:15:0
 @q^5114^0:15:0
 @q^5523^1:7:0
+@q^5524^1:7:0
 @q^5529^0:15:0
 @q^5635^1:7:1
 @q^5784^1:7:1
@@ -416,6 +425,8 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @q^15248^2:2:0
 @q^15269^2:2:0
 @q^17056^1:15:1
+@q^17057^1:15:0
+@q^17058^1:15:0
 @q^211784^1:0:0
 @q^211787^1:0:0
 @q^211853^1:0:0
@@ -885,6 +896,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @a^1110^123:2,142:2,143:8
 @a^1111^250:7
 @a^1270^135:1,155:1
+@a^1418^242:10,261:1,262:7
 @a^2044^277:1
 @a^2462^144:2
 @a^2475^104:1
@@ -941,6 +953,7 @@ GoldScout-export 11^rcv1fjjtr3nn^31
 @t^1040^1:254
 @t^1110^10:1089
 @t^1111^6:303
+@t^1418^17:1219
 @t^2462^2:38
 @t^2475^1:0
 @t^2479^1:24
