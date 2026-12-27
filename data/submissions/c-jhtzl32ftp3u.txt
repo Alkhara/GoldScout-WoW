@@ -1,4 +1,4 @@
-GoldScout-export 11^jhtzl32ftp3u^90
+GoldScout-export 11^jhtzl32ftp3u^91
 678^4^0^43^44^1434^0.5098^0.2709^4^Mosh'Ogg Mauler^4306:1:4,7535:1:1^
 679^1^0^43^44^1434^0.5133^0.2658^1^Mosh'Ogg Shaman^4338:1:3^
 687^11^0^40^41^1434^0.3224^0.4061^11^Jungle Stalker^4461:4:4,4586:4:4,4587:2:2,5637:1:1,8162:1:1,12184:7:7^
@@ -51,6 +51,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 1853^9^0^0^0^0^0.0000^0.0000^0^^12843:8:8,13938:1:1,13944:2:2,13951:2:2,13953:1:1,13964:3:3,14506:1:1,14514:1:1,16667:2:2,16693:2:2,16698:1:1,16720:1:1,16727:1:1,16731:2:2,19276:1:1,21525:1:1,272023:1:1^
 1884^1^1^54^55^1422^0.4702^0.3512^1^Scarlet Lumberjack^14047:1:2^
 1907^28^0^43^44^1434^0.2728^0.6221^28^Naga Explorer^1645:1:1,2735:2:2,2742:1:1,2744:2:2,3928:1:1,4017:1:1,4029:10:10,4421:1:1,7973:6:6,17058:7:7,213547:1:1^
+2433^1^0^44^44^1424^0.5025^0.5851^1^Helcular's Remains^3962:1:1,9922:1:1^
 2530^3^0^41^41^1434^0.3905^0.5828^3^Yenniku^4016:1:1^
 2534^1^0^46^46^1434^0.3958^0.5834^1^Zanzil the Outcast^^
 2535^1^0^44^44^1434^0.3524^0.5099^1^Maury Club Foot Wilkins^3924:1:1^
@@ -76,6 +77,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 2761^6^0^38^39^1417^0.6663^0.2877^6^Cresting Exile^4481:1:1,4791:4:16^
 2927^3^0^42^43^1425^0.2818^0.5556^3^Vicious Owlbeast^9887:1:1,12207:1:1^
 2928^6^0^44^45^1425^0.3888^0.6250^6^Primitive Owlbeast^5117:1:1,12207:4:4,213546:1:1^
+2946^4^0^44^44^1424^0.5018^0.5839^4^Puppet of Helcular^^
 3560^2^0^56^57^2482^0.3415^0.7319^2^Healing Ward^^
 3712^1^0^19^20^1440^0.1188^0.3019^1^Wrathtail Razortail^^
 3713^2^0^18^19^1440^0.1418^0.2577^2^Wrathtail Wave Rider^5523:2:2^
@@ -899,6 +901,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 @i^3950^Twill Shoulderpads
 @i^3951^Twill Vest
 @i^3961^Thick Leather Belt
+@i^3962^Thick Leather Boots
 @i^3963^Thick Leather Bracers
 @i^3967^Thick Leather Shoulderpads
 @i^3969^Smooth Leather Belt
@@ -1116,6 +1119,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 @i^9889^Huntsman's Cap of the Bear
 @i^9896^Jazeraint Bracers of Frost Protection
 @i^9909^Royal Bands of Intellect
+@i^9922^Tracker's Leggings of the Tiger
 @i^9939^Abjurer's Gloves of the Prophet
 @i^9945^Abjurer's Sash of the Channeler
 @i^9947^Chieftain's Belt of Defense
@@ -2048,6 +2052,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 @q^3950^0:4:0
 @q^3951^0:4:0
 @q^3961^0:4:0
+@q^3962^0:4:0
 @q^3963^0:4:0
 @q^3967^0:4:0
 @q^3969^0:4:0
@@ -2265,6 +2270,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 @q^9889^2:4:0
 @q^9896^2:4:0
 @q^9909^2:4:0
+@q^9922^2:4:0
 @q^9939^2:4:0
 @q^9945^2:4:0
 @q^9947^2:4:0
@@ -3112,6 +3118,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 @m^1420^Tirisfal Glades
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
+@m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1426^Dun Morogh
 @m^1427^Searing Gorge
@@ -3977,6 +3984,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 @a^1834^68:1,89:1
 @a^1884^149:1
 @a^1907^225:2,245:26
+@a^2433^230:1
 @a^2530^227:3
 @a^2534^227:1
 @a^2535^207:1
@@ -4001,6 +4009,7 @@ GoldScout-export 11^jhtzl32ftp3u^90
 @a^2761^112:1,113:4,133:1
 @a^2927^205:1,225:2
 @a^2928^227:1,247:4,248:1
+@a^2946^230:4
 @a^3560^286:1,307:1
 @a^3712^122:1
 @a^3713^83:1,102:1
@@ -4425,10 +4434,12 @@ GoldScout-export 11^jhtzl32ftp3u^90
 @t^1795^2:297
 @t^1796^3:307
 @t^1827^1:49
+@t^2433^1:18
 @t^2723^3:63
 @t^2731^1:227
 @t^2742^8:605
 @t^2743^11:1667
+@t^2946^3:32
 @t^3560^2:203
 @t^3988^2:1053
 @t^3989^3:159
