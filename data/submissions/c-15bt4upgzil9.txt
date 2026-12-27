@@ -1,4 +1,4 @@
-GoldScout-export 11^15bt4upgzil9^209
+GoldScout-export 11^15bt4upgzil9^210
 6^16^0^1^2^1429^0.4963^0.3639^16^Alimaña kóbold^159:2:2,755:5:5,1372:1:1,2211:1:1,2589:2:2,2651:1:1,3365:1:1,247834:1:1,247839:2:2^
 30^7^0^5^6^1429^0.3992^0.7391^7^Araña del bosque^1476:4:4,2590:3:3,5465:5:8^
 36^2^0^11^12^1436^0.5816^0.3586^2^Gólem de la cosecha^732:1:1^
@@ -502,6 +502,8 @@ GoldScout-export 11^15bt4upgzil9^209
 7156^15^0^53^54^1448^0.6206^0.0865^15^Vigía del cubil Muertobosque^8953:1:1,11515:2:2,14047:4:5,20741:1:1,21377:3:3^
 7157^19^0^54^55^1448^0.6201^0.0879^19^Vengador Muertobosque^4426:1:1,8953:1:1,11515:1:1,14047:3:4,21377:6:6^
 7158^10^0^53^54^1448^0.6218^0.0928^10^Chamán Muertobosque^11515:3:3,14047:3:4,20741:1:1,21377:7:7,252865:1:1^
+7428^1^0^59^59^1452^0.6118^0.6738^1^Gigante Machacahielo^3994:1:1^
+7429^3^0^59^60^1452^0.6102^0.6803^3^Valedor Machacahielo^22227:1:1^
 7431^1^0^56^56^1452^0.5463^0.1653^1^Sable de hielo^^
 7432^2^0^59^60^1452^0.5356^0.1382^2^Acechador sable de hielo^^
 7440^10^0^55^56^1452^0.3917^0.4273^10^Vigía del cubil Nevada^3945:1:1,4425:1:1,12771:1:1,12820:1:1,14047:1:2,15264:1:1,15747:1:1^
@@ -514,7 +516,7 @@ GoldScout-export 11^15bt4upgzil9^209
 7452^6^0^56^57^1452^0.6512^0.5398^6^Lechubestia enloquecida^8952:1:1,11420:1:1,12207:1:1,15420:3:7^
 7453^7^0^57^58^1452^0.6552^0.5503^7^Lechubestia lunadón^11419:2:2,12207:2:2,12524:1:1,15420:3:6^
 7454^4^0^58^59^1452^0.6539^0.3941^4^Lechubestia rabiosa^5636:1:1,8146:1:1,12207:3:3,15420:4:8^
-7457^1^0^55^55^1452^0.5091^0.4038^1^Cardo Nevado huido^^
+7457^1^0^53^55^1452^0.5091^0.4038^1^Cardo Nevado huido^^
 7523^8^0^54^55^1452^0.5372^0.4242^8^Altonato sufrido^14047:1:1,21936:5:5^
 7524^11^0^55^56^1452^0.5359^0.4215^11^Altonato angustiada^4426:1:1,8948:1:1,14047:2:2,21936:7:7^
 7725^15^0^42^43^1444^0.6724^0.4661^15^Asaltante Tótem Siniestro^4306:2:3,4338:1:2,4601:2:2^
@@ -1392,6 +1394,7 @@ GoldScout-export 11^15bt4upgzil9^209
 @i^3990^Rodela con emblema
 @i^3992^Cinturón de escamas laminadas
 @i^3993^Botas de escamas laminadas
+@i^3994^Brazales de escamas laminadas
 @i^3999^Armadura de escamas laminadas
 @i^4000^Cinturón de anillas superpuestas
 @i^4001^Botas de anillas superpuestas
@@ -2250,6 +2253,7 @@ GoldScout-export 11^15bt4upgzil9^209
 @i^22208^Martillo de piedra de lava
 @i^22224^Esencia de espectro bufón
 @i^22225^Capucha de piel de dragón de resistencia Arcana
+@i^22227^Reliquia de Aldea Brisaestelar
 @i^22228^Espada luminosa de zelote
 @i^22231^Botas de precisión de Kayser
 @i^22232^Faja de tirador
@@ -2780,6 +2784,7 @@ GoldScout-export 11^15bt4upgzil9^209
 @q^3990^0:4:0
 @q^3992^0:4:0
 @q^3993^0:4:0
+@q^3994^0:4:0
 @q^3999^0:4:0
 @q^4000^0:4:0
 @q^4001^0:4:0
@@ -3638,6 +3643,7 @@ GoldScout-export 11^15bt4upgzil9^209
 @q^22208^3:2:0
 @q^22224^1:12:0
 @q^22225^3:4:0
+@q^22227^1:12:0
 @q^22228^1:12:0
 @q^22231^3:4:0
 @q^22232^3:4:0
@@ -6364,6 +6370,8 @@ GoldScout-export 11^15bt4upgzil9^209
 @a^7156^32:11,52:4
 @a^7157^32:12,52:7
 @a^7158^32:6,52:4
+@a^7428^272:1
+@a^7429^272:3
 @a^7431^70:1
 @a^7432^50:2
 @a^7440^146:1,167:4,168:5
@@ -6845,6 +6853,8 @@ GoldScout-export 11^15bt4upgzil9^209
 @t^7156^13:711
 @t^7157^18:974
 @t^7158^9:492
+@t^7428^1:207
+@t^7429^2:112
 @t^7431^1:198
 @t^7432^2:243
 @t^7440^2:71
