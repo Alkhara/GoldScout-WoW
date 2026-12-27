@@ -1,4 +1,4 @@
-GoldScout-export 11^c9xh5qo7bo8s^2
+GoldScout-export 11^c9xh5qo7bo8s^3
 1525^2^0^5^6^1420^0.5216^0.4612^2^Muerto putrefacto^159:1:1,1378:1:1,2589:1:2^
 1530^7^0^10^11^1420^0.5204^0.2718^7^Anciano putrefacto^2589:3:5,3013:1:1,4604:2:2^
 1531^1^0^7^7^1420^0.5247^0.4652^1^Alma perdida^5571:1:1^
@@ -12,48 +12,85 @@ GoldScout-export 11^c9xh5qo7bo8s^2
 1660^2^0^8^8^1420^0.7941^0.2533^2^Guardaespaldas Escarlata^118:1:1,2589:2:2^
 1664^1^0^11^11^1420^0.7934^0.5598^1^Capitán Vachon^^
 1665^1^0^12^12^1420^0.7950^0.2567^1^Capitán Melrache^2589:1:1^
+250282^8^0^9^10^1420^0.1419^0.5371^8^Vidente Anca Vil^779:1:1,1415:1:1,1422:2:2^
+250283^8^0^9^11^1420^0.1424^0.5460^8^Atacante Anca Vil^779:3:3,1181:1:1^
+259431^1^0^12^12^1420^0.1154^0.6428^1^Rudolph Gelhardt^270435:1:1^
+259433^6^0^10^11^1420^0.1174^0.6166^6^Zelote mancillado^1181:1:1,1417:1:1,1419:1:1,2213:1:1,2589:2:3^
+259434^8^0^10^11^1420^0.1158^0.6375^8^Bracero mancillado^2589:2:3,2960:1:1,3013:1:1^
+260396^1^0^13^13^1420^0.0870^0.6024^1^Horror susurrante^268812:1:1^
+260428^5^0^10^12^1420^0.0958^0.6615^5^Rondador sombravalle^2589:2:3,4604:1:1,286259:1:1^
+260430^3^0^10^12^1420^0.0983^0.6533^3^Místico sombravalle^2589:2:3,2777:1:1,286259:1:1^
+260431^5^0^11^12^1420^0.0925^0.6152^5^Rondador sombravalle^4604:1:1^
+260432^3^0^11^12^1420^0.0939^0.6149^3^Místico sombravalle^286259:3:3^
+271080^1^0^10^10^1420^0.1589^0.5647^1^Remapestes^118:1:1,779:1:1,5523:1:1,5571:1:1^
 @i^118^Poción de curación menor
 @i^159^Agua de manantial refrescante
 @i^774^Malaquita
+@i^779^Concha lustrosa
+@i^1181^Pergamino de Espíritu
 @i^1378^Pantalones deshilachados
 @i^1411^Bastón seco
 @i^1413^Espada débil
+@i^1415^Marra de carpintero
+@i^1417^Hacha de batalla golpeada
+@i^1419^Botas de cuero desgastadas
 @i^1421^Capa de pellejo desgastada
+@i^1422^Guantes de cuero desgastados
 @i^1431^Pantalones de retales
 @i^1475^Glándula de veneno pequeña
 @i^1476^Miembro de araña partido
 @i^1513^Espada magna vieja
 @i^2075^Maza de sacerdote de protección contra la Escarcha
+@i^2213^Escudo grande desgastado
 @i^2589^Paño de lino
+@i^2777^Arco corto débil
 @i^2872^Veneno de nocturácnida sanguinaria
 @i^2875^Anillo con la insignia Escarlata
+@i^2960^Guantes de oficial
 @i^3013^Pergamino de Protección
 @i^3082^Calavera de Dargol
 @i^4604^Champiñón de bosque
 @i^5465^Pata de araña pequeña
+@i^5523^Percebe pequeño
 @i^5571^Faltriquera negra pequeña
 @i^6520^Capa de pionero
+@i^268812^Residuo de horror susurrante
+@i^270435^Cabeza de Rudolph Gelhardt
+@i^286259^Hueso con resplandor tenue
 @q^118^1:0:0
 @q^159^1:0:0
 @q^774^2:7:1
+@q^779^0:15:0
+@q^1181^1:0:0
 @q^1378^0:4:0
 @q^1411^0:2:0
 @q^1413^0:2:0
+@q^1415^0:2:0
+@q^1417^0:2:0
+@q^1419^0:4:0
 @q^1421^0:4:0
+@q^1422^0:4:0
 @q^1431^0:4:0
 @q^1475^1:7:1
 @q^1476^0:15:0
 @q^1513^0:2:0
 @q^2075^2:2:0
+@q^2213^0:4:0
 @q^2589^1:7:1
+@q^2777^0:2:0
 @q^2872^1:12:0
 @q^2875^1:12:0
+@q^2960^1:4:0
 @q^3013^1:0:0
 @q^3082^1:12:0
 @q^4604^1:0:0
 @q^5465^1:7:1
+@q^5523^1:7:0
 @q^5571^1:1:0
 @q^6520^1:4:0
+@q^268812^1:12:0
+@q^270435^1:12:0
+@q^286259^1:12:0
 @m^1420^Claros de Tirisfal
 @c^118^
 @c^858^
@@ -625,6 +662,17 @@ GoldScout-export 11^c9xh5qo7bo8s^2
 @a^1660^115:2
 @a^1664^235:1
 @a^1665^115:1
+@a^250282^202:7,222:1
+@a^250283^202:5,222:2,223:1
+@a^259431^242:1
+@a^259433^242:5,262:1
+@a^259434^242:6,262:2
+@a^260396^241:1
+@a^260428^241:1,261:3,262:1
+@a^260430^241:1,261:1,262:1
+@a^260431^241:5
+@a^260432^241:3
+@a^271080^223:1
 @t^1525^2:595
 @t^1530^4:112
 @t^1531^1:17
@@ -637,5 +685,15 @@ GoldScout-export 11^c9xh5qo7bo8s^2
 @t^1660^2:57
 @t^1664^1:84
 @t^1665^1:2
+@t^250282^7:101
+@t^250283^8:196
+@t^259433^5:549
+@t^259434^8:259
+@t^260428^5:302
+@t^260430^3:39
+@t^260431^3:151
+@t^260432^3:275
+@t^271080^1:22
 @r^1531^rare
+@r^271080^rare
 @l^0^esES
