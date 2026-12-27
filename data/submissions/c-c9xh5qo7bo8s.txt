@@ -1,4 +1,4 @@
-GoldScout-export 11^c9xh5qo7bo8s^3
+GoldScout-export 11^c9xh5qo7bo8s^4
 1525^2^0^5^6^1420^0.5216^0.4612^2^Muerto putrefacto^159:1:1,1378:1:1,2589:1:2^
 1530^7^0^10^11^1420^0.5204^0.2718^7^Anciano putrefacto^2589:3:5,3013:1:1,4604:2:2^
 1531^1^0^7^7^1420^0.5247^0.4652^1^Alma perdida^5571:1:1^
@@ -12,6 +12,8 @@ GoldScout-export 11^c9xh5qo7bo8s^3
 1660^2^0^8^8^1420^0.7941^0.2533^2^Guardaespaldas Escarlata^118:1:1,2589:2:2^
 1664^1^0^11^11^1420^0.7934^0.5598^1^Capitán Vachon^^
 1665^1^0^12^12^1420^0.7950^0.2567^1^Capitán Melrache^2589:1:1^
+249224^1^0^58^58^2482^0.3233^0.4637^1^Hijo de Tortolla^4555:1:1,4556:1:1^
+249230^1^0^58^59^2482^0.5949^0.4329^1^Sabueso profanador^4584:1:1^
 250282^8^0^9^10^1420^0.1419^0.5371^8^Vidente Anca Vil^779:1:1,1415:1:1,1422:2:2^
 250283^8^0^9^11^1420^0.1424^0.5460^8^Atacante Anca Vil^779:3:3,1181:1:1^
 259431^1^0^12^12^1420^0.1154^0.6428^1^Rudolph Gelhardt^270435:1:1^
@@ -22,6 +24,7 @@ GoldScout-export 11^c9xh5qo7bo8s^3
 260430^3^0^10^12^1420^0.0983^0.6533^3^Místico sombravalle^2589:2:3,2777:1:1,286259:1:1^
 260431^5^0^11^12^1420^0.0925^0.6152^5^Rondador sombravalle^4604:1:1^
 260432^3^0^11^12^1420^0.0939^0.6149^3^Místico sombravalle^286259:3:3^
+264570^2^0^60^60^2482^0.8063^0.3758^2^Adepta Endrina^^
 271080^1^0^10^10^1420^0.1589^0.5647^1^Remapestes^118:1:1,779:1:1,5523:1:1,5571:1:1^
 @i^118^Poción de curación menor
 @i^159^Agua de manantial refrescante
@@ -49,11 +52,16 @@ GoldScout-export 11^c9xh5qo7bo8s^3
 @i^2960^Guantes de oficial
 @i^3013^Pergamino de Protección
 @i^3082^Calavera de Dargol
+@i^4555^Cola escamada espesa
+@i^4556^Fragmento de concha moteada
+@i^4584^Pata de trofeo grande
 @i^4604^Champiñón de bosque
 @i^5465^Pata de araña pequeña
 @i^5523^Percebe pequeño
 @i^5571^Faltriquera negra pequeña
 @i^6520^Capa de pionero
+@i^8170^Cuero basto
+@i^8171^Pellejo basto
 @i^268812^Residuo de horror susurrante
 @i^270435^Cabeza de Rudolph Gelhardt
 @i^286259^Hueso con resplandor tenue
@@ -83,15 +91,21 @@ GoldScout-export 11^c9xh5qo7bo8s^3
 @q^2960^1:4:0
 @q^3013^1:0:0
 @q^3082^1:12:0
+@q^4555^0:15:0
+@q^4556^0:15:0
+@q^4584^0:15:0
 @q^4604^1:0:0
 @q^5465^1:7:1
 @q^5523^1:7:0
 @q^5571^1:1:0
 @q^6520^1:4:0
+@q^8170^1:7:1
+@q^8171^1:7:1
 @q^268812^1:12:0
 @q^270435^1:12:0
 @q^286259^1:12:0
 @m^1420^Claros de Tirisfal
+@m^2482^Monte Hyjal
 @c^118^
 @c^858^
 @c^929^
@@ -662,6 +676,8 @@ GoldScout-export 11^c9xh5qo7bo8s^3
 @a^1660^115:2
 @a^1664^235:1
 @a^1665^115:1
+@a^249224^186:1
+@a^249230^171:1
 @a^250282^202:7,222:1
 @a^250283^202:5,222:2,223:1
 @a^259431^242:1
@@ -672,6 +688,7 @@ GoldScout-export 11^c9xh5qo7bo8s^3
 @a^260430^241:1,261:1,262:1
 @a^260431^241:5
 @a^260432^241:3
+@a^264570^156:2
 @a^271080^223:1
 @t^1525^2:595
 @t^1530^4:112
@@ -685,6 +702,7 @@ GoldScout-export 11^c9xh5qo7bo8s^3
 @t^1660^2:57
 @t^1664^1:84
 @t^1665^1:2
+@t^249224^1:219
 @t^250282^7:101
 @t^250283^8:196
 @t^259433^5:549
@@ -693,7 +711,11 @@ GoldScout-export 11^c9xh5qo7bo8s^3
 @t^260430^3:39
 @t^260431^3:151
 @t^260432^3:275
+@t^264570^1:25
 @t^271080^1:22
+@s^249224^1^8170:1:1
+@s^249230^1^8171:1:1
+@s^249490^1^8170:1:2
 @r^1531^rare
 @r^271080^rare
 @l^0^esES
