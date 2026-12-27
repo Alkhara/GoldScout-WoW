@@ -1,4 +1,4 @@
-GoldScout-export 11^6st0cobbquds^71
+GoldScout-export 11^6st0cobbquds^72
 3^3^0^24^25^1431^0.2208^0.3816^3^Fleischfresser^1819:1:1,2589:1:3,2592:2:4^
 6^20^0^1^2^1429^0.4890^0.3599^20^Koboldgezücht^159:2:2,755:6:6,1364:1:1,1367:1:1,1368:1:1,1372:1:1,1374:2:2,2589:7:7,3363:3:3,3365:1:1,4536:2:2,247839:2:2^
 36^2^0^11^12^1436^0.4693^0.6692^2^Erntegolem^255007:1:1^
@@ -380,6 +380,9 @@ GoldScout-export 11^6st0cobbquds^71
 2611^1^0^42^42^1417^0.2215^0.4565^1^Fozruk^4469:1:1,8137:1:1^
 2624^1^0^40^40^1434^0.2483^0.2353^1^Gazban^4034:1:1^
 2635^1^0^38^38^1434^0.2160^0.1595^1^Alter Salzwasserkrokilisk^4105:1:1^
+2649^2^0^40^41^1425^0.2286^0.5812^2^Skalpierer der Witherbark^1520:1:1,4338:1:2,9259:1:1,213544:1:1,213546:1:1^
+2650^1^0^41^42^1425^0.2276^0.5827^1^Zelot der Witherbark^1520:1:1,9259:1:1^
+2651^1^0^43^43^1425^0.3206^0.5748^1^Balgabzieherin der Bleichborken^4338:1:1,9259:1:1^
 2714^1^0^35^35^1417^0.5256^0.6163^1^Kurier der Verlassenen^4482:1:1^
 2715^1^0^40^40^1418^0.2750^0.6003^1^Schläger der Staubspeier^4306:1:3^
 2716^6^0^40^41^1418^0.1129^0.7748^6^Wyrmjäger der Staubspeier^3966:1:1,4306:1:3,4630:3:3^
@@ -410,6 +413,7 @@ GoldScout-export 11^6st0cobbquds^71
 2906^4^0^35^37^1418^0.6632^0.2369^4^Krieger der Staubspeier^4306:1:3^
 2907^2^0^36^36^1418^0.6652^0.2318^2^Mystiker der Staubspeier^211269:2:2^
 2919^1^0^45^45^1418^0.2588^0.4647^1^Fam'retor-Wächter^4847:1:1^
+2927^2^0^43^43^1425^0.3002^0.5531^2^Heimtückische Eulenbestie^1645:1:1,5636:1:1,12207:2:2^
 2932^2^0^38^38^1418^0.3900^0.1630^2^Magregan Grubenschatten^4306:2:4,4635:1:1^
 2944^1^0^41^41^1418^0.5590^0.6073^1^Boss Tho'grun^4640:1:1^
 2946^3^0^44^44^1424^0.5171^0.5304^3^Helculars Marionette^^
@@ -1409,6 +1413,7 @@ GoldScout-export 11^6st0cobbquds^71
 @i^5573^Grüne Ledertasche
 @i^5574^Weiße Ledertasche
 @i^5635^Scharfe Klaue
+@i^5636^Zierliche Feder
 @i^5637^Großer Fangzahn
 @i^5784^Schleimige Murlocschuppe
 @i^5785^Dicke Murlocschuppe
@@ -1561,6 +1566,7 @@ GoldScout-export 11^6st0cobbquds^71
 @i^9238^Unbeschädigte Skarabäusschale
 @i^9247^Nagaschuppe der Hasskämme
 @i^9248^Geheimnisvolles Relikt
+@i^9259^Troll-Stammeshalskette
 @i^9260^Flüchtiger Rum
 @i^9286^Feldplattenrüstung der Verteidigung
 @i^9291^Feldplattengamaschen des Feuerschutzes
@@ -1631,6 +1637,7 @@ GoldScout-export 11^6st0cobbquds^71
 @i^12047^Spektralhalskette der Stärke
 @i^12184^Raptorfleisch
 @i^12202^Tigerfleisch
+@i^12207^Riesenei
 @i^12220^Intakte Elementararmschiene
 @i^13093^Rotglutring
 @i^13145^Riesiger Ogergürtel
@@ -2462,6 +2469,7 @@ GoldScout-export 11^6st0cobbquds^71
 @q^5573^1:1:0
 @q^5574^1:1:0
 @q^5635^1:7:1
+@q^5636^0:15:0
 @q^5637^1:7:1
 @q^5784^1:7:1
 @q^5785^1:7:1
@@ -2614,6 +2622,7 @@ GoldScout-export 11^6st0cobbquds^71
 @q^9238^1:12:0
 @q^9247^1:12:0
 @q^9248^1:12:0
+@q^9259^1:15:0
 @q^9260^1:0:0
 @q^9286^2:4:0
 @q^9291^2:4:0
@@ -2684,6 +2693,7 @@ GoldScout-export 11^6st0cobbquds^71
 @q^12047^2:4:0
 @q^12184^1:7:1
 @q^12202^1:7:1
+@q^12207^1:7:1
 @q^12220^1:12:0
 @q^13093^3:4:0
 @q^13145^3:4:0
@@ -2942,6 +2952,7 @@ GoldScout-export 11^6st0cobbquds^71
 @m^1418^Ödland
 @m^1420^Tirisfal
 @m^1424^Vorgebirge von Hillsbrad
+@m^1425^Hinterland
 @m^1426^Dun Morogh
 @m^1427^Sengende Schlucht
 @m^1429^Wald von Elwynn
@@ -4887,6 +4898,9 @@ GoldScout-export 11^6st0cobbquds^71
 @a^2611^184:1
 @a^2624^84:1
 @a^2635^64:1
+@a^2649^224:2
+@a^2650^224:1
+@a^2651^226:1
 @a^2714^250:1
 @a^2715^245:1
 @a^2716^282:2,302:3,322:1
@@ -4916,6 +4930,7 @@ GoldScout-export 11^6st0cobbquds^71
 @a^2906^92:1,93:3
 @a^2907^93:2
 @a^2919^185:1
+@a^2927^205:1,226:1
 @a^2932^67:2
 @a^2944^251:1
 @a^2946^210:3
