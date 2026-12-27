@@ -1,4 +1,4 @@
-GoldScout-export 11^gg6k7ipjxav3^87
+GoldScout-export 11^gg6k7ipjxav3^88
 69^11^0^2^2^1429^0.5130^0.4279^11^Timber Wolf^1366:1:1,2211:1:1,2672:2:2,4865:6:6,7073:4:4,7074:4:4^
 113^6^0^5^6^1429^0.4146^0.8661^6^Stonetusk Boar^769:2:2,771:2:2,3171:2:2^
 154^1^0^16^17^1436^0.5834^0.6443^1^Greater Fleshripper^4776:1:1,5114:1:1^
@@ -162,6 +162,9 @@ GoldScout-export 11^gg6k7ipjxav3^87
 7118^2^0^53^54^1448^0.3926^0.4658^2^Jaedenar Darkweaver^14047:1:2^
 7120^3^0^53^54^1448^0.3992^0.4781^3^Jaedenar Warlock^8952:1:1,13817:1:1,14047:1:1^
 7126^1^0^52^52^1448^0.3898^0.4593^1^Jaedenar Hunter^4583:1:1^
+7132^4^0^53^54^1448^0.4948^0.2563^4^Toxic Horror^4791:1:2,7070:1:1,7079:1:1,14962:1:1^
+7138^1^0^52^52^1448^0.4951^0.1463^1^Irontree Wanderer^8948:1:1,10286:1:1^
+7139^7^0^52^53^1448^0.5048^0.2024^7^Irontree Stomper^3821:1:1,8948:1:1^
 7156^6^0^53^54^1448^0.6268^0.0717^6^Deadwood Den Watcher^14047:1:2,21377:2:2^
 7157^5^0^54^55^1448^0.6296^0.0747^5^Deadwood Avenger^20741:2:2,21377:1:1^
 7158^8^0^53^54^1448^0.6261^0.0724^8^Deadwood Shaman^14047:1:1,21377:1:1^
@@ -470,6 +473,7 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @i^3818^Fadeleaf
 @i^3819^Wintersbite
 @i^3820^Stranglekelp
+@i^3821^Goldthorn
 @i^3827^Mana Potion
 @i^3864^Citrine
 @i^3918^Singing Crystal Shard
@@ -560,6 +564,7 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @i^6291^Raw Brilliant Smallfish
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
+@i^6303^Raw Slitherskin Mackerel
 @i^6308^Raw Bristle Whisker Catfish
 @i^6355^Sturdy Locked Chest
 @i^6358^Oily Blackmouth
@@ -579,8 +584,10 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @i^6826^Brilliant Scale
 @i^7068^Elemental Fire
 @i^7069^Elemental Air
+@i^7070^Elemental Water
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7079^Globe of Water
 @i^7098^Splintered Tusk
 @i^7410^Infiltrator Bracers of Magic
 @i^7433^Twilight Gloves of Intellect
@@ -717,6 +724,7 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @i^14433^Windchaser Woolies
 @i^14454^Highborne Cord
 @i^14790^Protector Buckler
+@i^14962^High Chief's Legguards of Agility
 @i^15150^Ghostwalker Pads of Arcane Wrath
 @i^15167^Imposing Bandana of the Bandit
 @i^15177^Potent Shoulders of Nature's Wrath
@@ -974,6 +982,7 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @q^3818^1:7:1
 @q^3819^1:7:1
 @q^3820^1:7:1
+@q^3821^1:7:1
 @q^3827^1:0:0
 @q^3864^2:7:1
 @q^3918^1:12:0
@@ -1064,6 +1073,7 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @q^6291^1:7:1
 @q^6300^0:15:0
 @q^6302^0:15:0
+@q^6303^1:7:1
 @q^6308^1:7:1
 @q^6355^1:15:0
 @q^6358^1:7:1
@@ -1083,8 +1093,10 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @q^6826^0:15:0
 @q^7068^1:7:1
 @q^7069^1:7:1
+@q^7070^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7079^1:7:1
 @q^7098^0:15:0
 @q^7410^2:4:0
 @q^7433^2:4:0
@@ -1221,6 +1233,7 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @q^14433^2:4:0
 @q^14454^2:4:0
 @q^14790^2:4:0
+@q^14962^2:4:0
 @q^15150^2:4:0
 @q^15167^2:4:0
 @q^15177^2:4:0
@@ -2204,6 +2217,9 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @a^7118^187:2
 @a^7120^187:2,188:1
 @a^7126^187:1
+@a^7132^89:1,109:1,110:2
+@a^7138^49:1
+@a^7139^49:1,70:3,89:1,90:2
 @a^7156^32:6
 @a^7157^32:5
 @a^7158^32:8
@@ -2393,6 +2409,9 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @t^7118^2:45
 @t^7120^3:166
 @t^7126^1:38
+@t^7132^4:470
+@t^7138^1:13
+@t^7139^6:291
 @t^7156^6:90
 @t^7157^5:176
 @t^7158^8:223
@@ -2474,7 +2493,7 @@ GoldScout-export 11^gg6k7ipjxav3^87
 @f^1445^0^204^191^4603:50:50,6355:1:1,6358:19:19,6359:26:26,6362:108:108^231:204
 @f^1446^0^2^228^13754:1:1,21228:1:1^174:2
 @f^1447^0^28^229^4603:9:9,6359:3:3,6362:6:6,7973:4:4,13422:2:4,13754:1:1,13755:1:1,13875:2:2^169:1,170:27
-@f^1453^0^86^121^6289:49:49,6291:19:19,6308:14:14,6361:4:4^224:4,253:37,273:3,291:42
+@f^1453^0^87^121^6289:49:49,6291:19:19,6303:1:1,6308:14:14,6361:4:4^224:5,253:37,273:3,291:42
 @f^2548^0^141^150^4603:21:21,6308:5:5,6358:19:19,6359:20:20,6362:60:60,8365:2:2,21151:1:1,21153:12:12,21228:1:1^117:2,131:9,152:5,195:3,216:13,232:5,294:104
 @s^686^2^2319:1:1,4234:1:1
 @s^5224^1^4304:1:2
