@@ -1,4 +1,4 @@
-GoldScout-export 11^auarvwp93q5v^15
+GoldScout-export 11^auarvwp93q5v^16
 38^4^0^3^4^1429^0.5407^0.4527^4^Rohling der Defias^752:2:2^
 206^231^0^29^30^1431^0.6008^0.7982^231^Faulreißer der Nachtheuler^897:2:2,929:5:5,1205:5:5,1478:3:3,1756:1:1,1761:1:1,1782:2:2,1826:2:2,3203:1:1,3381:1:1,3385:6:6,3770:9:9,4049:1:1,5002:1:1,5635:11:11,5637:8:8,6395:1:1,6397:1:1,7406:1:1,10408:1:1,12019:1:1,248687:1:1,248688:1:1^
 215^1^0^25^25^1431^0.5859^0.7293^1^Nachtläufer der Defias^2592:1:2^
@@ -94,6 +94,10 @@ GoldScout-export 11^auarvwp93q5v^15
 253201^1^0^0^0^1414^0.0000^0.0000^0^^280010:1:2^
 253214^4^0^0^0^1414^0.0000^0.0000^0^^3948:1:1,4588:2:2,8146:1:1,12184:1:1,20015:2:2^
 253215^3^0^0^0^1414^0.0000^0.0000^0^^4588:1:1,12184:1:1,15986:1:1^
+260326^1^0^0^0^0^0.0000^0.0000^0^^270865:1:1,273028:1:1^
+260799^2^0^0^0^0^0.0000^0.0000^0^^1697:1:1,3685:1:1,5635:1:1^
+260800^3^0^0^0^0^0.0000^0.0000^0^^3180:1:1,3380:1:1,3685:1:1,5635:1:1^
+260801^1^0^0^0^0^0.0000^0.0000^0^^1759:1:1,3685:1:1^
 261779^1^0^0^0^1414^0.0000^0.0000^0^^10286:1:1^
 261786^1^0^0^0^1414^0.0000^0.0000^0^^4588:1:1,8082:1:1^
 261809^1^0^0^0^1414^0.0000^0.0000^0^^273128:1:1,280024:1:1^
@@ -122,11 +126,13 @@ GoldScout-export 11^auarvwp93q5v^15
 @i^1478^Rolle des Schutzes II
 @i^1529^Jade
 @i^1645^Mondbeerensaft
+@i^1697^Beißender Raptorzahn
 @i^1705^Geringer Mondstein
 @i^1748^Gekettelte Armschienen
 @i^1750^Gekettelte Handschuhe
 @i^1753^Gekettelte Weste
 @i^1756^Verstärkte Kettenarmschienen
+@i^1759^Verstärkte Kettenhose
 @i^1761^Verstärkte Kettenweste
 @i^1777^Brokatschulterpolster
 @i^1782^Kreuznahtumhang
@@ -152,12 +158,15 @@ GoldScout-export 11^auarvwp93q5v^15
 @i^2926^Kopf von Bazil Thredd
 @i^3039^Kurzer Aschenbogen
 @i^3041^Donnerbüchse Magierauge
+@i^3180^Gesprenkelte Raptorschuppe
 @i^3203^Handfester Dreiecksstreitkolben
+@i^3380^Kreuznahtgürtel
 @i^3381^Kreuznahtarmschienen
 @i^3385^Geringer Manatrank
 @i^3628^Hand von Dextren Ward
 @i^3630^Targorrs Kopf
 @i^3671^Lebloser Schädel
+@i^3685^Raptorei
 @i^3770^Hammelkoteletts
 @i^3801^Gehärtete Lederstiefel
 @i^3806^Gehärtete Lederschulterpolster
@@ -299,6 +308,8 @@ GoldScout-export 11^auarvwp93q5v^15
 @i^252818^Muster: Lederhelm des Sturmreiters
 @i^252918^Muster: Panzerstulpen des Pirschers
 @i^262890^Versiegelte Verfügung des Fachmanns
+@i^270865^Relikt der Titanen
+@i^273028^Reliquiarmantelung
 @i^273120^Bauplan: Saatenkreuzer
 @i^273128^Funke des Schöpfers
 @i^273805^Blackrockharnisch
@@ -327,11 +338,13 @@ GoldScout-export 11^auarvwp93q5v^15
 @q^1478^1:0:0
 @q^1529^2:7:1
 @q^1645^1:0:0
+@q^1697^0:15:0
 @q^1705^2:7:1
 @q^1748^0:4:0
 @q^1750^0:4:0
 @q^1753^0:4:0
 @q^1756^0:4:0
+@q^1759^0:4:0
 @q^1761^0:4:0
 @q^1777^0:4:0
 @q^1782^0:4:0
@@ -357,12 +370,15 @@ GoldScout-export 11^auarvwp93q5v^15
 @q^2926^1:12:0
 @q^3039^2:2:0
 @q^3041^2:2:0
+@q^3180^0:15:0
 @q^3203^3:2:0
+@q^3380^0:4:0
 @q^3381^0:4:0
 @q^3385^1:0:0
 @q^3628^1:12:0
 @q^3630^1:12:0
 @q^3671^0:15:0
+@q^3685^1:7:1
 @q^3770^1:0:0
 @q^3801^0:4:0
 @q^3806^0:4:0
@@ -504,6 +520,8 @@ GoldScout-export 11^auarvwp93q5v^15
 @q^252818^3:9:0
 @q^252918^3:9:0
 @q^262890^3:0:0
+@q^270865^1:12:0
+@q^273028^3:4:0
 @q^273120^2:9:0
 @q^273128^2:15:1
 @q^273805^3:4:0
