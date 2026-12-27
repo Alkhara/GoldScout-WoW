@@ -1,5 +1,9 @@
-GoldScout-export 11^h1ssf9dljoaf^75
+GoldScout-export 11^h1ssf9dljoaf^77
+6^14^0^1^2^1429^0.5001^0.3596^14^Kobold Vermin^159:1:1,755:1:1,1370:2:2,1378:1:1,2589:9:9,4536:1:1,247834:1:1^
+69^10^0^2^2^1429^0.5196^0.4046^10^Timber Wolf^750:7:7,1374:1:1,1380:1:1,2672:1:1,4865:2:2,7073:4:4,7074:5:5^
 114^3^0^14^15^1436^0.3755^0.5100^3^Harvest Watcher^732:2:2,814:1:1,4363:1:1^
+257^4^0^3^3^1429^0.5077^0.3564^4^Kobold Worker^1380:1:1,2589:3:3^
+299^3^0^1^1^1429^0.5051^0.4147^3^Young Wolf^750:1:1,1376:1:1,2210:1:1,2672:1:1,4865:1:1,7073:2:2^
 1529^10^0^9^10^1420^0.7671^0.6094^10^Bleeding Horror^1415:1:1,1418:1:1,2589:1:2^
 1532^8^0^10^11^1420^0.7626^0.5933^8^Wandering Spirit^118:1:1^
 1547^1^0^6^6^1420^0.6681^0.5617^1^Decrepit Darkhound^2672:1:1,278243:1:1^
@@ -372,6 +376,8 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @i^727^Notched Shortsword of Intellect
 @i^730^Murloc Eye
 @i^732^Okra
+@i^750^Tough Wolf Meat
+@i^755^Melted Candle
 @i^765^Silverleaf
 @i^768^Lumberjack Axe
 @i^769^Chunk of Boar Meat
@@ -404,6 +410,7 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
 @i^1377^Frayed Gloves
+@i^1378^Frayed Pants
 @i^1380^Frayed Robe
 @i^1412^Crude Bastard Sword
 @i^1413^Feeble Sword
@@ -859,6 +866,7 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^211854^Scroll: OMIT KESA
 @i^211855^Scroll: STHENIC LUNATE
+@i^247834^Nibbled-On Book
 @i^248682^Waylaid Crate: Apprentice Herbs
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248684^Waylaid Crate: Apprentice Textiles
@@ -931,6 +939,8 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @q^727^2:2:0
 @q^730^1:7:1
 @q^732^1:12:0
+@q^750^1:12:0
+@q^755^0:15:0
 @q^765^1:7:1
 @q^768^1:2:0
 @q^769^1:7:1
@@ -963,6 +973,7 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @q^1374^0:4:0
 @q^1376^0:4:0
 @q^1377^0:4:0
+@q^1378^0:4:0
 @q^1380^0:4:0
 @q^1412^0:2:0
 @q^1413^0:2:0
@@ -1418,6 +1429,7 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @q^211787^1:0:0
 @q^211854^1:0:0
 @q^211855^1:0:0
+@q^247834^1:15:0
 @q^248682^1:0:1
 @q^248683^1:0:1
 @q^248684^1:0:1
@@ -1489,6 +1501,7 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
+@m^1429^Elwynn Forest
 @m^1432^Loch Modan
 @m^1436^Westfall
 @m^1440^Ashenvale
@@ -3804,7 +3817,11 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @c^285280^
 @c^285281^
 @c^286152^
+@a^6^149:9,150:5
+@a^69^150:5,170:5
 @a^114^207:3
+@a^257^149:1,150:3
+@a^299^149:1,170:2
 @a^1529^235:5,255:5
 @a^1532^235:7,255:1
 @a^1547^233:1
@@ -4141,7 +4158,11 @@ GoldScout-export 11^h1ssf9dljoaf^75
 @a^276415^269:3,289:1
 @a^276416^269:1
 @a^277882^13:1
+@t^6^12:288
+@t^69^10:258
 @t^114^1:50
+@t^257^4:52
+@t^299^3:38
 @t^1529^10:276
 @t^1532^8:280
 @t^1547^1:206

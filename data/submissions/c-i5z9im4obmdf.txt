@@ -1,4 +1,4 @@
-GoldScout-export 11^i5z9im4obmdf^31
+GoldScout-export 11^i5z9im4obmdf^32
 587^1^0^33^34^1434^0.2896^0.1957^1^Bloodscalp Warrior^2744:1:1^
 588^11^0^34^35^1434^0.2474^0.1231^11^Bloodscalp Scout^1708:1:1,1710:1:1,2725:1:1,2749:2:2,4306:5:8^
 595^6^0^34^35^1434^0.2463^0.1191^6^Bloodscalp Hunter^2749:1:1,3816:1:1^
@@ -111,7 +111,10 @@ GoldScout-export 11^i5z9im4obmdf^31
 259052^12^0^38^39^2548^0.5683^0.5912^12^Rog'mar Poacher^4306:6:12^
 259054^1^0^38^38^2548^0.5819^0.5232^1^Wildplains Patriarch^266888:1:1^
 259055^11^0^38^39^2548^0.5856^0.5405^11^Wildplains Huntress^1686:2:2,1688:5:5,248691:1:1,266888:7:7^
+259267^3^0^37^37^2548^0.5062^0.8297^3^Plains Coyote^4582:1:1,271432:3:3^
 262037^5^0^37^38^2548^0.6036^0.8458^5^Roosting Duskbat^11394:4:4,268632:3:3^
+262473^8^0^39^40^2548^0.2987^0.7129^8^Cinderscale Whelp^4460:3:3,6444:4:4,7909:1:1^
+262477^4^0^41^42^2548^0.2951^0.7222^4^Cinderscale Warrior^^
 263307^3^0^37^38^2548^0.6134^0.6044^3^Glade Viper^6444:2:2,6826:1:1^
 263343^1^0^37^38^2548^0.6146^0.5942^1^Low Plains Buzzard^1464:1:1,12037:1:1^
 263348^5^0^37^38^2548^0.6468^0.6065^5^Roving Tallstrider^5116:4:4,5829:1:1,11418:1:1,271778:1:1^
@@ -200,11 +203,13 @@ GoldScout-export 11^i5z9im4obmdf^31
 @i^4304^Thick Leather
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
+@i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
 @i^4496^Small Brown Pouch
 @i^4536^Shiny Red Apple
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4582^Soft Bushy Tail
 @i^4585^Dripping Spider Mandible
 @i^4634^Iron Lockbox
 @i^4719^Nightsky Cloak
@@ -253,6 +258,10 @@ GoldScout-export 11^i5z9im4obmdf^31
 @i^7428^Shadowcat Hide
 @i^7462^Knight's Girdle of the Knight
 @i^7610^Aurora Sphere
+@i^7909^Aquamarine
+@i^8165^Worn Dragonscale
+@i^8169^Thick Hide
+@i^8368^Thick Wolfhide
 @i^8748^Double Mail Coif
 @i^9875^Sorcerer Sash of Frozen Wrath
 @i^9885^Huntsman's Boots of the Beast
@@ -304,6 +313,7 @@ GoldScout-export 11^i5z9im4obmdf^31
 @i^268344^Saltwater Murloc Eye
 @i^268345^Sand Crawler Meat
 @i^268632^Beast Entrails
+@i^271432^Coyote Pelt
 @i^271778^Intact Tallstrider Beak
 @i^277190^Fang of Githyiss
 @i^277957^Primitive Key
@@ -392,11 +402,13 @@ GoldScout-export 11^i5z9im4obmdf^31
 @q^4304^1:7:1
 @q^4306^1:7:1
 @q^4338^1:7:1
+@q^4460^0:15:0
 @q^4461^1:7:1
 @q^4496^1:1:0
 @q^4536^1:0:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4582^1:12:0
 @q^4585^0:15:0
 @q^4634^2:15:0
 @q^4719^2:4:0
@@ -445,6 +457,10 @@ GoldScout-export 11^i5z9im4obmdf^31
 @q^7428^1:7:1
 @q^7462^2:4:0
 @q^7610^2:4:0
+@q^7909^2:7:1
+@q^8165^1:7:1
+@q^8169^1:7:1
+@q^8368^1:7:1
 @q^8748^0:4:0
 @q^9875^2:4:0
 @q^9885^2:4:0
@@ -496,6 +512,7 @@ GoldScout-export 11^i5z9im4obmdf^31
 @q^268344^1:12:0
 @q^268345^1:12:0
 @q^268632^1:12:0
+@q^271432^1:12:0
 @q^271778^1:12:0
 @q^277190^1:12:0
 @q^277957^1:12:0
@@ -1386,7 +1403,10 @@ GoldScout-export 11^i5z9im4obmdf^31
 @a^259052^230:4,231:1,251:7
 @a^259054^211:1
 @a^259055^211:4,212:2,231:5
+@a^259267^329:1,330:2
 @a^262037^332:4,352:1
+@a^262473^266:1,285:4,286:3
+@a^262477^285:4
 @a^263307^232:1,251:1,252:1
 @a^263343^232:1
 @a^263348^233:3,251:1,252:1
@@ -1470,7 +1490,10 @@ GoldScout-export 11^i5z9im4obmdf^31
 @t^259052^11:608
 @t^259054^1:32
 @t^259055^9:964
+@t^259267^3:480
 @t^262037^4:148
+@t^262473^7:288
+@t^262477^4:309
 @t^263307^3:682
 @t^263348^5:496
 @f^1411^0^1^151^6303:1:1^329:1
@@ -1505,7 +1528,10 @@ GoldScout-export 11^i5z9im4obmdf^31
 @s^258331^2^4234:1:1,4304:1:1
 @s^259054^4^4234:3:3,4304:1:1
 @s^259055^19^4234:13:13,4304:6:6
+@s^259267^3^4304:2:2,8368:1:1
 @s^262037^5^4234:4:4,4304:1:1
+@s^262473^7^4234:2:2,4304:4:4,8165:1:1
+@s^262477^4^4234:1:1,4304:2:2,8169:1:1
 @s^263307^13^4234:9:9,4304:4:4
 @s^263348^8^4234:6:6,4235:1:1,4304:1:1
 @r^5798^rareelite

@@ -1,4 +1,4 @@
-GoldScout-export 9^okczai7ngr1z^28
+GoldScout-export 9^okczai7ngr1z^29
 1501^4^0^1^1^1420^0.3282^0.6461^4^Mindless Zombie^2589:1:1,3363:1:1^
 1502^5^0^1^2^1420^0.3251^0.6540^5^Wretched Zombie^^
 1504^10^0^2^3^1420^0.2876^0.5939^10^Young Night Web Spider^828:1:1,1370:1:1,1476:3:3,2211:1:1,2652:1:1,2654:1:1,7100:5:5,7101:3:3^
@@ -170,11 +170,11 @@ GoldScout-export 9^okczai7ngr1z^28
 3630^2^0^15^16^1414^0.5191^0.5522^2^Deviate Coiler^6444:1:1,6445:1:1,15491:1:1^
 3631^2^0^16^17^1414^0.5248^0.5472^2^Deviate Stinglash^6444:1:1,6445:1:1,6470:1:1,211784:1:1^
 3632^5^0^15^16^1414^0.5196^0.5495^5^Deviate Creeper^3180:2:2,4292:1:1,5124:2:2^
-3633^14^0^16^17^1414^0.5250^0.5467^14^Deviate Slayer^3180:4:4,5124:10:10,5635:1:1,6470:2:2^
+3633^20^0^16^17^1414^0.5249^0.5466^20^Deviate Slayer^3180:6:6,5124:13:13,5635:1:1,6470:3:3,6471:1:1,14025:1:1^
 3634^1^0^17^17^1414^0.5235^0.5507^1^Deviate Stalker^5124:1:1^
 3636^1^0^0^0^0^0.0000^0.0000^0^^5124:1:1^
 3637^2^0^0^0^0^0.0000^0.0000^0^^5124:2:2^
-3638^6^0^16^17^1414^0.5240^0.5480^6^Devouring Ectoplasm^1811:1:1,3669:3:3,3670:1:1,3676:1:1,248683:1:1^
+3638^12^0^16^17^1414^0.5247^0.5480^12^Devouring Ectoplasm^1766:1:1,1811:1:1,2764:1:1,3669:3:3,3670:1:1,3674:2:2,3676:2:2,6464:6:6,248683:1:1^
 3655^1^0^18^18^1414^0.5181^0.5489^1^Mad Magglish^2589:1:2,5334:1:1^
 3680^3^0^1^1^1414^0.5222^0.5479^3^Serpentbloom Snake^^
 4127^9^0^15^16^1413^0.5096^0.3564^9^Hecklefang Hyena^3299:1:1,3301:7:7,5635:1:1,15304:1:1^
@@ -371,6 +371,7 @@ GoldScout-export 9^okczai7ngr1z^28
 @i^3635^Maggot Eye's Paw
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
+@i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
 @i^3820^Stranglekelp
 @i^3827^Mana Potion
@@ -471,7 +472,9 @@ GoldScout-export 9^okczai7ngr1z^28
 @i^6362^Raw Rockscale Cod
 @i^6444^Forked Tongue
 @i^6445^Brittle Molting
+@i^6464^Wailing Essence
 @i^6470^Deviate Scale
+@i^6471^Perfect Deviate Scale
 @i^6506^Infantry Boots
 @i^6509^Infantry Belt
 @i^6513^Disciple's Sash
@@ -495,6 +498,7 @@ GoldScout-export 9^okczai7ngr1z^28
 @i^9771^Greenweave Gloves of the Owl
 @i^9789^Raider's Legguards of the Owl
 @i^12223^Meaty Bat Wing
+@i^14025^Mystic's Belt
 @i^14088^Beaded Cloak
 @i^14097^Native Pants of Magic
 @i^14113^Aboriginal Sash of the Whale
@@ -713,6 +717,7 @@ GoldScout-export 9^okczai7ngr1z^28
 @q^3635^1:12:0
 @q^3669^0:15:0
 @q^3670^0:15:0
+@q^3674^0:15:0
 @q^3676^0:15:0
 @q^3820^1:7:1
 @q^3827^1:0:0
@@ -813,7 +818,9 @@ GoldScout-export 9^okczai7ngr1z^28
 @q^6362^1:7:1
 @q^6444^0:15:0
 @q^6445^0:15:0
+@q^6464^1:0:0
 @q^6470^1:7:1
+@q^6471^1:7:1
 @q^6506^1:4:0
 @q^6509^1:4:0
 @q^6513^1:4:0
@@ -837,6 +844,7 @@ GoldScout-export 9^okczai7ngr1z^28
 @q^9771^2:4:0
 @q^9789^2:4:0
 @q^12223^1:7:1
+@q^14025^2:4:0
 @q^14088^1:4:0
 @q^14097^2:4:0
 @q^14113^2:4:0
@@ -1823,9 +1831,9 @@ GoldScout-export 9^okczai7ngr1z^28
 @a^3630^230:2
 @a^3631^210:2
 @a^3632^210:1,230:4
-@a^3633^210:14
+@a^3633^210:20
 @a^3634^230:1
-@a^3638^210:5,230:1
+@a^3638^210:9,230:3
 @a^3655^210:1
 @a^3680^210:2,230:1
 @a^4127^71:2,149:3,169:4

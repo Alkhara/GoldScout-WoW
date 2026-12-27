@@ -1,4 +1,4 @@
-GoldScout-export 11^1srexrtxw1a0^49
+GoldScout-export 11^1srexrtxw1a0^50
 6^22^0^1^2^1429^0.4941^0.3620^22^Kobold Vermin^159:1:1,755:5:5,1366:2:2,1370:1:1,1376:1:1,1378:1:1,2589:8:8,2650:1:1,2653:1:1,4536:1:1,247834:1:1,247839:7:7^
 30^2^0^5^5^1429^0.3930^0.6971^2^Forest Spider^1476:2:2,2590:1:1^
 36^13^0^11^12^1436^0.5082^0.3363^13^Harvest Golem^732:4:4,814:3:3,816:1:1,1274:5:5,211780:1:1,255007:5:5,255010:1:1^
@@ -192,6 +192,11 @@ GoldScout-export 11^1srexrtxw1a0^49
 7156^16^0^53^54^1448^0.6243^0.0910^16^Deadwood Den Watcher^3950:1:1,4426:1:1,14047:4:5,15281:1:1,21377:7:7,248712:1:1^
 7157^13^0^54^55^1448^0.6223^0.0883^13^Deadwood Avenger^8953:1:1,12002:1:1,13446:1:1,14047:1:2,15654:1:1,20741:1:1,21377:5:5^
 7158^19^0^53^54^1448^0.6186^0.0895^19^Deadwood Shaman^3970:1:1,8953:2:2,14047:6:9,15752:2:2,21377:5:5^
+7438^6^0^57^58^1452^0.6717^0.3808^6^Winterfall Ursa^14047:1:2^
+7439^4^0^56^57^1452^0.6720^0.3689^4^Winterfall Shaman^8953:1:1,14047:2:3^
+7440^12^0^55^56^1452^0.3434^0.3680^12^Winterfall Den Watcher^8766:1:1,14047:3:3,15747:1:1^
+7441^6^0^54^55^1452^0.3202^0.3683^6^Winterfall Totemic^8953:1:1^
+7442^9^0^53^54^1452^0.3201^0.3644^9^Winterfall Pathfinder^8766:1:1,12771:1:1,12820:1:1,14047:2:3,14855:1:1^
 7449^11^0^57^59^1452^0.5958^0.2331^11^Chillwind Ravager^6444:5:5,6826:3:3,12444:8:8^
 7451^2^0^54^55^1452^0.5522^0.3076^2^Raging Owlbeast^12207:2:2,15420:1:1^
 7457^1^0^53^55^1452^0.4426^0.3987^1^Rogue Ice Thistle^^
@@ -708,7 +713,9 @@ GoldScout-export 11^1srexrtxw1a0^49
 @i^12366^Thick Yeti Fur
 @i^12444^Uncracked Chillwind Horn
 @i^12662^Demonic Rune
+@i^12771^Empty Firewater Flask
 @i^12803^Living Essence
+@i^12820^Winterfall Firewater
 @i^12977^Magefist Gloves
 @i^13194^Felstone Field Cauldron Key
 @i^13422^Stonescale Eel
@@ -745,6 +752,7 @@ GoldScout-export 11^1srexrtxw1a0^49
 @i^14665^Keeper's Cloak
 @i^14802^Bloodlust Gauntlets
 @i^14833^Tyrant's Gauntlets
+@i^14855^Vanguard Gauntlets
 @i^14905^Brutish Gauntlets of the Owl
 @i^14909^Brutish Shoulders of Magic
 @i^14943^Warbringer's Belt of the Prophet
@@ -757,6 +765,7 @@ GoldScout-export 11^1srexrtxw1a0^49
 @i^15654^Merciless Belt of Stamina
 @i^15656^Merciless Epaulets of Spirit
 @i^15738^Pattern: Heavy Scorpid Gauntlets
+@i^15747^Pattern: Frostsaber Leggings
 @i^15748^Pattern: Heavy Scorpid Leggings
 @i^15752^Pattern: Living Leggings
 @i^15893^Prospector's Buckler
@@ -1217,7 +1226,9 @@ GoldScout-export 11^1srexrtxw1a0^49
 @q^12366^1:12:0
 @q^12444^1:12:0
 @q^12662^2:7:1
+@q^12771^1:12:0
 @q^12803^2:7:1
+@q^12820^1:0:0
 @q^12977^3:4:0
 @q^13194^1:12:0
 @q^13422^1:7:1
@@ -1254,6 +1265,7 @@ GoldScout-export 11^1srexrtxw1a0^49
 @q^14665^2:4:0
 @q^14802^2:4:0
 @q^14833^2:4:0
+@q^14855^2:4:0
 @q^14905^2:4:0
 @q^14909^2:4:0
 @q^14943^2:4:0
@@ -1266,6 +1278,7 @@ GoldScout-export 11^1srexrtxw1a0^49
 @q^15654^2:4:0
 @q^15656^2:4:0
 @q^15738^2:9:0
+@q^15747^2:9:0
 @q^15748^2:9:0
 @q^15752^3:9:0
 @q^15893^2:4:0
@@ -2243,6 +2256,11 @@ GoldScout-export 11^1srexrtxw1a0^49
 @a^7156^32:11,52:5
 @a^7157^32:10,52:3
 @a^7158^32:11,52:8
+@a^7438^153:6
+@a^7439^153:4
+@a^7440^146:11,153:1
+@a^7441^146:6
+@a^7442^126:1,146:8
 @a^7449^91:3,92:6,111:2
 @a^7451^111:1,130:1
 @a^7457^148:1
@@ -2421,6 +2439,10 @@ GoldScout-export 11^1srexrtxw1a0^49
 @t^7156^5:832
 @t^7157^3:98
 @t^7158^4:126
+@t^7439^3:514
+@t^7440^9:303
+@t^7441^6:470
+@t^7442^8:408
 @t^7449^10:565
 @t^7451^2:73
 @t^7458^27:1748
