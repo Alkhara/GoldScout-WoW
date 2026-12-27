@@ -1,4 +1,4 @@
-GoldScout-export 11^7oprw2nmboz6^42
+GoldScout-export 11^7oprw2nmboz6^43
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13964:1:1,16667:1:1,19276:1:1^
 2648^1^0^50^51^1425^0.5956^0.8033^1^Vilebranch Aman'zasi Guard^9259:1:1^
 2680^1^0^47^47^1425^0.4668^0.6477^1^Vilebranch Wolf Pup^12208:1:1^
@@ -16,9 +16,11 @@ GoldScout-export 11^7oprw2nmboz6^42
 7044^17^0^50^52^1428^0.8852^0.3895^17^Black Drake^4460:2:2,4557:1:1^
 7045^1^0^54^55^1428^0.5579^0.5933^1^Scalding Drake^^
 7047^11^0^51^52^1428^0.8851^0.3990^11^Black Broodling^8146:1:1^
-7100^1^0^52^52^1448^0.5504^0.2021^1^Warpwood Moss Flayer^8838:1:1^
-7138^1^0^52^52^1448^0.5418^0.2204^1^Irontree Wanderer^^
-7139^1^0^53^53^1448^0.5281^0.2200^1^Irontree Stomper^8766:1:1,13464:1:1^
+7100^15^0^52^53^1448^0.5772^0.1987^15^Warpwood Moss Flayer^3821:1:1,8838:2:2,8948:1:1,10286:6:6,248699:1:1^
+7101^13^0^53^54^1448^0.5819^0.1997^13^Warpwood Shredder^8846:1:1,10286:2:2,12803:1:1,13443:1:1,13446:1:1^
+7132^42^0^53^54^1448^0.4984^0.2513^42^Toxic Horror^4791:20:63,7070:5:5,7079:16:16,7080:10:10,15642:1:1,281017:1:1^
+7138^10^0^52^53^1448^0.5016^0.2193^10^Irontree Wanderer^8766:1:1,8838:1:1,8839:1:1,10286:1:1,13446:2:2^
+7139^39^0^52^53^1448^0.5100^0.2258^39^Irontree Stomper^3819:1:1,3821:1:1,8766:1:1,8838:1:1,8839:1:1,10286:10:10,13443:2:2,13464:1:1,281015:1:1^
 7271^4^0^0^0^0^0.0000^0.0000^0^^4018:1:1,9242:1:1,15632:1:1,18082:2:2,252870:1:1,252871:1:1,274642:2:2^
 7272^2^0^0^0^0^0.0000^0.0000^0^^1520:1:1,254096:1:1,274638:1:1,274641:1:1^
 7273^4^0^0^0^0^0.0000^0.0000^0^^2608:1:1,5516:1:1,7973:1:1,9467:1:1,274657:3:3^
@@ -230,7 +232,9 @@ GoldScout-export 11^7oprw2nmboz6^42
 @i^2608^Threshadon Ambergris
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
+@i^3819^Wintersbite
 @i^3820^Stranglekelp
+@i^3821^Goldthorn
 @i^3857^Coal
 @i^3928^Superior Healing Potion
 @i^3944^Twill Belt
@@ -262,6 +266,7 @@ GoldScout-export 11^7oprw2nmboz6^42
 @i^4603^Raw Spotted Yellowtail
 @i^4608^Raw Black Truffle
 @i^4787^Burning Pitch
+@i^4791^Enchanted Water
 @i^5133^Seeping Gizzard
 @i^5516^Threshadon Fang
 @i^5759^Thorium Lockbox
@@ -314,6 +319,8 @@ GoldScout-export 11^7oprw2nmboz6^42
 @i^8766^Morning Glory Dew
 @i^8831^Purple Lotus
 @i^8838^Sungrass
+@i^8839^Blindweed
+@i^8846^Gromsblood
 @i^8932^Alterac Swiss
 @i^8948^Dried King Bolete
 @i^8950^Homemade Cherry Pie
@@ -375,6 +382,7 @@ GoldScout-export 11^7oprw2nmboz6^42
 @i^12712^Warosh's Mojo
 @i^12735^Frayed Abomination Stitching
 @i^12753^Skin of Shadow
+@i^12803^Living Essence
 @i^12808^Essence of Undeath
 @i^12811^Righteous Orb
 @i^12835^Plans: Annihilator
@@ -455,6 +463,7 @@ GoldScout-export 11^7oprw2nmboz6^42
 @i^15417^Devilsaur Leather
 @i^15433^Peerless Armor of the Gorilla
 @i^15632^Formidable Cape of the Channeler
+@i^15642^Ironhide Greaves of the Owl
 @i^15660^Impenetrable Breastplate of the Beast
 @i^15665^Impenetrable Legguards of the Bandit
 @i^15683^Triumphant Girdle of the Wolf
@@ -583,6 +592,7 @@ GoldScout-export 11^7oprw2nmboz6^42
 @i^279302^Pattern: Outlaw's Collar
 @i^279492^Boots of Gentle Rain
 @i^279513^Dream's Divide
+@i^281015^Scroll: DOST OREM
 @i^281016^Scroll: FORGOT HOOF THUD
 @i^281017^Scroll: KEEP CLEF FOCI
 @i^281018^Scroll: RARE SERVICHI RADAR
@@ -596,7 +606,9 @@ GoldScout-export 11^7oprw2nmboz6^42
 @q^2608^0:15:0
 @q^3669^0:15:0
 @q^3676^0:15:0
+@q^3819^1:7:1
 @q^3820^1:7:1
+@q^3821^1:7:1
 @q^3857^1:7:1
 @q^3928^1:0:0
 @q^3944^0:4:0
@@ -628,6 +640,7 @@ GoldScout-export 11^7oprw2nmboz6^42
 @q^4603^1:7:1
 @q^4608^1:0:0
 @q^4787^0:15:0
+@q^4791^1:0:0
 @q^5133^0:15:0
 @q^5516^0:2:0
 @q^5759^2:15:0
@@ -680,6 +693,8 @@ GoldScout-export 11^7oprw2nmboz6^42
 @q^8766^1:0:0
 @q^8831^1:7:1
 @q^8838^1:7:1
+@q^8839^1:7:1
+@q^8846^1:7:1
 @q^8932^1:0:0
 @q^8948^1:0:0
 @q^8950^1:0:0
@@ -741,6 +756,7 @@ GoldScout-export 11^7oprw2nmboz6^42
 @q^12712^1:0:0
 @q^12735^2:12:0
 @q^12753^2:12:0
+@q^12803^2:7:1
 @q^12808^2:7:1
 @q^12811^2:7:1
 @q^12835^3:9:0
@@ -821,6 +837,7 @@ GoldScout-export 11^7oprw2nmboz6^42
 @q^15417^1:7:1
 @q^15433^2:4:0
 @q^15632^2:4:0
+@q^15642^2:4:0
 @q^15660^2:4:0
 @q^15665^2:4:0
 @q^15683^2:4:0
@@ -949,6 +966,7 @@ GoldScout-export 11^7oprw2nmboz6^42
 @q^279302^4:9:0
 @q^279492^4:4:0
 @q^279513^4:2:0
+@q^281015^1:0:0
 @q^281016^1:0:0
 @q^281017^1:0:0
 @q^281018^1:0:0
@@ -1747,9 +1765,11 @@ GoldScout-export 11^7oprw2nmboz6^42
 @a^7044^116:1,117:3,137:2,157:4,158:2,198:1,217:1,218:2,238:1
 @a^7045^231:1
 @a^7047^116:1,136:1,137:2,158:1,177:3,178:1,218:2
-@a^7100^91:1
-@a^7138^90:1
-@a^7139^90:1
+@a^7100^70:2,71:7,91:6
+@a^7101^70:1,71:5,91:7
+@a^7132^89:11,90:11,109:10,110:10
+@a^7138^70:1,89:6,90:3
+@a^7139^70:2,89:7,90:23,109:3,110:4
 @a^7457^189:1
 @a^7458^153:4,172:16,173:80,193:13
 @a^7459^172:2,173:17,193:2
@@ -1783,8 +1803,11 @@ GoldScout-export 11^7oprw2nmboz6^42
 @t^7044^15:1164
 @t^7045^1:67
 @t^7047^8:314
-@t^7138^1:59
-@t^7139^1:44
+@t^7100^14:674
+@t^7101^13:453
+@t^7132^42:2966
+@t^7138^10:544
+@t^7139^38:1755
 @t^7458^109:5800
 @t^7459^20:914
 @t^7460^20:884
