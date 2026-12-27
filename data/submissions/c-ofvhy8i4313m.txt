@@ -1,4 +1,4 @@
-GoldScout-export 11^ofvhy8i4313m^119
+GoldScout-export 11^ofvhy8i4313m^120
 193^4^0^51^51^1447^0.3809^0.7952^4^Blue Dragonspawn^^
 587^23^0^33^34^1434^0.2935^0.1989^23^Bloodscalp Warrior^1519:2:2,1710:1:1,2592:1:2,3771:1:1,3901:3:3,3915:8:8,4306:5:6^
 588^14^0^34^35^1434^0.2492^0.1178^14^Bloodscalp Scout^1519:4:4,1708:1:1,2732:1:1,2740:1:1,3780:1:1,4306:5:6^
@@ -215,6 +215,12 @@ GoldScout-export 11^ofvhy8i4313m^119
 2958^5^0^5^6^1412^0.4974^0.6497^5^Prairie Wolf^2672:3:3,3299:1:1,4758:2:2,4804:1:1^
 2961^20^0^3^3^1412^0.4527^0.8783^20^Mountain Cougar^1369:1:1,1370:1:1,1376:1:1,1378:1:1,2653:1:1,2656:1:1,4742:16:16,4865:5:5,7073:8:8,7074:9:9^
 2966^11^0^3^4^1412^0.5422^0.8375^11^Battleboar^117:1:1,1366:1:1,1368:1:1,1377:1:1,1378:1:1,1380:1:1,4848:8:8,4849:8:8,4865:6:6,7098:5:5^
+3244^5^0^11^12^1413^0.5494^0.2510^5^Greater Plainstrider^4775:1:1,5087:3:3,17056:1:1^
+3246^3^0^12^13^1413^0.5746^0.2081^3^Fleeting Plainstrider^4775:1:1,5087:1:1,5469:1:1^
+3255^12^0^13^15^1413^0.5654^0.1584^12^Sunscale Screecher^4878:2:2,5062:12:12,5123:2:2,5165:4:4,211780:2:2,211786:1:1^
+3265^3^0^11^12^1413^0.5462^0.2636^3^Razormane Hunter^2589:1:2,14089:1:1^
+3267^7^0^10^11^1413^0.5535^0.2669^7^Razormane Water Seeker^1737:1:1,2589:5:11,4564:1:1^
+3268^9^0^10^11^1413^0.5514^0.2664^9^Razormane Thornweaver^2455:1:1,2589:3:8,2635:1:1,2646:1:1,4537:1:1^
 3569^3^0^5^5^1438^0.6078^0.6812^3^Bogling^5206:3:3^
 3851^17^0^0^0^0^0.0000^0.0000^0^^1205:1:1,1210:1:1,1769:1:1,1792:1:1,1793:1:1,1811:1:1,1814:1:1,1815:1:1,2988:2:2,3770:1:1,5573:1:1,248685:1:1^
 3861^14^0^0^0^0^0.0000^0.0000^0^^1015:7:7,3301:2:2,3402:2:2,5207:1:1,6540:1:1,6545:1:1,248685:1:1^
@@ -226,6 +232,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 3975^1^0^0^0^0^0.0000^0.0000^0^^7718:1:1^
 3976^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2^
 3977^1^0^0^0^0^0.0000^0.0000^0^^7722:1:1^
+4127^1^0^15^16^1413^0.5482^0.1256^1^Hecklefang Hyena^5635:1:1^
 4142^1^0^30^31^1441^0.7600^0.5663^1^Sparkleshell Tortoise^4555:1:1^
 4147^1^0^30^31^1441^0.7619^0.5591^1^Saltstone Basilisk^1701:1:1^
 4154^1^0^30^30^1441^0.8187^0.5919^1^Salt Flats Scavenger^729:1:1,11416:1:1^
@@ -1076,6 +1083,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @i^1732^Worn Mail Bracers
 @i^1733^Worn Cloak
 @i^1734^Worn Mail Gloves
+@i^1737^Worn Mail Vest
 @i^1750^Linked Chain Gloves
 @i^1761^Reinforced Chain Vest
 @i^1769^Canvas Shoulderpads
@@ -1100,6 +1108,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @i^2447^Peacebloom
 @i^2449^Earthroot
 @i^2452^Swiftthistle
+@i^2455^Minor Mana Potion
 @i^2565^Rod of Molten Fire
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
@@ -1311,12 +1320,14 @@ GoldScout-export 11^ofvhy8i4313m^119
 @i^4461^Raptor Hide
 @i^4500^Traveler's Backpack
 @i^4536^Shiny Red Apple
+@i^4537^Tel'Abim Banana
 @i^4552^Smooth Stone Chip
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
 @i^4557^Fiery Gland
 @i^4558^Empty Barrel
+@i^4564^Spiked Club of Stamina
 @i^4566^Sturdy Quarterstaff of Healing
 @i^4577^Compact Shotgun
 @i^4582^Soft Bushy Tail
@@ -1360,13 +1371,18 @@ GoldScout-export 11^ofvhy8i4313m^119
 @i^4848^Battleboar Snout
 @i^4849^Battleboar Flank
 @i^4865^Ruined Pelt
+@i^4878^Broken Bloodstained Bow
+@i^5062^Raptor Head
 @i^5079^Cold Basilisk Eye
+@i^5087^Plainstrider Beak
 @i^5116^Long Tail Feather
 @i^5117^Vibrant Plume
 @i^5119^Fine Loose Hair
 @i^5120^Long Tail Hair
+@i^5123^Steel Arrowhead
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
+@i^5165^Sunscale Feather
 @i^5166^Webwood Venom Sac
 @i^5168^Timberling Seed
 @i^5204^Bloodfeather Belt
@@ -1377,12 +1393,14 @@ GoldScout-export 11^ofvhy8i4313m^119
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
 @i^5465^Small Spider Leg
+@i^5469^Strider Meat
 @i^5471^Stag Meat
 @i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5566^Broken Antler
 @i^5569^Seaweed
 @i^5573^Green Leather Bag
+@i^5635^Sharp Claw
 @i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5741^Rock Chip
@@ -1826,6 +1844,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @i^13983^Gravestone War Axe
 @i^14047^Runecloth
 @i^14087^Beaded Cuffs
+@i^14089^Beaded Gloves
 @i^14099^Native Sash
 @i^14113^Aboriginal Sash of Stamina
 @i^14123^Ritual Cape of the Monkey
@@ -1958,6 +1977,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @i^16870^The Skull of Somnus
 @i^16871^The Skull of Chronalis
 @i^16872^The Skull of Axtroz
+@i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
 @i^17202^Snowball
@@ -2358,6 +2378,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @q^1732^0:4:0
 @q^1733^0:4:0
 @q^1734^0:4:0
+@q^1737^0:4:0
 @q^1750^0:4:0
 @q^1761^0:4:0
 @q^1769^0:4:0
@@ -2382,6 +2403,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @q^2447^1:7:1
 @q^2449^1:7:1
 @q^2452^1:7:1
+@q^2455^1:0:0
 @q^2565^3:4:0
 @q^2589^1:7:1
 @q^2592^1:7:1
@@ -2593,12 +2615,14 @@ GoldScout-export 11^ofvhy8i4313m^119
 @q^4461^1:7:1
 @q^4500^2:1:0
 @q^4536^1:0:0
+@q^4537^1:0:0
 @q^4552^0:15:0
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
 @q^4557^0:15:0
 @q^4558^0:15:0
+@q^4564^2:2:0
 @q^4566^2:2:0
 @q^4577^2:2:0
 @q^4582^1:12:0
@@ -2642,13 +2666,18 @@ GoldScout-export 11^ofvhy8i4313m^119
 @q^4848^1:12:0
 @q^4849^1:12:0
 @q^4865^0:15:0
+@q^4878^0:15:0
+@q^5062^1:12:0
 @q^5079^2:4:0
+@q^5087^1:12:0
 @q^5116^1:7:1
 @q^5117^1:12:0
 @q^5119^0:15:0
 @q^5120^0:15:0
+@q^5123^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
+@q^5165^1:12:0
 @q^5166^1:12:0
 @q^5168^1:12:0
 @q^5204^1:12:0
@@ -2659,12 +2688,14 @@ GoldScout-export 11^ofvhy8i4313m^119
 @q^5429^0:15:0
 @q^5431^0:15:0
 @q^5465^1:7:1
+@q^5469^1:7:1
 @q^5471^1:7:1
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5566^0:15:0
 @q^5569^0:15:0
 @q^5573^1:1:0
+@q^5635^1:7:1
 @q^5636^0:15:0
 @q^5637^1:7:1
 @q^5741^0:15:0
@@ -3108,6 +3139,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @q^13983^3:2:0
 @q^14047^1:7:1
 @q^14087^1:4:0
+@q^14089^1:4:0
 @q^14099^1:4:0
 @q^14113^2:4:0
 @q^14123^2:4:0
@@ -3240,6 +3272,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @q^16870^1:12:0
 @q^16871^1:12:0
 @q^16872^1:12:0
+@q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^17202^1:15:0
@@ -3561,6 +3594,7 @@ GoldScout-export 11^ofvhy8i4313m^119
 @q^287012^3:4:0
 @q^287505^1:12:0
 @m^1412^Mulgore
+@m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1415^Eastern Kingdoms
 @m^1417^Arathi Highlands
@@ -4651,7 +4685,14 @@ GoldScout-export 11^ofvhy8i4313m^119
 @a^2958^250:2,269:3
 @a^2961^328:2,348:5,349:12,369:1
 @a^2966^310:1,330:6,351:4
+@a^3244^91:4,110:1
+@a^3246^71:1,91:2
+@a^3255^50:3,51:2,71:6,91:1
+@a^3265^110:2,111:1
+@a^3267^110:2,111:5
+@a^3268^110:3,111:6
 @a^3569^272:3
+@a^4127^50:1
 @a^4142^235:1
 @a^4147^235:1
 @a^4154^236:1
@@ -5031,6 +5072,13 @@ GoldScout-export 11^ofvhy8i4313m^119
 @t^2958^4:396
 @t^2961^14:657
 @t^2966^11:345
+@t^3244^4:78
+@t^3246^3:236
+@t^3255^12:397
+@t^3265^3:80
+@t^3267^7:165
+@t^3268^9:284
+@t^4127^1:14
 @t^4466^28:1675
 @t^4467^12:506
 @t^4472^2:2

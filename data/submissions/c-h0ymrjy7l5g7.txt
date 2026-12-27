@@ -1,4 +1,4 @@
-GoldScout-export 11^h0ymrjy7l5g7^30
+GoldScout-export 11^h0ymrjy7l5g7^31
 3^17^0^24^25^1431^0.2397^0.3669^17^Fleischfresser^887:2:2,1129:4:4,1775:1:1,2589:2:3,2592:4:7,3385:1:1,4306:1:1,4606:1:1,6530:3:3^
 48^17^0^21^22^1431^0.7962^0.7126^17^Skelettkrieger^2378:6:6,2592:3:6,4606:1:1^
 98^1^0^17^18^1436^0.6194^0.7260^1^Zuchtmeister der Flusspfoten^^
@@ -17,7 +17,8 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 217^10^0^19^20^1431^0.1536^0.4731^10^Giftweberspinne^1081:3:3,1130:3:3,2251:2:2,3174:2:2,3182:2:2,14167:1:1^
 218^2^0^24^25^1431^0.1868^0.4344^2^Grabräuberin^2592:1:2^
 441^2^0^17^18^1433^0.2972^0.6576^2^Schwarzer Großdrachenwelpe^^
-481^2^0^10^11^1436^0.5700^0.1827^2^Schleicher der Defias^^
+456^1^0^13^14^1436^0.3754^0.1519^1^Schwaches Murlocorakel^^
+481^2^0^10^11^1436^0.5700^0.1827^2^Schleicherin der Defias^^
 501^2^0^14^15^1436^0.3057^0.6330^2^Kräuterkundiger der Flusspfoten^2589:2:3^
 506^1^0^18^18^1436^0.3790^0.3157^1^Sergeant Geiferkralle^6554:1:1^
 511^1^0^26^26^1431^0.8008^0.7094^1^Irrsinniger Ghul^6530:1:1^
@@ -31,7 +32,7 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 573^1^0^20^20^1436^0.5096^0.6622^1^Feindschnitter 4000^732:1:1,814:1:1,933:1:1^
 587^2^0^33^34^1434^0.3147^0.1561^2^Krieger der Bloodscalp^1519:1:1^
 588^7^0^34^35^1434^0.2451^0.1148^7^Späher der Bloodscalp^1519:1:1,1708:2:2,3778:1:1,4306:1:1^
-590^1^0^13^14^1436^0.3517^0.5265^1^Ausplünderer der Defias^2589:1:2^
+590^1^0^13^14^1436^0.3517^0.5265^1^Ausplünderin der Defias^2589:1:2^
 594^1^0^16^16^1415^0.4116^0.7910^1^Handlanger der Defias^915:1:1,2980:1:1^
 595^8^0^34^35^1434^0.2434^0.1208^8^Jäger der Bloodscalp^1519:2:2,2742:1:1,248710:1:1^
 597^8^0^36^37^1434^0.2440^0.1006^8^Berserker der Bloodscalp^1519:4:4,3771:1:1,4306:2:4,4338:2:2^
@@ -70,7 +71,8 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 785^6^0^28^29^1431^0.1619^0.3314^6^Skelettwärter^1205:1:1,4306:3:5^
 787^3^0^26^27^1431^0.1725^0.3096^3^Skelettheiler^^
 824^4^0^15^16^1415^0.4114^0.7925^4^Buddler der Defias^915:1:1,2592:2:2,248683:1:1^
-833^1^0^11^12^1436^0.3105^0.3722^1^Kojotenrudelanführer^818:1:1,3299:1:1^
+833^2^0^11^12^1436^0.3160^0.3850^2^Kojotenrudelanführer^818:1:1,2673:1:1,3299:2:2^
+834^1^0^10^11^1436^0.3215^0.3978^1^Kojote^2698:1:1^
 892^1^0^27^28^1431^0.3359^0.7060^1^Zuchtmeister der Splitterfäuste^^
 898^1^0^26^27^1431^0.6025^0.3249^1^Worg der Nachtheuler^^
 905^1^0^31^32^1434^0.3537^0.1007^1^Nadelzahnfrenzy^4860:1:1,17057:1:1^
@@ -627,8 +629,10 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 @i^2654^Sehr leichte Kettenhose
 @i^2656^Sehr leichte Kettenweste
 @i^2672^Sehniges Wolfsfleisch
+@i^2673^Kojotenfleisch
 @i^2674^Kriecherfleisch
 @i^2675^Kriecherklaue
+@i^2698^Rezept: Gekochte Krebsschere
 @i^2725^Die Grünen Hügel des Schlingendorntals - Seite 1
 @i^2728^Die Grünen Hügel des Schlingendorntals - Seite 4
 @i^2730^Die Grünen Hügel des Schlingendorntals - Seite 6
@@ -1284,8 +1288,10 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 @q^2654^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
+@q^2673^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
+@q^2698^1:9:0
 @q^2725^1:12:0
 @q^2728^1:12:0
 @q^2730^1:12:0
@@ -3318,6 +3324,7 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 @a^217^68:1,102:1,162:1,182:2,202:2,222:2,283:1
 @a^218^163:1,164:1
 @a^441^245:1,266:1
+@a^456^67:1
 @a^481^71:2
 @a^501^225:1,266:1
 @a^506^127:1
@@ -3360,7 +3367,8 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 @a^785^103:1,123:3,143:2
 @a^787^103:2,143:1
 @a^824^308:4
-@a^833^146:1
+@a^833^146:2
+@a^834^146:1
 @a^892^286:1
 @a^898^132:1
 @a^905^47:1
@@ -3596,7 +3604,7 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 @t^702^4:140
 @t^736^7:587
 @t^775^2:108
-@t^833^1:3
+@t^833^2:11
 @t^937^19:737
 @t^938^20:829
 @t^939^10:268
@@ -3727,5 +3735,6 @@ GoldScout-export 11^h0ymrjy7l5g7^30
 @s^258331^1^4234:1:1
 @s^263348^2^4234:2:2
 @r^521^rare
+@r^573^rare
 @r^1132^rare
 @l^0^deDE
