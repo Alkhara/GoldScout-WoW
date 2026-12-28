@@ -1,4 +1,4 @@
-GoldScout-export 11^6fojz5qinbhs^37
+GoldScout-export 11^6fojz5qinbhs^38
 687^9^0^40^41^1434^0.2357^0.4960^9^Jungle Stalker^4461:6:6,4586:1:1,5637:1:1,12184:4:4^
 1522^1^0^8^8^1420^0.5099^0.3413^1^Darkeye Bonecaster^^
 1527^1^0^7^7^1420^0.6814^0.4202^1^Hungering Dead^2589:1:1^
@@ -276,11 +276,16 @@ GoldScout-export 11^6fojz5qinbhs^37
 251145^8^0^4^4^2521^0.3741^0.3323^8^Al'Aketh Brute^159:2:2,1369:1:1,2589:3:3,2649:1:1,4540:6:6^
 251160^10^0^2^3^2521^0.4786^0.2022^10^Al'Aketh Convert^159:3:3,1378:1:1,2057:1:1,2589:3:3,4540:1:1,251924:1:1^
 251169^8^0^1^1^2521^0.4613^0.2667^8^Pesky Cirrusfly^1366:1:1,1376:1:1,1380:1:1,2649:1:1,251927:2:2,251928:6:6^
+251245^1^0^5^6^2521^0.4058^0.4917^1^Prideclaw^1366:1:1,252670:1:1,252671:1:1^
+251261^1^0^7^7^2521^0.3450^0.5123^1^Hippogryph Matriarch^4775:1:1,6889:1:1^
+251284^9^0^6^7^2521^0.3606^0.5174^9^Hippogryph Protector^1431:1:1,4775:7:7,4776:2:2,6889:2:2^
+251291^8^0^6^6^2521^0.3825^0.5116^8^Hippogryph Youth^4757:4:4,6889:2:2,7096:2:2,7097:2:2,211780:1:1^
 251314^1^0^8^8^2521^0.5810^0.7655^1^Skyhopper^^
 251402^1^0^2^2^2521^0.4725^0.2746^1^Cirrusfly Soldier^1376:1:1,251927:1:1^
 251404^1^0^3^3^2521^0.4791^0.2818^1^Cirrusfly Queen^251928:1:1^
 251448^4^0^4^4^2521^0.3734^0.3384^4^Al'Aketh Neophyte^159:2:2,1377:1:1,4540:2:2^
 251451^1^0^5^5^2521^0.3901^0.3405^1^Al'Aketh Ambusher^2589:1:1,4540:1:1^
+251661^2^0^6^6^2521^0.4025^0.4663^2^Galestrider^6889:1:1,7096:2:2^
 252664^1^0^10^10^2521^0.6500^0.3829^1^Al'Aketh Stormchaser^252022:1:1,258771:1:1^
 255109^4^0^0^0^0^0.0000^0.0000^0^^1744:1:1,3012:1:1,3651:1:1,268580:1:1^
 255964^5^0^0^0^0^0.0000^0.0000^0^^1495:1:1,1787:1:1,5071:1:1,268580:2:3^
@@ -371,6 +376,7 @@ GoldScout-export 11^6fojz5qinbhs^37
 @i^1422^Worn Leather Gloves
 @i^1423^Worn Leather Pants
 @i^1430^Patchwork Gloves
+@i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
 @i^1468^Murloc Fin
 @i^1475^Small Venom Sac
@@ -567,6 +573,7 @@ GoldScout-export 11^6fojz5qinbhs^37
 @i^4693^Ceremonial Leather Belt
 @i^4699^Seer's Belt
 @i^4701^Inscribed Cloak
+@i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
@@ -674,12 +681,15 @@ GoldScout-export 11^6fojz5qinbhs^37
 @i^6607^Dervish Leggings of the Physician
 @i^6629^Sporid Cape
 @i^6633^Butcher's Slicer
+@i^6889^Small Egg
 @i^6901^Glowing Thresher Cape
 @i^6906^Algae Fists
 @i^6911^Moss Cinch
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7092^Pattern: Hands of Darkness
+@i^7096^Plucked Feather
+@i^7097^Leg Meat
 @i^7099^Severed Pincer
 @i^7100^Sticky Ichor
 @i^7119^Twitching Antenna
@@ -820,6 +830,8 @@ GoldScout-export 11^6fojz5qinbhs^37
 @i^251931^Depleted Windstone
 @i^252022^Galestrider Jerky
 @i^252665^Head of Urs'anah
+@i^252670^Prideclaw Pelt
+@i^252671^Hoarder's Foot
 @i^252794^Pattern: Defender's Leather Pants
 @i^253908^Pattern: Filigreed Shadow Gown
 @i^258771^Al'Aketh Cultist's Ear
@@ -903,6 +915,7 @@ GoldScout-export 11^6fojz5qinbhs^37
 @q^1422^0:4:0
 @q^1423^0:4:0
 @q^1430^0:4:0
+@q^1431^0:4:0
 @q^1433^0:4:0
 @q^1468^1:7:1
 @q^1475^1:7:1
@@ -1099,6 +1112,7 @@ GoldScout-export 11^6fojz5qinbhs^37
 @q^4693^1:4:0
 @q^4699^2:4:0
 @q^4701^2:4:0
+@q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4784^0:15:0
@@ -1206,12 +1220,15 @@ GoldScout-export 11^6fojz5qinbhs^37
 @q^6607^2:4:0
 @q^6629^3:4:0
 @q^6633^3:2:0
+@q^6889^1:7:1
 @q^6901^3:4:0
 @q^6906^3:4:0
 @q^6911^3:4:0
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7092^2:9:0
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7099^0:15:0
 @q^7100^0:15:0
 @q^7119^1:12:0
@@ -1352,6 +1369,8 @@ GoldScout-export 11^6fojz5qinbhs^37
 @q^251931^0:15:0
 @q^252022^1:0:0
 @q^252665^1:12:0
+@q^252670^1:12:0
+@q^252671^0:15:0
 @q^252794^3:9:0
 @q^253908^3:9:0
 @q^258771^1:15:0
@@ -3710,11 +3729,16 @@ GoldScout-export 11^6fojz5qinbhs^37
 @a^251145^127:8
 @a^251160^69:5,89:5
 @a^251169^108:1,109:7
+@a^251245^188:1
+@a^251261^206:1
+@a^251284^206:2,207:7
+@a^251291^207:8
 @a^251314^311:1
 @a^251402^109:1
 @a^251404^109:1
 @a^251448^127:4
 @a^251451^127:1
+@a^251661^187:1,188:1
 @a^252664^152:1
 @a^256935^127:1
 @a^256952^209:1
@@ -3837,10 +3861,14 @@ GoldScout-export 11^6fojz5qinbhs^37
 @t^251145^8:538
 @t^251160^10:324
 @t^251169^8:104
+@t^251261^1:26
+@t^251284^9:154
+@t^251291^8:227
 @t^251402^1:59
 @t^251404^1:25
 @t^251448^4:55
 @t^251451^1:190
+@t^251661^2:53
 @t^256935^1:27
 @t^266849^3:372
 @t^266850^7:323
