@@ -1,4 +1,4 @@
-GoldScout-export 11^ubpnqc0w8zap^20
+GoldScout-export 11^ubpnqc0w8zap^21
 1501^23^0^1^1^1420^0.3163^0.6387^23^Mindless Zombie^159:1:1,1367:1:1,2210:1:1,2589:8:8,2652:1:1,3363:1:1,4604:1:1^
 1502^29^0^1^2^1420^0.3191^0.6407^29^Wretched Zombie^1366:1:1,1372:1:1,1376:1:1,2211:1:1,2589:5:5,4604:3:3^
 1504^8^0^2^3^1420^0.2865^0.5855^8^Young Night Web Spider^1364:1:1,1368:1:1,1369:1:1,1370:1:1,1476:1:1,3363:1:1,7100:3:3,7101:6:6^
@@ -39,6 +39,8 @@ GoldScout-export 11^ubpnqc0w8zap^20
 1753^1^0^10^10^1420^0.5903^0.3149^1^Maggot Eye^3635:1:1^
 1765^2^0^10^11^1421^0.6464^0.0736^2^Worg^2672:2:2,9742:1:1^
 1766^6^0^11^12^1421^0.5693^0.1291^6^Mottled Worg^2672:5:5,3164:2:2,3299:1:1^
+1769^6^0^10^11^1421^0.5012^0.4060^6^Moonrage Whitescalp^2455:1:1^
+1778^4^0^11^12^1421^0.5112^0.4235^4^Ferocious Grizzled Bear^3170:3:3,3173:1:1,3253:3:3,11406:1:1^
 1890^10^0^2^3^1420^0.3297^0.6245^10^Rattlecage Skeleton^159:1:1,1374:1:1,2211:1:1,2589:2:2,4604:2:2^
 1919^1^0^5^5^1420^0.3666^0.6153^1^Samuel Fipps^16333:1:1^
 1934^2^0^6^7^1420^0.3551^0.4937^2^Tirisfal Farmer^1418:1:1,2589:1:2,211785:1:1^
@@ -99,6 +101,7 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @i^2212^Cracked Buckler
 @i^2213^Worn Large Shield
 @i^2318^Light Leather
+@i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2635^Loose Chain Belt
 @i^2644^Loose Chain Cloak
@@ -128,6 +131,9 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @i^3162^Notched Rib
 @i^3163^Blackened Skull
 @i^3164^Discolored Worg Heart
+@i^3170^Large Bear Tooth
+@i^3173^Bear Meat
+@i^3253^Grizzled Bear Heart
 @i^3264^Duskbat Wing
 @i^3265^Scavenger Paw
 @i^3266^Scarlet Armband
@@ -158,11 +164,13 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @i^9742^Simple Cord
 @i^9753^Nomad Buckler of the Owl
 @i^9761^Cadet Cloak
+@i^11406^Rotting Bear Carcass
 @i^12223^Meaty Bat Wing
 @i^16333^Samuel's Remains
 @i^211780^Scroll: KWYJIBO
 @i^211785^Scroll: CWAL
 @i^211786^Scroll: CHAP BALK WELLES
+@i^249427^Pristine Leather
 @i^264693^Scarlet Crusade Attack Plans
 @i^268812^Whispering Horror Residue
 @i^270435^Rudolph Gelhardt's Head
@@ -211,6 +219,7 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @q^2212^0:4:0
 @q^2213^0:4:0
 @q^2318^1:7:1
+@q^2455^1:0:0
 @q^2589^1:7:1
 @q^2635^0:4:0
 @q^2644^0:4:0
@@ -240,6 +249,9 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @q^3162^1:12:0
 @q^3163^1:12:0
 @q^3164^1:12:0
+@q^3170^0:15:0
+@q^3173^1:7:1
+@q^3253^1:12:0
 @q^3264^1:12:0
 @q^3265^1:12:0
 @q^3266^1:12:0
@@ -270,11 +282,13 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @q^9742^1:4:0
 @q^9753^2:4:0
 @q^9761^1:4:0
+@q^11406^0:15:0
 @q^12223^1:7:1
 @q^16333^1:12:0
 @q^211780^1:0:0
 @q^211785^1:0:0
 @q^211786^1:0:0
+@q^249427^2:7:1
 @q^264693^1:12:0
 @q^268812^1:12:0
 @q^270435^1:12:0
@@ -573,6 +587,8 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @a^1753^131:1
 @a^1765^32:1,33:1
 @a^1766^32:1,51:3,70:1,71:1
+@a^1769^149:1,150:1,169:2,170:2
+@a^1778^170:4
 @a^1890^246:10
 @a^1919^247:1
 @a^1934^187:2
@@ -635,6 +651,8 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @t^1753^1:10
 @t^1765^1:17
 @t^1766^4:164
+@t^1769^5:176
+@t^1778^4:75
 @t^1890^10:388
 @t^1919^1:30
 @t^1934^2:390
@@ -663,6 +681,8 @@ GoldScout-export 11^ubpnqc0w8zap^20
 @s^1554^18^2318:2:2,2934:16:16
 @s^1765^2^2934:2:2
 @s^1766^12^2318:9:11,2934:3:3
+@s^1769^5^2318:4:4,249427:1:2
+@s^1778^5^2318:3:4,2934:2:2
 @s^277882^1^2318:1:2
 @r^271080^rare
 @l^0^enUS
