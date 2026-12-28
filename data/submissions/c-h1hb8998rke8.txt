@@ -1,4 +1,4 @@
-GoldScout-export 11^h1hb8998rke8^84
+GoldScout-export 11^h1hb8998rke8^85
 92^9^0^39^40^1418^0.2468^0.5116^9^Felselementar^4041:1:1,4552:2:2,4553:2:2,4627:3:3,4784:4:4,6412:1:1,7067:1:1,7848:1:1,7909:1:1,7912:1:1,8150:2:2,213543:1:1^
 587^7^0^33^34^1434^0.3154^0.1765^7^Krieger der Bloodscalp^1519:1:1,1520:1:1,2751:1:1,3901:2:2,3915:3:3,4306:2:3^
 588^3^0^34^35^1434^0.2474^0.1190^3^Späher der Bloodscalp^2592:1:1^
@@ -695,7 +695,11 @@ GoldScout-export 11^h1hb8998rke8^84
 249247^12^0^57^58^2482^0.2344^0.5256^12^Vergessener Soldat^6530:1:1,7972:2:2,12808:1:1,14047:3:5^
 249787^1^0^0^0^0^0.0000^0.0000^0^^278302:1:1,279487:1:1^
 249790^1^0^0^0^0^0.0000^0.0000^0^^278205:1:1,278212:1:1^
+250070^1^0^0^0^0^0.0000^0.0000^0^^278227:1:1,278413:1:1^
+250074^1^0^0^0^0^0.0000^0.0000^0^^16665:1:1,278389:1:1,279042:1:2^
+250075^1^0^0^0^0^0.0000^0.0000^0^^278228:1:1,278432:1:1^
 250076^1^0^0^0^0^0.0000^0.0000^0^^278239:1:1,278511:1:1^
+250077^1^0^0^0^0^0.0000^0.0000^0^^278453:1:1,279028:1:1,279030:1:1^
 250483^1^0^0^0^0^0.0000^0.0000^0^^271201:1:1^
 250484^7^0^0^0^0^0.0000^0.0000^0^^1768:1:1,3167:3:3,3931:4:4,9757:1:1,286980:1:1^
 250618^10^0^0^0^0^0.0000^0.0000^0^^858:1:1,1769:1:1,2763:1:1,4605:1:1^
@@ -752,7 +756,7 @@ GoldScout-export 11^h1hb8998rke8^84
 256434^15^0^37^38^2548^0.4058^0.6310^15^Holzfäller von Turners Mühle^4306:4:9,263972:10:10^
 256478^2^0^0^0^0^0.0000^0.0000^0^^^
 256502^1^0^0^0^0^0.0000^0.0000^0^^15194:1:1^
-256506^1^0^0^0^0^0.0000^0.0000^0^^14047:1:4^
+256506^3^0^0^0^0^0.0000^0.0000^0^^14047:2:6^
 256714^10^0^56^57^2482^0.2158^0.7880^10^Höhlenkäfer^262803:10:10^
 256795^12^0^42^43^2548^0.2879^0.4114^12^Twilight-Fanatikerin^4306:5:8,5429:1:1,213545:1:1^
 256797^11^0^42^43^2548^0.2843^0.4034^11^Zwielichtverderberin^4306:1:2,4338:3:6,213545:1:1,248694:1:1^
@@ -1528,6 +1532,7 @@ GoldScout-export 11^h1hb8998rke8^84
 @i^15936^Dämmergewirkter Zweig des Wolfs
 @i^15980^Graunebelkugel des Hierophanten
 @i^16245^Formel: Stiefel - Große Beweglichkeit
+@i^16665^Foliant des einlullenden Schusses
 @i^16670^Stiefel der Elemente
 @i^16697^Armschienen des Gläubigen
 @i^16699^Gamaschen der Furcht
@@ -1766,9 +1771,18 @@ GoldScout-export 11^h1hb8998rke8^84
 @i^278205^Langwachthandschützer
 @i^278212^Mantelung des Großhirschs
 @i^278225^Chirurgische Spinnenseide
+@i^278227^Schreckenssumpfkriegsbeil
+@i^278228^Hellebarde des Bedauerns
 @i^278239^Handschutz des schwindenden Lebens
 @i^278302^Krone der Sicheljagd
+@i^278389^Wildweberhose
+@i^278413^Morastgewobene Fäustlinge
+@i^278432^Helm des leeren Gefäßes
+@i^278453^Flüsterkettenamulett
 @i^278511^Gamaschen des Kaldoreiwiderstands
+@i^279028^Verderbte Schulterstücke des Wächters
+@i^279030^Verderbte Schulterstücke des Vorboten
+@i^279042^Verderbte Stiefel des Vorboten
 @i^279186^Das noch schlagende Herz von Sturmherz
 @i^279308^Pläne: Eisenholzklinge
 @i^279487^Schultern der ersten Priesterin
@@ -2471,6 +2485,7 @@ GoldScout-export 11^h1hb8998rke8^84
 @q^15936^2:4:0
 @q^15980^2:4:0
 @q^16245^2:9:0
+@q^16665^2:9:0
 @q^16670^3:4:0
 @q^16697^3:4:0
 @q^16699^3:4:0
@@ -2709,9 +2724,18 @@ GoldScout-export 11^h1hb8998rke8^84
 @q^278205^4:4:0
 @q^278212^4:4:0
 @q^278225^1:12:0
+@q^278227^4:2:0
+@q^278228^4:2:0
 @q^278239^4:4:0
 @q^278302^4:4:0
+@q^278389^4:4:0
+@q^278413^4:4:0
+@q^278432^4:4:0
+@q^278453^4:4:0
 @q^278511^4:4:0
+@q^279028^4:15:0
+@q^279030^4:15:0
+@q^279042^4:15:0
 @q^279186^1:12:0
 @q^279308^4:9:0
 @q^279487^4:4:0
