@@ -1,4 +1,5 @@
-GoldScout-export 11^siod573yx422^28
+GoldScout-export 11^siod573yx422^29
+1769^1^0^10^10^1421^0.5044^0.3884^1^Moonrage Whitescalp^^
 1785^1^0^53^54^1422^0.4652^0.5071^1^Skeletal Terror^^
 1796^1^0^56^56^1422^0.5185^0.6512^1^Freezing Ghoul^^
 1809^1^0^52^52^1422^0.3028^0.5617^1^Carrion Vulture^556:1:1,3404:1:2,11420:1:1^
@@ -7,6 +8,14 @@ GoldScout-export 11^siod573yx422^28
 1821^1^0^52^53^1422^0.5052^0.3330^1^Carrion Lurker^12205:1:1,14227:1:2^
 1822^2^0^50^51^1422^0.2953^0.5551^2^Venom Mist Lurker^1074:1:1,4337:1:1,10285:1:1,12205:1:1^
 1853^4^0^0^0^0^0.0000^0.0000^0^^12843:3:3,13398:1:1,13501:1:1,13953:1:1,13964:1:1,16667:1:1,16686:1:1,16707:1:1,16720:1:1,21525:4:4,22433:1:1,272023:1:1,274964:1:1^
+1867^1^0^13^14^1421^0.5231^0.5684^1^Dalaran Apprentice^^
+1888^8^0^18^19^1421^0.6203^0.7744^8^Dalaran Watcher^2589:3:3,2592:1:1^
+1889^7^0^19^20^1421^0.6496^0.7650^7^Dalaran Wizard^1816:1:1,2589:3:5,2592:2:2,3376:1:1,211855:1:1^
+1923^1^0^17^17^1421^0.5013^0.7753^1^Bloodsnout Worg^2672:1:1^
+1924^1^0^15^15^1421^0.4700^0.8250^1^Moonrage Bloodhowler^858:1:1^
+2053^2^0^18^19^1421^0.4551^0.8413^2^Haggard Refugee^^
+2054^2^0^20^20^1421^0.4528^0.8395^2^Sickly Refugee^1179:1:1^
+2332^1^0^21^21^1421^0.4531^0.8448^1^Valdred Moray^3613:1:1^
 3127^1^0^9^9^1411^0.4422^0.1703^1^Venomtail Scorpid^^
 4475^1^0^52^53^1422^0.4652^0.5071^1^Blighted Zombie^6530:1:1,13825:1:1^
 4493^1^0^56^56^1422^0.5640^0.3468^1^Scarlet Avenger^13818:1:1,14047:1:2^
@@ -278,15 +287,23 @@ GoldScout-export 11^siod573yx422^28
 274259^1^0^62^62^1452^0.4890^0.5149^1^Deepscar Yeti^19261:1:1^
 @i^556^Buzzard Beak
 @i^785^Mageroyal
+@i^858^Lesser Healing Potion
 @i^1074^Hard Spider Leg Tip
+@i^1179^Ice Cold Milk
 @i^1520^Troll Sweat
 @i^1639^Grinning Axe of the Wolf
 @i^1645^Moonberry Juice
+@i^1816^Unbalanced Axe
 @i^2450^Briarthorn
 @i^2452^Swiftthistle
+@i^2589^Linen Cloth
+@i^2592^Wool Cloth
 @i^2608^Threshadon Ambergris
+@i^2672^Stringy Wolf Meat
 @i^3357^Liferoot
+@i^3376^Canvas Belt
 @i^3404^Buzzard Wing
+@i^3613^Valdred's Hands
 @i^3669^Gelatinous Goo
 @i^3676^Slimy Ichor
 @i^3857^Coal
@@ -673,6 +690,7 @@ GoldScout-export 11^siod573yx422^28
 @i^22433^Don Mauricio's Band of Domination
 @i^23199^Totem of the Storm
 @i^23200^Totem of Sustaining
+@i^211855^Scroll: STHENIC LUNATE
 @i^213547^Scroll: THAW WORDS
 @i^248690^Waylaid Crate: Earthly Expert Herbs
 @i^248691^Waylaid Crate: Flowering Expert Herbs
@@ -746,15 +764,23 @@ GoldScout-export 11^siod573yx422^28
 @i^284228^Vial of Vile Liquid
 @q^556^0:15:0
 @q^785^1:7:1
+@q^858^1:0:0
 @q^1074^0:15:0
+@q^1179^1:0:0
 @q^1520^0:15:0
 @q^1639^2:2:0
 @q^1645^1:0:0
+@q^1816^0:2:0
 @q^2450^1:7:1
 @q^2452^1:7:1
+@q^2589^1:7:1
+@q^2592^1:7:1
 @q^2608^0:15:0
+@q^2672^1:7:1
 @q^3357^1:7:1
+@q^3376^0:4:0
 @q^3404^1:7:1
+@q^3613^1:12:0
 @q^3669^0:15:0
 @q^3676^0:15:0
 @q^3857^1:7:1
@@ -1141,6 +1167,7 @@ GoldScout-export 11^siod573yx422^28
 @q^22433^3:4:0
 @q^23199^3:4:0
 @q^23200^3:4:0
+@q^211855^1:0:0
 @q^213547^1:0:0
 @q^248690^1:0:1
 @q^248691^1:0:1
@@ -1213,6 +1240,7 @@ GoldScout-export 11^siod573yx422^28
 @q^281015^1:0:0
 @q^284228^2:4:0
 @m^1411^Durotar
+@m^1421^Silverpine Forest
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
 @m^1428^Burning Steppes
@@ -1220,6 +1248,7 @@ GoldScout-export 11^siod573yx422^28
 @m^1448^Felwood
 @m^1452^Winterspring
 @m^2482^Mount Hyjal
+@a^1769^150:1
 @a^1785^209:1
 @a^1796^270:1
 @a^1809^226:1
@@ -1227,6 +1256,14 @@ GoldScout-export 11^siod573yx422^28
 @a^1816^210:1,211:1
 @a^1821^130:1
 @a^1822^206:1,225:1
+@a^1867^230:1
+@a^1888^311:1,312:7
+@a^1889^292:1,293:1,312:3,313:2
+@a^1923^310:1
+@a^1924^329:1
+@a^2053^329:2
+@a^2054^329:2
+@a^2332^329:1
 @a^3127^68:1
 @a^4475^209:1
 @a^4493^131:1
@@ -1279,6 +1316,14 @@ GoldScout-export 11^siod573yx422^28
 @t^1815^1:28
 @t^1816^2:225
 @t^1822^1:21
+@t^1867^1:194
+@t^1888^8:313
+@t^1889^7:271
+@t^1923^1:82
+@t^1924^1:251
+@t^2053^2:300
+@t^2054^2:62
+@t^2332^1:58
 @t^4493^1:393
 @t^6198^3:632
 @t^6199^1:50
