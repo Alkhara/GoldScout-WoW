@@ -1,4 +1,4 @@
-GoldScout-export 11^tabdw1rpd4yg^41
+GoldScout-export 11^tabdw1rpd4yg^42
 597^2^0^36^37^1434^0.2324^0.1068^2^Bloodscalp Berserker^^
 660^1^0^37^37^1434^0.2430^0.1066^1^Bloodscalp Witch Doctor^^
 671^10^0^36^37^1434^0.2369^0.1029^10^Bloodscalp Headhunter^1532:10:20,3771:1:1,4306:5:9^
@@ -73,6 +73,8 @@ GoldScout-export 11^tabdw1rpd4yg^41
 5618^4^0^41^42^1446^0.6044^0.2381^4^Wastewander Bandit^4338:2:2,8483:1:1^
 5623^2^0^44^44^1446^0.6052^0.3308^2^Wastewander Assassin^8483:1:1^
 5645^1^0^42^42^1446^0.4126^0.2832^1^Sandfury Hideskinner^4338:1:2,6149:1:1,8151:1:1^
+5839^9^0^43^44^1427^0.6303^0.6196^9^Dark Iron Geologist^3928:1:1,4306:3:4,4338:1:1,9928:1:1^
+5853^5^0^45^47^1427^0.6441^0.6382^5^Tempered War Golem^4552:2:2,4554:1:1,7912:1:2^
 7327^1^0^0^0^0^0.0000^0.0000^0^^4306:1:2,4539:1:1^
 7328^1^0^0^0^0^0.0000^0.0000^0^^^
 7329^8^0^0^0^0^0.0000^0.0000^0^^4306:3:5,4338:1:3,4539:1:1,15561:1:1^
@@ -102,6 +104,7 @@ GoldScout-export 11^tabdw1rpd4yg^41
 7874^4^0^33^33^1413^0.4784^0.9088^4^Razorfen Thornweaver^3779:1:1,3817:1:1,4306:1:1,5213:1:1,15232:1:1^
 7883^1^0^45^45^1446^0.7331^0.4672^1^Andre Firebeard^9246:1:1^
 8567^1^0^0^0^0^0.0000^0.0000^0^^10774:1:1^
+8637^2^0^44^44^1427^0.6427^0.6173^2^Dark Iron Watchman^4306:1:1^
 8960^4^0^49^50^1448^0.4988^0.3442^4^Felpaw Scavenger^4583:1:1,12203:3:3,12208:2:2^
 8996^2^0^42^42^1446^0.6078^0.2815^2^Voidwalker Minion^^
 11516^3^0^53^54^1448^0.6555^0.0487^3^Timbermaw Warder^14047:1:2^
@@ -278,6 +281,8 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
 @i^4539^Goldenbark Apple
+@i^4552^Smooth Stone Chip
+@i^4554^Shiny Polished Stone
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
 @i^4585^Dripping Spider Mandible
@@ -324,6 +329,7 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @i^7447^Sentinel Bracers of Shadow Protection
 @i^7496^Field Plate Shield of the Channeler
 @i^7556^Twilight Orb of Arcane Protection
+@i^7912^Solid Stone
 @i^7973^Big-mouth Clam
 @i^8146^Wicked Claw
 @i^8151^Flask of Mojo
@@ -354,6 +360,7 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @i^9900^Jazeraint Gauntlets of the Owl
 @i^9909^Royal Bands of Stamina
 @i^9910^Royal Gloves of Healing
+@i^9928^Brigade Breastplate of the Falcon
 @i^9931^Brigade Girdle of Healing
 @i^9972^Embossed Plate Bracers of the Wolf
 @i^10285^Shadow Silk
@@ -548,6 +555,8 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @q^4460^0:15:0
 @q^4461^1:7:1
 @q^4539^1:0:0
+@q^4552^0:15:0
+@q^4554^0:15:0
 @q^4583^0:15:0
 @q^4584^0:15:0
 @q^4585^0:15:0
@@ -594,6 +603,7 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @q^7447^2:4:0
 @q^7496^2:4:0
 @q^7556^2:4:0
+@q^7912^1:7:1
 @q^7973^1:7:0
 @q^8146^1:7:1
 @q^8151^1:7:1
@@ -624,6 +634,7 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @q^9900^2:4:0
 @q^9909^2:4:0
 @q^9910^2:4:0
+@q^9928^2:4:0
 @q^9931^2:4:0
 @q^9972^2:4:0
 @q^10285^1:7:1
@@ -740,6 +751,7 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @m^1415^Eastern Kingdoms
 @m^1417^Arathi Highlands
 @m^1418^Badlands
+@m^1427^Searing Gorge
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1443^Desolace
@@ -1587,6 +1599,8 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @a^5618^91:2,92:2
 @a^5623^132:2
 @a^5645^108:1
+@a^5839^252:9
+@a^5853^252:3,253:2
 @a^7847^152:1
 @a^7855^174:5,194:3
 @a^7856^174:5,194:5
@@ -1594,6 +1608,7 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @a^7873^349:5,369:4,389:1
 @a^7874^349:2,369:2
 @a^7883^194:1
+@a^8637^252:1,253:1
 @a^8960^130:2,149:2
 @a^8996^92:1,132:1
 @a^11516^12:1,13:1,33:1
@@ -1719,10 +1734,13 @@ GoldScout-export 11^tabdw1rpd4yg^41
 @t^5617^2:18
 @t^5618^4:141
 @t^5623^2:409
+@t^5839^9:210
+@t^5853^4:233
 @t^7847^1:358
 @t^7855^8:473
 @t^7856^9:447
 @t^7883^1:37
+@t^8637^2:393
 @t^8960^3:90
 @t^8996^2:73
 @t^11516^1:140
