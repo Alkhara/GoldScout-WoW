@@ -1,4 +1,4 @@
-GoldScout-export 11^0g17vr08zf8h^2
+GoldScout-export 11^0g17vr08zf8h^3
 3242^8^0^13^14^1413^0.5721^0.2175^8^Zhevra Runner^3312:2:2,5086:4:4,5118:5:5,5119:1:1^
 3254^1^0^11^11^1413^0.5485^0.2354^1^Sunscale Lashtail^5062:1:1^
 3255^1^0^13^13^1413^0.5565^0.2103^1^Sunscale Screecher^5062:1:1^
@@ -10,41 +10,85 @@ GoldScout-export 11^0g17vr08zf8h^2
 3438^1^0^15^15^1413^0.5903^0.2718^1^Kreenig Snarlsnout^5063:1:1^
 4120^1^0^29^29^1441^0.6387^0.5694^1^Thundering Boulderkin^2838:1:1,4784:1:1^
 4139^1^0^34^34^1441^0.8140^0.8976^1^Scorpid Terror^19938:1:1^
+4663^3^0^30^31^1443^0.5580^0.2991^3^Burning Blade Augur^211247:1:1^
+4664^2^0^30^31^1443^0.5613^0.2972^2^Burning Blade Reaver^20310:1:1^
+4666^4^0^31^32^1443^0.5514^0.3018^4^Burning Blade Felsworn^1708:1:1,4306:1:2^
+4728^2^0^31^32^1443^0.7838^0.3453^2^Gritjaw Basilisk^1701:1:1,1702:1:1^
+13019^1^0^33^33^1443^0.5536^0.3001^1^Burning Blade Seer^20310:1:1^
+264079^4^0^27^28^1412^0.3399^0.1073^4^Gloomrise Hatchling^3167:4:4^
+264081^7^0^28^28^1412^0.3309^0.1010^7^Gloomrise Spinner^878:3:3,1081:3:3,1475:2:2,273181:3:3^
+264082^1^0^30^30^1412^0.3372^0.0684^1^Broodmother Valraxx^4306:1:1,273658:1:1^
+264083^5^0^28^29^1412^0.3362^0.1058^5^Gloomrise Soldier^1081:2:2,3167:3:3,3174:3:3,5465:1:1^
+264096^2^0^28^29^1412^0.3463^0.1011^2^Gnawed Corpse^273001:2:2^
 267308^1^0^19^19^1413^0.5791^0.2649^1^Razormane Flesheater^^
+@i^878^Fist-sized Spinneret
+@i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1419^Worn Leather Boots
+@i^1475^Small Venom Sac
 @i^1513^Old Greatsword
+@i^1701^Curved Basilisk Claw
+@i^1702^Intact Basilisk Spine
+@i^1708^Sweet Nectar
+@i^2319^Medium Leather
 @i^2589^Linen Cloth
 @i^2778^Cheap Blunderbuss
 @i^2838^Heavy Stone
+@i^3167^Thick Spider Hair
+@i^3174^Spider Ichor
 @i^3312^Ceremonial Leather Bracers
 @i^4234^Heavy Leather
+@i^4306^Silk Cloth
 @i^4784^Lifeless Stone
 @i^5062^Raptor Head
 @i^5063^Kreenig Snarlsnout's Tusk
 @i^5086^Zhevra Hooves
 @i^5118^Large Flat Tooth
 @i^5119^Fine Loose Hair
+@i^5465^Small Spider Leg
 @i^14086^Beaded Sandals
 @i^19938^Heavy Scorpid Leg
+@i^20310^Flayed Demon Skin
+@i^211247^Pattern: Phoenix Bindings
+@i^273001^Gloomrise Toxin Sample
+@i^273181^Crystalline Silk
+@i^273658^Bloody Parchment
+@q^878^0:7:0
+@q^1081^1:7:1
 @q^1179^1:0:0
 @q^1419^0:4:0
+@q^1475^1:7:1
 @q^1513^0:2:0
+@q^1701^0:15:0
+@q^1702^0:15:0
+@q^1708^1:0:0
+@q^2319^1:7:1
 @q^2589^1:7:1
 @q^2778^0:2:0
 @q^2838^1:7:1
+@q^3167^0:15:0
+@q^3174^1:7:1
 @q^3312^1:4:0
 @q^4234^1:7:1
+@q^4306^1:7:1
 @q^4784^0:15:0
 @q^5062^1:12:0
 @q^5063^1:12:0
 @q^5086^1:12:0
 @q^5118^0:15:0
 @q^5119^0:15:0
+@q^5465^1:7:1
 @q^14086^1:4:0
 @q^19938^0:15:0
+@q^20310^1:12:0
+@q^211247^2:9:0
+@q^273001^1:12:0
+@q^273181^1:12:0
+@q^273658^1:15:0
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1441^Thousand Needles
+@m^1443^Desolace
 @c^118^
 @c^724^
 @c^733^
@@ -1583,9 +1627,31 @@ GoldScout-export 11^0g17vr08zf8h^2
 @a^3438^111:1
 @a^4120^232:1
 @a^4139^356:1
+@a^4663^111:2,131:1
+@a^4664^111:2
+@a^4666^130:1,131:3
+@a^4728^135:1,156:1
+@a^13019^131:1
+@a^264079^26:1,46:3
+@a^264081^26:3,46:4
+@a^264082^26:1
+@a^264083^26:2,46:3
+@a^264096^26:1,46:1
 @a^267308^111:1
 @t^3242^2:53
 @t^3254^1:53
 @t^4139^1:328
+@t^4663^3:213
+@t^4664^2:63
+@t^4666^4:223
+@t^4728^1:83
+@t^13019^1:44
+@t^264079^3:207
+@t^264081^7:447
+@t^264082^1:32
+@t^264083^5:195
+@t^264096^2:162
 @s^4139^1^4234:1:1
+@s^4696^1^4234:1:1
+@s^4728^3^2319:1:1,4234:2:2
 @l^0^enUS
