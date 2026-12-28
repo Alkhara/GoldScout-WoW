@@ -1,4 +1,4 @@
-GoldScout-export 11^or09th7u9jes^5
+GoldScout-export 11^or09th7u9jes^6
 2640^2^0^46^47^1425^0.6593^0.6889^2^Vilebranch Witch Doctor^^
 2641^1^0^46^47^1425^0.6569^0.6923^1^Vilebranch Headhunter^4338:1:2^
 2642^1^0^47^47^1425^0.6506^0.7128^1^Vilebranch Shadowcaster^1645:1:1^
@@ -13,6 +13,11 @@ GoldScout-export 11^or09th7u9jes^5
 5419^2^0^42^42^1446^0.5212^0.3102^2^Glasshide Basilisk^4093:2:2^
 5422^1^0^40^40^1446^0.5411^0.3108^1^Scorpid Hunter^12037:1:1^
 5428^1^0^42^42^1446^0.5171^0.3135^1^Roc^1464:1:1,11418:1:1^
+5615^7^0^43^44^1446^0.6298^0.3628^7^Wastewander Rogue^4022:1:1,4306:2:2,4338:2:2,8399:1:1,8483:1:1^
+5616^3^0^40^41^1446^0.6375^0.2981^3^Wastewander Thief^4338:1:2,8483:1:1^
+5617^6^0^42^43^1446^0.6328^0.3339^6^Wastewander Shadow Mage^4306:1:2,4338:1:2,8397:1:1,8483:2:2^
+5618^3^0^41^42^1446^0.6343^0.3036^3^Wastewander Bandit^4024:1:1,4306:1:2,8483:2:2^
+5623^5^0^44^45^1446^0.6540^0.3748^5^Wastewander Assassin^4338:1:2,8483:2:2^
 5648^2^0^0^0^0^0.0000^0.0000^0^^3937:1:1,4421:1:1^
 5649^5^0^0^0^0^0.0000^0.0000^0^^1520:1:1,3939:1:1^
 5650^5^0^0^0^0^0.0000^0.0000^0^^4338:1:1,8151:1:1,14269:1:1,15632:1:1,248708:1:1^
@@ -28,15 +33,21 @@ GoldScout-export 11^or09th7u9jes^5
 7604^1^0^0^0^0^0.0000^0.0000^0^^4338:1:2,9242:1:1,274648:1:1^
 7795^1^0^0^0^0^0.0000^0.0000^0^^274651:1:1^
 7796^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,274643:1:1^
+7855^2^0^45^45^1446^0.7075^0.4267^2^Southsea Pirate^4306:1:2^
+7856^3^0^44^45^1446^0.7062^0.4275^3^Southsea Freebooter^3927:1:1,4338:2:3,20519:3:3,262889:1:1^
 7996^1^0^50^50^1425^0.4796^0.6725^1^Qiaga the Keeper^9241:1:1^
 8127^1^0^0^0^0^0.0000^0.0000^0^^9639:1:1^
+8996^6^0^42^43^1446^0.6329^0.3332^6^Voidwalker Minion^^
 @i^1464^Buzzard Talon
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
+@i^3927^Fine Aged Cheddar
 @i^3937^Crochet Boots
 @i^3939^Crochet Cloak
 @i^3962^Thick Leather Boots
 @i^3966^Thick Leather Pants
+@i^4022^Crushing Maul
+@i^4024^Heavy War Staff
 @i^4093^Large Basilisk Tail
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
@@ -47,6 +58,9 @@ GoldScout-export 11^or09th7u9jes^5
 @i^8151^Flask of Mojo
 @i^8153^Wildvine
 @i^8266^Ebonhold Cloak
+@i^8397^Pattern: Tough Scorpid Bracers
+@i^8399^Pattern: Tough Scorpid Boots
+@i^8483^Wastewander Water Pouch
 @i^9241^Sacred Mallet
 @i^9242^Ancient Tablet
 @i^9243^Shriveled Heart
@@ -63,10 +77,12 @@ GoldScout-export 11^or09th7u9jes^5
 @i^14269^Gaea's Slippers of the Whale
 @i^15632^Formidable Cape of the Whale
 @i^18082^Zum'rah's Vexing Cane
+@i^20519^Southsea Pirate Hat
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248708^Waylaid Crate: Expert Fabrics
 @i^248713^Waylaid Crate: Artisan Parts
 @i^254102^Pattern: Black Gloves
+@i^262889^Sealed Expert's Writ
 @i^274641^Theka's Last Breath
 @i^274643^Gutcutter Hatchet
 @i^274648^The Desert Rose
@@ -74,10 +90,13 @@ GoldScout-export 11^or09th7u9jes^5
 @q^1464^0:15:0
 @q^1520^0:15:0
 @q^1645^1:0:0
+@q^3927^1:0:0
 @q^3937^0:4:0
 @q^3939^0:4:0
 @q^3962^0:4:0
 @q^3966^0:4:0
+@q^4022^0:2:0
+@q^4024^0:2:0
 @q^4093^0:15:0
 @q^4306^1:7:1
 @q^4338^1:7:1
@@ -88,6 +107,9 @@ GoldScout-export 11^or09th7u9jes^5
 @q^8151^1:7:1
 @q^8153^1:7:1
 @q^8266^2:4:0
+@q^8397^2:9:0
+@q^8399^2:9:0
+@q^8483^1:12:0
 @q^9241^1:12:0
 @q^9242^0:15:0
 @q^9243^2:4:0
@@ -104,10 +126,12 @@ GoldScout-export 11^or09th7u9jes^5
 @q^14269^2:4:0
 @q^15632^2:4:0
 @q^18082^3:2:0
+@q^20519^1:12:0
 @q^248695^1:0:1
 @q^248708^2:0:1
 @q^248713^2:0:1
 @q^254102^3:9:0
+@q^262889^3:0:0
 @q^274641^3:4:0
 @q^274643^3:2:0
 @q^274648^3:4:0
@@ -131,7 +155,23 @@ GoldScout-export 11^or09th7u9jes^5
 @a^5419^130:2
 @a^5422^130:1
 @a^5428^130:1
+@a^5615^132:1,152:5,153:1
+@a^5616^92:1,132:1,133:1
+@a^5617^92:1,132:1,152:2,153:2
+@a^5618^92:1,133:2
+@a^5623^153:5
+@a^7855^174:2
+@a^7856^174:3
 @a^7996^269:1
+@a^8996^92:1,132:1,152:2,153:2
 @t^5422^1:130
 @t^5428^1:33
+@t^5615^7:353
+@t^5616^3:423
+@t^5617^6:421
+@t^5618^2:39
+@t^5623^5:223
+@t^7855^2:44
+@t^7856^3:385
+@t^8996^6:63
 @l^0^enUS
