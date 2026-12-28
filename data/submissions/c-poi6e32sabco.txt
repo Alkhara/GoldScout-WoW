@@ -1,4 +1,4 @@
-GoldScout-export 11^poi6e32sabco^95
+GoldScout-export 11^poi6e32sabco^96
 92^3^0^39^40^1418^0.3887^0.7788^3^Felselementar^4553:1:1,4627:3:3,4784:2:2,7067:1:1,7912:1:2^
 597^2^0^36^37^1434^0.2337^0.0931^2^Berserker der Bloodscalp^3771:1:1,4306:1:3^
 598^8^0^0^0^0^0.0000^0.0000^0^^1179:1:1,1930:1:1,2589:2:4,2592:2:3,6554:1:1^
@@ -1148,6 +1148,8 @@ GoldScout-export 11^poi6e32sabco^95
 @i^6308^Roher Stoppelfühlerwels
 @i^6319^Gurt des Blindsehers
 @i^6321^Silverlaines Familiensiegel
+@i^6355^Stabile verschlossene Truhe
+@i^6358^Öliges Schwarzmaul
 @i^6359^Feuerflossenschnapper
 @i^6362^Roher Steinschuppenkabeljau
 @i^6375^Formel: Armschiene - Geringe Willenskraft
@@ -1380,6 +1382,8 @@ GoldScout-export 11^poi6e32sabco^95
 @i^13444^Erheblicher Manatrank
 @i^13446^Erheblicher Heiltrank
 @i^13463^Traumblatt
+@i^13758^Roher Rotkiemen
+@i^13759^Roher Nachtflossenschnapper
 @i^13815^Beliebige Rune
 @i^13821^Unförmiger Schlägel
 @i^13823^Plumper Kriegsstab
@@ -1435,6 +1439,10 @@ GoldScout-export 11^poi6e32sabco^95
 @i^16702^Gürtel der Furcht
 @i^16722^Armschienen des Lichts
 @i^16727^Helm des Lichts
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris-Barsch
+@i^16969^Blauwimpel von der ungezähmten Küste
+@i^16970^Nebelschilf-Mahi-Mahi
 @i^17057^Glänzende Fischschuppen
 @i^17058^Fischöl
 @i^18590^Blut tobender Bestien
@@ -2050,6 +2058,8 @@ GoldScout-export 11^poi6e32sabco^95
 @q^6308^1:7:1
 @q^6319^3:4:0
 @q^6321^3:4:0
+@q^6355^1:15:0
+@q^6358^1:7:1
 @q^6359^1:7:1
 @q^6362^1:7:1
 @q^6375^2:9:0
@@ -2282,6 +2292,8 @@ GoldScout-export 11^poi6e32sabco^95
 @q^13444^1:0:0
 @q^13446^1:0:0
 @q^13463^1:7:1
+@q^13758^1:7:1
+@q^13759^1:7:1
 @q^13815^1:12:0
 @q^13821^0:2:0
 @q^13823^0:2:0
@@ -2337,6 +2349,10 @@ GoldScout-export 11^poi6e32sabco^95
 @q^16702^3:4:0
 @q^16722^3:4:0
 @q^16727^3:4:0
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^17057^1:15:0
 @q^17058^1:15:0
 @q^18590^1:12:0
@@ -2544,6 +2560,7 @@ GoldScout-export 11^poi6e32sabco^95
 @m^1428^Brennende Steppe
 @m^1434^Schlingendorntal
 @m^1435^Sümpfe des Elends
+@m^1443^Desolace
 @m^1444^Feralas
 @m^1445^Marschen von Dustwallow
 @m^1446^Tanaris
@@ -5329,7 +5346,11 @@ GoldScout-export 11^poi6e32sabco^95
 @t^271961^6:81
 @t^276138^4:114
 @f^1417^0^152^200^6308:64:64,8365:88:88^273:152
-@f^1434^0^31^193^3820:2:4,3827:1:1,4603:2:2,6308:2:2,6359:10:10,6362:4:4,8365:1:1,21150:2:2,21151:1:2,21153:5:5,21228:1:1^47:9,64:9,85:8,286:5
+@f^1434^0^90^193^3820:2:4,3827:1:1,4603:4:4,6308:19:19,6359:11:11,6362:8:8,8365:36:36,16969:1:1,21150:2:2,21151:1:2,21153:5:5,21228:1:1^47:9,64:9,85:8,126:59,286:5
+@f^1435^0^5^225^4603:1:1,6358:3:3,6362:1:1,16970:1:1^377:5
+@f^1443^0^13^225^4603:3:3,6358:2:2,6359:1:1,6362:7:7,16968:1:1^305:13
+@f^1444^0^12^225^6358:2:2,13758:6:6,13759:4:4,16967:1:1^212:12
+@f^1445^0^13^225^4603:2:2,6355:1:1,6358:1:1,6359:2:2,6362:7:7^251:13
 @f^2548^0^6^197^21150:1:1,21153:5:5^154:6
 @r^1037^rare
 @r^5797^rareelite
