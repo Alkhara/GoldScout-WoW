@@ -1,4 +1,4 @@
-GoldScout-export 11^thkpps38kvso^42
+GoldScout-export 11^thkpps38kvso^43
 1179^1^0^19^19^1432^0.7440^0.1980^1^Mo'grosh Enforcer^^
 1520^7^0^6^7^1420^0.4662^0.3832^7^Rattlecage Soldier^2589:1:2,3162:3:3^
 1522^6^0^7^8^1420^0.4803^0.3523^6^Darkeye Bonecaster^2774:1:1,3163:3:3^
@@ -415,8 +415,13 @@ GoldScout-export 11^thkpps38kvso^42
 11622^2^0^0^0^0^0.0000^0.0000^0^^14531:1:1^
 11738^1^0^56^56^1451^0.6546^0.2136^1^Sand Skitterer^1074:1:1,4337:1:1^
 11740^4^0^55^56^1451^0.6187^0.2422^4^Dredge Striker^3676:4:4,248697:1:1^
+11858^1^0^18^18^1442^0.7339^0.8675^1^Grundig Darkcloud^2592:1:2^
 11880^4^0^58^59^1451^0.6546^0.2089^4^Twilight Avenger^14047:1:3,20404:1:1^
 11883^1^0^60^60^1451^0.6638^0.2071^1^Twilight Master^^
+11910^8^0^14^15^1442^0.8172^0.8811^8^Grimtotem Ruffian^818:1:1,1179:1:1,1509:1:1,1514:1:1,2455:1:1,2589:2:4^
+11911^7^0^14^15^1442^0.8255^0.8874^7^Grimtotem Mercenary^2287:1:1,2589:1:2^
+11912^8^0^15^16^1442^0.7706^0.8698^8^Grimtotem Brute^1502:1:1,2287:2:2,2589:3:6,3653:1:1,4571:1:1,211780:1:1^
+11913^1^0^15^16^1442^0.7204^0.8630^1^Grimtotem Sorcerer^^
 13602^1^0^36^36^1416^0.3986^0.7010^1^The Abominable Greench^17662:1:1^
 14267^1^0^19^19^1432^0.7182^0.2454^1^Emogg the Crusher^9770:1:1^
 14273^1^0^25^25^1433^0.8380^0.6700^1^Boulderheart^5741:1:1,281927:1:1^
@@ -564,6 +569,7 @@ GoldScout-export 11^thkpps38kvso^42
 @i^1497^Calico Cloak
 @i^1499^Calico Pants
 @i^1501^Calico Tunic
+@i^1502^Warped Leather Belt
 @i^1503^Warped Leather Boots
 @i^1504^Warped Leather Bracers
 @i^1507^Warped Leather Pants
@@ -571,6 +577,7 @@ GoldScout-export 11^thkpps38kvso^42
 @i^1511^Commoner's Sword
 @i^1512^Crude Battle Axe
 @i^1513^Old Greatsword
+@i^1514^Rusty Warhammer
 @i^1515^Rough Wooden Staff
 @i^1516^Worn Hatchet
 @i^1520^Troll Sweat
@@ -711,7 +718,7 @@ GoldScout-export 11^thkpps38kvso^42
 @i^4557^Fiery Gland
 @i^4562^Severing Axe of the Bear
 @i^4567^Merc Sword of Fire Protection
-@i^4571^War Knife of Magic
+@i^4571^War Knife of Healing
 @i^4576^Light Bow
 @i^4577^Compact Shotgun
 @i^4583^Thick Furry Mane
@@ -1122,6 +1129,7 @@ GoldScout-export 11^thkpps38kvso^42
 @i^22409^Tunic of the Crescent Moon
 @i^22433^Don Mauricio's Band of Domination
 @i^22435^Gorishi Sting
+@i^211780^Scroll: KWYJIBO
 @i^211786^Scroll: CHAP BALK WELLES
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^211853^Scroll: VOCE WELL
@@ -1287,6 +1295,7 @@ GoldScout-export 11^thkpps38kvso^42
 @q^1497^0:4:0
 @q^1499^0:4:0
 @q^1501^0:4:0
+@q^1502^0:4:0
 @q^1503^0:4:0
 @q^1504^0:4:0
 @q^1507^0:4:0
@@ -1294,6 +1303,7 @@ GoldScout-export 11^thkpps38kvso^42
 @q^1511^0:2:0
 @q^1512^0:2:0
 @q^1513^0:2:0
+@q^1514^0:2:0
 @q^1515^0:2:0
 @q^1516^0:2:0
 @q^1520^0:15:0
@@ -1845,6 +1855,7 @@ GoldScout-export 11^thkpps38kvso^42
 @q^22409^3:4:0
 @q^22433^3:4:0
 @q^22435^1:15:0
+@q^211780^1:0:0
 @q^211786^1:0:0
 @q^211787^1:0:0
 @q^211853^1:0:0
@@ -1992,6 +2003,7 @@ GoldScout-export 11^thkpps38kvso^42
 @m^1433^Redridge Mountains
 @m^1435^Swamp of Sorrows
 @m^1438^Teldrassil
+@m^1442^Stonetalon Mountains
 @m^1444^Feralas
 @m^1446^Tanaris
 @m^1447^Azshara
@@ -4020,8 +4032,13 @@ GoldScout-export 11^thkpps38kvso^42
 @a^11023^329:1
 @a^11738^93:1
 @a^11740^92:2,93:1,131:1
+@a^11858^354:1
 @a^11880^92:1,93:3
 @a^11883^93:1
+@a^11910^356:6,375:1,376:1
+@a^11911^356:5,376:2
+@a^11912^354:2,355:5,376:1
+@a^11913^354:1
 @a^13602^287:1
 @a^14267^94:1
 @a^14273^276:1
@@ -4207,8 +4224,12 @@ GoldScout-export 11^thkpps38kvso^42
 @t^9683^2:487
 @t^11738^1:43
 @t^11740^3:96
+@t^11858^1:31
 @t^11880^4:193
 @t^11883^1:2
+@t^11910^7:176
+@t^11911^6:176
+@t^11912^7:749
 @t^13602^1:762
 @t^14267^1:291
 @t^15685^3:5
