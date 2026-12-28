@@ -1,6 +1,8 @@
-GoldScout-export 11^qyhh39uwmgky^21
+GoldScout-export 11^qyhh39uwmgky^22
 687^20^0^40^41^1434^0.3126^0.4202^20^Jungle Stalker^3863:10:10,4461:6:6,4586:4:4,4587:1:1,5637:1:1,8146:2:2,12184:12:12,262889:1:1^
 690^5^0^39^40^1434^0.3113^0.3776^5^Cold Eye Basilisk^1701:2:2,1702:2:2,4093:2:2,11386:1:1^
+704^1^0^2^2^1426^0.2813^0.7484^1^Ragged Timber Wolf^750:1:1,7073:1:1^
+705^9^0^1^1^1426^0.2853^0.7452^9^Ragged Young Wolf^750:7:7,1370:3:3,1374:1:1,4865:2:2,7073:4:4,7074:4:4^
 730^1^0^43^43^1434^0.3175^0.4149^1^Tethis^4461:1:1,12184:1:1^
 854^4^0^36^37^1434^0.3135^0.4355^4^Young Jungle Stalker^3685:1:1,4461:2:2,4587:1:1,12184:2:2^
 3103^5^0^6^7^1411^0.6022^0.7120^5^Makrura Clacker^118:1:1,1417:1:1^
@@ -82,12 +84,15 @@ GoldScout-export 11^qyhh39uwmgky^21
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^750^Tough Wolf Meat
 @i^770^Pointy Crocolisk Tooth
 @i^818^Tigerseye
 @i^828^Small Blue Pouch
 @i^858^Lesser Healing Potion
 @i^1181^Scroll of Spirit
 @i^1364^Ragged Leather Vest
+@i^1370^Ragged Leather Bracers
+@i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
 @i^1415^Carpenter's Mallet
 @i^1417^Beaten Battle Axe
@@ -141,6 +146,7 @@ GoldScout-export 11^qyhh39uwmgky^21
 @i^4603^Raw Spotted Yellowtail
 @i^4638^Reinforced Steel Lockbox
 @i^4814^Discolored Fang
+@i^4865^Ruined Pelt
 @i^4867^Broken Scorpid Leg
 @i^4870^Canvas Scraps
 @i^4873^Dry Hardened Barnacle
@@ -162,6 +168,8 @@ GoldScout-export 11^qyhh39uwmgky^21
 @i^6359^Firefin Snapper
 @i^6362^Raw Rockscale Cod
 @i^6826^Brilliant Scale
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7973^Big-mouth Clam
 @i^8146^Wicked Claw
 @i^8154^Scorpid Scale
@@ -220,12 +228,15 @@ GoldScout-export 11^qyhh39uwmgky^21
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^750^1:12:0
 @q^770^0:15:0
 @q^818^2:7:1
 @q^828^1:1:0
 @q^858^1:0:0
 @q^1181^1:0:0
 @q^1364^0:4:0
+@q^1370^0:4:0
+@q^1374^0:4:0
 @q^1376^0:4:0
 @q^1415^0:2:0
 @q^1417^0:2:0
@@ -279,6 +290,7 @@ GoldScout-export 11^qyhh39uwmgky^21
 @q^4603^1:7:1
 @q^4638^2:15:0
 @q^4814^0:15:0
+@q^4865^0:15:0
 @q^4867^0:15:0
 @q^4870^1:12:0
 @q^4873^0:15:0
@@ -300,6 +312,8 @@ GoldScout-export 11^qyhh39uwmgky^21
 @q^6359^1:7:1
 @q^6362^1:7:1
 @q^6826^0:15:0
+@q^7073^0:15:0
+@q^7074^0:15:0
 @q^7973^1:7:0
 @q^8146^1:7:1
 @q^8154^1:7:1
@@ -356,6 +370,7 @@ GoldScout-export 11^qyhh39uwmgky^21
 @q^277128^1:12:0
 @q^278186^1:12:0
 @m^1411^Durotar
+@m^1426^Dun Morogh
 @m^1434^Stranglethorn Vale
 @m^1444^Feralas
 @m^1445^Dustwallow Marsh
@@ -1127,6 +1142,8 @@ GoldScout-export 11^qyhh39uwmgky^21
 @c^286152^
 @a^687^146:6,165:2,166:10,185:2
 @a^690^145:2,146:3
+@a^704^285:1
+@a^705^285:9
 @a^730^166:1
 @a^854^166:4
 @a^3103^272:2,291:3
@@ -1207,6 +1224,8 @@ GoldScout-export 11^qyhh39uwmgky^21
 @a^268530^293:2
 @t^687^18:2240
 @t^690^3:160
+@t^704^1:27
+@t^705^8:125
 @t^730^1:184
 @t^854^4:154
 @t^3111^10:262

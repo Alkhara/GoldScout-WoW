@@ -1,4 +1,4 @@
-GoldScout-export 11^hhkrnao20f2j^20
+GoldScout-export 11^hhkrnao20f2j^21
 1867^1^0^13^13^1421^0.5252^0.5671^1^Aprendiz de Dalaran^858:1:1^
 1923^1^0^16^16^1421^0.5420^0.8202^1^Huargo Sangrocico^2672:1:1,248685:1:1^
 1924^1^0^16^16^1421^0.5424^0.8200^1^Aullasangre Furia Lunar^^
@@ -29,10 +29,13 @@ GoldScout-export 11^hhkrnao20f2j^20
 2556^11^0^34^35^1417^0.6575^0.6824^11^Rebanacabezas Secacorteza^1708:1:1,3782:1:1,3816:1:1,4306:3:5^
 2559^15^0^30^31^1417^0.6381^0.3678^15^Zancudo de las Tierras Altas^3685:9:9,4461:9:9,4512:9:9,4586:3:3,12184:3:3,248689:1:1^
 2560^3^0^33^34^1417^0.4436^0.3206^3^Descarnador de las Tierras Altas^3685:3:3,4461:1:1,4512:1:1,12184:1:1^
+2561^1^0^36^36^1417^0.5352^0.6693^1^Acechacarne de las Tierras Altas^3685:1:1,4513:1:1^
 2562^9^0^32^33^1417^0.3640^0.4469^9^Ogro Puño de Roca^2592:1:3,4306:2:2,262889:1:1^
 2563^16^0^32^33^1417^0.5947^0.3958^16^Trepador de las llanuras^878:3:3,1074:2:2,1081:4:4,2251:8:8,4585:5:5,4634:1:1,5637:1:1,278225:11:11^
 2564^14^0^33^34^1417^0.3414^0.4420^14^Déspota Puño de Roca^1708:2:2,1710:1:1,2289:1:1,4306:5:8^
 2565^1^0^35^35^1417^0.5124^0.6058^1^Trepador de las llanuras gigante^2251:1:1,278225:1:1^
+2566^5^0^35^36^1417^0.5314^0.7249^5^Tosco Puño de Roca^2592:1:3,4306:2:2,213422:1:1^
+2567^2^0^36^37^1417^0.5134^0.7436^2^Magus Puño de Roca^3787:1:1,4306:2:5^
 2572^37^0^35^36^1417^0.7832^0.3903^37^Kóbold Mostacho Seco^2592:1:2,3778:1:1,3827:1:1,4306:15:24,4435:12:12,4481:1:1,4539:2:2,11208:1:1,15918:1:1,213546:1:1^
 2581^5^0^31^32^1417^0.5503^0.3786^5^Miliciano Dabyrie^1529:1:1,2592:1:3,3827:1:1,4306:2:2^
 2582^3^0^30^31^1417^0.5416^0.3943^3^Obrero Dabyrie^4306:1:1^
@@ -119,6 +122,7 @@ GoldScout-export 11^hhkrnao20f2j^20
 @i^3771^Pata de marrano salvaje
 @i^3778^Arco compuesto tenso
 @i^3782^Garrote de guerra grande
+@i^3787^Garrote de piedra
 @i^3793^Botas entrelazadas
 @i^3794^Brazales entrelazados
 @i^3797^Pantalones entrelazados
@@ -138,6 +142,7 @@ GoldScout-export 11^hhkrnao20f2j^20
 @i^4481^Talismán blasonado
 @i^4495^Amuleto de sangrita
 @i^4512^Ojo de raptor de las Tierras Altas
+@i^4513^Corazón de raptor
 @i^4538^Sandía Viñarrota
 @i^4539^Manzana de Corteza de oro
 @i^4555^Cola escamosa espesa
@@ -183,6 +188,7 @@ GoldScout-export 11^hhkrnao20f2j^20
 @i^19937^Garra de escórpido pequeña
 @i^19938^Pata de escórpido pesada
 @i^211855^Pergamino: STHENIC LUNATE
+@i^213422^Receta ilegible
 @i^213546^Pergamino: CUCAMONGA
 @i^248685^Cajón arrebatado: Curiosidades de aprendiz
 @i^248689^Cajón arrebatado: Curiosidades de oficial
@@ -243,6 +249,7 @@ GoldScout-export 11^hhkrnao20f2j^20
 @q^3771^1:0:0
 @q^3778^0:2:0
 @q^3782^0:2:0
+@q^3787^0:2:0
 @q^3793^0:4:0
 @q^3794^0:4:0
 @q^3797^0:4:0
@@ -262,6 +269,7 @@ GoldScout-export 11^hhkrnao20f2j^20
 @q^4481^1:0:0
 @q^4495^1:12:0
 @q^4512^1:12:0
+@q^4513^1:12:0
 @q^4538^1:0:0
 @q^4539^1:0:0
 @q^4555^0:15:0
@@ -307,6 +315,7 @@ GoldScout-export 11^hhkrnao20f2j^20
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^211855^1:0:0
+@q^213422^1:12:0
 @q^213546^1:0:0
 @q^248685^1:0:1
 @q^248689^1:0:1
@@ -1083,10 +1092,13 @@ GoldScout-export 11^hhkrnao20f2j^20
 @a^2556^154:1,273:2,292:6,293:2
 @a^2559^129:1,133:2,134:4,150:1,152:1,153:5,187:1
 @a^2560^128:2,129:1
+@a^2561^270:1
 @a^2562^167:6,187:3
 @a^2563^105:1,133:2,134:2,149:1,150:1,152:2,153:2,154:2,188:1,229:1,249:1
 @a^2564^166:11,167:3
 @a^2565^250:1
+@a^2566^290:3,291:1,310:1
+@a^2567^290:2
 @a^2572^135:5,155:16,156:6,174:1,175:9
 @a^2581^151:3,170:2
 @a^2582^151:1,170:2
@@ -1149,6 +1161,8 @@ GoldScout-export 11^hhkrnao20f2j^20
 @t^2563^15:1282
 @t^2564^14:607
 @t^2565^1:30
+@t^2566^5:494
+@t^2567^2:107
 @t^2572^37:2543
 @t^2581^5:315
 @t^2582^3:113
