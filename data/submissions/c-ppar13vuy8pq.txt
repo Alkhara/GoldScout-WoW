@@ -1,10 +1,11 @@
-GoldScout-export 11^ppar13vuy8pq^9
+GoldScout-export 11^ppar13vuy8pq^10
 1853^1^0^0^0^0^0.0000^0.0000^0^^13953:1:1,16677:1:1,21525:1:1^
 4663^3^0^30^31^1443^0.5440^0.2984^3^Burning Blade Augur^15127:1:1^
 4664^3^0^30^31^1443^0.5584^0.2972^3^Burning Blade Reaver^15975:1:1^
 4665^6^0^31^32^1443^0.5433^0.2725^6^Burning Blade Adept^1710:1:1,4306:2:4,213545:1:1,248707:1:1^
 4666^5^0^31^32^1443^0.5374^0.2941^5^Burning Blade Felsworn^4306:1:1^
 4667^2^0^32^33^1443^0.5520^0.2648^2^Burning Blade Shadowmage^4306:1:2^
+4695^4^0^35^37^1443^0.5077^0.5836^4^Carrion Horror^1464:1:1,5116:1:1,5829:1:1,11418:1:1,248692:1:1^
 4714^3^0^34^35^1443^0.3241^0.2309^3^Slitherblade Myrmidon^3806:1:1^
 4718^1^0^35^35^1443^0.3112^0.2009^1^Slitherblade Oracle^15881:1:1^
 4726^1^0^33^33^1443^0.4851^0.3654^1^Raging Thunder Lizard^5133:1:1^
@@ -103,6 +104,7 @@ GoldScout-export 11^ppar13vuy8pq^9
 16043^1^0^60^60^1428^0.3746^0.5651^1^Magma Lord Bokk^21938:1:1^
 222525^1^0^0^0^0^0.0000^0.0000^0^^274964:1:1^
 278644^2^0^0^0^0^0.0000^0.0000^0^^4500:1:1,274964:1:1^
+@i^1464^Buzzard Talon
 @i^1701^Curved Basilisk Claw
 @i^1710^Greater Healing Potion
 @i^3730^Big Bear Meat
@@ -118,9 +120,11 @@ GoldScout-export 11^ppar13vuy8pq^9
 @i^4584^Large Trophy Paw
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
+@i^5116^Long Tail Feather
 @i^5128^Shed Lizard Skin
 @i^5133^Seeping Gizzard
 @i^5758^Mithril Lockbox
+@i^5829^Razor-sharp Beak
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6444^Forked Tongue
@@ -153,6 +157,7 @@ GoldScout-export 11^ppar13vuy8pq^9
 @i^11409^Bear Flank
 @i^11410^Savage Bear Claw
 @i^11411^Large Bear Bone
+@i^11418^Hollow Wing Bone
 @i^11630^Rockshard Pellets
 @i^11632^Earthslag Shoulders
 @i^11744^Bloodfist
@@ -199,6 +204,7 @@ GoldScout-export 11^ppar13vuy8pq^9
 @i^22240^Greaves of Withering Despair
 @i^213543^Scroll: UPDOG
 @i^213545^Scroll: PEATCHY ATTAX
+@i^248692^Waylaid Crate: Expert Ore
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248707^Waylaid Crate: Journeyman Parts
@@ -207,6 +213,7 @@ GoldScout-export 11^ppar13vuy8pq^9
 @i^273127^Golem Heart
 @i^274964^Mote of Unstable Magic
 @i^276884^Verek's Loyal Wraps
+@q^1464^0:15:0
 @q^1701^0:15:0
 @q^1710^1:0:0
 @q^3730^1:7:1
@@ -222,9 +229,11 @@ GoldScout-export 11^ppar13vuy8pq^9
 @q^4584^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
+@q^5116^1:7:1
 @q^5128^0:15:0
 @q^5133^0:15:0
 @q^5758^2:15:0
+@q^5829^0:15:0
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6444^0:15:0
@@ -257,6 +266,7 @@ GoldScout-export 11^ppar13vuy8pq^9
 @q^11409^0:15:0
 @q^11410^0:15:0
 @q^11411^0:2:0
+@q^11418^0:15:0
 @q^11630^3:6:0
 @q^11632^3:4:0
 @q^11744^3:2:0
@@ -303,6 +313,7 @@ GoldScout-export 11^ppar13vuy8pq^9
 @q^22240^3:4:0
 @q^213543^1:0:0
 @q^213545^1:0:0
+@q^248692^1:0:1
 @q^248695^1:0:1
 @q^248696^1:0:1
 @q^248707^2:0:1
@@ -1662,6 +1673,7 @@ GoldScout-export 11^ppar13vuy8pq^9
 @a^4665^110:3,111:3
 @a^4666^110:3,131:2
 @a^4667^111:2
+@a^4695^229:1,230:3
 @a^4714^86:3
 @a^4718^86:1
 @a^4726^149:1
