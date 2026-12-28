@@ -1,4 +1,4 @@
-GoldScout-export 11^wz7nz0rvhp7k^3
+GoldScout-export 11^wz7nz0rvhp7k^4
 2304^1^0^32^32^1424^0.7188^0.8046^1^Captain Ironhill^^
 2344^12^0^28^29^1424^0.7080^0.7903^12^Dun Garok Mountaineer^1205:1:1,1761:1:1,1827:1:1,3047:1:1,3053:1:1,3693:1:1,4306:5:12,211784:1:1^
 2345^8^0^29^30^1424^0.7117^0.7954^8^Dun Garok Rifleman^929:1:1,1783:1:1,1807:1:1,3186:2:2,4306:2:4,211854:2:2^
@@ -21,11 +21,18 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 4304^3^0^0^0^0^0.0000^0.0000^0^^863:1:1,3402:1:1,213545:1:1^
 4306^4^0^0^0^0^0.0000^0.0000^0^^3812:1:1,4338:1:1,5805:2:2^
 4308^10^0^0^0^0^0.0000^0.0000^0^^4306:4:5^
+4342^1^0^36^36^1445^0.3953^0.3850^1^Drywallow Vicejaw^770:1:2^
+4343^1^0^38^38^1445^0.4128^0.4129^1^Drywallow Snapper^770:1:2^
+4344^2^0^38^39^1445^0.4482^0.5097^2^Mottled Drywallow Crocolisk^770:2:3^
+4355^2^0^37^38^1445^0.4276^0.4494^2^Bloodfen Scytheclaw^12184:2:2^
+4412^2^0^38^38^1445^0.4467^0.5287^2^Darkfang Creeper^4337:1:1,10285:1:1,12205:1:1,213546:1:1^
+4414^3^0^38^38^1445^0.4396^0.5058^3^Darkfang Venomspitter^4585:2:2,12205:2:2,14594:1:1^
 4540^15^0^0^0^0^0.0000^0.0000^0^^2592:1:2,3804:1:1,4306:2:6,5805:5:5,6418:1:1,11985:1:1,215375:1:1^
 4543^2^0^0^0^0^0.0000^0.0000^0^^7684:1:1,7685:1:1,252815:1:1^
 6426^2^0^0^0^0^0.0000^0.0000^0^^3783:1:1,6530:1:1,213543:1:1^
 6427^2^0^0^0^0^0.0000^0.0000^0^^2592:1:2,15285:1:1^
 6487^2^0^0^0^0^0.0000^0.0000^0^^7711:1:1,7712:1:1,7713:1:1,7714:1:1,254038:1:1^
+@i^770^Pointy Crocolisk Tooth
 @i^863^Gloom Reaper of the Defender
 @i^929^Healing Potion
 @i^1205^Melon Juice
@@ -53,7 +60,9 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 @i^3812^Double Mail Gloves
 @i^3816^Reflective Heater
 @i^4306^Silk Cloth
+@i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
+@i^4585^Dripping Spider Mandible
 @i^4634^Iron Lockbox
 @i^4717^Mail Combat Belt
 @i^5137^Bright Eyeball
@@ -73,8 +82,12 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 @i^7712^Mantle of Doan
 @i^7713^Illusionary Rod
 @i^7714^Hypnotic Blade
+@i^10285^Shadow Silk
 @i^11985^Cerulean Ring of Agility
 @i^12020^Thallium Choker of Arcane Protection
+@i^12184^Raptor Flesh
+@i^12205^White Spider Meat
+@i^14594^Hawkeye's Gloves
 @i^15285^Archer's Longbow
 @i^17057^Shiny Fish Scales
 @i^211784^Scroll: WUBBA WUBBA
@@ -89,6 +102,7 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 @i^253984^Pattern: Filigreed Pearly Circlet
 @i^254038^Pattern: Gilded Cord
 @i^274292^Houndmaster Boomerang
+@q^770^0:15:0
 @q^863^2:2:0
 @q^929^1:0:0
 @q^1205^1:0:0
@@ -116,7 +130,9 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 @q^3812^0:4:0
 @q^3816^0:4:0
 @q^4306^1:7:1
+@q^4337^1:7:1
 @q^4338^1:7:1
+@q^4585^0:15:0
 @q^4634^2:15:0
 @q^4717^2:4:0
 @q^5137^0:15:0
@@ -136,8 +152,12 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 @q^7712^2:4:0
 @q^7713^3:2:0
 @q^7714^3:2:0
+@q^10285^1:7:1
 @q^11985^2:4:0
 @q^12020^2:4:0
+@q^12184^1:7:1
+@q^12205^1:7:1
+@q^14594^2:4:0
 @q^15285^2:2:0
 @q^17057^1:15:0
 @q^211784^1:0:0
@@ -154,6 +174,7 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 @q^274292^3:2:0
 @m^1420^Tirisfal Glades
 @m^1424^Hillsbrad Foothills
+@m^1445^Dustwallow Marsh
 @a^2304^334:1
 @a^2344^313:3,314:4,334:5
 @a^2345^313:1,314:3,334:4
@@ -164,6 +185,12 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 @a^2373^252:1
 @a^2385^293:2,313:1
 @a^4282^156:1
+@a^4342^147:1
+@a^4343^168:1
+@a^4344^188:1,229:1
+@a^4355^168:1,188:1
+@a^4412^188:1,229:1
+@a^4414^168:1,208:1,228:1
 @t^2344^1:51
 @t^2348^1:130
 @t^2371^4:121
@@ -171,4 +198,9 @@ GoldScout-export 11^wz7nz0rvhp7k^3
 @t^2373^1:47
 @t^2385^3:41
 @t^4282^1:162
+@t^4343^1:32
+@t^4344^2:56
+@t^4355^2:32
+@t^4412^2:115
+@t^4414^3:115
 @l^0^enUS
