@@ -1,4 +1,4 @@
-GoldScout-export 11^avsr86q8qjhn^9
+GoldScout-export 11^avsr86q8qjhn^10
 667^5^0^39^40^1434^0.4426^0.3390^5^Guerrier Skullsplitter^1520:2:2,1708:1:1,2730:1:1,2740:1:1,4306:3:5,8151:1:1,8153:1:2^
 696^4^0^39^40^1434^0.4360^0.3426^4^Lanceur de haches Skullsplitter^1520:2:2,3792:1:1,4338:1:1,9294:1:1,248710:1:1^
 780^14^0^39^40^1434^0.4404^0.3363^14^Mystique Skullsplitter^1520:3:3,1710:1:1,2466:2:2,2725:2:2,2748:1:1,3811:1:1,4306:4:10,4338:1:1,8153:1:2,248708:1:1^
@@ -47,6 +47,10 @@ GoldScout-export 11^avsr86q8qjhn^9
 8567^1^0^0^0^0^0.0000^0.0000^0^^274385:1:1^
 12865^2^0^36^36^1413^0.4803^0.9151^2^Ambassadeur Malcin^1990:1:1^
 250187^3^0^0^0^0^0.0000^0.0000^0^^9872:1:1,249695:2:2^
+254560^6^0^39^40^2548^0.4782^0.4596^6^Ténébromancien du Crépuscule^7474:1:1,266425:3:7^
+256798^21^0^37^38^2548^0.4747^0.4860^21^Néophyte du Crépuscule^3794:1:1,4306:6:13,4338:1:1,5431:1:1,266425:10:19,266427:1:1^
+256952^10^0^39^40^2548^0.4780^0.4915^10^Ecumeur du Crépuscule^4306:3:8,4636:1:1,5431:1:1,266427:1:1^
+257017^1^0^37^37^2548^0.4761^0.4851^1^Worg du Crépuscule^3798:1:1^
 258792^13^0^0^0^0^0.0000^0.0000^0^^864:1:1,3784:1:1,4306:5:13,4338:1:1,4607:1:1,12020:1:1,248691:1:1,248709:1:1,270343:3:3^
 258797^3^0^0^0^0^0.0000^0.0000^0^^1465:1:1,4306:1:3^
 258799^9^0^0^0^0^0.0000^0.0000^0^^4306:1:1,8748:1:1^
@@ -117,10 +121,13 @@ GoldScout-export 11^avsr86q8qjhn^9
 @i^4585^Mandibule d'araignée visqueuse
 @i^4603^Jaune-queue tacheté cru
 @i^4607^Délicieux humus des grottes
+@i^4636^Solide coffret en fer
+@i^5431^Flasque vide
 @i^6362^Morue rochécaille crue
 @i^6530^Asticots
 @i^7434^Bottes du crépuscule d'endurance
 @i^7463^Targe de sentinelle de héraut
+@i^7474^Cape régalienne d'esprit
 @i^7710^Bâton d'entraînement de Loksey
 @i^7721^Main de la droiture
 @i^7761^Tranchant d'acier
@@ -159,6 +166,8 @@ GoldScout-export 11^avsr86q8qjhn^9
 @i^248710^Caisse détournée : composants d'expert
 @i^249695^Chair gangrenée
 @i^252897^Patron : bottes de mande-ciel en mailles
+@i^266425^Charme du Crépuscule
+@i^266427^Registre du grand maréchal
 @i^270333^Artéfact imprégné de magie vaudoue
 @i^270343^Fétiche d'I'lalai
 @i^274380^Poignets en chair putréfiée
@@ -222,10 +231,13 @@ GoldScout-export 11^avsr86q8qjhn^9
 @q^4585^0:15:0
 @q^4603^1:7:1
 @q^4607^1:0:0
+@q^4636^2:15:0
+@q^5431^0:15:0
 @q^6362^1:7:1
 @q^6530^1:0:0
 @q^7434^2:4:0
 @q^7463^2:4:0
+@q^7474^2:4:0
 @q^7710^3:2:0
 @q^7721^3:2:0
 @q^7761^3:2:0
@@ -264,6 +276,8 @@ GoldScout-export 11^avsr86q8qjhn^9
 @q^248710^2:0:1
 @q^249695^1:12:0
 @q^252897^3:9:0
+@q^266425^1:12:0
+@q^266427^1:12:0
 @q^270333^1:12:0
 @q^270343^1:12:0
 @q^274380^3:4:0
@@ -278,6 +292,7 @@ GoldScout-export 11^avsr86q8qjhn^9
 @m^1424^Contreforts de Hautebrande
 @m^1434^Vallée de Strangleronce
 @m^1445^Marécage d'Âprefange
+@m^2548^Rives Claires
 @c^118^
 @c^724^
 @c^733^
@@ -936,6 +951,10 @@ GoldScout-export 11^avsr86q8qjhn^9
 @a^7873^349:2,369:28,389:2
 @a^7874^349:5,369:8,389:6
 @a^12865^369:2
+@a^254560^169:1,189:5
+@a^256798^188:1,189:14,209:4,210:2
+@a^256952^189:6,209:3,210:1
+@a^257017^189:1
 @a^262397^104:1
 @t^2354^3:1035
 @t^4401^1:63

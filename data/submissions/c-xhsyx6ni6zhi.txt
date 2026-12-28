@@ -1,4 +1,4 @@
-GoldScout-export 11^xhsyx6ni6zhi^2
+GoldScout-export 11^xhsyx6ni6zhi^3
 97^3^0^8^9^1429^0.2784^0.8619^3^Riverpaw Runt^2589:2:3,2960:1:1^
 100^1^0^12^12^1429^0.2829^0.8721^1^Gruff Swiftbite^1307:1:1,3233:1:1,8180:1:1^
 448^1^0^11^11^1429^0.2559^0.8993^1^Hogger^1931:1:1^
@@ -9,6 +9,8 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 1043^15^0^24^25^1437^0.6137^0.3784^15^Lost Whelp^3074:1:1,3175:4:4,3176:3:3,4414:1:1^
 1044^5^0^26^27^1437^0.6431^0.3682^5^Flamesnorting Whelp^^
 1069^73^0^25^26^1437^0.6310^0.3897^73^Crimson Whelp^3073:1:1,3175:7:7,3179:8:8,4402:3:3,5635:3:3,9817:1:1,248689:1:1^
+1417^7^0^21^22^1437^0.1759^0.4658^7^Young Wetlands Crocolisk^770:4:4,3397:6:6,3667:1:1^
+1418^7^0^28^29^1437^0.1090^0.6560^7^Bluegill Raider^730:5:5,1468:1:1,3381:1:1,5524:3:3,6308:1:3,17057:3:3,17058:2:2^
 2529^4^0^0^0^0^0.0000^0.0000^0^^1753:1:1,1777:1:1,3770:1:1^
 3851^2^0^0^0^0^0.0000^0.0000^0^^6540:1:1^
 3853^4^0^0^0^0^0.0000^0.0000^0^^3770:1:1,248683:1:1^
@@ -33,10 +35,13 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 271334^1^0^25^26^1437^0.6251^0.4124^1^Maddened Rotclaw^3730:1:1^
 @i^117^Tough Jerky
 @i^159^Refreshing Spring Water
+@i^730^Murloc Eye
+@i^770^Pointy Crocolisk Tooth
 @i^781^Stone Gnoll Hammer
 @i^1206^Moss Agate
 @i^1307^Gold Pickup Schedule
 @i^1429^Patchwork Cloak
+@i^1468^Murloc Fin
 @i^1697^Keen Raptor Tooth
 @i^1753^Linked Chain Vest
 @i^1777^Brocade Shoulderpads
@@ -57,6 +62,9 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @i^3179^Cracked Dragon Molting
 @i^3184^Hook Dagger of Healing
 @i^3233^Gnoll Hide Sack
+@i^3381^Cross-stitched Bracers
+@i^3397^Young Crocolisk Skin
+@i^3667^Tender Crocolisk Meat
 @i^3730^Big Bear Meat
 @i^3770^Mutton Chop
 @i^4402^Small Flame Sac
@@ -68,6 +76,7 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @i^5524^Thick-shelled Clam
 @i^5635^Sharp Claw
 @i^6220^Meteor Shard
+@i^6308^Raw Bristle Whisker Catfish
 @i^6314^Wolfmaster Cape
 @i^6340^Fenrus' Hide
 @i^6439^Broken Binding Bracer
@@ -85,6 +94,7 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @i^11392^Severed Bat Claw
 @i^12054^Demon Band
 @i^17057^Shiny Fish Scales
+@i^17058^Fish Oil
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^252793^Pattern: Trapper's Leather Pants
@@ -92,10 +102,13 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @i^273643^Worgenbane Talisman
 @q^117^1:0:0
 @q^159^1:0:0
+@q^730^1:7:1
+@q^770^0:15:0
 @q^781^1:2:0
 @q^1206^2:7:1
 @q^1307^1:12:0
 @q^1429^0:4:0
+@q^1468^1:7:1
 @q^1697^0:15:0
 @q^1753^0:4:0
 @q^1777^0:4:0
@@ -116,6 +129,9 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @q^3179^0:15:0
 @q^3184^2:2:0
 @q^3233^1:1:0
+@q^3381^0:4:0
+@q^3397^1:12:0
+@q^3667^1:7:1
 @q^3730^1:7:1
 @q^3770^1:0:0
 @q^4402^1:7:1
@@ -127,6 +143,7 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @q^5524^1:7:0
 @q^5635^1:7:1
 @q^6220^3:2:0
+@q^6308^1:7:1
 @q^6314^3:4:0
 @q^6340^3:4:0
 @q^6439^0:15:0
@@ -144,6 +161,7 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @q^11392^0:15:0
 @q^12054^2:4:0
 @q^17057^1:15:0
+@q^17058^1:15:0
 @q^248683^1:0:1
 @q^248689^1:0:1
 @q^252793^3:9:0
@@ -819,6 +837,8 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @a^1043^132:1,151:2,152:8,172:4
 @a^1044^132:2,152:1,153:2
 @a^1069^131:1,132:12,151:3,152:22,172:29,173:4,193:2
+@a^1417^164:1,182:1,183:5
+@a^1418^242:1,261:1,262:5
 @a^4802^128:3
 @a^4803^128:3,148:1
 @a^6523^69:1
@@ -832,6 +852,8 @@ GoldScout-export 11^xhsyx6ni6zhi^2
 @t^1043^15:277
 @t^1044^5:138
 @t^1069^73:1967
+@t^1417^6:397
+@t^1418^7:1067
 @t^4803^1:199
 @t^271334^1:144
 @s^822^3^2318:1:1,2934:2:2
