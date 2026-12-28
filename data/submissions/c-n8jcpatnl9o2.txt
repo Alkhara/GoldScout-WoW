@@ -1,4 +1,4 @@
-GoldScout-export 11^n8jcpatnl9o2^65
+GoldScout-export 11^n8jcpatnl9o2^66
 157^1^0^15^15^1436^0.3709^0.7276^1^Goretusk^769:1:1,771:1:1^
 334^1^0^26^26^1433^0.6422^0.5594^1^Gath'Ilzogg^^
 335^1^0^24^24^1433^0.6445^0.5603^1^Singe^3176:1:1,5635:1:1^
@@ -60,7 +60,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 2337^2^0^28^29^1439^0.5625^0.2632^2^Dark Strand Voidcaller^2592:1:1,3385:1:1^
 2406^1^0^32^32^1416^0.3124^0.7173^1^Mountain Lion^1686:1:1^
 2529^5^0^0^0^0^0.0000^0.0000^0^^1820:2:2,2783:1:1,12007:1:1,248686:1:1^
-2640^3^0^46^47^1425^0.6607^0.6906^3^Vilebranch Witch Doctor^1520:1:1,4338:2:6^
+2640^4^0^46^47^1425^0.6637^0.6829^4^Vilebranch Witch Doctor^1520:1:1,4338:2:6^
 2655^10^0^46^47^1425^0.4758^0.4446^10^Green Sludge^3671:1:1,3676:1:1,3938:1:1,4003:1:1,4020:1:1,4026:1:1,20763:2:2^
 2656^12^0^47^48^1425^0.5435^0.4345^12^Jade Ooze^3671:1:1,3676:2:2,3939:1:1,4024:1:1,20763:2:2,20767:1:1,264218:1:1^
 3560^13^0^56^57^2482^0.2532^0.6248^13^Healing Ward^^
@@ -95,6 +95,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 4462^15^0^23^24^1433^0.6393^0.5608^15^Blackrock Hunter^1445:1:1,1776:1:1,2589:1:3,2592:6:17,2765:1:1,9814:1:1,209778:1:1^
 4463^1^0^22^22^1433^0.6868^0.7840^1^Blackrock Summoner^^
 4464^4^0^24^24^1433^0.6407^0.5635^4^Blackrock Gladiator^1455:1:1,2592:1:2,3770:1:1,209778:2:2^
+4465^8^0^45^46^1425^0.6628^0.6451^8^Vilebranch Warrior^1520:2:2,4338:3:10,7909:1:1,8107:1:1,8153:1:2,9259:3:3,15262:1:1^
 4472^1^0^57^58^1422^0.6196^0.5903^1^Haunting Vision^^
 4474^13^0^53^54^1422^0.4749^0.5128^13^Rotting Cadaver^8766:1:1,8948:1:1,13356:8:8,14047:3:6,248695:1:1,248712:1:1^
 4475^6^0^52^53^1422^0.4767^0.5174^6^Blighted Zombie^7972:1:1,13356:3:3^
@@ -722,11 +723,13 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @i^8081^Light Plate Belt
 @i^8082^Light Plate Boots
 @i^8106^Hibernal Armor
+@i^8107^Hibernal Boots
 @i^8126^Myrmidon's Breastplate
 @i^8128^Myrmidon's Gauntlets
 @i^8146^Wicked Claw
 @i^8150^Deeprock Salt
 @i^8152^Flask of Big Mojo
+@i^8153^Wildvine
 @i^8250^Imperial Red Mantle
 @i^8252^Imperial Red Robe
 @i^8262^Serpentskin Leggings
@@ -750,6 +753,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @i^8950^Homemade Cherry Pie
 @i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
+@i^9259^Troll Tribal Necklace
 @i^9472^Hexx's Key
 @i^9775^Bandit Cinch of the Boar
 @i^9779^Bandit Cloak of Magic
@@ -1028,6 +1032,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @i^15237^Corpse Harvester of the Eagle
 @i^15248^Gleaming Claymore of the Wolf
 @i^15257^Shin Blade of the Knight
+@i^15262^Greater Maul of the Gorilla
 @i^15263^Royal Mallet of the Beast
 @i^15265^Painbringer of the Wolf
 @i^15266^Fierce Mauler of Stamina
@@ -1415,11 +1420,13 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @q^8081^0:4:0
 @q^8082^0:4:0
 @q^8106^2:4:0
+@q^8107^2:4:0
 @q^8126^2:4:0
 @q^8128^2:4:0
 @q^8146^1:7:1
 @q^8150^1:7:1
 @q^8152^1:7:1
+@q^8153^1:7:1
 @q^8250^2:4:0
 @q^8252^2:4:0
 @q^8262^2:4:0
@@ -1443,6 +1450,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @q^8950^1:0:0
 @q^8952^1:0:0
 @q^8953^1:0:0
+@q^9259^1:15:0
 @q^9472^1:12:0
 @q^9775^2:4:0
 @q^9779^2:4:0
@@ -1721,6 +1729,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @q^15237^2:2:0
 @q^15248^2:2:0
 @q^15257^2:2:0
+@q^15262^2:2:0
 @q^15263^2:2:0
 @q^15265^2:2:0
 @q^15266^2:2:0
@@ -3025,7 +3034,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @a^2251^267:1,268:1
 @a^2337^111:2
 @a^2406^286:1
-@a^2640^273:2,293:1
+@a^2640^273:3,293:1
 @a^2655^168:4,169:3,191:1,209:2
 @a^2656^148:1,149:1,168:1,171:5,191:4
 @a^3560^225:4,226:1,244:5,245:1,264:2
@@ -3035,6 +3044,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @a^4462^212:2,232:12,233:1
 @a^4463^313:1
 @a^4464^232:4
+@a^4465^252:2,253:4,273:2
 @a^4472^232:1
 @a^4474^189:3,209:10
 @a^4475^209:6
@@ -3238,7 +3248,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @t^1794^4:224
 @t^1796^1:1
 @t^2337^2:14
-@t^2640^2:120
+@t^2640^3:125
 @t^2655^9:244
 @t^2656^10:519
 @t^3560^12:468
@@ -3247,6 +3257,7 @@ GoldScout-export 11^n8jcpatnl9o2^65
 @t^4462^15:713
 @t^4463^1:1
 @t^4464^4:40
+@t^4465^7:528
 @t^4474^1:10
 @t^6073^9:565
 @t^6115^6:175
