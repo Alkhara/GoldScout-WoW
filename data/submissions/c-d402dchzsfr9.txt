@@ -1,4 +1,4 @@
-GoldScout-export 11^d402dchzsfr9^4
+GoldScout-export 11^d402dchzsfr9^5
 1009^4^0^22^23^1437^0.5147^0.3071^4^Mosshide Mistweaver^2589:1:3^
 1010^4^0^22^23^1437^0.5140^0.3080^4^Mosshide Fenrunner^2592:2:3^
 1015^2^0^23^24^1437^0.5378^0.2837^2^Highland Raptor^1697:1:1,3685:1:1^
@@ -15,6 +15,9 @@ GoldScout-export 11^d402dchzsfr9^4
 1565^3^0^44^45^1434^0.2984^0.8922^3^Bloodsail Sea Dog^2728:1:1,4306:1:2^
 1653^3^0^44^45^1434^0.3131^0.8875^3^Bloodsail Elder Magus^3938:1:1,4338:1:1^
 1907^27^0^43^44^1434^0.2596^0.6180^27^Naga Explorer^2740:1:1,2745:1:1,3928:1:1,4006:1:1,4018:1:1,4025:1:1,4603:4:7,6149:1:1,7973:17:17,17058:13:13,213546:1:1^
+2249^1^0^32^32^1424^0.4536^0.3130^1^Ferocious Yeti^^
+2354^6^0^22^23^1424^0.4222^0.3928^6^Vicious Gray Bear^2940:2:2,3702:1:1,3730:1:1,5635:2:2,11406:2:2,11967:1:1^
+2384^6^0^23^24^1424^0.4680^0.3457^6^Starving Mountain Lion^3731:3:3,5135:1:1,5136:1:1,211855:1:1^
 2505^14^0^49^50^1425^0.7754^0.6506^14^Saltwater Snapjaw^3712:5:5,4555:12:12,4556:5:5,4603:3:5,7973:3:3,10077:1:1^
 2548^1^0^47^47^1434^0.2942^0.8932^1^Captain Keelhaul^2745:1:1^
 2559^1^0^30^31^1417^0.7362^0.3307^1^Highland Strider^^
@@ -78,6 +81,7 @@ GoldScout-export 11^d402dchzsfr9^4
 @i^2740^Green Hills of Stranglethorn - Page 16
 @i^2745^Green Hills of Stranglethorn - Page 21
 @i^2934^Ruined Leather Scraps
+@i^2940^Bloody Bear Paw
 @i^2981^Seer's Robe
 @i^3175^Ruined Dragonhide
 @i^3176^Small Claw
@@ -91,6 +95,7 @@ GoldScout-export 11^d402dchzsfr9^4
 @i^3702^Bear Gall Bladder
 @i^3712^Turtle Meat
 @i^3730^Big Bear Meat
+@i^3731^Lion Meat
 @i^3928^Superior Healing Potion
 @i^3938^Crochet Bracers
 @i^4006^Overlinked Chain Shoulderpads
@@ -123,6 +128,8 @@ GoldScout-export 11^d402dchzsfr9^4
 @i^5119^Fine Loose Hair
 @i^5120^Long Tail Hair
 @i^5134^Small Furry Paw
+@i^5135^Thin Black Claw
+@i^5136^Torn Furry Ear
 @i^5165^Sunscale Feather
 @i^5467^Kodo Meat
 @i^5469^Strider Meat
@@ -141,7 +148,9 @@ GoldScout-export 11^d402dchzsfr9^4
 @i^9259^Troll Tribal Necklace
 @i^10077^Lord's Breastplate of the Falcon
 @i^11386^Squishy Basilisk Eye
+@i^11406^Rotting Bear Carcass
 @i^11407^Torn Bear Pelt
+@i^11967^Zircon Band of Strength
 @i^14087^Beaded Cuffs
 @i^14093^Beaded Cord
 @i^14096^Native Vest of Spirit
@@ -152,6 +161,7 @@ GoldScout-export 11^d402dchzsfr9^4
 @i^211786^Scroll: CHAP BALK WELLES
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^211854^Scroll: OMIT KESA
+@i^211855^Scroll: STHENIC LUNATE
 @i^213543^Scroll: UPDOG
 @i^213546^Scroll: SHOOBEEDOOP
 @i^248683^Waylaid Crate: Apprentice Ore
@@ -181,6 +191,7 @@ GoldScout-export 11^d402dchzsfr9^4
 @q^2740^1:12:0
 @q^2745^1:12:0
 @q^2934^1:7:1
+@q^2940^0:15:0
 @q^2981^2:4:0
 @q^3175^0:15:0
 @q^3176^0:15:0
@@ -194,6 +205,7 @@ GoldScout-export 11^d402dchzsfr9^4
 @q^3702^0:15:0
 @q^3712^1:7:1
 @q^3730^1:7:1
+@q^3731^1:7:1
 @q^3928^1:0:0
 @q^3938^0:4:0
 @q^4006^0:4:0
@@ -226,6 +238,8 @@ GoldScout-export 11^d402dchzsfr9^4
 @q^5119^0:15:0
 @q^5120^0:15:0
 @q^5134^1:12:0
+@q^5135^0:15:0
+@q^5136^0:15:0
 @q^5165^1:12:0
 @q^5467^1:7:1
 @q^5469^1:7:1
@@ -244,7 +258,9 @@ GoldScout-export 11^d402dchzsfr9^4
 @q^9259^1:15:0
 @q^10077^2:4:0
 @q^11386^0:15:0
+@q^11406^0:15:0
 @q^11407^1:12:0
+@q^11967^2:4:0
 @q^14087^1:4:0
 @q^14093^1:4:0
 @q^14096^2:4:0
@@ -255,6 +271,7 @@ GoldScout-export 11^d402dchzsfr9^4
 @q^211786^1:0:0
 @q^211787^1:0:0
 @q^211854^1:0:0
+@q^211855^1:0:0
 @q^213543^1:0:0
 @q^213546^1:0:0
 @q^248683^1:0:1
@@ -265,6 +282,7 @@ GoldScout-export 11^d402dchzsfr9^4
 @m^1412^Mulgore
 @m^1413^The Barrens
 @m^1417^Arathi Highlands
+@m^1424^Hillsbrad Foothills
 @m^1425^The Hinterlands
 @m^1434^Stranglethorn Vale
 @m^1437^Wetlands
@@ -838,6 +856,9 @@ GoldScout-export 11^d402dchzsfr9^4
 @a^1565^345:2,346:1
 @a^1653^345:1,346:2
 @a^1907^225:2,244:10,245:15
+@a^2249^129:1
+@a^2354^148:4,167:1,168:1
+@a^2384^110:1,111:1,148:3,168:1
 @a^2505^235:3,255:3,274:1,275:7
 @a^2548^345:1
 @a^2559^134:1
@@ -889,6 +910,9 @@ GoldScout-export 11^d402dchzsfr9^4
 @t^1051^1:226
 @t^1069^10:384
 @t^1417^7:380
+@t^2249^1:108
+@t^2354^6:300
+@t^2384^4:220
 @t^2505^13:370
 @t^2559^1:182
 @t^2572^2:5
@@ -932,6 +956,9 @@ GoldScout-export 11^d402dchzsfr9^4
 @s^1044^1^2319:1:1
 @s^1069^10^2318:5:8,2319:3:3,7287:2:2
 @s^1417^11^2318:6:9,2319:5:5
+@s^2248^1^2319:1:1
+@s^2354^8^2318:5:7,2319:3:3
+@s^2384^8^2318:6:10,2319:2:2
 @s^2956^8^2318:2:2,2934:6:6
 @s^2957^9^2318:2:2,2934:7:7
 @s^2959^26^2318:6:6,2934:20:20
