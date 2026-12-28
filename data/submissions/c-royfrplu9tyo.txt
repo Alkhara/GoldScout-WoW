@@ -1,7 +1,9 @@
-GoldScout-export 11^royfrplu9tyo^14
+GoldScout-export 11^royfrplu9tyo^15
 1501^1^0^1^1^1420^0.3220^0.6324^1^Mindless Zombie^^
 1502^1^0^2^2^1420^0.3271^0.6123^1^Wretched Zombie^1378:1:1,4604:1:1^
 1779^1^0^12^12^1421^0.4082^0.2507^1^Moonrage Glutton^^
+2955^14^0^1^2^1412^0.4575^0.8203^14^Plainstrider^1367:1:1,1370:1:1,2651:1:1,3363:1:1,3365:1:1,4739:7:7,4740:7:7,4757:8:8,7096:9:9^
+2961^1^0^3^3^1412^0.4048^0.8294^1^Mountain Cougar^1374:1:1,4742:1:1,4865:1:1^
 3100^27^0^8^9^1411^0.4342^0.1885^27^Elder Mottled Boar^769:24:24,771:4:4,3171:12:12,15486:1:1,211787:1:1^
 3115^8^0^7^8^1411^0.5019^0.2575^8^Dustwind Harpy^118:1:1,2589:1:2,4775:3:3^
 3117^12^0^9^10^1411^0.5317^0.2421^12^Dustwind Savage^1417:1:1,1433:1:1,2589:4:7,4775:4:4,4776:2:2,15299:1:1^
@@ -158,6 +160,9 @@ GoldScout-export 11^royfrplu9tyo^14
 @i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
 @i^1210^Shadowgem
+@i^1367^Ragged Leather Boots
+@i^1370^Ragged Leather Bracers
+@i^1374^Frayed Shoes
 @i^1378^Frayed Pants
 @i^1411^Withered Staff
 @i^1414^Cracked Sledge
@@ -208,6 +213,7 @@ GoldScout-export 11^royfrplu9tyo^14
 @i^2645^Loose Chain Gloves
 @i^2646^Loose Chain Pants
 @i^2648^Loose Chain Vest
+@i^2651^Flimsy Chain Bracers
 @i^2656^Flimsy Chain Vest
 @i^2672^Stringy Wolf Meat
 @i^2675^Crawler Claw
@@ -232,6 +238,8 @@ GoldScout-export 11^royfrplu9tyo^14
 @i^3308^Barbaric Cloth Gloves
 @i^3314^Ceremonial Leather Gloves
 @i^3315^Ceremonial Leather Loincloth
+@i^3363^Frayed Belt
+@i^3365^Frayed Bracers
 @i^3373^Patchwork Bracers
 @i^3385^Lesser Mana Potion
 @i^3644^Barbaric Cloth Bracers
@@ -249,12 +257,16 @@ GoldScout-export 11^royfrplu9tyo^14
 @i^4671^Ancestral Cloak
 @i^4675^Tribal Belt
 @i^4687^Barbaric Cloth Belt
+@i^4739^Plainstrider Meat
+@i^4740^Plainstrider Feather
+@i^4742^Mountain Cougar Pelt
 @i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4779^Dull Kodo Tooth
 @i^4780^Kodo Horn Fragment
 @i^4813^Small Leather Collar
+@i^4865^Ruined Pelt
 @i^4867^Broken Scorpid Leg
 @i^4872^Dry Scorpid Eye
 @i^4873^Dry Hardened Barnacle
@@ -399,6 +411,9 @@ GoldScout-export 11^royfrplu9tyo^14
 @q^1179^1:0:0
 @q^1181^1:0:0
 @q^1210^2:7:1
+@q^1367^0:4:0
+@q^1370^0:4:0
+@q^1374^0:4:0
 @q^1378^0:4:0
 @q^1411^0:2:0
 @q^1414^0:2:0
@@ -449,6 +464,7 @@ GoldScout-export 11^royfrplu9tyo^14
 @q^2645^0:4:0
 @q^2646^0:4:0
 @q^2648^0:4:0
+@q^2651^0:4:0
 @q^2656^0:4:0
 @q^2672^1:7:1
 @q^2675^1:7:1
@@ -473,6 +489,8 @@ GoldScout-export 11^royfrplu9tyo^14
 @q^3308^2:4:0
 @q^3314^2:4:0
 @q^3315^2:4:0
+@q^3363^0:4:0
+@q^3365^0:4:0
 @q^3373^0:4:0
 @q^3385^1:0:0
 @q^3644^1:4:0
@@ -490,12 +508,16 @@ GoldScout-export 11^royfrplu9tyo^14
 @q^4671^1:4:0
 @q^4675^1:4:0
 @q^4687^1:4:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4742^1:12:0
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4779^0:15:0
 @q^4780^0:15:0
 @q^4813^0:15:0
+@q^4865^0:15:0
 @q^4867^0:15:0
 @q^4872^0:15:0
 @q^4873^0:15:0
@@ -627,6 +649,7 @@ GoldScout-export 11^royfrplu9tyo^14
 @q^277277^1:12:0
 @q^277661^1:12:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1420^Tirisfal Glades
 @m^1421^Silverpine Forest
@@ -965,6 +988,8 @@ GoldScout-export 11^royfrplu9tyo^14
 @a^1501^246:1
 @a^1502^246:1
 @a^1779^108:1
+@a^2955^309:3,328:4,329:5,348:1,349:1
+@a^2961^328:1
 @a^3100^68:12,69:5,88:9,89:1
 @a^3115^89:2,90:1,109:2,110:3
 @a^3117^90:10,110:2
@@ -1108,6 +1133,8 @@ GoldScout-export 11^royfrplu9tyo^14
 @a^270214^273:1
 @a^271698^254:1
 @t^1502^1:19
+@t^2955^13:399
+@t^2961^1:47
 @t^3100^24:966
 @t^3115^8:416
 @t^3117^12:423
