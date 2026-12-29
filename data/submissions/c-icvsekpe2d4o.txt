@@ -1,4 +1,4 @@
-GoldScout-export 11^icvsekpe2d4o^11
+GoldScout-export 11^icvsekpe2d4o^12
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13953:1:1,16727:1:1,272023:1:1^
 3099^7^0^6^7^1411^0.5496^0.6248^7^Dire Mottled Boar^769:7:7,771:1:1,3171:2:2^
 3125^9^0^5^6^1411^0.5520^0.6598^9^Clattering Scorpid^4872:1:1,5466:8:8^
@@ -123,6 +123,7 @@ GoldScout-export 11^icvsekpe2d4o^11
 11551^1^0^0^0^0^0.0000^0.0000^0^^12841:1:1^
 11582^1^0^0^0^0^0.0000^0.0000^0^^20520:1:1^
 11622^1^0^0^0^0^0.0000^0.0000^0^^13873:1:1,14539:1:1^
+11744^26^0^55^57^1451^0.1921^0.2766^26^Dust Stormer^7069:8:8,7081:14:14,7082:6:6,248696:1:1,248698:2:2^
 12129^1^0^0^0^0^0.0000^0.0000^0^^^
 13021^3^0^0^0^0^0.0000^0.0000^0^^2447:1:1^
 13022^1^0^0^0^0^0.0000^0.0000^0^^4608:1:1,18223:1:1^
@@ -203,8 +204,11 @@ GoldScout-export 11^icvsekpe2d4o^11
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6530^Nightcrawlers
+@i^7069^Elemental Air
 @i^7076^Essence of Earth
 @i^7080^Essence of Water
+@i^7081^Breath of Wind
+@i^7082^Essence of Air
 @i^7909^Aquamarine
 @i^7972^Ichor of Undeath
 @i^8084^Light Plate Gloves
@@ -363,7 +367,9 @@ GoldScout-export 11^icvsekpe2d4o^11
 @i^22411^Helm of the Executioner
 @i^229056^Pumice Chunk
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
+@i^248696^Waylaid Crate: Flowering Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
+@i^248698^Waylaid Crate: Artisan Textiles
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^248713^Waylaid Crate: Artisan Parts
@@ -446,8 +452,11 @@ GoldScout-export 11^icvsekpe2d4o^11
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6530^1:0:0
+@q^7069^1:7:1
 @q^7076^2:7:1
 @q^7080^2:7:1
+@q^7081^1:7:1
+@q^7082^2:7:1
 @q^7909^2:7:1
 @q^7972^1:7:1
 @q^8084^0:4:0
@@ -606,7 +615,9 @@ GoldScout-export 11^icvsekpe2d4o^11
 @q^22411^3:4:0
 @q^229056^0:15:0
 @q^248695^1:0:1
+@q^248696^1:0:1
 @q^248697^1:0:1
+@q^248698^1:0:1
 @q^248699^1:0:1
 @q^248711^2:0:1
 @q^248713^2:0:1
@@ -660,6 +671,7 @@ GoldScout-export 11^icvsekpe2d4o^11
 @m^1423^Eastern Plaguelands
 @m^1428^Burning Steppes
 @m^1444^Feralas
+@m^1451^Silithus
 @m^1456^Thunder Bluff
 @c^2300^
 @c^2302^
@@ -1264,11 +1276,13 @@ GoldScout-export 11^icvsekpe2d4o^11
 @a^3129^211:3,231:2
 @a^8598^172:1
 @a^11443^112:1
+@a^11744^83:2,84:2,103:10,104:7,123:5
 @a^270451^274:1
 @t^3099^7:253
 @t^3125^8:338
 @t^3128^6:133
 @t^3129^5:127
+@t^11744^24:3799
 @f^1456^0^2^138^6289:2:2^228:2
 @s^8598^1^8170:1:1
 @s^8926^1^8154:1:2
