@@ -1,4 +1,4 @@
-GoldScout-export 11^047n55xz3o80^63
+GoldScout-export 11^047n55xz3o80^64
 587^7^0^33^34^1434^0.3201^0.1727^7^Bloodscalp Warrior^2592:1:3,2735:1:1,3385:1:1,4306:3:6,248691:1:1^
 588^26^0^34^35^1434^0.2455^0.1188^26^Bloodscalp Scout^1519:1:1,1708:1:1,2725:1:1,2728:1:1,3771:2:2,3779:1:1,3797:1:1,4306:11:16,213547:1:1^
 595^37^0^34^35^1434^0.2430^0.1231^37^Bloodscalp Hunter^1519:2:2,2592:2:5,2728:1:1,2730:1:1,2734:1:1,2738:2:2,2740:1:1,3385:1:1,3781:1:1,4306:7:9,277957:1:1^
@@ -52,9 +52,9 @@ GoldScout-export 11^047n55xz3o80^63
 1151^16^0^35^36^1434^0.2912^0.2401^16^Saltwater Crocolisk^770:2:2,3667:11:11,7369:1:1,12037:5:5^
 1152^8^0^35^36^1434^0.3902^0.3097^8^Snapjaw Crocolisk^770:4:4,3667:4:4,4104:5:5,12037:2:2^
 1184^1^0^13^14^1432^0.5547^0.7864^1^Cliff Lurker^3174:1:1,5465:1:1^
-1557^4^0^40^41^1434^0.3200^0.6312^4^Elder Mistvale Gorilla^1640:1:1,2799:2:2,4097:1:1,5637:1:1^
+1557^30^0^40^41^1434^0.3288^0.6542^30^Elder Mistvale Gorilla^1640:1:1,2799:15:15,3919:5:5,4096:15:15,4097:7:7,5637:3:3,7909:1:1,9903:1:1^
 1561^3^0^40^41^1434^0.2761^0.6972^3^Bloodsail Raider^1710:1:1^
-1562^1^0^40^40^1434^0.2814^0.7036^1^Bloodsail Mage^1707:1:1^
+1562^1^0^40^41^1434^0.2814^0.7036^1^Bloodsail Mage^1707:1:1^
 1713^1^0^42^43^1434^0.3013^0.5856^1^Elder Shadowmaw Panther^1688:1:1^
 2091^1^0^32^32^1437^0.5406^0.5461^1^Chieftain Nek'rosh^1205:1:1,4306:1:2^
 2559^4^0^30^31^1417^0.6370^0.3921^4^Highland Strider^^
@@ -154,6 +154,7 @@ GoldScout-export 11^047n55xz3o80^63
 @i^3905^Nezzliok's Head
 @i^3915^Bloody Bone Necklace
 @i^3918^Singing Crystal Shard
+@i^3919^Mistvale Giblets
 @i^4053^Large River Crocolisk Skin
 @i^4093^Large Basilisk Tail
 @i^4096^Coarse Gorilla Hair
@@ -198,12 +199,14 @@ GoldScout-export 11^047n55xz3o80^63
 @i^7438^Twilight Belt of Spirit
 @i^7439^Sentinel Breastplate of the Monkey
 @i^7474^Regal Cloak of the Tiger
+@i^7909^Aquamarine
 @i^8151^Flask of Mojo
 @i^8153^Wildvine
 @i^8365^Raw Mithril Head Trout
 @i^9435^Reticulated Bone Gauntlets
 @i^9858^Archer's Buckler of the Eagle
 @i^9872^Renegade Pauldrons of the Champion
+@i^9903^Jazeraint Leggings of the Bandit
 @i^11386^Squishy Basilisk Eye
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
@@ -300,6 +303,7 @@ GoldScout-export 11^047n55xz3o80^63
 @q^3905^1:12:0
 @q^3915^1:12:0
 @q^3918^1:12:0
+@q^3919^1:12:0
 @q^4053^1:12:0
 @q^4093^0:15:0
 @q^4096^1:15:0
@@ -344,12 +348,14 @@ GoldScout-export 11^047n55xz3o80^63
 @q^7438^2:4:0
 @q^7439^2:4:0
 @q^7474^2:4:0
+@q^7909^2:7:1
 @q^8151^1:7:1
 @q^8153^1:7:1
 @q^8365^1:7:1
 @q^9435^3:4:0
 @q^9858^2:4:0
 @q^9872^2:4:0
+@q^9903^2:4:0
 @q^11386^0:15:0
 @q^12037^1:7:1
 @q^12184^1:7:1
@@ -804,7 +810,7 @@ GoldScout-export 11^047n55xz3o80^63
 @a^1151^65:1,85:7,105:7,126:1
 @a^1152^107:2,108:1,127:5
 @a^1184^311:1
-@a^1557^246:3,266:1
+@a^1557^246:13,266:17
 @a^1561^265:3
 @a^1562^285:1
 @a^1713^226:1
@@ -887,7 +893,7 @@ GoldScout-export 11^047n55xz3o80^63
 @t^1150^9:1897
 @t^1151^10:2898
 @t^1152^7:714
-@t^1557^3:221
+@t^1557^28:1323
 @t^1562^1:48
 @t^1713^1:69
 @t^2091^1:45
