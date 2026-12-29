@@ -1,4 +1,4 @@
-GoldScout-export 11^iwvj48zay35w^15
+GoldScout-export 11^iwvj48zay35w^16
 1793^4^0^54^55^1422^0.5390^0.6390^4^Goule purulente^7972:1:1^
 1802^1^0^56^58^1422^0.6215^0.6236^1^Ame en peine affamée^14047:1:1^
 1806^5^0^54^55^1422^0.6369^0.3800^5^Gelée maléfique^20763:2:2,20770:1:1^
@@ -10,9 +10,14 @@ GoldScout-export 11^iwvj48zay35w^15
 3098^10^0^1^2^1411^0.4448^0.7055^10^Sanglier tacheté^117:2:2,1372:1:1,1378:1:1,2651:1:1,4865:5:5,7098:5:5^
 3101^12^0^3^4^1411^0.4468^0.5595^12^Vil quasit^117:1:1,1364:1:1,1367:1:1,1372:1:1,2211:1:1,2589:2:2,2649:1:1,2651:1:1,3363:1:1,6487:6:6^
 3102^7^0^3^4^1411^0.4422^0.5377^7^Traqueur corrompu^2650:1:1,2654:1:1,4865:3:3,7073:4:4,7074:1:1^
+3111^4^0^6^7^1411^0.4784^0.4865^4^Huran Tranchecrin^1181:1:1,2589:2:3^
+3112^8^0^7^8^1411^0.4770^0.4851^8^Eclaireur Tranchecrin^159:1:1,1422:1:1,1433:1:1,2589:4:5,4536:1:1^
 3124^11^0^3^3^1411^0.4178^0.6090^11^Scorpide ouvrier^1374:1:1,1380:1:1,2653:1:1,4862:10:10,4867:1:1,7099:3:3,7100:5:5,7101:3:3^
 3125^1^0^5^6^1411^0.5457^0.7516^1^Scorpide cliquetant^4867:1:1^
+3128^10^0^5^6^1411^0.5747^0.5562^10^Marin de Kul Tiras^159:1:1,2589:5:6,2642:1:1,2650:2:2,4870:3:3^
+3129^8^0^6^7^1411^0.5831^0.5609^8^Soldat de marine de Kul Tiras^2070:3:3,2589:2:4,2646:1:1,4870:5:5^
 3183^1^0^5^5^1411^0.4293^0.5209^1^Yarrog Baneshadow^4859:1:1^
+3192^1^0^8^8^1411^0.5919^0.5829^1^Lieutenant Benedict^4882:1:1^
 3281^1^0^4^4^1411^0.4091^0.6736^1^Sarkoth^4905:1:1,7099:1:1^
 7032^1^0^57^57^1428^0.6236^0.3238^1^Grand élémentaire d'obsidienne^4784:1:1,7912:1:2^
 7036^1^0^54^54^1428^0.6958^0.3977^1^Espion de Thaurissan^^
@@ -147,20 +152,27 @@ GoldScout-export 11^iwvj48zay35w^15
 266849^5^0^5^6^1411^0.5174^0.6025^5^Rôdeuse noirecrête^818:1:1,1476:2:2,2590:1:1,5465:4:7^
 266850^2^0^5^6^1411^0.5090^0.5355^2^Rampante noirecrête^1476:2:2^
 @i^117^Viande séchée coriace
+@i^159^Eau de source
 @i^785^Mage royal
 @i^818^Oeil de tigre
 @i^1074^Patte d'araignée
+@i^1181^Parchemin d'esprit
 @i^1364^Gilet rapiécé en cuir
 @i^1367^Bottes rapiécées en cuir
 @i^1372^Cape déchirée
 @i^1374^Chaussures râpées
 @i^1378^Pantalon râpé
 @i^1380^Robe râpée
+@i^1422^Gants usés en cuir
+@i^1433^Armure en patchwork
 @i^1476^Patte d'araignée brisée
+@i^2070^Bleu de Darnassus
 @i^2211^Grand bouclier endommagé
 @i^2449^Terrestrine
 @i^2589^Etoffe de lin
 @i^2590^Toile d'araignée des bois
+@i^2642^Bottes en anneaux distendus
+@i^2646^Pantalon en anneaux distendus
 @i^2649^Ceinture en anneaux fins
 @i^2650^Bottes en anneaux fins
 @i^2651^Brassards en anneaux fins
@@ -187,6 +199,7 @@ GoldScout-export 11^iwvj48zay35w^15
 @i^4304^Cuir épais
 @i^4337^Soie d'araignée épaisse
 @i^4460^Palmure d'aile arrachée
+@i^4536^Pomme rouge brillante
 @i^4552^Fragment de pierre lisse
 @i^4555^Epaisse queue écailleuse
 @i^4556^Fragment de carapace moucheté
@@ -197,6 +210,8 @@ GoldScout-export 11^iwvj48zay35w^15
 @i^4862^Queue de scorpide ouvrier
 @i^4865^Peau détruite
 @i^4867^Patte de scorpide brisée
+@i^4870^Morceaux de canevas
+@i^4882^Clé de Benedict
 @i^4905^Pince abîmée de Sarkoth
 @i^5119^Fin cheveu flottant
 @i^5120^Long poil de queue
@@ -407,20 +422,27 @@ GoldScout-export 11^iwvj48zay35w^15
 @i^281017^Parchemin : NAÉF CORCOINCH
 @i^281018^Parchemin : RANSTOR TEULÀ TRES
 @q^117^1:0:0
+@q^159^1:0:0
 @q^785^1:7:1
 @q^818^2:7:1
 @q^1074^0:15:0
+@q^1181^1:0:0
 @q^1364^0:4:0
 @q^1367^0:4:0
 @q^1372^0:4:0
 @q^1374^0:4:0
 @q^1378^0:4:0
 @q^1380^0:4:0
+@q^1422^0:4:0
+@q^1433^0:4:0
 @q^1476^0:15:0
+@q^2070^1:0:0
 @q^2211^0:4:0
 @q^2449^1:7:1
 @q^2589^1:7:1
 @q^2590^0:15:0
+@q^2642^0:4:0
+@q^2646^0:4:0
 @q^2649^0:4:0
 @q^2650^0:4:0
 @q^2651^0:4:0
@@ -447,6 +469,7 @@ GoldScout-export 11^iwvj48zay35w^15
 @q^4304^1:7:1
 @q^4337^1:7:1
 @q^4460^0:15:0
+@q^4536^1:0:0
 @q^4552^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
@@ -457,6 +480,8 @@ GoldScout-export 11^iwvj48zay35w^15
 @q^4862^1:12:0
 @q^4865^0:15:0
 @q^4867^0:15:0
+@q^4870^1:12:0
+@q^4882^1:13:0
 @q^4905^1:12:0
 @q^5119^0:15:0
 @q^5120^0:15:0
@@ -1447,9 +1472,14 @@ GoldScout-export 11^iwvj48zay35w^15
 @a^3098^268:1,269:2,288:7
 @a^3101^208:4,228:3,229:5
 @a^3102^208:6,229:1
+@a^3111^189:3,190:1
+@a^3112^189:8
 @a^3124^228:5,248:6
 @a^3125^310:1
+@a^3128^211:4,231:6
+@a^3129^211:1,231:7
 @a^3183^208:1
+@a^3192^231:1
 @a^3281^268:1
 @a^7032^132:1
 @a^7036^153:1
@@ -1514,7 +1544,12 @@ GoldScout-export 11^iwvj48zay35w^15
 @t^3098^8:297
 @t^3101^9:340
 @t^3102^6:234
+@t^3111^4:168
+@t^3112^8:311
 @t^3124^11:609
+@t^3128^9:364
+@t^3129^8:267
+@t^3192^1:86
 @t^7036^1:320
 @t^7042^21:1695
 @t^7043^44:3376
