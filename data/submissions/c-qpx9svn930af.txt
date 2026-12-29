@@ -1,4 +1,9 @@
-GoldScout-export 11^qpx9svn930af^10
+GoldScout-export 11^qpx9svn930af^11
+2559^1^0^30^30^1417^0.4387^0.3825^1^Highland Strider^4461:1:1^
+2560^3^0^33^34^1417^0.4199^0.3352^3^Highland Thrasher^1696:1:1,4461:2:2,5637:1:1^
+2563^3^0^32^33^1417^0.4476^0.3991^3^Plains Creeper^878:1:1,1074:1:1,1081:1:1,2251:1:1,4337:1:1,4585:1:1^
+2565^6^0^35^36^1417^0.3934^0.2902^6^Giant Plains Creeper^878:2:2,1074:3:3,1081:5:5,2251:1:1,3182:1:1,4585:1:1^
+2579^1^0^34^34^1417^0.4034^0.2983^1^Mesa Buzzard^1464:1:1,3404:1:1^
 3560^2^0^34^34^1443^0.2838^0.0755^2^Healing Ward^^
 4632^8^0^30^31^1443^0.6960^0.4324^8^Kolkar Centaur^4306:4:5,6067:3:3,254432:1:1^
 4633^6^0^30^31^1443^0.6915^0.4190^6^Kolkar Scout^1708:1:1,4306:3:3,6067:2:2,254432:3:3^
@@ -76,9 +81,13 @@ GoldScout-export 11^qpx9svn930af^10
 262067^4^0^0^0^1415^0.0000^0.0000^0^^4306:1:4,4338:1:3^
 263380^1^0^42^42^2548^0.6025^0.4157^1^Ghostmaw^5128:1:1,271828:1:1^
 269134^2^0^0^0^1416^0.0000^0.0000^0^^1825:1:1,1829:1:1^
+@i^878^Fist-sized Spinneret
+@i^1074^Hard Spider Leg Tip
+@i^1081^Crisp Spider Meat
 @i^1464^Buzzard Talon
 @i^1477^Scroll of Agility II
 @i^1645^Moonberry Juice
+@i^1696^Curved Raptor Talon
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
 @i^1708^Sweet Nectar
@@ -88,10 +97,13 @@ GoldScout-export 11^qpx9svn930af^10
 @i^1825^Bulky Bludgeon
 @i^1826^Rock Maul
 @i^1829^Short Cutlass
+@i^2251^Gooey Spider Leg
 @i^2319^Medium Leather
 @i^2592^Wool Cloth
+@i^3182^Spider's Silk
 @i^3385^Lesser Mana Potion
 @i^3402^Soft Patch of Fur
+@i^3404^Buzzard Wing
 @i^3671^Lifeless Skull
 @i^3771^Wild Hog Shank
 @i^3782^Large War Club
@@ -110,8 +122,11 @@ GoldScout-export 11^qpx9svn930af^10
 @i^4234^Heavy Leather
 @i^4304^Thick Leather
 @i^4306^Silk Cloth
+@i^4337^Thick Spider's Silk
 @i^4338^Mageweave Cloth
+@i^4461^Raptor Hide
 @i^4582^Soft Bushy Tail
+@i^4585^Dripping Spider Mandible
 @i^4602^Moon Harvest Pumpkin
 @i^4603^Raw Spotted Yellowtail
 @i^4633^Heavy Bronze Lockbox
@@ -175,9 +190,13 @@ GoldScout-export 11^qpx9svn930af^10
 @i^275004^Chain of the Corruptor
 @i^276158^Crystallized Shard
 @i^276160^Mana Fragment
+@q^878^0:7:0
+@q^1074^0:15:0
+@q^1081^1:7:1
 @q^1464^0:15:0
 @q^1477^1:0:0
 @q^1645^1:0:0
+@q^1696^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
 @q^1708^1:0:0
@@ -187,10 +206,13 @@ GoldScout-export 11^qpx9svn930af^10
 @q^1825^0:2:0
 @q^1826^0:2:0
 @q^1829^0:2:0
+@q^2251^1:7:1
 @q^2319^1:7:1
 @q^2592^1:7:1
+@q^3182^1:7:1
 @q^3385^1:0:0
 @q^3402^0:15:0
+@q^3404^1:7:1
 @q^3671^0:15:0
 @q^3771^1:0:0
 @q^3782^0:2:0
@@ -209,8 +231,11 @@ GoldScout-export 11^qpx9svn930af^10
 @q^4234^1:7:1
 @q^4304^1:7:1
 @q^4306^1:7:1
+@q^4337^1:7:1
 @q^4338^1:7:1
+@q^4461^1:7:1
 @q^4582^1:12:0
+@q^4585^0:15:0
 @q^4602^1:0:0
 @q^4603^1:7:1
 @q^4633^2:15:0
@@ -276,6 +301,7 @@ GoldScout-export 11^qpx9svn930af^10
 @q^276160^0:15:0
 @m^1415^Eastern Kingdoms
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1439^Darkshore
 @m^1443^Desolace
 @m^2548^Riverglades
@@ -1513,6 +1539,11 @@ GoldScout-export 11^qpx9svn930af^10
 @c^279981^
 @c^279982^
 @c^286152^
+@a^2559^148:1
+@a^2560^108:1,128:1,149:1
+@a^2563^148:1,169:2
+@a^2565^107:4,128:2
+@a^2579^108:1
 @a^3560^25:2
 @a^4632^154:1,173:5,193:1,194:1
 @a^4633^153:1,173:4,194:1
@@ -1560,6 +1591,11 @@ GoldScout-export 11^qpx9svn930af^10
 @a^260995^125:3,145:1
 @a^260996^125:7,145:4
 @a^263380^172:1
+@t^2559^1:38
+@t^2560^3:47
+@t^2563^2:55
+@t^2565^6:153
+@t^2579^1:36
 @t^3560^2:47
 @t^4632^8:348
 @t^4633^6:239
@@ -1601,6 +1637,8 @@ GoldScout-export 11^qpx9svn930af^10
 @f^1439^0^12^165^6358:3:3,6361:1:1,12238:8:8^166:12
 @f^1443^0^25^159^3820:2:2,4603:2:2,6308:6:6,6358:1:1,6359:4:4,6362:1:1,8365:6:6,21150:1:1,21151:2:4^87:13,107:12
 @f^2548^0^12^171^8365:2:2,21153:10:10^171:6,190:6
+@s^2559^2^2319:2:2
+@s^2560^3^2319:1:1,4234:2:2
 @s^4689^1^2319:1:1
 @s^4696^13^2319:6:6,4232:1:1,4234:6:6
 @s^4700^3^2319:2:2,4234:1:1
