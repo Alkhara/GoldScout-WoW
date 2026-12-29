@@ -1,4 +1,4 @@
-GoldScout-export 11^thkpps38kvso^47
+GoldScout-export 11^thkpps38kvso^48
 1179^1^0^19^19^1432^0.7440^0.1980^1^Mo'grosh Enforcer^^
 1520^7^0^6^7^1420^0.4662^0.3832^7^Rattlecage Soldier^2589:1:2,3162:3:3^
 1522^6^0^7^8^1420^0.4803^0.3523^6^Darkeye Bonecaster^2774:1:1,3163:3:3^
@@ -740,6 +740,7 @@ GoldScout-export 11^thkpps38kvso^47
 @i^4588^Pristine Raptor Skull
 @i^4589^Long Elegant Feather
 @i^4599^Cured Ham Steak
+@i^4603^Raw Spotted Yellowtail
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
@@ -810,7 +811,9 @@ GoldScout-export 11^thkpps38kvso^47
 @i^6303^Raw Slitherskin Mackerel
 @i^6336^Infantry Tunic of the Boar
 @i^6358^Oily Blackmouth
+@i^6359^Firefin Snapper
 @i^6361^Raw Rainbow Fin Albacore
+@i^6362^Raw Rockscale Cod
 @i^6443^Deviate Hide
 @i^6444^Forked Tongue
 @i^6445^Brittle Molting
@@ -1483,6 +1486,7 @@ GoldScout-export 11^thkpps38kvso^47
 @q^4588^0:15:0
 @q^4589^1:7:1
 @q^4599^1:0:0
+@q^4603^1:7:1
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
@@ -1553,7 +1557,9 @@ GoldScout-export 11^thkpps38kvso^47
 @q^6303^1:7:1
 @q^6336^2:4:0
 @q^6358^1:7:1
+@q^6359^1:7:1
 @q^6361^1:7:1
+@q^6362^1:7:1
 @q^6443^1:12:0
 @q^6444^0:15:0
 @q^6445^0:15:0
@@ -2048,10 +2054,12 @@ GoldScout-export 11^thkpps38kvso^47
 @m^1428^Burning Steppes
 @m^1432^Loch Modan
 @m^1433^Redridge Mountains
+@m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1438^Teldrassil
 @m^1442^Stonetalon Mountains
 @m^1444^Feralas
+@m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1447^Azshara
 @m^1449^Un'Goro Crater
@@ -4306,6 +4314,8 @@ GoldScout-export 11^thkpps38kvso^47
 @t^275437^9:300
 @t^277730^1:116
 @f^1413^0^39^133^6303:9:9,6358:5:5,6361:25:25^152:39
+@f^1434^0^1^147^6362:1:1^285:1
+@f^1445^0^68^147^4603:18:19,6358:7:7,6359:14:14,6362:49:62^231:68
 @s^2250^3^2319:2:2,4234:1:1
 @s^2251^1^2319:1:1
 @s^4504^1^4234:1:1
@@ -4344,6 +4354,7 @@ GoldScout-export 11^thkpps38kvso^47
 @s^261771^1^4304:1:1
 @s^261785^3^8170:2:2,8171:1:1
 @s^279811^4^4304:4:4
+@r^3253^rare
 @r^3270^rareelite
 @r^3295^rare
 @r^5797^rareelite
