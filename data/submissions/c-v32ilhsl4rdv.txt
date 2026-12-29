@@ -1,4 +1,4 @@
-GoldScout-export 6^v32ilhsl4rdv^101
+GoldScout-export 6^v32ilhsl4rdv^102
 92^3^0^39^40^1418^0.1456^0.3386^3^Rock Elemental^4552:1:1,4627:3:3,4784:2:2,7067:1:1,7912:3:3,8150:1:1^
 114^2^0^14^15^1436^0.3735^0.5119^2^Harvest Watcher^732:1:1,1274:1:1,4359:1:1^
 215^1^0^24^24^1431^0.2015^0.6704^1^Defias Night Runner^2592:1:1^
@@ -249,6 +249,9 @@ GoldScout-export 6^v32ilhsl4rdv^101
 6351^1^0^54^54^1447^0.6556^0.8506^1^Storm Bay Oracle^^
 6375^3^0^46^48^1447^0.1824^0.5813^3^Thunderhead Hippogryph^8146:1:1,10450:2:2^
 6506^1^0^49^50^1449^0.6499^0.7643^1^Ravasaur Runner^11116:1:1,280459:1:1^
+6513^3^0^51^52^1449^0.6634^0.1636^3^Un'Goro Stomper^2799:2:2,4099:2:2,11018:1:1,11479:2:2^
+6514^3^0^50^51^1449^0.6560^0.1574^3^Un'Goro Gorilla^2799:1:1,4099:2:2,11018:1:1,11478:2:2^
+6516^4^0^52^53^1449^0.6570^0.1642^4^Un'Goro Thunderer^2799:2:2,4099:2:2,4558:1:1,11480:2:2^
 6559^3^0^52^54^1449^0.3574^0.5292^3^Glutinous Ooze^16251:1:1,20763:2:2^
 7033^7^0^50^51^1428^0.7877^0.4453^7^Firegut Ogre^4019:1:1,8766:2:2,13443:1:1,14047:1:1^
 7034^7^0^51^52^1428^0.7968^0.4320^7^Firegut Ogre Mage^4500:1:1,13816:1:1,14047:1:2^
@@ -286,6 +289,8 @@ GoldScout-export 6^v32ilhsl4rdv^101
 8581^2^0^52^53^1447^0.5639^0.2903^2^Blood Elf Defender^^
 8759^6^0^45^47^1447^0.2009^0.6797^6^Mosshoof Runner^5120:2:2,5471:2:2,5566:4:4,238463:5:5^
 8959^1^0^47^48^1448^0.5282^0.8314^1^Felpaw Wolf^8146:1:1^
+9163^2^0^51^52^1449^0.5555^0.1782^2^Diemetradon^5133:1:1,11114:1:1,11830:1:1,15236:1:1^
+9166^1^0^51^51^1449^0.5563^0.1172^1^Pterrordax^5128:1:1^
 9318^6^0^47^49^1427^0.4881^0.3090^6^Incendosaur^5128:3:3,5133:3:3^
 9377^2^0^33^34^1441^0.7709^0.5682^2^Swirling Vortex^7069:2:2,213545:1:1^
 9683^2^0^49^50^1449^0.6648^0.6831^2^Lar'korwi Mate^11018:1:1,11509:2:2,12184:1:1^
@@ -538,6 +543,7 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @i^4554^Shiny Polished Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
+@i^4558^Empty Barrel
 @i^4582^Soft Bushy Tail
 @i^4583^Thick Furry Mane
 @i^4584^Large Trophy Paw
@@ -683,6 +689,7 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @i^10593^Imperfect Draenethyst Fragment
 @i^10603^Schematic: Catseye Ultra Goggles
 @i^11018^Un'Goro Soil
+@i^11114^Dinosaur Bone
 @i^11116^A Mangled Journal
 @i^11384^Broken Basilisk Teeth
 @i^11385^Basilisk Scale
@@ -693,12 +700,16 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @i^11416^Delicate Ribcage
 @i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
+@i^11478^Un'Goro Gorilla Pelt
+@i^11479^Un'Goro Stomper Pelt
+@i^11480^Un'Goro Thunderer Pelt
 @i^11503^Blood Amber
 @i^11509^Ravasaur Pheromone Gland
 @i^11668^Flute of Xavaric
 @i^11674^Jadefire Felbind
 @i^11725^Solid Crystal Leg Shaft
 @i^11818^Grimesilt Outhouse Key
+@i^11830^Webbed Diemetradon Scale
 @i^11971^Amethyst Band of Agility
 @i^12012^Marsh Ring of the Channeler
 @i^12032^Onyx Choker of the Eagle
@@ -733,6 +744,7 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @i^15214^Nobles Brand of the Bandit
 @i^15225^Sequoia Hammer of the Elder
 @i^15233^Savage Axe of Strength
+@i^15236^Moon Cleaver of Arcane Protection
 @i^15254^Dark Espadon of Agility
 @i^15322^Smoothbore Gun
 @i^15627^Gryphon Mail Legguards of the Eagle
@@ -1000,6 +1012,7 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @q^4554^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
+@q^4558^0:15:0
 @q^4582^1:12:0
 @q^4583^0:15:0
 @q^4584^0:15:0
@@ -1145,6 +1158,7 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @q^10593^2:12:0
 @q^10603^2:9:0
 @q^11018^1:12:0
+@q^11114^1:12:0
 @q^11116^2:15:0
 @q^11384^0:15:0
 @q^11385^0:15:0
@@ -1155,12 +1169,16 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @q^11416^0:15:0
 @q^11417^0:15:0
 @q^11418^0:15:0
+@q^11478^1:12:0
+@q^11479^1:12:0
+@q^11480^1:12:0
 @q^11503^1:12:0
 @q^11509^1:12:0
 @q^11668^1:12:0
 @q^11674^1:12:0
 @q^11725^1:12:0
 @q^11818^1:12:0
+@q^11830^1:12:0
 @q^11971^2:4:0
 @q^12012^2:4:0
 @q^12032^2:4:0
@@ -1195,6 +1213,7 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @q^15214^2:2:0
 @q^15225^2:2:0
 @q^15233^2:2:0
+@q^15236^2:2:0
 @q^15254^2:2:0
 @q^15322^2:2:0
 @q^15627^2:4:0
@@ -1914,6 +1933,9 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @a^6351^353:1
 @a^6375^203:1,223:1,243:1
 @a^6506^312:1
+@a^6513^53:1,72:1,73:1
+@a^6514^53:1,72:1,73:1
+@a^6516^72:1,73:3
 @a^6559^126:1,188:1,306:1
 @a^7033^156:1,175:2,176:1,195:2,215:1
 @a^7034^135:1,175:1,176:2,195:1,196:2
@@ -1951,6 +1973,8 @@ GoldScout-export 6^v32ilhsl4rdv^101
 @a^8581^111:2
 @a^8759^263:3,264:2,284:1
 @a^8959^330:1
+@a^9163^71:2
+@a^9166^51:1
 @a^9318^89:1,108:1,129:1,130:2,150:1
 @a^9377^234:1,235:1
 @a^9683^253:1,293:1
