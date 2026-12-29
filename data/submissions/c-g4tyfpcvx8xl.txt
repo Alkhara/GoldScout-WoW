@@ -1,4 +1,4 @@
-GoldScout-export 11^g4tyfpcvx8xl^64
+GoldScout-export 11^g4tyfpcvx8xl^65
 48^8^0^21^22^1431^0.7972^0.7065^8^Skeletal Warrior^1205:1:1,2378:3:3,2592:1:2,2783:1:1,4306:1:1^
 127^5^0^18^19^1436^0.3447^0.8437^5^Murloc Tidehunter^730:2:2,955:1:1,1790:1:1,2455:1:1,5523:2:2,5784:2:2^
 202^16^0^23^24^1431^0.3962^0.5007^16^Skeletal Horror^1205:2:2,1598:3:3,1819:1:1,2378:4:4,2589:1:1,2592:1:2,4306:1:1,6383:1:1^
@@ -69,6 +69,8 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 1012^9^0^24^25^1437^0.3172^0.3016^9^Mosshide Brute^1823:1:1,2589:1:1,2592:3:5,2611:3:3,4306:1:1^
 1013^3^0^25^26^1437^0.3140^0.3188^3^Mosshide Mystic^2592:2:4,2611:1:1^
 1014^2^0^27^27^1437^0.3131^0.3151^2^Mosshide Alpha^1205:1:1,4306:1:1^
+1020^6^0^22^23^1437^0.2600^0.4745^6^Mottled Raptor^790:1:1,1705:1:1,3685:3:3,4694:1:1,250187:1:1^
+1021^8^0^24^25^1437^0.2569^0.4782^8^Mottled Screecher^1697:5:5,3180:1:1,3685:3:3^
 1024^15^0^20^21^1437^0.1502^0.4015^15^Bluegill Murloc^730:4:4,1468:8:8,3385:1:1,5524:6:6,5784:2:2,17057:5:5,211853:1:1^
 1025^9^0^21^22^1437^0.1389^0.3699^9^Bluegill Puddlejumper^730:4:4,1468:3:3,1821:1:1,5524:3:3,5784:2:2,6308:2:5,17057:3:3^
 1027^3^0^24^25^1437^0.1507^0.3487^3^Bluegill Warrior^1468:2:2,3385:1:1,17057:1:1^
@@ -422,6 +424,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @i^771^Chipped Boar Tusk
 @i^774^Malachite
 @i^785^Mageroyal
+@i^790^Forester's Axe of Magic
 @i^805^Small Red Pouch
 @i^814^Flask of Oil
 @i^818^Tigerseye
@@ -481,6 +484,8 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @i^1512^Crude Battle Axe
 @i^1516^Worn Hatchet
 @i^1598^Rot Blossom
+@i^1697^Keen Raptor Tooth
+@i^1705^Lesser Moonstone
 @i^1712^Scroll of Spirit II
 @i^1732^Worn Mail Bracers
 @i^1735^Worn Mail Pants
@@ -569,6 +574,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @i^3174^Spider Ichor
 @i^3176^Small Claw
 @i^3177^Tiny Fang
+@i^3180^Flecked Raptor Scale
 @i^3182^Spider's Silk
 @i^3184^Hook Dagger of the Falcon
 @i^3190^Beatstick
@@ -613,6 +619,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
 @i^3676^Slimy Ichor
+@i^3685^Raptor Egg
 @i^3702^Bear Gall Bladder
 @i^3723^Familiar Fang
 @i^3730^Big Bear Meat
@@ -662,6 +669,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @i^4604^Forest Mushroom Cap
 @i^4605^Red-speckled Mushroom
 @i^4606^Spongy Morel
+@i^4694^Burnished Pauldrons
 @i^4757^Cracked Egg Shells
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
@@ -1018,6 +1026,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @i^248713^Waylaid Crate: Artisan Parts
 @i^248825^Fel Leather
 @i^249524^Formula: Enchant Bracer - Superior Agility
+@i^250187^Recipe: Tasty Raptor Bites
 @i^250188^Recipe: Breakfast Omelette
 @i^251403^Plans: Officer's Gloves
 @i^251407^Plans: Justicar's Gloves
@@ -1065,6 +1074,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @q^771^0:15:0
 @q^774^2:7:1
 @q^785^1:7:1
+@q^790^2:2:0
 @q^805^1:1:0
 @q^814^1:7:1
 @q^818^2:7:1
@@ -1124,6 +1134,8 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @q^1512^0:2:0
 @q^1516^0:2:0
 @q^1598^1:12:0
+@q^1697^0:15:0
+@q^1705^2:7:1
 @q^1712^1:0:0
 @q^1732^0:4:0
 @q^1735^0:4:0
@@ -1212,6 +1224,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @q^3174^1:7:1
 @q^3176^0:15:0
 @q^3177^0:15:0
+@q^3180^0:15:0
 @q^3182^1:7:1
 @q^3184^2:2:0
 @q^3190^1:2:0
@@ -1256,6 +1269,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @q^3669^0:15:0
 @q^3670^0:15:0
 @q^3676^0:15:0
+@q^3685^1:7:1
 @q^3702^0:15:0
 @q^3723^0:15:0
 @q^3730^1:7:1
@@ -1305,6 +1319,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
+@q^4694^1:4:0
 @q^4757^0:15:0
 @q^4775^0:15:0
 @q^4776^0:15:0
@@ -1661,6 +1676,7 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @q^248713^2:0:1
 @q^248825^1:7:1
 @q^249524^2:9:0
+@q^250187^1:9:0
 @q^250188^1:9:0
 @q^251403^3:9:0
 @q^251407^3:9:0
@@ -2832,6 +2848,8 @@ GoldScout-export 11^g4tyfpcvx8xl^64
 @a^1012^106:6,126:3
 @a^1013^126:3
 @a^1014^126:2
+@a^1020^184:1,185:4,204:1
+@a^1021^165:1,185:4,204:3
 @a^1024^142:1,143:3,162:9,163:2
 @a^1025^122:2,142:5,162:1,163:1
 @a^1027^122:2,143:1

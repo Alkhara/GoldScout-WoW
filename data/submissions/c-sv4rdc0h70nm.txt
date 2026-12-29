@@ -1,4 +1,4 @@
-GoldScout-export 11^sv4rdc0h70nm^34
+GoldScout-export 11^sv4rdc0h70nm^36
 92^1^0^39^39^1418^0.1483^0.3455^1^Rock Elemental^4553:1:1,7067:1:1,7912:1:2^
 114^1^0^15^15^1436^0.3638^0.5092^1^Harvest Watcher^732:1:1,814:1:1^
 1096^2^0^35^36^1434^0.4251^0.1881^2^Venture Co. Geologist^1630:2:2,3798:1:1,4065:1:1,4338:1:1^
@@ -56,6 +56,10 @@ GoldScout-export 11^sv4rdc0h70nm^34
 2927^9^0^42^43^1425^0.3726^0.5367^9^Vicious Owlbeast^9591:6:6,9592:6:6,11417:1:1,12207:3:3,248690:1:1^
 2928^51^0^44^45^1425^0.4038^0.5122^51^Primitive Owlbeast^2815:1:1,4000:1:1,4023:1:1,4599:5:5,5636:3:3,6149:2:2,8146:4:4,9591:12:12,9592:34:34,11417:2:2,12207:15:15,248690:1:1^
 2929^6^0^46^47^1425^0.5623^0.5380^6^Savage Owlbeast^4599:1:1,12207:2:2^
+2959^3^0^7^8^1412^0.3510^0.3682^3^Prairie Stalker^2672:3:3^
+2964^14^0^9^10^1412^0.3263^0.3380^14^Windfury Sorceress^117:1:1,1423:1:1,2589:3:4,3013:1:1,4496:1:1,4752:6:6,4775:2:2,4776:2:2^
+2965^14^0^10^11^1412^0.3341^0.3393^14^Windfury Matriarch^774:1:1,1418:1:1,1425:1:1,1427:1:1,2589:4:6,4753:6:6,4775:1:1,4776:1:1,17056:3:3^
+3035^1^0^8^8^1412^0.3571^0.3823^1^Flatland Cougar^4813:1:1^
 3099^16^0^6^7^1411^0.4741^0.4812^16^Dire Mottled Boar^769:16:16,771:4:4,774:1:1,3171:2:2^
 3100^22^0^8^9^1411^0.4360^0.2438^22^Elder Mottled Boar^769:20:20,771:5:5,3171:8:8,4563:1:1,211786:1:1^
 3116^1^0^7^8^1411^0.4999^0.2648^1^Dustwind Pillager^117:1:1^
@@ -332,7 +336,11 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @i^1206^Moss Agate
 @i^1210^Shadowgem
 @i^1413^Feeble Sword
+@i^1418^Worn Leather Belt
 @i^1422^Worn Leather Gloves
+@i^1423^Worn Leather Pants
+@i^1425^Worn Leather Vest
+@i^1427^Patchwork Shoes
 @i^1430^Patchwork Gloves
 @i^1433^Patchwork Armor
 @i^1464^Buzzard Talon
@@ -375,6 +383,7 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @i^2632^Curved Dagger of Healing
 @i^2645^Loose Chain Gloves
 @i^2648^Loose Chain Vest
+@i^2672^Stringy Wolf Meat
 @i^2730^Green Hills of Stranglethorn - Page 6
 @i^2735^Green Hills of Stranglethorn - Page 11
 @i^2745^Green Hills of Stranglethorn - Page 21
@@ -462,6 +471,7 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @i^4425^Scroll of Agility III
 @i^4426^Scroll of Strength III
 @i^4460^Ripped Wing Webbing
+@i^4496^Small Brown Pouch
 @i^4537^Tel'Abim Banana
 @i^4538^Snapvine Watermelon
 @i^4544^Mulgore Spice Bread
@@ -487,9 +497,12 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @i^4636^Strong Iron Lockbox
 @i^4638^Reinforced Steel Lockbox
 @i^4701^Inscribed Cloak
+@i^4752^Azure Feather
+@i^4753^Bronze Feather
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4784^Lifeless Stone
+@i^4813^Small Leather Collar
 @i^4878^Broken Bloodstained Bow
 @i^4895^Thunder Lizard Horn
 @i^5022^Kodobane's Head
@@ -789,7 +802,11 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @q^1206^2:7:1
 @q^1210^2:7:1
 @q^1413^0:2:0
+@q^1418^0:4:0
 @q^1422^0:4:0
+@q^1423^0:4:0
+@q^1425^0:4:0
+@q^1427^0:4:0
 @q^1430^0:4:0
 @q^1433^0:4:0
 @q^1464^0:15:0
@@ -832,6 +849,7 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @q^2632^2:2:0
 @q^2645^0:4:0
 @q^2648^0:4:0
+@q^2672^1:7:1
 @q^2730^1:12:0
 @q^2735^1:12:0
 @q^2745^1:12:0
@@ -919,6 +937,7 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @q^4425^1:0:0
 @q^4426^1:0:0
 @q^4460^0:15:0
+@q^4496^1:1:0
 @q^4537^1:0:0
 @q^4538^1:0:0
 @q^4544^1:0:0
@@ -944,9 +963,12 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @q^4636^2:15:0
 @q^4638^2:15:0
 @q^4701^2:4:0
+@q^4752^1:12:0
+@q^4753^1:12:0
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4784^0:15:0
+@q^4813^0:15:0
 @q^4878^0:15:0
 @q^4895^1:12:0
 @q^5022^1:12:0
@@ -1231,6 +1253,7 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @q^287007^3:4:0
 @q^287014^3:4:0
 @m^1411^Durotar
+@m^1412^Mulgore
 @m^1413^The Barrens
 @m^1415^Eastern Kingdoms
 @m^1418^Badlands
@@ -2831,6 +2854,10 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @a^2927^167:1,207:5,227:2,247:1
 @a^2928^167:1,168:2,187:7,188:10,190:1,207:10,208:7,227:6,228:5,248:1,249:1
 @a^2929^190:1,210:2,230:1,232:2
+@a^2959^146:1,147:2
+@a^2964^126:11,146:3
+@a^2965^126:12,146:2
+@a^3035^147:1
 @a^3099^128:3,147:4,230:6,250:3
 @a^3100^69:1,87:2,88:4,89:8,108:4,127:2,147:1
 @a^3116^109:1
@@ -3000,6 +3027,9 @@ GoldScout-export 11^sv4rdc0h70nm^34
 @t^2925^1:51
 @t^2927^9:557
 @t^2928^47:3566
+@t^2959^2:20
+@t^2964^14:260
+@t^2965^14:258
 @t^3116^1:464
 @t^3117^15:544
 @t^3118^29:1398
