@@ -1,4 +1,4 @@
-GoldScout-export 11^6py639lxeepc^8
+GoldScout-export 11^6py639lxeepc^9
 1501^9^0^1^1^1420^0.3139^0.6261^9^Hirnloser Zombie^2589:2:2,2654:1:1,2656:2:2,4604:1:1^
 1502^8^0^1^2^1420^0.3150^0.6232^8^Elender Zombie^2589:2:2,2650:1:1,2651:1:1,2654:1:1,4604:2:2^
 1504^10^0^2^3^1420^0.2949^0.5790^10^Junger Nachtweber^1476:4:4,2210:1:1,2650:1:1,7100:5:5,7101:3:3^
@@ -87,6 +87,12 @@ GoldScout-export 11^6py639lxeepc^8
 4887^1^0^0^0^0^0.0000^0.0000^0^^6907:1:1^
 5806^4^0^24^25^1442^0.3719^0.1301^4^Treantverbündeter^^
 6243^1^0^0^0^0^0.0000^0.0000^0^^6906:1:1^
+7269^2^0^0^0^0^0.0000^0.0000^0^^6302:1:1,14257:1:1,262890:1:1^
+7271^1^0^0^0^0^0.0000^0.0000^0^^4338:1:2,18083:1:1^
+7272^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4306:1:2,274639:1:1^
+7273^1^0^0^0^0^0.0000^0.0000^0^^5516:1:1,7973:1:1,274657:1:1^
+7286^2^0^0^0^0^0.0000^0.0000^0^^4599:1:1^
+7795^1^0^0^0^0^0.0000^0.0000^0^^4338:1:2,274653:1:1^
 11921^1^0^21^21^1442^0.5301^0.7243^1^Besseleth^16192:1:1^
 12676^1^0^31^31^1440^0.7505^0.7065^1^Scharfkralle^16305:1:1^
 12677^1^0^28^28^1440^0.6065^0.5220^1^Schattumbra^16304:1:1^
@@ -123,6 +129,7 @@ GoldScout-export 11^6py639lxeepc^8
 @i^1468^Murlocflosse
 @i^1476^Abgeknicktes Spinnengliedmaß
 @i^1478^Rolle des Schutzes II
+@i^1520^Trollschweiß
 @i^1701^Geschwungene Basiliskenklaue
 @i^1705^Geringer Mondstein
 @i^1712^Rolle der Willenskraft II
@@ -173,12 +180,15 @@ GoldScout-export 11^6py639lxeepc^8
 @i^3770^Hammelkoteletts
 @i^3857^Kohle
 @i^3931^Vergifteter Spinnenfangzahn
+@i^4304^Dickes Leder
 @i^4306^Seidenstoff
+@i^4338^Magiestoff
 @i^4350^Muster: Spinnenseidenslipper
 @i^4538^Schnappranken-Wassermelone
 @i^4542^Saftiges Maisbrot
 @i^4556^Getupftes Muschelschalenfragment
 @i^4571^Kriegsmesser des Falken
+@i^4599^Räucherschinkensteak
 @i^4604^Waldpilzkappe
 @i^4865^Verdorbener Pelz
 @i^5115^Zerbrochenes Gabelbein
@@ -193,6 +203,7 @@ GoldScout-export 11^6py639lxeepc^8
 @i^5569^Seetang
 @i^5784^Schleimige Murlocschuppe
 @i^5881^Kelris Kopf
+@i^6302^Zierlicher Insektenflügel
 @i^6308^Roher Stoppelfühlerwels
 @i^6530^Nachtkriecher
 @i^6902^Bänder von Serra'kis
@@ -204,12 +215,14 @@ GoldScout-export 11^6py639lxeepc^8
 @i^7091^Muster: Handschuhe des wahren Glaubens
 @i^7100^Klebriges Sekret
 @i^7101^Käferauge
+@i^7973^Großmaulmuschel
 @i^8186^Zauberstab des Terrors
 @i^9767^Grünzwirnsandalen der Ausdauer
 @i^11384^Zerbrochene Basiliskenzähne
 @i^11385^Basiliskenschuppe
 @i^11406^Faulendes Bärengerippe
 @i^14187^Regenmachermanschetten der Willenskraft
+@i^14257^Lunargamaschen der Eule
 @i^14373^Blutbadgürtel
 @i^14744^Titanischer Brustschutz
 @i^14755^Töterschärpe
@@ -238,16 +251,21 @@ GoldScout-export 11^6py639lxeepc^8
 @i^16790^Feuchte Notiz
 @i^17056^Leichte Feder
 @i^17057^Glänzende Fischschuppen
+@i^18083^Jumanza Handschutz
 @i^211854^Schriftrolle: OMIT KESA
 @i^248689^Abgefangene Kiste: Kuriositäten des Gesellen
 @i^250382^Rezept: Elixier der Willenskraft
 @i^252817^Muster: Totemikerlederhelm
 @i^253946^Muster: Filigrane Perlengamaschen
+@i^262890^Versiegelte Verfügung des Fachmanns
 @i^273001^Toxinprobe der Düsteranhöhe
 @i^273181^Kristalline Seide
 @i^273658^Blutiges Pergament
 @i^273843^Langbogen der Leidbringer
 @i^273846^Twilightfürstgurt
+@i^274639^Opferungskettenweste
+@i^274653^Tiefenritualgürtel
+@i^274657^Hydralederbeinlinge
 @i^277936^Glitzernder Sonnenstein
 @q^159^1:0:0
 @q^730^1:7:1
@@ -270,6 +288,7 @@ GoldScout-export 11^6py639lxeepc^8
 @q^1468^1:7:1
 @q^1476^0:15:0
 @q^1478^1:0:0
+@q^1520^0:15:0
 @q^1701^0:15:0
 @q^1705^2:7:1
 @q^1712^1:0:0
@@ -320,12 +339,15 @@ GoldScout-export 11^6py639lxeepc^8
 @q^3770^1:0:0
 @q^3857^1:7:1
 @q^3931^0:15:0
+@q^4304^1:7:1
 @q^4306^1:7:1
+@q^4338^1:7:1
 @q^4350^2:9:0
 @q^4538^1:0:0
 @q^4542^1:0:0
 @q^4556^0:15:0
 @q^4571^2:2:0
+@q^4599^1:0:0
 @q^4604^1:0:0
 @q^4865^0:15:0
 @q^5115^0:15:0
@@ -340,6 +362,7 @@ GoldScout-export 11^6py639lxeepc^8
 @q^5569^0:15:0
 @q^5784^1:7:1
 @q^5881^1:12:0
+@q^6302^0:15:0
 @q^6308^1:7:1
 @q^6530^1:0:0
 @q^6902^3:4:0
@@ -351,12 +374,14 @@ GoldScout-export 11^6py639lxeepc^8
 @q^7091^2:9:0
 @q^7100^0:15:0
 @q^7101^0:15:0
+@q^7973^1:7:0
 @q^8186^2:2:0
 @q^9767^2:4:0
 @q^11384^0:15:0
 @q^11385^0:15:0
 @q^11406^0:15:0
 @q^14187^2:4:0
+@q^14257^2:4:0
 @q^14373^2:4:0
 @q^14744^2:4:0
 @q^14755^2:4:0
@@ -385,16 +410,21 @@ GoldScout-export 11^6py639lxeepc^8
 @q^16790^1:15:0
 @q^17056^1:15:1
 @q^17057^1:15:0
+@q^18083^3:4:0
 @q^211854^1:0:0
 @q^248689^1:0:1
 @q^250382^1:9:0
 @q^252817^3:9:0
 @q^253946^3:9:0
+@q^262890^3:0:0
 @q^273001^1:12:0
 @q^273181^1:12:0
 @q^273658^1:15:0
 @q^273843^3:2:0
 @q^273846^3:4:0
+@q^274639^3:4:0
+@q^274653^3:4:0
+@q^274657^3:4:0
 @q^277936^1:12:0
 @m^1412^Mulgore
 @m^1413^Das Brachland
@@ -2112,4 +2142,5 @@ GoldScout-export 11^6py639lxeepc^8
 @t^264083^4:70
 @t^264096^2:121
 @t^271961^8:75
+@s^7273^1^4304:1:1
 @l^0^deDE
