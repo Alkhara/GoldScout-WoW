@@ -1,6 +1,9 @@
-GoldScout-export 11^55rknbev4t9y^32
+GoldScout-export 11^55rknbev4t9y^33
 1529^6^0^9^10^1420^0.7607^0.6082^6^Bleeding Horror^118:1:1,159:2:2,2589:2:2,2648:1:1,2968:1:1^
 1532^6^0^10^11^1420^0.7585^0.6074^6^Wandering Spirit^818:1:1,1431:1:1,2589:1:1,4604:1:1^
+1778^5^0^11^12^1421^0.4850^0.4548^5^Ferocious Grizzled Bear^2075:1:1,3169:1:1,3170:1:1,3173:2:2,3253:4:4,11406:1:1^
+1780^4^0^12^13^1421^0.3546^0.1365^4^Moss Stalker^3167:2:2,3174:1:1,3254:2:2,5465:4:4^
+1781^3^0^13^14^1421^0.3504^0.1065^3^Mist Creeper^1475:1:1,3174:3:3,3254:2:2,5465:2:4^
 1827^1^0^56^56^1422^0.4847^0.2171^1^Scarlet Sentinel^^
 1836^3^0^57^58^1422^0.4240^0.1492^3^Scarlet Cavalier^^
 1846^1^0^61^61^1422^0.4717^0.2058^1^High Protector Lorik^^
@@ -331,6 +334,7 @@ GoldScout-export 11^55rknbev4t9y^32
 @i^1430^Patchwork Gloves
 @i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
+@i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1495^Calico Shoes
 @i^1499^Calico Pants
@@ -354,7 +358,7 @@ GoldScout-export 11^55rknbev4t9y^32
 @i^1813^Chipped Quarterstaff
 @i^1814^Battered Mallet
 @i^2070^Darnassian Bleu
-@i^2075^Priest's Mace of Healing
+@i^2075^Priest's Mace of Spirit
 @i^2079^Sergeant's Warhammer of Healing
 @i^2138^Sharpened Letter Opener
 @i^2140^Carving Knife of the Tiger
@@ -388,7 +392,14 @@ GoldScout-export 11^55rknbev4t9y^32
 @i^2781^Dirty Blunderbuss
 @i^2968^Warrior's Gloves
 @i^3013^Scroll of Protection
+@i^3167^Thick Spider Hair
+@i^3169^Chipped Bear Tooth
+@i^3170^Large Bear Tooth
+@i^3173^Bear Meat
+@i^3174^Spider Ichor
 @i^3190^Beatstick
+@i^3253^Grizzled Bear Heart
+@i^3254^Skittering Blood
 @i^3281^Battle Chain Gloves
 @i^3284^Tribal Boots
 @i^3288^Tribal Vest
@@ -559,6 +570,7 @@ GoldScout-export 11^55rknbev4t9y^32
 @i^10763^Icemetal Barbute
 @i^10774^Fleshhide Shoulders
 @i^11269^Intact Elemental Core
+@i^11406^Rotting Bear Carcass
 @i^11420^Elegant Writing Tool
 @i^11633^Spiderfang Carapace
 @i^11746^Golem Skull Helm
@@ -818,6 +830,7 @@ GoldScout-export 11^55rknbev4t9y^32
 @q^1430^0:4:0
 @q^1431^0:4:0
 @q^1433^0:4:0
+@q^1475^1:7:1
 @q^1476^0:15:0
 @q^1495^0:4:0
 @q^1499^0:4:0
@@ -875,7 +888,14 @@ GoldScout-export 11^55rknbev4t9y^32
 @q^2781^0:2:0
 @q^2968^1:4:0
 @q^3013^1:0:0
+@q^3167^0:15:0
+@q^3169^0:15:0
+@q^3170^0:15:0
+@q^3173^1:7:1
+@q^3174^1:7:1
 @q^3190^1:2:0
+@q^3253^1:12:0
+@q^3254^1:12:0
 @q^3281^1:4:0
 @q^3284^1:4:0
 @q^3288^2:4:0
@@ -1046,6 +1066,7 @@ GoldScout-export 11^55rknbev4t9y^32
 @q^10763^3:4:0
 @q^10774^3:4:0
 @q^11269^1:12:0
+@q^11406^0:15:0
 @q^11420^0:15:0
 @q^11633^3:4:0
 @q^11746^3:4:0
@@ -1268,6 +1289,7 @@ GoldScout-export 11^55rknbev4t9y^32
 @m^1411^Durotar
 @m^1413^The Barrens
 @m^1420^Tirisfal Glades
+@m^1421^Silverpine Forest
 @m^1422^Western Plaguelands
 @m^1427^Searing Gorge
 @m^1428^Burning Steppes
@@ -2479,6 +2501,9 @@ GoldScout-export 11^55rknbev4t9y^32
 @c^286152^
 @a^1529^235:1,254:1,255:4
 @a^1532^254:2,255:4
+@a^1778^170:2,188:1,189:1,190:1
+@a^1780^46:2,47:2
+@a^1781^46:1,47:2
 @a^1827^89:1
 @a^1836^48:2,68:1
 @a^1846^89:1
@@ -2646,6 +2671,9 @@ GoldScout-export 11^55rknbev4t9y^32
 @a^276020^176:1
 @t^1529^6:118
 @t^1532^5:92
+@t^1778^4:289
+@t^1780^4:319
+@t^1781^3:44
 @t^1827^1:31
 @t^1836^2:63
 @t^1846^1:208
