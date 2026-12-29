@@ -1,4 +1,4 @@
-GoldScout-export 11^inl635q2xq0j^25
+GoldScout-export 11^inl635q2xq0j^26
 48^5^0^21^22^1431^0.7985^0.6890^5^Skeletal Warrior^2589:1:2,2592:2:3,4606:1:1,262888:1:1^
 157^1^0^14^15^1436^0.5410^0.5917^1^Goretusk^723:1:1,2677:1:1^
 202^5^0^23^24^1431^0.8076^0.5985^5^Skeletal Horror^2219:1:1,2378:2:2,2592:1:1^
@@ -101,6 +101,9 @@ GoldScout-export 11^inl635q2xq0j^25
 2377^24^0^31^32^1424^0.4161^0.6786^24^Torn Fin Tidehunter^1205:2:2,3042:1:1,3385:1:1,3716:1:1,3787:1:1,5524:14:14,6308:3:4,17057:1:1,17058:8:8^
 2408^9^0^30^31^1424^0.6311^0.3739^9^Snapjaw^3712:6:10,4555:2:2,4556:1:1,5524:6:6,6308:1:2^
 3586^1^0^0^0^0^0.0000^0.0000^0^^5444:1:1^
+3781^1^0^24^24^1440^0.3369^0.6780^1^Shadethicket Wood Shaper^^
+3783^4^0^22^23^1440^0.3396^0.6733^4^Shadethicket Raincaller^15331:1:1^
+3917^5^0^23^25^1440^0.5089^0.6900^5^Befouled Water Elemental^5448:2:2,5451:2:2,9451:2:3^
 3947^2^0^0^0^0^0.0000^0.0000^0^^2589:1:3^
 4065^3^0^21^22^1433^0.6305^0.5899^3^Blackrock Sentry^2589:1:3^
 4113^2^0^28^29^1441^0.1289^0.1468^2^Gravelsnout Digger^1712:1:1^
@@ -192,6 +195,7 @@ GoldScout-export 11^inl635q2xq0j^25
 7603^19^0^0^0^0^0.0000^0.0000^0^^2072:1:1,2592:3:6,4306:2:2,4542:1:1,9309:7:7,262888:1:1^
 7800^1^0^0^0^0^0.0000^0.0000^0^^9461:1:1,9860:1:1^
 10928^1^0^29^30^1437^0.6342^0.4465^1^Succubus Minion^^
+12759^1^0^27^27^1440^0.4895^0.6706^1^Tideress^5446:1:1,9451:1:3,12220:1:1^
 16093^1^0^60^60^1455^0.4449^0.4956^1^Spectral Stalker^^
 260157^3^0^9^10^1426^0.7402^0.5733^3^Elder Snow Leopard^4814:2:2,6271:1:1^
 260322^2^0^0^0^0^0.0000^0.0000^0^^273024:2:2^
@@ -389,6 +393,9 @@ GoldScout-export 11^inl635q2xq0j^25
 @i^4814^Discolored Fang
 @i^5191^Cruel Barb
 @i^5444^Miner's Cape
+@i^5446^Broken Elemental Bracer
+@i^5448^Fractured Elemental Bracer
+@i^5451^Crushed Elemental Bracer
 @i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5569^Seaweed
@@ -433,6 +440,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @i^9445^Grubbis Paws
 @i^9446^Electrocutioner Leg
 @i^9450^Gnomebot Operating Boots
+@i^9451^Bubbling Water
 @i^9453^Toxic Revenger
 @i^9461^Charged Gear of the Physician
 @i^9784^Raider's Boots of Strength
@@ -455,6 +463,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @i^11394^Bat Heart
 @i^12047^Spectral Necklace of the Bandit
 @i^12205^White Spider Meat
+@i^12220^Intact Elemental Bracer
 @i^13012^Yorgen Bracers
 @i^14162^Pagan Mitts of Fiery Wrath
 @i^14566^Prospector's Pads
@@ -466,6 +475,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @i^15242^Honed Stiletto of the Sorcerer
 @i^15259^Hefty Battlehammer of Shadow Protection
 @i^15284^Long Battle Bow
+@i^15331^Wrangler's Wristbands of Agility
 @i^15523^Spiked Chain Shoulder Pads of the Hierophant
 @i^15535^Wicked Chain Bracers of the Boar
 @i^16882^Battered Junkbox
@@ -687,6 +697,9 @@ GoldScout-export 11^inl635q2xq0j^25
 @q^4814^0:15:0
 @q^5191^3:2:0
 @q^5444^3:4:0
+@q^5446^0:15:0
+@q^5448^0:15:0
+@q^5451^0:15:0
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5569^0:15:0
@@ -731,6 +744,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @q^9445^3:4:0
 @q^9446^3:2:0
 @q^9450^3:4:0
+@q^9451^1:0:0
 @q^9453^3:2:0
 @q^9461^3:4:0
 @q^9784^2:4:0
@@ -753,6 +767,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @q^11394^0:15:0
 @q^12047^2:4:0
 @q^12205^1:7:1
+@q^12220^1:12:0
 @q^13012^3:4:0
 @q^14162^2:4:0
 @q^14566^2:4:0
@@ -764,6 +779,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @q^15242^2:2:0
 @q^15259^2:2:0
 @q^15284^2:2:0
+@q^15331^2:4:0
 @q^15523^2:4:0
 @q^15535^2:4:0
 @q^16882^1:15:0
@@ -824,6 +840,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @m^1436^Westfall
 @m^1437^Wetlands
 @m^1439^Darkshore
+@m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1445^Dustwallow Marsh
 @m^1453^Stormwind City
@@ -1181,6 +1198,9 @@ GoldScout-export 11^inl635q2xq0j^25
 @a^2376^267:7,268:10,269:3,288:1
 @a^2377^249:1,267:6,268:12,269:5
 @a^2408^73:1,113:2,133:1,172:2,191:2,211:1
+@a^3781^266:1
+@a^3783^266:4
+@a^3917^269:1,270:3,290:1
 @a^4065^232:3
 @a^4113^42:2
 @a^4118^105:1
@@ -1200,6 +1220,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @a^6240^193:6
 @a^6523^69:1
 @a^10928^172:1
+@a^12759^269:1
 @a^16093^188:1
 @a^260157^234:1,235:1,254:1
 @a^260803^250:1
@@ -1275,6 +1296,9 @@ GoldScout-export 11^inl635q2xq0j^25
 @t^2376^21:518
 @t^2377^22:614
 @t^2408^9:753
+@t^3781^1:67
+@t^3783^3:57
+@t^3917^5:469
 @t^4113^2:267
 @t^4118^1:2
 @t^4352^1:193
@@ -1285,6 +1309,7 @@ GoldScout-export 11^inl635q2xq0j^25
 @t^6238^1:30
 @t^6240^5:135
 @t^10928^1:106
+@t^12759^1:70
 @t^260157^3:116
 @t^270892^1:148
 @t^271334^3:442
