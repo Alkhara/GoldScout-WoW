@@ -1,4 +1,4 @@
-GoldScout-export 11^gexvbq21x4ub^57
+GoldScout-export 11^gexvbq21x4ub^58
 92^6^0^39^40^1418^0.1416^0.3588^6^Rock Elemental^4553:4:4,4784:3:3,7848:3:3,7912:2:2,8150:2:2^
 587^4^0^33^34^1434^0.2886^0.2009^4^Bloodscalp Warrior^1519:3:3,2592:1:3,4306:1:1,213543:1:1^
 588^4^0^34^35^1434^0.2443^0.1303^4^Bloodscalp Scout^4306:2:4^
@@ -406,6 +406,12 @@ GoldScout-export 11^gexvbq21x4ub^57
 11582^1^0^0^0^0^0.0000^0.0000^0^^274964:1:1^
 11598^1^0^0^0^0^0.0000^0.0000^0^^^
 11622^3^0^0^0^0^0.0000^0.0000^0^^16711:2:2,274964:1:1^
+11735^2^0^54^54^1451^0.3068^0.2919^2^Stonelash Scorpid^12037:2:2^
+11736^11^0^56^56^1451^0.2835^0.3668^11^Stonelash Pincer^12037:4:4,19441:1:1,19934:4:4,20374:3:3,22381:6:6^
+11738^1^0^55^55^1451^0.2981^0.2800^1^Sand Skitterer^4585:1:1,10285:1:1^
+11741^4^0^57^58^1451^0.2811^0.3963^4^Dredge Crusher^3669:3:3,3676:2:2,20424:1:1^
+11746^4^0^56^58^1451^0.2391^0.0980^4^Desert Rumbler^4784:4:4,7067:1:1,7075:2:2^
+11804^1^0^60^60^1451^0.4106^0.4210^1^Twilight Keeper Havunth^20396:1:1^
 11876^1^0^37^37^1443^0.5507^0.2643^1^Demon Spirit^13542:1:1^
 12347^4^0^31^32^1443^0.3430^0.2472^4^Enraged Reef Crawler^2674:2:2,15874:2:2,17057:1:1^
 12922^20^0^0^0^1434^0.2776^0.8274^7^Imp Minion^^
@@ -670,7 +676,9 @@ GoldScout-export 11^gexvbq21x4ub^57
 @i^3404^Buzzard Wing
 @i^3601^Syndicate Missive
 @i^3667^Tender Crocolisk Meat
+@i^3669^Gelatinous Goo
 @i^3671^Lifeless Skull
+@i^3676^Slimy Ichor
 @i^3685^Raptor Egg
 @i^3688^Bloodstone Oval
 @i^3689^Bloodstone Marble
@@ -873,6 +881,7 @@ GoldScout-export 11^gexvbq21x4ub^57
 @i^7067^Elemental Earth
 @i^7070^Elemental Water
 @i^7072^Naga Scale
+@i^7075^Core of Earth
 @i^7077^Heart of Fire
 @i^7078^Essence of Fire
 @i^7086^Pattern: Earthen Silk Belt
@@ -1100,6 +1109,7 @@ GoldScout-export 11^gexvbq21x4ub^57
 @i^18719^The Traitor's Heart
 @i^19064^Shackle Key
 @i^19236^Eight of Beasts
+@i^19441^Huge Venom Sac
 @i^19508^Branded Leather Bracers
 @i^19509^Dusty Mail Boots
 @i^19934^Large Scorpid Claw
@@ -1107,6 +1117,9 @@ GoldScout-export 11^gexvbq21x4ub^57
 @i^19937^Small Scorpid Claw
 @i^19938^Heavy Scorpid Leg
 @i^20310^Flayed Demon Skin
+@i^20374^Stonelash Pincer Stinger
+@i^20396^Twilight Lexicon - Chapter 3
+@i^20424^Sandworm Meat
 @i^20519^Southsea Pirate Hat
 @i^20520^Dark Rune
 @i^20741^Deadwood Ritual Totem
@@ -1117,6 +1130,7 @@ GoldScout-export 11^gexvbq21x4ub^57
 @i^21525^Green Winter Hat
 @i^22269^Shadow Prowler's Cloak
 @i^22313^Ironweave Bracers
+@i^22381^Silithus Venom Sample
 @i^23192^Tabard of the Scarlet Crusade
 @i^23200^Totem of Sustaining
 @i^23201^Libram of Divinity
@@ -1349,7 +1363,9 @@ GoldScout-export 11^gexvbq21x4ub^57
 @q^3404^1:7:1
 @q^3601^1:12:0
 @q^3667^1:7:1
+@q^3669^0:15:0
 @q^3671^0:15:0
+@q^3676^0:15:0
 @q^3685^1:7:1
 @q^3688^1:12:0
 @q^3689^1:12:0
@@ -1552,6 +1568,7 @@ GoldScout-export 11^gexvbq21x4ub^57
 @q^7067^1:7:1
 @q^7070^1:7:1
 @q^7072^1:7:1
+@q^7075^1:7:1
 @q^7077^1:7:1
 @q^7078^2:7:1
 @q^7086^2:9:0
@@ -1779,6 +1796,7 @@ GoldScout-export 11^gexvbq21x4ub^57
 @q^18719^1:12:0
 @q^19064^1:12:0
 @q^19236^3:12:0
+@q^19441^1:7:1
 @q^19508^3:4:0
 @q^19509^3:4:0
 @q^19934^0:15:0
@@ -1786,6 +1804,9 @@ GoldScout-export 11^gexvbq21x4ub^57
 @q^19937^0:15:0
 @q^19938^0:15:0
 @q^20310^1:12:0
+@q^20374^1:12:0
+@q^20396^1:12:0
+@q^20424^1:7:1
 @q^20519^1:12:0
 @q^20520^2:7:1
 @q^20741^1:15:0
@@ -1796,6 +1817,7 @@ GoldScout-export 11^gexvbq21x4ub^57
 @q^21525^2:4:0
 @q^22269^3:4:0
 @q^22313^3:4:0
+@q^22381^1:12:0
 @q^23192^1:4:0
 @q^23200^3:4:0
 @q^23201^3:4:0
@@ -1960,6 +1982,7 @@ GoldScout-export 11^gexvbq21x4ub^57
 @m^1446^Tanaris
 @m^1447^Azshara
 @m^1448^Felwood
+@m^1451^Silithus
 @m^1452^Winterspring
 @m^2482^Mount Hyjal
 @m^2548^Riverglades
@@ -2955,6 +2978,12 @@ GoldScout-export 11^gexvbq21x4ub^57
 @a^10802^351:1
 @a^10916^32:1
 @a^10928^325:4,326:1
+@a^11735^105:1,126:1
+@a^11736^105:1,126:3,144:2,145:1,146:1,165:3
+@a^11738^105:1
+@a^11741^144:1,146:1,165:2
+@a^11746^24:1,25:2,44:1
+@a^11804^168:1
 @a^11876^111:1
 @a^12347^86:2,106:1,107:1
 @a^12922^325:7
@@ -3129,6 +3158,11 @@ GoldScout-export 11^gexvbq21x4ub^57
 @t^8996^2:109
 @t^10916^1:1
 @t^10928^5:189
+@t^11735^2:143
+@t^11736^11:602
+@t^11738^1:1
+@t^11741^4:133
+@t^11746^3:116
 @t^12922^18:1028
 @t^14523^1:4
 @t^236496^4:372
