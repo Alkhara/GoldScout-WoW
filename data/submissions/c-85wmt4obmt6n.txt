@@ -1,4 +1,4 @@
-GoldScout-export 11^85wmt4obmt6n^13
+GoldScout-export 11^85wmt4obmt6n^14
 587^4^0^33^34^1434^0.3149^0.1680^4^Bloodscalp Warrior^1519:2:2,213546:1:1^
 588^8^0^34^35^1434^0.2466^0.1123^8^Bloodscalp Scout^1519:2:2,4306:2:3^
 595^4^0^34^35^1434^0.2480^0.1094^4^Bloodscalp Hunter^1519:2:2^
@@ -17,9 +17,15 @@ GoldScout-export 11^85wmt4obmt6n^13
 701^13^0^34^35^1434^0.2504^0.1087^13^Bloodscalp Mystic^1519:1:1,3771:1:1,3784:1:1,4306:4:5,277957:1:1^
 702^4^0^33^34^1434^0.3297^0.1284^4^Bloodscalp Scavenger^1519:1:1,2592:1:3,2751:1:1,3771:1:1^
 736^2^0^32^33^1434^0.2900^0.1039^2^Panther^1686:1:1,1687:1:1^
+813^1^0^40^40^1434^0.4946^0.0407^1^Colonel Kurzen^3615:1:1,4338:1:3^
 855^1^0^31^31^1434^0.2370^0.1648^1^Young Stranglethorn Raptor^12184:1:1^
 921^1^0^35^35^1434^0.4364^0.1970^1^Venture Co. Lumberjack^^
-938^1^0^35^35^1434^0.4538^0.0837^1^Kurzen Commando^2750:1:1^
+938^9^0^34^35^1434^0.4599^0.0787^9^Kurzen Commando^2750:1:1,4306:1:1,213544:1:1^
+939^4^0^36^37^1434^0.4890^0.0828^4^Kurzen Elite^2740:1:1,4306:1:2^
+941^3^0^34^35^1434^0.4717^0.0758^3^Kurzen Headshrinker^1710:1:1,4306:1:2^
+942^1^0^37^37^1434^0.4934^0.0710^1^Kurzen Witch Doctor^2633:1:1^
+978^9^0^38^38^1434^0.4916^0.0568^9^Kurzen Subchief^1708:1:1,4306:4:6,262889:1:1^
+979^2^0^38^38^1434^0.4903^0.0600^2^Kurzen Shadow Hunter^4338:1:1,4732:1:1^
 1096^26^0^35^36^1434^0.4434^0.1774^26^Venture Co. Geologist^1710:1:1,1711:1:1,2730:1:1,2749:1:1,3817:1:1,4106:8:8,4306:9:14,8748:1:1,213544:1:1^
 1097^3^0^34^35^1434^0.4230^0.1840^3^Venture Co. Mechanic^^
 1150^5^0^30^31^1434^0.3504^0.0812^5^River Crocolisk^770:2:2,3667:3:3,12037:2:2^
@@ -135,7 +141,9 @@ GoldScout-export 11^85wmt4obmt6n^13
 @i^2455^Minor Mana Potion
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2633^Jungle Remedy
 @i^2730^Green Hills of Stranglethorn - Page 6
+@i^2740^Green Hills of Stranglethorn - Page 16
 @i^2745^Green Hills of Stranglethorn - Page 21
 @i^2749^Green Hills of Stranglethorn - Page 25
 @i^2750^Green Hills of Stranglethorn - Page 26
@@ -158,6 +166,7 @@ GoldScout-export 11^85wmt4obmt6n^13
 @i^3385^Lesser Mana Potion
 @i^3393^Recipe: Minor Magic Resistance Potion
 @i^3401^Rough Crocolisk Scale
+@i^3615^Kurzen's Head
 @i^3667^Tender Crocolisk Meat
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
@@ -176,6 +185,7 @@ GoldScout-export 11^85wmt4obmt6n^13
 @i^4093^Large Basilisk Tail
 @i^4106^Tumbled Crystal
 @i^4306^Silk Cloth
+@i^4338^Mageweave Cloth
 @i^4347^Pattern: Reinforced Woolen Shoulders
 @i^4542^Moist Cornbread
 @i^4570^Birchwood Maul of Spirit
@@ -185,6 +195,7 @@ GoldScout-export 11^85wmt4obmt6n^13
 @i^4605^Red-speckled Mushroom
 @i^4633^Heavy Bronze Lockbox
 @i^4683^Spellbinder Cloak
+@i^4732^Glyphed Cloak
 @i^4791^Enchanted Water
 @i^5071^Shadow Wand
 @i^5124^Small Raptor Tooth
@@ -265,6 +276,7 @@ GoldScout-export 11^85wmt4obmt6n^13
 @i^252793^Pattern: Trapper's Leather Pants
 @i^253904^Pattern: Filigreed Silky Gown
 @i^262888^Sealed Journeyman's Writ
+@i^262889^Sealed Expert's Writ
 @i^268518^Head of the Baron
 @i^268535^Bloodied Insignia
 @i^268540^Bloodied Insignia
@@ -321,7 +333,9 @@ GoldScout-export 11^85wmt4obmt6n^13
 @q^2455^1:0:0
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2633^1:0:0
 @q^2730^1:12:0
+@q^2740^1:12:0
 @q^2745^1:12:0
 @q^2749^1:12:0
 @q^2750^1:12:0
@@ -344,6 +358,7 @@ GoldScout-export 11^85wmt4obmt6n^13
 @q^3385^1:0:0
 @q^3393^1:9:0
 @q^3401^0:15:0
+@q^3615^1:12:0
 @q^3667^1:7:1
 @q^3669^0:15:0
 @q^3670^0:15:0
@@ -362,6 +377,7 @@ GoldScout-export 11^85wmt4obmt6n^13
 @q^4093^0:15:0
 @q^4106^1:12:0
 @q^4306^1:7:1
+@q^4338^1:7:1
 @q^4347^2:9:0
 @q^4542^1:0:0
 @q^4570^2:2:0
@@ -371,6 +387,7 @@ GoldScout-export 11^85wmt4obmt6n^13
 @q^4605^1:0:0
 @q^4633^2:15:0
 @q^4683^1:4:0
+@q^4732^2:4:0
 @q^4791^1:0:0
 @q^5071^2:2:0
 @q^5124^0:15:0
@@ -451,6 +468,7 @@ GoldScout-export 11^85wmt4obmt6n^13
 @q^252793^3:9:0
 @q^253904^3:9:0
 @q^262888^3:0:0
+@q^262889^3:0:0
 @q^268518^1:12:0
 @q^268535^1:12:0
 @q^268540^1:12:0
@@ -1207,9 +1225,15 @@ GoldScout-export 11^85wmt4obmt6n^13
 @a^701^25:6,44:3,45:4
 @a^702^46:4
 @a^736^45:2
+@a^813^9:1
 @a^855^64:1
 @a^921^68:1
-@a^938^29:1
+@a^938^29:9
+@a^939^29:4
+@a^941^29:3
+@a^942^29:1
+@a^978^9:3,29:6
+@a^979^29:2
 @a^1096^68:19,69:5,88:1,89:1
 @a^1097^68:3
 @a^1150^26:3,27:2

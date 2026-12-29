@@ -1,4 +1,4 @@
-GoldScout-export 11^d402dchzsfr9^12
+GoldScout-export 11^d402dchzsfr9^13
 588^1^0^34^34^1434^0.2284^0.1273^1^Bloodscalp Scout^2734:1:1^
 595^6^0^34^35^1434^0.2282^0.1271^6^Bloodscalp Hunter^3771:1:1,4306:1:2,4338:1:1^
 597^2^0^36^37^1434^0.2057^0.1211^2^Bloodscalp Berserker^3799:1:1^
@@ -94,6 +94,13 @@ GoldScout-export 11^d402dchzsfr9^12
 4465^12^0^45^46^1425^0.6669^0.6296^12^Vilebranch Warrior^1520:3:3,4021:1:1,4026:1:1,4338:1:4,4599:1:1,8135:1:1,8152:2:2,8704:1:1,9259:4:4^
 4505^3^0^43^44^1434^0.3222^0.8792^3^Bloodsail Deckhand^6428:1:1^
 4506^5^0^43^44^1434^0.3204^0.8822^5^Bloodsail Swabby^1645:1:1,2728:1:1,4306:1:1^
+5420^1^0^45^46^1446^0.5500^0.5666^1^Glasshide Gazer^4093:1:1^
+5421^1^0^49^49^1446^0.3491^0.7108^1^Glasshide Petrifier^4093:1:1^
+5426^1^0^44^45^1446^0.5209^0.4135^1^Blisterpaw Hyena^4583:1:1,12037:1:1,12208:1:1^
+5469^5^0^48^49^1446^0.3638^0.7777^5^Dune Smasher^7912:3:4,8150:1:1,213544:1:1^
+5472^1^0^46^47^1446^0.4529^0.6580^1^Dunemaul Enforcer^^
+5473^1^0^46^47^1446^0.4553^0.6581^1^Dunemaul Ogre Mage^4338:1:2^
+5475^2^0^47^47^1446^0.4577^0.6658^2^Dunemaul Warlock^4599:1:1^
 5807^1^0^10^10^1412^0.4788^0.2928^1^The Rake^828:1:1,4814:1:1^
 5829^1^0^17^17^1413^0.4126^0.2839^1^Snort the Heckler^3299:1:1,286536:1:1^
 12579^2^0^26^26^1442^0.3104^0.6168^2^Bloodfury Ripper^5117:1:1,17056:2:2^
@@ -166,6 +173,7 @@ GoldScout-export 11^d402dchzsfr9^12
 @i^4025^Balanced Long Bow
 @i^4026^Sentinel Musket
 @i^4092^Prismatic Basilisk Scale
+@i^4093^Large Basilisk Tail
 @i^4232^Medium Hide
 @i^4234^Heavy Leather
 @i^4306^Silk Cloth
@@ -212,8 +220,10 @@ GoldScout-export 11^d402dchzsfr9^12
 @i^7097^Leg Meat
 @i^7287^Red Whelp Scale
 @i^7415^Dervish Spaulders of Magic
+@i^7912^Solid Stone
 @i^7973^Big-mouth Clam
 @i^8135^Chromite Shield
+@i^8150^Deeprock Salt
 @i^8152^Flask of Big Mojo
 @i^8704^OOX-09 HL Distress Beacon
 @i^9259^Troll Tribal Necklace
@@ -225,8 +235,10 @@ GoldScout-export 11^d402dchzsfr9^12
 @i^11407^Torn Bear Pelt
 @i^11967^Zircon Band of Strength
 @i^12010^Fen Ring of Concentration
+@i^12037^Mystery Meat
 @i^12184^Raptor Flesh
 @i^12202^Tiger Meat
+@i^12208^Tender Wolf Meat
 @i^14087^Beaded Cuffs
 @i^14093^Beaded Cord
 @i^14096^Native Vest of Spirit
@@ -314,6 +326,7 @@ GoldScout-export 11^d402dchzsfr9^12
 @q^4025^0:2:0
 @q^4026^0:2:0
 @q^4092^0:15:0
+@q^4093^0:15:0
 @q^4232^1:7:1
 @q^4234^1:7:1
 @q^4306^1:7:1
@@ -360,8 +373,10 @@ GoldScout-export 11^d402dchzsfr9^12
 @q^7097^1:0:0
 @q^7287^1:7:1
 @q^7415^2:4:0
+@q^7912^1:7:1
 @q^7973^1:7:0
 @q^8135^2:4:0
+@q^8150^1:7:1
 @q^8152^1:7:1
 @q^8704^2:12:0
 @q^9259^1:15:0
@@ -373,8 +388,10 @@ GoldScout-export 11^d402dchzsfr9^12
 @q^11407^1:12:0
 @q^11967^2:4:0
 @q^12010^2:4:0
+@q^12037^1:7:1
 @q^12184^1:7:1
 @q^12202^1:7:1
+@q^12208^1:7:1
 @q^14087^1:4:0
 @q^14093^1:4:0
 @q^14096^2:4:0
@@ -408,6 +425,7 @@ GoldScout-export 11^d402dchzsfr9^12
 @m^1434^Stranglethorn Vale
 @m^1437^Wetlands
 @m^1442^Stonetalon Mountains
+@m^1446^Tanaris
 @c^118^
 @c^858^
 @c^929^
@@ -1092,6 +1110,13 @@ GoldScout-export 11^d402dchzsfr9^12
 @a^4465^253:12
 @a^4505^345:1,346:2
 @a^4506^345:1,346:4
+@a^5420^230:1
+@a^5421^286:1
+@a^5426^170:1
+@a^5469^307:5
+@a^5472^269:1
+@a^5473^269:1
+@a^5475^269:2
 @a^5807^109:1
 @a^5829^108:1
 @a^12579^246:2
@@ -1181,6 +1206,11 @@ GoldScout-export 11^d402dchzsfr9^12
 @t^4457^1:159
 @t^4459^1:412
 @t^4465^12:911
+@t^5420^1:241
+@t^5421^1:204
+@t^5469^5:798
+@t^5473^1:25
+@t^5475^2:37
 @t^5807^1:18
 @t^5829^1:50
 @t^12579^2:514
