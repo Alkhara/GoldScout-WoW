@@ -1,4 +1,4 @@
-GoldScout-export 9^aviun1m4fl36^5
+GoldScout-export 11^aviun1m4fl36^7
 3242^1^0^13^14^1413^0.4865^0.3802^1^Zhevra Runner^10338:1:1^
 3245^3^0^16^17^1413^0.5524^0.5104^3^Ornery Plainstrider^4775:1:1,4776:1:1,5114:2:2,17056:1:1^
 3256^8^0^16^18^1413^0.5710^0.5332^8^Sunscale Scytheclaw^5124:3:3,5165:6:6,5635:1:1,14563:1:1^
@@ -55,8 +55,11 @@ GoldScout-export 9^aviun1m4fl36^5
 5762^2^0^0^0^0^0.0000^0.0000^0^^6444:2:2,6470:1:1^
 5763^6^0^0^0^0^0.0000^0.0000^0^^2783:1:1,3669:2:2,3670:2:2,3674:3:3,3676:3:3,14159:1:1^
 6243^1^0^0^0^0^0.0000^0.0000^0^^^
+6377^1^0^48^49^1447^0.3276^0.8113^1^Thunderhead Stagwing^4089:1:1^
+7086^6^0^49^50^1448^0.3982^0.7104^6^Cursed Ooze^11515:4:4,12230:6:6,12691:1:1,20763:3:3^
 8886^8^0^0^0^0^0.0000^0.0000^0^^6443:5:5,6444:4:4,6445:1:1^
 12876^1^0^0^0^0^0.0000^0.0000^0^^16782:1:1^
+247972^1^0^54^54^1447^0.3994^0.8129^1^Celegosa^246938:1:1^
 @i^730^Murloc Eye
 @i^765^Silverleaf
 @i^804^Large Blue Sack
@@ -93,6 +96,7 @@ GoldScout-export 9^aviun1m4fl36^5
 @i^3670^Large Slimy Bone
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
+@i^4089^Ricochet Blunderbuss of the Beast
 @i^4306^Silk Cloth
 @i^4537^Tel'Abim Banana
 @i^4556^Speckled Shell Fragment
@@ -134,6 +138,9 @@ GoldScout-export 9^aviun1m4fl36^5
 @i^10338^Fresh Zhevra Carcass
 @i^10411^Footpads of the Fang
 @i^10441^Glowing Shard
+@i^11515^Corrupted Soul Shard
+@i^12230^Felwood Slime Sample
+@i^12691^Pattern: Wildthorn Mail
 @i^14124^Ritual Gloves of the Owl
 @i^14131^Ritual Belt of Intellect
 @i^14159^Pagan Shoes of Frost Protection
@@ -147,8 +154,10 @@ GoldScout-export 9^aviun1m4fl36^5
 @i^16790^Damp Note
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
+@i^20763^Broken Weapon
 @i^211784^Scroll: WUBBA WUBBA
 @i^211853^Scroll: VOCE WELL
+@i^246938^Tear of Mennar
 @i^252775^Pattern: Stormrider's Leather Armor
 @q^730^1:7:1
 @q^765^1:7:1
@@ -186,6 +195,7 @@ GoldScout-export 9^aviun1m4fl36^5
 @q^3670^0:15:0
 @q^3674^0:15:0
 @q^3676^0:15:0
+@q^4089^2:2:0
 @q^4306^1:7:1
 @q^4537^1:0:0
 @q^4556^0:15:0
@@ -227,6 +237,9 @@ GoldScout-export 9^aviun1m4fl36^5
 @q^10338^1:12:0
 @q^10411^3:4:0
 @q^10441^1:12:0
+@q^11515^1:12:0
+@q^12230^1:12:0
+@q^12691^2:9:0
 @q^14124^2:4:0
 @q^14131^2:4:0
 @q^14159^2:4:0
@@ -240,12 +253,16 @@ GoldScout-export 9^aviun1m4fl36^5
 @q^16790^1:15:0
 @q^17056^1:15:1
 @q^17057^1:15:0
+@q^20763^0:15:0
 @q^211784^1:0:0
 @q^211853^1:0:0
+@q^246938^1:12:0
 @q^252775^3:9:0
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1440^Ashenvale
+@m^1447^Azshara
+@m^1448^Felwood
 @c^724^
 @c^733^
 @c^787^
@@ -993,6 +1010,9 @@ GoldScout-export 9^aviun1m4fl36^5
 @a^4788^128:2
 @a^4802^128:1
 @a^4803^128:2
+@a^6377^326:1
+@a^7086^287:3,288:3
+@a^247972^327:1
 @t^3245^3:129
 @t^3256^5:237
 @l^0^enUS
