@@ -1,4 +1,4 @@
-GoldScout-export 11^j5c3kzpnjzpt^201
+GoldScout-export 11^j5c3kzpnjzpt^202
 3^1^0^24^24^1431^0.2693^0.3342^1^Flesh Eater^^
 6^18^0^1^2^1429^0.4951^0.3628^18^Kobold Vermin^755:4:4,1380:1:1,2589:6:6,2651:1:1,3365:1:1,4536:3:3,247834:1:1,247839:2:2^
 38^17^0^3^4^1429^0.5438^0.4437^17^Defias Thug^159:2:2,752:12:12,1364:1:1,1369:1:1,1376:1:1,1377:1:1,1378:1:1,2070:3:3,2589:8:8,2652:1:1^
@@ -324,10 +324,14 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 2586^10^0^30^31^1417^0.3150^0.2839^10^Syndicate Highwayman^1707:1:1,1831:1:1,4306:2:3,4338:1:1,5113:1:1,15242:1:1^
 2587^3^0^32^33^1417^0.3188^0.2799^3^Syndicate Pathstalker^4306:2:4,4634:1:1,7422:1:1^
 2589^6^0^31^32^1417^0.3257^0.2858^6^Syndicate Mercenary^2290:1:1,4306:2:3,5113:1:1,255723:2:2^
+2618^35^0^33^34^1417^0.6111^0.5671^35^Hammerfall Peon^1708:1:1,2592:3:5,3771:2:2,3786:1:1,4306:9:12,4338:1:1,6407:1:1,6610:1:1,213547:1:1^
+2619^13^0^34^35^1417^0.6082^0.5620^13^Hammerfall Grunt^2592:1:2,3771:1:1,4306:4:5,15232:1:1^
 2650^1^0^42^42^1425^0.2333^0.5845^1^Witherbark Zealot^1520:1:1,4338:1:2^
 2651^3^0^42^43^1425^0.3205^0.5710^3^Witherbark Hideskinner^1520:1:1,4306:1:2,4589:1:1,9259:2:2^
 2652^1^0^43^43^1425^0.3189^0.5815^1^Witherbark Venomblood^1520:1:1,4020:1:1^
 2680^1^0^46^47^1425^0.4742^0.6541^1^Vilebranch Wolf Pup^4583:1:1^
+2714^1^0^35^35^1417^0.6106^0.5933^1^Forsaken Courier^4306:1:1^
+2721^4^0^35^35^1417^0.6112^0.5935^4^Forsaken Bodyguard^4306:4:6^
 2739^3^0^35^36^1418^0.5113^0.3246^3^Shadowforge Tunneler^1708:1:1,4306:1:1^
 2924^1^0^43^44^1425^0.3193^0.5602^1^Silvermane Wolf^12203:1:1^
 2928^1^0^44^44^1425^0.3562^0.5945^1^Primitive Owlbeast^8146:1:1^
@@ -1213,6 +1217,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @i^3783^Light Scimitar
 @i^3784^Metal Stave
 @i^3785^Keen Axe
+@i^3786^Shiny Dirk
 @i^3792^Interlaced Belt
 @i^3793^Interlaced Boots
 @i^3795^Interlaced Cloak
@@ -1442,6 +1447,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @i^6379^Inscribed Leather Belt
 @i^6392^Belt of Arugal
 @i^6398^Emblazoned Belt
+@i^6407^Nightsky Wristbands
 @i^6438^Dull Elemental Bracer
 @i^6439^Broken Binding Bracer
 @i^6443^Deviate Hide
@@ -1475,6 +1481,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @i^6593^Battleforge Cloak of the Bandit
 @i^6598^Dervish Buckler of Holy Wrath
 @i^6609^Sage's Cloth of Intellect
+@i^6610^Sage's Robe of the Elder
 @i^6611^Sage's Sash of the Prophet
 @i^6627^Mutant Scale Breastplate
 @i^6629^Sporid Cape
@@ -1680,6 +1687,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @i^15224^Battlesmasher of the Wolf
 @i^15230^Ridge Cleaver of Agility
 @i^15231^Splitting Hatchet of Stamina
+@i^15232^Hacking Cleaver of Arcane Protection
 @i^15241^Battle Knife of the Bear
 @i^15242^Honed Stiletto of Magic
 @i^15243^Deadly Kris of Stamina
@@ -1730,6 +1738,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @i^213127^Partial Mystical Notes
 @i^213545^Scroll: PEATCHY ATTAX
 @i^213546^Scroll: SHOOBEEDOOP
+@i^213547^Scroll: THAW WORDS
 @i^215373^Silver Hand Training Hammer
 @i^215376^Crusader's Mace
 @i^216616^Compound Cage Key
@@ -2279,6 +2288,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @q^3783^0:2:0
 @q^3784^0:2:0
 @q^3785^0:2:0
+@q^3786^0:2:0
 @q^3792^0:4:0
 @q^3793^0:4:0
 @q^3795^0:4:0
@@ -2508,6 +2518,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @q^6379^2:4:0
 @q^6392^3:4:0
 @q^6398^2:4:0
+@q^6407^2:4:0
 @q^6438^0:15:0
 @q^6439^0:15:0
 @q^6443^1:12:0
@@ -2541,6 +2552,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @q^6593^2:4:0
 @q^6598^2:4:0
 @q^6609^2:4:0
+@q^6610^2:4:0
 @q^6611^2:4:0
 @q^6627^3:4:0
 @q^6629^3:4:0
@@ -2746,6 +2758,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @q^15224^2:2:0
 @q^15230^2:2:0
 @q^15231^2:2:0
+@q^15232^2:2:0
 @q^15241^2:2:0
 @q^15242^2:2:0
 @q^15243^2:2:0
@@ -2796,6 +2809,7 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @q^213127^1:15:0
 @q^213545^1:0:0
 @q^213546^1:0:0
+@q^213547^1:0:0
 @q^215373^1:2:0
 @q^215376^1:2:0
 @q^216616^1:12:0
@@ -5615,10 +5629,14 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @a^2586^105:1,106:7,126:2
 @a^2587^106:3
 @a^2589^106:5,126:1
+@a^2618^212:1,231:4,232:30
+@a^2619^212:3,231:1,232:9
 @a^2650^224:1
 @a^2651^226:3
 @a^2652^226:1
 @a^2680^269:1
+@a^2714^232:1
+@a^2721^232:4
 @a^2739^130:3
 @a^2924^226:1
 @a^2928^227:1
@@ -6064,9 +6082,13 @@ GoldScout-export 11^j5c3kzpnjzpt^201
 @t^2237^4:187
 @t^2338^10:275
 @t^2339^10:402
+@t^2618^34:755
+@t^2619^13:345
 @t^2650^1:231
 @t^2651^2:116
 @t^2652^1:141
+@t^2714^1:34
+@t^2721^4:10
 @t^2739^2:7
 @t^2924^1:17
 @t^2928^1:176
