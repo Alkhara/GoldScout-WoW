@@ -1,4 +1,4 @@
-GoldScout-export 11^bxewjcdlcdea^13
+GoldScout-export 11^bxewjcdlcdea^14
 232^1^0^23^23^1424^0.3498^0.3509^1^Farmer Ray^^
 590^1^0^14^14^1436^0.3766^0.5544^1^Defias Looter^^
 1867^1^0^13^13^1421^0.5163^0.6470^1^Dalaran Apprentice^1179:1:1^
@@ -30,9 +30,10 @@ GoldScout-export 11^bxewjcdlcdea^13
 2451^1^0^25^25^1424^0.3583^0.4660^1^Farmer Kalaba^3692:1:1,4538:1:1^
 2529^4^0^0^0^0^0.0000^0.0000^0^^1206:1:1^
 3098^10^0^1^2^1411^0.4254^0.6420^10^Mottled Boar^117:1:1,2656:2:2,4865:5:5,7098:6:6^
-3101^17^0^3^4^1411^0.4482^0.5781^17^Vile Familiar^117:2:2,159:2:2,1364:1:1,1367:2:2,1377:2:3,1378:1:1,2211:1:1,2589:6:6,2649:1:1,3365:1:1^
-3102^2^0^3^4^1411^0.4528^0.5592^2^Felstalker^4865:1:1,7073:1:1,7074:1:1^
+3101^32^0^3^4^1411^0.4426^0.5647^32^Vile Familiar^117:3:3,159:3:3,1364:2:2,1367:4:4,1370:1:1,1372:1:1,1374:1:1,1377:2:3,1378:2:2,2211:2:2,2589:8:8,2649:1:1,2653:1:1,2656:1:1,3365:1:1^
+3102^15^0^3^4^1411^0.4368^0.5467^15^Felstalker^1374:1:1,2210:1:1,2211:1:1,2652:1:1,4865:5:5,7073:4:4,7074:8:8^
 3124^17^0^3^3^1411^0.4160^0.6068^17^Scorpid Worker^1366:1:1,1367:1:1,1370:1:1,1374:1:1,2653:1:1,4862:10:10,4867:7:7,7099:4:4,7100:3:3,7101:5:5^
+3183^1^0^5^5^1411^0.4300^0.5328^1^Yarrog Baneshadow^4859:1:1^
 3226^1^0^10^10^1411^0.5052^0.1337^1^Corrupted Scorpid^^
 3238^5^0^22^23^1413^0.4570^0.8093^5^Stormhide^5133:3:3,5470:2:2^
 3250^3^0^20^21^1413^0.4318^0.7067^3^Silithid Creeper^5269:2:2,211784:1:1^
@@ -180,6 +181,7 @@ GoldScout-export 11^bxewjcdlcdea^13
 @i^1366^Ragged Leather Pants
 @i^1367^Ragged Leather Boots
 @i^1370^Ragged Leather Bracers
+@i^1372^Ragged Cloak
 @i^1374^Frayed Shoes
 @i^1377^Frayed Gloves
 @i^1378^Frayed Pants
@@ -223,6 +225,7 @@ GoldScout-export 11^bxewjcdlcdea^13
 @i^1826^Rock Maul
 @i^1828^Stone War Axe
 @i^2034^Scholarly Robes
+@i^2210^Battered Buckler
 @i^2211^Bent Large Shield
 @i^2220^Box Shield
 @i^2222^Tower Shield
@@ -232,6 +235,7 @@ GoldScout-export 11^bxewjcdlcdea^13
 @i^2592^Wool Cloth
 @i^2608^Threshadon Ambergris
 @i^2649^Flimsy Chain Belt
+@i^2652^Flimsy Chain Cloak
 @i^2653^Flimsy Chain Gloves
 @i^2656^Flimsy Chain Vest
 @i^2674^Crawler Meat
@@ -280,6 +284,7 @@ GoldScout-export 11^bxewjcdlcdea^13
 @i^4605^Red-speckled Mushroom
 @i^4698^Seer's Mantle
 @i^4706^Lambent Scale Cloak
+@i^4859^Burning Blade Medallion
 @i^4862^Scorpid Worker Tail
 @i^4865^Ruined Pelt
 @i^4867^Broken Scorpid Leg
@@ -450,6 +455,7 @@ GoldScout-export 11^bxewjcdlcdea^13
 @q^1366^0:4:0
 @q^1367^0:4:0
 @q^1370^0:4:0
+@q^1372^0:4:0
 @q^1374^0:4:0
 @q^1377^0:4:0
 @q^1378^0:4:0
@@ -493,6 +499,7 @@ GoldScout-export 11^bxewjcdlcdea^13
 @q^1826^0:2:0
 @q^1828^0:2:0
 @q^2034^3:4:0
+@q^2210^0:4:0
 @q^2211^0:4:0
 @q^2220^0:4:0
 @q^2222^0:4:0
@@ -502,6 +509,7 @@ GoldScout-export 11^bxewjcdlcdea^13
 @q^2592^1:7:1
 @q^2608^0:15:0
 @q^2649^0:4:0
+@q^2652^0:4:0
 @q^2653^0:4:0
 @q^2656^0:4:0
 @q^2674^1:7:1
@@ -550,6 +558,7 @@ GoldScout-export 11^bxewjcdlcdea^13
 @q^4605^1:0:0
 @q^4698^1:4:0
 @q^4706^2:4:0
+@q^4859^1:12:0
 @q^4862^1:12:0
 @q^4865^0:15:0
 @q^4867^0:15:0
@@ -1461,9 +1470,10 @@ GoldScout-export 11^bxewjcdlcdea^13
 @a^2449^166:1
 @a^2451^187:1
 @a^3098^248:8,268:2
-@a^3101^208:1,228:11,229:5
-@a^3102^229:2
+@a^3101^208:7,228:20,229:5
+@a^3102^208:10,228:3,229:2
 @a^3124^228:7,247:2,248:8
+@a^3183^208:1
 @a^3226^50:1
 @a^3238^308:1,309:1,329:3
 @a^3250^268:1,288:2
@@ -1571,9 +1581,10 @@ GoldScout-export 11^bxewjcdlcdea^13
 @t^2428^1:12
 @t^2451^1:42
 @t^3098^9:163
-@t^3101^16:764
-@t^3102^2:59
+@t^3101^30:1124
+@t^3102^15:454
 @t^3124^17:395
+@t^3183^1:81
 @t^3238^5:635
 @t^3250^3:149
 @t^3251^3:248
