@@ -1,4 +1,12 @@
-GoldScout-export 11^4y6dqoj51i6e^2
+GoldScout-export 11^4y6dqoj51i6e^3
+6499^1^0^54^54^1449^0.5734^0.6253^1^Eisenhautteufelssaurier^20015:1:1^
+6500^2^0^54^55^1449^0.5931^0.5908^2^Tyrannoteufelssaurier^4588:1:1,11018:1:1,20015:1:1^
+6508^1^0^50^50^1449^0.6218^0.5128^1^Gifthautravasaurus^12184:1:1^
+6517^1^0^50^51^1449^0.6507^0.2421^1^Teerbestie^^
+6527^1^0^52^52^1449^0.6165^0.3150^1^Teerkriecher^10286:1:1,11018:1:1^
+6557^1^0^52^52^1449^0.5746^0.6314^1^Urzeitbrühschlammer^3676:1:1^
+9163^2^0^51^52^1449^0.5905^0.5898^2^Dimetrodon^5128:1:1,11018:1:1,248713:1:1^
+9166^1^0^50^51^1449^0.5812^0.6087^1^Pterrordax^5128:1:1^
 11441^3^0^0^0^0^0.0000^0.0000^0^^14047:1:3,251452:1:1^
 11444^1^0^0^0^0^0.0000^0.0000^0^^8952:1:1^
 11445^1^0^0^0^0^0.0000^0.0000^0^^14047:1:3^
@@ -41,7 +49,10 @@ GoldScout-export 11^4y6dqoj51i6e^2
 16097^1^0^0^0^0^0.0000^0.0000^0^^22472:1:1^
 @i^2449^Erdwurzel
 @i^3357^Lebenswurz
+@i^3676^Schleimiges Sekret
 @i^4304^Dickes Leder
+@i^4588^Makelloser Raptorschädel
+@i^5128^Abgeworfene Echsenhaut
 @i^5759^Thoriumschließkassette
 @i^6302^Zierlicher Insektenflügel
 @i^8146^Tückische Klaue
@@ -52,6 +63,8 @@ GoldScout-export 11^4y6dqoj51i6e^2
 @i^10142^Oberratsherrenmantel des Propheten
 @i^10286^Herz der Wildnis
 @i^10305^Rolle des Schutzes IV
+@i^11018^Un'Goro-Erde
+@i^12184^Raptorfleisch
 @i^12662^Dämonische Rune
 @i^12713^Pläne: Strahlende Gamaschen
 @i^12803^Essenz des Lebens
@@ -59,6 +72,7 @@ GoldScout-export 11^4y6dqoj51i6e^2
 @i^13446^Erheblicher Heiltrank
 @i^14047^Runenstoff
 @i^14854^Brustplatte des Vorposten
+@i^15417^Teufelssaurierleder
 @i^15650^Gnadenloser Übermantel der Intelligenz
 @i^15656^Gnadenlose Schulterklappen des Ebers
 @i^17422^Rüstungsfetzen
@@ -76,7 +90,9 @@ GoldScout-export 11^4y6dqoj51i6e^2
 @i^18324^Wellenschnitzler
 @i^18347^Gut ausbalancierte Axt
 @i^18356^Garona: Eine Studie über Heimlichkeit und Verrat
+@i^20015^Federn eines alten Raptors
 @i^22472^Stiefel der Wildheit
+@i^248713^Abgefangene Kiste: Bauteile des Fachmanns
 @i^248825^Teufelsleder
 @i^249428^Makelloser Balg
 @i^251452^Pläne: Märtyrerbeinplatten
@@ -84,7 +100,10 @@ GoldScout-export 11^4y6dqoj51i6e^2
 @i^282712^Buchband der Bindung
 @q^2449^1:7:1
 @q^3357^1:7:1
+@q^3676^0:15:0
 @q^4304^1:7:1
+@q^4588^0:15:0
+@q^5128^0:15:0
 @q^5759^2:15:0
 @q^6302^0:15:0
 @q^8146^1:7:1
@@ -95,6 +114,8 @@ GoldScout-export 11^4y6dqoj51i6e^2
 @q^10142^2:4:0
 @q^10286^1:7:1
 @q^10305^1:0:0
+@q^11018^1:12:0
+@q^12184^1:7:1
 @q^12662^2:7:1
 @q^12713^2:9:0
 @q^12803^2:7:1
@@ -102,6 +123,7 @@ GoldScout-export 11^4y6dqoj51i6e^2
 @q^13446^1:0:0
 @q^14047^1:7:1
 @q^14854^2:4:0
+@q^15417^1:7:1
 @q^15650^2:4:0
 @q^15656^2:4:0
 @q^17422^1:12:0
@@ -119,12 +141,15 @@ GoldScout-export 11^4y6dqoj51i6e^2
 @q^18324^3:2:0
 @q^18347^3:2:0
 @q^18356^3:12:0
+@q^20015^0:15:0
 @q^22472^3:4:0
+@q^248713^2:0:1
 @q^248825^1:7:1
 @q^249428^2:7:1
 @q^251452^4:9:0
 @q^274964^1:15:0
 @q^282712^2:9:0
+@m^1449^Un'Goro-Krater
 @m^1459^Alteractal
 @c^724^
 @c^733^
@@ -852,6 +877,31 @@ GoldScout-export 11^4y6dqoj51i6e^2
 @c^279981^
 @c^279982^
 @c^286152^
+@a^6499^251:1
+@a^6500^194:1,269:1
+@a^6508^212:1
+@a^6517^93:1
+@a^6527^132:1
+@a^6557^251:1
+@a^9163^232:1,251:1
+@a^9166^251:1
+@t^6499^1:30
+@t^6500^2:1099
+@t^6517^1:471
+@t^6527^1:46
+@t^6557^1:15
+@t^9163^2:136
+@t^9166^1:58
+@s^6498^1^15417:1:1
+@s^6499^1^15417:1:2
+@s^6500^3^15417:3:8
+@s^6504^1^4304:1:1
+@s^6507^1^4304:1:1
+@s^6508^1^4304:1:1
+@s^9162^1^4304:1:1
+@s^9163^7^4304:2:2,8170:5:5
+@s^9165^1^4304:1:1
+@s^9166^3^4304:2:2,8170:1:1
 @s^13036^16^4304:1:1,8170:11:19,8368:3:3,249428:1:3
 @s^14282^1^8170:1:1
 @s^14308^1^249428:1:3
