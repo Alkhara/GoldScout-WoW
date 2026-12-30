@@ -1,4 +1,4 @@
-GoldScout-export 11^u8qqmppl3v5w^8
+GoldScout-export 11^u8qqmppl3v5w^9
 1783^26^0^50^51^1422^0.4733^0.7632^26^Skelettschinder^3970:1:1,14047:4:6,14619:3:3^
 1784^8^0^51^52^1422^0.4603^0.6750^8^Skelettzauberhexer^7972:1:1,13443:1:1,14047:3:5,14619:1:1^
 1785^8^0^52^54^1422^0.4706^0.5003^8^Skelettschrecker^14047:3:6,14619:3:3^
@@ -108,8 +108,12 @@ GoldScout-export 11^u8qqmppl3v5w^8
 14398^1^0^0^0^0^0.0000^0.0000^0^^5759:1:1^
 14400^1^0^0^0^0^0.0000^0.0000^0^^18286:1:1^
 16097^1^0^0^0^0^0.0000^0.0000^0^^22314:1:1^
-244530^1^0^57^57^2482^0.6765^0.7466^1^Besudelter Hyjalbär^11410:1:1,281016:1:1^
-248395^6^0^55^56^2482^0.6069^0.7418^6^Besudeltes Gebüsch^785:1:1,8845:1:1,13446:1:1,13824:1:1,247892:4:4^
+243509^1^0^56^57^2482^0.6835^0.7643^1^Giftiger Schleim^^
+244530^1^0^56^57^2482^0.6765^0.7466^1^Besudelter Hyjalbär^11410:1:1,281016:1:1^
+248041^4^0^56^56^2482^0.6506^0.8108^4^Hyjalhirsch^5120:1:1,5471:2:2,248699:1:1,251641:1:1^
+248395^22^0^55^56^2482^0.6309^0.7240^22^Besudeltes Gebüsch^785:1:1,3821:1:1,3950:1:1,4625:1:1,8766:3:3,8839:1:1,8845:1:1,8948:2:2,10177:1:1,10286:4:4,13446:1:1,13824:1:1,247892:12:12^
+248709^1^0^56^56^2482^0.6407^0.7585^1^Rindenriss^^
+249051^1^0^57^57^2482^0.6593^0.7218^1^Celastrus der Bittere^282028:1:1^
 255262^1^0^0^0^0^0.0000^0.0000^0^^4338:1:4,248695:1:1^
 255271^2^0^0^0^0^0.0000^0.0000^0^^6149:1:1,14835:1:1^
 255364^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -133,6 +137,7 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @i^3403^Elfenbeineberhauer
 @i^3669^Gelatineartige Schmiere
 @i^3676^Schleimiges Sekret
+@i^3821^Golddorn
 @i^3950^Köperschulterpolster
 @i^3970^Glatte Lederstiefel
 @i^3971^Glatte Lederarmschienen
@@ -152,7 +157,10 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @i^4587^Stammesraptorfedern
 @i^4588^Makelloser Raptorschädel
 @i^4608^Roher schwarzer Trüffel
+@i^4625^Feuerblüte
 @i^4791^Verzaubertes Wasser
+@i^5120^Langes Schweifhaar
+@i^5471^Hirschfleisch
 @i^5759^Thoriumschließkassette
 @i^6149^Großer Manatrank
 @i^6530^Nachtkriecher
@@ -167,10 +175,12 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @i^8394^Basiliskengehirn
 @i^8753^Glatter Lederhelm
 @i^8766^Trichterwindentau
+@i^8839^Blindkraut
 @i^8845^Geisterpilz
 @i^8948^Getrockneter Königsboletus
 @i^8952^Geröstete Wachtel
 @i^8953^Frittierte Kochbanane
+@i^10177^Mystische Gamaschen des frostigen Zorns
 @i^10286^Herz der Wildnis
 @i^11018^Un'Goro-Erde
 @i^11387^Basiliskenherz
@@ -263,7 +273,9 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @i^248696^Abgefangene Kiste: Blühende Kräuter des Fachmanns
 @i^248697^Abgefangene Kiste: Erz des Fachmanns
 @i^248698^Abgefangene Kiste: Textilien des Fachmanns
+@i^248699^Abgefangene Kiste: Kuriositäten des Fachmanns
 @i^248713^Abgefangene Kiste: Bauteile des Fachmanns
+@i^251641^Wildfleischstück des Hyjal
 @i^252865^Muster: Kunstvoll gefertigte Lederstiefel
 @i^262890^Versiegelte Verfügung des Fachmanns
 @i^273883^Ca'zass' Kopf
@@ -278,6 +290,7 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @i^281016^Schriftrolle: DU GANG RENKEN
 @i^281018^Schriftrolle: ENTEN RAGE GRIFFE TORE
 @i^281241^Eiswindschimärenfell
+@i^282028^Zerbrochenes Wedel von Celastus
 @q^785^1:7:1
 @q^1645^1:0:0
 @q^2295^0:15:0
@@ -287,6 +300,7 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @q^3403^0:15:0
 @q^3669^0:15:0
 @q^3676^0:15:0
+@q^3821^1:7:1
 @q^3950^0:4:0
 @q^3970^0:4:0
 @q^3971^0:4:0
@@ -306,7 +320,10 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @q^4587^0:15:0
 @q^4588^0:15:0
 @q^4608^1:0:0
+@q^4625^1:7:1
 @q^4791^1:0:0
+@q^5120^0:15:0
+@q^5471^1:7:1
 @q^5759^2:15:0
 @q^6149^1:0:0
 @q^6530^1:0:0
@@ -321,10 +338,12 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @q^8394^1:12:0
 @q^8753^0:4:0
 @q^8766^1:0:0
+@q^8839^1:7:1
 @q^8845^1:7:1
 @q^8948^1:0:0
 @q^8952^1:0:0
 @q^8953^1:0:0
+@q^10177^2:4:0
 @q^10286^1:7:1
 @q^11018^1:12:0
 @q^11387^0:15:0
@@ -417,7 +436,9 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @q^248696^1:0:1
 @q^248697^1:0:1
 @q^248698^1:0:1
+@q^248699^1:0:1
 @q^248713^2:0:1
+@q^251641^1:12:0
 @q^252865^2:9:0
 @q^262890^3:0:0
 @q^273883^1:12:0
@@ -432,6 +453,7 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @q^281016^1:0:0
 @q^281018^1:0:0
 @q^281241^1:12:0
+@q^282028^1:12:0
 @m^1419^Verwüstete Lande
 @m^1422^Westliche Pestländer
 @m^1423^Östliche Pestländer
@@ -841,8 +863,12 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @a^12178^212:1
 @a^12179^212:2
 @a^12199^212:1
+@a^243509^313:1
 @a^244530^293:1
-@a^248395^272:1,291:2,293:1,311:2
+@a^248041^314:2,332:1,350:1
+@a^248395^272:6,273:1,291:3,292:1,293:3,294:3,311:4,331:1
+@a^248709^312:1
+@a^249051^293:1
 @a^261914^296:1,315:1
 @a^278137^292:1,293:4
 @t^1783^21:1371
@@ -908,7 +934,10 @@ GoldScout-export 11^u8qqmppl3v5w^8
 @t^12178^1:39
 @t^12179^1:41
 @t^12199^1:23
-@t^248395^6:488
+@t^243509^1:54
+@t^248041^4:540
+@t^248395^22:1463
+@t^248709^1:168
 @t^261914^2:594
 @t^278137^5:136
 @l^0^deDE

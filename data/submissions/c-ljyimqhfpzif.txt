@@ -1,5 +1,12 @@
-GoldScout-export 11^ljyimqhfpzif^8
+GoldScout-export 11^ljyimqhfpzif^9
 232^1^0^23^23^1424^0.3415^0.3472^1^Farmer Ray^3692:1:1^
+681^2^0^30^31^1434^0.3813^0.1384^2^Young Stranglethorn Tiger^1686:1:1,12202:2:2^
+682^1^0^32^33^1434^0.3002^0.1016^1^Stranglethorn Tiger^12202:1:1^
+683^4^0^30^31^1434^0.3821^0.1239^4^Young Panther^1686:2:2,1687:2:2,5637:1:1,10408:1:1^
+686^3^0^35^36^1434^0.3281^0.2421^3^Lashtail Raptor^1696:1:1,3685:2:2,12184:1:1^
+688^1^0^32^32^1434^0.3665^0.0850^1^Stone Maw Basilisk^3918:1:1^
+694^1^0^34^34^1434^0.3339^0.1407^1^Bloodscalp Axe Thrower^1519:1:1^
+1150^2^0^30^31^1434^0.3470^0.0938^2^River Crocolisk^4053:2:2,12037:1:1^
 2241^2^0^33^34^1416^0.4617^0.7986^2^Syndicate Thief^3601:2:2^
 2248^7^0^30^31^1424^0.4671^0.3163^7^Cave Yeti^3708:1:1^
 2249^2^0^32^32^1424^0.4396^0.2886^2^Ferocious Yeti^^
@@ -261,6 +268,9 @@ GoldScout-export 11^ljyimqhfpzif^8
 @i^1288^Large Venom Sac
 @i^1464^Buzzard Talon
 @i^1478^Scroll of Protection II
+@i^1519^Bloodscalp Ear
+@i^1686^Bristly Whisker
+@i^1687^Retractable Claw
 @i^1696^Curved Raptor Talon
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
@@ -340,8 +350,10 @@ GoldScout-export 11^ljyimqhfpzif^8
 @i^3809^Double Mail Boots
 @i^3827^Mana Potion
 @i^3857^Coal
+@i^3918^Singing Crystal Shard
 @i^3931^Poisoned Spider Fang
 @i^3948^Twill Gloves
+@i^4053^Large River Crocolisk Skin
 @i^4232^Medium Hide
 @i^4234^Heavy Leather
 @i^4235^Heavy Hide
@@ -448,6 +460,7 @@ GoldScout-export 11^ljyimqhfpzif^8
 @i^9451^Bubbling Water
 @i^9832^Scaled Leather Gloves of the Tiger
 @i^10238^Heavy Lamellar Boots of the Owl
+@i^10408^Banded Helm of Magic
 @i^11098^Formula: Enchant Cloak - Lesser Shadow Resistance
 @i^11129^Essence of the Elements
 @i^11197^Dark Keeper Key
@@ -460,6 +473,7 @@ GoldScout-export 11^ljyimqhfpzif^8
 @i^11783^Chillsteel Girdle
 @i^12037^Mystery Meat
 @i^12184^Raptor Flesh
+@i^12202^Tiger Meat
 @i^12564^Assassination Note
 @i^12884^Arnak's Hoof
 @i^12925^Arikara Serpent Skin
@@ -555,6 +569,9 @@ GoldScout-export 11^ljyimqhfpzif^8
 @q^1288^1:7:1
 @q^1464^0:15:0
 @q^1478^1:0:0
+@q^1519^1:12:0
+@q^1686^0:15:0
+@q^1687^0:15:0
 @q^1696^0:15:0
 @q^1701^0:15:0
 @q^1702^0:15:0
@@ -634,8 +651,10 @@ GoldScout-export 11^ljyimqhfpzif^8
 @q^3809^0:4:0
 @q^3827^1:0:0
 @q^3857^1:7:1
+@q^3918^1:12:0
 @q^3931^0:15:0
 @q^3948^0:4:0
+@q^4053^1:12:0
 @q^4232^1:7:1
 @q^4234^1:7:1
 @q^4235^1:7:1
@@ -742,6 +761,7 @@ GoldScout-export 11^ljyimqhfpzif^8
 @q^9451^1:0:0
 @q^9832^2:4:0
 @q^10238^2:4:0
+@q^10408^2:4:0
 @q^11098^2:9:0
 @q^11129^1:12:0
 @q^11197^1:13:0
@@ -754,6 +774,7 @@ GoldScout-export 11^ljyimqhfpzif^8
 @q^11783^3:4:0
 @q^12037^1:7:1
 @q^12184^1:7:1
+@q^12202^1:7:1
 @q^12564^1:12:0
 @q^12884^1:0:0
 @q^12925^1:12:0
@@ -843,6 +864,7 @@ GoldScout-export 11^ljyimqhfpzif^8
 @m^1416^Alterac Mountains
 @m^1417^Arathi Highlands
 @m^1424^Hillsbrad Foothills
+@m^1434^Stranglethorn Vale
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
@@ -2277,6 +2299,13 @@ GoldScout-export 11^ljyimqhfpzif^8
 @c^279990^
 @c^286152^
 @a^232^126:1
+@a^681^47:2
+@a^682^46:1
+@a^683^27:1,48:1,67:2
+@a^686^86:3
+@a^688^27:1
+@a^694^46:1
+@a^1150^26:1,46:1
 @a^2241^309:1,329:1
 @a^2248^108:1,129:6
 @a^2249^108:1,128:1
@@ -2498,6 +2527,13 @@ GoldScout-export 11^ljyimqhfpzif^8
 @a^268622^309:2
 @a^270094^231:1
 @t^232^1:42
+@t^681^2:399
+@t^682^1:281
+@t^683^4:353
+@t^686^2:44
+@t^688^1:35
+@t^694^1:91
+@t^1150^2:193
 @t^2241^2:122
 @t^2248^6:219
 @t^2249^2:130
@@ -2685,6 +2721,14 @@ GoldScout-export 11^ljyimqhfpzif^8
 @t^264082^1:240
 @t^264083^3:94
 @t^270094^1:44
+@s^681^11^2319:9:9,4234:1:1,4235:1:1
+@s^682^2^4234:2:2
+@s^683^10^2319:7:7,4234:3:3
+@s^686^3^2319:2:2,4234:1:1
+@s^688^1^4235:1:1
+@s^736^2^2319:2:2
+@s^1085^3^2319:2:2,4234:1:1
+@s^1150^3^2319:2:2,4232:1:1
 @s^2248^12^2319:9:9,4234:3:3
 @s^2249^5^2319:1:1,4234:3:3,4235:1:1
 @s^2250^3^2319:3:3
