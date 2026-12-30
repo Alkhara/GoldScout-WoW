@@ -1,4 +1,4 @@
-GoldScout-export 11^zwiwlmknpa0n^20
+GoldScout-export 11^zwiwlmknpa0n^21
 709^1^0^42^42^1434^0.4693^0.2485^1^Kriegstreiber der Mosh'Ogg^3930:1:1,4338:1:1^
 1096^3^0^35^36^1434^0.4245^0.1871^3^Geologe der Venture Co.^4306:2:4^
 1097^3^0^35^35^1434^0.4243^0.1889^3^Mechaniker der Venture Co.^3771:1:1,4306:2:4,4377:1:1,248710:1:1^
@@ -148,6 +148,7 @@ GoldScout-export 11^zwiwlmknpa0n^20
 4825^2^0^0^0^0^0.0000^0.0000^0^^3712:1:1,4555:1:1,5524:2:2^
 4829^1^0^0^0^0^0.0000^0.0000^0^^6909:1:1^
 4832^1^0^0^0^0^0.0000^0.0000^0^^5881:1:1^
+4841^1^0^45^45^1445^0.4699^0.5158^1^Schlammwühler^5945:1:1^
 4887^1^0^0^0^0^0.0000^0.0000^0^^6908:1:1^
 4978^1^0^0^0^0^0.0000^0.0000^0^^9451:1:3^
 5048^4^0^0^0^0^0.0000^0.0000^0^^3193:1:1,6443:1:1,6444:2:2,248702:1:1^
@@ -419,6 +420,7 @@ GoldScout-export 11^zwiwlmknpa0n^20
 @i^4584^Große Trophäentatze
 @i^4588^Makelloser Raptorschädel
 @i^4599^Räucherschinkensteak
+@i^4603^Roher Tüpfelgelbschwanz
 @i^4604^Waldpilzkappe
 @i^4605^Rotgetupfter Pilz
 @i^4606^Schwammerl
@@ -488,10 +490,13 @@ GoldScout-export 11^zwiwlmknpa0n^20
 @i^5867^Geätzte Phiole
 @i^5871^Großer Huf
 @i^5881^Kelris Kopf
+@i^5945^Schlammwühlers Zahn
 @i^6300^Hüllenfragment
 @i^6302^Zierlicher Insektenflügel
 @i^6303^Rohe Glitschhautmakrele
+@i^6355^Stabile verschlossene Truhe
 @i^6358^Öliges Schwarzmaul
+@i^6359^Feuerflossenschnapper
 @i^6361^Roher Regenbogenflossenthunfisch
 @i^6362^Roher Steinschuppenkabeljau
 @i^6375^Formel: Armschiene - Geringe Willenskraft
@@ -817,6 +822,7 @@ GoldScout-export 11^zwiwlmknpa0n^20
 @q^4584^0:15:0
 @q^4588^0:15:0
 @q^4599^1:0:0
+@q^4603^1:7:1
 @q^4604^1:0:0
 @q^4605^1:0:0
 @q^4606^1:0:0
@@ -886,10 +892,13 @@ GoldScout-export 11^zwiwlmknpa0n^20
 @q^5867^1:12:0
 @q^5871^0:15:0
 @q^5881^1:12:0
+@q^5945^1:12:0
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6303^1:7:1
+@q^6355^1:15:0
 @q^6358^1:7:1
+@q^6359^1:7:1
 @q^6361^1:7:1
 @q^6362^1:7:1
 @q^6375^2:9:0
@@ -2501,6 +2510,7 @@ GoldScout-export 11^zwiwlmknpa0n^20
 @a^4789^128:1
 @a^4802^128:1,148:1
 @a^4803^128:5
+@a^4841^209:1
 @a^5419^109:1,130:1,149:4,150:2,170:2
 @a^5420^169:1,170:1,191:1,250:1
 @a^5422^130:1
@@ -2649,6 +2659,7 @@ GoldScout-export 11^zwiwlmknpa0n^20
 @t^9683^2:132
 @t^12046^1:35
 @f^1413^0^13^125^6303:3:3,6358:2:2,6361:8:8^152:13
+@f^1445^0^192^190^4603:41:41,6355:2:2,6358:26:26,6359:25:25,6362:98:98^231:192
 @s^1769^1^2934:1:1
 @s^1779^3^2318:2:2,2934:1:1
 @s^1782^4^783:1:1,2318:3:3
@@ -2720,4 +2731,5 @@ GoldScout-export 11^zwiwlmknpa0n^20
 @r^5799^rareelite
 @r^5800^rareelite
 @r^5830^rareelite
+@r^14230^rare
 @l^0^deDE
