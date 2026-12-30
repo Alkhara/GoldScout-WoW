@@ -1,4 +1,4 @@
-GoldScout-export 11^cvdet80ddjy6^87
+GoldScout-export 11^cvdet80ddjy6^88
 92^76^0^39^40^1418^0.4083^0.7905^76^Elemental de piedra^4552:16:16,4553:32:32,4784:43:43,7067:12:12,7848:4:4,7912:22:30,8150:16:16^
 232^1^0^23^23^1424^0.3305^0.3487^1^Granjero Ray^1485:1:1,2592:1:1^
 587^2^0^33^34^1434^0.3008^0.1886^2^Guerrero Cabellesangre^2745:1:1,4306:1:1^
@@ -791,6 +791,10 @@ GoldScout-export 11^cvdet80ddjy6^87
 263749^1^0^44^44^2548^0.6780^0.1923^1^Gronok el Carnicero^4306:1:1,272190:1:1^
 263886^2^0^0^0^0^0.0000^0.0000^0^^274611:1:1,274615:1:1^
 263899^1^0^0^0^0^0.0000^0.0000^0^^7433:1:1,8746:1:1^
+264079^3^0^27^28^1412^0.3297^0.1148^3^Prole altopenumbra^3167:3:3^
+264081^11^0^28^28^1412^0.3334^0.0973^11^Tejedora altopenumbra^878:1:1,1081:4:4,1475:3:3,3182:2:2,3931:1:1,273181:3:3^
+264082^2^0^30^30^1412^0.3371^0.0692^2^Madre de linaje Valraxx^4306:2:6,273658:1:1^
+264083^5^0^28^29^1412^0.3345^0.1108^5^Soldado altopenumbra^1081:2:2,3167:1:1,3174:3:3,5465:3:3^
 264773^1^0^0^0^1415^0.0000^0.0000^0^^286429:1:1^
 267006^10^0^11^12^1420^0.6847^0.6465^10^Neófito oscuro^159:3:3,1181:1:1,2589:3:7^
 268321^1^0^0^0^0^0.0000^0.0000^0^^7456:1:1^
@@ -824,12 +828,14 @@ GoldScout-export 11^cvdet80ddjy6^87
 @i^828^Faltriquera azul pequeña
 @i^858^Poción de Curación inferior
 @i^864^Espada larga de caballero del gorila
+@i^878^Espireneta tamaño de puño
 @i^929^Poción de curación
 @i^932^Alforjas de corcel inferi
 @i^954^Pergamino de Fuerza
 @i^955^Pergamino de Intelecto
 @i^1015^Costillar de lobo magro
 @i^1074^Punta de pata de araña dura
+@i^1081^Carne de araña crujiente
 @i^1155^Vara del Insomne
 @i^1179^Leche fría como el hielo
 @i^1181^Pergamino de Espíritu
@@ -1037,6 +1043,7 @@ GoldScout-export 11^cvdet80ddjy6^87
 @i^3174^Icor de araña
 @i^3180^Escama de raptor con motas
 @i^3181^Carne parcialmente digerida
+@i^3182^Seda de araña
 @i^3184^Daga gancho de agilidad
 @i^3185^Bastón acrobático de agilidad
 @i^3187^Puñal hindú de sacrificio de poder
@@ -1806,11 +1813,13 @@ GoldScout-export 11^cvdet80ddjy6^87
 @i^273088^Caleidoscopio de ojo de serpiente
 @i^273089^Cordón de serpenteo
 @i^273137^Cubo de Skum
+@i^273181^Seda cristalina
 @i^273456^Garras de guardián de la celda
 @i^273457^Collera de hechicero
 @i^273637^Hoja de Filargenta
 @i^273643^Dije de aterrahuargen
 @i^273646^Botas a medio comer
+@i^273658^Papiro ensangrentado
 @i^273842^Botines de traición
 @i^273843^Arco largo Malarraíz
 @i^273846^Faja de Señor Crepuscular
@@ -1893,12 +1902,14 @@ GoldScout-export 11^cvdet80ddjy6^87
 @q^828^1:1:0
 @q^858^1:0:0
 @q^864^2:2:0
+@q^878^0:7:0
 @q^929^1:0:0
 @q^932^2:1:0
 @q^954^1:0:0
 @q^955^1:0:0
 @q^1015^1:7:1
 @q^1074^0:15:0
+@q^1081^1:7:1
 @q^1155^3:2:0
 @q^1179^1:0:0
 @q^1181^1:0:0
@@ -2106,6 +2117,7 @@ GoldScout-export 11^cvdet80ddjy6^87
 @q^3174^1:7:1
 @q^3180^0:15:0
 @q^3181^0:15:0
+@q^3182^1:7:1
 @q^3184^2:2:0
 @q^3185^2:2:0
 @q^3187^2:2:0
@@ -2875,11 +2887,13 @@ GoldScout-export 11^cvdet80ddjy6^87
 @q^273088^3:4:0
 @q^273089^3:4:0
 @q^273137^3:4:0
+@q^273181^1:12:0
 @q^273456^3:2:0
 @q^273457^3:4:0
 @q^273637^3:2:0
 @q^273643^3:4:0
 @q^273646^3:4:0
+@q^273658^1:15:0
 @q^273842^3:4:0
 @q^273843^3:2:0
 @q^273846^3:4:0
@@ -4938,6 +4952,10 @@ GoldScout-export 11^cvdet80ddjy6^87
 @a^263348^231:2,251:1
 @a^263380^171:1
 @a^263749^73:1
+@a^264079^46:3
+@a^264081^26:7,46:4
+@a^264082^26:2
+@a^264083^26:1,46:4
 @a^267006^253:7,273:3
 @a^270094^170:1
 @a^270664^247:2
@@ -5355,6 +5373,10 @@ GoldScout-export 11^cvdet80ddjy6^87
 @t^263343^2:162
 @t^263348^3:177
 @t^263749^1:110
+@t^264079^3:41
+@t^264081^11:875
+@t^264082^2:155
+@t^264083^4:532
 @t^267006^10:290
 @t^270094^1:211
 @t^270664^2:490
@@ -5374,6 +5396,7 @@ GoldScout-export 11^cvdet80ddjy6^87
 @s^9167^21^4304:9:9,8170:10:10,249428:2:5
 @r^1531^rare
 @r^3295^rare
+@r^5787^rare
 @r^5807^rare
 @r^5830^rareelite
 @r^5841^rareelite
