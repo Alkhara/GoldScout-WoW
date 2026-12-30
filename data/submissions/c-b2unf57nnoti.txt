@@ -1,4 +1,4 @@
-GoldScout-export 11^b2unf57nnoti^13
+GoldScout-export 11^b2unf57nnoti^14
 422^3^0^19^19^1433^0.4389^0.7023^3^Murloc Flesheater^1179:1:1,1467:2:2,1468:2:2,5523:2:2^
 423^13^0^15^16^1433^0.1919^0.7333^13^Redridge Mongrel^1211:1:1,1212:1:1,1731:1:1,2287:1:1,2455:1:1,2589:1:2,2592:1:2^
 424^7^0^16^17^1433^0.2524^0.8270^7^Redridge Poacher^1212:1:1,2589:2:6,2764:1:1^
@@ -24,9 +24,9 @@ GoldScout-export 11^b2unf57nnoti^13
 7156^1^0^53^54^1448^0.6002^0.0726^1^Deadwood Den Watcher^20741:1:1^
 7157^5^0^54^55^1448^0.6133^0.0850^5^Deadwood Avenger^21377:2:2^
 7158^7^0^53^54^1448^0.6227^0.0880^7^Deadwood Shaman^3970:1:1,13027:1:1,14047:3:4,21377:2:2^
-7440^2^0^55^56^1452^0.3071^0.3604^2^Winterfall Den Watcher^^
-7441^2^0^55^55^1452^0.3077^0.3652^2^Winterfall Totemic^^
-7442^2^0^53^54^1452^0.3099^0.3661^2^Winterfall Pathfinder^14047:2:2^
+7440^13^0^55^56^1452^0.3745^0.4082^13^Winterfall Den Watcher^3970:1:1,12820:1:1,14047:2:2,15747:1:1,20742:2:2^
+7441^8^0^54^55^1452^0.3237^0.3737^8^Winterfall Totemic^13443:1:1,14047:3:4^
+7442^8^0^53^54^1452^0.3491^0.3845^8^Winterfall Pathfinder^13446:1:1,14047:5:5^
 7457^1^0^55^55^1452^0.4444^0.3975^1^Rogue Ice Thistle^^
 8961^2^0^51^52^1448^0.6278^0.1467^2^Felpaw Ravager^4583:2:2,12203:1:1,12208:1:1^
 9462^2^0^55^55^1448^0.6240^0.0736^2^Chieftain Bloodmaw^^
@@ -151,11 +151,16 @@ GoldScout-export 11^b2unf57nnoti^13
 @i^12207^Giant Egg
 @i^12208^Tender Wolf Meat
 @i^12771^Empty Firewater Flask
+@i^12820^Winterfall Firewater
 @i^13027^Bonesnapper
+@i^13443^Superior Mana Potion
+@i^13446^Major Healing Potion
 @i^14047^Runecloth
+@i^15747^Pattern: Frostsaber Leggings
 @i^15798^Chipped Ogre Teeth
 @i^17056^Light Feather
 @i^20741^Deadwood Ritual Totem
+@i^20742^Winterfall Ritual Totem
 @i^21377^Deadwood Headdress Feather
 @i^213547^Scroll: THAW WORDS
 @i^248685^Waylaid Crate: Apprentice Curiosities
@@ -263,11 +268,16 @@ GoldScout-export 11^b2unf57nnoti^13
 @q^12207^1:7:1
 @q^12208^1:7:1
 @q^12771^1:12:0
+@q^12820^1:0:0
 @q^13027^3:2:0
+@q^13443^1:0:0
+@q^13446^1:0:0
 @q^14047^1:7:1
+@q^15747^2:9:0
 @q^15798^0:15:0
 @q^17056^1:15:1
 @q^20741^1:15:0
+@q^20742^1:15:0
 @q^21377^1:12:0
 @q^213547^1:0:0
 @q^248685^1:0:1
@@ -2081,9 +2091,9 @@ GoldScout-export 11^b2unf57nnoti^13
 @a^7156^32:1
 @a^7157^32:4,52:1
 @a^7158^32:5,52:2
-@a^7440^146:2
-@a^7441^146:2
-@a^7442^146:2
+@a^7440^146:4,167:4,168:5
+@a^7441^146:7,167:1
+@a^7442^146:6,168:2
 @a^7457^148:1
 @a^8961^52:1,72:1
 @a^9462^32:2
@@ -2123,9 +2133,9 @@ GoldScout-export 11^b2unf57nnoti^13
 @t^7156^1:23
 @t^7157^4:244
 @t^7158^4:178
-@t^7440^2:53
-@t^7441^2:96
-@t^7442^2:512
+@t^7440^13:633
+@t^7441^8:470
+@t^7442^7:806
 @t^7457^1:100
 @t^8961^1:145
 @t^9462^1:30
