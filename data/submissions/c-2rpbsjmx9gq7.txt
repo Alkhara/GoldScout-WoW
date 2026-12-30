@@ -1,4 +1,4 @@
-GoldScout-export 11^2rpbsjmx9gq7^22
+GoldScout-export 11^2rpbsjmx9gq7^23
 587^11^0^33^34^1434^0.3188^0.1737^11^Guerrero Sangrapellejo^1519:4:4,1520:1:1,1708:1:1,2592:1:2,2732:1:1,3901:2:2,3915:1:1,4306:3:5^
 588^21^0^34^35^1434^0.2574^0.0977^21^Explorador Sangrapellejo^1708:2:2,1711:1:1,2289:1:1,2592:1:2,2725:1:1,2734:1:1,3915:7:7,4306:5:5^
 595^14^0^34^35^1434^0.2614^0.1013^14^Cazador Sangrapellejo^1519:1:1,1708:1:1,2592:1:3,2734:1:1,3385:1:1,3808:1:1,3915:3:3,4306:3:6,7443:1:1^
@@ -17,6 +17,7 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 1142^1^0^36^36^1434^0.3550^0.3095^1^Tosco Mosh'Ogg^4306:1:2^
 1150^1^0^30^30^1434^0.3465^0.1048^1^Crocolisco fluvial^770:1:1^
 1152^1^0^35^35^1434^0.3871^0.2838^1^Crocolisco Quijaforte^770:1:1,12037:1:1^
+2955^11^0^1^2^1412^0.4401^0.7864^11^Zancudo de llanura^2211:1:1,2656:1:1,4739:7:7,4740:7:7,4757:6:6,7096:5:5,7097:1:1^
 3100^1^0^9^9^1411^0.4798^0.1419^1^Jabalí jaspeado mayor^769:1:1^
 3476^1^0^27^27^1413^0.6356^0.5378^1^Isha Awak^2608:1:1,5104:1:1,5524:1:1^
 3743^31^0^23^24^1440^0.5433^0.6287^31^Guerrero Maderiza^929:1:1,1205:3:3,1774:1:1,1795:1:1,2220:1:1,2589:3:5,2592:7:11,4306:2:2,4538:2:2,16646:1:1,16648:1:1,16650:1:1^
@@ -184,6 +185,7 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 @i^1825^Cachiporra grande
 @i^1827^Cuchilla de carne
 @i^1830^Espada bastarda larga
+@i^2211^Escudo grande doblado
 @i^2220^Caja escudo
 @i^2251^Pata pegajosa de araña
 @i^2289^Pergamino de fuerza II
@@ -239,6 +241,9 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 @i^4540^Mendrugo de pan duro
 @i^4582^Cola tupida suave
 @i^4586^Piel de raptor lisa
+@i^4739^Carne de zancudo de llanura
+@i^4740^Pluma de zancudo de llanura
+@i^4757^Cáscaras de huevo rotas
 @i^4865^Pelambre estropeada
 @i^5104^Corazón de Isha Awak
 @i^5116^Pluma de cola larga
@@ -275,6 +280,8 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 @i^7072^Escama naga
 @i^7073^Colmillo roto
 @i^7074^Garra astillada
+@i^7096^Pluma arrancada
+@i^7097^Carne de pata
 @i^7098^Colmillo astillado
 @i^7443^Guantes de centinela de defensa
 @i^8146^Garra maligna
@@ -391,6 +398,7 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 @q^1825^0:2:0
 @q^1827^0:2:0
 @q^1830^0:2:0
+@q^2211^0:4:0
 @q^2220^0:4:0
 @q^2251^1:7:1
 @q^2289^1:0:0
@@ -446,6 +454,9 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 @q^4540^1:0:0
 @q^4582^1:12:0
 @q^4586^0:15:0
+@q^4739^1:12:0
+@q^4740^1:12:0
+@q^4757^0:15:0
 @q^4865^0:15:0
 @q^5104^1:12:0
 @q^5116^1:7:1
@@ -482,6 +493,8 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 @q^7072^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7096^0:15:0
+@q^7097^1:0:0
 @q^7098^0:15:0
 @q^7443^2:4:0
 @q^8146^1:7:1
@@ -1034,6 +1047,7 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 @a^1142^127:1
 @a^1150^46:1
 @a^1152^107:1
+@a^2955^308:6,309:2,328:2,329:1
 @a^3100^49:1
 @a^3476^212:1
 @a^3743^249:1,250:18,251:12
@@ -1140,6 +1154,7 @@ GoldScout-export 11^2rpbsjmx9gq7^22
 @t^707^1:16
 @t^708^1:21
 @t^724^4:64
+@t^2955^10:208
 @t^3743^31:1263
 @t^3745^7:680
 @t^3746^15:543

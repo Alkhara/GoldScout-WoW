@@ -1,4 +1,4 @@
-GoldScout-export 11^6fuuleqg8dua^101
+GoldScout-export 11^6fuuleqg8dua^102
 1120^1^0^7^8^1426^0.7017^0.3941^1^Frostmane Troll^^
 1783^18^0^50^51^1422^0.4987^0.7844^18^Skeletal Flayer^4426:1:1,4638:1:1,7972:4:4,8766:1:1,10306:1:1,13824:1:1,14047:4:5,14619:1:1^
 1784^1^0^51^52^1422^0.5369^0.8007^1^Skeletal Sorcerer^^
@@ -55,7 +55,10 @@ GoldScout-export 11^6fuuleqg8dua^101
 6005^10^0^52^53^1419^0.6579^0.3311^10^Shadowsworn Thug^14047:2:2^
 6006^14^0^52^53^1419^0.6544^0.3444^14^Shadowsworn Adept^8752:1:1,14047:3:4,252931:1:1^
 6136^1^0^54^54^1447^0.7912^0.3728^1^Arkkoran Muckdweller^^
+6137^1^0^55^55^1447^0.7420^0.4021^1^Arkkoran Pincer^7973:1:1^
+6198^2^0^51^52^1447^0.5612^0.2859^2^Blood Elf Surveyor^252929:1:1^
 6348^1^0^52^53^1447^0.6169^0.3211^1^Wavethrasher^5569:1:1^
+6351^1^0^54^55^1447^0.6410^0.8516^1^Storm Bay Oracle^7973:1:1^
 6498^1^0^54^54^1449^0.3712^0.4487^1^Devilsaur^11018:1:1^
 6499^2^0^54^55^1449^0.6372^0.4721^2^Ironhide Devilsaur^4587:1:2,20015:1:1^
 6505^2^0^48^49^1449^0.6677^0.6485^2^Ravasaur^4587:2:2^
@@ -1437,6 +1440,7 @@ GoldScout-export 11^6fuuleqg8dua^101
 @i^252918^Pattern: Stalker's Mail Gauntlets
 @i^252919^Pattern: Skycaller's Mail Gauntlets
 @i^252920^Pattern: Skirmisher's Mail Gauntlets
+@i^252929^Pattern: Supple Scorpid Belt
 @i^252931^Pattern: Supple Scorpid Helm
 @i^254040^Pattern: Frothing Cord
 @i^254042^Pattern: Fiery Cord
@@ -2440,6 +2444,7 @@ GoldScout-export 11^6fuuleqg8dua^101
 @q^252918^3:9:0
 @q^252919^3:9:0
 @q^252920^3:9:0
+@q^252929^2:9:0
 @q^252931^2:9:0
 @q^254040^3:9:0
 @q^254042^3:9:0
@@ -3539,7 +3544,10 @@ GoldScout-export 11^6fuuleqg8dua^101
 @a^6005^132:1,133:8,172:1
 @a^6006^113:1,132:2,133:7,172:4
 @a^6136^155:1
+@a^6137^174:1
+@a^6198^111:2
 @a^6348^132:1
+@a^6351^352:1
 @a^6498^167:1
 @a^6499^151:1,213:1
 @a^6505^253:1,273:1
@@ -3640,6 +3648,8 @@ GoldScout-export 11^6fuuleqg8dua^101
 @t^1791^10:512
 @t^1794^2:109
 @t^1795^2:254
+@t^6137^1:247
+@t^6198^1:2
 @t^6499^1:446
 @t^6513^5:496
 @t^6514^4:778
