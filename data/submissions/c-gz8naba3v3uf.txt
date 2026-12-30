@@ -1,4 +1,4 @@
-GoldScout-export 11^gz8naba3v3uf^31
+GoldScout-export 11^gz8naba3v3uf^32
 1501^31^0^1^1^1420^0.3209^0.6347^31^Mindless Zombie^159:2:2,1364:1:1,1367:2:2,1372:1:1,1374:1:1,1378:1:1,1380:1:1,2211:1:1,2589:7:7,2654:1:1,3363:1:1,4604:3:3^
 1502^27^0^1^2^1420^0.3257^0.6367^27^Wretched Zombie^159:2:2,1369:1:1,1370:1:1,2210:1:1,2589:5:5,2649:1:1,3363:1:1,4604:3:3^
 1504^26^0^2^3^1420^0.2906^0.5791^26^Young Night Web Spider^1369:2:2,1372:1:1,1380:1:1,1476:12:12,2210:1:1,2650:1:1,2653:1:1,2654:1:1,5571:1:1,7100:11:11,7101:6:6^
@@ -77,6 +77,13 @@ GoldScout-export 11^gz8naba3v3uf^31
 3633^16^0^16^17^1414^0.5249^0.5459^16^Deviate Slayer^3180:5:5,5124:11:11,5635:1:1,6443:7:7,6470:1:1,6471:1:1,14025:1:1,15494:1:1^
 3634^2^0^15^15^1414^0.5216^0.5482^2^Deviate Stalker^5124:1:1,6443:1:1^
 3638^5^0^16^17^1414^0.5248^0.5474^5^Devouring Ectoplasm^2764:1:1,2781:1:1,3669:2:2,3670:1:1,3674:2:2^
+3750^1^0^23^23^1440^0.5447^0.6319^1^Foulweald Totemic^2589:1:1^
+3772^1^0^23^23^1440^0.2869^0.5978^1^Lesser Felguard^^
+3781^4^0^23^24^1440^0.3245^0.6775^4^Shadethicket Wood Shaper^16645:1:1,16646:1:1^
+3809^1^0^21^21^1440^0.4892^0.6360^1^Ashenvale Bear^3730:1:1^
+3817^1^0^23^23^1440^0.5253^0.6293^1^Shadowhorn Stag^5566:1:1^
+3823^1^0^20^20^1440^0.2795^0.5539^1^Ghostpaw Runner^1015:1:1^
+3824^1^0^24^24^1440^0.5681^0.6507^1^Ghostpaw Howler^3402:1:1^
 3844^7^0^23^24^1413^0.4171^0.8033^7^Healing Ward IV^^
 3988^2^0^19^20^1442^0.6628^0.4606^2^Venture Co. Operator^2592:1:1,5734:1:1^
 3989^15^0^18^19^1442^0.6533^0.4902^15^Venture Co. Logger^1738:1:1,1740:1:1,1815:1:1,1817:1:1,2589:2:5^
@@ -129,6 +136,7 @@ GoldScout-export 11^gz8naba3v3uf^31
 @i^805^Small Red Pouch
 @i^818^Tigerseye
 @i^929^Healing Potion
+@i^1015^Lean Wolf Flank
 @i^1180^Scroll of Stamina
 @i^1181^Scroll of Spirit
 @i^1205^Melon Juice
@@ -226,11 +234,13 @@ GoldScout-export 11^gz8naba3v3uf^31
 @i^3365^Frayed Bracers
 @i^3373^Patchwork Bracers
 @i^3375^Calico Bracers
+@i^3402^Soft Patch of Fur
 @i^3613^Valdred's Hands
 @i^3635^Maggot Eye's Paw
 @i^3669^Gelatinous Goo
 @i^3670^Large Slimy Bone
 @i^3674^Decomposed Boot
+@i^3730^Big Bear Meat
 @i^3857^Coal
 @i^3931^Poisoned Spider Fang
 @i^4306^Silk Cloth
@@ -260,6 +270,7 @@ GoldScout-export 11^gz8naba3v3uf^31
 @i^5465^Small Spider Leg
 @i^5470^Thunder Lizard Tail
 @i^5516^Threshadon Fang
+@i^5566^Broken Antler
 @i^5571^Small Black Pouch
 @i^5572^Small Green Pouch
 @i^5635^Sharp Claw
@@ -304,6 +315,8 @@ GoldScout-export 11^gz8naba3v3uf^31
 @i^15494^Bloodspattered Shield of the Champion
 @i^15925^Journeyman's Stave
 @i^16333^Samuel's Remains
+@i^16645^Shredder Operating Manual - Page 1
+@i^16646^Shredder Operating Manual - Page 2
 @i^17056^Light Feather
 @i^21525^Green Winter Hat
 @i^211780^Scroll: KWYJIBO
@@ -330,6 +343,7 @@ GoldScout-export 11^gz8naba3v3uf^31
 @q^805^1:1:0
 @q^818^2:7:1
 @q^929^1:0:0
+@q^1015^1:7:1
 @q^1180^1:0:0
 @q^1181^1:0:0
 @q^1205^1:0:0
@@ -427,11 +441,13 @@ GoldScout-export 11^gz8naba3v3uf^31
 @q^3365^0:4:0
 @q^3373^0:4:0
 @q^3375^0:4:0
+@q^3402^0:15:0
 @q^3613^1:12:0
 @q^3635^1:12:0
 @q^3669^0:15:0
 @q^3670^0:15:0
 @q^3674^0:15:0
+@q^3730^1:7:1
 @q^3857^1:7:1
 @q^3931^0:15:0
 @q^4306^1:7:1
@@ -461,6 +477,7 @@ GoldScout-export 11^gz8naba3v3uf^31
 @q^5465^1:7:1
 @q^5470^1:7:1
 @q^5516^0:2:0
+@q^5566^0:15:0
 @q^5571^1:1:0
 @q^5572^1:1:0
 @q^5635^1:7:1
@@ -505,6 +522,8 @@ GoldScout-export 11^gz8naba3v3uf^31
 @q^15494^2:4:0
 @q^15925^2:4:0
 @q^16333^1:12:0
+@q^16645^1:12:0
+@q^16646^1:12:0
 @q^17056^1:15:1
 @q^21525^2:4:0
 @q^211780^1:0:0
@@ -1617,6 +1636,13 @@ GoldScout-export 11^gz8naba3v3uf^31
 @a^3633^210:16
 @a^3634^210:2
 @a^3638^210:3,230:2
+@a^3750^250:1
+@a^3772^225:1
+@a^3781^266:4
+@a^3809^249:1
+@a^3817^250:1
+@a^3823^225:1
+@a^3824^271:1
 @a^3844^308:2,328:5
 @a^3988^193:2
 @a^3989^192:3,193:5,212:1,213:5,232:1
@@ -1729,6 +1755,12 @@ GoldScout-export 11^gz8naba3v3uf^31
 @t^3633^15:4516
 @t^3634^2:352
 @t^3638^4:539
+@t^3750^1:58
+@t^3772^1:265
+@t^3781^4:684
+@t^3809^1:92
+@t^3817^1:55
+@t^3823^1:66
 @t^3844^7:245
 @t^3988^2:143
 @t^3989^15:1479
