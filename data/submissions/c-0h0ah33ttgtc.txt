@@ -1,4 +1,4 @@
-GoldScout-export 11^0h0ah33ttgtc^101
+GoldScout-export 11^0h0ah33ttgtc^102
 92^15^0^39^40^1418^0.3398^0.6810^15^Elémentaire de roche^4552:1:1,4553:8:8,4627:3:3,4784:10:10,7067:2:2,7848:5:5,7912:5:8,8150:4:4^
 205^30^0^28^29^1431^0.6405^0.5471^30^Messager Plaie-de-nuit^1807:1:1,1829:1:1,3206:1:1,3770:1:1,5635:1:1,9828:1:1,248707:1:1^
 206^2^0^29^30^1431^0.5820^0.7766^2^Croc noir Plaie-de-nuit^929:1:1^
@@ -173,6 +173,11 @@ GoldScout-export 11^0h0ah33ttgtc^101
 1884^2^0^55^56^1422^0.4788^0.3225^2^Bûcheron écarlate^^
 1907^20^0^43^44^1434^0.2584^0.6157^20^Explorateur naga^2725:1:1,2728:1:1,2745:1:1,3928:1:1,4029:10:10,7973:8:8,17058:4:4^
 1981^1^0^10^10^1432^0.5110^0.6950^1^Embusqué Sombrefer^^
+1984^5^0^1^2^1438^0.5867^0.4540^5^Jeune sanglier des chardons^117:1:1,2654:1:1,7098:4:4^
+1985^7^0^2^3^1438^0.5581^0.3816^7^Sanglier des chardons^117:1:1,3365:1:1,4865:2:2,7098:5:5^
+1988^1^0^3^3^1438^0.5650^0.4147^1^Grell^2589:1:1,3365:1:1^
+1989^10^0^3^4^1438^0.5499^0.3888^10^Grellide^117:1:1,1364:1:1,1377:1:1,2589:5:5,3297:8:8,3363:1:1^
+2031^7^0^1^1^1438^0.6031^0.4490^7^Jeune sabre-de-nuit^1364:1:1,1378:1:1,4865:1:1,7073:3:3,7074:4:4^
 2044^1^0^25^25^1436^0.4269^0.6712^1^Esprit mélancolique^^
 2089^1^0^25^26^1437^0.2096^0.2473^1^Crocilisque géant des Paluns^770:1:1^
 2201^5^0^11^12^1439^0.3626^0.5090^5^Ecumeur Grisebrume^858:1:1,1512:1:1,5523:2:2,15010:1:1^
@@ -1018,6 +1023,9 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @i^1207^Murphstar de médecine
 @i^1210^Oeil ténébreux
 @i^1288^Grande glande à venin
+@i^1364^Gilet rapiécé en cuir
+@i^1377^Gants râpés
+@i^1378^Pantalon râpé
 @i^1411^Vieux bâton usé
 @i^1412^Bâtarde rudimentaire
 @i^1415^Marteau de charpentier
@@ -1113,6 +1121,7 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @i^2633^Remède tropical
 @i^2635^Ceinture en anneaux distendus
 @i^2643^Brassards en anneaux distendus
+@i^2654^Pantalon en anneaux fins
 @i^2672^Viande de loup maigre
 @i^2677^Côtes de sanglier
 @i^2702^Lingot de sancteforge
@@ -1165,10 +1174,13 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @i^3201^Hache de guerre barbare de prophétie
 @i^3202^Brassards sylvestres en cuir
 @i^3206^Epée à deux mains des écuyers de la bête
+@i^3297^Gangremousse
 @i^3300^Patte de lapin
 @i^3301^Canine pointue
 @i^3357^Vietérule
 @i^3358^Moustache de Khadgar
+@i^3363^Ceinture râpée
+@i^3365^Brassards râpés
 @i^3370^Ceinture en patchwork
 @i^3378^Ceinture en brocart
 @i^3380^Ceinture à couture croisée
@@ -1485,6 +1497,7 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @i^7079^Globe d'eau
 @i^7081^Souffle de vent
 @i^7084^Patron : Epaulières cramoisies en soie
+@i^7098^Défense brisée
 @i^7365^Indicateur Gnoam
 @i^7421^Gantelets de la phalange de l'ours
 @i^7434^Bottes du crépuscule de la baleine
@@ -2120,6 +2133,9 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @q^1207^2:2:0
 @q^1210^2:7:1
 @q^1288^1:7:1
+@q^1364^0:4:0
+@q^1377^0:4:0
+@q^1378^0:4:0
 @q^1411^0:2:0
 @q^1412^0:2:0
 @q^1415^0:2:0
@@ -2215,6 +2231,7 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @q^2633^1:0:0
 @q^2635^0:4:0
 @q^2643^0:4:0
+@q^2654^0:4:0
 @q^2672^1:7:1
 @q^2677^1:7:1
 @q^2702^1:12:0
@@ -2267,10 +2284,13 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @q^3201^2:2:0
 @q^3202^2:4:0
 @q^3206^2:2:0
+@q^3297^1:12:0
 @q^3300^0:15:0
 @q^3301^0:15:0
 @q^3357^1:7:1
 @q^3358^1:7:1
+@q^3363^0:4:0
+@q^3365^0:4:0
 @q^3370^0:4:0
 @q^3378^0:4:0
 @q^3380^0:4:0
@@ -2587,6 +2607,7 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @q^7079^1:7:1
 @q^7081^1:7:1
 @q^7084^2:9:0
+@q^7098^0:15:0
 @q^7365^1:12:0
 @q^7421^2:4:0
 @q^7434^2:4:0
@@ -3206,6 +3227,7 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @m^1435^Marais des Chagrins
 @m^1436^Marche de l'Ouest
 @m^1437^Les Paluns
+@m^1438^Teldrassil
 @m^1439^Sombrivage
 @m^1440^Orneval
 @m^1441^Mille pointes
@@ -4519,10 +4541,13 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @c^279941^
 @c^279943^
 @c^279945^
+@c^279947^
 @c^279951^
 @c^279957^
 @c^279959^
 @c^279961^
+@c^279962^
+@c^279964^
 @c^279965^
 @c^279966^
 @c^279967^
@@ -4689,6 +4714,11 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @a^1884^129:2
 @a^1907^225:5,244:6,245:9
 @a^1981^270:1
+@a^1984^171:1,191:4
+@a^1985^151:7
+@a^1988^171:1
+@a^1989^150:5,151:5
+@a^2031^172:4,191:2,192:1
 @a^2044^268:1
 @a^2089^84:1
 @a^2201^207:5
@@ -5403,6 +5433,10 @@ GoldScout-export 11^0h0ah33ttgtc^101
 @t^1835^2:197
 @t^1884^1:15
 @t^1907^20:2301
+@t^1984^4:72
+@t^1985^7:153
+@t^1989^10:258
+@t^2031^7:140
 @t^2530^1:5
 @t^2534^2:74
 @t^2537^1:29
