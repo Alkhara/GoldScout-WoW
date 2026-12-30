@@ -1,4 +1,4 @@
-GoldScout-export 11^8lwkvkgzevd9^13
+GoldScout-export 11^8lwkvkgzevd9^14
 92^2^0^39^40^1418^0.3810^0.7565^2^Rock Elemental^4553:1:1,4627:2:2,4784:1:1^
 569^1^0^21^21^1431^0.7466^0.2262^1^Green Recluse^2251:1:1,3174:1:1,4428:1:1^
 1040^1^0^25^25^1437^0.4842^0.3849^1^Fen Creeper^^
@@ -90,6 +90,8 @@ GoldScout-export 11^8lwkvkgzevd9^13
 3203^2^0^12^12^1411^0.4210^0.2674^2^Fizzle Darkstorm^2778:1:1,4869:1:1^
 3225^2^0^10^11^1411^0.4234^0.2193^2^Corrupted Mottled Boar^769:1:1,3171:1:1^
 3228^1^0^10^10^1411^0.5994^0.2313^1^Corrupted Surf Crawler^4873:1:1^
+3266^4^0^12^13^1413^0.5901^0.2683^4^Razormane Defender^2589:1:2,4693:1:1^
+3271^1^0^14^14^1413^0.5888^0.2720^1^Razormane Mystic^2589:1:1^
 3284^1^0^14^14^1413^0.5717^0.0854^1^Venture Co. Drudger^^
 3380^1^0^11^12^1413^0.4776^0.1947^1^Burning Blade Acolyte^2589:1:1^
 3398^1^0^20^20^1413^0.4676^0.3966^1^Gesharahan^6538:1:1,17057:1:1^
@@ -325,6 +327,7 @@ GoldScout-export 11^8lwkvkgzevd9^13
 @i^4606^Spongy Morel
 @i^4626^Small Stone Shard
 @i^4627^Large Stone Slab
+@i^4693^Ceremonial Leather Belt
 @i^4711^Glimmering Cloak
 @i^4715^Emblazoned Cloak
 @i^4775^Cracked Bill
@@ -602,6 +605,7 @@ GoldScout-export 11^8lwkvkgzevd9^13
 @q^4606^1:0:0
 @q^4626^1:12:0
 @q^4627^1:12:0
+@q^4693^1:4:0
 @q^4711^2:4:0
 @q^4715^2:4:0
 @q^4775^0:15:0
@@ -1654,6 +1658,8 @@ GoldScout-export 11^8lwkvkgzevd9^13
 @a^3203^108:2
 @a^3225^88:2
 @a^3228^91:1
+@a^3266^111:4
+@a^3271^111:1
 @a^3284^31:1
 @a^3380^69:1
 @a^3398^149:1
@@ -1768,6 +1774,8 @@ GoldScout-export 11^8lwkvkgzevd9^13
 @t^3203^2:58
 @t^3225^1:2
 @t^3228^1:24
+@t^3266^3:65
+@t^3271^1:66
 @t^3398^1:54
 @t^3461^5:151
 @t^4062^1:8
@@ -1809,7 +1817,10 @@ GoldScout-export 11^8lwkvkgzevd9^13
 @s^3130^39^2318:17:17,2934:22:22
 @s^3131^47^2318:21:21,2934:26:26
 @s^3225^2^2934:2:2
+@s^3246^2^2318:2:2
+@s^3255^1^2934:1:1
 @s^266852^1^2318:1:1
+@r^3270^rareelite
 @r^3398^rareelite
 @r^5935^rareelite
 @r^14222^rare
