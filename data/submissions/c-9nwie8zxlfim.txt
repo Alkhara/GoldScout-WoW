@@ -1,10 +1,14 @@
-GoldScout-export 11^9nwie8zxlfim^6
+GoldScout-export 11^9nwie8zxlfim^7
+345^1^0^24^24^1433^0.1144^0.4877^1^Stopfwanst^723:1:1,3172:1:1,3631:1:1^
+1007^10^0^20^21^1437^0.6207^0.6903^10^Gnoll der Moosfelle^1205:1:1,2592:1:1,3770:1:1^
+1008^9^0^21^22^1437^0.6195^0.6860^9^Bastard der Moosfelle^1205:1:1,2592:2:3,4306:1:1^
 1011^1^0^24^24^1437^0.3710^0.3226^1^Fallensteller der Moosfelle^^
 1024^12^0^20^21^1437^0.1693^0.4075^12^Murloc der Blaukiemen^730:6:6,1205:1:1,1468:4:4,5524:6:6,5784:3:3,15248:1:1,17057:1:1^
+1040^1^0^24^24^1437^0.5623^0.4494^1^Moorkrabbler^1819:1:1^
 1111^3^0^21^22^1437^0.5392^0.6327^3^Egelpirscher^878:1:1,2251:1:1,3174:2:2,280319:1:1^
 1259^1^0^22^22^1437^0.1784^0.4099^1^Gobbler^730:1:1,1468:1:1,1800:1:1,3618:1:1,5524:1:1^
 1400^1^0^23^24^1437^0.3733^0.3223^1^Sumpflandkrokilisk^770:1:1,3667:1:1^
-1417^5^0^21^22^1437^0.4036^0.4824^5^Junger Sumpflandkrokilisk^770:2:2,3397:4:4,3667:2:2^
+1417^8^0^21^22^1437^0.4764^0.5225^8^Junger Sumpflandkrokilisk^770:2:2,3397:6:6,3667:5:5^
 3725^1^0^19^19^1440^0.3080^0.3170^1^Kultist des dunklen Strangs^^
 3728^1^0^19^19^1440^0.3039^0.3190^1^Adeptin des dunklen Strangs^4542:1:1^
 3809^3^0^21^22^1440^0.3916^0.6384^3^Ashenvalebär^3730:3:3,11406:1:1,11407:1:1^
@@ -24,6 +28,7 @@ GoldScout-export 11^9nwie8zxlfim^6
 256798^9^0^37^38^2548^0.4854^0.4819^9^Twilight-Neophytin^4306:3:5,266425:5:9,267073:3:8^
 256952^10^0^39^40^2548^0.5076^0.4591^10^Twilight-Räuber^3781:1:1,4306:4:5,6438:1:1,266148:6:6,267073:6:11^
 257017^2^0^37^38^2548^0.5093^0.4670^2^Twilight-Worg^4582:2:2^
+@i^723^Geiferzahnleber
 @i^730^Murlocauge
 @i^770^Spitzer Krokiliskenzahn
 @i^878^Faustgroße Spinndrüse
@@ -33,13 +38,17 @@ GoldScout-export 11^9nwie8zxlfim^6
 @i^1468^Murlocflosse
 @i^1475^Kleiner Giftbeutel
 @i^1800^Rohlederhose
+@i^1819^Stechhacke
 @i^2251^Klebriges Spinnenbein
 @i^2592^Wollstoff
+@i^3172^Ebergedärme
 @i^3174^Spinnensekret
 @i^3397^Haut eines jungen Krokilisken
 @i^3618^Gobblers Kopf
+@i^3631^Stopfwansts Hauer
 @i^3667^Zartes Krokiliskenfleisch
 @i^3730^Großbärenfleisch
+@i^3770^Hammelkoteletts
 @i^3781^Breites Claymore
 @i^3931^Vergifteter Spinnenfangzahn
 @i^4306^Seidenstoff
@@ -60,6 +69,7 @@ GoldScout-export 11^9nwie8zxlfim^6
 @i^267073^Twilightfingerknochen
 @i^277917^Vorratsbündel des Steinkrallengebirges
 @i^280319^Intakte Pirscherdrüse
+@q^723^1:7:1
 @q^730^1:7:1
 @q^770^0:15:0
 @q^878^0:7:0
@@ -69,13 +79,17 @@ GoldScout-export 11^9nwie8zxlfim^6
 @q^1468^1:7:1
 @q^1475^1:7:1
 @q^1800^0:4:0
+@q^1819^0:2:0
 @q^2251^1:7:1
 @q^2592^1:7:1
+@q^3172^1:7:1
 @q^3174^1:7:1
 @q^3397^1:12:0
 @q^3618^1:12:0
+@q^3631^1:12:0
 @q^3667^1:7:1
 @q^3730^1:7:1
+@q^3770^1:0:0
 @q^3781^0:2:0
 @q^3931^0:15:0
 @q^4306^1:7:1
@@ -96,6 +110,7 @@ GoldScout-export 11^9nwie8zxlfim^6
 @q^267073^1:12:0
 @q^277917^1:12:0
 @q^280319^1:12:0
+@m^1433^Rotkammgebirge
 @m^1437^Sumpfland
 @m^1440^Ashenvale
 @m^1442^Steinkrallengebirge
@@ -705,12 +720,16 @@ GoldScout-export 11^9nwie8zxlfim^6
 @c^279981^
 @c^279982^
 @c^286152^
+@a^345^182:1
+@a^1007^272:7,292:3
+@a^1008^252:1,272:5,292:3
 @a^1011^127:1
 @a^1024^142:1,162:2,163:8,164:1
+@a^1040^171:1
 @a^1111^250:3
 @a^1259^163:1
 @a^1400^127:1
-@a^1417^170:1,182:2,212:2
+@a^1417^170:1,182:2,191:1,212:2,251:1,252:1
 @a^3725^126:1
 @a^3728^126:1
 @a^3809^227:1,268:2
@@ -730,12 +749,15 @@ GoldScout-export 11^9nwie8zxlfim^6
 @a^256798^170:1,189:4,190:1,209:3
 @a^256952^170:3,189:4,190:3
 @a^257017^189:1,190:1
+@t^1007^6:421
+@t^1008^5:275
 @t^1011^1:2
 @t^1024^12:481
+@t^1040^1:32
 @t^1111^3:180
 @t^1259^1:56
 @t^1400^1:242
-@t^1417^4:555
+@t^1417^6:774
 @t^3725^1:9
 @t^3728^1:4
 @t^3809^2:111
