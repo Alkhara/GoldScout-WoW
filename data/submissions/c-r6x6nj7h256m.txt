@@ -1,8 +1,17 @@
-GoldScout-export 11^r6x6nj7h256m^3
+GoldScout-export 11^r6x6nj7h256m^4
+6195^17^0^51^52^1447^0.4708^0.4773^17^Sirene der Grollflossen^7973:6:6,8766:1:1,10305:1:1^
+6196^21^0^50^51^1447^0.4644^0.4928^21^Myrmidone der Grollflossen^6149:1:1,7973:7:7,249516:1:1^
+6198^2^0^51^52^1447^0.5651^0.2977^2^Blutelfenfeldmesser^14047:1:2^
+6199^2^0^52^53^1447^0.5774^0.2819^2^Blutelfenwiederbeschafferin^14047:2:3^
+6200^4^0^51^52^1447^0.5695^0.2126^4^Satyr der Legashi^14295:1:1,235256:3:3^
+6201^1^0^52^53^1447^0.5615^0.2070^1^Schurke der Legashi^^
+6202^1^0^52^53^1447^0.5872^0.2327^1^Höllenrufer der Legashi^^
 6498^2^0^54^55^1449^0.6055^0.5355^2^Teufelssaurier^4587:1:2,8146:1:1,20015:1:1^
 6499^2^0^54^55^1449^0.4568^0.5620^2^Eisenhautteufelssaurier^4587:1:2,15184:1:1,20015:1:1^
 6500^1^0^54^54^1449^0.5637^0.3709^1^Tyrannoteufelssaurier^4587:1:2^
 6560^5^0^60^61^1449^0.6536^0.5619^5^Steinwächter^7076:1:1,7912:2:3,8150:1:1,11018:1:1,12809:3:3,13823:1:1^
+8581^2^0^52^53^1447^0.5674^0.2830^2^Blutelfenverteidigerin^8953:1:1,14047:1:2^
+236496^1^0^53^53^1447^0.6128^0.2616^1^Meister Gräuelbart^^
 246017^2^0^0^0^1416^0.0000^0.0000^0^^273046:1:1,273047:1:1^
 246664^1^0^0^0^1416^0.0000^0.0000^0^^248688:1:1,276160:1:1^
 247032^3^0^0^0^1416^0.0000^0.0000^0^^273053:2:2,273054:1:1^
@@ -19,6 +28,7 @@ GoldScout-export 11^r6x6nj7h256m^3
 @i^4587^Stammesraptorfedern
 @i^4603^Roher Tüpfelgelbschwanz
 @i^4606^Schwammerl
+@i^6149^Großer Manatrank
 @i^7076^Essenz der Erde
 @i^7415^Derwischschiftung der Eule
 @i^7912^Robuster Stein
@@ -27,6 +37,9 @@ GoldScout-export 11^r6x6nj7h256m^3
 @i^8150^Tiefsteinsalz
 @i^8170^Unverwüstliches Leder
 @i^8171^Unverwüstlicher Balg
+@i^8766^Trichterwindentau
+@i^8953^Frittierte Kochbanane
+@i^10305^Rolle des Schutzes IV
 @i^11018^Un'Goro-Erde
 @i^11984^Kobaltring der Eule
 @i^12809^Wächterstein
@@ -40,10 +53,14 @@ GoldScout-export 11^r6x6nj7h256m^3
 @i^13908^9-pfündiger Hummer
 @i^13912^21-pfündiger Hummer
 @i^13918^Verstärkte verschlossene Truhe
+@i^14047^Runenstoff
+@i^14295^Arachnidenbeinschützer des Adlers
 @i^15184^Prätorianer-Handschuhe des Tigers
 @i^15417^Teufelssaurierleder
 @i^20015^Federn eines alten Raptors
+@i^235256^Abgetrenntes Horn der Legashi
 @i^248688^Abgefangene Kiste: Textilien des Gesellen
+@i^249516^Formel: Handschuhe - Hochentwickelte Kürschnerei
 @i^273046^Doppelklinge des Wächters
 @i^273047^Instabile kristalline Schulterpolster
 @i^273053^Sehnenschürferdolch
@@ -57,6 +74,7 @@ GoldScout-export 11^r6x6nj7h256m^3
 @q^4587^0:15:0
 @q^4603^1:7:1
 @q^4606^1:0:0
+@q^6149^1:0:0
 @q^7076^2:7:1
 @q^7415^2:4:0
 @q^7912^1:7:1
@@ -65,6 +83,9 @@ GoldScout-export 11^r6x6nj7h256m^3
 @q^8150^1:7:1
 @q^8170^1:7:1
 @q^8171^1:7:1
+@q^8766^1:0:0
+@q^8953^1:0:0
+@q^10305^1:0:0
 @q^11018^1:12:0
 @q^11984^2:4:0
 @q^12809^2:7:1
@@ -78,10 +99,14 @@ GoldScout-export 11^r6x6nj7h256m^3
 @q^13908^1:15:0
 @q^13912^1:15:0
 @q^13918^1:15:0
+@q^14047^1:7:1
+@q^14295^2:4:0
 @q^15184^2:4:0
 @q^15417^1:7:1
 @q^20015^0:15:0
+@q^235256^1:12:0
 @q^248688^1:0:1
+@q^249516^2:9:0
 @q^273046^3:2:0
 @q^273047^3:4:0
 @q^273053^3:2:0
@@ -816,14 +841,32 @@ GoldScout-export 11^r6x6nj7h256m^3
 @c^279981^
 @c^279982^
 @c^286152^
+@a^6195^169:6,189:6,208:1,209:2,229:2
+@a^6196^169:3,188:1,189:9,208:3,209:4,229:1
+@a^6198^111:2
+@a^6199^111:1,131:1
+@a^6200^91:4
+@a^6201^91:1
+@a^6202^91:1
 @a^6498^194:1,249:1
 @a^6499^187:1,270:1
 @a^6500^151:1
 @a^6560^148:1,153:1,254:1,274:1,294:1
+@a^8581^111:2
+@a^236496^112:1
+@t^6195^17:578
+@t^6196^19:832
+@t^6198^2:102
+@t^6199^2:207
+@t^6200^3:94
+@t^6201^1:17
+@t^6202^1:77
 @t^6498^1:157
 @t^6499^2:399
 @t^6500^1:359
 @t^6560^4:1144
+@t^8581^2:53
+@t^236496^1:181
 @f^1447^0^77^300^4603:6:6,7973:17:17,13422:21:50,13755:8:8,13874:2:2,13888:27:34,13893:16:16,13907:1:1,13908:1:1,13912:1:1,13918:2:2^215:77
 @s^6498^2^15417:2:6
 @s^6499^3^15417:3:6
