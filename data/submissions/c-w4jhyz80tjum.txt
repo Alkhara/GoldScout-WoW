@@ -1,4 +1,4 @@
-GoldScout-export 11^w4jhyz80tjum^17
+GoldScout-export 11^w4jhyz80tjum^18
 36^1^0^11^12^1436^0.4576^0.6661^1^Harvest Golem^732:1:1,1516:1:1^
 95^11^0^11^12^1436^0.4861^0.4612^11^Defias Smuggler^829:6:6,858:1:1,1497:1:1,1512:1:1,2215:1:1,2589:2:3,6515:1:1^
 114^3^0^14^15^1436^0.4286^0.4027^3^Harvest Watcher^732:2:2,1274:1:1,255007:1:1^
@@ -50,6 +50,7 @@ GoldScout-export 11^w4jhyz80tjum^17
 5676^1^0^10^10^1453^0.3930^0.8436^1^Summoned Voidwalker^^
 6033^1^0^16^16^1416^0.3111^0.2752^1^Lake Frenzy^4874:1:1,5468:1:1^
 6350^1^0^54^55^1447^0.5459^0.6916^1^Makrinni Razorclaw^7973:1:1^
+249493^2^0^58^59^2482^0.7811^0.4062^2^Nightsaber Guardian^4580:1:1,8146:1:1,12202:1:1^
 250483^2^0^0^0^0^0.0000^0.0000^0^^271201:1:1,271203:1:1^
 250484^4^0^0^0^0^0.0000^0.0000^0^^774:1:1,1210:1:1,2970:1:1,3167:3:3^
 250618^9^0^0^0^0^0.0000^0.0000^0^^774:1:1,1814:1:1,268540:6:6^
@@ -150,12 +151,14 @@ GoldScout-export 11^w4jhyz80tjum^17
 @i^3730^Big Bear Meat
 @i^3820^Stranglekelp
 @i^3858^Mithril Ore
+@i^3860^Mithril Bar
 @i^3931^Poisoned Spider Fang
 @i^4235^Heavy Hide
 @i^4402^Small Flame Sac
 @i^4564^Spiked Club of Nature Protection
 @i^4567^Merc Sword of Strength
 @i^4569^Staunch Hammer of Magic
+@i^4580^Sabertooth Fang
 @i^4605^Red-speckled Mushroom
 @i^4678^Veteran Girdle
 @i^4710^Forest Cloak
@@ -169,6 +172,7 @@ GoldScout-export 11^w4jhyz80tjum^17
 @i^5523^Small Barnacled Clam
 @i^5635^Sharp Claw
 @i^5637^Large Fang
+@i^6037^Truesilver Bar
 @i^6269^Pioneer Trousers of Healing
 @i^6289^Raw Longjaw Mud Snapper
 @i^6358^Oily Blackmouth
@@ -187,10 +191,14 @@ GoldScout-export 11^w4jhyz80tjum^17
 @i^6810^Surena's Choker
 @i^6889^Small Egg
 @i^7067^Elemental Earth
+@i^7070^Elemental Water
+@i^7080^Essence of Water
 @i^7365^Gnoam Sprecklesprocket
 @i^7554^Willow Branch of the Owl
+@i^7912^Solid Stone
 @i^7973^Big-mouth Clam
 @i^7997^Red Defias Mask
+@i^8146^Wicked Claw
 @i^8170^Rugged Leather
 @i^8366^Bloated Mithril Head Trout
 @i^8839^Blindweed
@@ -199,12 +207,20 @@ GoldScout-export 11^w4jhyz80tjum^17
 @i^9779^Bandit Cloak of Arcane Wrath
 @i^9801^Superior Belt of Healing
 @i^10399^Blackened Defias Armor
+@i^10620^Thorium Ore
+@i^11137^Vision Dust
 @i^11178^Large Radiant Shard
+@i^12202^Tiger Meat
 @i^12359^Thorium Bar
 @i^13422^Stonescale Eel
 @i^13755^Raw Winter Squid
+@i^13757^Lightning Eel
+@i^13758^Raw Redgill
+@i^13760^Raw Sunscale Salmon
 @i^13874^Heavy Crate
 @i^13888^Darkclaw Lobster
+@i^13889^Raw Whitescale Salmon
+@i^13890^Raw Plated Armorfish
 @i^13891^Bloated Whitescale Salmon
 @i^13893^Large Raw Mightfish
 @i^13918^Reinforced Locked Chest
@@ -318,12 +334,14 @@ GoldScout-export 11^w4jhyz80tjum^17
 @q^3730^1:7:1
 @q^3820^1:7:1
 @q^3858^1:7:1
+@q^3860^1:7:1
 @q^3931^0:15:0
 @q^4235^1:7:1
 @q^4402^1:7:1
 @q^4564^2:2:0
 @q^4567^2:2:0
 @q^4569^2:2:0
+@q^4580^0:15:0
 @q^4605^1:0:0
 @q^4678^1:4:0
 @q^4710^2:4:0
@@ -337,6 +355,7 @@ GoldScout-export 11^w4jhyz80tjum^17
 @q^5523^1:7:0
 @q^5635^1:7:1
 @q^5637^1:7:1
+@q^6037^2:7:1
 @q^6269^2:4:0
 @q^6289^1:7:1
 @q^6358^1:7:1
@@ -355,10 +374,14 @@ GoldScout-export 11^w4jhyz80tjum^17
 @q^6810^1:12:0
 @q^6889^1:7:1
 @q^7067^1:7:1
+@q^7070^1:7:1
+@q^7080^2:7:1
 @q^7365^1:12:0
 @q^7554^2:4:0
+@q^7912^1:7:1
 @q^7973^1:7:0
 @q^7997^0:4:0
+@q^8146^1:7:1
 @q^8170^1:7:1
 @q^8366^2:15:0
 @q^8839^1:7:1
@@ -367,12 +390,20 @@ GoldScout-export 11^w4jhyz80tjum^17
 @q^9779^2:4:0
 @q^9801^2:4:0
 @q^10399^3:4:0
+@q^10620^1:7:1
+@q^11137^1:7:1
 @q^11178^3:7:1
+@q^12202^1:7:1
 @q^12359^1:7:1
 @q^13422^1:7:1
 @q^13755^1:0:1
+@q^13757^1:7:1
+@q^13758^1:7:1
+@q^13760^1:7:1
 @q^13874^1:15:0
 @q^13888^1:7:1
+@q^13889^1:7:1
+@q^13890^1:12:1
 @q^13891^2:15:0
 @q^13893^1:0:1
 @q^13918^1:15:0
@@ -413,6 +444,7 @@ GoldScout-export 11^w4jhyz80tjum^17
 @m^1437^Wetlands
 @m^1447^Azshara
 @m^1453^Stormwind City
+@m^2482^Mount Hyjal
 @c^118^
 @c^724^
 @c^733^
@@ -1949,6 +1981,7 @@ GoldScout-export 11^w4jhyz80tjum^17
 @a^5676^327:1
 @a^6033^106:1
 @a^6350^270:1
+@a^249493^175:2
 @a^271334^151:1,152:1,172:1
 @t^116^2:3
 @t^124^52:966
@@ -1963,8 +1996,10 @@ GoldScout-export 11^w4jhyz80tjum^17
 @t^1044^33:799
 @t^1069^81:2191
 @t^1109^2:9
+@t^249493^1:1
 @t^271334^3:105
 @f^1447^0^126^300^2772:1:1,2776:1:1,3371:1:1,3372:1:1,3577:1:1,3820:12:25,3858:1:1,4235:1:1,6358:7:10,6359:9:14,6362:2:2,6643:2:2,7067:1:1,7973:7:7,8170:1:1,8366:1:1,8839:1:1,11178:1:1,12359:1:1,13422:45:125,13755:15:15,13874:1:1,13888:17:19,13891:1:1,13893:1:1,13918:1:1,16202:1:1,21151:11:16,21228:34:45^169:2,170:4,189:14,190:32,209:4,210:9,230:24,250:16,270:11,271:3,290:2,291:5
+@f^2482^0^82^300^2772:1:1,3858:1:1,3860:2:2,6037:2:2,6643:1:1,7070:1:3,7080:1:1,7912:1:1,10620:1:1,11137:1:1,12359:1:1,13757:21:22,13758:6:6,13760:31:35,13889:41:44,13890:11:11^154:1,155:81
 @r^5797^rareelite
 @r^5798^rareelite
 @r^5799^rareelite
