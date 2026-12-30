@@ -1,5 +1,10 @@
-GoldScout-export 11^0icix09cfeiz^14
+GoldScout-export 11^0icix09cfeiz^15
 705^11^0^1^1^1426^0.2900^0.7398^11^Struppiger junger Wolf^750:8:8,2649:1:1,3365:2:2,4865:6:6,7073:2:2,7074:5:5^
+1501^9^0^1^1^1420^0.3323^0.6450^9^Hirnloser Zombie^159:2:2,2589:3:3^
+1502^8^0^1^2^1420^0.3292^0.6418^8^Elender Zombie^159:1:1,2589:3:3,4604:1:1^
+1512^1^0^2^2^1420^0.3380^0.6585^1^Nachtsauger^4865:1:1^
+1513^1^0^3^3^1420^0.3359^0.6504^1^Räudiger Nachtsauger^4865:1:1^
+1890^1^0^3^3^1420^0.3410^0.6534^1^Klapperndes Skelett^^
 2505^62^0^49^50^1425^0.7853^0.6336^62^Salzwasserschnappkiefer^3712:25:25,4555:42:42,4556:44:44,4603:6:9,7973:24:24,248699:1:1^
 2639^1^0^45^45^1425^0.4870^0.6307^1^Axtwerfer der Vilebranch^6149:1:1^
 2653^6^0^44^45^1425^0.3388^0.6986^6^Sadistin der Bleichborken^4306:1:1,4338:1:1,9259:1:1,251396:1:1^
@@ -64,10 +69,12 @@ GoldScout-export 11^0icix09cfeiz^14
 237732^10^0^47^48^1447^0.3364^0.4079^10^Krieger des Schwarzschlunds^4020:1:1,4338:3:5,4638:1:1,262889:1:1^
 237734^4^0^48^49^1447^0.3477^0.3975^4^Totemiker des Schwarzschlunds^4338:2:2^
 237735^5^0^46^47^1447^0.3400^0.3975^5^Pfadfinder des Schwarzschlunds^4338:2:4^
+@i^159^Erfrischendes Quellwasser
 @i^750^Zähes Wolfsfleisch
 @i^1464^Bussardkralle
 @i^1520^Trollschweiß
 @i^1645^Mondbeerensaft
+@i^2589^Leinenstoff
 @i^2649^Sehr leichter Kettengürtel
 @i^2799^Gorillafangzahn
 @i^3365^Ausgefranste Armschienen
@@ -102,6 +109,7 @@ GoldScout-export 11^0icix09cfeiz^14
 @i^4591^Adlerauge
 @i^4599^Räucherschinkensteak
 @i^4603^Roher Tüpfelgelbschwanz
+@i^4604^Waldpilzkappe
 @i^4637^Stahlschließkassette
 @i^4638^Verstärkte Stahlschließkassette
 @i^4791^Verzaubertes Wasser
@@ -204,10 +212,12 @@ GoldScout-export 11^0icix09cfeiz^14
 @i^255645^Geschwollener Giftbeutel
 @i^262889^Versiegelte Verfügung des Experten
 @i^262890^Versiegelte Verfügung des Fachmanns
+@q^159^1:0:0
 @q^750^1:12:0
 @q^1464^0:15:0
 @q^1520^0:15:0
 @q^1645^1:0:0
+@q^2589^1:7:1
 @q^2649^0:4:0
 @q^2799^1:12:0
 @q^3365^0:4:0
@@ -242,6 +252,7 @@ GoldScout-export 11^0icix09cfeiz^14
 @q^4591^0:15:0
 @q^4599^1:0:0
 @q^4603^1:7:1
+@q^4604^1:0:0
 @q^4637^2:15:0
 @q^4638^2:15:0
 @q^4791^1:0:0
@@ -346,6 +357,7 @@ GoldScout-export 11^0icix09cfeiz^14
 @q^262890^3:0:0
 @m^1418^Ödland
 @m^1419^Verwüstete Lande
+@m^1420^Tirisfal
 @m^1425^Hinterland
 @m^1426^Dun Morogh
 @m^1444^Feralas
@@ -1548,6 +1560,11 @@ GoldScout-export 11^0icix09cfeiz^14
 @c^279982^
 @c^286152^
 @a^705^285:11
+@a^1501^246:7,266:2
+@a^1502^246:6,266:2
+@a^1512^266:1
+@a^1513^266:1
+@a^1890^266:1
 @a^2505^176:2,216:7,235:3,236:6,255:13,275:19,294:1,295:10,335:1
 @a^2639^249:1
 @a^2653^247:1,286:3,287:2
@@ -1613,6 +1630,11 @@ GoldScout-export 11^0icix09cfeiz^14
 @a^237734^147:1,166:3
 @a^237735^146:1,147:1,166:3
 @t^705^10:182
+@t^1501^9:135
+@t^1502^7:118
+@t^1512^1:19
+@t^1513^1:17
+@t^1890^1:15
 @t^2505^47:2384
 @t^2639^1:42
 @t^2653^6:615
