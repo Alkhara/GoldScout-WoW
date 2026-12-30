@@ -1,4 +1,4 @@
-GoldScout-export 11^igu7g3zjeqdv^57
+GoldScout-export 11^igu7g3zjeqdv^58
 746^1^0^45^45^1435^0.8348^0.5172^1^Alter Drachkin^^
 1045^1^0^58^58^1437^0.8119^0.4655^1^Rotdrachenbrut^10308:1:1^
 1046^1^0^58^59^1437^0.8166^0.4678^1^Roter Wyrmkin^^
@@ -75,6 +75,10 @@ GoldScout-export 11^igu7g3zjeqdv^57
 7246^1^0^0^0^0^0.0000^0.0000^0^^^
 7247^2^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4338:1:1^
 7272^1^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4338:1:3,274641:1:1^
+7369^16^0^55^56^1430^0.5579^0.6531^16^Schläger der Totenwindoger^8952:1:1,13446:1:1,14047:5:11^
+7371^13^0^56^57^1430^0.6024^0.7176^13^Raufer der Totenwindoger^13819:1:1,14047:4:6,262890:1:1^
+7372^15^0^57^58^1430^0.6213^0.7314^15^Hexenmeister der Totenwindoger^8952:1:1,14047:7:16^
+7379^31^0^55^57^1430^0.5641^0.6580^31^Magier der Totenwindoger^3972:1:1,8766:3:3,8952:2:2,13444:1:1,13819:1:1,14047:12:20,14506:1:1,248695:1:1,249884:1:1^
 7436^1^0^56^57^1452^0.5535^0.4962^1^Kobaltblaue Bannschuppe^^
 7437^2^0^57^58^1452^0.5512^0.5185^2^Kobaltblaue Magiewirkerin^13497:1:1^
 7449^10^0^57^59^1452^0.5949^0.2243^10^Eiswindverheerer^6444:3:3,6826:3:3,281241:5:5^
@@ -533,6 +537,7 @@ GoldScout-export 11^igu7g3zjeqdv^57
 @i^3965^Dicke Lederhandschuhe
 @i^3970^Glatte Lederstiefel
 @i^3971^Glatte Lederarmschienen
+@i^3972^Glatter Umhang
 @i^3973^Glatte Lederhandschuhe
 @i^3974^Glatte Lederhose
 @i^3975^Glatte Lederschulterpolster
@@ -1181,6 +1186,7 @@ GoldScout-export 11^igu7g3zjeqdv^57
 @i^249696^Hauer der Ungebrochenen
 @i^249697^Klauen des großen Bären
 @i^249698^Gefiederte Anhängerhalskette
+@i^249884^Rezept: Tee des Weisen
 @i^252844^Muster: Lederschuhe des Schleichers
 @i^252939^Muster: Schwarzer Drachenschuppenhelm
 @i^253986^Muster: Filigraner glänzender Reif
@@ -1358,6 +1364,7 @@ GoldScout-export 11^igu7g3zjeqdv^57
 @q^3965^0:4:0
 @q^3970^0:4:0
 @q^3971^0:4:0
+@q^3972^0:4:0
 @q^3973^0:4:0
 @q^3974^0:4:0
 @q^3975^0:4:0
@@ -2006,6 +2013,7 @@ GoldScout-export 11^igu7g3zjeqdv^57
 @q^249696^1:12:0
 @q^249697^1:12:0
 @q^249698^1:12:0
+@q^249884^1:9:0
 @q^252844^3:9:0
 @q^252939^4:9:0
 @q^253986^3:9:0
@@ -2095,6 +2103,7 @@ GoldScout-export 11^igu7g3zjeqdv^57
 @m^1423^Östliche Pestländer
 @m^1424^Vorgebirge von Hillsbrad
 @m^1428^Brennende Steppe
+@m^1430^Gebirgspass der Totenwinde
 @m^1434^Schlingendorntal
 @m^1435^Sümpfe des Elends
 @m^1437^Sumpfland
@@ -2816,6 +2825,10 @@ GoldScout-export 11^igu7g3zjeqdv^57
 @a^7071^303:5
 @a^7132^89:1
 @a^7154^349:3,369:4
+@a^7369^230:5,250:3,251:2,291:4,311:2
+@a^7371^250:2,251:1,292:9,312:1
+@a^7372^250:1,252:2,292:4,293:1,312:5,313:2
+@a^7379^230:4,231:2,250:7,251:2,271:7,291:7,311:2
 @a^7436^191:1
 @a^7437^191:1,210:1
 @a^7449^71:2,91:4,92:3,111:1
@@ -2883,6 +2896,10 @@ GoldScout-export 11^igu7g3zjeqdv^57
 @t^6201^74:2553
 @t^6202^73:2318
 @t^7154^6:594
+@t^7369^4:307
+@t^7371^7:493
+@t^7372^7:545
+@t^7379^4:251
 @t^7449^10:419
 @t^7455^1:27
 @t^7456^7:170
