@@ -1,4 +1,4 @@
-GoldScout-export 11^h0f2bqfo96ti^167
+GoldScout-export 11^h0f2bqfo96ti^169
 6^15^0^1^2^1429^0.4972^0.3644^15^Kobold Vermin^159:2:2,755:3:3,1368:1:1,1370:1:1,2589:2:2,3363:1:1,3365:1:1,247834:1:1,247839:4:4^
 30^1^0^6^6^1429^0.3793^0.7648^1^Forest Spider^1476:1:1^
 38^27^7^3^4^1429^0.5359^0.4912^27^Defias Thug^159:2:2,752:10:10,1370:1:1,1372:1:1,1374:1:1,1376:1:1,2057:1:1,2070:7:7,2210:2:2,2589:11:11,2650:1:1,2651:2:2,2652:2:2,2653:1:1,3363:1:1^118:1:1,2070:1:1,5363:1:1
@@ -178,6 +178,13 @@ GoldScout-export 11^h0f2bqfo96ti^167
 3127^1^0^9^9^1411^0.3805^0.4945^1^Venomtail Scorpid^^
 3140^1^0^7^7^1411^0.5450^0.7428^1^Lar Prowltusk^^
 3245^1^0^16^17^1413^0.4823^0.1126^1^Ornery Plainstrider^5114:1:1^
+3282^3^0^15^16^1413^0.5580^0.0730^3^Venture Co. Mercenary^2589:1:1^
+3283^9^0^16^17^1413^0.6072^0.0394^9^Venture Co. Enforcer^1739:1:1,1791:1:1,2589:3:7,5097:1:1^
+3284^4^0^14^15^1413^0.5608^0.0760^4^Venture Co. Drudger^1505:1:1,2589:2:3^
+3286^2^0^17^18^1413^0.6050^0.0395^2^Venture Co. Overseer^814:1:1,2592:1:2^
+3445^1^0^18^18^1413^0.5619^0.0865^1^Supervisor Lugwizzle^5050:1:1^
+3467^1^0^16^16^1413^0.6422^0.4718^1^Baron Longshore^2592:1:1,5084:1:1^
+3471^1^0^16^16^1413^0.5284^0.1039^1^Tinkerer Sniggles^5089:1:1^
 3560^22^0^56^57^2482^0.2785^0.6500^22^Healing Ward^^
 3636^11^0^0^0^0^0.0000^0.0000^0^^3180:1:1,5124:10:10,6470:2:2^
 3637^13^0^0^0^0^0.0000^0.0000^0^^3180:3:3,5124:10:10,6471:1:1^
@@ -800,6 +807,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 16059^1^0^0^0^0^0.0000^0.0000^0^^22047:1:1^
 16093^3^0^60^60^1455^0.4310^0.5205^3^Spectral Stalker^^
 203138^3^0^48^49^1427^0.2688^0.8364^3^Anvilrage Overseer^4017:1:1,4021:1:1,4025:1:1,11468:1:1^
+209797^1^0^20^20^1413^0.6540^0.3929^1^Bruuz^5567:1:1,253710:1:1^
 213795^1^0^40^40^1418^0.2265^0.6745^1^Gharrik^11416:1:1,211293:1:1^
 221928^1^0^50^50^1447^0.3490^0.4914^1^Hippogryph Avatar^^
 221933^1^0^50^50^1425^0.6626^0.5335^1^Moonkin Avatar^^
@@ -1023,6 +1031,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 266598^2^0^0^0^0^0.0000^0.0000^0^^14335:1:1,275985:1:1^
 266749^1^0^0^0^0^0.0000^0.0000^0^^17202:1:1^
 267182^1^0^60^60^2482^0.7559^0.3368^1^Ve'han Talongrasp^14047:1:2^
+267307^1^0^20^20^1413^0.5753^0.2711^1^Chol'aruk^276070:1:1^
 267439^1^0^61^61^2482^0.6225^0.3182^1^Doomguard Xarkul^^
 267530^1^0^0^0^0^0.0000^0.0000^0^^15434:1:1^
 267532^1^0^0^0^0^0.0000^0.0000^0^^13444:1:1,273050:1:1^
@@ -1129,6 +1138,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @i^1477^Scroll of Agility II
 @i^1502^Warped Leather Belt
 @i^1503^Warped Leather Boots
+@i^1505^Warped Cloak
 @i^1509^Warped Leather Vest
 @i^1510^Heavy Hammer
 @i^1520^Troll Sweat
@@ -1145,11 +1155,13 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @i^1733^Worn Cloak
 @i^1734^Worn Mail Gloves
 @i^1735^Worn Mail Pants
+@i^1739^Laced Mail Boots
 @i^1753^Linked Chain Vest
 @i^1764^Canvas Shoes
 @i^1772^Brocade Shoes
 @i^1787^Patched Leather Belt
 @i^1788^Patched Leather Boots
+@i^1791^Patched Leather Gloves
 @i^1794^Patched Leather Jerkin
 @i^1814^Battered Mallet
 @i^1817^Stock Shortsword
@@ -1361,7 +1373,11 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @i^4791^Enchanted Water
 @i^4865^Ruined Pelt
 @i^4874^Clean Fishbones
+@i^5050^Ignition Key
 @i^5071^Shadow Wand
+@i^5084^Baron Longshore's Head
+@i^5089^Console Key
+@i^5097^Cats Eye Emerald
 @i^5113^Mark of the Syndicate
 @i^5114^Severed Talon
 @i^5116^Long Tail Feather
@@ -1384,6 +1400,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @i^5523^Small Barnacled Clam
 @i^5524^Thick-shelled Clam
 @i^5566^Broken Antler
+@i^5567^Silver Hook
 @i^5569^Seaweed
 @i^5636^Delicate Feather
 @i^5637^Large Fang
@@ -2175,6 +2192,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @i^252869^Pattern: Warden's Leather Gauntlets
 @i^252919^Pattern: Skycaller's Mail Gauntlets
 @i^252920^Pattern: Skirmisher's Mail Gauntlets
+@i^253710^Bruuz's Dorsal Fin
 @i^253910^Pattern: Filigreed Pearly Gown
 @i^254096^Pattern: Gilded Gloves
 @i^254140^Pattern: Bottomless Reagent Bag
@@ -2279,6 +2297,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @i^275006^Krol'dok Warplate Helmet
 @i^275010^Strongly Scented Hood
 @i^275985^Unsullied Owl Statuette
+@i^276070^Chol'aruk's Head
 @i^276100^Felhound Spike
 @i^276395^Grimm's Packing Gloves
 @i^276396^Ezra's Seal of Authenticity
@@ -2469,6 +2488,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @q^1477^1:0:0
 @q^1502^0:4:0
 @q^1503^0:4:0
+@q^1505^0:4:0
 @q^1509^0:4:0
 @q^1510^0:2:0
 @q^1520^0:15:0
@@ -2485,11 +2505,13 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @q^1733^0:4:0
 @q^1734^0:4:0
 @q^1735^0:4:0
+@q^1739^0:4:0
 @q^1753^0:4:0
 @q^1764^0:4:0
 @q^1772^0:4:0
 @q^1787^0:4:0
 @q^1788^0:4:0
+@q^1791^0:4:0
 @q^1794^0:4:0
 @q^1814^0:2:0
 @q^1817^0:2:0
@@ -2701,7 +2723,11 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @q^4791^1:0:0
 @q^4865^0:15:0
 @q^4874^0:15:0
+@q^5050^1:13:0
 @q^5071^2:2:0
+@q^5084^1:12:0
+@q^5089^1:13:0
+@q^5097^1:12:0
 @q^5113^0:15:0
 @q^5114^0:15:0
 @q^5116^1:7:1
@@ -2724,6 +2750,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @q^5523^1:7:0
 @q^5524^1:7:0
 @q^5566^0:15:0
+@q^5567^0:15:0
 @q^5569^0:15:0
 @q^5636^0:15:0
 @q^5637^1:7:1
@@ -3515,6 +3542,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @q^252869^3:9:0
 @q^252919^3:9:0
 @q^252920^3:9:0
+@q^253710^1:12:0
 @q^253910^3:9:0
 @q^254096^3:9:0
 @q^254140^2:9:0
@@ -3619,6 +3647,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @q^275006^3:4:0
 @q^275010^3:4:0
 @q^275985^3:15:0
+@q^276070^1:12:0
 @q^276100^1:12:0
 @q^276395^3:4:0
 @q^276396^3:4:0
@@ -5167,6 +5196,13 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @a^3127^187:1
 @a^3140^290:1
 @a^3245^49:1
+@a^3282^31:3
+@a^3283^12:9
+@a^3284^31:4
+@a^3286^12:2
+@a^3445^31:1
+@a^3467^192:1
+@a^3471^50:1
 @a^3560^225:3,226:6,244:3,264:4,285:5,307:1
 @a^4196^186:3
 @a^4260^88:1
@@ -5422,6 +5458,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @a^16043^226:1
 @a^16093^208:3
 @a^203138^305:1,325:1,345:1
+@a^209797^153:1
 @a^213795^264:1
 @a^221928^186:1
 @a^221933^213:1
@@ -5552,6 +5589,7 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @a^265809^190:1
 @a^265810^269:1
 @a^267182^135:1
+@a^267307^111:1
 @a^267439^132:1
 @a^269213^233:1
 @a^270196^229:1
@@ -5648,6 +5686,13 @@ GoldScout-export 11^h0f2bqfo96ti^167
 @t^3099^1:318
 @t^3119^1:503
 @t^3140^1:725
+@t^3282^3:87
+@t^3283^9:324
+@t^3284^4:119
+@t^3286^2:27
+@t^3445^1:288
+@t^3467^1:153
+@t^3471^1:486
 @t^3560^19:740
 @t^4260^1:16
 @t^4357^1:984

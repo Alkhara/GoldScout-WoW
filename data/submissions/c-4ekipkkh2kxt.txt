@@ -1,4 +1,4 @@
-GoldScout-export 11^4ekipkkh2kxt^43
+GoldScout-export 11^4ekipkkh2kxt^44
 522^1^0^35^35^1431^0.1738^0.3595^1^Mor'Ladim^3514:1:1^
 740^1^0^35^35^1435^0.1127^0.5835^1^Adolescent Whelp^^
 741^1^0^35^35^1435^0.1681^0.6428^1^Dreaming Whelp^^
@@ -18,6 +18,10 @@ GoldScout-export 11^4ekipkkh2kxt^43
 1081^4^0^42^42^1435^0.0661^0.3152^4^Mire Lord^6065:1:1^
 1082^2^0^38^39^1435^0.5563^0.3282^2^Sawtooth Crocolisk^770:2:2,12037:1:1^
 1084^7^0^35^36^1435^0.2803^0.4140^7^Young Sawtooth Crocolisk^770:6:6,3667:3:3,12037:3:3^
+1984^4^0^1^2^1438^0.6103^0.4271^4^Young Thistle Boar^117:2:2,805:1:1,1376:1:1,2656:1:1,4865:1:1,7098:2:2^
+1988^12^0^2^3^1438^0.5623^0.4578^12^Grell^117:2:2,159:2:2,1367:1:1,1368:2:2,2589:6:6,2652:1:1,2653:1:1,3297:8:8,3363:3:3^
+1989^1^0^3^4^1438^0.5503^0.4435^1^Grellkin^^
+2031^8^0^1^1^1438^0.6162^0.4260^8^Young Nightsaber^1374:1:1,1376:1:1,4865:2:2,7073:4:4,7074:5:5^
 2240^8^0^32^33^1416^0.4822^0.8078^8^Syndicate Footpad^1707:1:1,3787:1:1,4306:3:6,5113:3:3^
 2241^4^0^33^34^1416^0.4785^0.8104^4^Syndicate Thief^5113:2:2^
 2243^4^0^36^37^1416^0.4672^0.1655^4^Syndicate Sentry^4306:1:2,4338:2:2,5113:1:1,255727:1:1^
@@ -218,12 +222,19 @@ GoldScout-export 11^4ekipkkh2kxt^43
 269134^4^0^0^0^1416^0.0000^0.0000^0^^1705:1:1,4064:1:1^
 270664^1^0^37^38^2548^0.3869^0.6260^1^Venomweb Spitter^4585:1:1^
 272228^1^0^36^37^2548^0.5437^0.7579^1^Harvest Sentry^4306:1:1^
+@i^117^Tough Jerky
+@i^159^Refreshing Spring Water
 @i^769^Chunk of Boar Meat
 @i^770^Pointy Crocolisk Tooth
+@i^805^Small Red Pouch
 @i^863^Gloom Reaper of Shadow Protection
 @i^864^Knightly Longsword of the Eagle
 @i^1074^Hard Spider Leg Tip
 @i^1265^Scorpion Sting
+@i^1367^Ragged Leather Boots
+@i^1368^Ragged Leather Gloves
+@i^1374^Frayed Shoes
+@i^1376^Frayed Cloak
 @i^1520^Troll Sweat
 @i^1529^Jade
 @i^1645^Moonberry Juice
@@ -237,11 +248,17 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @i^2447^Peacebloom
 @i^2450^Briarthorn
 @i^2453^Bruiseweed
+@i^2589^Linen Cloth
 @i^2592^Wool Cloth
+@i^2652^Flimsy Chain Cloak
+@i^2653^Flimsy Chain Gloves
+@i^2656^Flimsy Chain Vest
 @i^2843^Dirty Knucklebones
 @i^3010^Fine Sand
 @i^3041^Mage-Eye Blunderbuss
 @i^3201^Barbarian War Axe of the Eagle
+@i^3297^Fel Moss
+@i^3363^Frayed Belt
 @i^3385^Lesser Mana Potion
 @i^3395^Recipe: Limited Invulnerability Potion
 @i^3402^Soft Patch of Fur
@@ -321,6 +338,7 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @i^4636^Strong Iron Lockbox
 @i^4637^Steel Lockbox
 @i^4721^Insignia Mantle
+@i^4865^Ruined Pelt
 @i^5040^Shadow Hunter Knife
 @i^5113^Mark of the Syndicate
 @i^5116^Long Tail Feather
@@ -352,6 +370,9 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @i^6439^Broken Binding Bracer
 @i^6444^Forked Tongue
 @i^6826^Brilliant Scale
+@i^7073^Broken Fang
+@i^7074^Chipped Claw
+@i^7098^Splintered Tusk
 @i^7332^Regal Armor of Healing
 @i^7411^Infiltrator Cloak of the Owl
 @i^7433^Twilight Gloves of the Sorcerer
@@ -515,12 +536,19 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @i^282703^Needletooth's Needletooth
 @i^286430^Toofbreaker
 @i^287013^Krol'dok Warplate Legplates
+@q^117^1:0:0
+@q^159^1:0:0
 @q^769^1:7:1
 @q^770^0:15:0
+@q^805^1:1:0
 @q^863^2:2:0
 @q^864^2:2:0
 @q^1074^0:15:0
 @q^1265^3:2:0
+@q^1367^0:4:0
+@q^1368^0:4:0
+@q^1374^0:4:0
+@q^1376^0:4:0
 @q^1520^0:15:0
 @q^1529^2:7:1
 @q^1645^1:0:0
@@ -534,11 +562,17 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @q^2447^1:7:1
 @q^2450^1:7:1
 @q^2453^1:7:1
+@q^2589^1:7:1
 @q^2592^1:7:1
+@q^2652^0:4:0
+@q^2653^0:4:0
+@q^2656^0:4:0
 @q^2843^1:12:0
 @q^3010^0:15:0
 @q^3041^2:2:0
 @q^3201^2:2:0
+@q^3297^1:12:0
+@q^3363^0:4:0
 @q^3385^1:0:0
 @q^3395^2:9:0
 @q^3402^0:15:0
@@ -618,6 +652,7 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @q^4636^2:15:0
 @q^4637^2:15:0
 @q^4721^2:4:0
+@q^4865^0:15:0
 @q^5040^1:2:0
 @q^5113^0:15:0
 @q^5116^1:7:1
@@ -649,6 +684,9 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @q^6439^0:15:0
 @q^6444^0:15:0
 @q^6826^0:15:0
+@q^7073^0:15:0
+@q^7074^0:15:0
+@q^7098^0:15:0
 @q^7332^2:4:0
 @q^7411^2:4:0
 @q^7433^2:4:0
@@ -1588,6 +1626,10 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @a^1081^121:4
 @a^1082^112:1,169:1
 @a^1084^144:1,146:3,164:1,184:1,185:1
+@a^1984^171:1,172:3
+@a^1988^191:12
+@a^1989^171:1
+@a^2031^172:8
 @a^2240^309:3,329:5
 @a^2241^309:1,329:3
 @a^2243^69:4
@@ -1721,6 +1763,10 @@ GoldScout-export 11^4ekipkkh2kxt^43
 @a^270664^247:1
 @a^272228^310:1
 @t^765^1:116
+@t^1984^3:40
+@t^1988^12:340
+@t^1989^1:30
+@t^2031^8:90
 @t^2248^1:2
 @t^2249^1:568
 @t^2618^4:96
