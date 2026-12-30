@@ -34,8 +34,19 @@ replace the old one.)
 **Or let it update itself:** tick **Update automatically** in the window or the tray
 menu (it's off until you do). New versions then install the same way, with the same
 checks, while the companion's window and World of Warcraft are closed, and the
-companion goes straight back to the tray. A version that didn't start is never
-retried on its own. This updates the companion, not the GoldScout addon.
+companion goes straight back to the tray. A version that didn't start, or that
+your antivirus blocked, is never retried on its own. This updates the companion,
+not the GoldScout addon.
+
+**The companion has its own version.** GoldScout releases new data most days, but the
+companion only changes when its code does, so its version can be lower than the
+latest release's.
+
+**If your antivirus blocks an update,** nothing is installed and the version you have
+keeps working. Antivirus programs can mistake a new version for something harmful because
+they haven't seen it before. Don't turn yours off: skip that version and
+[tell us](https://github.com/Alkhara/GoldScout-WoW/issues), with the name of the
+warning, so we can check it and report it to the antivirus maker.
 
 If you choose **Not now**, nothing is uploaded. **Share now** then opens the
 Share drop data form on GitHub with your export filled in instead.

@@ -14,17 +14,19 @@ Until then the links and the updater stay on the last complete release.
       release Latest instead. The release workflow runs this around packaging.
 
   python tools/latest_release.py promote vX.Y.Z
-      Makes the release Latest, if it has both apps and Latest isn't already
-      newer. The release workflow's last job; fails if an app is missing.
+      Makes the release Latest, if it has both apps and companion.json and
+      Latest isn't already newer. The release workflow's last job; fails if one
+      of them is missing.
 
   python tools/latest_release.py retry
       When the newest release lacks an app, runs that companion job (and the
       jobs that wait for it) again: up to MAX_ATTEMPTS runs in all, in the
       release's first day. The hourly data merge runs this.
 
-An app is never copied from one release to another: the updater goes by the
-release's version, so an older app on a newer release would be offered again
-after every update.
+Each release also carries companion.json, the companion's own version. A
+release whose companion code hasn't changed has the same apps as the one before
+(tools/companion_release.py), and that file is what stops the updater offering
+them again after every update. So a release without it never becomes Latest.
 
 Needs the gh command line tool and GH_TOKEN (contents: write; for retry,
 actions: write).
@@ -39,6 +41,7 @@ import time
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "Alkhara/GoldScout-WoW")
 APPS = {"Windows": "GoldScoutCompanion.exe", "Mac": "GoldScoutCompanion-macOS.zip"}
+VERSION_FILE = "companion.json"   # the companion's own version (tools/companion_release.py)
 COMPANION_JOBS = {"Windows": "companion", "Mac": "companion-mac"}   # their names in release.yml
 MAX_ATTEMPTS = 4
 RETRY_FOR = 86400
@@ -135,6 +138,9 @@ def promote(tag):
     lacks = missing(release)
     if lacks:
         sys.exit("%s has no %s companion, so it doesn't become Latest." % (tag, " or ".join(lacks)))
+    if VERSION_FILE not in {a["name"] for a in release["assets"]}:
+        sys.exit("%s has no %s, so it doesn't become Latest: every companion would be offered it again and again."
+                 % (tag, VERSION_FILE))
     latest = current_latest()
     if should_promote(release, latest):
         make_latest(tag)

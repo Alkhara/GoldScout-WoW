@@ -537,8 +537,12 @@ class App:
         self.plan_update()
 
     def show_waiting_update(self):
-        note = "  (it didn't start last time)" if self.config.get("update_failed") == self.update.version else ""
-        self.set_update_text("Version %s is available.%s" % (self.update.version, note), "Update")
+        text = "Version %s is available."
+        if self.config.get("update_failed") == self.update.version:
+            text += "  (it didn't start last time)"
+        elif self.config.get("update_blocked") == self.update.version:
+            text = "Version %s was blocked by antivirus."
+        self.set_update_text(text % self.update.version, "Update")
 
     def plan_update(self):
         """What to do about a waiting update: install it when nobody's busy, if
@@ -553,9 +557,11 @@ class App:
 
     def updates_itself(self):
         """Whether the waiting update installs on its own: not a version that
-        already failed to start, and not where only a manual download works."""
+        already failed to start or that an antivirus blocked (every try would
+        bring its warning up again), and not where only a manual download works."""
         return bool(self.update and self.auto_update() and self.can_update() and updater.can_install()
-                    and self.config.get("update_failed") != self.update.version
+                    and self.update.version not in (self.config.get("update_failed"),
+                                                    self.config.get("update_blocked"))
                     and updater.can_write(self.exe().parent))
 
     def quiet(self):
@@ -577,10 +583,12 @@ class App:
     def notify_update(self):
         """At most one notification a week (data releases ship daily), and
         never while WoW is open: it waits until the game is closed. Skipped
-        when the window is open, since it already shows Update."""
+        when the window is open, since it already shows Update, and for a
+        version an antivirus blocked."""
         self.notify_timer = None
         update = self.update
-        if not update or self.updating or not should_notify(self.config, update.version, time.time()):
+        if not update or self.updating or not should_notify(self.config, update.version, time.time()) \
+                or self.config.get("update_blocked") == update.version:
             return
         if self.root.state() != "withdrawn":
             self.mark_notified(update.version)
@@ -667,6 +675,8 @@ class App:
                     updater.clean_up(folder)
                     raise
                 self.events.put(lambda: self.install_update(new, automatic))
+            except updater.BlockedError:
+                self.events.put(self.update_blocked)
             except updater.UpdateError as error:
                 message = str(error)
                 self.events.put(lambda: self.update_failed(message))
@@ -680,6 +690,10 @@ class App:
             return
         try:
             updater.swap(self.exe(), new)
+        except updater.BlockedError:
+            updater.remove(new)
+            self.update_blocked()
+            return
         except updater.UpdateError as error:
             updater.remove(new)
             self.update_failed(str(error))
@@ -694,13 +708,14 @@ class App:
         try:
             updater.launch(self.exe(), ["--after-update"] + (["--tray"] if hidden else []))
         except OSError as error:
-            self.roll_back("Couldn't start the new version (%s)." % error)
+            self.roll_back("Couldn't start the new version (%s)." % error, updater.is_virus_error(error))
             return
         self.wait_for_handover(time.time() + HANDOVER_SECONDS)
 
     def wait_for_handover(self, deadline):
         if self.instance and self.instance.other_running():
             self.config.pop("update_failed", None)
+            self.config.pop("update_blocked", None)
             save_config(self.config)
             self.root.destroy()   # the new version has taken over
             return
@@ -709,10 +724,15 @@ class App:
             return
         self.root.after(250, lambda: self.wait_for_handover(deadline))
 
-    def roll_back(self, message):
+    def roll_back(self, message, blocked=False):
+        blocked = blocked or updater.taken_away(self.exe())
         updater.rollback(self.exe())
         if self.instance:
             self.instance.claim(signal=False)
+        if blocked:
+            self.start_tray()
+            self.update_blocked()
+            return
         self.config["update_failed"] = self.update.version
         save_config(self.config)
         self.start_tray()
@@ -722,6 +742,27 @@ class App:
         self.updating = False
         self.set_update_text("Update failed: %s" % message, "Try again")
         self.update_controls()
+
+    def update_blocked(self):
+        """An antivirus took the new version away. Its warning sounds alarming and, during an automatic update, comes
+        out of nowhere, so say what happened. The version isn't tried again unless the player clicks."""
+        version = self.update.version
+        self.config["update_blocked"] = version
+        save_config(self.config)
+        self.updating = False
+        self.set_update_text("Your antivirus blocked version %s." % version, "Try again")
+        self.update_controls()
+        message = ("Your antivirus blocked GoldScout Companion %s, so it wasn't installed. The version you have "
+                   "still works." % version)
+        if self.root.state() != "withdrawn":
+            messagebox.showinfo("GoldScout Companion", message + "\n\nThis can happen with a new version it hasn't "
+                                "seen before. There's no need to turn your antivirus off: keep using this version, "
+                                "and please tell us on GoldScout's Discord or GitHub.")
+        elif self.tray and getattr(self.tray, "HAS_NOTIFICATION", False) and not system.game_running():
+            try:
+                self.tray.notify(message, "GoldScout Companion update")
+            except Exception:  # noqa: BLE001 - a notification is never worth crashing for
+                return
 
     def clean_up_updates(self, tries):
         """Deletes files earlier updates left; the old exe stays locked until its copy exits."""

@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 import latest_release  # noqa: E402
 import updater  # noqa: E402
 
-EXE, ZIP = updater.WINDOWS_ASSET, updater.MAC_ASSET
+EXE, ZIP, NOTE = updater.WINDOWS_ASSET, updater.MAC_ASSET, updater.VERSION_FILE
 PUBLISHED = "2026-12-20T15:10:00Z"
 PUBLISHED_UNIX = 1797779400
 HOUR = 3600
@@ -75,6 +75,7 @@ class GitHub:
 class LatestTests(unittest.TestCase):
     def test_the_same_files_as_the_updater(self):
         self.assertEqual(latest_release.APPS, {"Windows": updater.WINDOWS_ASSET, "Mac": updater.MAC_ASSET})
+        self.assertEqual(latest_release.VERSION_FILE, updater.VERSION_FILE)
 
     def test_a_new_release_waits_for_both_apps(self):
         github = GitHub([release("v0.12.9", EXE, ZIP)], "v0.12.9")
@@ -86,6 +87,11 @@ class LatestTests(unittest.TestCase):
         self.assertIn("no Mac companion", str(stopped.exception))
         self.assertEqual(github.latest, "v0.12.9")
         github.find("v0.12.10")["assets"] = release("", EXE, ZIP)["assets"]
+        with self.assertRaises(SystemExit) as stopped:      # nor without the companion's own version
+            github.run("promote", "v0.12.10")
+        self.assertIn(NOTE, str(stopped.exception))
+        self.assertEqual(github.latest, "v0.12.9")
+        github.find("v0.12.10")["assets"] = release("", EXE, ZIP, NOTE)["assets"]
         github.run("promote", "v0.12.10")
         self.assertEqual(github.latest, "v0.12.10")         # 10 is newer than 9
 
@@ -109,7 +115,7 @@ class LatestTests(unittest.TestCase):
         self.assertIsNone(github.latest)
 
     def test_an_older_release_finishing_late_isnt_promoted(self):
-        github = GitHub([release("v0.12.10", EXE, ZIP), release("v0.12.9", EXE, ZIP)], "v0.12.10")
+        github = GitHub([release("v0.12.10", EXE, ZIP), release("v0.12.9", EXE, ZIP, NOTE)], "v0.12.10")
         github.run("promote", "v0.12.9")
         self.assertEqual(github.latest, "v0.12.10")
 
@@ -122,16 +128,17 @@ class LatestTests(unittest.TestCase):
         self.assertEqual(latest_release.fallback(releases, half), "v0.12.11")
 
     def test_mac_users_arent_offered_an_update_they_cant_finish(self):
-        """Why apps aren't carried forward: the updater goes by the release's version, so v0.12.111's app on
-        v0.12.113 would still be v0.12.111 once installed, and be offered v0.12.113 again. With Latest held back
-        there's nothing newer to offer."""
-        def offered(latest, tag, names):
+        """An app kept from v0.12.111 on v0.12.113 is still v0.12.111 once installed. Without companion.json it would
+        be offered v0.12.113 again after every update."""
+        def offered(latest, tag, names, companion=None):
             assets = [{"name": n, "size": 1, "browser_download_url": "https://example/" + n,
                        "digest": "sha256:" + "0" * 64} for n in names]
-            found = updater.check(latest, fetch=lambda url, version: {"tag_name": tag, "assets": assets},
-                                  asset_name=updater.MAC_ASSET)
+            found = updater.check(latest, asset_name=updater.MAC_ASSET, fetch=lambda url, version: (
+                {"version": companion} if url.endswith(NOTE) else {"tag_name": tag, "assets": assets}))
             return found and found.version
-        self.assertEqual(offered("0.12.111", "v0.12.113", [EXE, ZIP]), "0.12.113")   # the loop, if carried forward
+        self.assertEqual(offered("0.12.111", "v0.12.113", [EXE, ZIP]), "0.12.113")   # the loop
+        self.assertIsNone(offered("0.12.111", "v0.12.113", [EXE, ZIP, NOTE], "0.12.111"))        # and its end
+        self.assertEqual(offered("0.12.110", "v0.12.113", [EXE, ZIP, NOTE], "0.12.111"), "0.12.111")
         self.assertIsNone(offered("0.12.111", "v0.12.111", [EXE, ZIP]))              # held back
         self.assertIsNone(offered("0.12.113", "v0.12.111", [EXE, ZIP]))              # never a downgrade
 
@@ -195,6 +202,21 @@ class WorkflowTests(unittest.TestCase):
     def test_the_release_is_created_before_the_packager_would(self):
         steps = self.jobs["release"]
         self.assertLess(steps.index("latest_release.py hold"), steps.index("BigWigsMods/packager"))
+
+    def test_builds_only_what_wasnt_reused(self):
+        steps = self.jobs["release"]
+        # The version before the packager publishes anything, the apps after it (else a failed release could look complete).
+        self.assertLess(steps.index("companion_release.py version"), steps.index("BigWigsMods/packager"))
+        self.assertGreater(steps.index("companion_release.py reuse"), steps.index("BigWigsMods/packager"))
+        for system, job in latest_release.COMPANION_JOBS.items():
+            self.assertIn("if: needs.release.outputs.%s != 'reused'" % system.lower(), self.jobs[job])
+            self.assertIn("%s: ${{ steps.reuse.outputs.%s }}" % (system.lower(), system.lower()), steps)
+            self.assertIn('tools/stamp_companion.py "$COMPANION"', self.jobs[job])
+
+    def test_a_skipped_build_doesnt_skip_the_rest(self):
+        # GitHub skips every later job after a skipped one unless its own condition says otherwise.
+        for job in ("verify", "latest", "announce"):
+            self.assertRegex(self.jobs[job], r"(?s)^    needs: [^\n]+\n    if: .{0,12}\$\{\{ !cancelled\(\) && needs\.")
 
     def test_latest_waits_for_every_build(self):
         self.assertIn("needs: [verify, companion-mac]", self.jobs["latest"])

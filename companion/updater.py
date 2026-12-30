@@ -2,7 +2,9 @@
 
   check()     asks GitHub for the latest release; returns an Update when it's
               newer than this copy and has a companion exe with a published
-              SHA-256 hash.
+              SHA-256 hash. "Newer" goes by the release's companion.json: a
+              release that didn't change the companion has the same app as
+              the one before.
   download()  saves the new exe next to the running one and checks its size
               and hash.
   verify_signature()  refuses any exe Windows doesn't call Valid, or that
@@ -19,9 +21,13 @@
               into its place; rollback() undoes that if the new copy
               doesn't start.
 
+An antivirus program can take the new file away at any of these steps;
+BlockedError says so (taken_away()).
+
 Nothing here runs a file that failed a check. The app (app.py) does the
 handover: it starts the new copy and waits for it to take over.
 """
+import errno
 import hashlib
 import json
 import os
@@ -41,6 +47,7 @@ RELEASES_PAGE = "https://github.com/Alkhara/GoldScout-WoW/releases/latest"
 MAC = sys.platform == "darwin"
 WINDOWS_ASSET = "GoldScoutCompanion.exe"
 MAC_ASSET = "GoldScoutCompanion-macOS.zip"   # the signed, notarized app, zipped with ditto
+VERSION_FILE = "companion.json"   # the companion's own version, written by tools/companion_release.py
 APP_BUNDLE = "GoldScout Companion.app"
 if MAC:
     ASSET = MAC_ASSET
@@ -64,10 +71,36 @@ MAC_TEAM_ID = "K8SM84TQ84"
 
 MAX_SIZE = 200_000_000
 CREATE_NO_WINDOW = 0x08000000
+VIRUS_ERRORS = (225, 226)   # Windows' ERROR_VIRUS_INFECTED and ERROR_VIRUS_DELETED
 
 
 class UpdateError(Exception):
     pass
+
+
+class BlockedError(UpdateError):
+    """An antivirus program took the new version away."""
+
+    def __init__(self, message="Your antivirus blocked the update."):
+        super().__init__(message)
+
+
+def is_virus_error(error):
+    return getattr(error, "winerror", None) in VIRUS_ERRORS
+
+
+def taken_away(path):
+    """Whether a file that was just put here is gone, or Windows won't open it because of a virus warning."""
+    path = Path(path)
+    try:
+        if not path.is_dir():
+            with open(path, "rb") as handle:
+                handle.read(1)
+        return False
+    except FileNotFoundError:
+        return True
+    except OSError as error:   # open() reports Windows' virus errors as EINVAL, without their number
+        return is_virus_error(error) or (sys.platform == "win32" and error.errno == errno.EINVAL)
 
 
 @dataclass
@@ -96,15 +129,26 @@ def fetch_json(url, version, timeout=20):
         return json.loads(response.read().decode("utf-8"))
 
 
+def companion_version(release, current, fetch):
+    """The version of the companion in a release. Releases before December 2026 don't say: it's their own."""
+    for asset in release.get("assets") or []:
+        if asset.get("name") == VERSION_FILE:
+            version = str(fetch(asset["browser_download_url"], current)["version"])
+            if not parse_version(version):
+                raise ValueError("unreadable " + VERSION_FILE)
+            return version
+    return (release.get("tag_name") or "").lstrip("v")
+
+
 def check(current, fetch=fetch_json, asset_name=ASSET):
     """The newer release's companion, or None. Raises UpdateError when GitHub can't be asked."""
     try:
         release = fetch(LATEST_URL, current)
-    except (urllib.error.URLError, OSError, ValueError) as error:
+        if release.get("draft") or release.get("prerelease") or not is_newer(release.get("tag_name"), current):
+            return None
+        version = companion_version(release, current, fetch)
+    except (urllib.error.URLError, OSError, ValueError, KeyError, TypeError) as error:
         raise UpdateError("Couldn't check for updates (%s)." % getattr(error, "reason", error))
-    if release.get("draft") or release.get("prerelease"):
-        return None
-    version = (release.get("tag_name") or "").lstrip("v")
     if not is_newer(version, current):
         return None
     for asset in release.get("assets") or []:
@@ -138,6 +182,8 @@ def download(update, folder, current_version, opener=uploader.open_url, progress
                     progress(received, update.size)
     except (urllib.error.URLError, OSError) as error:
         remove(target)
+        if is_virus_error(error):
+            raise BlockedError()
         raise UpdateError("The download failed (%s)." % getattr(error, "reason", error))
     except UpdateError:
         remove(target)
@@ -145,6 +191,8 @@ def download(update, folder, current_version, opener=uploader.open_url, progress
     if received != update.size or digest.hexdigest() != update.sha256:
         remove(target)
         raise UpdateError("The download didn't match the release, so it wasn't used.")
+    if taken_away(target):
+        raise BlockedError()
     return target
 
 
@@ -234,10 +282,15 @@ def verify_mac(app, run=subprocess.run, team=None):
 
 def verify(path):
     """The signature check for this system."""
-    if MAC:
-        verify_mac(path)
-    else:
-        verify_signature(path)
+    try:
+        if MAC:
+            verify_mac(path)
+        else:
+            verify_signature(path)
+    except UpdateError:
+        if taken_away(path):   # there was nothing left to check
+            raise BlockedError()
+        raise
 
 
 def remove(path):
@@ -270,6 +323,8 @@ def swap(current, new):
     old = current.with_name(OLD_NAME)
     if old.exists() and not remove(old):
         raise UpdateError("An earlier update is still being cleaned up; try again in a minute.")
+    if taken_away(new):
+        raise BlockedError()
     try:
         current.rename(old)
     except OSError as error:
@@ -278,6 +333,8 @@ def swap(current, new):
         new.rename(current)
     except OSError as error:
         old.rename(current)
+        if is_virus_error(error) or taken_away(new):
+            raise BlockedError()
         raise UpdateError("Couldn't replace the companion (%s)." % error)
 
 

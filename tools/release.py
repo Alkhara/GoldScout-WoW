@@ -143,7 +143,7 @@ def verify(tag):
     release = api("/releases/tags/" + tag)
     with tempfile.TemporaryDirectory() as folder:
         for asset in release.get("assets", []):
-            if asset["name"].endswith((".zip", ".exe")):
+            if asset["name"].endswith((".zip", ".exe")) or asset["name"] == "companion.json":
                 request = urllib.request.Request(asset["browser_download_url"],
                                                  headers={"User-Agent": "GoldScout-release"})
                 with urllib.request.urlopen(request, timeout=120) as response:

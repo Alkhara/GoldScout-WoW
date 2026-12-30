@@ -1,2 +1,4 @@
 # Builds the companion app (companion/build.py), on Windows and macOS.
+# Releases keep the last built app until something in companion/ changes (tools/companion_release.py).
+# To have it built again anyway, for example with a newer Python, change this line: built again 2026-12-28.
 pyinstaller==6.22.3

@@ -29,6 +29,7 @@ ROOT = HERE.parent
 LOGO = ROOT / "docs" / "logo" / "goldscout-logo-1024.png"
 BUNDLE_ID = "com.wowgoldscout.companion"
 APP_NAME = "GoldScout Companion"
+COPYRIGHT = "GoldScout. Not affiliated with or endorsed by Blizzard Entertainment."
 
 
 def version():
@@ -50,14 +51,39 @@ def common_args():
 
 
 def build_windows():
+    details = HERE / "build" / "version_info.txt"
+    details.parent.mkdir(exist_ok=True)
+    details.write_text(version_info(version()), encoding="utf-8")
     subprocess.run([sys.executable, "-m", "PyInstaller", *common_args(),
                     "--onefile", "--name", "GoldScoutCompanion",
                     "--hidden-import", "pystray._win32",
                     "--hidden-import", "certifi",  # uploader.https_context
                     "--icon", str(HERE / "icon.ico"),
+                    "--version-file", str(details),
                     "--add-data", "%s;." % (HERE / "icon.ico"),
                     str(HERE / "app.py")], check=True)
     print("Built", HERE / "dist" / "GoldScoutCompanion.exe")
+
+
+def version_info(number):
+    """The exe's details (its Properties in Windows), as PyInstaller's --version-file wants them. Without them the
+    exe is nameless to Windows and antivirus programs; tools/verify_release.py also reads the version from here."""
+    parts = tuple(int(part) for part in number.split(".")) + (0,)
+    strings = {
+        "CompanyName": "GoldScout",
+        "FileDescription": APP_NAME,
+        "FileVersion": number,
+        "InternalName": "GoldScoutCompanion",
+        "LegalCopyright": COPYRIGHT,
+        "OriginalFilename": "GoldScoutCompanion.exe",
+        "ProductName": APP_NAME,
+        "ProductVersion": number,
+    }
+    return ("VSVersionInfo(ffi=FixedFileInfo(filevers=%r, prodvers=%r, mask=0x3f, flags=0x0, OS=0x40004, "
+            "fileType=0x1, subtype=0x0, date=(0, 0)),\n"
+            "  kids=[StringFileInfo([StringTable('040904B0', [%s])]), "
+            "VarFileInfo([VarStruct('Translation', [1033, 1200])])])\n"
+            % (parts, parts, ", ".join("StringStruct(%r, %r)" % item for item in strings.items())))
 
 
 def make_icns(target):
@@ -111,7 +137,7 @@ def build_mac(universal):
         "CFBundleVersion": version(),
         "LSMinimumSystemVersion": "11.0",
         "NSHighResolutionCapable": True,
-        "NSHumanReadableCopyright": "GoldScout. Not affiliated with or endorsed by Blizzard Entertainment.",
+        "NSHumanReadableCopyright": COPYRIGHT,
     })
     with open(info_path, "wb") as handle:
         plistlib.dump(info, handle)

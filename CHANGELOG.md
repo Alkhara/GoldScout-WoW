@@ -7,6 +7,9 @@ releases add their own line automatically.
 
 ## Unreleased
 
+- **Fewer companion updates, and fewer false virus warnings:** the companion was built again for every daily data release, even when nothing in it had changed. Antivirus programs distrust files they haven't seen before, and Windows Defender called one of those updates a trojan. The companion now stays the same signed file until its code changes, so its version can be lower than the addon's.
+- **A clearer message when an antivirus blocks an update:** the companion says so, keeps the version you have, and with **Update automatically** on doesn't try that version again by itself.
+
 ## v0.12.124
 
 - **The companion can update itself:** tick **Update automatically** in its window or tray menu, and new versions install while the window and the game are closed. It's off unless you turn it on.

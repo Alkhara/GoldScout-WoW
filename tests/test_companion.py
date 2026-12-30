@@ -474,6 +474,57 @@ class UpdateFlowTests(unittest.TestCase):
         self.run_events()
         self.assertEqual(self.downloaded, ["0.12.123"])
 
+    # -- an antivirus blocks it
+    def test_a_blocked_update_is_explained_and_not_retried_by_itself(self):
+        self.window.config["auto_update"] = True
+        self.window.tray = mock.Mock(HAS_NOTIFICATION=True)
+        with mock.patch.object(app.updater, "verify", side_effect=app.updater.BlockedError()):
+            self.found("0.12.121")
+        self.assertEqual((self.downloaded, self.launched), (["0.12.123"], []))
+        self.assertEqual(self.shown, ("Your antivirus blocked version 0.12.123.", "Try again"))
+        self.assertIn("blocked GoldScout Companion 0.12.123", self.window.tray.notify.call_args[0][0])
+        app.messagebox.showinfo.assert_not_called()
+        self.assertFalse(self.window.updating)
+        self.found("0.12.123")   # six hours later
+        self.assertEqual(self.downloaded, ["0.12.123"])
+        self.assertEqual(self.shown, ("Version 0.12.123 was blocked by antivirus.", "Update"))
+        self.latest = self.release("0.12.130")
+        self.found("0.12.130")   # the next one is worth a try
+        self.assertEqual(self.downloaded, ["0.12.123", "0.12.130"])
+
+    def test_no_notice_about_a_blocked_version(self):
+        self.window.tray = mock.Mock(HAS_NOTIFICATION=True)
+        self.window.config["update_blocked"] = "0.12.121"
+        app.App.notify_update(self.window)
+        self.window.tray.notify.assert_not_called()
+        self.window.update = self.release("0.12.122")
+        app.App.notify_update(self.window)
+        self.window.tray.notify.assert_called_once()
+
+    def test_a_blocked_update_by_hand_gets_a_message_and_another_try(self):
+        self.state = "normal"
+        with mock.patch.object(app.updater, "swap", side_effect=app.updater.BlockedError()):
+            self.window.start_update()
+            self.run_events()
+        self.assertIn("still works", app.messagebox.showinfo.call_args[0][1])
+        self.assertEqual(self.launched, [])
+        self.window.start_update()
+        self.run_events()
+        self.assertEqual(self.downloaded, ["0.12.123", "0.12.123"])
+        self.assertEqual(len(self.launched), 1)
+
+    def test_blocked_when_it_starts_puts_the_old_one_back(self):
+        self.window.start_tray = lambda: None
+        error = OSError(22, "virus")
+        error.winerror = 225
+        with mock.patch.object(app.updater, "launch", side_effect=error), \
+                mock.patch.object(app.updater, "rollback") as rollback, \
+                mock.patch.object(app.updater, "taken_away", lambda path: False):
+            self.window.start_update()
+            self.run_events()
+        rollback.assert_called_once()
+        self.assertEqual(self.window.config, {"update_blocked": "0.12.123"})
+
     def test_where_it_cant_replace_itself_it_only_tells(self):
         self.window.config["auto_update"] = True
         self.writable = False

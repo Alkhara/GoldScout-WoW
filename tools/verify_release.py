@@ -6,7 +6,8 @@
       its TOC version is the tag, every file the TOC lists is in the zip, it
       ships regional price estimates, and the companion exe is there (and
       signed, when checked on Windows), and the Mac app is in its zip when the
-      release has one.
+      release has one. Both apps report the version in companion.json
+      (tools/companion_release.py; releases since December 2026 have it).
 
   python tools/verify_release.py server [URL]
       Checks the live upload server accepts the export version this addon
@@ -16,6 +17,7 @@
 Exits 1 with a reason on the first problem.
 """
 import json
+import plistlib
 import re
 import subprocess
 import sys
@@ -32,6 +34,28 @@ TERMS_VERSION = "2026-11-07"
 def fail(message):
     print("FAIL: " + message)
     sys.exit(1)
+
+
+MAC_INFO = "GoldScout Companion.app/Contents/Info.plist"
+
+
+def wrong_companion(path, version):
+    """Why this app (the exe, or the zipped Mac app) isn't companion `version`, or None when it is."""
+    path = Path(path)
+    if path.suffix == ".zip":
+        try:
+            with zipfile.ZipFile(path) as archive:
+                found = plistlib.loads(archive.read(MAC_INFO)).get("CFBundleShortVersionString")
+        except (KeyError, ValueError, zipfile.BadZipFile) as error:
+            return "%s has no readable GoldScout Companion.app (%s)" % (path.name, error)
+        return None if found == version else "%s is companion %s, not %s" % (path.name, found, version)
+    # The exe's version details (companion/build.py), as Windows stores them: the
+    # name, zeros up to a multiple of 4 bytes, the value.
+    key = "FileVersion\0".encode("utf-16-le")
+    values = re.findall(re.escape(key) + rb"(?:\0\0)?((?:[0-9.]\0)+)\0\0", path.read_bytes())
+    found = [value.decode("utf-16-le") for value in values]
+    return None if found == [version] else "%s is companion %s, not %s" % (
+        path.name, " and ".join(found) or "without a version", version)
 
 
 def check_assets(folder, tag):
@@ -79,6 +103,22 @@ def check_assets(folder, tag):
         if "GoldScout Companion.app/Contents/MacOS/GoldScout Companion" not in names:
             fail("GoldScoutCompanion-macOS.zip doesn't contain GoldScout Companion.app")
         print("ok   GoldScoutCompanion-macOS.zip: the app is there; signing checked in the companion-mac job")
+
+    note = folder / "companion.json"
+    if not note.is_file():
+        fail("companion.json is missing, so every companion would be offered this release again and again")
+    companion = str(json.loads(note.read_text(encoding="utf-8")).get("version"))
+    if not re.fullmatch(r"\d+\.\d+\.\d+", companion) or key(companion) > key(tag[1:]):
+        fail("companion.json says version %r, which can't be in %s" % (companion, tag))
+    for app in (exe, mac):
+        problem = app.is_file() and wrong_companion(app, companion)
+        if problem:
+            fail(problem)
+    print("ok   both apps are companion %s" % companion if mac.is_file() else "ok   the exe is companion " + companion)
+
+
+def key(version):
+    return tuple(int(part) for part in version.split("."))
 
 
 def export_version():

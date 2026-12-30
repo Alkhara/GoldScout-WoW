@@ -370,7 +370,7 @@ class SiteTrafficTests(unittest.TestCase):
 
 
 class StampTests(unittest.TestCase):
-    def test_release_builds_report_the_tag(self):
+    def test_release_builds_report_the_version_theyre_given(self):
         import stamp_companion
         text = 'HERE = 1\nVERSION = "0.8.0"  # comment\nOTHER = "VERSION = 1"\n'
         self.assertEqual(stamp_companion.stamp(text, "v0.8.1"),

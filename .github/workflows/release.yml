@@ -16,6 +16,12 @@
 # companion's updater read Latest, so a build that got no runner leaves them on
 # the last complete release instead of a missing file.
 #
+# The apps are only built when the companion's code changed. Otherwise the
+# release gets the same signed files as the one before
+# (tools/companion_release.py): antivirus programs distrust an exe they have
+# never seen, and nobody needs an update that changes nothing. The two companion
+# jobs are then skipped.
+#
 # It can also be started by hand or by the Data release workflow on a tag
 # ("Run workflow" with a v* tag selected); on any other ref it does nothing.
 name: Release
@@ -33,6 +39,10 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: write
+    outputs:
+      companion: ${{ steps.companion.outputs.version }}   # the version the apps report
+      windows: ${{ steps.reuse.outputs.windows }}         # "reused" when the app is attached already
+      mac: ${{ steps.reuse.outputs.mac }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -66,6 +76,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 tools/latest_release.py hold "$GITHUB_REF_NAME" RELEASE_NOTES.md
 
+      - name: Attach the companion's version
+        id: companion
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/companion_release.py version "$GITHUB_REF_NAME"
+
       - name: Package and upload
         uses: BigWigsMods/packager@01e8631a69c69d7654c788d152630d5fed9e3812 # v2.7.0
         env:
@@ -80,6 +96,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 tools/latest_release.py hold "$GITHUB_REF_NAME"
 
+      # If this fails, the companion jobs build the apps.
+      - name: Attach the last release's companion if its code hasn't changed
+        id: reuse
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/companion_release.py reuse "$GITHUB_REF_NAME" | tee -a "$GITHUB_STEP_SUMMARY"
+
   # Builds GoldScoutCompanion.exe, signs it with Azure Artifact Signing when
   # that's configured, and attaches it to the same GitHub release.
   #
@@ -93,6 +117,7 @@ jobs:
   # every tag.
   companion:
     needs: release
+    if: needs.release.outputs.windows != 'reused'
     runs-on: windows-latest
     timeout-minutes: 45   # build and Azure signing
     environment: release
@@ -108,12 +133,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      # The companion reports the tag's version, even on a daily data release
-      # that changed no code (otherwise it would keep offering the same update).
+      # The companion reports the version in the release's companion.json
+      # (otherwise it would keep offering the same update).
       - name: Build the companion
         shell: bash
+        env:
+          COMPANION: ${{ needs.release.outputs.companion }}
         run: |
-          python tools/stamp_companion.py "$GITHUB_REF_NAME"
+          python tools/stamp_companion.py "$COMPANION"
           python -m pip install -r companion/requirements-build.txt -r companion/requirements.txt
           python -m unittest discover -s tests
           python companion/build.py
@@ -169,6 +196,7 @@ jobs:
   #   APPLE_NOTARY_ISSUER_ID           the key's issuer ID
   companion-mac:
     needs: release
+    if: needs.release.outputs.mac != 'reused'
     runs-on: macos-latest
     timeout-minutes: 60   # notarization alone may take 30 minutes
     environment: release
@@ -191,8 +219,10 @@ jobs:
           echo "PY=/Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12" >> "$GITHUB_ENV"
 
       - name: Build the companion
+        env:
+          COMPANION: ${{ needs.release.outputs.companion }}
         run: |
-          "$PY" tools/stamp_companion.py "$GITHUB_REF_NAME"
+          "$PY" tools/stamp_companion.py "$COMPANION"
           "$PY" -m pip install -r companion/requirements-build.txt -r companion/requirements-mac.txt
           "$PY" -m unittest discover -s tests
           "$PY" companion/build.py --universal2
@@ -268,6 +298,7 @@ jobs:
   # nothing is posted.
   announce:
     needs: verify
+    if: ${{ !cancelled() && needs.verify.result == 'success' }}   # a skipped companion job would skip this too
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -283,9 +314,13 @@ jobs:
         run: python3 tools/announce.py "$GITHUB_REF_NAME" | tee -a "$GITHUB_STEP_SUMMARY"
 
   # Downloads what was just published and checks it: the zip's TOC version is
-  # the tag, every file the TOC lists is in the zip, and the companion is there.
+  # the tag, every file the TOC lists is in the zip, and the companion is there
+  # in the version companion.json says.
   verify:
     needs: [release, companion]
+    if: >-
+      ${{ !cancelled() && needs.release.result == 'success'
+      && contains(fromJSON('["success", "skipped"]'), needs.companion.result) }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -300,7 +335,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh release download "$GITHUB_REF_NAME" --dir published --pattern "*.zip" --pattern "*.exe"
+          gh release download "$GITHUB_REF_NAME" --dir published --pattern "*.zip" --pattern "*.exe" --pattern companion.json
           python3 tools/verify_release.py assets published "$GITHUB_REF_NAME"
 
   # Both companion apps are attached: the website's download links and the
@@ -308,6 +343,9 @@ jobs:
   # hourly data merge then re-runs it (tools/latest_release.py retry).
   latest:
     needs: [verify, companion-mac]
+    if: >-
+      ${{ !cancelled() && needs.verify.result == 'success'
+      && contains(fromJSON('["success", "skipped"]'), needs.companion-mac.result) }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
