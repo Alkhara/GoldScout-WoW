@@ -7,6 +7,10 @@ python="python"
 for candidate in "$root/companion/.venv/Scripts/python.exe" "$root/companion/.venv/bin/python"; do
   if [ -x "$candidate" ]; then python="$candidate"; break; fi
 done
+# Git tells its hooks which repository they run for (GIT_DIR and others). A test
+# that makes a repository of its own would then change this one instead.
+unset $(git rev-parse --local-env-vars)
+cd "$root" || exit 1
 echo "pre-push: running tools/check.py"
 "$python" "$root/tools/check.py" || {
   echo "pre-push: checks failed; fix them before pushing."

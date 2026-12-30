@@ -62,7 +62,14 @@ class FingerprintTests(unittest.TestCase):
         patch = mock.patch.object(companion_release, "ROOT", self.folder)
         patch.start()
         self.addCleanup(patch.stop)
+        # In a git hook, GIT_DIR points at GoldScout's own repository: init and commit would change that one.
+        env = mock.patch.dict(os.environ)
+        env.start()
+        self.addCleanup(env.stop)
+        for name in [name for name in os.environ if name.startswith("GIT_")]:
+            del os.environ[name]
         self.git("init", "-q")
+        self.assertTrue((self.folder / ".git").is_dir())
         self.first = self.commit({"companion/app.py": 'VERSION = "0.1.0"  # x\nprint(1)\n', "companion/README.md": "a",
                                   "tools/submission.py": "1", "GoldScout/Data.lua": "1"})
 
