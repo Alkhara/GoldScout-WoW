@@ -1,4 +1,4 @@
-GoldScout-export 11^2rpbsjmx9gq7^21
+GoldScout-export 11^2rpbsjmx9gq7^22
 587^11^0^33^34^1434^0.3188^0.1737^11^Guerrero Sangrapellejo^1519:4:4,1520:1:1,1708:1:1,2592:1:2,2732:1:1,3901:2:2,3915:1:1,4306:3:5^
 588^21^0^34^35^1434^0.2574^0.0977^21^Explorador Sangrapellejo^1708:2:2,1711:1:1,2289:1:1,2592:1:2,2725:1:1,2734:1:1,3915:7:7,4306:5:5^
 595^14^0^34^35^1434^0.2614^0.1013^14^Cazador Sangrapellejo^1519:1:1,1708:1:1,2592:1:3,2734:1:1,3385:1:1,3808:1:1,3915:3:3,4306:3:6,7443:1:1^
@@ -126,7 +126,10 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 12897^5^0^21^22^1440^0.6453^0.7480^5^Guerrera Ala de Plata^1748:1:1,1775:1:1,2592:1:1,16654:1:1^
 12921^5^0^23^24^1440^0.5634^0.6356^5^Maderiza iracundo^^
 13019^1^0^33^33^1443^0.5517^0.2984^1^Vidente Filo Ardiente^4306:1:2^
-250873^4^0^1^1^2521^0.4393^0.2619^4^Vuldren joven^1366:2:2,2672:1:1,4865:1:1,7073:1:1,7074:2:2^
+250873^15^0^1^1^2521^0.4460^0.2638^15^Vuldren joven^1366:2:2,1370:2:2,1378:1:1,2656:1:1,2672:2:2,4865:3:3,7073:4:4,7074:8:8^
+251143^6^0^2^3^2521^0.4663^0.2042^6^Vientos turbios^1364:1:1,2653:1:1,251930:2:2,251931:4:4^
+251160^4^0^2^3^2521^0.4633^0.1912^4^Conversa Al'Aketh^159:1:1,1369:1:1,2589:2:2,2654:1:1,2656:1:1,4540:1:1^
+251169^2^0^1^1^2521^0.4516^0.2570^2^Cirrovuelo molesto^251928:2:2^
 253272^1^0^42^43^2652^0.3243^0.3014^1^Nigromante Magram^3771:1:1,260347:1:1^
 255560^1^0^40^40^1443^0.6857^0.7991^1^Guardián Magram^254432:1:1^
 264081^1^0^28^28^1412^0.3137^0.1097^1^Tejedora del Alto Penumbroso^3931:1:1^
@@ -145,9 +148,11 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @i^1155^Vara del Insomne
 @i^1205^Zumo de melón
 @i^1288^Glándula de veneno grande
+@i^1364^Jubón de cuero harapiento
 @i^1366^Pantalones de cuero harapiento
 @i^1367^Botas de cuero harapiento
 @i^1368^Guantes de cuero harapiento
+@i^1369^Cinturón de cuero harapiento
 @i^1370^Brazales de cuero harapiento
 @i^1376^Capa deshilachada
 @i^1378^Pantalones deshilachados
@@ -185,6 +190,9 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @i^2589^Paño de lino
 @i^2592^Paño de lana
 @i^2608^Ámbar gris de trillanodonte
+@i^2653^Guantes de anillas endebles
+@i^2654^Pantalones de anillas endebles
+@i^2656^Jubón de anillas endeble
 @i^2672^Carne de lobo fibrosa
 @i^2674^Carne de reptador
 @i^2675^Garra de reptador
@@ -228,6 +236,7 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @i^4428^Pulpa de araña
 @i^4461^Pellejo de raptor
 @i^4538^Sandía Viñarrota
+@i^4540^Mendrugo de pan duro
 @i^4582^Cola tupida suave
 @i^4586^Piel de raptor lisa
 @i^4865^Pelambre estropeada
@@ -326,6 +335,9 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @i^248694^Cajón arrebatado: Curiosidades de experto
 @i^248705^Cajón arrebatado: Tejidos de oficial
 @i^248707^Cajón arrebatado: Piezas de oficial
+@i^251928^Ala de insecto arrancada
+@i^251930^Esencia menor de los Cuatro Vientos
+@i^251931^Piedra de viento agotada
 @i^254432^Tótem de los centauros tallado
 @i^260347^Diario andrajoso
 @i^262888^Libranza de oficial lacrada
@@ -343,9 +355,11 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @q^1155^3:2:0
 @q^1205^1:0:0
 @q^1288^1:7:1
+@q^1364^0:4:0
 @q^1366^0:4:0
 @q^1367^0:4:0
 @q^1368^0:4:0
+@q^1369^0:4:0
 @q^1370^0:4:0
 @q^1376^0:4:0
 @q^1378^0:4:0
@@ -383,6 +397,9 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2608^0:15:0
+@q^2653^0:4:0
+@q^2654^0:4:0
+@q^2656^0:4:0
 @q^2672^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
@@ -426,6 +443,7 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @q^4428^0:15:0
 @q^4461^1:7:1
 @q^4538^1:0:0
+@q^4540^1:0:0
 @q^4582^1:12:0
 @q^4586^0:15:0
 @q^4865^0:15:0
@@ -524,6 +542,9 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @q^248694^1:0:1
 @q^248705^2:0:1
 @q^248707^2:0:1
+@q^251928^0:15:0
+@q^251930^0:15:0
+@q^251931^0:15:0
 @q^254432^2:15:0
 @q^260347^1:15:0
 @q^262888^3:0:0
@@ -1101,7 +1122,10 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @a^12897^292:2,312:3
 @a^12921^251:5
 @a^13019^111:1
-@a^250873^108:4
+@a^250873^108:11,109:4
+@a^251143^69:2,89:4
+@a^251160^69:4
+@a^251169^109:2
 @a^253272^126:1
 @a^255560^313:1
 @a^264081^46:1
@@ -1177,7 +1201,10 @@ GoldScout-export 11^2rpbsjmx9gq7^21
 @t^12897^5:188
 @t^12921^5:417
 @t^13019^1:3
-@t^250873^3:43
+@t^250873^13:480
+@t^251143^6:406
+@t^251160^4:59
+@t^251169^2:23
 @t^264081^1:16
 @t^264083^2:54
 @f^1413^0^32^144^6303:10:10,6307:1:1,6358:5:5,6361:13:13,20708:2:2,20709:1:3^152:32
