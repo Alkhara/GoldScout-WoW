@@ -1,4 +1,5 @@
-GoldScout-export 11^b6m0wfv5awee^177
+GoldScout-export 11^b6m0wfv5awee^179
+92^16^0^39^40^1418^0.4043^0.7834^16^Rock Elemental^4552:1:1,4553:8:8,4784:7:7,7067:2:2,7848:5:5,7912:3:5,8150:5:5,9972:1:1^
 232^2^0^23^23^1424^0.3321^0.3572^2^Farmer Ray^2592:1:1,4538:1:1^
 587^7^0^33^34^1434^0.3241^0.1643^7^Bloodscalp Warrior^1519:3:3,1520:1:1,2592:1:2,3794:1:1,3811:1:1,3901:1:1,3915:3:3,4306:2:3^
 588^16^0^34^35^1434^0.2416^0.1246^16^Bloodscalp Scout^1519:3:3,2745:1:1,3771:1:1,3784:1:1,3915:2:2,4306:4:5,213543:1:1,248694:1:1^
@@ -225,6 +226,11 @@ GoldScout-export 11^b6m0wfv5awee^177
 2651^2^0^43^43^1425^0.3015^0.5678^2^Witherbark Hideskinner^1520:2:2,4338:1:2,248693:1:1^
 2652^1^0^43^43^1425^0.3021^0.5647^1^Witherbark Venomblood^^
 2667^5^0^36^36^1434^0.3696^0.3097^5^Ward of Laze^^
+2727^10^0^35^36^1418^0.5052^0.3627^10^Crag Coyote^4582:2:2,4583:2:2,7846:5:7,10606:1:1,12203:3:3,213545:1:1^
+2728^12^0^37^38^1418^0.5526^0.6100^12^Feral Crag Coyote^4582:2:2,4583:2:2,7846:2:3,12203:10:10,248694:1:1^
+2731^1^0^36^37^1418^0.6280^0.2962^1^Ridge Stalker^5637:1:1^
+2829^8^0^35^37^1418^0.5658^0.2512^8^Starving Buzzard^1464:2:2,3404:2:2,5116:1:1,5829:1:1,7847:4:4,11416:4:4,12037:2:2^
+2830^2^0^38^39^1418^0.5494^0.6041^2^Buzzard^1464:1:1,3404:1:1,5636:1:1,7847:1:1,11416:1:1^
 2893^7^0^39^40^1418^0.5205^0.6652^7^Stonevault Bonesnapper^4306:3:5,211269:1:1,274044:5:5^
 2894^1^0^41^41^1418^0.5163^0.6862^1^Stonevault Shaman^^
 2956^1^0^6^7^1412^0.5049^0.4636^1^Adult Plainstrider^7096:1:1^
@@ -1260,6 +1266,7 @@ GoldScout-export 11^b6m0wfv5awee^177
 @i^4538^Snapvine Watermelon
 @i^4539^Goldenbark Apple
 @i^4542^Moist Cornbread
+@i^4552^Smooth Stone Chip
 @i^4553^Jagged Piece of Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
@@ -1560,7 +1567,11 @@ GoldScout-export 11^b6m0wfv5awee^177
 @i^7717^Ravager
 @i^7724^Gauntlets of Divinity
 @i^7812^Corrupt Manifestation's Bracers
+@i^7846^Crag Coyote Fang
+@i^7847^Buzzard Gizzard
+@i^7848^Rock Elemental Shard
 @i^7909^Aquamarine
+@i^7912^Solid Stone
 @i^7968^Southsea Treasure
 @i^7997^Red Defias Mask
 @i^8074^Gallywix's Head
@@ -1615,6 +1626,7 @@ GoldScout-export 11^b6m0wfv5awee^177
 @i^9904^Jazeraint Pauldrons of Arcane Protection
 @i^9910^Royal Gloves of Intellect
 @i^9925^Tracker's Wristguards of the Beast
+@i^9972^Embossed Plate Bracers of the Falcon
 @i^10287^Greenweave Mantle of Spirit
 @i^10316^Pattern: Colorful Kilt
 @i^10329^Scarlet Belt
@@ -1622,6 +1634,7 @@ GoldScout-export 11^b6m0wfv5awee^177
 @i^10420^Skull of the Coldbringer
 @i^10441^Glowing Shard
 @i^10603^Schematic: Catseye Ultra Goggles
+@i^10606^Schematic: Parachute Cloak
 @i^10621^Runed Scroll
 @i^10761^Coldrage Dagger
 @i^10769^Glowing Eye of Mordresh
@@ -2398,6 +2411,7 @@ GoldScout-export 11^b6m0wfv5awee^177
 @q^4538^1:0:0
 @q^4539^1:0:0
 @q^4542^1:0:0
+@q^4552^0:15:0
 @q^4553^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
@@ -2698,7 +2712,11 @@ GoldScout-export 11^b6m0wfv5awee^177
 @q^7717^3:2:0
 @q^7724^3:4:0
 @q^7812^1:12:0
+@q^7846^1:12:0
+@q^7847^1:12:0
+@q^7848^1:12:0
 @q^7909^2:7:1
+@q^7912^1:7:1
 @q^7968^1:12:0
 @q^7997^0:4:0
 @q^8074^1:12:0
@@ -2753,6 +2771,7 @@ GoldScout-export 11^b6m0wfv5awee^177
 @q^9904^2:4:0
 @q^9910^2:4:0
 @q^9925^2:4:0
+@q^9972^2:4:0
 @q^10287^2:4:0
 @q^10316^2:9:0
 @q^10329^3:4:0
@@ -2760,6 +2779,7 @@ GoldScout-export 11^b6m0wfv5awee^177
 @q^10420^1:12:0
 @q^10441^1:12:0
 @q^10603^2:9:0
+@q^10606^2:9:0
 @q^10621^1:0:0
 @q^10761^3:2:0
 @q^10769^3:4:0
@@ -5173,6 +5193,7 @@ GoldScout-export 11^b6m0wfv5awee^177
 @c^285280^
 @c^285281^
 @c^286152^
+@a^92^287:3,307:3,308:4,328:6
 @a^232^126:1,146:1
 @a^587^46:2,66:5
 @a^588^44:15,45:1
@@ -5397,6 +5418,11 @@ GoldScout-export 11^b6m0wfv5awee^177
 @a^2651^226:2
 @a^2652^226:1
 @a^2667^127:5
+@a^2727^70:1,90:1,110:1,129:1,149:1,150:1,170:1,189:2,190:1
+@a^2728^210:2,211:1,230:3,251:1,271:4,290:1
+@a^2731^112:1
+@a^2829^90:4,91:2,112:1,152:1
+@a^2830^230:1,271:1
 @a^2893^250:1,270:6
 @a^2894^270:1
 @a^2956^190:1
@@ -5805,6 +5831,7 @@ GoldScout-export 11^b6m0wfv5awee^177
 @a^278383^147:2
 @a^278384^147:2
 @a^278388^147:4
+@t^92^16:699
 @t^232^1:25
 @t^587^7:143
 @t^588^15:430
@@ -5993,6 +6020,11 @@ GoldScout-export 11^b6m0wfv5awee^177
 @t^2651^1:12
 @t^2652^1:9
 @t^2667^5:264
+@t^2727^9:484
+@t^2728^10:205
+@t^2731^1:1
+@t^2829^8:253
+@t^2830^2:39
 @t^2893^6:334
 @t^2894^1:10
 @t^2956^1:19

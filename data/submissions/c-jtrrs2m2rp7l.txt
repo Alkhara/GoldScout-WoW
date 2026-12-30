@@ -1,4 +1,6 @@
-GoldScout-export 11^jtrrs2m2rp7l^30
+GoldScout-export 11^jtrrs2m2rp7l^31
+48^1^0^21^21^1431^0.8077^0.6507^1^Skeletal Warrior^2592:1:1^
+202^14^0^23^24^1431^0.8068^0.5925^14^Skeletal Horror^929:1:1,1205:1:1,1795:1:1,2378:1:1,2592:3:3,2794:1:1,6573:1:1,211855:1:1^
 334^1^0^26^26^1433^0.6322^0.5562^1^Gath'Ilzogg^3633:1:1^
 335^1^0^24^24^1433^0.6443^0.5605^1^Singe^^
 422^4^0^18^19^1433^0.4387^0.7061^4^Murloc Flesheater^730:1:1,856:1:1,1468:2:2,2078:1:1,5523:2:2,5784:1:1^
@@ -29,6 +31,7 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 646^1^0^0^0^0^0.0000^0.0000^0^^252775:1:1^
 647^1^0^0^0^0^0.0000^0.0000^0^^10403:1:1^
 657^6^0^0^0^0^0.0000^0.0000^0^^414:1:1,1764:1:1,2217:1:1,2589:1:1,2592:2:3^
+930^1^0^24^24^1431^0.8082^0.6183^1^Black Widow Hatchling^1081:1:1,2251:1:1,4428:1:1^
 1083^9^0^16^17^1433^0.4430^0.7061^9^Murloc Shorestriker^730:2:2,858:2:2,1468:6:6,1816:1:1,2073:1:1,5523:3:3^
 1184^2^0^13^14^1432^0.5521^0.6687^2^Скальный скрытень^3167:1:1,4292:1:1,5465:1:1^
 1191^1^0^14^14^1432^0.6426^0.6571^1^Облезлый горный вепрь^^
@@ -287,13 +290,16 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @i^2073^Dwarven Hatchet of the Wolf
 @i^2078^Northern Shortsword of Healing
 @i^2217^Прямоугольный щит
+@i^2251^Gooey Spider Leg
 @i^2287^Haunch of Meat
+@i^2378^Skeleton Finger
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2677^Boar Ribs
 @i^2763^Рыбацкий нож
 @i^2765^Hunting Knife
 @i^2783^Shoddy Blunderbuss
+@i^2794^An Old History Book
 @i^2874^Неотосланное письмо
 @i^2909^Red Wool Bandana
 @i^2926^Head of Bazil Thredd
@@ -329,6 +335,7 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @i^4414^Schematic: Portable Bronze Mortar
 @i^4419^Scroll of Intellect III
 @i^4426^Scroll of Strength III
+@i^4428^Spider Palp
 @i^4460^Ripped Wing Webbing
 @i^4541^Свежевыпеченный хлеб
 @i^4552^Smooth Stone Chip
@@ -355,6 +362,7 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @i^6541^Willow Gloves of Stamina
 @i^6551^Солдатские сапоги с защитой от тем
 @i^6559^Кулачный щит барда с меткой победи
+@i^6573^Defender Boots of the Monkey
 @i^6588^Scouting Spaulders
 @i^6889^Small Egg
 @i^7075^Core of Earth
@@ -679,13 +687,16 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @q^2073^2:2:0
 @q^2078^2:2:0
 @q^2217^0:4:0
+@q^2251^1:7:1
 @q^2287^1:0:0
+@q^2378^1:12:0
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2677^1:7:1
 @q^2763^0:2:0
 @q^2765^0:2:0
 @q^2783^0:2:0
+@q^2794^1:12:0
 @q^2874^1:12:0
 @q^2909^1:12:0
 @q^2926^1:12:0
@@ -721,6 +732,7 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @q^4414^2:9:0
 @q^4419^1:0:0
 @q^4426^1:0:0
+@q^4428^0:15:0
 @q^4460^0:15:0
 @q^4541^1:0:0
 @q^4552^0:15:0
@@ -747,6 +759,7 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @q^6541^2:4:0
 @q^6551^2:4:0
 @q^6559^2:4:0
+@q^6573^2:4:0
 @q^6588^1:4:0
 @q^6889^1:7:1
 @q^7075^1:7:1
@@ -1031,6 +1044,7 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @m^1423^Eastern Plaguelands
 @m^1424^Hillsbrad Foothills
 @m^1428^Burning Steppes
+@m^1431^Duskwood
 @m^1432^Лок Модан
 @m^1433^Redridge Mountains
 @m^1434^Stranglethorn Vale
@@ -1954,6 +1968,8 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @c^279987^
 @c^279990^
 @c^286152^
+@a^48^276:1
+@a^202^235:2,236:7,256:5
 @a^334^232:1
 @a^335^232:1
 @a^422^268:1,269:1,288:2
@@ -1973,6 +1989,7 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @a^624^328:3
 @a^625^308:3,328:2
 @a^626^328:2
+@a^930^256:1
 @a^1083^268:1,269:1,288:4,289:3
 @a^1184^270:1,271:1
 @a^1191^272:1
@@ -2048,6 +2065,8 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @a^252063^266:2
 @a^252096^246:1,267:6
 @a^252116^244:1,264:2,266:2,267:3,286:2,287:1
+@t^48^1:29
+@t^202^13:250
 @t^422^4:67
 @t^423^3:151
 @t^424^2:26
@@ -2058,6 +2077,7 @@ GoldScout-export 11^jtrrs2m2rp7l^30
 @t^505^12:238
 @t^547^2:39
 @t^548^7:95
+@t^930^1:18
 @t^1083^9:272
 @t^1184^1:71
 @t^1191^1:30
