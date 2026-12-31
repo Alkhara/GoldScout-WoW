@@ -1,4 +1,4 @@
-GoldScout-export 11^23iw6wz0x42g^4
+GoldScout-export 11^23iw6wz0x42g^5
 2265^5^0^24^25^1424^0.3256^0.4518^5^Schmiedelehrling von Hillsbrad^2592:1:2,3385:1:1,3692:1:1^
 2266^5^0^23^24^1424^0.3499^0.4161^5^Bauer von Hillsbrad^789:1:1,2592:1:1,3692:1:1,4538:2:2^
 2267^5^0^24^25^1424^0.3210^0.4410^5^Arbeiter von Hillsbrad^3692:4:4^
@@ -72,6 +72,11 @@ GoldScout-export 11^23iw6wz0x42g^4
 262115^1^0^0^0^1414^0.0000^0.0000^0^^4588:1:1,12184:1:1^
 262127^1^0^0^0^1414^0.0000^0.0000^0^^280021:1:1^
 262297^1^0^0^0^1414^0.0000^0.0000^0^^280026:1:1^
+264079^1^0^27^28^1412^0.3298^0.1100^1^Schlüpfling der Düsteranhöhe^3167:1:1^
+264081^8^0^28^28^1412^0.3330^0.0863^8^Spinner der Düsteranhöhe^1081:2:2,3931:1:1,14755:1:1,15135:1:1,15284:1:1,273181:3:3^
+264082^2^0^30^30^1412^0.3346^0.0736^2^Brutmutter Valraxx^1206:1:1,2592:1:1,273658:1:1^
+264083^2^0^28^29^1412^0.3425^0.1029^2^Soldat der Düsteranhöhe^1081:1:1,3167:1:1,3174:1:1,5465:1:1^
+264096^2^0^28^29^1412^0.3313^0.0841^2^Angenagter Leichnam^6530:1:1,273001:1:1^
 268864^1^0^0^0^0^0.0000^0.0000^0^^^
 272317^1^0^0^0^1414^0.0000^0.0000^0^^7076:1:1,15676:1:1^
 272318^1^0^0^0^1414^0.0000^0.0000^0^^3857:1:1^
@@ -84,6 +89,7 @@ GoldScout-export 11^23iw6wz0x42g^4
 @i^929^Heiltrank
 @i^1081^Knuspriges Spinnenfleisch
 @i^1205^Melonensaft
+@i^1206^Moosachat
 @i^1520^Trollschweiß
 @i^1756^Verstärkte Kettenarmschienen
 @i^1757^Verstärkter Kettenumhang
@@ -96,6 +102,8 @@ GoldScout-export 11^23iw6wz0x42g^4
 @i^2785^Steifer Doppelbogen
 @i^2786^Geölte Donnerbüchse
 @i^2940^Blutige Bärentatze
+@i^3167^Dickes Spinnenhaar
+@i^3174^Spinnensekret
 @i^3381^Kreuznahtarmschienen
 @i^3385^Geringer Manatrank
 @i^3496^Berglöwenblut
@@ -103,6 +111,7 @@ GoldScout-export 11^23iw6wz0x42g^4
 @i^3730^Großbärenfleisch
 @i^3731^Löwenfleisch
 @i^3857^Kohle
+@i^3931^Vergifteter Spinnenfangzahn
 @i^3995^Laminierter Schuppenumhang
 @i^3997^Laminierte Schuppenhose
 @i^4003^Doppelverbundkettenumhang
@@ -120,6 +129,8 @@ GoldScout-export 11^23iw6wz0x42g^4
 @i^5133^Undichter Muskelmagen
 @i^5135^Dünne schwarze Klaue
 @i^5136^Zerrissenes pelziges Ohr
+@i^5465^Kleines Spinnenbein
+@i^6530^Nachtkriecher
 @i^6568^Schimmernde Beinkleider des Zauberers
 @i^7076^Essenz der Erde
 @i^7973^Großmaulmuschel
@@ -151,8 +162,11 @@ GoldScout-export 11^23iw6wz0x42g^4
 @i^13911^19-pfündiger Hummer
 @i^13918^Verstärkte verschlossene Truhe
 @i^14484^Muster: Hellstoffumhang
+@i^14755^Töterschärpe
 @i^14935^Heldenhafte Schädelkappe des Frostschutzes
 @i^14961^Oberhäuptling-Krone der Beweglichkeit
+@i^15135^Halsabschneider-Cape der Heilung
+@i^15284^Langer Kampfbogen
 @i^15676^Wunderbare Gamaschen des Arkanschutzes
 @i^17413^Kodex: Gebet der Seelenstärke
 @i^17682^Buch: Gabe der Wildnis
@@ -167,8 +181,11 @@ GoldScout-export 11^23iw6wz0x42g^4
 @i^272026^Yseras Träne
 @i^272027^Mal des Xavius
 @i^272028^Freyas Siegel
+@i^273001^Toxinprobe der Düsteranhöhe
 @i^273050^Schwarzschlundbeutel
 @i^273128^Funke des Schöpfers
+@i^273181^Kristalline Seide
+@i^273658^Blutiges Pergament
 @i^274964^Instabiles Magiepartikel
 @i^280010^Gewaltige Handgelenksschützer
 @i^280011^Kordel von Deeproar
@@ -190,6 +207,7 @@ GoldScout-export 11^23iw6wz0x42g^4
 @q^929^1:0:0
 @q^1081^1:7:1
 @q^1205^1:0:0
+@q^1206^2:7:1
 @q^1520^0:15:0
 @q^1756^0:4:0
 @q^1757^0:4:0
@@ -202,6 +220,8 @@ GoldScout-export 11^23iw6wz0x42g^4
 @q^2785^0:2:0
 @q^2786^0:2:0
 @q^2940^0:15:0
+@q^3167^0:15:0
+@q^3174^1:7:1
 @q^3381^0:4:0
 @q^3385^1:0:0
 @q^3496^1:12:0
@@ -209,6 +229,7 @@ GoldScout-export 11^23iw6wz0x42g^4
 @q^3730^1:7:1
 @q^3731^1:7:1
 @q^3857^1:7:1
+@q^3931^0:15:0
 @q^3995^0:4:0
 @q^3997^0:4:0
 @q^4003^0:4:0
@@ -226,6 +247,8 @@ GoldScout-export 11^23iw6wz0x42g^4
 @q^5133^0:15:0
 @q^5135^0:15:0
 @q^5136^0:15:0
+@q^5465^1:7:1
+@q^6530^1:0:0
 @q^6568^2:4:0
 @q^7076^2:7:1
 @q^7973^1:7:0
@@ -257,8 +280,11 @@ GoldScout-export 11^23iw6wz0x42g^4
 @q^13911^1:15:0
 @q^13918^1:15:0
 @q^14484^2:9:0
+@q^14755^2:4:0
 @q^14935^2:4:0
 @q^14961^2:4:0
+@q^15135^2:4:0
+@q^15284^2:2:0
 @q^15676^2:4:0
 @q^17413^3:9:0
 @q^17682^3:9:0
@@ -273,8 +299,11 @@ GoldScout-export 11^23iw6wz0x42g^4
 @q^272026^3:12:0
 @q^272027^3:12:0
 @q^272028^3:12:0
+@q^273001^1:12:0
 @q^273050^1:15:0
 @q^273128^2:15:1
+@q^273181^1:12:0
+@q^273658^1:15:0
 @q^274964^1:15:0
 @q^280010^3:4:0
 @q^280011^3:4:0
@@ -289,6 +318,7 @@ GoldScout-export 11^23iw6wz0x42g^4
 @q^280070^3:4:0
 @q^280071^3:4:0
 @q^280076^3:4:0
+@m^1412^Mulgore
 @m^1414^Kalimdor
 @m^1424^Vorgebirge von Hillsbrad
 @m^1447^Azshara
@@ -1482,6 +1512,11 @@ GoldScout-export 11^23iw6wz0x42g^4
 @a^2449^146:1,166:1
 @a^2450^226:1
 @a^2503^205:8,206:1,225:3,226:2
+@a^264079^46:1
+@a^264081^26:7,46:1
+@a^264082^26:2
+@a^264083^26:1,46:1
+@a^264096^26:2
 @f^1447^0^112^300^7973:19:19,13422:5:10,13755:34:34,13888:51:51,13893:1:1,13911:1:1,13918:1:1^231:112
 @s^2248^1^2319:1:1
 @s^2351^3^2318:2:4,2319:1:1
