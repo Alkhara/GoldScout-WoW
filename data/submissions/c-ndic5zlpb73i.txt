@@ -1,4 +1,4 @@
-GoldScout-export 11^ndic5zlpb73i^40
+GoldScout-export 11^ndic5zlpb73i^41
 232^1^0^23^23^1424^0.3376^0.3504^1^Farmer Ray^2592:1:2^
 587^26^0^33^34^1434^0.2987^0.1942^26^Bloodscalp Warrior^1519:1:1,1520:2:2,1708:1:1,1710:1:1,2592:2:5,2734:1:1,3771:2:2,3901:1:1,3915:8:8,4306:10:15,6396:1:1,6406:1:1,8748:1:1^
 588^19^0^34^35^1434^0.2417^0.1242^19^Bloodscalp Scout^2290:1:1,2735:1:1,3779:1:1,3915:1:1,4306:5:7^
@@ -133,6 +133,10 @@ GoldScout-export 11^ndic5zlpb73i^40
 4248^3^0^26^27^1441^0.2868^0.3386^3^Pesterhide Hyena^3402:2:2,5635:1:1,7084:1:1^
 4249^3^0^28^29^1441^0.2821^0.3590^3^Pesterhide Snarler^3402:3:3^
 4260^2^0^37^37^1434^0.4452^0.2225^2^Venture Co. Shredder^4306:2:5^
+4323^27^0^41^42^1445^0.4258^0.7651^27^Searing Hatchling^4460:5:5,5840:6:6,5841:11:11,6444:8:8,14768:1:1^
+4324^22^0^42^43^1445^0.4275^0.7525^22^Searing Whelp^3430:1:1,4402:2:2,4460:4:4,5840:9:9,5841:4:4,6444:5:5,8146:1:1,14255:1:1^
+4329^1^0^42^42^1445^0.4365^0.6659^1^Firemane Scout^^
+4345^3^0^40^41^1445^0.4233^0.7110^3^Drywallow Daggermaw^770:3:6,3667:2:2^
 4421^1^0^0^0^0^0.0000^0.0000^0^^5793:1:1,17008:1:1^
 4427^1^0^0^0^0^0.0000^0.0000^0^^2592:1:1^
 4435^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -291,6 +295,7 @@ GoldScout-export 11^ndic5zlpb73i^40
 @i^3399^Vulture Talon
 @i^3402^Soft Patch of Fur
 @i^3404^Buzzard Wing
+@i^3430^Sniper Rifle of the Bandit
 @i^3467^Dull Iron Key
 @i^3499^Burnished Gold Key
 @i^3601^Syndicate Missive
@@ -344,7 +349,9 @@ GoldScout-export 11^ndic5zlpb73i^40
 @i^4304^Thick Leather
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
+@i^4402^Small Flame Sac
 @i^4419^Scroll of Intellect III
+@i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
 @i^4495^Bloodstone Amulet
 @i^4538^Snapvine Watermelon
@@ -374,6 +381,8 @@ GoldScout-export 11^ndic5zlpb73i^40
 @i^5794^Salty Scorpid Venom
 @i^5795^Hardened Tortoise Shell
 @i^5801^Kraul Guano
+@i^5840^Searing Tongue
+@i^5841^Searing Heart
 @i^5843^Grenka's Claw
 @i^5844^Fragments of Rok'Alim
 @i^5848^Hollow Vulture Bone
@@ -403,6 +412,7 @@ GoldScout-export 11^ndic5zlpb73i^40
 @i^7475^Regal Cuffs of the Sorcerer
 @i^7975^Plans: Heavy Mithril Pants
 @i^7990^Plans: Heavy Mithril Helm
+@i^8146^Wicked Claw
 @i^8151^Flask of Mojo
 @i^8153^Wildvine
 @i^8746^Interlaced Cowl
@@ -431,10 +441,12 @@ GoldScout-export 11^ndic5zlpb73i^40
 @i^13137^Ironweaver
 @i^14133^Ritual Tunic of the Sorcerer
 @i^14210^Vital Cape of Stamina
+@i^14255^Lunar Belt of the Sorcerer
 @i^14566^Prospector's Pads
 @i^14583^Dokebi Gloves
 @i^14587^Dokebi Mantle
 @i^14763^Enduring Cape
+@i^14768^Ravager's Armor
 @i^15232^Hacking Cleaver of the Bandit
 @i^15269^Massive Battle Axe of the Boar
 @i^15285^Archer's Longbow
@@ -557,6 +569,7 @@ GoldScout-export 11^ndic5zlpb73i^40
 @q^3399^0:15:0
 @q^3402^0:15:0
 @q^3404^1:7:1
+@q^3430^2:2:0
 @q^3467^1:13:0
 @q^3499^1:13:0
 @q^3601^1:12:0
@@ -610,7 +623,9 @@ GoldScout-export 11^ndic5zlpb73i^40
 @q^4304^1:7:1
 @q^4306^1:7:1
 @q^4338^1:7:1
+@q^4402^1:7:1
 @q^4419^1:0:0
+@q^4460^0:15:0
 @q^4461^1:7:1
 @q^4495^1:12:0
 @q^4538^1:0:0
@@ -640,6 +655,8 @@ GoldScout-export 11^ndic5zlpb73i^40
 @q^5794^1:12:0
 @q^5795^1:12:0
 @q^5801^1:12:0
+@q^5840^1:12:0
+@q^5841^1:12:0
 @q^5843^1:12:0
 @q^5844^1:12:0
 @q^5848^1:12:0
@@ -669,6 +686,7 @@ GoldScout-export 11^ndic5zlpb73i^40
 @q^7475^2:4:0
 @q^7975^2:9:0
 @q^7990^2:9:0
+@q^8146^1:7:1
 @q^8151^1:7:1
 @q^8153^1:7:1
 @q^8746^0:4:0
@@ -697,10 +715,12 @@ GoldScout-export 11^ndic5zlpb73i^40
 @q^13137^3:2:0
 @q^14133^2:4:0
 @q^14210^2:4:0
+@q^14255^2:4:0
 @q^14566^2:4:0
 @q^14583^2:4:0
 @q^14587^2:4:0
 @q^14763^2:4:0
+@q^14768^2:4:0
 @q^15232^2:2:0
 @q^15269^2:2:0
 @q^15285^2:2:0
@@ -762,6 +782,7 @@ GoldScout-export 11^ndic5zlpb73i^40
 @m^1437^Wetlands
 @m^1441^Thousand Needles
 @m^1443^Desolace
+@m^1445^Dustwallow Marsh
 @m^2548^Riverglades
 @c^118^
 @c^724^
@@ -1687,6 +1708,10 @@ GoldScout-export 11^ndic5zlpb73i^40
 @a^4248^105:2,166:1
 @a^4249^122:1,123:1,170:1
 @a^4260^88:2
+@a^4323^268:1,288:6,289:1,308:15,328:4
+@a^4324^268:3,288:7,289:1,308:8,328:3
+@a^4329^268:1
+@a^4345^288:3
 @a^4458^86:1
 @a^4490^225:1
 @a^4499^102:1
@@ -1860,6 +1885,10 @@ GoldScout-export 11^ndic5zlpb73i^40
 @t^4248^3:271
 @t^4249^3:428
 @t^4260^2:144
+@t^4323^26:975
+@t^4324^22:665
+@t^4329^1:1
+@t^4345^3:69
 @t^4458^1:22
 @t^4490^1:29
 @t^4663^11:313
@@ -1917,5 +1946,8 @@ GoldScout-export 11^ndic5zlpb73i^40
 @s^4248^7^2319:4:4,4234:2:2,4235:1:1
 @s^4249^3^2319:2:2,4234:1:1
 @s^260325^1^4304:1:1
+@r^5797^rareelite
+@r^5798^rareelite
+@r^5799^rareelite
 @r^257034^rareelite
 @l^0^enUS
