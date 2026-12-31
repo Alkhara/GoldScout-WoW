@@ -1,4 +1,4 @@
-GoldScout-export 11^0g17vr08zf8h^7
+GoldScout-export 11^0g17vr08zf8h^8
 3242^8^0^13^14^1413^0.5721^0.2175^8^Zhevra Runner^3312:2:2,5086:4:4,5118:5:5,5119:1:1^
 3254^1^0^11^11^1413^0.5485^0.2354^1^Sunscale Lashtail^5062:1:1^
 3255^1^0^13^14^1413^0.5565^0.2103^1^Sunscale Screecher^5062:1:1^
@@ -42,6 +42,9 @@ GoldScout-export 11^0g17vr08zf8h^7
 5600^1^0^35^35^1443^0.7296^0.4668^1^Khan Dez'hepah^6066:1:1^
 11576^1^0^32^32^1443^0.3530^0.7297^1^Whirlwind Ripper^1725:1:1^
 13019^1^0^33^33^1443^0.5536^0.3001^1^Burning Blade Seer^20310:1:1^
+252664^6^0^10^11^2521^0.6477^0.3740^6^Al'Aketh Stormchaser^1501:1:1,2589:1:2,252022:1:2,252028:1:1,252030:1:2,252031:2:2,255663:1:1,258771:3:3,267474:1:2^
+252665^4^0^10^10^2521^0.6451^0.3663^4^Al'Aketh Footsoldier^1181:1:1,2589:1:2,252031:1:1,252032:1:1,255663:1:1,267474:1:1^
+253622^1^0^10^10^2521^0.6563^0.3544^1^Commander Haalien^1433:1:1,2589:1:1,252030:1:1^
 264079^4^0^27^28^1412^0.3399^0.1073^4^Gloomrise Hatchling^3167:4:4^
 264081^7^0^28^28^1412^0.3309^0.1010^7^Gloomrise Spinner^878:3:3,1081:3:3,1475:2:2,273181:3:3^
 264082^1^0^30^30^1412^0.3372^0.0684^1^Broodmother Valraxx^4306:1:1,273658:1:1^
@@ -53,9 +56,12 @@ GoldScout-export 11^0g17vr08zf8h^7
 @i^878^Fist-sized Spinneret
 @i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
+@i^1181^Scroll of Spirit
 @i^1419^Worn Leather Boots
+@i^1433^Patchwork Armor
 @i^1464^Buzzard Talon
 @i^1475^Small Venom Sac
+@i^1501^Calico Tunic
 @i^1513^Old Greatsword
 @i^1701^Curved Basilisk Claw
 @i^1702^Intact Basilisk Spine
@@ -105,8 +111,16 @@ GoldScout-export 11^0g17vr08zf8h^7
 @i^19938^Heavy Scorpid Leg
 @i^20310^Flayed Demon Skin
 @i^211247^Pattern: Phoenix Bindings
+@i^252022^Galestrider Jerky
+@i^252028^Fresh Gustberry Bread
+@i^252030^Pungent Skycheddar
+@i^252031^Crisp Spring Water
+@i^252032^Red Delicious Stormapple
 @i^254432^Carved Centaur Totem
+@i^255663^Windstone
+@i^258771^Al'Aketh Cultist's Ear
 @i^262889^Sealed Expert's Writ
+@i^267474^Galeswept Forestshroom
 @i^273001^Gloomrise Toxin Sample
 @i^273181^Crystalline Silk
 @i^273658^Bloody Parchment
@@ -115,9 +129,12 @@ GoldScout-export 11^0g17vr08zf8h^7
 @q^878^0:7:0
 @q^1081^1:7:1
 @q^1179^1:0:0
+@q^1181^1:0:0
 @q^1419^0:4:0
+@q^1433^0:4:0
 @q^1464^0:15:0
 @q^1475^1:7:1
+@q^1501^0:4:0
 @q^1513^0:2:0
 @q^1701^0:15:0
 @q^1702^0:15:0
@@ -167,8 +184,16 @@ GoldScout-export 11^0g17vr08zf8h^7
 @q^19938^0:15:0
 @q^20310^1:12:0
 @q^211247^2:9:0
+@q^252022^1:0:0
+@q^252028^1:0:0
+@q^252030^1:0:0
+@q^252031^1:0:0
+@q^252032^1:0:0
 @q^254432^2:15:0
+@q^255663^1:0:0
+@q^258771^1:15:0
 @q^262889^3:0:0
+@q^267474^1:0:0
 @q^273001^1:12:0
 @q^273181^1:12:0
 @q^273658^1:15:0
@@ -177,6 +202,7 @@ GoldScout-export 11^0g17vr08zf8h^7
 @m^1441^Thousand Needles
 @m^1443^Desolace
 @m^1445^Dustwallow Marsh
+@m^2521^Zephras Isle
 @c^118^
 @c^724^
 @c^733^
@@ -1747,6 +1773,9 @@ GoldScout-export 11^0g17vr08zf8h^7
 @a^5600^194:1
 @a^11576^287:1
 @a^13019^131:1
+@a^252664^152:3,153:3
+@a^252665^152:3,153:1
+@a^253622^153:1
 @a^264079^26:1,46:3
 @a^264081^26:3,46:4
 @a^264082^26:1
@@ -1783,6 +1812,9 @@ GoldScout-export 11^0g17vr08zf8h^7
 @t^4695^2:525
 @t^4728^1:83
 @t^13019^1:44
+@t^252664^6:149
+@t^252665^3:27
+@t^253622^1:9
 @t^264079^3:207
 @t^264081^7:447
 @t^264082^1:32
