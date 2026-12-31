@@ -1,6 +1,10 @@
-GoldScout-export 11^pzfrymw69mbu^7
+GoldScout-export 11^pzfrymw69mbu^8
 1767^13^0^12^13^1421^0.6596^0.1261^13^Vile Fin Shredder^730:2:2,1179:1:1,1505:1:1,4683:1:1,5523:5:5^
 1768^5^0^13^14^1421^0.6606^0.1261^5^Vile Fin Tidehunter^730:3:3,1734:1:1,3258:1:1,5523:2:2^
+1953^23^0^15^16^1421^0.7174^0.3668^23^Lake Skulker^785:1:1,858:1:1,1764:1:1,2079:1:1,2449:1:1,2452:1:1,3256:5:5,4605:1:1,15926:1:1^
+1954^7^0^16^17^1421^0.7318^0.3604^7^Elder Lake Skulker^765:1:1,858:1:1,1210:1:1,1790:1:1,3256:1:1,248682:1:1^
+1955^13^0^17^18^1421^0.7787^0.2669^13^Lake Creeper^785:1:1,1739:1:1,1788:1:1,3257:7:7,4605:1:1^
+1958^1^0^17^17^1421^0.7655^0.3191^1^Vile Fin Tidecaller^730:1:1^
 3560^1^0^18^19^1421^0.6856^0.1818^1^Healing Ward^^
 5649^2^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4338:1:1,8151:1:1^
 5650^2^0^0^0^0^0.0000^0.0000^0^^1520:1:1,1645:1:1,3963:1:1,4306:1:3,8151:1:1^
@@ -48,11 +52,24 @@ GoldScout-export 11^pzfrymw69mbu^7
 265271^1^0^0^0^0^0.0000^0.0000^0^^^
 265272^1^0^0^0^0^0.0000^0.0000^0^^15288:1:1^
 @i^730^Murloc Eye
+@i^765^Silverleaf
+@i^785^Mageroyal
+@i^858^Lesser Healing Potion
 @i^1179^Ice Cold Milk
+@i^1210^Shadowgem
 @i^1505^Warped Cloak
 @i^1520^Troll Sweat
 @i^1645^Moonberry Juice
 @i^1734^Worn Mail Gloves
+@i^1739^Laced Mail Boots
+@i^1764^Canvas Shoes
+@i^1788^Patched Leather Boots
+@i^1790^Patched Cloak
+@i^2079^Sergeant's Warhammer of Agility
+@i^2449^Earthroot
+@i^2452^Swiftthistle
+@i^3256^Lake Skulker Moss
+@i^3257^Lake Creeper Moss
 @i^3258^Hardened Tumor
 @i^3943^Crochet Vest
 @i^3949^Twill Pants
@@ -63,6 +80,7 @@ GoldScout-export 11^pzfrymw69mbu^7
 @i^4580^Sabertooth Fang
 @i^4581^Patch of Fine Fur
 @i^4599^Cured Ham Steak
+@i^4605^Red-speckled Mushroom
 @i^4607^Delicious Cave Mold
 @i^4683^Spellbinder Cloak
 @i^4787^Burning Pitch
@@ -94,6 +112,7 @@ GoldScout-export 11^pzfrymw69mbu^7
 @i^15420^Ironfeather
 @i^15437^Supreme Cape of the Gorilla
 @i^15620^Gryphon Mail Bracelets of the Falcon
+@i^15926^Spellbinder Orb
 @i^16690^Devout Robe
 @i^18082^Zum'rah's Vexing Cane
 @i^18083^Jumanza Grips
@@ -101,6 +120,7 @@ GoldScout-export 11^pzfrymw69mbu^7
 @i^18422^Head of Onyxia
 @i^20763^Broken Weapon
 @i^22253^Tome of the Lost
+@i^248682^Waylaid Crate: Apprentice Herbs
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248713^Waylaid Crate: Artisan Parts
@@ -121,11 +141,24 @@ GoldScout-export 11^pzfrymw69mbu^7
 @i^278497^Cord of Ancient Burden
 @i^281015^Scroll: DOST OREM
 @q^730^1:7:1
+@q^765^1:7:1
+@q^785^1:7:1
+@q^858^1:0:0
 @q^1179^1:0:0
+@q^1210^2:7:1
 @q^1505^0:4:0
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^1734^0:4:0
+@q^1739^0:4:0
+@q^1764^0:4:0
+@q^1788^0:4:0
+@q^1790^0:4:0
+@q^2079^2:2:0
+@q^2449^1:7:1
+@q^2452^1:7:1
+@q^3256^1:12:0
+@q^3257^1:12:0
 @q^3258^1:12:0
 @q^3943^0:4:0
 @q^3949^0:4:0
@@ -136,6 +169,7 @@ GoldScout-export 11^pzfrymw69mbu^7
 @q^4580^0:15:0
 @q^4581^0:15:0
 @q^4599^1:0:0
+@q^4605^1:0:0
 @q^4607^1:0:0
 @q^4683^1:4:0
 @q^4787^0:15:0
@@ -167,6 +201,7 @@ GoldScout-export 11^pzfrymw69mbu^7
 @q^15420^1:7:1
 @q^15437^2:4:0
 @q^15620^2:4:0
+@q^15926^2:4:0
 @q^16690^3:4:0
 @q^18082^3:2:0
 @q^18083^3:4:0
@@ -174,6 +209,7 @@ GoldScout-export 11^pzfrymw69mbu^7
 @q^18422^4:12:0
 @q^20763^0:15:0
 @q^22253^3:4:0
+@q^248682^1:0:1
 @q^248693^1:0:1
 @q^248699^1:0:1
 @q^248713^2:0:1
@@ -1029,6 +1065,10 @@ GoldScout-export 11^pzfrymw69mbu^7
 @c^286152^
 @a^1767^53:13
 @a^1768^53:5
+@a^1953^154:23
+@a^1954^135:1,154:6
+@a^1955^95:2,115:11
+@a^1958^135:1
 @a^3560^73:1
 @a^6512^88:1,107:1,127:1
 @a^6519^88:1
@@ -1039,6 +1079,10 @@ GoldScout-export 11^pzfrymw69mbu^7
 @a^249551^175:1
 @t^1767^12:47
 @t^1768^5:172
+@t^1953^22:516
+@t^1954^7:223
+@t^1955^13:316
+@t^1958^1:110
 @t^3560^1:50
 @t^6512^3:178
 @t^6559^3:79
