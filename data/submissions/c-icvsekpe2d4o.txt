@@ -1,4 +1,4 @@
-GoldScout-export 11^icvsekpe2d4o^14
+GoldScout-export 11^icvsekpe2d4o^15
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13953:1:1,16727:1:1,272023:1:1^
 3099^7^0^6^7^1411^0.5496^0.6248^7^Dire Mottled Boar^769:7:7,771:1:1,3171:2:2^
 3125^9^0^5^6^1411^0.5520^0.6598^9^Clattering Scorpid^4872:1:1,5466:8:8^
@@ -140,6 +140,8 @@ GoldScout-export 11^icvsekpe2d4o^14
 14351^1^0^0^0^0^0.0000^0.0000^0^^21982:1:1^
 14354^1^0^0^0^0^0.0000^0.0000^0^^18249:1:1,18267:1:1^
 16059^1^0^0^0^0^0.0000^0.0000^0^^22047:1:1^
+244525^5^0^55^56^2482^0.6468^0.7030^5^Hyjal Bear^11408:1:1,11409:2:2,249796:2:2^
+248395^24^0^55^56^2482^0.6549^0.7149^24^Tainted Shrubbery^3357:1:1,3975:1:1,3987:1:1,8753:1:1,8766:2:2,8948:3:3,10286:10:10,12803:1:1,13446:2:2,13467:1:1,13819:1:1,13824:1:1,15936:1:1,256037:1:1^
 250070^1^0^0^0^0^0.0000^0.0000^0^^278417:1:1,278421:1:1^
 250075^1^0^0^0^0^0.0000^0.0000^0^^278431:1:1,278438:1:1^
 250076^1^0^0^0^0^0.0000^0.0000^0^^278217:1:1,278238:1:1^
@@ -188,11 +190,14 @@ GoldScout-export 11^icvsekpe2d4o^14
 @i^2589^Linen Cloth
 @i^2650^Flimsy Chain Boots
 @i^3171^Broken Boar Tusk
+@i^3357^Liferoot
 @i^3914^Journeyman's Backpack
 @i^3947^Twill Cloak
 @i^3948^Twill Gloves
 @i^3951^Twill Vest
+@i^3975^Smooth Leather Shoulderpads
 @i^3976^Smooth Leather Armor
+@i^3987^Deflecting Tower
 @i^4304^Thick Leather
 @i^4337^Thick Spider's Silk
 @i^4557^Fiery Gland
@@ -252,6 +257,8 @@ GoldScout-export 11^icvsekpe2d4o^14
 @i^10390^Hyperion Pauldrons of the Champion
 @i^10605^Schematic: Spellpower Goggles Xtreme
 @i^11078^Relic Coffer Key
+@i^11408^Bear Jaw
+@i^11409^Bear Flank
 @i^12016^Jungle Ring of Intellect
 @i^12017^Prismatic Band of the Whale
 @i^12026^Quicksilver Pendant of Strength
@@ -265,6 +272,7 @@ GoldScout-export 11^icvsekpe2d4o^14
 @i^12609^Polychromatic Visionwrap
 @i^12735^Frayed Abomination Stitching
 @i^12753^Skin of Shadow
+@i^12803^Living Essence
 @i^12811^Righteous Orb
 @i^12833^Plans: Hammer of the Titans
 @i^12840^Minion's Scourgestone
@@ -293,6 +301,7 @@ GoldScout-export 11^icvsekpe2d4o^14
 @i^13405^Wailing Nightbane Pauldrons
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
+@i^13467^Icecap
 @i^13508^Eye of Arachnida
 @i^13514^Wail of the Banshee
 @i^13527^Lavawalker Greaves
@@ -328,6 +337,7 @@ GoldScout-export 11^icvsekpe2d4o^14
 @i^15667^Impenetrable Wall of the Whale
 @i^15669^Magnificent Breastplate of the Bandit
 @i^15765^Pattern: Runic Leather Pants
+@i^15936^Duskwoven Branch of the Channeler
 @i^15939^Councillor's Scepter of the Physician
 @i^16669^Pauldrons of Elements
 @i^16681^Beaststalker's Bindings
@@ -394,8 +404,10 @@ GoldScout-export 11^icvsekpe2d4o^14
 @i^249428^Pristine Hide
 @i^249429^Pristine Scale
 @i^249520^Formula: Molten Heart of the Mountain
+@i^249796^Hyjal Berries
 @i^251452^Plans: Martyr's Legplates
 @i^254140^Pattern: Bottomless Reagent Bag
+@i^256037^Grass Clippings
 @i^262890^Sealed Artisan's Writ
 @i^272023^Headmaster's Records
 @i^272024^Grain Shipment Records
@@ -449,11 +461,14 @@ GoldScout-export 11^icvsekpe2d4o^14
 @q^2589^1:7:1
 @q^2650^0:4:0
 @q^3171^0:15:0
+@q^3357^1:7:1
 @q^3914^1:1:0
 @q^3947^0:4:0
 @q^3948^0:4:0
 @q^3951^0:4:0
+@q^3975^0:4:0
 @q^3976^0:4:0
+@q^3987^0:4:0
 @q^4304^1:7:1
 @q^4337^1:7:1
 @q^4557^0:15:0
@@ -513,6 +528,8 @@ GoldScout-export 11^icvsekpe2d4o^14
 @q^10390^2:4:0
 @q^10605^3:9:0
 @q^11078^1:13:0
+@q^11408^0:15:0
+@q^11409^0:15:0
 @q^12016^2:4:0
 @q^12017^2:4:0
 @q^12026^2:4:0
@@ -526,6 +543,7 @@ GoldScout-export 11^icvsekpe2d4o^14
 @q^12609^3:4:0
 @q^12735^2:12:0
 @q^12753^2:12:0
+@q^12803^2:7:1
 @q^12811^2:7:1
 @q^12833^3:9:0
 @q^12840^1:12:0
@@ -554,6 +572,7 @@ GoldScout-export 11^icvsekpe2d4o^14
 @q^13405^3:4:0
 @q^13444^1:0:0
 @q^13446^1:0:0
+@q^13467^1:7:1
 @q^13508^2:0:0
 @q^13514^2:0:0
 @q^13527^3:4:0
@@ -589,6 +608,7 @@ GoldScout-export 11^icvsekpe2d4o^14
 @q^15667^2:4:0
 @q^15669^2:4:0
 @q^15765^2:9:0
+@q^15936^2:4:0
 @q^15939^2:4:0
 @q^16669^3:4:0
 @q^16681^3:4:0
@@ -655,8 +675,10 @@ GoldScout-export 11^icvsekpe2d4o^14
 @q^249428^2:7:1
 @q^249429^2:7:1
 @q^249520^3:9:0
+@q^249796^1:0:0
 @q^251452^4:9:0
 @q^254140^2:9:0
+@q^256037^0:15:0
 @q^262890^3:0:0
 @q^272023^3:12:0
 @q^272024^3:12:0
@@ -706,6 +728,7 @@ GoldScout-export 11^icvsekpe2d4o^14
 @m^1454^Orgrimmar
 @m^1456^Thunder Bluff
 @m^1459^Alterac Valley
+@m^2482^Mount Hyjal
 @c^2300^
 @c^2302^
 @c^2303^
@@ -1313,6 +1336,8 @@ GoldScout-export 11^icvsekpe2d4o^14
 @a^8598^172:1
 @a^11443^112:1
 @a^11744^83:2,84:2,103:10,104:7,123:5
+@a^244525^272:1,273:1,291:1,293:2
+@a^248395^272:2,273:6,291:4,292:1,293:3,294:6,311:2
 @a^270451^274:1
 @t^3099^7:253
 @t^3125^8:338
@@ -1322,6 +1347,8 @@ GoldScout-export 11^icvsekpe2d4o^14
 @t^7138^4:742
 @t^7139^17:1461
 @t^11744^24:3799
+@t^244525^5:284
+@t^248395^23:2831
 @f^1454^0^7^139^6289:4:4,6291:3:3^134:7
 @f^1456^0^2^138^6289:2:2^228:2
 @s^8598^1^8170:1:1
@@ -1338,6 +1365,7 @@ GoldScout-export 11^icvsekpe2d4o^14
 @s^10678^7^4304:1:1,8165:1:1,8170:5:5
 @s^10683^1^8170:1:2
 @s^13036^8^4304:1:2,8170:7:13
+@s^244525^15^8170:9:9,248825:5:5,249428:1:2
 @s^249491^1^8170:1:1
 @s^266590^2^8171:1:1,248825:1:2
 @s^266592^5^8170:2:2,8171:1:2,248825:2:3
