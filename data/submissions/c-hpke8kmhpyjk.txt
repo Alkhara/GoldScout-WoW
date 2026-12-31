@@ -1,4 +1,4 @@
-GoldScout-export 11^hpke8kmhpyjk^31
+GoldScout-export 11^hpke8kmhpyjk^32
 544^4^0^21^22^1433^0.7603^0.5883^4^Murloc Nightcrawler^730:2:2,1468:3:3,5523:1:1,5784:2:2,17057:3:3^
 545^2^0^19^20^1433^0.7618^0.5895^2^Murloc Tidecaller^730:1:1,1468:2:2,5784:1:1^
 587^2^0^33^34^1434^0.3369^0.1710^2^Bloodscalp Warrior^1519:1:1^
@@ -17,6 +17,9 @@ GoldScout-export 11^hpke8kmhpyjk^31
 1152^5^0^35^36^1434^0.4041^0.2012^5^Snapjaw Crocolisk^770:2:2,3667:2:2,4104:5:5,12037:2:2^
 1553^1^0^6^7^1420^0.6090^0.6054^1^Greater Duskbat^^
 1853^6^0^0^0^0^0.0000^0.0000^0^^12843:5:5,13398:1:1,13951:2:2,13953:1:1,14514:2:2,16698:1:1,16707:2:2,16720:1:1,16731:1:1,22433:1:1,274964:1:1^
+2248^8^0^30^31^1424^0.4495^0.3167^8^Cave Yeti^1711:1:1^
+2249^11^0^31^32^1424^0.4434^0.2845^11^Ferocious Yeti^3784:1:1^
+2251^3^0^33^34^1416^0.3755^0.6682^3^Giant Yeti^^
 3226^1^0^11^11^1411^0.3731^0.2586^1^Corrupted Scorpid^4872:1:1^
 3975^2^0^0^0^0^0.0000^0.0000^0^^7718:1:1,7719:1:1^
 3976^1^0^0^0^0^0.0000^0.0000^0^^7723:1:1^
@@ -342,6 +345,7 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @i^1707^Stormwind Brie
 @i^1708^Sweet Nectar
 @i^1710^Greater Healing Potion
+@i^1711^Scroll of Stamina II
 @i^2319^Medium Leather
 @i^2450^Briarthorn
 @i^2592^Wool Cloth
@@ -356,6 +360,7 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @i^3667^Tender Crocolisk Meat
 @i^3778^Taut Compound Bow
 @i^3782^Large War Club
+@i^3784^Metal Stave
 @i^3795^Interlaced Cloak
 @i^3796^Interlaced Gloves
 @i^3797^Interlaced Pants
@@ -750,6 +755,7 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @i^248710^Waylaid Crate: Expert Parts
 @i^248711^Waylaid Crate: Artisan Fabrics
 @i^248712^Waylaid Crate: Artisan Ingots
+@i^249428^Pristine Hide
 @i^249520^Formula: Molten Heart of the Mountain
 @i^249521^Formula: Dormant Heart of the Mountain
 @i^251524^Whimsyfin
@@ -830,6 +836,7 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @q^1707^1:0:0
 @q^1708^1:0:0
 @q^1710^1:0:0
+@q^1711^1:0:0
 @q^2319^1:7:1
 @q^2450^1:7:1
 @q^2592^1:7:1
@@ -844,6 +851,7 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @q^3667^1:7:1
 @q^3778^0:2:0
 @q^3782^0:2:0
+@q^3784^0:2:0
 @q^3795^0:4:0
 @q^3796^0:4:0
 @q^3797^0:4:0
@@ -1238,6 +1246,7 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @q^248710^2:0:1
 @q^248711^2:0:1
 @q^248712^2:0:1
+@q^249428^2:7:1
 @q^249520^3:9:0
 @q^249521^3:9:0
 @q^251524^1:7:1
@@ -1304,8 +1313,10 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @m^1411^Durotar
 @m^1413^The Barrens
 @m^1414^Kalimdor
+@m^1416^Alterac Mountains
 @m^1420^Tirisfal Glades
 @m^1423^Eastern Plaguelands
+@m^1424^Hillsbrad Foothills
 @m^1433^Redridge Mountains
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
@@ -2117,6 +2128,9 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @a^1097^68:4
 @a^1152^68:2,87:1,88:2
 @a^1553^252:1
+@a^2248^128:3,129:5
+@a^2249^108:6,109:4,128:1
+@a^2251^267:3
 @a^3226^107:1
 @a^4007^251:1
 @a^4009^252:1
@@ -2132,6 +2146,9 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @t^694^1:351
 @t^772^2:84
 @t^1096^7:285
+@t^2248^7:270
+@t^2249^11:335
+@t^2251^2:54
 @t^4009^1:199
 @t^8534^1:119
 @t^11744^23:3092
@@ -2147,6 +2164,9 @@ GoldScout-export 11^hpke8kmhpyjk^31
 @s^686^3^2319:1:1,4234:2:2
 @s^721^1^2934:1:1
 @s^729^1^4234:1:1
+@s^2248^9^2319:7:7,4234:2:2
+@s^2249^15^2319:5:5,4232:1:1,4234:8:8,249428:1:2
+@s^2251^3^2319:1:1,4234:2:2
 @s^7333^1^2319:1:1
 @s^7334^1^4234:1:1
 @l^0^enUS
