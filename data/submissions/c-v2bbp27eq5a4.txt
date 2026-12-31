@@ -1,4 +1,11 @@
-GoldScout-export 11^v2bbp27eq5a4^8
+GoldScout-export 11^v2bbp27eq5a4^9
+1131^1^0^8^8^1426^0.4902^0.4423^1^Winter Wolf^2672:1:1^
+1161^6^0^11^12^1432^0.2695^0.4927^6^Stonesplinter Trogg^2589:2:2^
+1162^6^0^11^12^1432^0.2642^0.4836^6^Stonesplinter Scout^2268:1:1,2287:1:1,2589:1:1^
+1173^2^0^10^11^1432^0.2678^0.4325^2^Tunnel Rat Scout^2589:1:1^
+1176^7^0^11^12^1432^0.2614^0.4327^7^Tunnel Rat Forager^2589:3:6,4537:1:1^
+1195^1^0^11^11^1432^0.2970^0.4960^1^Forest Lurker^3174:1:1^
+1202^2^0^11^12^1432^0.2631^0.4356^2^Tunnel Rat Kobold^2589:1:3,2778:1:1^
 1793^2^0^54^55^1422^0.5439^0.6539^2^Rotting Ghoul^8948:1:1,12840:1:1,14047:1:2^
 1796^3^0^55^56^1422^0.5438^0.6699^3^Freezing Ghoul^6530:1:1^
 1802^29^0^56^58^1422^0.6292^0.5823^29^Hungering Wraith^8766:1:1,8948:2:2,10119:1:1,12840:3:3,14047:14:32,262890:1:1^
@@ -64,12 +71,20 @@ GoldScout-export 11^v2bbp27eq5a4^8
 265272^2^0^0^0^0^0.0000^0.0000^0^^5760:1:1,14966:1:1^
 272317^1^0^0^0^1414^0.0000^0.0000^0^^4552:1:1,7912:1:1,281016:1:1^
 272561^1^0^0^0^1414^0.0000^0.0000^0^^280026:1:1^
+@i^2268^Stonesplinter Blade
+@i^2287^Haunch of Meat
+@i^2589^Linen Cloth
+@i^2672^Stringy Wolf Meat
+@i^2778^Cheap Blunderbuss
+@i^2934^Ruined Leather Scraps
+@i^3174^Spider Ichor
 @i^3947^Twill Cloak
 @i^3948^Twill Gloves
 @i^3969^Smooth Leather Belt
 @i^3990^Crested Buckler
 @i^3994^Laminated Scale Bracers
 @i^4425^Scroll of Agility III
+@i^4537^Tel'Abim Banana
 @i^4552^Smooth Stone Chip
 @i^4587^Tribal Raptor Feathers
 @i^4588^Pristine Raptor Skull
@@ -158,12 +173,20 @@ GoldScout-export 11^v2bbp27eq5a4^8
 @i^280206^Abysswalker Greathammer
 @i^281015^Scroll: DOST OREM
 @i^281016^Scroll: FORGOT HOOF THUD
+@q^2268^1:2:0
+@q^2287^1:0:0
+@q^2589^1:7:1
+@q^2672^1:7:1
+@q^2778^0:2:0
+@q^2934^1:7:1
+@q^3174^1:7:1
 @q^3947^0:4:0
 @q^3948^0:4:0
 @q^3969^0:4:0
 @q^3990^0:4:0
 @q^3994^0:4:0
 @q^4425^1:0:0
+@q^4537^1:0:0
 @q^4552^0:15:0
 @q^4587^0:15:0
 @q^4588^0:15:0
@@ -255,7 +278,9 @@ GoldScout-export 11^v2bbp27eq5a4^8
 @m^1414^Kalimdor
 @m^1422^Western Plaguelands
 @m^1423^Eastern Plaguelands
+@m^1426^Dun Morogh
 @m^1430^Deadwind Pass
+@m^1432^Loch Modan
 @m^1451^Silithus
 @c^4357^
 @c^4358^
@@ -611,6 +636,13 @@ GoldScout-export 11^v2bbp27eq5a4^8
 @c^285276^
 @c^285277^
 @c^285278^
+@a^1131^169:1
+@a^1161^185:4,205:2
+@a^1162^185:6
+@a^1173^165:1,185:1
+@a^1176^165:7
+@a^1195^185:1
+@a^1202^165:2
 @a^1793^250:1,270:1
 @a^1796^270:3
 @a^1802^232:29
@@ -641,6 +673,11 @@ GoldScout-export 11^v2bbp27eq5a4^8
 @a^11744^63:1,64:1,83:2,84:2,85:1,103:4,104:2
 @a^11746^24:1,44:21,45:2,63:2,64:15,65:1
 @a^12128^91:1
+@t^1161^6:110
+@t^1162^6:124
+@t^1173^2:92
+@t^1176^7:61
+@t^1202^2:26
 @t^1793^2:203
 @t^1796^2:25
 @t^1802^29:846
@@ -671,4 +708,5 @@ GoldScout-export 11^v2bbp27eq5a4^8
 @t^11744^11:1332
 @t^11746^42:2071
 @t^12128^1:14
+@s^1131^1^2934:1:1
 @l^0^enUS
