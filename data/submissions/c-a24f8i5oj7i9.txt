@@ -1,4 +1,4 @@
-GoldScout-export 11^a24f8i5oj7i9^51
+GoldScout-export 11^a24f8i5oj7i9^52
 6^10^0^1^2^1429^0.4896^0.3719^10^Alimaña kóbold^159:1:1,755:4:4,1377:1:1,2589:1:1,2651:1:1,4536:2:2,247834:1:1^
 30^1^0^5^6^1429^0.4067^0.7903^1^Araña del bosque^5465:1:1^
 36^8^0^11^12^1436^0.5562^0.3521^8^Gólem de la cosecha^732:5:5,814:5:5,816:1:1,1274:3:3,1502:1:1^
@@ -12,7 +12,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 97^6^0^8^9^1429^0.5399^0.5982^6^Cachorro Zarparrío^159:1:1,1415:1:1,2589:2:3^
 103^1^0^5^5^1429^0.5691^0.4734^1^Garrick Piesuaves^182:1:1,2589:1:1^
 113^16^0^5^6^1429^0.4176^0.8370^16^Jabalí Colmipétreo^769:10:10,771:4:4,3171:2:2,286215:6:6^
-114^13^0^14^15^1436^0.5270^0.3342^13^Vigía de la cosecha^732:2:2,814:2:2,1274:5:5,1512:2:2,4359:1:1,4361:1:1,255007:3:3,255010:1:1^
+114^35^0^14^15^1436^0.4789^0.3461^35^Vigía de la cosecha^732:9:9,814:9:9,1274:10:10,1495:1:1,1512:2:2,1730:1:1,2778:1:1,3375:1:1,4359:2:2,4361:3:3,4569:1:1,6547:1:1,255007:11:11,255010:4:4^
 116^32^0^8^9^1429^0.5110^0.7134^32^Bandida Defias^118:2:2,159:1:1,1019:6:6,1420:1:1,1431:2:2,2070:3:3,2589:11:17,2644:1:1,3013:1:1^
 118^13^0^9^10^1429^0.7770^0.7593^13^Merodeador^768:1:1,777:2:2,2672:8:8,3299:4:4,3300:2:2^
 199^7^0^10^11^1436^0.5711^0.3232^7^Desgarrador joven^555:3:3,729:3:3,3399:2:2,4757:2:2,6889:3:3,7096:1:1,7097:1:1,9754:1:1^
@@ -592,6 +592,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @i^1429^Capa de retales
 @i^1431^Pantalones de retales
 @i^1476^Extremidad de araña partida
+@i^1495^Zapatos de percal
 @i^1498^Guantes de percal
 @i^1502^Cinturón de cuero combado
 @i^1507^Pantalones de cuero combados
@@ -602,6 +603,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @i^1645^Zumo de baya lunar
 @i^1688^Cola blanda larga
 @i^1702^Espina de basilisco intacta
+@i^1730^Cinturón de malla desgastado
 @i^1735^Pantalones de malla desgastados
 @i^1931^Garra de gnoll enorme
 @i^1972^Escrituras de los Páramos de Poniente
@@ -625,6 +627,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @i^2773^Arco corto rajado
 @i^2774^Trabuco cubierto de herrumbre
 @i^2777^Arco corto débil
+@i^2778^Trabuco barato
 @i^2799^Colmillo de gorila
 @i^2835^Piedra férrea
 @i^2979^Botas de veterano
@@ -703,7 +706,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @i^4557^Glándula ígnea
 @i^4558^Barrica vacía
 @i^4560^Cimitarra fina
-@i^4569^Martillo acérrimo del águila
+@i^4569^Martillo acérrimo del jabalí
 @i^4581^Parche de pelaje refinado
 @i^4583^Melena espesa
 @i^4584^Pata de trofeo grande
@@ -747,6 +750,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @i^6444^Lengua bífida
 @i^6507^Brazales de infantería
 @i^6530^Reptadores nocturnos
+@i^6547^Guanteletes de Soldado del jabalí
 @i^6810^Gargantilla de Surena
 @i^6826^Escama luminosa
 @i^6889^Huevo pequeño
@@ -1239,6 +1243,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @q^1429^0:4:0
 @q^1431^0:4:0
 @q^1476^0:15:0
+@q^1495^0:4:0
 @q^1498^0:4:0
 @q^1502^0:4:0
 @q^1507^0:4:0
@@ -1249,6 +1254,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @q^1645^1:0:0
 @q^1688^0:15:0
 @q^1702^0:15:0
+@q^1730^0:4:0
 @q^1735^0:4:0
 @q^1931^1:12:0
 @q^1972^1:12:0
@@ -1272,6 +1278,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @q^2773^0:2:0
 @q^2774^0:2:0
 @q^2777^0:2:0
+@q^2778^0:2:0
 @q^2799^1:12:0
 @q^2835^1:7:1
 @q^2979^1:4:0
@@ -1394,6 +1401,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @q^6444^0:15:0
 @q^6507^1:4:0
 @q^6530^1:0:0
+@q^6547^2:4:0
 @q^6810^1:12:0
 @q^6826^0:15:0
 @q^6889^1:7:1
@@ -3025,7 +3033,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @a^97^173:1,193:3,345:2
 @a^103^191:1
 @a^113^268:2,308:1,328:2,348:11
-@a^114^130:8,131:1,148:2,150:1,151:1
+@a^114^128:4,129:3,130:8,131:1,148:9,149:8,150:1,151:1
 @a^116^224:5,225:7,289:1,313:6,314:8,329:1,330:2,333:2
 @a^118^254:2,295:2,315:5,316:2,317:1,336:1
 @a^199^91:1,110:1,112:1,132:2,150:1,170:1
@@ -3317,7 +3325,7 @@ GoldScout-export 11^a24f8i5oj7i9^51
 @t^97^6:146
 @t^103^1:2
 @t^113^15:858
-@t^114^13:616
+@t^114^34:1029
 @t^116^30:460
 @t^118^10:182
 @t^199^7:277
