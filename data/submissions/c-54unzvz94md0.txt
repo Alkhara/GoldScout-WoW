@@ -1,4 +1,4 @@
-GoldScout-export 11^54unzvz94md0^90
+GoldScout-export 11^54unzvz94md0^91
 3^8^0^24^25^1431^0.2304^0.3764^8^Flesh Eater^1129:4:4,2589:1:3,6530:1:1^
 48^11^0^21^22^1431^0.7913^0.7022^11^Skeletal Warrior^2378:2:2,2589:2:5,2592:4:5,2765:1:1,7554:1:1,251336:1:1^
 94^2^0^5^6^1429^0.4169^0.5336^2^Defias Cutpurse^1369:1:1^
@@ -486,8 +486,11 @@ GoldScout-export 11^54unzvz94md0^90
 6377^1^0^48^48^1447^0.4170^0.3004^1^Thunderhead Stagwing^10450:1:1^
 6427^2^0^0^0^0^0.0000^0.0000^0^^4306:2:4^
 6487^1^0^0^0^0^0.0000^0.0000^0^^274294:1:1^
-6517^1^0^50^51^1449^0.4876^0.3625^1^Tar Beast^10286:1:1,11834:1:1^
-6527^1^0^51^51^1449^0.4909^0.3301^1^Tar Creeper^11018:1:1,13443:1:1^
+6517^2^0^50^51^1449^0.4891^0.3489^2^Tar Beast^10286:1:1,11018:1:1,11834:2:2^
+6518^1^0^53^53^1449^0.4736^0.1991^1^Tar Lurker^10286:1:1,11116:1:1^
+6520^1^0^53^54^1449^0.5102^0.4940^1^Scorching Elemental^8272:1:1,11829:1:1^
+6521^4^0^54^55^1449^0.5150^0.4892^4^Living Blaze^4787:3:3,11829:4:4,248695:1:1^
+6527^2^0^51^52^1449^0.4892^0.3271^2^Tar Creeper^11018:1:1,13443:1:1^
 6547^1^0^0^0^0^0.0000^0.0000^0^^2219:1:1^
 6557^1^0^52^52^1449^0.5700^0.4398^1^Primal Ooze^11018:1:1,20767:1:1^
 6575^14^0^0^0^0^0.0000^0.0000^0^^1782:1:1,3186:1:1,4072:1:1,4306:5:8^
@@ -1261,6 +1264,7 @@ GoldScout-export 11^54unzvz94md0^90
 @i^8153^Wildvine
 @i^8159^Jouster's Girdle
 @i^8168^Jet Black Feather
+@i^8272^Ebonhold Shoulderpads
 @i^8395^Pattern: Tough Scorpid Breastplate
 @i^8428^Laden Dew Gland
 @i^8430^Empty Dew Gland
@@ -1349,6 +1353,7 @@ GoldScout-export 11^54unzvz94md0^90
 @i^10801^Slitherscale Boots
 @i^11018^Un'Goro Soil
 @i^11039^Formula: Enchant Cloak - Minor Agility
+@i^11116^A Mangled Journal
 @i^11386^Squishy Basilisk Eye
 @i^11387^Basilisk Heart
 @i^11391^Spined Bat Wing
@@ -1361,6 +1366,7 @@ GoldScout-export 11^54unzvz94md0^90
 @i^11411^Large Bear Bone
 @i^11416^Delicate Ribcage
 @i^11418^Hollow Wing Bone
+@i^11829^Un'Goro Ash
 @i^11834^Super Sticky Tar
 @i^11972^Carnelian Loop of the Eagle
 @i^12008^Savannah Ring of Regeneration
@@ -1504,6 +1510,7 @@ GoldScout-export 11^54unzvz94md0^90
 @i^248692^Waylaid Crate: Expert Ore
 @i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
+@i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248697^Waylaid Crate: Artisan Ore
 @i^248699^Waylaid Crate: Artisan Curiosities
 @i^248703^Waylaid Crate: Apprentice Ingots
@@ -2105,6 +2112,7 @@ GoldScout-export 11^54unzvz94md0^90
 @q^8153^1:7:1
 @q^8159^2:4:0
 @q^8168^1:7:1
+@q^8272^2:4:0
 @q^8395^2:9:0
 @q^8428^1:12:0
 @q^8430^0:15:0
@@ -2193,6 +2201,7 @@ GoldScout-export 11^54unzvz94md0^90
 @q^10801^3:4:0
 @q^11018^1:12:0
 @q^11039^2:9:0
+@q^11116^2:15:0
 @q^11386^0:15:0
 @q^11387^0:15:0
 @q^11391^0:15:0
@@ -2205,6 +2214,7 @@ GoldScout-export 11^54unzvz94md0^90
 @q^11411^0:2:0
 @q^11416^0:15:0
 @q^11418^0:15:0
+@q^11829^1:12:0
 @q^11834^1:12:0
 @q^11972^2:4:0
 @q^12008^2:4:0
@@ -2348,6 +2358,7 @@ GoldScout-export 11^54unzvz94md0^90
 @q^248692^1:0:1
 @q^248693^1:0:1
 @q^248694^1:0:1
+@q^248695^1:0:1
 @q^248697^1:0:1
 @q^248699^1:0:1
 @q^248703^2:0:1
@@ -3488,8 +3499,11 @@ GoldScout-export 11^54unzvz94md0^90
 @a^6350^291:1,292:1,314:1,353:1
 @a^6351^291:2
 @a^6377^128:1
-@a^6517^149:1
-@a^6527^129:1
+@a^6517^129:1,149:1
+@a^6518^69:1
+@a^6520^190:1
+@a^6521^190:3,210:1
+@a^6527^129:2
 @a^6557^171:1
 @a^6733^172:1
 @a^7036^152:1
@@ -3827,8 +3841,10 @@ GoldScout-export 11^54unzvz94md0^90
 @t^6350^4:644
 @t^6351^2:130
 @t^6377^1:167
-@t^6517^1:161
-@t^6527^1:67
+@t^6517^2:203
+@t^6520^1:31
+@t^6521^3:145
+@t^6527^2:222
 @t^6733^1:183
 @t^7092^11:604
 @t^7113^1:170

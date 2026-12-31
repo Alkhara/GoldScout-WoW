@@ -1,4 +1,4 @@
-GoldScout-export 11^1srexrtxw1a0^65
+GoldScout-export 11^1srexrtxw1a0^66
 6^22^0^1^2^1429^0.4941^0.3620^22^Kobold Vermin^159:1:1,755:5:5,1366:2:2,1370:1:1,1376:1:1,1378:1:1,2589:8:8,2650:1:1,2653:1:1,4536:1:1,247834:1:1,247839:7:7^
 30^2^0^5^5^1429^0.3930^0.6971^2^Forest Spider^1476:2:2,2590:1:1^
 36^13^0^11^12^1436^0.5082^0.3363^13^Harvest Golem^732:4:4,814:3:3,816:1:1,1274:5:5,211780:1:1,255007:5:5,255010:1:1^
@@ -68,6 +68,10 @@ GoldScout-export 11^1srexrtxw1a0^65
 1115^8^0^8^9^1426^0.7136^0.5330^8^Rockjaw Skullthumper^117:1:1,1415:1:1,3200:1:1,3370:1:1,268548:1:1^
 1116^8^0^9^10^1426^0.7593^0.5809^8^Rockjaw Ambusher^117:1:1,118:1:1,159:2:2,1414:1:1,2589:2:2,2591:1:1,2648:1:1,211785:1:1,267415:7:18^
 1117^10^0^9^10^1426^0.7266^0.5351^10^Rockjaw Bonesnapper^117:1:1,1425:1:1,1429:1:1,2589:3:4,2591:2:2,2642:1:1,4663:1:1^
+1121^6^0^8^9^1426^0.2344^0.5201^6^Frostmane Snowstrider^^
+1122^11^0^9^10^1426^0.2218^0.5287^11^Frostmane Hideskinner^159:1:1,774:1:1,2589:2:3,4563:1:1,4659:1:1,15925:1:1^
+1123^10^0^8^9^1426^0.2321^0.5202^10^Frostmane Headhunter^117:4:4,159:1:1,1412:1:1,1419:1:1,1422:1:1,2589:4:5,4563:1:1^
+1124^7^0^9^10^1426^0.2328^0.5246^7^Frostmane Shadowcaster^1413:1:1,2257:1:1,2589:1:2,2645:1:1^
 1131^1^0^8^8^1426^0.4885^0.4485^1^Winter Wolf^2672:1:1,211787:1:1^
 1161^9^0^11^12^1432^0.2692^0.5585^9^Stonesplinter Trogg^2287:1:1,2536:4:4,2589:4:9,2971:1:1,211785:1:1,211787:1:1^
 1162^16^0^11^12^1432^0.2689^0.5542^16^Stonesplinter Scout^858:2:2,1179:1:1,2536:5:5,2589:4:7^
@@ -442,8 +446,11 @@ GoldScout-export 11^1srexrtxw1a0^65
 @i^1378^Frayed Pants
 @i^1389^Kobold Mining Mallet
 @i^1399^Magic Candle
+@i^1412^Crude Bastard Sword
+@i^1413^Feeble Sword
 @i^1414^Cracked Sledge
 @i^1415^Carpenter's Mallet
+@i^1419^Worn Leather Boots
 @i^1422^Worn Leather Gloves
 @i^1423^Worn Leather Pants
 @i^1425^Worn Leather Vest
@@ -498,6 +505,7 @@ GoldScout-export 11^1srexrtxw1a0^65
 @i^2216^Simple Buckler
 @i^2217^Rectangular Shield
 @i^2220^Box Shield
+@i^2257^Frostmane Staff
 @i^2282^Rodentia Shortsword
 @i^2287^Haunch of Meat
 @i^2295^Large Boar Tusk
@@ -608,6 +616,7 @@ GoldScout-export 11^1srexrtxw1a0^65
 @i^4557^Fiery Gland
 @i^4560^Fine Scimitar
 @i^4562^Severing Axe of Healing
+@i^4563^Billy Club
 @i^4566^Sturdy Quarterstaff of Magic
 @i^4567^Merc Sword of Arcane Protection
 @i^4571^War Knife of Fire Protection
@@ -622,6 +631,7 @@ GoldScout-export 11^1srexrtxw1a0^65
 @i^4607^Delicious Cave Mold
 @i^4608^Raw Black Truffle
 @i^4638^Reinforced Steel Lockbox
+@i^4659^Warrior's Girdle
 @i^4663^Journeyman's Belt
 @i^4684^Spellbinder Belt
 @i^4698^Seer's Mantle
@@ -834,6 +844,7 @@ GoldScout-export 11^1srexrtxw1a0^65
 @i^15767^Hameya's Key
 @i^15785^Zaeldarr's Head
 @i^15893^Prospector's Buckler
+@i^15925^Journeyman's Stave
 @i^15927^Bright Sphere
 @i^16215^Formula: Enchant Boots - Greater Stamina
 @i^16670^Boots of Elements
@@ -986,8 +997,11 @@ GoldScout-export 11^1srexrtxw1a0^65
 @q^1378^0:4:0
 @q^1389^1:2:0
 @q^1399^1:0:0
+@q^1412^0:2:0
+@q^1413^0:2:0
 @q^1414^0:2:0
 @q^1415^0:2:0
+@q^1419^0:4:0
 @q^1422^0:4:0
 @q^1423^0:4:0
 @q^1425^0:4:0
@@ -1042,6 +1056,7 @@ GoldScout-export 11^1srexrtxw1a0^65
 @q^2216^0:4:0
 @q^2217^0:4:0
 @q^2220^0:4:0
+@q^2257^1:2:0
 @q^2282^1:2:0
 @q^2287^1:0:0
 @q^2295^0:15:0
@@ -1152,6 +1167,7 @@ GoldScout-export 11^1srexrtxw1a0^65
 @q^4557^0:15:0
 @q^4560^1:2:0
 @q^4562^2:2:0
+@q^4563^1:2:0
 @q^4566^2:2:0
 @q^4567^2:2:0
 @q^4571^2:2:0
@@ -1166,6 +1182,7 @@ GoldScout-export 11^1srexrtxw1a0^65
 @q^4607^1:0:0
 @q^4608^1:0:0
 @q^4638^2:15:0
+@q^4659^1:4:0
 @q^4663^1:4:0
 @q^4684^1:4:0
 @q^4698^1:4:0
@@ -1378,6 +1395,7 @@ GoldScout-export 11^1srexrtxw1a0^65
 @q^15767^1:12:0
 @q^15785^1:12:0
 @q^15893^2:4:0
+@q^15925^2:4:0
 @q^15927^2:4:0
 @q^16215^2:9:0
 @q^16670^3:4:0
@@ -2256,6 +2274,10 @@ GoldScout-export 11^1srexrtxw1a0^65
 @a^1115^214:6,234:2
 @a^1116^234:1,235:6,255:1
 @a^1117^214:8,235:1,255:1
+@a^1121^204:5,205:1
+@a^1122^204:11
+@a^1123^204:8,205:2
+@a^1124^204:5,205:2
 @a^1131^169:1
 @a^1161^185:1,205:1,225:7
 @a^1162^185:2,205:2,225:12
@@ -2487,6 +2509,8 @@ GoldScout-export 11^1srexrtxw1a0^65
 @t^1109^8:176
 @t^1116^8:379
 @t^1117^2:34
+@t^1123^2:125
+@t^1124^1:15
 @t^1161^1:382
 @t^1162^4:436
 @t^1388^2:393
