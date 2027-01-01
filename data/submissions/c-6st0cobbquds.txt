@@ -1,4 +1,4 @@
-GoldScout-export 11^6st0cobbquds^87
+GoldScout-export 11^6st0cobbquds^89
 3^3^0^24^25^1431^0.2208^0.3816^3^Fleischfresser^1819:1:1,2589:1:3,2592:2:4^
 6^20^0^1^2^1429^0.4890^0.3599^20^Koboldgezücht^159:2:2,755:6:6,1364:1:1,1367:1:1,1368:1:1,1372:1:1,1374:2:2,2589:7:7,3363:3:3,3365:1:1,4536:2:2,247839:2:2^
 36^2^0^11^12^1436^0.4693^0.6692^2^Erntegolem^255007:1:1^
@@ -1658,6 +1658,7 @@ GoldScout-export 11^6st0cobbquds^87
 @i^7074^Gesplitterte Klaue
 @i^7075^Erdenkern
 @i^7079^Kugel des Wassers
+@i^7080^Essenz des Wassers
 @i^7286^Schwarzwelpenschuppe
 @i^7307^Fleischfressender Wurm
 @i^7331^Phalanxschild der Stärke
@@ -1852,6 +1853,7 @@ GoldScout-export 11^6st0cobbquds^87
 @i^13889^Roher Weißschuppenlachs
 @i^13890^Roher Panzerfisch
 @i^13891^Aufgedunsener Weißschuppenlachs
+@i^13902^18-pfündiger Lachs
 @i^13903^22-pfündiger Lachs
 @i^14047^Runenstoff
 @i^14086^Perlensandalen
@@ -2022,6 +2024,7 @@ GoldScout-export 11^6st0cobbquds^87
 @i^248708^Abgefangene Kiste: Stoffe des Experten
 @i^248709^Abgefangene Kiste: Barren des Experten
 @i^248712^Abgefangene Kiste: Barren des Fachmanns
+@i^248825^Teufelsleder
 @i^249427^Makelloses Leder
 @i^249428^Makelloser Balg
 @i^249513^Formula: Enchant 2H Weapon - Lesser Strength
@@ -2854,6 +2857,7 @@ GoldScout-export 11^6st0cobbquds^87
 @q^7074^0:15:0
 @q^7075^1:7:1
 @q^7079^1:7:1
+@q^7080^2:7:1
 @q^7286^1:7:1
 @q^7307^1:0:0
 @q^7331^2:4:0
@@ -3048,6 +3052,7 @@ GoldScout-export 11^6st0cobbquds^87
 @q^13889^1:7:1
 @q^13890^1:12:1
 @q^13891^2:15:0
+@q^13902^1:15:0
 @q^13903^1:15:0
 @q^14047^1:7:1
 @q^14086^1:4:0
@@ -3218,6 +3223,7 @@ GoldScout-export 11^6st0cobbquds^87
 @q^248708^2:0:1
 @q^248709^2:0:1
 @q^248712^2:0:1
+@q^248825^1:7:1
 @q^249427^2:7:1
 @q^249428^2:7:1
 @q^249513^2:9:0
@@ -3393,6 +3399,7 @@ GoldScout-export 11^6st0cobbquds^87
 @m^1453^Stormwind
 @m^1455^Ironforge
 @m^1459^Alteractal
+@m^2482^Hyjal
 @m^2548^Flusslande
 @m^2652^Shen'dralas
 @c^118^
@@ -5901,6 +5908,7 @@ GoldScout-export 11^6st0cobbquds^87
 @f^1446^0^11^225^6358:11:12^113:11
 @f^1453^0^195^50^6289:126:159,6291:51:55,6308:62:73,6310:1:1,6546:1:1^270:195
 @f^1455^0^96^75^6289:61:61,6291:9:9,6308:25:25,6310:1:1^49:96
+@f^2482^0^100^300^3820:1:2,6359:11:17,7070:11:27,7079:9:13,7080:11:13,13443:1:1,13757:19:19,13758:2:2,13760:28:32,13889:29:34,13890:2:2,13902:1:1^154:15,155:63,167:6,175:8,187:8
 @s^113^48^2318:20:20,2934:28:28
 @s^157^15^2318:8:11,2934:7:7
 @s^205^27^2319:20:20,4232:2:2,4234:5:5
@@ -5984,8 +5992,10 @@ GoldScout-export 11^6st0cobbquds^87
 @s^11786^2^4234:1:1,4304:1:2
 @s^13323^15^4304:8:11,8169:1:1,8170:5:8,249428:1:3
 @s^13596^1^4304:1:2
+@s^249224^1^8170:1:1
 @s^255174^1^4304:1:1
 @s^255267^2^4304:1:1,8170:1:1
+@s^256809^4^248825:4:4
 @s^257017^5^4234:4:4,4304:1:1
 @s^262065^1^4304:1:1
 @s^263307^2^4234:1:1,4304:1:1
