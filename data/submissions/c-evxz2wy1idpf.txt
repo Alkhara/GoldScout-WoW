@@ -1,4 +1,4 @@
-GoldScout-export 11^evxz2wy1idpf^18
+GoldScout-export 11^evxz2wy1idpf^19
 232^1^0^23^23^1424^0.3371^0.3669^1^Granjero Ray^^
 1536^5^0^7^8^1420^0.5184^0.6746^5^Misionero Escarlata^2589:1:2,211780:1:1^
 1537^20^0^8^9^1420^0.5194^0.6785^20^Integrista Escarlata^1423:1:1,2075:1:1,2589:2:3,2645:1:1,211780:1:1^
@@ -96,7 +96,7 @@ GoldScout-export 11^evxz2wy1idpf^18
 3473^1^0^24^24^1413^0.4943^0.5892^1^Owatanka^5102:1:1^
 3475^1^0^16^16^1413^0.5576^0.1688^1^Echeyakee^5100:1:1,5134:1:1^
 3528^1^0^15^15^1421^0.4706^0.7248^1^Blindado Piroleño^414:1:1,818:1:1,1737:1:1,2589:1:4^
-3560^3^0^18^19^1421^0.7387^0.1705^3^Guarda de sanación^^
+3560^9^0^0^0^1447^0.3411^0.4181^6^Guarda de sanación^^
 3844^1^0^23^23^1413^0.4175^0.8205^1^Tutor sanador IV^^
 3939^3^0^7^8^1413^0.5502^0.2631^3^Lobo Crines de Acero^^
 4093^6^0^25^26^1441^0.4186^0.3703^6^Vaquero Galak^1205:1:1,2592:1:2,4306:1:2^
@@ -147,6 +147,9 @@ GoldScout-export 11^evxz2wy1idpf^18
 12046^1^0^49^49^1446^0.4126^0.5757^1^Gor'marok el Devastador^^
 12922^5^0^46^47^1447^0.2037^0.6102^5^Esbirro Diablillo^^
 15685^4^0^45^45^1446^0.7314^0.4739^4^Secuestradora de los Mares del Sur^^
+237732^72^0^47^48^1447^0.3340^0.4324^72^Guerrero Faucenegra^1645:2:2,3965:1:1,4020:1:1,4025:1:1,4338:21:40,4422:1:1,4602:2:2,6149:2:2,8751:1:1,15227:1:1,262890:1:1^
+237734^27^0^48^49^1447^0.3408^0.4203^27^Totémico Faucenegra^3928:1:1,4338:8:14,4602:1:1^
+237735^65^0^46^47^1447^0.3355^0.4290^65^Abrecaminos Faucenegra^1645:1:1,3941:1:1,4026:1:1,4338:30:61,4602:5:5,15628:1:1^
 267307^1^0^20^20^1413^0.5753^0.2714^1^Chol'aruk^276070:1:1^
 267308^8^0^18^19^1413^0.5805^0.2598^8^Comecarnes Crines de Acero^2589:2:3,15114:1:1^
 267314^6^0^18^19^1413^0.5783^0.2609^6^Rabioso Crines de Acero^2589:3:8^
@@ -280,8 +283,10 @@ GoldScout-export 11^evxz2wy1idpf^18
 @i^3941^Pantalones de ganchillo
 @i^3963^Brazales de cuero grueso
 @i^3964^Capa gruesa
+@i^3965^Guantes de cuero grueso
 @i^3986^Pavés protector
 @i^4000^Cinturón de anillas superpuestas
+@i^4020^Hacha de batalla seccionadora
 @i^4021^Maza contundente
 @i^4024^Bastón de guerra pesado
 @i^4025^Arco largo equilibrado
@@ -307,6 +312,7 @@ GoldScout-export 11^evxz2wy1idpf^18
 @i^4584^Pata de trofeo grande
 @i^4589^Pluma elegante larga
 @i^4599^Filete de jamón curado
+@i^4602^Calabaza de cosecha lunar
 @i^4605^Champiñón con motas rojas
 @i^4677^Capa de veterano
 @i^4690^Cinturón de caza
@@ -386,6 +392,7 @@ GoldScout-export 11^evxz2wy1idpf^18
 @i^8180^Arco de caza
 @i^8587^Trozos de insecto centipaar
 @i^8623^Localizador de emergencia OOX-17 TN
+@i^8751^Almófar superpuesto
 @i^9237^Crin de gnoll Zarpaleña
 @i^9246^Cabeza de Barbafuego
 @i^9259^Collar tribal trol
@@ -414,11 +421,13 @@ GoldScout-export 11^evxz2wy1idpf^18
 @i^14940^Guanteletes de belisario de sanación
 @i^15014^Rodela lupina del médico
 @i^15114^Manteo rígido de fuerza
+@i^15227^Cachiporra con punta de diamante del águila
 @i^15298^Rodela de grisezno del campeón
 @i^15487^Restos de túnica de protección contra las Sombras
 @i^15499^Puños de avanzado de espíritu
 @i^15505^Espaldares de avanzado
 @i^15532^Braquiales de avizor del halcón
+@i^15628^Espaldares de malla de grifo del tigre
 @i^15946^Esfera de místico
 @i^15970^Rama nativa del halcón
 @i^17056^Pluma ligera
@@ -577,8 +586,10 @@ GoldScout-export 11^evxz2wy1idpf^18
 @q^3941^0:4:0
 @q^3963^0:4:0
 @q^3964^0:4:0
+@q^3965^0:4:0
 @q^3986^0:4:0
 @q^4000^0:4:0
+@q^4020^0:2:0
 @q^4021^0:2:0
 @q^4024^0:2:0
 @q^4025^0:2:0
@@ -604,6 +615,7 @@ GoldScout-export 11^evxz2wy1idpf^18
 @q^4584^0:15:0
 @q^4589^1:7:1
 @q^4599^1:0:0
+@q^4602^1:0:0
 @q^4605^1:0:0
 @q^4677^1:4:0
 @q^4690^1:4:0
@@ -683,6 +695,7 @@ GoldScout-export 11^evxz2wy1idpf^18
 @q^8180^2:2:0
 @q^8587^1:12:0
 @q^8623^2:12:0
+@q^8751^0:4:0
 @q^9237^1:12:0
 @q^9246^1:12:0
 @q^9259^1:15:0
@@ -711,11 +724,13 @@ GoldScout-export 11^evxz2wy1idpf^18
 @q^14940^2:4:0
 @q^15014^2:4:0
 @q^15114^2:4:0
+@q^15227^2:2:0
 @q^15298^2:4:0
 @q^15487^2:4:0
 @q^15499^2:4:0
 @q^15505^1:4:0
 @q^15532^2:4:0
+@q^15628^2:4:0
 @q^15946^2:4:0
 @q^15970^2:4:0
 @q^17056^1:15:1
@@ -1825,7 +1840,7 @@ GoldScout-export 11^evxz2wy1idpf^18
 @a^3473^229:1
 @a^3475^71:1
 @a^3528^289:1
-@a^3560^74:3
+@a^3560^147:1,166:3,186:2
 @a^3844^328:1
 @a^3939^110:1,111:2
 @a^4093^127:1,148:5
@@ -1876,6 +1891,9 @@ GoldScout-export 11^evxz2wy1idpf^18
 @a^12046^228:1
 @a^12922^243:1,244:4
 @a^15685^194:4
+@a^237732^146:2,147:4,166:37,167:2,186:27
+@a^237734^146:1,147:3,166:14,186:9
+@a^237735^127:1,146:3,147:5,166:30,167:1,186:25
 @a^267307^111:1
 @a^267308^111:8
 @a^267314^111:6
@@ -1973,7 +1991,7 @@ GoldScout-export 11^evxz2wy1idpf^18
 @t^3472^1:80
 @t^3473^1:125
 @t^3475^1:835
-@t^3560^3:70
+@t^3560^9:548
 @t^3844^1:20
 @t^3939^3:52
 @t^4093^4:64
@@ -2016,6 +2034,9 @@ GoldScout-export 11^evxz2wy1idpf^18
 @t^12046^1:19
 @t^12922^4:38
 @t^15685^4:73
+@t^237732^71:1168
+@t^237734^27:180
+@t^237735^64:1789
 @t^267308^4:191
 @t^267314^5:138
 @t^268622^2:42
