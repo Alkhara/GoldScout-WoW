@@ -1,12 +1,12 @@
-GoldScout-export 11^howbu44970gs^24
+GoldScout-export 11^howbu44970gs^25
 1756^12^0^60^60^1453^0.7947^0.3781^12^Stormwind Royal Guard^^
 1796^1^0^56^56^1422^0.5302^0.6716^1^Freezing Ghoul^^
 1853^3^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13398:1:1,16677:1:1,16731:1:1,21525:2:2,272023:1:1,274964:1:1^
 6190^1^0^47^47^1447^0.3066^0.5437^1^Spitelash Warrior^7973:1:1^
 7156^1^0^54^54^1448^0.6368^0.0596^1^Deadwood Den Watcher^^
 7158^1^0^53^53^1448^0.6403^0.0680^1^Deadwood Shaman^^
-7428^1^0^60^60^1452^0.5961^0.6504^1^Frostmaul Giant^3993:1:1^
-7429^2^0^59^60^1452^0.6206^0.6804^2^Frostmaul Preserver^^
+7428^12^0^59^60^1452^0.6230^0.6864^12^Frostmaul Giant^3969:1:1,3993:1:1,8952:2:2,10305:1:1,12436:3:3,13495:1:1,22227:1:1,262890:1:1^
+7429^11^0^59^60^1452^0.6188^0.6826^11^Frostmaul Preserver^8766:1:1,10305:1:1,12436:2:2,15674:1:1^
 7437^1^0^57^58^1452^0.5824^0.4968^1^Cobalt Mageweaver^^
 7438^4^0^57^58^1452^0.6598^0.3766^4^Winterfall Ursa^3998:1:1,14047:2:3^
 7439^5^0^56^57^1452^0.6746^0.3683^5^Winterfall Shaman^14047:3:5^
@@ -362,6 +362,7 @@ GoldScout-export 11^howbu44970gs^24
 @i^12367^Pristine Yeti Horn
 @i^12382^Key to the City
 @i^12433^Wildkin E'ko
+@i^12436^Frostmaul E'ko
 @i^12524^Blue-feathered Amulet
 @i^12583^Blackhand Doomsaw
 @i^12605^Serpentine Skuller
@@ -417,6 +418,7 @@ GoldScout-export 11^howbu44970gs^24
 @i^13444^Major Mana Potion
 @i^13446^Major Healing Potion
 @i^13470^Head of Alexi Barov
+@i^13495^Recipe: Greater Frost Protection Potion
 @i^13508^Eye of Arachnida
 @i^13509^Clutch of Foresight
 @i^13514^Wail of the Banshee
@@ -484,6 +486,7 @@ GoldScout-export 11^howbu44970gs^24
 @i^15420^Ironfeather
 @i^15426^Peerless Boots of Healing
 @i^15666^Impenetrable Pauldrons of Magic
+@i^15674^Magnificent Greaves of the Bandit
 @i^15693^Grand Shoulders of Spirit
 @i^15765^Pattern: Runic Leather Pants
 @i^15887^Heroic Guard of Fire Protection
@@ -604,6 +607,7 @@ GoldScout-export 11^howbu44970gs^24
 @i^22047^Top Piece of Lord Valthalak's Amulet
 @i^22224^Jeering Spectre's Essence
 @i^22225^Dragonskin Cowl of Shadow Resistance
+@i^22227^Starbreeze Village Relic
 @i^22311^Ironweave Boots
 @i^22407^Helm of the New Moon
 @i^22408^Ritssyn's Wand of Bad Mojo
@@ -779,6 +783,7 @@ GoldScout-export 11^howbu44970gs^24
 @q^12367^1:12:0
 @q^12382^2:13:0
 @q^12433^1:12:0
+@q^12436^1:12:0
 @q^12524^1:12:0
 @q^12583^3:2:0
 @q^12605^3:2:0
@@ -834,6 +839,7 @@ GoldScout-export 11^howbu44970gs^24
 @q^13444^1:0:0
 @q^13446^1:0:0
 @q^13470^1:12:0
+@q^13495^2:9:0
 @q^13508^2:0:0
 @q^13509^2:0:0
 @q^13514^2:0:0
@@ -901,6 +907,7 @@ GoldScout-export 11^howbu44970gs^24
 @q^15420^1:7:1
 @q^15426^2:4:0
 @q^15666^2:4:0
+@q^15674^2:4:0
 @q^15693^2:4:0
 @q^15765^2:9:0
 @q^15887^2:4:0
@@ -1021,6 +1028,7 @@ GoldScout-export 11^howbu44970gs^24
 @q^22047^1:12:0
 @q^22224^1:12:0
 @q^22225^3:4:0
+@q^22227^1:12:0
 @q^22311^3:4:0
 @q^22407^3:4:0
 @q^22408^3:2:0
@@ -1421,8 +1429,8 @@ GoldScout-export 11^howbu44970gs^24
 @a^6190^206:1
 @a^7156^32:1
 @a^7158^32:1
-@a^7428^271:1
-@a^7429^271:1,272:1
+@a^7428^271:1,272:11
+@a^7429^271:1,272:10
 @a^7437^191:1
 @a^7438^153:4
 @a^7439^133:1,153:4
@@ -1474,7 +1482,8 @@ GoldScout-export 11^howbu44970gs^24
 @a^270451^274:1
 @t^1756^9:170
 @t^7158^1:27
-@t^7429^2:306
+@t^7428^11:1241
+@t^7429^10:997
 @t^7437^1:237
 @t^7438^3:152
 @t^7439^1:109
