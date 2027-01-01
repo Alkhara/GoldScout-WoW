@@ -1,5 +1,13 @@
-GoldScout-export 11^6x0b8fxodejz^1
+GoldScout-export 11^6x0b8fxodejz^2
 743^1^0^42^42^1435^0.6202^0.5205^1^Wyrmkin Dreamwalker^^
+1783^4^0^50^51^1422^0.4866^0.8064^4^Skeletal Flayer^8948:1:1,14047:1:2,14619:2:2^
+1787^4^0^54^55^1422^0.4758^0.7222^4^Skeletal Executioner^14047:1:1,14619:4:4^
+1788^1^0^57^57^1422^0.4685^0.7178^1^Skeletal Warlord^7972:1:1,14047:1:4,14619:1:1^
+1789^4^0^55^56^1422^0.4758^0.7222^4^Skeletal Acolyte^8948:1:1,14619:4:4^
+1791^6^0^50^52^1422^0.4974^0.7945^6^Slavering Ghoul^6530:1:1,7972:1:1,8948:1:1,13443:1:1,14047:4:6,14489:1:1^
+1794^1^0^54^54^1422^0.4859^0.7209^1^Soulless Ghoul^6530:1:1^
+1795^3^0^55^56^1422^0.4618^0.7225^3^Searing Ghoul^14047:2:4^
+1805^1^0^57^57^1422^0.4859^0.7209^1^Flesh Golem^^
 5259^5^0^0^0^0^0.0000^0.0000^0^^1520:1:1,3928:1:1,4338:3:7,8152:1:1,15291:1:1,17413:1:1^
 5267^2^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4338:1:1^
 5270^3^0^0^0^0^0.0000^0.0000^0^^4338:1:3,14498:1:1^
@@ -23,14 +31,21 @@ GoldScout-export 11^6x0b8fxodejz^1
 @i^1520^Troll Sweat
 @i^3928^Superior Healing Potion
 @i^4338^Mageweave Cloth
+@i^6530^Nightcrawlers
+@i^7972^Ichor of Undeath
 @i^8106^Hibernal Armor
 @i^8152^Flask of Big Mojo
+@i^8948^Dried King Bolete
 @i^10783^Atal'ai Spaulders of the Owl
 @i^10803^Blade of the Wretched
 @i^10806^Vestments of the Atal'ai Prophet
 @i^10829^Dragon's Eye
 @i^10836^Rod of Corrosion
+@i^13443^Superior Mana Potion
+@i^14047^Runecloth
+@i^14489^Pattern: Frostweave Pants
 @i^14498^Pattern: Runecloth Headband
+@i^14619^Skeletal Fragments
 @i^15291^Harpy Needler of the Beast
 @i^17413^Codex: Prayer of Fortitude
 @i^20606^Amber Voodoo Feather
@@ -45,14 +60,21 @@ GoldScout-export 11^6x0b8fxodejz^1
 @q^1520^0:15:0
 @q^3928^1:0:0
 @q^4338^1:7:1
+@q^6530^1:0:0
+@q^7972^1:7:1
 @q^8106^2:4:0
 @q^8152^1:7:1
+@q^8948^1:0:0
 @q^10783^3:4:0
 @q^10803^3:2:0
 @q^10806^3:4:0
 @q^10829^3:4:0
 @q^10836^3:2:0
+@q^13443^1:0:0
+@q^14047^1:7:1
+@q^14489^2:9:0
 @q^14498^2:9:0
+@q^14619^1:12:0
 @q^15291^2:2:0
 @q^17413^3:9:0
 @q^20606^1:15:0
@@ -64,6 +86,7 @@ GoldScout-export 11^6x0b8fxodejz^1
 @q^254102^3:9:0
 @q^262890^3:0:0
 @q^272026^3:12:0
+@m^1422^Western Plaguelands
 @m^1435^Swamp of Sorrows
 @c^118^
 @c^724^
@@ -700,4 +723,20 @@ GoldScout-export 11^6x0b8fxodejz^1
 @c^285278^
 @c^286152^
 @a^743^212:1
+@a^1783^329:3,330:1
+@a^1787^289:4
+@a^1788^289:1
+@a^1789^289:4
+@a^1791^310:2,329:4
+@a^1794^289:1
+@a^1795^289:3
+@a^1805^289:1
+@t^1783^3:195
+@t^1787^4:365
+@t^1788^1:81
+@t^1789^4:171
+@t^1791^6:180
+@t^1794^1:54
+@t^1795^3:29
+@t^1805^1:4
 @l^0^enUS
