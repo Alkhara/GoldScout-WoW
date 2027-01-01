@@ -1,4 +1,4 @@
-GoldScout-export 11^rwexeps5zfx7^81
+GoldScout-export 11^rwexeps5zfx7^82
 36^1^0^12^12^1436^0.4653^0.6906^1^Harvest Golem^814:1:1,1274:1:1^
 92^40^0^39^40^1418^0.2434^0.5143^40^Rock Elemental^4552:8:8,4553:20:20,4784:20:20,7067:2:2,7912:16:23,8150:13:13^
 154^3^0^16^17^1436^0.6335^0.6169^3^Greater Fleshripper^729:1:1,5114:2:2,6889:2:2,17056:1:1^
@@ -603,8 +603,10 @@ GoldScout-export 11^rwexeps5zfx7^81
 @i^6258^Ironfur Liver
 @i^6259^Groddoc Liver
 @i^6302^Delicate Insect Wing
+@i^6357^Sealed Crate
 @i^6358^Oily Blackmouth
 @i^6359^Firefin Snapper
+@i^6361^Raw Rainbow Fin Albacore
 @i^6362^Raw Rockscale Cod
 @i^6417^Aurora Cloak
 @i^6438^Dull Elemental Bracer
@@ -792,6 +794,8 @@ GoldScout-export 11^rwexeps5zfx7^81
 @i^13443^Superior Mana Potion
 @i^13446^Major Healing Potion
 @i^13464^Golden Sansam
+@i^13758^Raw Redgill
+@i^13759^Raw Nightfin Snapper
 @i^13821^Bulky Maul
 @i^13825^Primed Musket
 @i^14047^Runecloth
@@ -843,6 +847,10 @@ GoldScout-export 11^rwexeps5zfx7^81
 @i^15935^Durable Rod of the Sorcerer
 @i^15980^Darkmist Orb of the Falcon
 @i^16215^Formula: Enchant Boots - Greater Stamina
+@i^16967^Feralas Ahi
+@i^16968^Sar'theris Striker
+@i^16969^Savage Coast Blue Sailfin
+@i^16970^Misty Reed Mahi Mahi
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
 @i^17058^Fish Oil
@@ -1137,8 +1145,10 @@ GoldScout-export 11^rwexeps5zfx7^81
 @q^6258^1:12:0
 @q^6259^1:12:0
 @q^6302^0:15:0
+@q^6357^1:15:0
 @q^6358^1:7:1
 @q^6359^1:7:1
+@q^6361^1:7:1
 @q^6362^1:7:1
 @q^6417^2:4:0
 @q^6438^0:15:0
@@ -1326,6 +1336,8 @@ GoldScout-export 11^rwexeps5zfx7^81
 @q^13443^1:0:0
 @q^13446^1:0:0
 @q^13464^1:7:1
+@q^13758^1:7:1
+@q^13759^1:7:1
 @q^13821^0:2:0
 @q^13825^0:2:0
 @q^14047^1:7:1
@@ -1377,6 +1389,10 @@ GoldScout-export 11^rwexeps5zfx7^81
 @q^15935^2:4:0
 @q^15980^2:4:0
 @q^16215^2:9:0
+@q^16967^1:15:0
+@q^16968^1:12:0
+@q^16969^1:12:0
+@q^16970^1:12:0
 @q^17056^1:15:1
 @q^17057^1:15:0
 @q^17058^1:15:0
@@ -1509,8 +1525,10 @@ GoldScout-export 11^rwexeps5zfx7^81
 @m^1434^Stranglethorn Vale
 @m^1435^Swamp of Sorrows
 @m^1436^Westfall
+@m^1437^Wetlands
 @m^1443^Desolace
 @m^1444^Feralas
+@m^1445^Dustwallow Marsh
 @m^1446^Tanaris
 @m^1447^Azshara
 @m^1448^Felwood
@@ -2667,6 +2685,12 @@ GoldScout-export 11^rwexeps5zfx7^81
 @t^263749^1:36
 @t^268831^2:56
 @t^270664^6:244
+@f^1434^0^14^225^4603:3:3,6358:2:2,6362:9:9,16969:1:1^85:14
+@f^1435^0^9^225^4603:2:2,6358:1:1,6362:6:6,16970:1:1^297:1,298:8
+@f^1437^0^2^210^6359:1:1,6361:1:1^241:2
+@f^1443^0^51^225^4603:12:12,6357:1:1,6358:4:4,6359:9:9,6362:25:25,16968:1:1^305:51
+@f^1444^0^2^225^13758:1:1,13759:1:1,16967:1:1^212:2
+@f^1445^0^240^183^4603:57:57,6358:28:28,6359:23:23,6362:132:132^172:61,192:90,234:89
 @f^2548^0^12^180^4603:2:2,6358:1:1,6359:2:2,6362:7:7^216:12
 @r^11688^rare
 @l^0^enUS
