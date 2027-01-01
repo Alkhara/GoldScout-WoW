@@ -1,4 +1,4 @@
-GoldScout-export 11^nu5y3er669vq^112
+GoldScout-export 11^nu5y3er669vq^113
 36^16^0^11^12^1436^0.3407^0.4217^16^Harvest Golem^732:7:7,814:7:7,816:2:2,1274:5:5,2778:1:1,4361:1:1,4561:1:1,6267:1:1,8180:1:1,9742:1:1,255007:6:6^
 92^25^0^39^40^1418^0.1626^0.3784^25^Rock Elemental^4552:7:7,4553:8:8,4627:3:3,4784:19:19,7067:2:2,7848:3:3,7912:4:5,8150:5:5,9893:1:1^
 127^1^0^18^19^1436^0.3480^0.8575^1^Murloc Tidehunter^730:1:1,5523:1:1^
@@ -87,6 +87,9 @@ GoldScout-export 11^nu5y3er669vq^112
 1150^9^0^29^31^1434^0.3789^0.1128^9^River Crocolisk^770:5:5,3667:6:6,4053:2:2,12037:3:3^
 1152^11^0^35^36^1434^0.4104^0.1746^11^Snapjaw Crocolisk^770:5:5,3667:6:6,4104:5:5,12037:6:6^
 1490^2^0^44^44^1434^0.3464^0.5083^2^Zanzil Witch Doctor^4338:2:3,8152:1:1^
+1492^1^0^47^47^1434^0.3675^0.6993^1^Gorlash^3932:1:1^
+1511^1^0^41^42^1434^0.3520^0.6044^1^Enraged Silverback Gorilla^2799:1:1^
+1514^1^0^44^44^1434^0.3522^0.6039^1^Mokk the Savage^2797:1:1^
 1527^6^0^7^8^1420^0.6724^0.4202^6^Hungering Dead^2589:3:4,3013:1:1,3370:1:1^
 1529^6^0^9^10^1420^0.7543^0.6192^6^Bleeding Horror^2589:1:2,6515:1:1,211786:1:1^
 1531^1^0^7^7^1420^0.5344^0.4825^1^Lost Soul^3322:1:1^
@@ -96,6 +99,7 @@ GoldScout-export 11^nu5y3er669vq^112
 1545^2^0^9^10^1420^0.6595^0.2825^2^Vile Fin Muckdweller^278244:1:1^
 1547^1^0^5^6^1420^0.6634^0.3932^1^Decrepit Darkhound^^
 1548^4^0^7^8^1420^0.6856^0.4705^4^Cursed Darkhound^768:1:1,211780:1:1^
+1557^12^0^40^41^1434^0.3311^0.6369^12^Elder Mistvale Gorilla^2799:6:6,3919:5:5,4096:6:6,4097:3:3,9295:1:1,15244:1:1^
 1725^4^0^0^0^0^0.0000^0.0000^0^^414:1:1,6554:1:1^
 1729^7^0^0^0^0^0.0000^0.0000^0^^414:2:2,955:1:1,2589:2:2,2592:1:2,6540:1:1^
 1731^9^0^0^0^0^0.0000^0.0000^0^^814:1:1,1944:1:1,2592:1:2,6554:1:1^
@@ -903,6 +907,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @i^2783^Shoddy Blunderbuss
 @i^2785^Stiff Recurve Bow
 @i^2786^Oiled Blunderbuss
+@i^2797^Heart of Mokk
 @i^2799^Gorilla Fang
 @i^2835^Rough Stone
 @i^2838^Heavy Stone
@@ -1028,9 +1033,11 @@ GoldScout-export 11^nu5y3er669vq^112
 @i^3915^Bloody Bone Necklace
 @i^3916^Split Bone Necklace
 @i^3918^Singing Crystal Shard
+@i^3919^Mistvale Giblets
 @i^3927^Fine Aged Cheddar
 @i^3928^Superior Healing Potion
 @i^3931^Poisoned Spider Fang
+@i^3932^Smotts' Chest
 @i^3936^Crochet Belt
 @i^3961^Thick Leather Belt
 @i^3966^Thick Leather Pants
@@ -1051,6 +1058,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @i^4092^Prismatic Basilisk Scale
 @i^4093^Large Basilisk Tail
 @i^4096^Coarse Gorilla Hair
+@i^4097^Chipped Gorilla Tooth
 @i^4099^Tuft of Gorilla Hair
 @i^4104^Snapjaw Crocolisk Skin
 @i^4105^Elder Crocolisk Skin
@@ -1342,6 +1350,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @i^9259^Troll Tribal Necklace
 @i^9260^Volatile Rum
 @i^9276^Pirate's Footlocker
+@i^9295^Recipe: Invisibility Potion
 @i^9299^Thermaplugg's Safe Combination
 @i^9308^Grime-Encrusted Object
 @i^9320^Witherbark Skull
@@ -1470,6 +1479,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @i^15232^Hacking Cleaver of the Sorcerer
 @i^15233^Savage Axe of the Gorilla
 @i^15234^Greater Scythe of the Bandit
+@i^15244^Razor Blade of the Bandit
 @i^15249^Polished Zweihander of the Monkey
 @i^15250^Glimmering Flamberge of Healing
 @i^15268^Twin-bladed Axe of the Boar
@@ -1883,6 +1893,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @q^2783^0:2:0
 @q^2785^0:2:0
 @q^2786^0:2:0
+@q^2797^1:12:0
 @q^2799^1:12:0
 @q^2835^1:7:1
 @q^2838^1:7:1
@@ -2008,9 +2019,11 @@ GoldScout-export 11^nu5y3er669vq^112
 @q^3915^1:12:0
 @q^3916^1:12:0
 @q^3918^1:12:0
+@q^3919^1:12:0
 @q^3927^1:0:0
 @q^3928^1:0:0
 @q^3931^0:15:0
+@q^3932^1:12:0
 @q^3936^0:4:0
 @q^3961^0:4:0
 @q^3966^0:4:0
@@ -2031,6 +2044,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @q^4092^0:15:0
 @q^4093^0:15:0
 @q^4096^1:15:0
+@q^4097^0:15:0
 @q^4099^0:15:0
 @q^4104^1:12:0
 @q^4105^1:12:0
@@ -2322,6 +2336,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @q^9259^1:15:0
 @q^9260^1:0:0
 @q^9276^1:15:0
+@q^9295^2:9:0
 @q^9299^1:13:0
 @q^9308^1:12:0
 @q^9320^1:12:0
@@ -2450,6 +2465,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @q^15232^2:2:0
 @q^15233^2:2:0
 @q^15234^2:2:0
+@q^15244^2:2:0
 @q^15249^2:2:0
 @q^15250^2:2:0
 @q^15268^2:2:0
@@ -3690,6 +3706,9 @@ GoldScout-export 11^nu5y3er669vq^112
 @a^1150^26:3,47:3,48:3
 @a^1152^67:1,68:7,87:1,88:1,107:1
 @a^1490^206:2
+@a^1492^267:1
+@a^1511^247:1
+@a^1514^247:1
 @a^1527^173:6
 @a^1529^254:3,255:3
 @a^1531^190:1
@@ -3699,6 +3718,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @a^1545^113:2
 @a^1547^153:1
 @a^1548^154:1,194:2,231:1
+@a^1557^226:1,246:7,266:4
 @a^2240^271:2
 @a^2242^171:1,191:1,192:3
 @a^2243^69:2,90:1,110:2,131:1,151:2
@@ -4166,6 +4186,7 @@ GoldScout-export 11^nu5y3er669vq^112
 @t^1544^10:141
 @t^1545^2:116
 @t^1548^3:1054
+@t^1557^11:999
 @t^2242^1:87
 @t^2243^6:459
 @t^2250^4:439
