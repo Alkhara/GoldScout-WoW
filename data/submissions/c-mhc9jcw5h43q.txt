@@ -1,4 +1,4 @@
-GoldScout-export 11^mhc9jcw5h43q^19
+GoldScout-export 11^mhc9jcw5h43q^20
 1527^2^0^7^8^1420^0.6892^0.4169^2^Hungering Dead^^
 1528^2^0^8^9^1420^0.6857^0.4196^2^Shambling Horror^2589:2:2^
 1530^10^0^10^11^1420^0.5227^0.2900^10^Rotting Ancestor^159:1:1,1498:1:1,2589:2:2,3013:1:1,4604:3:3,9759:1:1^
@@ -77,9 +77,12 @@ GoldScout-export 11^mhc9jcw5h43q^19
 3471^1^0^16^16^1413^0.5296^0.1053^1^Tinkerer Sniggles^5089:1:1^
 3528^1^0^14^14^1421^0.4587^0.7342^1^Pyrewood Armorer^3218:1:1^
 3578^1^0^16^16^1421^0.6256^0.6353^1^Dalaran Miner^2589:1:3^
+3988^2^0^19^20^1442^0.6224^0.5196^2^Venture Co. Operator^1816:1:1,2589:1:2,2592:1:2,5734:1:1,248704:1:1^
+3989^2^0^18^18^1442^0.6024^0.5409^2^Venture Co. Logger^^
+3991^1^0^20^20^1442^0.6049^0.5434^1^Venture Co. Deforester^^
 4005^1^0^16^17^1442^0.5932^0.7443^1^Deepmoss Creeper^3174:1:1,211784:1:1^
 4006^1^0^19^19^1442^0.5287^0.7140^1^Deepmoss Webspinner^3931:1:1^
-4007^2^0^17^18^1442^0.5277^0.7362^2^Deepmoss Venomspitter^3931:2:2^
+4007^5^0^17^18^1442^0.5755^0.6774^5^Deepmoss Venomspitter^1081:2:2,3174:2:2,3931:5:5,211784:1:1^
 4008^1^0^17^17^1442^0.7683^0.8445^1^Cliff Stormer^5125:1:1^
 4127^1^0^15^16^1413^0.4164^0.2115^1^Hecklefang Hyena^3299:1:1,15494:1:1^
 4263^8^0^14^14^1442^0.5210^0.7019^8^Deepmoss Hatchling^^
@@ -137,6 +140,7 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @i^1790^Patched Cloak
 @i^1791^Patched Leather Gloves
 @i^1815^Ornamental Mace
+@i^1816^Unbalanced Axe
 @i^2070^Darnassian Bleu
 @i^2073^Dwarven Hatchet of Healing
 @i^2212^Cracked Buckler
@@ -229,6 +233,7 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @i^5498^Small Lustrous Pearl
 @i^5523^Small Barnacled Clam
 @i^5635^Sharp Claw
+@i^5734^Super Reaper 6000 Blueprints
 @i^5741^Rock Chip
 @i^6293^Dried Bat Blood
 @i^6361^Raw Rainbow Fin Albacore
@@ -268,6 +273,7 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @i^211854^Scroll: OMIT KESA
 @i^211855^Scroll: STHENIC LUNATE
 @i^248684^Waylaid Crate: Apprentice Textiles
+@i^248704^Waylaid Crate: Apprentice Parts
 @i^269715^Savannah Lion Hide
 @i^270151^Benedict's Orders
 @i^277277^Olgra's Adornments
@@ -306,6 +312,7 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @q^1790^0:4:0
 @q^1791^0:4:0
 @q^1815^0:2:0
+@q^1816^0:2:0
 @q^2070^1:0:0
 @q^2073^2:2:0
 @q^2212^0:4:0
@@ -398,6 +405,7 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @q^5498^2:7:1
 @q^5523^1:7:0
 @q^5635^1:7:1
+@q^5734^1:12:0
 @q^5741^0:15:0
 @q^6293^0:15:0
 @q^6361^1:7:1
@@ -437,6 +445,7 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @q^211854^1:0:0
 @q^211855^1:0:0
 @q^248684^1:0:1
+@q^248704^2:0:1
 @q^269715^1:12:0
 @q^270151^1:12:0
 @q^277277^1:12:0
@@ -867,9 +876,12 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @a^3471^50:1
 @a^3528^289:1
 @a^3578^252:1
+@a^3988^212:2
+@a^3989^211:1,212:1
+@a^3991^212:1
 @a^4005^291:1
 @a^4006^290:1
-@a^4007^290:2
+@a^4007^251:1,252:1,272:1,290:2
 @a^4008^335:1
 @a^4127^88:1
 @a^4263^169:1,290:4,310:3
@@ -941,9 +953,12 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @t^3452^1:28
 @t^3454^1:153
 @t^3461^8:305
+@t^3988^2:306
+@t^3989^2:188
+@t^3991^1:60
 @t^4005^1:613
 @t^4006^1:156
-@t^4007^2:60
+@t^4007^4:713
 @t^4008^1:39
 @t^4127^1:482
 @t^4263^7:601
@@ -980,6 +995,7 @@ GoldScout-export 11^mhc9jcw5h43q^19
 @s^3466^1^5120:1:1
 @s^4005^3^1081:3:3,3174:2:2,3182:1:1
 @s^4006^1^1081:1:1,1475:1:1
+@s^4007^8^1081:6:6,1475:2:2,3174:6:6
 @s^4127^3^3301:3:3
 @s^11320^1^3669:1:1
 @s^11913^1^2589:1:1
