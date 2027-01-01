@@ -1,4 +1,4 @@
-GoldScout-export 11^vs9g24msrg6h^106
+GoldScout-export 11^vs9g24msrg6h^107
 124^4^0^15^16^1436^0.3312^0.6859^4^Riverpaw Brute^2287:1:1,2589:2:5^
 232^1^0^23^23^1424^0.3316^0.3478^1^Farmer Ray^1205:1:1,1485:1:1^
 501^2^0^14^15^1436^0.3309^0.6854^2^Riverpaw Herbalist^2589:1:2,15933:1:1^
@@ -108,7 +108,9 @@ GoldScout-export 11^vs9g24msrg6h^106
 2565^2^0^35^36^1417^0.4359^0.3288^2^Giant Plains Creeper^1074:1:1,2251:1:1,4717:1:1^
 2572^2^0^35^35^1417^0.8206^0.3606^2^Drywhisker Kobold^^
 2574^1^0^37^37^1417^0.8193^0.3600^1^Drywhisker Digger^4306:1:2^
-2586^1^0^30^31^1417^0.3425^0.3034^1^Syndicate Highwayman^^
+2586^11^0^30^31^1417^0.3237^0.2846^11^Syndicate Highwayman^1711:1:1,4306:2:3^
+2587^26^0^32^33^1417^0.3169^0.2758^26^Syndicate Pathstalker^1710:1:1,2290:1:1,2592:2:6,3042:1:1,3385:1:1,3771:2:2,4306:8:11,4338:1:1,5113:7:7^
+2589^31^0^31^32^1417^0.3208^0.2825^31^Syndicate Mercenary^1707:1:1,1708:1:1,2592:1:3,3781:1:1,4306:15:20,5113:5:5,15225:1:1,213547:1:1,255723:5:5^
 2592^7^0^38^39^1417^0.3662^0.6027^7^Rumbling Exile^4078:1:1,4553:5:5,4784:1:1,8150:2:2^
 2623^10^0^32^33^1416^0.1894^0.8993^10^Spirit of Old^^
 2639^4^0^45^46^1425^0.4864^0.6493^4^Vilebranch Axe Thrower^4021:1:1,4306:1:2,4338:1:2,8153:1:1,9259:1:1,213543:1:1^
@@ -1109,8 +1111,10 @@ GoldScout-export 11^vs9g24msrg6h^106
 @i^3740^Decapitating Sword of Healing
 @i^3748^Feline Mantle
 @i^3770^Mutton Chop
+@i^3771^Wild Hog Shank
 @i^3778^Taut Compound Bow
 @i^3780^Long-barreled Musket
+@i^3781^Broad Claymore
 @i^3782^Large War Club
 @i^3784^Metal Stave
 @i^3785^Keen Axe
@@ -1247,6 +1251,7 @@ GoldScout-export 11^vs9g24msrg6h^106
 @i^5093^Razormane Backstabber
 @i^5096^Prowler Claws
 @i^5110^Dalaran Wizard's Robe
+@i^5113^Mark of the Syndicate
 @i^5117^Vibrant Plume
 @i^5118^Large Flat Tooth
 @i^5120^Long Tail Hair
@@ -1766,6 +1771,7 @@ GoldScout-export 11^vs9g24msrg6h^106
 @i^15212^Fighter Broadsword of the Tiger
 @i^15218^Crystal Sword of Shadow Protection
 @i^15219^Dimensional Blade of the Owl
+@i^15225^Sequoia Hammer of the Channeler
 @i^15227^Diamond-Tip Bludgeon of the Beast
 @i^15228^Smashing Star of Power
 @i^15235^Crescent Edge of Healing
@@ -1973,6 +1979,7 @@ GoldScout-export 11^vs9g24msrg6h^106
 @i^254120^Pattern: Earthenweave Mantle
 @i^254877^Namida's Hoof
 @i^255007^Golem Isospring
+@i^255723^Manual: Greater Healing Potion
 @i^255725^Manual: Superior Healing Potion
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
@@ -2322,8 +2329,10 @@ GoldScout-export 11^vs9g24msrg6h^106
 @q^3740^2:2:0
 @q^3748^3:4:0
 @q^3770^1:0:0
+@q^3771^1:0:0
 @q^3778^0:2:0
 @q^3780^0:2:0
+@q^3781^0:2:0
 @q^3782^0:2:0
 @q^3784^0:2:0
 @q^3785^0:2:0
@@ -2460,6 +2469,7 @@ GoldScout-export 11^vs9g24msrg6h^106
 @q^5093^1:2:0
 @q^5096^1:12:0
 @q^5110^1:4:0
+@q^5113^0:15:0
 @q^5117^1:12:0
 @q^5118^0:15:0
 @q^5120^0:15:0
@@ -2979,6 +2989,7 @@ GoldScout-export 11^vs9g24msrg6h^106
 @q^15212^2:2:0
 @q^15218^2:2:0
 @q^15219^2:2:0
+@q^15225^2:2:0
 @q^15227^2:2:0
 @q^15228^2:2:0
 @q^15235^2:2:0
@@ -3186,6 +3197,7 @@ GoldScout-export 11^vs9g24msrg6h^106
 @q^254120^2:9:0
 @q^254877^1:12:0
 @q^255007^1:7:1
+@q^255723^2:9:0
 @q^255725^2:9:0
 @q^262888^3:0:0
 @q^262889^3:0:0
@@ -4677,7 +4689,9 @@ GoldScout-export 11^vs9g24msrg6h^106
 @a^2565^128:1,129:1
 @a^2572^156:2
 @a^2574^156:1
-@a^2586^126:1
+@a^2586^106:7,126:4
+@a^2587^106:21,126:5
+@a^2589^106:21,126:10
 @a^2592^227:2,247:5
 @a^2623^343:6,363:4
 @a^2639^249:2,250:1,269:1
@@ -5063,7 +5077,9 @@ GoldScout-export 11^vs9g24msrg6h^106
 @t^2565^2:863
 @t^2572^1:24
 @t^2574^1:2
-@t^2586^1:538
+@t^2586^11:1067
+@t^2587^26:360
+@t^2589^30:915
 @t^2592^7:677
 @t^2623^10:70
 @t^2643^2:341
