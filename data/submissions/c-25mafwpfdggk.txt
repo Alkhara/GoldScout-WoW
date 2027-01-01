@@ -1,4 +1,4 @@
-GoldScout-export 11^25mafwpfdggk^117
+GoldScout-export 11^25mafwpfdggk^118
 30^2^0^5^6^1429^0.3967^0.7879^2^Forest Spider^1476:2:2,2590:1:1,5465:1:1^
 40^7^0^6^7^1429^0.5810^0.5801^7^Kobold Miner^1389:1:1,1417:1:1,3013:1:1^
 46^7^0^9^10^1429^0.7765^0.6980^7^Murloc Forager^118:1:1,779:1:1,8181:1:1^
@@ -107,6 +107,8 @@ GoldScout-export 11^25mafwpfdggk^117
 1097^2^0^35^35^1434^0.4229^0.1856^2^Venture Co. Mechanic^3779:1:1,4306:1:2,4377:1:1^
 1108^2^0^32^33^1434^0.3702^0.1727^2^Mistvale Gorilla^2799:1:1,4097:1:1^
 1114^6^0^37^38^1434^0.4507^0.2827^6^Jungle Thunderer^2799:1:1,4096:2:2,4097:2:2,5637:1:1,9851:1:1^
+1115^10^0^8^9^1426^0.6879^0.5783^10^Rockjaw Skullthumper^818:1:1,1431:1:1,2066:1:1,2138:1:1,2589:6:9,2591:2:2,268548:2:2^
+1117^10^0^9^10^1426^0.7079^0.5516^10^Rockjaw Bonesnapper^117:1:1,159:2:2,1412:1:1,1415:1:1,2589:3:4,2591:1:1,6513:1:1,268548:1:1^
 1120^2^0^7^8^1426^0.2550^0.5256^2^Frostmane Troll^805:1:1^
 1121^3^0^8^9^1426^0.3052^0.4982^3^Frostmane Snowstrider^2589:3:5,2635:1:1,4662:1:1^
 1122^2^0^9^10^1426^0.2153^0.5123^2^Frostmane Hideskinner^2589:1:2^
@@ -887,6 +889,7 @@ GoldScout-export 11^25mafwpfdggk^117
 @i^1831^Oaken War Staff
 @i^1988^Chief Brigadier Gauntlets
 @i^2004^Grelin Whitebeard's Journal
+@i^2066^Skull Hatchet
 @i^2070^Darnassian Bleu
 @i^2075^Priest's Mace of the Wolf
 @i^2138^Sharpened Letter Opener
@@ -909,6 +912,7 @@ GoldScout-export 11^25mafwpfdggk^117
 @i^2466^Skullsplitter Fetish
 @i^2589^Linen Cloth
 @i^2590^Forest Spider Webbing
+@i^2591^Dirty Trogg Cloth
 @i^2592^Wool Cloth
 @i^2608^Threshadon Ambergris
 @i^2633^Jungle Remedy
@@ -1271,6 +1275,7 @@ GoldScout-export 11^25mafwpfdggk^117
 @i^6406^Nightsky Boots
 @i^6438^Dull Elemental Bracer
 @i^6444^Forked Tongue
+@i^6513^Disciple's Sash
 @i^6515^Disciple's Gloves
 @i^6530^Nightcrawlers
 @i^6570^Shimmering Sash of Spirit
@@ -1695,6 +1700,7 @@ GoldScout-export 11^25mafwpfdggk^117
 @i^268344^Saltwater Murloc Eye
 @i^268345^Sand Crawler Meat
 @i^268520^Lamora's Key
+@i^268548^Empty Powder Keg
 @i^268573^Reanimator's Amulet
 @i^268586^Trapclaw's Pincer
 @i^268632^Beast Entrails
@@ -1852,6 +1858,7 @@ GoldScout-export 11^25mafwpfdggk^117
 @q^1831^0:2:0
 @q^1988^2:4:0
 @q^2004^1:12:0
+@q^2066^1:2:0
 @q^2070^1:0:0
 @q^2075^2:2:0
 @q^2138^0:2:0
@@ -1874,6 +1881,7 @@ GoldScout-export 11^25mafwpfdggk^117
 @q^2466^1:12:0
 @q^2589^1:7:1
 @q^2590^0:15:0
+@q^2591^0:15:0
 @q^2592^1:7:1
 @q^2608^0:15:0
 @q^2633^1:0:0
@@ -2236,6 +2244,7 @@ GoldScout-export 11^25mafwpfdggk^117
 @q^6406^2:4:0
 @q^6438^0:15:0
 @q^6444^0:15:0
+@q^6513^1:4:0
 @q^6515^1:4:0
 @q^6530^1:0:0
 @q^6570^2:4:0
@@ -2660,6 +2669,7 @@ GoldScout-export 11^25mafwpfdggk^117
 @q^268344^1:12:0
 @q^268345^1:12:0
 @q^268520^1:12:0
+@q^268548^1:12:0
 @q^268573^1:12:0
 @q^268586^1:12:0
 @q^268632^1:12:0
@@ -4185,6 +4195,8 @@ GoldScout-export 11^25mafwpfdggk^117
 @a^1097^68:2
 @a^1108^67:2
 @a^1114^108:4,109:2
+@a^1115^214:1,233:9
+@a^1117^214:3,234:7
 @a^1120^205:2
 @a^1121^188:1,205:2
 @a^1122^204:2
@@ -4897,6 +4909,8 @@ GoldScout-export 11^25mafwpfdggk^117
 @t^1088^1:29
 @t^1096^1:5
 @t^1097^2:184
+@t^1115^9:227
+@t^1117^10:440
 @t^1120^2:346
 @t^1121^3:97
 @t^1122^2:157
@@ -5427,8 +5441,8 @@ GoldScout-export 11^25mafwpfdggk^117
 @s^704^2^2934:2:2
 @s^721^1^2934:1:1
 @s^1125^16^2318:4:4,2934:12:12
-@s^1126^16^2318:6:6,2934:10:10
-@s^1127^30^2318:9:9,2934:21:21
+@s^1126^17^2318:6:6,2934:11:11
+@s^1127^31^2318:9:9,2934:22:22
 @s^1128^8^2318:2:2,2934:6:6
 @s^1131^5^2318:3:3,2934:2:2
 @s^1134^22^2318:8:8,2934:14:14
