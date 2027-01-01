@@ -1,4 +1,4 @@
-GoldScout-export 11^nasad11v4z3h^72
+GoldScout-export 11^nasad11v4z3h^73
 759^3^0^36^37^1435^0.6203^0.2347^3^Chasseur Perdu^3783:1:1,3784:1:1,4306:1:3^
 1756^6^0^60^60^1453^0.7976^0.3870^6^Garde royal de Hurlevent^^
 1794^1^0^54^54^1422^0.4950^0.6975^1^Goule dévastée^^
@@ -7,6 +7,13 @@ GoldScout-export 11^nasad11v4z3h^72
 1836^2^0^57^58^1422^0.4212^0.1486^2^Cavalière écarlate^^
 1853^1^0^0^0^0^0.0000^0.0000^0^^12843:1:1,13398:1:1^
 1883^2^0^55^55^1422^0.4546^0.1277^2^Ouvrière écarlate^8932:1:1^
+1984^2^0^1^2^1438^0.5747^0.4504^2^Jeune sanglier des chardons^117:1:1,3363:1:1,7098:1:1^
+1985^2^0^2^2^1438^0.6117^0.3843^2^Sanglier des chardons^117:1:1,7098:1:1^
+1986^14^0^3^4^1438^0.5689^0.3011^14^Araignée Tissebois^1368:2:2,1372:1:1,1476:3:3,2210:1:1,3365:1:1,5166:10:10,7100:4:4,7101:4:4^
+1988^11^0^2^3^1438^0.5604^0.4512^11^Grell^117:1:1,2589:3:3,2650:1:1,2652:1:1,2654:1:1,3297:7:7^
+1989^1^0^3^4^1438^0.5499^0.4452^1^Grellide^3297:1:1^
+2031^3^0^1^1^1438^0.5947^0.4533^3^Jeune sabre-de-nuit^2649:1:1,4865:2:2,7073:1:1^
+2032^5^0^2^2^1438^0.6164^0.3857^5^Sabre-de-nuit galeux^1377:1:1,4865:3:3,7073:2:2^
 2252^1^0^34^34^1416^0.5002^0.4508^1^Ogre Cassecrête^^
 2253^4^0^35^36^1416^0.5144^0.4575^4^Brute Cassecrête^2080:1:1^
 2648^7^0^50^51^1425^0.5728^0.8269^7^Garde Aman'zasi Vilebranch^1520:1:1,4338:1:4,5758:1:1,8274:1:1,9259:1:1^
@@ -648,11 +655,16 @@ GoldScout-export 11^nasad11v4z3h^72
 276138^2^0^56^56^2482^0.4867^0.6868^2^Assistant subjugué^^
 278137^12^0^55^56^2482^0.6576^0.7339^12^Floraison fongique^^
 280422^1^0^57^57^1447^0.3843^0.3162^1^Champion noiregueule^273050:1:1^
+@i^117^Viande séchée coriace
 @i^785^Mage royal
 @i^954^Parchemin de force
 @i^1074^Patte d'araignée
 @i^1205^Jus de melon
+@i^1368^Gants rapiécés en cuir
+@i^1372^Cape déchirée
+@i^1377^Gants râpés
 @i^1464^Serre de busard
+@i^1476^Patte d'araignée brisée
 @i^1520^Sueur de troll
 @i^1645^Jus de baie lunaire
 @i^1688^Longue queue soyeuse
@@ -668,6 +680,7 @@ GoldScout-export 11^nasad11v4z3h^72
 @i^1802^Tunique en cuir brut
 @i^1990^Maillet lesté d'esprit
 @i^2080^Hache des collines du sanglier
+@i^2210^Targe endommagée
 @i^2289^Parchemin de Force II
 @i^2295^Grande défense de sanglier
 @i^2447^Pacifique
@@ -675,6 +688,10 @@ GoldScout-export 11^nasad11v4z3h^72
 @i^2453^Doulourante
 @i^2589^Etoffe de lin
 @i^2592^Etoffe de laine
+@i^2649^Ceinture en anneaux fins
+@i^2650^Bottes en anneaux fins
+@i^2652^Cape en anneaux fins
+@i^2654^Pantalon en anneaux fins
 @i^2674^Chair de clampant
 @i^2675^Pince de clampant
 @i^2677^Côtes de sanglier
@@ -682,7 +699,10 @@ GoldScout-export 11^nasad11v4z3h^72
 @i^3010^Sable fin
 @i^3172^Tripes de sanglier
 @i^3201^Hache de guerre barbare de brigandage
+@i^3297^Gangremousse
 @i^3358^Moustache de Khadgar
+@i^3363^Ceinture râpée
+@i^3365^Brassards râpés
 @i^3378^Ceinture en brocart
 @i^3385^Potion de mana inférieure
 @i^3395^Recette : Potion d'invulnérabilité limitée
@@ -780,12 +800,14 @@ GoldScout-export 11^nasad11v4z3h^72
 @i^4784^Pierre morte
 @i^4787^Poix ardente
 @i^4791^Eau enchantée
+@i^4865^Peau détruite
 @i^5075^Joyau de sang
 @i^5117^Plume vibrante
 @i^5119^Fin cheveu flottant
 @i^5120^Long poil de queue
 @i^5128^Peau de lézard dépouillée
 @i^5133^Gésier suintant
+@i^5166^Glande à venin Tissebois
 @i^5471^Viande de cerf
 @i^5516^Croc de battrodon
 @i^5524^Palourde à coque épaisse
@@ -814,6 +836,7 @@ GoldScout-export 11^nasad11v4z3h^72
 @i^7068^Feu élémentaire
 @i^7069^Air élémentaire
 @i^7070^Eau élémentaire
+@i^7073^Croc brisé
 @i^7075^Noyau de terre
 @i^7076^Essence de terre
 @i^7077^Coeur de feu
@@ -821,6 +844,9 @@ GoldScout-export 11^nasad11v4z3h^72
 @i^7079^Globe d'eau
 @i^7080^Essence d'eau
 @i^7081^Souffle de vent
+@i^7098^Défense brisée
+@i^7100^Ichor gluant
+@i^7101^Oeil de bestiole
 @i^7909^Aigue-marine
 @i^7910^Rubis étoilé
 @i^7912^Pierre solide
@@ -1403,11 +1429,16 @@ GoldScout-export 11^nasad11v4z3h^72
 @i^282028^Fronde brisée de Celastrus
 @i^282712^Libram de lien
 @i^283545^Coiffure de chasse-lune
+@q^117^1:0:0
 @q^785^1:7:1
 @q^954^1:0:0
 @q^1074^0:15:0
 @q^1205^1:0:0
+@q^1368^0:4:0
+@q^1372^0:4:0
+@q^1377^0:4:0
 @q^1464^0:15:0
+@q^1476^0:15:0
 @q^1520^0:15:0
 @q^1645^1:0:0
 @q^1688^0:15:0
@@ -1423,6 +1454,7 @@ GoldScout-export 11^nasad11v4z3h^72
 @q^1802^0:4:0
 @q^1990^2:2:0
 @q^2080^2:2:0
+@q^2210^0:4:0
 @q^2289^1:0:0
 @q^2295^0:15:0
 @q^2447^1:7:1
@@ -1430,6 +1462,10 @@ GoldScout-export 11^nasad11v4z3h^72
 @q^2453^1:7:1
 @q^2589^1:7:1
 @q^2592^1:7:1
+@q^2649^0:4:0
+@q^2650^0:4:0
+@q^2652^0:4:0
+@q^2654^0:4:0
 @q^2674^1:7:1
 @q^2675^1:7:1
 @q^2677^1:7:1
@@ -1437,7 +1473,10 @@ GoldScout-export 11^nasad11v4z3h^72
 @q^3010^0:15:0
 @q^3172^1:7:1
 @q^3201^2:2:0
+@q^3297^1:12:0
 @q^3358^1:7:1
+@q^3363^0:4:0
+@q^3365^0:4:0
 @q^3378^0:4:0
 @q^3385^1:0:0
 @q^3395^2:9:0
@@ -1535,12 +1574,14 @@ GoldScout-export 11^nasad11v4z3h^72
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
+@q^4865^0:15:0
 @q^5075^1:12:0
 @q^5117^1:12:0
 @q^5119^0:15:0
 @q^5120^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
+@q^5166^1:12:0
 @q^5471^1:7:1
 @q^5516^0:2:0
 @q^5524^1:7:0
@@ -1569,6 +1610,7 @@ GoldScout-export 11^nasad11v4z3h^72
 @q^7068^1:7:1
 @q^7069^1:7:1
 @q^7070^1:7:1
+@q^7073^0:15:0
 @q^7075^1:7:1
 @q^7076^2:7:1
 @q^7077^1:7:1
@@ -1576,6 +1618,9 @@ GoldScout-export 11^nasad11v4z3h^72
 @q^7079^1:7:1
 @q^7080^2:7:1
 @q^7081^1:7:1
+@q^7098^0:15:0
+@q^7100^0:15:0
+@q^7101^0:15:0
 @q^7909^2:7:1
 @q^7910^2:7:1
 @q^7912^1:7:1
@@ -2170,6 +2215,7 @@ GoldScout-export 11^nasad11v4z3h^72
 @m^1434^Vallée de Strangleronce
 @m^1435^Marais des Chagrins
 @m^1437^Les Paluns
+@m^1438^Teldrassil
 @m^1443^Désolace
 @m^1444^Féralas
 @m^1445^Marécage d'Âprefange
@@ -2850,6 +2896,13 @@ GoldScout-export 11^nasad11v4z3h^72
 @a^1826^150:1
 @a^1836^48:2
 @a^1883^49:2
+@a^1984^171:1,191:1
+@a^1985^152:2
+@a^1986^111:8,131:6
+@a^1988^171:4,191:7
+@a^1989^170:1
+@a^2031^191:1,192:2
+@a^2032^152:5
 @a^2252^190:1
 @a^2253^189:1,190:3
 @a^2648^311:1,331:3,351:3
