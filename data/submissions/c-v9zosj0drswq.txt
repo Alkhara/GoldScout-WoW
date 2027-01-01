@@ -1,4 +1,4 @@
-GoldScout-export 11^v9zosj0drswq^53
+GoldScout-export 11^v9zosj0drswq^55
 202^18^0^23^24^1431^0.2074^0.4504^18^Skeletal Horror^1598:4:4,1746:1:1,1776:1:1,2589:4:7,2592:1:1,281146:1:1^
 345^1^0^24^24^1433^0.1278^0.4848^1^Bellygrub^3631:1:1^
 431^2^0^25^25^1433^0.7308^0.4149^2^Shadowhide Slayer^1075:1:1,4306:1:1^
@@ -236,6 +236,8 @@ GoldScout-export 11^v9zosj0drswq^53
 250631^1^0^0^0^0^0.0000^0.0000^0^^271207:1:1^
 250657^1^0^0^0^0^0.0000^0.0000^0^^271214:1:1^
 250660^1^0^0^0^0^0.0000^0.0000^0^^271204:1:1,280438:1:1^
+250873^8^0^1^1^2521^0.4530^0.2498^8^Juvenile Vuldren^1364:1:1,2652:1:1,2672:1:1,4865:4:4,7073:3:3,7074:2:2^
+251169^6^0^1^1^2521^0.4571^0.2524^6^Pesky Cirrusfly^1369:1:1,1374:1:1,1380:1:1,2651:1:1,2654:1:1,251927:5:5,251928:1:1^
 255109^1^0^0^0^0^0.0000^0.0000^0^^^
 255964^1^0^0^0^0^0.0000^0.0000^0^^2632:1:1^
 256035^1^0^0^0^0^0.0000^0.0000^0^^271218:1:1^
@@ -366,7 +368,9 @@ GoldScout-export 11^v9zosj0drswq^53
 @i^2650^Flimsy Chain Boots
 @i^2651^Flimsy Chain Bracers
 @i^2652^Flimsy Chain Cloak
+@i^2654^Flimsy Chain Pants
 @i^2656^Flimsy Chain Vest
+@i^2672^Stringy Wolf Meat
 @i^2763^Fisherman Knife
 @i^2773^Cracked Shortbow
 @i^2774^Rust-covered Blunderbuss
@@ -541,6 +545,7 @@ GoldScout-export 11^v9zosj0drswq^53
 @i^6612^Sage's Boots of the Physician
 @i^6889^Small Egg
 @i^7073^Broken Fang
+@i^7074^Chipped Claw
 @i^7099^Severed Pincer
 @i^7100^Sticky Ichor
 @i^7101^Bug Eye
@@ -601,6 +606,8 @@ GoldScout-export 11^v9zosj0drswq^53
 @i^248683^Waylaid Crate: Apprentice Ore
 @i^248684^Waylaid Crate: Apprentice Textiles
 @i^248702^Waylaid Crate: Apprentice Fabrics
+@i^251927^Chipped Cirrusfly Stinger
+@i^251928^Torn Insect Wing
 @i^253940^Pattern: Filigreed Silky Leggings
 @i^253984^Pattern: Filigreed Pearly Circlet
 @i^262888^Sealed Journeyman's Writ
@@ -739,7 +746,9 @@ GoldScout-export 11^v9zosj0drswq^53
 @q^2650^0:4:0
 @q^2651^0:4:0
 @q^2652^0:4:0
+@q^2654^0:4:0
 @q^2656^0:4:0
+@q^2672^1:7:1
 @q^2763^0:2:0
 @q^2773^0:2:0
 @q^2774^0:2:0
@@ -914,6 +923,7 @@ GoldScout-export 11^v9zosj0drswq^53
 @q^6612^2:4:0
 @q^6889^1:7:1
 @q^7073^0:15:0
+@q^7074^0:15:0
 @q^7099^0:15:0
 @q^7100^0:15:0
 @q^7101^0:15:0
@@ -974,6 +984,8 @@ GoldScout-export 11^v9zosj0drswq^53
 @q^248683^1:0:1
 @q^248684^1:0:1
 @q^248702^2:0:1
+@q^251927^0:15:0
+@q^251928^0:15:0
 @q^253940^3:9:0
 @q^253984^3:9:0
 @q^262888^3:0:0
@@ -1021,6 +1033,7 @@ GoldScout-export 11^v9zosj0drswq^53
 @m^1453^Stormwind City
 @m^1454^Orgrimmar
 @m^1455^Ironforge
+@m^2521^Zephras Isle
 @c^724^
 @c^733^
 @c^787^
@@ -1909,6 +1922,8 @@ GoldScout-export 11^v9zosj0drswq^53
 @a^10160^188:12,189:25,208:2,209:13
 @a^12922^24:1,25:2,44:3,46:1
 @a^16093^147:2
+@a^250873^88:1,89:4,108:1,109:2
+@a^251169^89:2,109:4
 @a^260809^229:5
 @a^266849^230:1,250:3,270:2
 @a^266850^210:1,250:2
@@ -2097,6 +2112,8 @@ GoldScout-export 11^v9zosj0drswq^53
 @t^10160^52:1282
 @t^12922^8:297
 @t^16093^1:2
+@t^250873^8:160
+@t^251169^4:60
 @t^266849^5:198
 @t^266850^3:143
 @t^268530^1:228
