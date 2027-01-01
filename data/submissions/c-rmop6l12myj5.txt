@@ -1,4 +1,4 @@
-GoldScout-export 11^rmop6l12myj5^17
+GoldScout-export 11^rmop6l12myj5^18
 117^2^0^11^12^1436^0.4089^0.2208^2^Gnoll Zarparrío^2589:2:3^
 500^3^0^12^13^1436^0.4088^0.2218^3^Explorador Zarparrío^1179:1:1,2589:2:3,4564:1:1^
 504^1^0^12^13^1436^0.4764^0.4578^1^Trampero Defias^^
@@ -86,7 +86,9 @@ GoldScout-export 11^rmop6l12myj5^17
 256798^9^0^37^38^2548^0.4790^0.4894^9^Neófita Crepuscular^5429:1:1,267073:4:7^
 256952^7^0^39^40^2548^0.4667^0.4821^7^Asaltante Crepuscular^4306:1:1,6438:1:1,267073:3:5^
 260211^1^0^42^42^2548^0.7544^0.3427^1^Maestro explorador Vargas^268581:1:1^
-263343^1^0^37^38^2548^0.6341^0.5284^1^Águila ratonera de las bajas llanuras^271793:1:1^
+263315^1^0^41^41^2548^0.5945^0.5380^1^Ombassa^281052:1:1^
+263343^8^0^37^38^2548^0.6467^0.5921^8^Águila ratonera de las bajas llanuras^1464:3:3,3404:2:2,5636:1:1,5829:1:1,11418:3:3,12037:3:3,271793:6:6^
+263348^1^0^37^38^2548^0.5625^0.5780^1^Zancaalta errante^5829:1:1,9876:1:1,11416:1:1,271778:1:1^
 263380^1^0^42^42^2548^0.6038^0.4156^1^Faucespíritu^770:1:1,5128:1:1,271828:1:1^
 276109^1^0^10^10^1412^0.3258^0.6279^1^Gruñucico^5572:1:1^
 @i^117^Cecina dura
@@ -133,6 +135,7 @@ GoldScout-export 11^rmop6l12myj5^17
 @i^2971^Botas Vinculahechizo
 @i^3299^Canino fracturado
 @i^3300^Pata de conejo
+@i^3404^Ala de águila ratonera
 @i^3616^Ojo de la mente
 @i^3667^Carne de crocolisco tierna
 @i^3778^Arco compuesto tenso
@@ -182,7 +185,9 @@ GoldScout-export 11^rmop6l12myj5^17
 @i^5571^Faltriquera negra pequeña
 @i^5572^Faltriquera verde pequeña
 @i^5635^Garra afilada
+@i^5636^Pluma delicada
 @i^5637^Colmillo grande
+@i^5829^Pico afilado
 @i^6149^Poción de maná superior
 @i^6289^Pargo de lodo boquilargo crudo
 @i^6291^Pececito luminoso crudo
@@ -210,11 +215,14 @@ GoldScout-export 11^rmop6l12myj5^17
 @i^8180^Arco de caza
 @i^9753^Rodela de nómada del médico
 @i^9864^Botas de renegado de la ballena
+@i^9876^Zapatillas hechicero de cólera Sagrada
 @i^9906^Fajín real del canalizador
 @i^9970^Leotardos de placas estampadas del campeón
 @i^10087^Guanteletes de placas góticas del tigre
 @i^11203^Fórmula: encantar guantes: minería avanzada
 @i^11386^Ojo de basilisco fangoso
+@i^11416^Caja torácica delicada
+@i^11418^Hueso hueco de ala
 @i^12037^Carne misteriosa
 @i^12184^Carne de raptor
 @i^15226^Garrote gigante de la bestia
@@ -233,11 +241,13 @@ GoldScout-export 11^rmop6l12myj5^17
 @i^262889^Libranza de experto lacrada
 @i^267073^Falange crepuscular
 @i^268581^Ojo de maestro explorador
+@i^271778^Pico de zancaalta intacto
 @i^271793^Pluma de águila ratonera de la llanura
 @i^271828^Colmillo de Faucespíritu
 @i^274292^Bumerán de maestro de canes
 @i^274294^Botos de biblioteca
 @i^274295^Sortija de luz carmesí
+@i^281052^Piel de Ombassa
 @q^117^1:0:0
 @q^159^1:0:0
 @q^555^0:15:0
@@ -282,6 +292,7 @@ GoldScout-export 11^rmop6l12myj5^17
 @q^2971^1:4:0
 @q^3299^0:15:0
 @q^3300^0:15:0
+@q^3404^1:7:1
 @q^3616^1:12:0
 @q^3667^1:7:1
 @q^3778^0:2:0
@@ -331,7 +342,9 @@ GoldScout-export 11^rmop6l12myj5^17
 @q^5571^1:1:0
 @q^5572^1:1:0
 @q^5635^1:7:1
+@q^5636^0:15:0
 @q^5637^1:7:1
+@q^5829^0:15:0
 @q^6149^1:0:0
 @q^6289^1:7:1
 @q^6291^1:7:1
@@ -359,11 +372,14 @@ GoldScout-export 11^rmop6l12myj5^17
 @q^8180^2:2:0
 @q^9753^2:4:0
 @q^9864^2:4:0
+@q^9876^2:4:0
 @q^9906^2:4:0
 @q^9970^2:4:0
 @q^10087^2:4:0
 @q^11203^2:9:0
 @q^11386^0:15:0
+@q^11416^0:15:0
+@q^11418^0:15:0
 @q^12037^1:7:1
 @q^12184^1:7:1
 @q^15226^2:2:0
@@ -382,11 +398,13 @@ GoldScout-export 11^rmop6l12myj5^17
 @q^262889^3:0:0
 @q^267073^1:12:0
 @q^268581^1:12:0
+@q^271778^1:12:0
 @q^271793^1:12:0
 @q^271828^1:12:0
 @q^274292^3:2:0
 @q^274294^2:4:0
 @q^274295^3:4:0
+@q^281052^1:12:0
 @m^1412^Mulgore
 @m^1420^Claros de Tirisfal
 @m^1434^Vega de Tuercespina
@@ -911,7 +929,9 @@ GoldScout-export 11^rmop6l12myj5^17
 @a^256798^189:5,190:1,209:3
 @a^256952^188:1,189:5,209:1
 @a^260211^135:1
-@a^263343^212:1
+@a^263315^211:1
+@a^263343^193:1,212:1,231:2,233:1,253:1,273:2
+@a^263348^231:1
 @a^263380^172:1
 @a^276109^246:1
 @t^117^1:975
@@ -928,6 +948,9 @@ GoldScout-export 11^rmop6l12myj5^17
 @t^4196^1:13
 @t^4260^2:232
 @t^253526^1:3
+@t^263315^1:307
+@t^263343^6:589
+@t^263348^1:221
 @t^276109^1:61
 @f^1454^0^33^3^6289:25:25,6291:4:4,6308:4:4^133:13,134:20
 @s^684^2^1686:1:1,1688:1:1,5637:1:1
@@ -946,8 +969,9 @@ GoldScout-export 11^rmop6l12myj5^17
 @s^1713^1^1688:1:1
 @s^256952^1^4306:1:2
 @s^257017^1^4582:1:1
+@s^259055^3^1686:2:2,1688:1:1
 @s^263307^2^6826:2:2
-@s^263343^2^1464:1:1,12037:1:1
+@s^263343^7^1464:5:5,3404:3:3,11418:2:2,12037:3:3
 @r^506^rare
 @r^520^rare
 @r^5798^rareelite
