@@ -1,4 +1,4 @@
-GoldScout-export 11^fx4ca8wthpdf^8
+GoldScout-export 11^fx4ca8wthpdf^9
 205^12^0^28^29^1431^0.6274^0.7472^12^Correoscuro Nocturno^1806:1:1,5635:1:1,248689:1:1^
 206^127^0^29^30^1431^0.7265^0.7098^127^Colmillovil Nocturno^897:1:1,929:5:5,1205:4:4,1758:1:1,1780:1:1,1783:1:1,1805:1:1,1827:1:1,1831:1:1,2766:1:1,3385:1:1,3770:9:9,5635:7:7,5637:2:2,6393:1:1,11969:1:1,248686:1:1,248687:2:2,248688:1:1,262888:1:1^
 210^6^0^26^27^1431^0.2166^0.2937^6^Masticahuesos Oseral^1711:1:1,2592:1:1,3385:1:1,4306:3:5,4606:1:1^
@@ -40,6 +40,15 @@ GoldScout-export 11^fx4ca8wthpdf^8
 3925^5^0^23^24^1440^0.3736^0.3778^5^Vengador Piel de Cardo^2592:2:4^
 3926^1^0^23^23^1440^0.3940^0.3673^1^Abrecaminos Piel de Cardo^^
 4619^2^0^32^32^1440^0.7794^0.4246^2^Geltharis^3770:1:1,4306:1:2^
+4664^5^0^30^31^1443^0.5613^0.2896^5^Atracadora Filo Ardiente^1708:1:1,6986:1:1^
+4665^1^0^31^32^1443^0.5684^0.2565^1^Adepta Filo Ardiente^4306:1:2^
+4666^6^0^31^32^1443^0.5577^0.2813^6^Jurapenas Filo Ardiente^1708:1:1,3771:1:1,4306:3:5,14585:1:1^
+4670^4^0^31^32^1443^0.7337^0.2116^4^Pícaro Odio Feroz^4306:2:3^
+4671^3^0^31^32^1443^0.7501^0.2309^3^Timador Odio Feroz^1708:1:1^
+4672^1^0^32^32^1443^0.7440^0.2439^1^Jurapenas Odio Feroz^^
+4673^3^0^32^33^1443^0.7345^0.2192^3^Traidor Odio Feroz^1708:1:1,4306:1:1^
+4674^7^0^32^33^1443^0.7411^0.2140^7^Acechasombras Odio Feroz^4306:2:4,4338:1:1^
+4675^6^0^32^33^1443^0.7449^0.2237^6^Clamainferno Odio Feroz^2592:1:2,4306:3:4^
 6020^1^0^19^19^1413^0.6301^0.5342^1^Valvababosa Makrura^^
 6071^60^0^29^30^1440^0.7849^0.8265^60^Perro de la Legión^3301:4:4,3402:51:51,5635:6:6,5637:6:6,14754:1:1,15132:1:1,15242:1:1,248687:1:1^
 6072^3^0^34^34^1440^0.7858^0.8519^3^Diathorus el Buscador^4306:1:2^
@@ -63,6 +72,7 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @i^1212^Gapo gnoll
 @i^1478^Pergamino de Protección II
 @i^1705^Piedra lunar inferior
+@i^1708^Néctar dulce
 @i^1711^Pergamino de Aguante II
 @i^1712^Pergamino de Espíritu II
 @i^1740^Brazales de malla con encaje
@@ -110,10 +120,12 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @i^3685^Huevo de raptor
 @i^3730^Carne de oso grande
 @i^3770^Pata de cordero
+@i^3771^Pata de cero salvaje
 @i^3785^Hacha cortante
 @i^3807^Túnica de cuero endurecido
 @i^4073^Grebas de malla de luz trémula
 @i^4306^Paño de seda
+@i^4338^Tela de paño mágico
 @i^4461^Pellejo de raptor
 @i^4586^Piel de raptor lisa
 @i^4606^Colmenilla esponjosa
@@ -130,10 +142,12 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @i^6552^Túnica de bardo del gorila
 @i^6583^Brazales de exploración de poder
 @i^6889^Huevo pequeño
+@i^6986^Loto carmesí
 @i^7090^Patrón: armadura de seda verde
 @i^11406^Cadáver de oso en descomposición
 @i^11969^Círculo de jacinto de aguante
 @i^12184^Carne de raptor
+@i^14585^Leotardos Dokebi
 @i^14754^Guantes de destripador
 @i^14756^Zapatillas de destripador
 @i^15132^Guardabrazos de degollador del jabalí
@@ -165,6 +179,7 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @q^1212^0:15:0
 @q^1478^1:0:0
 @q^1705^2:7:1
+@q^1708^1:0:0
 @q^1711^1:0:0
 @q^1712^1:0:0
 @q^1740^0:4:0
@@ -212,10 +227,12 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @q^3685^1:7:1
 @q^3730^1:7:1
 @q^3770^1:0:0
+@q^3771^1:0:0
 @q^3785^0:2:0
 @q^3807^0:4:0
 @q^4073^2:4:0
 @q^4306^1:7:1
+@q^4338^1:7:1
 @q^4461^1:7:1
 @q^4586^0:15:0
 @q^4606^1:0:0
@@ -232,10 +249,12 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @q^6552^2:4:0
 @q^6583^2:4:0
 @q^6889^1:7:1
+@q^6986^0:15:0
 @q^7090^2:9:0
 @q^11406^0:15:0
 @q^11969^2:4:0
 @q^12184^1:7:1
+@q^14585^2:4:0
 @q^14754^2:4:0
 @q^14756^2:4:0
 @q^15132^2:4:0
@@ -258,6 +277,7 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @m^1431^Bosque del Ocaso
 @m^1433^Montañas Crestagrana
 @m^1440^Vallefresno
+@m^1443^Desolace
 @c^118^
 @c^724^
 @c^733^
@@ -1545,6 +1565,15 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @a^3925^146:2,147:3
 @a^3926^147:1
 @a^4619^175:2
+@a^4664^111:5
+@a^4665^111:1
+@a^4666^111:6
+@a^4670^74:2,94:2
+@a^4671^94:1,95:2
+@a^4672^94:1
+@a^4673^74:1,94:2
+@a^4674^74:3,94:2,95:2
+@a^4675^74:1,94:3,95:2
 @a^6020^212:1
 @a^6071^335:57,336:3
 @a^6072^335:1,355:2
@@ -1593,6 +1622,14 @@ GoldScout-export 11^fx4ca8wthpdf^8
 @t^3925^5:158
 @t^3926^1:14
 @t^4619^1:20
+@t^4664^4:368
+@t^4666^6:212
+@t^4670^4:172
+@t^4671^3:99
+@t^4672^1:46
+@t^4673^3:308
+@t^4674^7:184
+@t^4675^6:283
 @t^6071^60:1136
 @t^6072^3:129
 @t^6073^26:811
