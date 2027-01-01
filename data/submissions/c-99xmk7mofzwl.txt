@@ -1,9 +1,11 @@
-GoldScout-export 11^99xmk7mofzwl^15
+GoldScout-export 11^99xmk7mofzwl^16
 1046^1^0^58^58^1437^0.7924^0.4804^1^Red Wyrmkin^^
 1047^1^0^59^59^1437^0.8085^0.4841^1^Red Scalebane^13819:1:1,248698:1:1^
 1787^1^0^54^54^1422^0.4969^0.6934^1^Skeletal Executioner^8766:1:1,14619:1:1^
 1789^1^0^55^56^1422^0.4498^0.7182^1^Skeletal Acolyte^14619:1:1^
 1795^2^0^55^56^1422^0.4281^0.6826^2^Searing Ghoul^6530:1:1,10306:1:1,14047:1:2^
+3126^1^0^8^8^1411^0.3696^0.3489^1^Armored Scorpid^4867:1:1^
+3127^9^0^9^10^1411^0.3993^0.2178^9^Venomtail Scorpid^4867:3:3,4872:2:2,4886:4:4,5466:5:5,211780:1:1,211786:1:1^
 3244^2^0^12^12^1413^0.5166^0.3283^2^Greater Plainstrider^5087:2:2,5469:1:1,17056:1:1^
 3246^6^0^12^13^1413^0.4865^0.3707^6^Fleeting Plainstrider^4775:2:2,4776:1:1,5087:5:5,5114:1:1,6661:1:1^
 4788^1^0^20^21^1414^0.4392^0.3495^1^Fallenroot Satyr^^
@@ -277,8 +279,12 @@ GoldScout-export 11^99xmk7mofzwl^15
 @i^4775^Cracked Bill
 @i^4776^Ruffled Feather
 @i^4787^Burning Pitch
+@i^4867^Broken Scorpid Leg
+@i^4872^Dry Scorpid Eye
+@i^4886^Venomtail Poison Sac
 @i^5087^Plainstrider Beak
 @i^5114^Severed Talon
+@i^5466^Scorpid Stinger
 @i^5469^Strider Meat
 @i^5516^Threshadon Fang
 @i^5524^Thick-shelled Clam
@@ -464,6 +470,7 @@ GoldScout-export 11^99xmk7mofzwl^15
 @i^22047^Top Piece of Lord Valthalak's Amulet
 @i^22224^Jeering Spectre's Essence
 @i^22247^Faith Healer's Boots
+@i^211780^Scroll: KWYJIBO
 @i^211786^Scroll: CHAP BALK WELLES
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^213547^Scroll: THAW WORDS
@@ -575,8 +582,12 @@ GoldScout-export 11^99xmk7mofzwl^15
 @q^4775^0:15:0
 @q^4776^0:15:0
 @q^4787^0:15:0
+@q^4867^0:15:0
+@q^4872^0:15:0
+@q^4886^1:12:0
 @q^5087^1:12:0
 @q^5114^0:15:0
+@q^5466^1:7:1
 @q^5469^1:7:1
 @q^5516^0:2:0
 @q^5524^1:7:0
@@ -762,6 +773,7 @@ GoldScout-export 11^99xmk7mofzwl^15
 @q^22047^1:12:0
 @q^22224^1:12:0
 @q^22247^3:4:0
+@q^211780^1:0:0
 @q^211786^1:0:0
 @q^211787^1:0:0
 @q^213547^1:0:0
@@ -811,6 +823,7 @@ GoldScout-export 11^99xmk7mofzwl^15
 @q^280073^3:4:0
 @q^280075^3:4:0
 @q^281018^1:0:0
+@m^1411^Durotar
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1422^Western Plaguelands
@@ -1579,6 +1592,8 @@ GoldScout-export 11^99xmk7mofzwl^15
 @a^1787^269:1
 @a^1789^288:1
 @a^1795^268:2
+@a^3126^127:1
+@a^3127^68:6,107:2,127:1
 @a^3244^130:2
 @a^3246^149:6
 @a^4788^128:1
@@ -1607,6 +1622,8 @@ GoldScout-export 11^99xmk7mofzwl^15
 @t^1787^1:113
 @t^1789^1:83
 @t^1795^1:2
+@t^3126^1:365
+@t^3127^7:702
 @t^3244^1:43
 @t^3246^5:445
 @t^8526^1:20
