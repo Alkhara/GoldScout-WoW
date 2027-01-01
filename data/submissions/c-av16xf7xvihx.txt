@@ -1,8 +1,12 @@
-GoldScout-export 11^av16xf7xvihx^5
+GoldScout-export 11^av16xf7xvihx^6
 2559^18^0^30^31^1417^0.5010^0.3946^18^Highland Strider^1696:1:1,1705:1:1,3685:9:9,4461:5:5,4512:9:9,5637:2:2,12184:9:9^
 2560^5^0^33^34^1417^0.4096^0.3275^5^Highland Thrasher^1696:2:2,3685:2:2,4461:3:3,4512:1:1,12184:3:3^
 2563^9^0^32^33^1417^0.5503^0.3475^9^Plains Creeper^878:2:2,1074:3:3,1081:6:6,2251:2:2,3182:3:3,4337:1:1,4585:2:2,5637:1:1,6396:1:1,278225:6:6^
 2565^3^0^36^36^1417^0.4387^0.3174^3^Giant Plains Creeper^878:1:1,1074:1:1,1081:3:3,2251:1:1,278225:3:3^
+2960^1^0^9^9^1412^0.4752^0.2373^1^Prairie Wolf Alpha^2672:1:1^
+2971^1^0^8^8^1412^0.4616^0.2178^1^Taloned Swoop^6889:1:1,7096:1:1^
+3058^1^0^11^11^1412^0.4792^0.2798^1^Arra'chea^4841:1:1^
+3566^11^0^9^9^1412^0.4638^0.2503^11^Flatland Prowler^4813:2:2,4814:9:9,5203:4:4^
 4130^2^0^32^32^1441^0.7071^0.8618^2^Silithid Searcher^5854:2:2,6302:2:2^
 4133^11^0^33^34^1441^0.6916^0.8619^11^Silithid Hive Drone^5853:3:3,5854:3:3,5855:1:1,5877:2:2,6300:2:2,6302:3:3^
 4139^4^0^33^34^1441^0.7206^0.8239^4^Scorpid Terror^5794:2:2,12037:1:1,19937:3:3^
@@ -80,6 +84,7 @@ GoldScout-export 11^av16xf7xvihx^5
 @i^1831^Oaken War Staff
 @i^2251^Gooey Spider Leg
 @i^2592^Wool Cloth
+@i^2672^Stringy Wolf Meat
 @i^3182^Spider's Silk
 @i^3399^Vulture Talon
 @i^3685^Raptor Egg
@@ -101,8 +106,12 @@ GoldScout-export 11^av16xf7xvihx^5
 @i^4585^Dripping Spider Mandible
 @i^4633^Heavy Bronze Lockbox
 @i^4714^Silver-thread Sash
+@i^4813^Small Leather Collar
+@i^4814^Discolored Fang
+@i^4841^Horn of Arra'chea
 @i^5114^Severed Talon
 @i^5116^Long Tail Feather
+@i^5203^Flatland Prowler Claw
 @i^5636^Delicate Feather
 @i^5637^Large Fang
 @i^5794^Salty Scorpid Venom
@@ -125,7 +134,9 @@ GoldScout-export 11^av16xf7xvihx^5
 @i^6690^Ferine Leggings
 @i^6693^Agamaggan's Clutch
 @i^6696^Nightstalker Bow
+@i^6889^Small Egg
 @i^6893^Workshop Key
+@i^7096^Plucked Feather
 @i^7367^Elder's Mantle of the Channeler
 @i^9299^Thermaplugg's Safe Combination
 @i^9308^Grime-Encrusted Object
@@ -192,6 +203,7 @@ GoldScout-export 11^av16xf7xvihx^5
 @q^1831^0:2:0
 @q^2251^1:7:1
 @q^2592^1:7:1
+@q^2672^1:7:1
 @q^3182^1:7:1
 @q^3399^0:15:0
 @q^3685^1:7:1
@@ -213,8 +225,12 @@ GoldScout-export 11^av16xf7xvihx^5
 @q^4585^0:15:0
 @q^4633^2:15:0
 @q^4714^2:4:0
+@q^4813^0:15:0
+@q^4814^0:15:0
+@q^4841^1:12:0
 @q^5114^0:15:0
 @q^5116^1:7:1
+@q^5203^1:12:0
 @q^5636^0:15:0
 @q^5637^1:7:1
 @q^5794^1:12:0
@@ -237,7 +253,9 @@ GoldScout-export 11^av16xf7xvihx^5
 @q^6690^3:4:0
 @q^6693^3:4:0
 @q^6696^3:2:0
+@q^6889^1:7:1
 @q^6893^1:13:0
+@q^7096^0:15:0
 @q^7367^2:4:0
 @q^9299^1:13:0
 @q^9308^1:12:0
@@ -280,6 +298,7 @@ GoldScout-export 11^av16xf7xvihx^5
 @q^274043^3:4:0
 @q^274155^3:4:0
 @q^278225^1:12:0
+@m^1412^Mulgore
 @m^1417^Arathi Highlands
 @m^1441^Thousand Needles
 @c^118^
@@ -1725,6 +1744,10 @@ GoldScout-export 11^av16xf7xvihx^5
 @a^2560^107:1,108:2,149:1,168:1
 @a^2563^129:1,130:2,131:2,133:1,150:3
 @a^2565^128:3
+@a^2960^89:1
+@a^2971^89:1
+@a^3058^109:1
+@a^3566^89:5,108:4,109:2
 @a^4130^353:1,354:1
 @a^4133^334:2,353:7,354:2
 @a^4139^294:2,374:2
@@ -1740,6 +1763,9 @@ GoldScout-export 11^av16xf7xvihx^5
 @t^2560^5:738
 @t^2563^9:517
 @t^2565^3:154
+@t^2960^1:11
+@t^2971^1:13
+@t^3566^10:397
 @t^4130^2:49
 @t^4133^9:412
 @t^4139^4:226

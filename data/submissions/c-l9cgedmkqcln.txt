@@ -1,4 +1,4 @@
-GoldScout-export 11^l9cgedmkqcln^5
+GoldScout-export 11^l9cgedmkqcln^6
 5277^1^0^0^0^0^0.0000^0.0000^0^^6149:1:1^
 5648^3^0^0^0^0^0.0000^0.0000^0^^1520:1:1,4007:1:1^
 5649^8^0^0^0^0^0.0000^0.0000^0^^1520:4:4,4306:1:1,4338:2:4,8151:1:1^
@@ -33,6 +33,10 @@ GoldScout-export 11^l9cgedmkqcln^5
 15692^5^0^45^45^1427^0.6901^0.3459^5^Kindnappeur Sombrefer^4338:1:3^
 247234^1^0^0^0^0^0.0000^0.0000^0^^272027:1:1,273050:1:1^
 253201^1^0^0^0^1414^0.0000^0.0000^0^^280011:1:2^
+259866^1^0^0^0^0^0.0000^0.0000^0^^277178:1:1,278928:1:1^
+260152^5^0^0^0^0^0.0000^0.0000^0^^7079:1:1,7080:4:4^
+260154^1^0^0^0^0^0.0000^0.0000^0^^4554:1:1,7079:1:1,17202:1:1^
+260455^2^0^0^0^0^0.0000^0.0000^0^^15986:1:1^
 261750^1^0^0^0^1414^0.0000^0.0000^0^^20015:1:1^
 261809^1^0^0^0^1414^0.0000^0.0000^0^^272028:1:1,273128:1:3,280023:1:1^
 261811^1^0^0^0^1414^0.0000^0.0000^0^^280013:1:1^
@@ -41,6 +45,10 @@ GoldScout-export 11^l9cgedmkqcln^5
 261974^1^0^0^0^1414^0.0000^0.0000^0^^280028:1:1^
 262081^1^0^0^0^1414^0.0000^0.0000^0^^280031:1:1^
 262297^1^0^0^0^1414^0.0000^0.0000^0^^280026:1:1^
+266590^1^0^0^0^0^0.0000^0.0000^0^^275985:1:1^
+266592^1^0^0^0^0^0.0000^0.0000^0^^^
+266749^1^0^0^0^0^0.0000^0.0000^0^^7909:1:1^
+271381^1^0^0^0^0^0.0000^0.0000^0^^7080:1:1^
 272561^1^0^0^0^1414^0.0000^0.0000^0^^280032:1:1^
 @i^765^Feuillargent
 @i^785^Mage royal
@@ -66,6 +74,7 @@ GoldScout-export 11^l9cgedmkqcln^5
 @i^4338^Etoffe de tisse-mage
 @i^4422^Parchemin d'Endurance III
 @i^4426^Parchemin de force III
+@i^4554^Pierre polie brillante
 @i^4557^Glande de naphte
 @i^4599^Jambonneau traité
 @i^4625^Fleur de feu
@@ -77,6 +86,8 @@ GoldScout-export 11^l9cgedmkqcln^5
 @i^6302^Aile d'insecte délicate
 @i^7068^Feu élémentaire
 @i^7077^Coeur de feu
+@i^7079^Globe d'eau
+@i^7080^Essence d'eau
 @i^7909^Aigue-marine
 @i^7912^Pierre solide
 @i^8150^Sel de Fonderoc
@@ -108,7 +119,9 @@ GoldScout-export 11^l9cgedmkqcln^5
 @i^13825^Mousquet chargé
 @i^15427^Cape sans pareille d'esprit
 @i^15637^Jambières formidables d'agilité
+@i^15986^Etoile d'ossomancien de médecine
 @i^17075^Vis'kag le Saigneur
+@i^17202^Boule de neige
 @i^17683^Livre : Don du fauve II
 @i^17966^Sac à dos en cuir d'Onyxia
 @i^18422^Tête d'Onyxia
@@ -125,7 +138,10 @@ GoldScout-export 11^l9cgedmkqcln^5
 @i^273128^Étincelle d'invention
 @i^274638^Espauliers furie-des-sables
 @i^274651^Plaques de zélote
+@i^275985^Statuette de hibou non souillée
+@i^277178^Éclat chagriné corrompu
 @i^278552^Poignes d'influence
+@i^278928^Brassards de coulée de lave
 @i^279031^Heaume corrompu du gardien
 @i^279032^Heaume corrompu de la sentinelle
 @i^279033^Heaume corrompu du messager
@@ -163,6 +179,7 @@ GoldScout-export 11^l9cgedmkqcln^5
 @q^4338^1:7:1
 @q^4422^1:0:0
 @q^4426^1:0:0
+@q^4554^0:15:0
 @q^4557^0:15:0
 @q^4599^1:0:0
 @q^4625^1:7:1
@@ -174,6 +191,8 @@ GoldScout-export 11^l9cgedmkqcln^5
 @q^6302^0:15:0
 @q^7068^1:7:1
 @q^7077^1:7:1
+@q^7079^1:7:1
+@q^7080^2:7:1
 @q^7909^2:7:1
 @q^7912^1:7:1
 @q^8150^1:7:1
@@ -205,7 +224,9 @@ GoldScout-export 11^l9cgedmkqcln^5
 @q^13825^0:2:0
 @q^15427^2:4:0
 @q^15637^2:4:0
+@q^15986^2:4:0
 @q^17075^4:2:0
+@q^17202^1:15:0
 @q^17683^3:9:0
 @q^17966^2:1:0
 @q^18422^4:12:0
@@ -222,7 +243,10 @@ GoldScout-export 11^l9cgedmkqcln^5
 @q^273128^2:15:1
 @q^274638^3:4:0
 @q^274651^3:4:0
+@q^275985^3:15:0
+@q^277178^3:15:0
 @q^278552^4:4:0
+@q^278928^4:4:0
 @q^279031^4:15:0
 @q^279032^4:15:0
 @q^279033^4:15:0
