@@ -1,4 +1,4 @@
-GoldScout-export 11^piezyxa75qzv^99
+GoldScout-export 11^piezyxa75qzv^100
 6^12^0^1^2^1429^0.4831^0.3654^12^Kobold Vermin^755:2:2,1368:1:1,2589:7:7,2649:1:1,2653:1:1,4536:3:3,247834:2:2,247839:1:1^
 30^8^0^5^6^1429^0.4272^0.7123^8^Forest Spider^1476:5:5,2590:2:2,5465:6:10^
 36^38^0^11^12^1436^0.5426^0.4224^38^Harvest Golem^732:12:12,814:15:15,1274:9:9,1510:1:1,1513:1:1,1516:1:1,2777:1:1,2881:1:1,4359:1:1,4361:1:1,4363:1:1,15933:1:1,255007:24:24,255010:2:2,255155:1:1^
@@ -174,6 +174,8 @@ GoldScout-export 11^piezyxa75qzv^99
 2375^5^0^29^30^1424^0.2852^0.7286^5^Torn Fin Coastrunner^1205:1:1,5524:3:3,17057:3:3,17058:1:1^
 2529^2^0^0^0^0^0.0000^0.0000^0^^1823:1:1,5635:1:1^
 2760^5^0^38^39^1417^0.2559^0.2857^5^Burning Exile^3857:2:2,4479:1:1,4787:3:3,6991:2:2^
+3275^1^0^15^15^1413^0.5483^0.3844^1^Kolkar Marauder^15309:1:1^
+3397^1^0^15^15^1413^0.5483^0.3824^1^Kolkar Bloodcharger^^
 3560^5^0^26^34^1443^0.3265^0.2193^1^Healing Ward^^
 3586^1^0^0^0^0^0.0000^0.0000^0^^5444:1:1,251341:1:1^
 3730^1^0^20^20^1440^0.3083^0.3200^1^Dark Strand Excavator^2592:1:2^
@@ -260,6 +262,7 @@ GoldScout-export 11^piezyxa75qzv^99
 5643^1^0^36^36^1443^0.5299^0.2902^1^Tyranis Malem^6767:1:1^
 5676^1^0^10^10^1453^0.3917^0.8450^1^Summoned Voidwalker^^
 5677^1^0^20^20^1453^0.3919^0.8442^1^Summoned Succubus^^
+5841^1^0^17^17^1413^0.5483^0.3799^1^Rocklance^6551:1:1^
 6243^2^0^0^0^0^0.0000^0.0000^0^^14185:1:1,17058:1:1,273840:1:1^
 6250^2^0^12^12^1436^0.2931^0.5812^2^Crawler^^
 6268^1^0^30^30^1413^0.6258^0.3536^1^Summoned Felhunter^^
@@ -813,7 +816,7 @@ GoldScout-export 11^piezyxa75qzv^99
 @i^6547^Soldier's Gauntlets of Nature Protection
 @i^6548^Soldier's Girdle of the Owl
 @i^6550^Soldier's Wristguards of Agility
-@i^6551^Soldier's Boots of the Gorilla
+@i^6551^Soldier's Boots of the Boar
 @i^6552^Bard's Tunic of Stamina
 @i^6553^Bard's Trousers of the Owl
 @i^6554^Bard's Gloves of the Boar
@@ -913,6 +916,7 @@ GoldScout-export 11^piezyxa75qzv^99
 @i^15248^Gleaming Claymore of Power
 @i^15268^Twin-bladed Axe of Intellect
 @i^15285^Archer's Longbow
+@i^15309^Feral Cloak of Intellect
 @i^15356^Headhunter's Armor of Agility
 @i^15539^Wicked Chain Waistband of Power
 @i^15750^Sceptre of Light
@@ -1619,6 +1623,7 @@ GoldScout-export 11^piezyxa75qzv^99
 @q^15248^2:2:0
 @q^15268^2:2:0
 @q^15285^2:2:0
+@q^15309^2:4:0
 @q^15356^2:4:0
 @q^15539^2:4:0
 @q^15750^1:12:0
@@ -3728,6 +3733,8 @@ GoldScout-export 11^piezyxa75qzv^99
 @a^2374^285:1
 @a^2375^285:5
 @a^2760^104:1,105:4
+@a^3275^150:1
+@a^3397^150:1
 @a^3560^86:1
 @a^3730^126:1
 @a^4062^349:2
@@ -3770,6 +3777,7 @@ GoldScout-export 11^piezyxa75qzv^99
 @a^5643^110:1
 @a^5676^327:1
 @a^5677^327:1
+@a^5841^150:1
 @a^6250^226:1,245:1
 @a^6268^152:1
 @a^6412^168:1,189:4
@@ -3898,6 +3906,7 @@ GoldScout-export 11^piezyxa75qzv^99
 @t^2374^1:9
 @t^2375^4:9
 @t^2760^4:178
+@t^3397^1:5
 @t^3560^5:92
 @t^4062^1:40
 @t^4093^4:692
@@ -3936,6 +3945,7 @@ GoldScout-export 11^piezyxa75qzv^99
 @t^4718^1:21
 @t^5643^1:43
 @t^5677^1:37
+@t^5841^1:4
 @t^6250^2:509
 @t^6412^5:231
 @t^10758^2:33
@@ -4030,5 +4040,6 @@ GoldScout-export 11^piezyxa75qzv^99
 @s^263470^1^2632:1:1
 @s^271898^2^1081:1:1,1475:1:1
 @r^616^rare
+@r^5841^rareelite
 @r^14228^rare
 @l^0^enUS

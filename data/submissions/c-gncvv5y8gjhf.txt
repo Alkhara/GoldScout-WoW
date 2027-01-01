@@ -1,4 +1,4 @@
-GoldScout-export 11^gncvv5y8gjhf^7
+GoldScout-export 11^gncvv5y8gjhf^8
 205^15^0^28^29^1431^0.6329^0.4861^15^Nightbane Dark Runner^929:1:1,1205:1:1,1780:1:1,1784:1:1,1808:1:1,2794:1:1,5635:1:1,248707:1:1,262888:1:1^
 206^20^0^29^30^1431^0.5841^0.7786^20^Nightbane Vile Fang^2290:1:1,3770:1:1,5635:2:2^
 210^2^0^26^27^1431^0.2490^0.3272^2^Bone Chewer^5529:1:1^
@@ -31,6 +31,8 @@ GoldScout-export 11^gncvv5y8gjhf^7
 1258^1^0^26^26^1431^0.6836^0.3837^1^Black Ravager Mastiff^3402:1:1^
 1270^1^0^30^30^1431^0.7867^0.3581^1^Fetid Corpse^^
 1487^1^0^30^31^1431^0.3780^0.7971^1^Splinter Fist Enslaver^^
+1984^4^0^1^2^1438^0.5772^0.4478^4^Young Thistle Boar^1364:1:1,1380:1:1,3365:1:1,4865:2:2,7098:3:3^
+2031^7^0^1^1^1438^0.5856^0.4523^7^Young Nightsaber^1370:1:1,2211:1:1,7073:4:4,7074:3:3^
 2044^1^0^26^26^1429^0.8492^0.6975^1^Forlorn Spirit^^
 2462^10^0^25^25^1431^0.2484^0.3436^10^Flesh Eating Worm^^
 271486^2^0^6^6^1426^0.4216^0.4943^2^Wendigo Shaman^118:1:1,2635:1:1^
@@ -48,6 +50,9 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @i^929^Healing Potion
 @i^1015^Lean Wolf Flank
 @i^1205^Melon Juice
+@i^1364^Ragged Leather Vest
+@i^1370^Ragged Leather Bracers
+@i^1380^Frayed Robe
 @i^1418^Worn Leather Belt
 @i^1478^Scroll of Protection II
 @i^1761^Reinforced Chain Vest
@@ -60,6 +65,7 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @i^1826^Rock Maul
 @i^1827^Meat Cleaver
 @i^1968^Ogre's Monocle
+@i^2211^Bent Large Shield
 @i^2290^Scroll of Intellect II
 @i^2318^Light Leather
 @i^2319^Medium Leather
@@ -74,6 +80,7 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @i^3170^Large Bear Tooth
 @i^3172^Boar Intestines
 @i^3301^Sharp Canine
+@i^3365^Frayed Bracers
 @i^3373^Patchwork Bracers
 @i^3385^Lesser Mana Potion
 @i^3402^Soft Patch of Fur
@@ -94,6 +101,7 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @i^6530^Nightcrawlers
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
+@i^7098^Splintered Tusk
 @i^7997^Red Defias Mask
 @i^15259^Hefty Battlehammer of Healing
 @i^248707^Waylaid Crate: Journeyman Parts
@@ -112,6 +120,9 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @q^929^1:0:0
 @q^1015^1:7:1
 @q^1205^1:0:0
+@q^1364^0:4:0
+@q^1370^0:4:0
+@q^1380^0:4:0
 @q^1418^0:4:0
 @q^1478^1:0:0
 @q^1761^0:4:0
@@ -124,6 +135,7 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @q^1826^0:2:0
 @q^1827^0:2:0
 @q^1968^1:12:0
+@q^2211^0:4:0
 @q^2290^1:0:0
 @q^2318^1:7:1
 @q^2319^1:7:1
@@ -138,6 +150,7 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @q^3170^0:15:0
 @q^3172^1:7:1
 @q^3301^0:15:0
+@q^3365^0:4:0
 @q^3373^0:4:0
 @q^3385^1:0:0
 @q^3402^0:15:0
@@ -158,6 +171,7 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @q^6530^1:0:0
 @q^7073^0:15:0
 @q^7074^0:15:0
+@q^7098^0:15:0
 @q^7997^0:4:0
 @q^15259^2:2:0
 @q^248707^2:0:1
@@ -169,6 +183,7 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @m^1429^Elwynn Forest
 @m^1431^Duskwood
 @m^1436^Westfall
+@m^1438^Teldrassil
 @c^118^
 @c^724^
 @c^733^
@@ -365,6 +380,8 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @a^1258^153:1
 @a^1270^155:1
 @a^1487^307:1
+@a^1984^171:2,191:2
+@a^2031^171:2,191:4,192:1
 @a^2044^276:1
 @a^2462^124:2,125:2,144:6
 @a^271486^188:2
@@ -396,6 +413,8 @@ GoldScout-export 11^gncvv5y8gjhf^7
 @t^1201^4:126
 @t^1251^3:143
 @t^1487^1:6
+@t^1984^3:41
+@t^2031^7:119
 @t^2462^10:291
 @t^271486^2:35
 @t^271530^4:92
