@@ -1,7 +1,9 @@
-GoldScout-export 11^80m16fdup7ah^10
+GoldScout-export 11^80m16fdup7ah^11
+428^1^0^18^18^1433^0.5033^0.4741^1^Dire Condor^556:1:1,1080:1:1,4776:1:1,250188:1:1^
 430^4^0^18^19^1433^0.1874^0.2777^4^Redridge Mystic^1770:1:1,1792:1:1,2589:1:2,248685:1:1^
 445^4^0^21^22^1433^0.2121^0.2309^4^Redridge Alpha^929:1:1,1821:1:1,2592:1:2,3770:1:1^
 446^3^0^19^20^1433^0.1869^0.2829^3^Redridge Basher^1212:1:1,2592:1:2,2981:1:1^
+505^16^0^19^20^1433^0.4891^0.4536^16^Greater Tarantula^1081:7:7,1475:1:1,3174:8:8,3931:5:5,248683:1:1^
 518^1^0^25^25^1433^0.2274^0.2175^1^Yowler^3614:1:1^
 3098^69^0^1^2^1411^0.4450^0.6528^69^Mottled Boar^117:13:13,1364:2:2,1367:1:1,1370:3:3,1376:1:1,1377:1:1,2211:1:1,2649:1:1,2651:3:3,2653:1:1,2654:2:2,3363:1:1,3365:1:1,4865:32:32,5572:1:1,7098:33:33^
 3099^89^0^6^7^1411^0.5194^0.4767^89^Dire Mottled Boar^727:1:1,769:89:89,771:8:8,3171:18:18,211785:1:1,211786:1:1^
@@ -59,6 +61,7 @@ GoldScout-export 11^80m16fdup7ah^10
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^159^Refreshing Spring Water
+@i^556^Buzzard Beak
 @i^727^Notched Shortsword of Healing
 @i^767^Long Bo Staff
 @i^769^Chunk of Boar Meat
@@ -68,6 +71,8 @@ GoldScout-export 11^80m16fdup7ah^10
 @i^828^Small Blue Pouch
 @i^858^Lesser Healing Potion
 @i^929^Healing Potion
+@i^1080^Tough Condor Meat
+@i^1081^Crisp Spider Meat
 @i^1179^Ice Cold Milk
 @i^1181^Scroll of Spirit
 @i^1212^Gnoll Spittle
@@ -99,6 +104,7 @@ GoldScout-export 11^80m16fdup7ah^10
 @i^1430^Patchwork Gloves
 @i^1431^Patchwork Pants
 @i^1433^Patchwork Armor
+@i^1475^Small Venom Sac
 @i^1476^Snapped Spider Limb
 @i^1507^Warped Leather Pants
 @i^1511^Commoner's Sword
@@ -130,6 +136,7 @@ GoldScout-export 11^80m16fdup7ah^10
 @i^2981^Seer's Robe
 @i^3013^Scroll of Protection
 @i^3171^Broken Boar Tusk
+@i^3174^Spider Ichor
 @i^3190^Beatstick
 @i^3301^Sharp Canine
 @i^3363^Frayed Belt
@@ -139,6 +146,7 @@ GoldScout-export 11^80m16fdup7ah^10
 @i^3642^Ancestral Bracers
 @i^3653^Ceremonial Buckler
 @i^3770^Mutton Chop
+@i^3931^Poisoned Spider Fang
 @i^4496^Small Brown Pouch
 @i^4536^Shiny Red Apple
 @i^4604^Forest Mushroom Cap
@@ -191,9 +199,11 @@ GoldScout-export 11^80m16fdup7ah^10
 @i^17056^Light Feather
 @i^211785^Scroll: CWAL
 @i^211786^Scroll: CHAP BALK WELLES
+@i^248683^Waylaid Crate: Apprentice Ore
 @i^248685^Waylaid Crate: Apprentice Curiosities
 @i^248704^Waylaid Crate: Apprentice Parts
 @i^250187^Recipe: Tasty Raptor Bites
+@i^250188^Recipe: Breakfast Omelette
 @i^250380^Recipe: Elixir of Minor Spirit
 @i^275722^Ukor's Lost Pack
 @i^286008^Naga Spinefin
@@ -201,6 +211,7 @@ GoldScout-export 11^80m16fdup7ah^10
 @q^117^1:0:0
 @q^118^1:0:0
 @q^159^1:0:0
+@q^556^0:15:0
 @q^727^2:2:0
 @q^767^1:2:0
 @q^769^1:7:1
@@ -210,6 +221,8 @@ GoldScout-export 11^80m16fdup7ah^10
 @q^828^1:1:0
 @q^858^1:0:0
 @q^929^1:0:0
+@q^1080^1:7:1
+@q^1081^1:7:1
 @q^1179^1:0:0
 @q^1181^1:0:0
 @q^1212^0:15:0
@@ -241,6 +254,7 @@ GoldScout-export 11^80m16fdup7ah^10
 @q^1430^0:4:0
 @q^1431^0:4:0
 @q^1433^0:4:0
+@q^1475^1:7:1
 @q^1476^0:15:0
 @q^1507^0:4:0
 @q^1511^0:2:0
@@ -272,6 +286,7 @@ GoldScout-export 11^80m16fdup7ah^10
 @q^2981^2:4:0
 @q^3013^1:0:0
 @q^3171^0:15:0
+@q^3174^1:7:1
 @q^3190^1:2:0
 @q^3301^0:15:0
 @q^3363^0:4:0
@@ -281,6 +296,7 @@ GoldScout-export 11^80m16fdup7ah^10
 @q^3642^1:4:0
 @q^3653^2:4:0
 @q^3770^1:0:0
+@q^3931^0:15:0
 @q^4496^1:1:0
 @q^4536^1:0:0
 @q^4604^1:0:0
@@ -333,9 +349,11 @@ GoldScout-export 11^80m16fdup7ah^10
 @q^17056^1:15:1
 @q^211785^1:0:0
 @q^211786^1:0:0
+@q^248683^1:0:1
 @q^248685^1:0:1
 @q^248704^2:0:1
 @q^250187^1:9:0
+@q^250188^1:9:0
 @q^250380^1:9:0
 @q^275722^1:12:0
 @q^286008^1:12:0
@@ -1760,9 +1778,11 @@ GoldScout-export 11^80m16fdup7ah^10
 @c^279982^
 @c^279990^
 @c^286152^
+@a^428^190:1
 @a^430^103:3,123:1
 @a^445^83:2,84:2
 @a^446^103:2,123:1
+@a^505^148:1,169:5,190:10
 @a^518^84:1
 @a^3098^228:2,229:1,248:25,249:11,268:9,269:13,288:8
 @a^3099^111:1,130:4,131:2,149:1,150:1,151:18,167:1,168:1,169:7,170:1,171:9,187:2,188:8,189:3,190:4,210:4,211:1,230:2,250:4,270:9,290:1,291:5
@@ -1817,9 +1837,11 @@ GoldScout-export 11^80m16fdup7ah^10
 @a^275662^91:14,111:81
 @a^275663^91:7,111:24
 @a^275666^71:1
+@t^428^1:58
 @t^430^3:23
 @t^445^2:32
 @t^446^3:89
+@t^505^15:447
 @t^3098^67:1385
 @t^3099^87:3741
 @t^3100^52:1344

@@ -1,4 +1,4 @@
-GoldScout-export 11^2ae1emab093d^14
+GoldScout-export 11^2ae1emab093d^15
 2240^1^0^32^32^1416^0.5715^0.7059^1^Syndicate Footpad^3601:1:1,3827:1:1,4306:1:2,5113:1:1^
 2244^5^0^21^22^1424^0.7632^0.4203^5^Syndicate Shadow Mage^1747:1:1,2592:1:1,5620:5:5^
 2248^1^0^31^31^1424^0.4666^0.3077^1^Cave Yeti^3708:1:1,3771:1:1^
@@ -40,6 +40,7 @@ GoldScout-export 11^2ae1emab093d^14
 2450^1^0^29^29^1424^0.3208^0.5244^1^Miner Hackett^^
 2451^1^0^25^25^1424^0.3606^0.4681^1^Farmer Kalaba^3379:1:1^
 2503^3^0^27^28^1424^0.2891^0.5641^3^Hillsbrad Foreman^2592:1:2,4306:1:2^
+2563^4^0^32^33^1417^0.7052^0.5038^4^Plains Creeper^878:3:3,1074:2:2,1081:2:2,2251:3:3,3182:2:2,278225:2:2^
 2623^2^0^33^33^1424^0.2776^0.2979^2^Spirit of Old^^
 2676^1^0^21^22^1442^0.6448^0.4010^1^Compact Harvest Reaper^^
 3376^4^0^23^24^1413^0.4879^0.8449^4^Bael'dun Soldier^2592:2:3,4306:1:1^
@@ -164,6 +165,7 @@ GoldScout-export 11^2ae1emab093d^14
 @i^814^Flask of Oil
 @i^878^Fist-sized Spinneret
 @i^929^Healing Potion
+@i^1074^Hard Spider Leg Tip
 @i^1081^Crisp Spider Meat
 @i^1205^Melon Juice
 @i^1206^Moss Agate
@@ -199,6 +201,7 @@ GoldScout-export 11^2ae1emab093d^14
 @i^2940^Bloody Bear Paw
 @i^3167^Thick Spider Hair
 @i^3174^Spider Ichor
+@i^3182^Spider's Silk
 @i^3186^Viking Sword of the Defender
 @i^3198^Battering Hammer of the Tiger
 @i^3378^Brocade Belt
@@ -344,12 +347,14 @@ GoldScout-export 11^2ae1emab093d^14
 @i^273840^Cursed Murloc Eye
 @i^273842^Treacherous Treads
 @i^277936^Glittering Sunstone
+@i^278225^Surgical Spidersilk
 @q^422^1:0:0
 @q^785^1:7:1
 @q^789^2:2:0
 @q^814^1:7:1
 @q^878^0:7:0
 @q^929^1:0:0
+@q^1074^0:15:0
 @q^1081^1:7:1
 @q^1205^1:0:0
 @q^1206^2:7:1
@@ -385,6 +390,7 @@ GoldScout-export 11^2ae1emab093d^14
 @q^2940^0:15:0
 @q^3167^0:15:0
 @q^3174^1:7:1
+@q^3182^1:7:1
 @q^3186^2:2:0
 @q^3198^2:2:0
 @q^3378^0:4:0
@@ -530,10 +536,12 @@ GoldScout-export 11^2ae1emab093d^14
 @q^273840^3:4:0
 @q^273842^3:4:0
 @q^277936^1:12:0
+@q^278225^1:12:0
 @m^1412^Mulgore
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1416^Alterac Mountains
+@m^1417^Arathi Highlands
 @m^1421^Silverpine Forest
 @m^1424^Hillsbrad Foothills
 @m^1440^Ashenvale
@@ -1272,6 +1280,7 @@ GoldScout-export 11^2ae1emab093d^14
 @a^2450^206:1
 @a^2451^187:1
 @a^2503^206:1,225:2
+@a^2563^194:2,233:2
 @a^2623^105:2
 @a^2676^172:1
 @a^3376^329:4
@@ -1408,6 +1417,7 @@ GoldScout-export 11^2ae1emab093d^14
 @t^2450^1:58
 @t^2451^1:20
 @t^2503^3:130
+@t^2563^3:111
 @t^2623^2:57
 @t^2676^1:0
 @t^3376^4:74
