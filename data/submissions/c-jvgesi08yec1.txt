@@ -1,12 +1,21 @@
-GoldScout-export 11^jvgesi08yec1^8
+GoldScout-export 11^jvgesi08yec1^9
 678^2^0^43^44^1434^0.5123^0.2714^2^Mosh'Ogg Mauler^4338:1:2^
 679^2^0^43^44^1434^0.5096^0.2894^2^Mosh'Ogg Shaman^2734:1:1,4017:1:1,4338:2:4^
+681^2^0^30^31^1434^0.3684^0.0947^2^Young Stranglethorn Tiger^1686:2:2,12202:1:1^
+686^2^0^35^36^1434^0.3220^0.2230^2^Lashtail Raptor^4461:1:1,12184:2:2^
+688^2^0^32^32^1434^0.3418^0.0658^2^Stone Maw Basilisk^3864:1:1,4093:1:1^
 709^1^0^41^42^1434^0.4858^0.3008^1^Mosh'Ogg Warmonger^^
 710^2^0^44^44^1434^0.5140^0.2922^2^Mosh'Ogg Spellcrafter^2738:1:1,4306:1:2,13058:1:1^
 766^1^0^41^41^1435^0.5797^0.5051^1^Tangled Horror^4607:1:1^
 768^1^0^40^40^1435^0.7012^0.1128^1^Shadow Panther^1688:1:1^
+938^3^0^34^35^1434^0.4638^0.0772^3^Kurzen Commando^3827:1:1,5788:1:1^
+939^2^0^36^37^1434^0.4751^0.0659^2^Kurzen Elite^^
+941^2^0^34^35^1434^0.4736^0.0739^2^Kurzen Headshrinker^2633:1:1,4306:1:2^
+942^3^0^36^37^1434^0.4764^0.0631^3^Kurzen Witch Doctor^2633:1:1,4306:1:3^
+943^2^0^34^34^1434^0.4571^0.0940^2^Kurzen Wrangler^^
 1096^3^0^35^36^1434^0.4587^0.2326^3^Venture Co. Geologist^2750:1:1,4306:1:2,213543:1:1^
 1114^2^0^37^38^1434^0.4477^0.2766^2^Jungle Thunderer^2799:2:2^
+1150^1^0^30^30^1434^0.3622^0.0685^1^River Crocolisk^4053:1:1^
 2271^11^0^31^32^1416^0.2161^0.6678^3^Dalaran Shield Guard^1708:1:1,3714:2:2,3779:1:1,3782:1:1,3809:1:1,4306:3:5,7421:1:1^
 2272^6^0^32^33^1416^0.2403^0.5547^2^Dalaran Theurgist^1708:1:1,3714:2:2,4306:1:2,7437:1:1^
 2349^1^0^24^25^1424^0.2676^0.3288^1^Giant Moss Creeper^1081:1:1^
@@ -57,11 +66,13 @@ GoldScout-export 11^jvgesi08yec1^8
 @i^1380^Frayed Robe
 @i^1384^Dull Blade
 @i^1529^Jade
+@i^1686^Bristly Whisker
 @i^1688^Long Soft Tail
 @i^1708^Sweet Nectar
 @i^1988^Chief Brigadier Gauntlets
 @i^2318^Light Leather
 @i^2319^Medium Leather
+@i^2633^Jungle Remedy
 @i^2651^Flimsy Chain Bracers
 @i^2652^Flimsy Chain Cloak
 @i^2734^Green Hills of Stranglethorn - Page 10
@@ -87,14 +98,19 @@ GoldScout-export 11^jvgesi08yec1^8
 @i^3809^Double Mail Boots
 @i^3812^Double Mail Gloves
 @i^3813^Double Mail Pants
+@i^3827^Mana Potion
+@i^3864^Citrine
 @i^3873^Plans: Golden Scale Cuirass
 @i^4017^Sharp Shortsword
+@i^4053^Large River Crocolisk Skin
+@i^4093^Large Basilisk Tail
 @i^4234^Heavy Leather
 @i^4235^Heavy Hide
 @i^4304^Thick Leather
 @i^4306^Silk Cloth
 @i^4338^Mageweave Cloth
 @i^4421^Scroll of Protection III
+@i^4461^Raptor Hide
 @i^4553^Jagged Piece of Stone
 @i^4555^Thick Scaly Tail
 @i^4556^Speckled Shell Fragment
@@ -115,6 +131,7 @@ GoldScout-export 11^jvgesi08yec1^8
 @i^5524^Thick-shelled Clam
 @i^5567^Silver Hook
 @i^5569^Seaweed
+@i^5788^Pattern: Thick Murloc Armor
 @i^6359^Firefin Snapper
 @i^6362^Raw Rockscale Cod
 @i^6417^Aurora Cloak
@@ -135,6 +152,7 @@ GoldScout-export 11^jvgesi08yec1^8
 @i^9864^Renegade Boots of the Beast
 @i^12010^Fen Ring of Strength
 @i^12184^Raptor Flesh
+@i^12202^Tiger Meat
 @i^13058^Khoo's Point
 @i^13422^Stonescale Eel
 @i^13754^Raw Glossy Mightfish
@@ -173,11 +191,13 @@ GoldScout-export 11^jvgesi08yec1^8
 @q^1380^0:4:0
 @q^1384^1:2:0
 @q^1529^2:7:1
+@q^1686^0:15:0
 @q^1688^0:15:0
 @q^1708^1:0:0
 @q^1988^2:4:0
 @q^2318^1:7:1
 @q^2319^1:7:1
+@q^2633^1:0:0
 @q^2651^0:4:0
 @q^2652^0:4:0
 @q^2734^1:12:0
@@ -203,14 +223,19 @@ GoldScout-export 11^jvgesi08yec1^8
 @q^3809^0:4:0
 @q^3812^0:4:0
 @q^3813^0:4:0
+@q^3827^1:0:0
+@q^3864^2:7:1
 @q^3873^2:9:0
 @q^4017^0:2:0
+@q^4053^1:12:0
+@q^4093^0:15:0
 @q^4234^1:7:1
 @q^4235^1:7:1
 @q^4304^1:7:1
 @q^4306^1:7:1
 @q^4338^1:7:1
 @q^4421^1:0:0
+@q^4461^1:7:1
 @q^4553^0:15:0
 @q^4555^0:15:0
 @q^4556^0:15:0
@@ -231,6 +256,7 @@ GoldScout-export 11^jvgesi08yec1^8
 @q^5524^1:7:0
 @q^5567^0:15:0
 @q^5569^0:15:0
+@q^5788^2:9:0
 @q^6359^1:7:1
 @q^6362^1:7:1
 @q^6417^2:4:0
@@ -251,6 +277,7 @@ GoldScout-export 11^jvgesi08yec1^8
 @q^9864^2:4:0
 @q^12010^2:4:0
 @q^12184^1:7:1
+@q^12202^1:7:1
 @q^13058^3:2:0
 @q^13422^1:7:1
 @q^13754^1:7:1
@@ -1806,12 +1833,21 @@ GoldScout-export 11^jvgesi08yec1^8
 @c^286152^
 @a^678^110:2
 @a^679^110:1,130:1
+@a^681^27:1,47:1
+@a^686^86:2
+@a^688^26:2
 @a^709^129:1
 @a^710^110:1,130:1
 @a^766^211:1
 @a^768^54:1
+@a^938^29:3
+@a^939^29:2
+@a^941^29:2
+@a^942^29:3
+@a^943^29:1,49:1
 @a^1096^89:3
 @a^1114^108:2
+@a^1150^27:1
 @a^2271^203:1,224:1,344:1
 @a^2272^204:1,225:1
 @a^2349^125:1
