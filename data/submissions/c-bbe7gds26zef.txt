@@ -1,4 +1,4 @@
-GoldScout-export 11^bbe7gds26zef^16
+GoldScout-export 11^bbe7gds26zef^17
 6^22^0^1^2^1429^0.4794^0.3631^22^Kobold Vermin^159:1:1,755:8:8,1366:2:2,1370:1:1,1376:1:1,1377:2:2,1378:1:1,1380:1:1,2589:6:6,2654:1:1,2656:1:1,4536:2:2,247834:4:4,247839:5:5^
 38^24^0^3^4^1429^0.5429^0.4881^24^Defias Thug^159:5:5,752:12:12,1369:1:1,1377:1:1,1378:1:1,2057:1:1,2070:1:1,2210:1:1,2589:6:6,2654:1:1,3363:2:2^
 40^20^0^6^7^1429^0.4789^0.6997^20^Kobold Miner^159:2:2,772:3:3,773:2:2,774:1:1,1389:1:1,1411:1:1,1414:1:1,1416:1:1,1418:1:1,1421:1:1,2589:12:20,2645:1:1,2835:1:1,4536:1:1,211785:1:1,248001:1:1^
@@ -47,6 +47,7 @@ GoldScout-export 11^bbe7gds26zef^16
 1202^7^0^11^12^1432^0.3776^0.2692^7^Tunnel Rat Kobold^2589:3:5,3110:4:4,8180:1:1^
 1211^1^0^8^10^1426^0.2664^0.4180^1^Leper Gnome^2644:1:1^
 1388^1^0^11^11^1426^0.6240^0.4978^1^Vagash^3627:1:1^
+1418^17^0^28^29^1437^0.1253^0.6478^17^Bluegill Raider^730:12:12,1468:9:9,1712:1:1,2702:1:1,5524:7:7,6308:1:3,17057:7:7,17058:2:2^
 1787^1^0^54^55^1422^0.4642^0.7018^1^Skeletal Executioner^15281:1:1^
 1788^1^0^56^57^1422^0.4606^0.6938^1^Skeletal Warlord^^
 1789^4^0^55^56^1422^0.4651^0.7024^4^Skeletal Acolyte^7972:1:1,10371:1:1,14047:1:1^
@@ -308,6 +309,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @i^1423^Worn Leather Pants
 @i^1425^Worn Leather Vest
 @i^1431^Patchwork Pants
+@i^1468^Murloc Fin
 @i^1476^Snapped Spider Limb
 @i^1495^Calico Shoes
 @i^1497^Calico Cloak
@@ -319,6 +321,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @i^1520^Troll Sweat
 @i^1688^Long Soft Tail
 @i^1705^Lesser Moonstone
+@i^1712^Scroll of Spirit II
 @i^1741^Laced Cloak
 @i^1757^Reinforced Chain Cloak
 @i^1785^Cross-stitched Shoulderpads
@@ -358,6 +361,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @i^2672^Stringy Wolf Meat
 @i^2674^Crawler Meat
 @i^2675^Crawler Claw
+@i^2702^Lightforge Ingot
 @i^2763^Fisherman Knife
 @i^2765^Hunting Knife
 @i^2770^Copper Ore
@@ -433,12 +437,14 @@ GoldScout-export 11^bbe7gds26zef^16
 @i^5469^Strider Meat
 @i^5506^Beady Eye Stalk
 @i^5523^Small Barnacled Clam
+@i^5524^Thick-shelled Clam
 @i^5759^Thorium Lockbox
 @i^6269^Pioneer Trousers of the Tiger
 @i^6289^Raw Longjaw Mud Snapper
 @i^6300^Husk Fragment
 @i^6302^Delicate Insect Wing
 @i^6303^Raw Slitherskin Mackerel
+@i^6308^Raw Bristle Whisker Catfish
 @i^6347^Formula: Enchant Bracer - Minor Strength
 @i^6359^Firefin Snapper
 @i^6361^Raw Rainbow Fin Albacore
@@ -606,6 +612,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @i^16735^Bracers of Valor
 @i^17056^Light Feather
 @i^17057^Shiny Fish Scales
+@i^17058^Fish Oil
 @i^17422^Armor Scraps
 @i^17503^Frostwolf Lieutenant's Medal
 @i^18104^Feralsurge Girdle
@@ -740,6 +747,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @q^1423^0:4:0
 @q^1425^0:4:0
 @q^1431^0:4:0
+@q^1468^1:7:1
 @q^1476^0:15:0
 @q^1495^0:4:0
 @q^1497^0:4:0
@@ -751,6 +759,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @q^1520^0:15:0
 @q^1688^0:15:0
 @q^1705^2:7:1
+@q^1712^1:0:0
 @q^1741^0:4:0
 @q^1757^0:4:0
 @q^1785^0:4:0
@@ -790,6 +799,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @q^2672^1:7:1
 @q^2674^1:7:1
 @q^2675^1:7:1
+@q^2702^1:12:0
 @q^2763^0:2:0
 @q^2765^0:2:0
 @q^2770^1:7:1
@@ -865,12 +875,14 @@ GoldScout-export 11^bbe7gds26zef^16
 @q^5469^1:7:1
 @q^5506^0:15:0
 @q^5523^1:7:0
+@q^5524^1:7:0
 @q^5759^2:15:0
 @q^6269^2:4:0
 @q^6289^1:7:1
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6303^1:7:1
+@q^6308^1:7:1
 @q^6347^2:9:0
 @q^6359^1:7:1
 @q^6361^1:7:1
@@ -1038,6 +1050,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @q^16735^3:4:0
 @q^17056^1:15:1
 @q^17057^1:15:0
+@q^17058^1:15:0
 @q^17422^1:12:0
 @q^17503^1:12:0
 @q^18104^3:4:0
@@ -1122,6 +1135,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @m^1429^Elwynn Forest
 @m^1432^Loch Modan
 @m^1436^Westfall
+@m^1437^Wetlands
 @m^1439^Darkshore
 @m^1451^Silithus
 @m^1452^Winterspring
@@ -1952,6 +1966,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @a^1202^107:7
 @a^1211^165:1
 @a^1388^192:1
+@a^1418^242:10,262:7
 @a^1787^289:1
 @a^1788^269:1
 @a^1789^269:1,289:3
@@ -2051,6 +2066,7 @@ GoldScout-export 11^bbe7gds26zef^16
 @t^1175^4:147
 @t^1176^2:14
 @t^1202^7:74
+@t^1418^16:1141
 @t^2163^1:36
 @t^2164^18:1329
 @t^2167^8:200

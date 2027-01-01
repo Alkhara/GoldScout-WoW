@@ -1,4 +1,9 @@
-GoldScout-export 11^2ae1emab093d^11
+GoldScout-export 11^2ae1emab093d^12
+2244^5^0^21^22^1424^0.7632^0.4203^5^Syndicate Shadow Mage^1747:1:1,2592:1:1,5620:5:5^
+2260^2^0^22^22^1424^0.7916^0.4337^2^Syndicate Rogue^3692:1:1^
+2261^9^0^20^21^1424^0.7812^0.4384^9^Syndicate Watchman^2592:2:4,3692:2:2^
+2349^1^0^25^25^1424^0.6424^0.5006^1^Giant Moss Creeper^1081:1:1,2251:1:1^
+2354^1^0^23^23^1424^0.7319^0.4671^1^Vicious Gray Bear^3730:1:1^
 2676^1^0^21^22^1442^0.6448^0.4010^1^Compact Harvest Reaper^^
 3376^4^0^23^24^1413^0.4879^0.8449^4^Bael'dun Soldier^2592:2:3,4306:1:1^
 3377^4^0^24^25^1413^0.4893^0.8451^4^Bael'dun Rifleman^2592:3:5^
@@ -142,6 +147,7 @@ GoldScout-export 11^2ae1emab093d^11
 @i^1823^Bludgeoning Cudgel
 @i^1831^Oaken War Staff
 @i^2219^Small Round Shield
+@i^2251^Gooey Spider Leg
 @i^2589^Linen Cloth
 @i^2592^Wool Cloth
 @i^2675^Crawler Claw
@@ -161,7 +167,9 @@ GoldScout-export 11^2ae1emab093d^11
 @i^3671^Lifeless Skull
 @i^3674^Decomposed Boot
 @i^3676^Slimy Ichor
+@i^3692^Hillsbrad Human Skull
 @i^3712^Turtle Meat
+@i^3730^Big Bear Meat
 @i^3731^Lion Meat
 @i^3770^Mutton Chop
 @i^3857^Coal
@@ -191,6 +199,7 @@ GoldScout-export 11^2ae1emab093d^11
 @i^5583^Fey Dragon Scale
 @i^5584^Twilight Whisker
 @i^5585^Courser Eye
+@i^5620^Vial of Innocent Blood
 @i^5635^Sharp Claw
 @i^5686^Ordanus' Head
 @i^5736^Gerenzo's Mechanical Arm
@@ -287,6 +296,7 @@ GoldScout-export 11^2ae1emab093d^11
 @q^1823^0:2:0
 @q^1831^0:2:0
 @q^2219^0:4:0
+@q^2251^1:7:1
 @q^2589^1:7:1
 @q^2592^1:7:1
 @q^2675^1:7:1
@@ -306,7 +316,9 @@ GoldScout-export 11^2ae1emab093d^11
 @q^3671^0:15:0
 @q^3674^0:15:0
 @q^3676^0:15:0
+@q^3692^1:12:0
 @q^3712^1:7:1
+@q^3730^1:7:1
 @q^3731^1:7:1
 @q^3770^1:0:0
 @q^3857^1:7:1
@@ -336,6 +348,7 @@ GoldScout-export 11^2ae1emab093d^11
 @q^5583^1:12:0
 @q^5584^1:12:0
 @q^5585^1:12:0
+@q^5620^1:12:0
 @q^5635^1:7:1
 @q^5686^1:12:0
 @q^5736^1:12:0
@@ -409,6 +422,7 @@ GoldScout-export 11^2ae1emab093d^11
 @m^1413^The Barrens
 @m^1414^Kalimdor
 @m^1421^Silverpine Forest
+@m^1424^Hillsbrad Foothills
 @m^1440^Ashenvale
 @m^1441^Thousand Needles
 @m^1442^Stonetalon Mountains
@@ -1104,6 +1118,11 @@ GoldScout-export 11^2ae1emab093d^11
 @c^285280^
 @c^285281^
 @c^286152^
+@a^2244^175:5
+@a^2260^175:2
+@a^2261^175:6,176:1,195:2
+@a^2349^212:1
+@a^2354^194:1
 @a^2676^172:1
 @a^3376^329:4
 @a^3377^329:4
@@ -1198,6 +1217,10 @@ GoldScout-export 11^2ae1emab093d^11
 @a^264082^26:2
 @a^264083^26:3,46:2
 @a^264096^46:2
+@t^2244^5:176
+@t^2260^2:63
+@t^2261^9:255
+@t^2349^1:283
 @t^2676^1:0
 @t^3376^4:74
 @t^3377^3:137
