@@ -1,4 +1,4 @@
-GoldScout-export 11^8cmye8zbt6c6^48
+GoldScout-export 11^8cmye8zbt6c6^49
 114^3^0^14^15^1436^0.3626^0.5072^3^Erntebehüter^732:1:1,814:2:2,1274:2:2,255007:1:1^
 157^6^0^14^15^1436^0.3521^0.3411^6^Geiferzahn^769:4:7,2677:1:1,3171:1:1,3172:3:3,9759:1:1^
 232^2^0^23^23^1424^0.3357^0.3534^2^Bauer Ray^^
@@ -107,6 +107,9 @@ GoldScout-export 11^8cmye8zbt6c6^48
 2305^1^0^30^30^1424^0.3083^0.5416^1^Großknecht Bonds^4306:1:1^
 2332^2^0^21^21^1421^0.4563^0.8503^2^Valdred Moray^2592:1:1,3613:1:1^
 2335^2^0^30^30^1424^0.2982^0.4262^2^Magistrat Burnside^3692:2:2^
+2344^10^0^28^29^1424^0.7175^0.7982^10^Gebirgsjägerin von Dun Garok^1828:1:1,2592:2:5,4306:2:4,6611:1:1^
+2345^2^0^29^30^1424^0.7144^0.7961^2^Scharfschützin von Dun Garok^2221:1:1,2592:1:1^
+2346^2^0^29^30^1424^0.7180^0.8069^2^Priesterin von Dun Garok^2592:1:3,3693:1:1^
 2349^2^0^24^25^1424^0.2814^0.3061^2^Riesiger Mooskrabbler^2251:2:2^
 2350^3^0^20^21^1424^0.6752^0.3822^3^Waldmooskrabbler^878:1:1,3477:1:1,4428:1:1^
 2351^18^0^21^22^1424^0.6210^0.3268^18^Graubär^2940:4:4,3476:6:6,3730:3:3,6583:1:1,11406:7:7^
@@ -603,6 +606,7 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @i^1821^Verformte Klinge
 @i^1824^Glänzende Kriegsaxt
 @i^1825^Unförmiger Knüttel
+@i^1828^Steinkriegsaxt
 @i^2057^Eingedelltes Kurzschwert der Defias
 @i^2070^Darnassischer Blauschimmelkäse
 @i^2078^Nordisches Kurzschwert des Bären
@@ -616,6 +620,7 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @i^2217^Rechteckiger Schild
 @i^2219^Kleiner runder Schild
 @i^2220^Kastenschild
+@i^2221^Tartschenschild
 @i^2251^Klebriges Spinnenbein
 @i^2287^Fleischschenkel
 @i^2290^Rolle der Intelligenz II
@@ -752,6 +757,7 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @i^3690^Blutsteinsplitter
 @i^3691^Blutsteinkeil
 @i^3692^Menschlicher Schädel aus Hillsbrad
+@i^3693^Humberts Schwert
 @i^3702^Bärengallenblase
 @i^3708^Helculars Rute
 @i^3711^Belamoores Forschungstagebuch
@@ -941,6 +947,7 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @i^6558^Bardengürtel des Ebers
 @i^6570^Schimmernde Schärpe des Adlers
 @i^6583^Späherarmschienen des Feuerschutzes
+@i^6611^Weisenschärpe des Kanalisierers
 @i^6614^Weisenumhang der Beweglichkeit
 @i^6630^Samenwolken-Rundschild
 @i^6826^Blitzende Schuppe
@@ -1261,6 +1268,7 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @q^1821^0:2:0
 @q^1824^0:2:0
 @q^1825^0:2:0
+@q^1828^0:2:0
 @q^2057^1:2:0
 @q^2070^1:0:0
 @q^2078^2:2:0
@@ -1274,6 +1282,7 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @q^2217^0:4:0
 @q^2219^0:4:0
 @q^2220^0:4:0
+@q^2221^0:4:0
 @q^2251^1:7:1
 @q^2287^1:0:0
 @q^2290^1:0:0
@@ -1410,6 +1419,7 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @q^3690^1:12:0
 @q^3691^1:12:0
 @q^3692^1:12:0
+@q^3693^1:12:0
 @q^3702^0:15:0
 @q^3708^1:12:0
 @q^3711^1:12:0
@@ -1599,6 +1609,7 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @q^6558^2:4:0
 @q^6570^2:4:0
 @q^6583^2:4:0
+@q^6611^2:4:0
 @q^6614^2:4:0
 @q^6630^3:4:0
 @q^6826^0:15:0
@@ -3428,6 +3439,9 @@ GoldScout-export 11^8cmye8zbt6c6^48
 @a^2305^206:1
 @a^2332^329:1,349:1
 @a^2335^165:2
+@a^2344^313:1,314:6,334:3
+@a^2345^314:1,334:1
+@a^2346^334:2
 @a^2349^125:2
 @a^2350^131:1,154:1,174:1
 @a^2351^91:1,93:1,111:2,113:1,131:2,132:3,133:1,152:5,153:2
