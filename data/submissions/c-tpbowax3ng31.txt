@@ -1,9 +1,14 @@
-GoldScout-export 11^tpbowax3ng31^5
-5249^2^0^40^41^1444^0.7075^0.5438^2^Bastard der Waldpfoten^^
+GoldScout-export 11^tpbowax3ng31^6
+5232^1^0^42^42^1444^0.7552^0.2861^1^Schläger der Gordunni^4338:1:2^
+5249^3^0^40^41^1444^0.7096^0.5467^3^Bastard der Waldpfoten^4306:1:2^
 5251^2^0^41^41^1444^0.7128^0.5455^2^Fallensteller der Waldpfoten^4306:1:1^
-5253^3^0^41^42^1444^0.7059^0.5437^3^Schläger der Waldpfoten^4338:1:1^
-5254^1^0^42^42^1444^0.7044^0.5440^1^Mystiker der Waldpfoten^^
+5253^4^0^41^42^1444^0.7077^0.5383^4^Schläger der Waldpfoten^4338:1:1^
+5254^7^0^42^43^1444^0.7329^0.5587^7^Mystiker der Waldpfoten^3928:1:1,4338:1:2^
+5255^2^0^42^43^1444^0.7057^0.5429^2^Häscher der Waldpfoten^4338:1:2^
+5258^6^0^43^44^1444^0.7185^0.5491^6^Alpha der Waldpfoten^4306:1:1,4338:2:2^
 5277^1^0^0^0^0^0.0000^0.0000^0^^^
+5278^15^0^43^45^1444^0.6868^0.4704^15^Grimmlingflitzer^4402:3:3,4460:3:3,6444:2:2,9369:8:11,9589:6:6,11474:1:1^
+5287^1^0^44^44^1444^0.7266^0.5822^1^Langzahnheuler^4584:1:1^
 5709^1^0^0^0^0^0.0000^0.0000^0^^10833:1:1,10836:1:1,272026:1:1^
 5719^1^0^0^0^0^0.0000^0.0000^0^^^
 5722^1^0^0^0^0^0.0000^0.0000^0^^^
@@ -56,21 +61,29 @@ GoldScout-export 11^tpbowax3ng31^5
 @i^1688^Langer weicher Schwanz
 @i^3669^Gelatineartige Schmiere
 @i^3676^Schleimiges Sekret
+@i^3928^Überragender Heiltrank
 @i^4306^Seidenstoff
 @i^4338^Magiestoff
+@i^4402^Kleiner Flammenbeutel
+@i^4460^Zerfetztes Flügelnetz
 @i^4583^Dicke fellige Mähne
+@i^4584^Große Trophäentatze
 @i^4585^Tropfender Spinnenunterkiefer
 @i^5133^Undichter Muskelmagen
 @i^6302^Zierlicher Insektenflügel
+@i^6444^Gespaltene Zunge
 @i^7070^Elementarwasser
 @i^7078^Essenz des Feuers
 @i^8146^Tückische Klaue
 @i^8948^Getrockneter Königsboletus
+@i^9369^Schillernder Grimmlingflitzerflügel
+@i^9589^Verkrustete Mineralien
 @i^10285^Schattenseide
 @i^10305^Rolle des Schutzes IV
 @i^10307^Rolle der Ausdauer IV
 @i^10833^Hörner des Eranikus
 @i^10836^Rute der Korrosion
+@i^11474^Grimmlingflitzerei
 @i^12037^Eigenartiges Fleisch
 @i^12184^Raptorfleisch
 @i^12205^Weißes Spinnenfleisch
@@ -115,21 +128,29 @@ GoldScout-export 11^tpbowax3ng31^5
 @q^1688^0:15:0
 @q^3669^0:15:0
 @q^3676^0:15:0
+@q^3928^1:0:0
 @q^4306^1:7:1
 @q^4338^1:7:1
+@q^4402^1:7:1
+@q^4460^0:15:0
 @q^4583^0:15:0
+@q^4584^0:15:0
 @q^4585^0:15:0
 @q^5133^0:15:0
 @q^6302^0:15:0
+@q^6444^0:15:0
 @q^7070^1:7:1
 @q^7078^2:7:1
 @q^8146^1:7:1
 @q^8948^1:0:0
+@q^9369^1:12:0
+@q^9589^1:12:0
 @q^10285^1:7:1
 @q^10305^1:0:0
 @q^10307^1:0:0
 @q^10833^3:4:0
 @q^10836^3:2:0
+@q^11474^1:15:0
 @q^12037^1:7:1
 @q^12184^1:7:1
 @q^12205^1:7:1
@@ -830,10 +851,15 @@ GoldScout-export 11^tpbowax3ng31^5
 @c^285277^
 @c^285278^
 @c^286152^
-@a^5249^214:2
+@a^5232^115:1
+@a^5249^214:2,234:1
 @a^5251^214:2
-@a^5253^214:3
-@a^5254^214:1
+@a^5253^214:4
+@a^5254^213:1,214:1,234:3,235:2
+@a^5255^213:1,234:1
+@a^5258^213:2,234:3,235:1
+@a^5278^173:1,193:13,194:1
+@a^5287^234:1
 @a^7523^170:7
 @a^7524^170:5
 @a^8521^112:2
@@ -857,10 +883,14 @@ GoldScout-export 11^tpbowax3ng31^5
 @a^252457^150:1
 @a^264508^134:1
 @a^264570^134:1
-@t^5249^1:15
+@t^5249^2:73
 @t^5251^2:96
-@t^5253^3:126
-@t^5254^1:39
+@t^5253^4:236
+@t^5254^7:1032
+@t^5255^2:220
+@t^5258^6:261
+@t^5278^15:1041
+@t^5287^1:152
 @t^9778^2:6
 @t^9779^2:9
 @t^249229^1:294
