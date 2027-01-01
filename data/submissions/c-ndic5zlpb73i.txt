@@ -1,4 +1,4 @@
-GoldScout-export 11^ndic5zlpb73i^43
+GoldScout-export 11^ndic5zlpb73i^44
 232^1^0^23^23^1424^0.3376^0.3504^1^Farmer Ray^2592:1:2^
 587^26^0^33^34^1434^0.2987^0.1942^26^Bloodscalp Warrior^1519:1:1,1520:2:2,1708:1:1,1710:1:1,2592:2:5,2734:1:1,3771:2:2,3901:1:1,3915:8:8,4306:10:15,6396:1:1,6406:1:1,8748:1:1^
 588^21^0^34^35^1434^0.2410^0.1238^21^Bloodscalp Scout^2290:1:1,2592:1:1,2735:1:1,3779:1:1,3915:1:1,4306:5:7^
@@ -53,9 +53,10 @@ GoldScout-export 11^ndic5zlpb73i^43
 1342^1^0^30^30^1432^0.2545^0.1182^1^Mountaineer Rockgar^^
 1550^2^0^41^42^1434^0.3790^0.5002^2^Thrashtail Basilisk^4093:1:1,11386:1:1^
 1557^7^0^40^41^1434^0.3376^0.6552^7^Elder Mistvale Gorilla^2799:4:4,3919:5:5,4096:3:3^
-1561^6^0^40^41^1434^0.2843^0.7005^6^Bloodsail Raider^4306:3:6,4338:1:1,248692:1:1^
-1562^6^0^40^41^1434^0.2809^0.7006^6^Bloodsail Mage^4306:2:3^
+1561^13^0^40^41^1434^0.2734^0.6878^13^Bloodsail Raider^1707:2:2,1708:1:1,3910:4:4,4306:3:6,4338:1:1,9260:1:1,248692:1:1^
+1562^13^0^40^41^1434^0.2709^0.6840^13^Bloodsail Mage^1707:1:1,3910:2:2,4019:1:1,4306:5:10,9260:1:1,248710:1:1^
 1867^4^0^13^14^1421^0.5194^0.6427^4^Dalaran Apprentice^1510:1:1,2589:2:3^
+1907^1^0^43^44^1434^0.2463^0.6487^1^Naga Explorer^4029:1:1,7973:1:1^
 2093^1^0^20^20^1437^0.4992^0.3950^1^Einar Stonegrip^^
 2240^1^0^32^32^1416^0.5652^0.6912^1^Syndicate Footpad^3601:1:1^
 2241^3^0^33^34^1416^0.5656^0.6941^3^Syndicate Thief^4306:2:3,6986:1:1^
@@ -341,10 +342,13 @@ GoldScout-export 11^ndic5zlpb73i^43
 @i^3873^Plans: Golden Scale Cuirass
 @i^3879^Paw of Sin'Dall
 @i^3901^Bloodscalp Tusk
+@i^3910^Snuff
 @i^3915^Bloody Bone Necklace
 @i^3917^Singing Blue Crystal
 @i^3919^Mistvale Giblets
 @i^3941^Crochet Pants
+@i^4019^Heavy Flint Axe
+@i^4029^Akiris Reed
 @i^4042^Aurora Gloves
 @i^4043^Aurora Bracers
 @i^4053^Large River Crocolisk Skin
@@ -423,6 +427,7 @@ GoldScout-export 11^ndic5zlpb73i^43
 @i^7440^Sentinel Trousers of the Owl
 @i^7458^Knight's Boots of Agility
 @i^7475^Regal Cuffs of the Sorcerer
+@i^7973^Big-mouth Clam
 @i^7975^Plans: Heavy Mithril Pants
 @i^7990^Plans: Heavy Mithril Helm
 @i^8146^Wicked Claw
@@ -431,6 +436,7 @@ GoldScout-export 11^ndic5zlpb73i^43
 @i^8746^Interlaced Cowl
 @i^8747^Hardened Leather Helm
 @i^8748^Double Mail Coif
+@i^9260^Volatile Rum
 @i^9451^Bubbling Water
 @i^9813^Fortified Gauntlets of Shadow Protection
 @i^9833^Scaled Leather Leggings of the Sorcerer
@@ -627,10 +633,13 @@ GoldScout-export 11^ndic5zlpb73i^43
 @q^3873^2:9:0
 @q^3879^1:12:0
 @q^3901^1:12:0
+@q^3910^1:12:0
 @q^3915^1:12:0
 @q^3917^1:12:0
 @q^3919^1:12:0
 @q^3941^0:4:0
+@q^4019^0:2:0
+@q^4029^1:12:0
 @q^4042^2:4:0
 @q^4043^2:4:0
 @q^4053^1:12:0
@@ -709,6 +718,7 @@ GoldScout-export 11^ndic5zlpb73i^43
 @q^7440^2:4:0
 @q^7458^2:4:0
 @q^7475^2:4:0
+@q^7973^1:7:0
 @q^7975^2:9:0
 @q^7990^2:9:0
 @q^8146^1:7:1
@@ -717,6 +727,7 @@ GoldScout-export 11^ndic5zlpb73i^43
 @q^8746^0:4:0
 @q^8747^0:4:0
 @q^8748^0:4:0
+@q^9260^1:0:0
 @q^9451^1:0:0
 @q^9813^2:4:0
 @q^9833^2:4:0
@@ -1656,9 +1667,10 @@ GoldScout-export 11^ndic5zlpb73i^43
 @a^1342^45:1
 @a^1550^187:1,207:1
 @a^1557^246:3,266:4
-@a^1561^265:3,285:3
-@a^1562^265:3,285:3
+@a^1561^265:10,285:3
+@a^1562^265:10,285:3
 @a^1867^250:3,270:1
+@a^1907^244:1
 @a^2093^149:1
 @a^2240^271:1
 @a^2241^271:3
@@ -1847,9 +1859,10 @@ GoldScout-export 11^ndic5zlpb73i^43
 @t^1342^1:83
 @t^1550^1:35
 @t^1557^6:497
-@t^1561^4:308
-@t^1562^6:319
+@t^1561^11:962
+@t^1562^12:632
 @t^1867^3:218
+@t^1907^1:43
 @t^2241^3:132
 @t^2244^3:33
 @t^2248^43:1545
