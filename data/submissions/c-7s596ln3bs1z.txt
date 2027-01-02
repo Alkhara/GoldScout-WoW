@@ -1,4 +1,4 @@
-GoldScout-export 11^7s596ln3bs1z^18
+GoldScout-export 11^7s596ln3bs1z^19
 1042^10^0^23^24^1437^0.6032^0.4286^10^Red Whelp^3175:1:1,3176:2:2^
 1043^12^0^24^25^1437^0.6065^0.3642^12^Lost Whelp^3175:2:2,3176:2:2,4402:1:1,5635:1:1,9814:1:1^
 1044^4^0^26^27^1437^0.6375^0.3568^4^Flamesnorting Whelp^^
@@ -31,6 +31,7 @@ GoldScout-export 11^7s596ln3bs1z^18
 3472^1^0^25^25^1413^0.4429^0.7878^1^Washte Pawne^5103:1:1,17056:1:1^
 3473^1^0^24^24^1413^0.4960^0.5921^1^Owatanka^5102:1:1,5133:1:1,5470:1:1^
 3474^1^0^22^22^1413^0.4593^0.4988^1^Lakota'mani^5099:1:1,5467:1:3^
+3560^2^0^27^27^1441^0.3439^0.2976^2^Healing Ward^^
 3631^2^0^16^17^1414^0.5237^0.5484^2^Deviate Stinglash^6443:1:1,6470:1:1,14561:1:1^
 3632^3^0^15^16^1414^0.5191^0.5500^3^Deviate Creeper^5124:2:2,6443:1:1,15495:1:1^
 3633^2^0^16^17^1414^0.5235^0.5478^2^Deviate Slayer^5124:2:2^
@@ -119,6 +120,12 @@ GoldScout-export 11^7s596ln3bs1z^18
 10720^3^0^27^28^1441^0.2139^0.3186^3^Galak Assassin^^
 10756^1^0^28^29^1441^0.3621^0.3631^1^Scalding Elemental^9451:1:2^
 10757^4^0^27^28^1441^0.3547^0.3642^4^Boiling Elemental^9451:4:6^
+10758^14^0^25^26^1441^0.3473^0.3284^14^Grimtotem Bandit^4306:3:3,248707:1:1^
+10759^11^0^26^27^1441^0.3504^0.3305^11^Grimtotem Stomper^1760:1:1,3770:1:1,4306:2:2^
+10760^9^0^25^27^1441^0.3585^0.3177^9^Grimtotem Geomancer^1205:1:1,2592:2:3,4306:1:2^
+10761^5^0^28^28^1441^0.3601^0.3734^5^Grimtotem Reaver^929:1:1,4306:3:3,15212:1:1^
+10882^1^0^28^28^1441^0.3814^0.3561^1^Arikara^12925:1:1^
+10896^1^0^29^29^1441^0.3816^0.2703^1^Arnak Grimtotem^1784:1:1,12884:1:1^
 10992^1^0^30^30^1441^0.2267^0.2429^1^Enraged Panther^5137:1:1,12946:1:1^
 12129^2^0^0^0^0^0.0000^0.0000^0^^12027:1:1,15442:1:1^
 211764^1^0^0^0^0^0.0000^0.0000^0^^210212:1:1^
@@ -213,9 +220,11 @@ GoldScout-export 11^7s596ln3bs1z^18
 @i^1712^Scroll of Spirit II
 @i^1739^Laced Mail Boots
 @i^1755^Reinforced Chain Boots
+@i^1760^Reinforced Chain Shoulderpads
 @i^1766^Canvas Cloak
 @i^1769^Canvas Shoulderpads
 @i^1783^Cross-stitched Gloves
+@i^1784^Cross-stitched Pants
 @i^1793^Patched Leather Shoulderpads
 @i^1799^Rawhide Gloves
 @i^1800^Rawhide Pants
@@ -376,6 +385,8 @@ GoldScout-export 11^7s596ln3bs1z^18
 @i^12037^Mystery Meat
 @i^12053^Volcanic Rock Ring
 @i^12564^Assassination Note
+@i^12884^Arnak's Hoof
+@i^12925^Arikara Serpent Skin
 @i^12946^Hypercapacitor Gizmo
 @i^13016^Killmaim
 @i^13040^Heartseeking Crossbow
@@ -394,7 +405,7 @@ GoldScout-export 11^7s596ln3bs1z^18
 @i^14745^Hulking Cloak
 @i^15110^Rigid Belt of Intellect
 @i^15211^Militant Shortsword of Spirit
-@i^15212^Fighter Broadsword of the Prophet
+@i^15212^Fighter Broadsword of Nature Protection
 @i^15248^Gleaming Claymore of Spirit
 @i^15257^Shin Blade of the Eagle
 @i^15283^Lunar Wand of Holy Wrath
@@ -419,6 +430,7 @@ GoldScout-export 11^7s596ln3bs1z^18
 @i^211854^Scroll: OMIT KESA
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248697^Waylaid Crate: Artisan Ore
+@i^248707^Waylaid Crate: Journeyman Parts
 @i^248712^Waylaid Crate: Artisan Ingots
 @i^249695^Fel-Tainted Flesh
 @i^251385^Plans: Hard Gold Cuirass
@@ -505,9 +517,11 @@ GoldScout-export 11^7s596ln3bs1z^18
 @q^1712^1:0:0
 @q^1739^0:4:0
 @q^1755^0:4:0
+@q^1760^0:4:0
 @q^1766^0:4:0
 @q^1769^0:4:0
 @q^1783^0:4:0
+@q^1784^0:4:0
 @q^1793^0:4:0
 @q^1799^0:4:0
 @q^1800^0:4:0
@@ -668,6 +682,8 @@ GoldScout-export 11^7s596ln3bs1z^18
 @q^12037^1:7:1
 @q^12053^2:4:0
 @q^12564^1:12:0
+@q^12884^1:0:0
+@q^12925^1:12:0
 @q^12946^1:12:0
 @q^13016^3:2:0
 @q^13040^3:2:0
@@ -711,6 +727,7 @@ GoldScout-export 11^7s596ln3bs1z^18
 @q^211854^1:0:0
 @q^248689^1:0:1
 @q^248697^1:0:1
+@q^248707^2:0:1
 @q^248712^2:0:1
 @q^249695^1:12:0
 @q^251385^2:9:0
@@ -2136,6 +2153,7 @@ GoldScout-export 11^7s596ln3bs1z^18
 @a^3472^308:1
 @a^3473^229:1
 @a^3474^189:1
+@a^3560^106:1,127:1
 @a^3631^210:1,230:1
 @a^3632^210:2,230:1
 @a^3633^210:2
@@ -2177,6 +2195,12 @@ GoldScout-export 11^7s596ln3bs1z^18
 @a^10720^124:3
 @a^10756^147:1
 @a^10757^126:2,147:2
+@a^10758^106:3,126:3,127:4,146:3,167:1
+@a^10759^106:2,107:1,127:3,146:4,147:1
+@a^10760^106:1,107:2,126:1,127:3,146:2
+@a^10761^107:1,146:2,166:1,167:1
+@a^10882^147:1
+@a^10896^107:1
 @a^10992^84:1
 @a^249551^156:2
 @a^260803^250:3,270:1
@@ -2217,6 +2241,7 @@ GoldScout-export 11^7s596ln3bs1z^18
 @t^3472^1:74
 @t^3473^1:239
 @t^3474^1:48
+@t^3560^2:111
 @t^3631^1:86
 @t^3632^3:229
 @t^3633^1:92
@@ -2251,6 +2276,11 @@ GoldScout-export 11^7s596ln3bs1z^18
 @t^10720^3:197
 @t^10756^1:44
 @t^10757^4:405
+@t^10758^13:496
+@t^10759^11:165
+@t^10760^9:414
+@t^10761^5:106
+@t^10896^1:24
 @t^10992^1:47
 @t^264079^1:32
 @t^264081^6:198
