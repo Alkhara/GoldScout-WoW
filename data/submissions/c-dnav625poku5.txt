@@ -1,4 +1,4 @@
-GoldScout-export 11^dnav625poku5^56
+GoldScout-export 11^dnav625poku5^57
 232^1^0^23^23^1424^0.3364^0.3405^1^Ray le fermier^^
 1853^3^1^0^0^0^0.0000^0.0000^0^^12843:3:3,13398:1:1,13501:1:1,13944:1:1,16698:2:2,16727:1:1,21525:3:3,22433:1:1,272023:1:1^
 1888^9^0^18^19^1421^0.6203^0.7563^9^Gardien de Dalaran^1816:1:1,2592:1:2^
@@ -105,6 +105,8 @@ GoldScout-export 11^dnav625poku5^56
 4196^2^0^21^22^1413^0.4315^0.7067^2^Essaim silithide^^
 4202^1^0^27^27^1442^0.6350^0.3995^1^Gerenzo Wrenchwhistle^5736:1:1^
 4273^1^0^29^29^1440^0.6205^0.5140^1^Gardien Ordanus^5686:1:1^
+4328^4^0^43^44^1445^0.5204^0.7500^4^Plaiedécaille Crins-de-feu^^
+4334^3^0^43^44^1445^0.5253^0.7413^3^Implorateur des flammes Crins-de-feu^6149:1:1,15161:1:1^
 4490^1^0^31^31^1441^0.2611^0.5603^1^Grenka Hurlesang^5843:1:1^
 4499^1^0^30^30^1441^0.1679^0.3782^1^Rok'Alim le Marteleur^4784:1:1,5741:1:1,5844:1:1,262888:1:1^
 4548^1^0^30^30^1441^0.1497^0.1947^1^Broie-l'acier^5837:1:1,12037:1:1^
@@ -610,6 +612,7 @@ GoldScout-export 11^dnav625poku5^56
 @i^5843^Griffes de Grenka
 @i^5844^Fragments de Rok'Alim
 @i^5867^Fiole d'eau forte
+@i^6149^Potion de mana supérieure
 @i^6300^Fragment de peau
 @i^6302^Aile d'insecte délicate
 @i^6358^Bouche-noire huileux
@@ -910,6 +913,7 @@ GoldScout-export 11^dnav625poku5^56
 @i^14868^Epaulières de chef de guerre
 @i^14979^Heaume d'exalté de défense
 @i^15120^Ceinturon inusable de magie
+@i^15161^Ceinture imposante de héraut
 @i^15194^Jambières grandioses de brigandage
 @i^15239^Hache Felstone de magie
 @i^15246^Lame démoniaque de protection contre le feu
@@ -1333,6 +1337,7 @@ GoldScout-export 11^dnav625poku5^56
 @q^5843^1:12:0
 @q^5844^1:12:0
 @q^5867^1:12:0
+@q^6149^1:0:0
 @q^6300^0:15:0
 @q^6302^0:15:0
 @q^6358^1:7:1
@@ -1633,6 +1638,7 @@ GoldScout-export 11^dnav625poku5^56
 @q^14868^2:4:0
 @q^14979^2:4:0
 @q^15120^2:4:0
+@q^15161^2:4:0
 @q^15194^2:4:0
 @q^15239^2:2:0
 @q^15246^2:2:0
@@ -1917,6 +1923,7 @@ GoldScout-export 11^dnav625poku5^56
 @m^1440^Orneval
 @m^1441^Mille pointes
 @m^1442^Les Serres-Rocheuses
+@m^1445^Marécage d'Âprefange
 @m^1446^Tanaris
 @m^1448^Gangrebois
 @m^1449^Cratère d'Un'Goro
@@ -3568,6 +3575,8 @@ GoldScout-export 11^dnav625poku5^56
 @a^4196^288:2
 @a^4202^152:1
 @a^4273^212:1
+@a^4328^290:1,310:3
+@a^4334^290:3
 @a^4490^225:1
 @a^4499^143:1
 @a^4548^62:1
@@ -3732,6 +3741,8 @@ GoldScout-export 11^dnav625poku5^56
 @t^4126^1:283
 @t^4196^1:186
 @t^4202^1:127
+@t^4328^4:173
+@t^4334^2:78
 @t^4499^1:296
 @t^4548^1:219
 @t^5806^4:110
@@ -3808,6 +3819,8 @@ GoldScout-export 11^dnav625poku5^56
 @s^4151^3^2319:1:1,4234:2:2
 @s^4248^1^2319:1:1
 @s^4249^3^2319:3:3
+@s^4328^4^4234:1:2,4304:1:2,8169:2:2
+@s^4334^3^4234:3:4
 @s^4548^1^2319:1:1
 @s^5277^10^4304:5:9,8165:1:2,8169:1:1,8170:1:2,15412:2:2
 @s^5280^11^4304:8:10,8170:1:1,15412:2:2
