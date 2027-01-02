@@ -1,4 +1,4 @@
-GoldScout-export 11^rqczpebnf1j4^73
+GoldScout-export 11^rqczpebnf1j4^74
 92^22^0^39^40^1418^0.3949^0.7675^22^Felselementar^3864:1:1,4061:1:1,4553:19:19,4784:14:14,7067:3:3,7912:8:13,8150:1:1^
 570^3^0^28^29^1431^0.1733^0.3339^3^Hirnfresser^1205:1:1,4306:1:2,5529:1:1^
 587^5^0^33^34^1434^0.3254^0.1665^5^Krieger der Bloodscalp^1519:1:1,3771:1:1,3799:1:1,3915:2:2,4306:1:2^
@@ -93,8 +93,10 @@ GoldScout-export 11^rqczpebnf1j4^73
 2345^2^0^29^30^1424^0.6823^0.7584^2^Scharfschützin von Dun Garok^2592:1:1,2786:1:1^
 2346^1^0^30^30^1424^0.7078^0.7500^1^Priester von Dun Garok^^
 2350^1^0^20^21^1424^0.6241^0.2530^1^Waldmooskrabbler^^
+2354^1^0^22^23^1424^0.4488^0.3588^1^Heimtückischer Graubär^2940:1:1^
 2372^1^0^26^27^1424^0.6356^0.5910^1^Gnoll der Morastschnauzen^4306:1:1^
 2373^2^0^27^27^1424^0.6304^0.6131^2^Schamane der Morastschnauzen^929:1:1,4306:1:2^
+2384^7^0^23^24^1424^0.5058^0.3438^7^Verhungernder Berglöwe^3496:3:3,3731:2:2,5135:1:1,5136:5:5,5635:1:1,6604:1:1,9811:1:1^
 2408^9^0^30^31^1416^0.2119^0.4812^5^Schnappkiefer^3712:2:3,4556:3:3,5524:7:7,6308:1:2,6609:1:1^
 2417^1^0^39^39^1416^0.3670^0.5337^1^Grel'borg der Horter^4306:1:1,4646:1:1^
 2505^8^0^49^50^1425^0.7720^0.6600^8^Salzwasserschnappkiefer^3712:3:3,4555:8:8,4556:5:5,7973:4:4^
@@ -857,6 +859,7 @@ GoldScout-export 11^rqczpebnf1j4^73
 @i^2883^Pläne: Tödlicher Bronzepoignard
 @i^2885^Dokumente des Scharlachroten Kreuzzugs
 @i^2924^Krokiliskenfleisch
+@i^2940^Blutige Bärentatze
 @i^3010^Feiner Sand
 @i^3037^Peitschenholzdoppelbogen
 @i^3055^Waldlederbrustharnisch
@@ -887,12 +890,14 @@ GoldScout-export 11^rqczpebnf1j4^73
 @i^3402^Weicher Fellflicken
 @i^3403^Elfenbeineberhauer
 @i^3404^Bussardflügel
+@i^3496^Berglöwenblut
 @i^3667^Zartes Krokiliskenfleisch
 @i^3669^Gelatineartige Schmiere
 @i^3671^Lebloser Schädel
 @i^3676^Schleimiges Sekret
 @i^3685^Raptorei
 @i^3712^Schildkrötenfleisch
+@i^3731^Löwenfleisch
 @i^3740^Köpferschwert des Tigers
 @i^3770^Hammelkoteletts
 @i^3771^Wildschweinschenkel
@@ -1060,6 +1065,8 @@ GoldScout-export 11^rqczpebnf1j4^73
 @i^5124^Kleiner Raptorzahn
 @i^5128^Abgeworfene Echsenhaut
 @i^5133^Undichter Muskelmagen
+@i^5135^Dünne schwarze Klaue
+@i^5136^Zerrissenes pelziges Ohr
 @i^5215^Glutzauberstab der Ausdauer
 @i^5254^Unverwüstliche Schiftung
 @i^5268^Gesprungene Silithidenschale
@@ -1123,6 +1130,7 @@ GoldScout-export 11^rqczpebnf1j4^73
 @i^6593^Schlachtschmiedeumhang der Bestie
 @i^6598^Derwischrundschild des Ebers
 @i^6601^Derwischstiefel des Banditen
+@i^6604^Derwischcape der Stärke
 @i^6609^Weisenstoff des heiligen Zorns
 @i^6629^Sporen-Cape
 @i^6681^Dornenstachel
@@ -1264,6 +1272,7 @@ GoldScout-export 11^rqczpebnf1j4^73
 @i^9798^Efeustoffrobe des Adlers
 @i^9805^Überragender Umhang des Naturzorns
 @i^9808^Überragende Gamaschen der Magie
+@i^9811^Befestigte Armschienen der Intelligenz
 @i^9815^Befestigte Gamaschen der Verteidigung
 @i^9825^Haltbare Hose des Arkanschutzes
 @i^9827^Lederschuppengürtel der Verteidigung
@@ -1839,6 +1848,7 @@ GoldScout-export 11^rqczpebnf1j4^73
 @q^2883^2:9:0
 @q^2885^1:12:0
 @q^2924^1:7:1
+@q^2940^0:15:0
 @q^3010^0:15:0
 @q^3037^2:2:0
 @q^3055^2:4:0
@@ -1869,12 +1879,14 @@ GoldScout-export 11^rqczpebnf1j4^73
 @q^3402^0:15:0
 @q^3403^0:15:0
 @q^3404^1:7:1
+@q^3496^1:12:0
 @q^3667^1:7:1
 @q^3669^0:15:0
 @q^3671^0:15:0
 @q^3676^0:15:0
 @q^3685^1:7:1
 @q^3712^1:7:1
+@q^3731^1:7:1
 @q^3740^2:2:0
 @q^3770^1:0:0
 @q^3771^1:0:0
@@ -2042,6 +2054,8 @@ GoldScout-export 11^rqczpebnf1j4^73
 @q^5124^0:15:0
 @q^5128^0:15:0
 @q^5133^0:15:0
+@q^5135^0:15:0
+@q^5136^0:15:0
 @q^5215^2:2:0
 @q^5254^3:4:0
 @q^5268^0:15:0
@@ -2105,6 +2119,7 @@ GoldScout-export 11^rqczpebnf1j4^73
 @q^6593^2:4:0
 @q^6598^2:4:0
 @q^6601^2:4:0
+@q^6604^2:4:0
 @q^6609^2:4:0
 @q^6629^3:4:0
 @q^6681^3:2:0
@@ -2246,6 +2261,7 @@ GoldScout-export 11^rqczpebnf1j4^73
 @q^9798^2:4:0
 @q^9805^2:4:0
 @q^9808^2:4:0
+@q^9811^2:4:0
 @q^9815^2:4:0
 @q^9825^2:4:0
 @q^9827^2:4:0
@@ -4621,8 +4637,10 @@ GoldScout-export 11^rqczpebnf1j4^73
 @a^2345^313:2
 @a^2346^314:1
 @a^2350^112:1
+@a^2354^148:1
 @a^2372^232:1
 @a^2373^232:1,252:1
+@a^2384^111:1,130:1,148:2,150:3
 @a^2408^165:1,184:2,203:2
 @a^2417^207:1
 @a^2505^255:3,274:1,275:2,294:1,295:1
@@ -4961,6 +4979,8 @@ GoldScout-export 11^rqczpebnf1j4^73
 @t^1934^1:67
 @t^2287^1:23
 @t^2350^1:274
+@t^2354^1:78
+@t^2384^6:386
 @t^2417^1:144
 @t^2649^9:378
 @t^2650^7:167
