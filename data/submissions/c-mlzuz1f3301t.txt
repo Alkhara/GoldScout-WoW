@@ -1,4 +1,4 @@
-GoldScout-export 11^mlzuz1f3301t^162
+GoldScout-export 11^mlzuz1f3301t^163
 3^3^0^24^25^1431^0.2207^0.3648^3^Flesh Eater^887:1:1,1795:1:1,6375:1:1^
 6^22^0^1^2^1429^0.4968^0.3657^22^Kobold Vermin^159:4:4,755:8:8,1368:1:1,1374:1:1,2589:3:3,2652:1:1,3363:1:1,4536:2:2,247834:1:1^
 30^2^0^5^6^1429^0.3370^0.7058^2^Forest Spider^1476:1:1,2590:1:1,5465:2:3^
@@ -804,7 +804,12 @@ GoldScout-export 11^mlzuz1f3301t^162
 253745^1^0^0^0^0^0.0000^0.0000^0^^15220:1:1^
 253861^1^0^0^0^0^0.0000^0.0000^0^^278315:1:1,278480:1:1^
 254501^1^0^60^60^2482^0.2514^0.7631^1^Tree Branch^^
+255769^97^0^37^38^2548^0.1975^0.6847^97^Redridge Brute^1990:1:1,3402:8:8,3783:1:1,3786:1:1,3809:2:2,4306:28:53,4338:10:10,4636:1:1,9355:2:2,9881:1:1,20763:4:4^
+255770^184^0^36^37^2548^0.1953^0.6870^184^Redridge Mystic^3402:9:9,3780:1:1,3782:1:1,3783:1:1,3798:1:1,3803:1:1,3813:1:1,4043:1:1,4306:57:110,4338:13:13,7369:1:1,9355:11:11,9861:1:1,9869:1:1,20763:12:12,213543:1:1,248693:1:1,248694:1:1,262889:1:1^
+255772^181^0^36^37^2548^0.2002^0.6814^181^Redridge Trapper^3402:9:9,3783:2:2,3803:1:1,3805:1:1,3806:1:1,3808:1:1,4074:1:1,4076:1:1,4306:43:86,4338:7:7,6404:1:1,7432:1:1,8188:1:1,9355:2:2,20763:19:19,213544:1:1,248691:1:1,248692:1:1,262889:1:1^
+255774^56^0^35^36^2548^0.2049^0.6872^56^Redridge Scout^2592:1:1,3402:4:4,3803:1:1,3804:1:1,4306:24:40,4338:2:2,9355:2:2,20763:8:8^
 255899^1^0^38^38^2548^0.6952^0.7194^1^Murloc Tideskimmer^^
+255906^2^0^40^40^2548^0.1611^0.7334^2^Snargl^4306:1:3,9355:1:1^
 256477^1^0^0^0^0^0.0000^0.0000^0^^14047:1:3^
 256478^3^0^0^0^0^0.0000^0.0000^0^^279513:1:1,279514:1:1^
 256502^1^0^0^0^0^0.0000^0.0000^0^^4580:1:1,248699:1:1^
@@ -1123,6 +1128,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^1933^Staff of Conjuring
 @i^1962^Glowing Shadowhide Pendant
 @i^1972^Westfall Deed
+@i^1990^Ballast Maul of Power
 @i^2055^Small Wooden Hammer
 @i^2070^Darnassian Bleu
 @i^2078^Northern Shortsword of Defense
@@ -1305,11 +1311,17 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^3786^Shiny Dirk
 @i^3787^Stone Club
 @i^3793^Interlaced Boots
+@i^3798^Interlaced Shoulderpads
 @i^3801^Hardened Leather Boots
 @i^3802^Hardened Leather Bracers
+@i^3803^Hardened Cloak
 @i^3804^Hardened Leather Gloves
+@i^3805^Hardened Leather Pants
+@i^3806^Hardened Leather Shoulderpads
 @i^3807^Hardened Leather Tunic
 @i^3808^Double Mail Belt
+@i^3809^Double Mail Boots
+@i^3813^Double Mail Pants
 @i^3814^Double Mail Shoulderpads
 @i^3815^Double Mail Vest
 @i^3819^Wintersbite
@@ -1348,8 +1360,11 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^4018^Whetted Claymore
 @i^4019^Heavy Flint Axe
 @i^4037^Silver-thread Pants
+@i^4043^Aurora Bracers
 @i^4048^Emblazoned Hat
 @i^4054^Insignia Leggings
+@i^4074^Mail Combat Armor
+@i^4076^Mail Combat Boots
 @i^4234^Heavy Leather
 @i^4292^Pattern: Green Woolen Bag
 @i^4294^Pattern: Hillman's Belt
@@ -1391,6 +1406,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^4606^Spongy Morel
 @i^4608^Raw Black Truffle
 @i^4633^Heavy Bronze Lockbox
+@i^4636^Strong Iron Lockbox
 @i^4659^Warrior's Girdle
 @i^4666^Burnt Leather Belt
 @i^4677^Veteran Cloak
@@ -1470,6 +1486,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^6397^Emblazoned Gloves
 @i^6398^Emblazoned Belt
 @i^6400^Glimmering Shield
+@i^6404^Mail Combat Spaulders
 @i^6406^Nightsky Boots
 @i^6438^Dull Elemental Bracer
 @i^6439^Broken Binding Bracer
@@ -1528,10 +1545,12 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^7330^Infiltrator Buckler of the Prophet
 @i^7350^Disciple's Bracers
 @i^7360^Pattern: Dark Leather Gloves
+@i^7369^Elder's Robe of Frozen Wrath
 @i^7412^Infiltrator Gloves of the Physician
 @i^7416^Phalanx Bracers of the Beast
 @i^7423^Phalanx Leggings of the Defender
 @i^7424^Phalanx Spaulders of Frost Protection
+@i^7432^Twilight Cowl of the Physician
 @i^7461^Knight's Bracers of Strength
 @i^7531^Cabalist Boots of Intellect
 @i^7557^Gossamer Rod of the Sorcerer
@@ -1564,6 +1583,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^8180^Hunting Bow
 @i^8181^Hunting Rifle
 @i^8182^Pellet Rifle
+@i^8188^Explosive Shotgun
 @i^8251^Imperial Red Pants
 @i^8254^Imperial Red Circlet
 @i^8261^Serpentskin Helm
@@ -1596,6 +1616,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^8952^Roasted Quail
 @i^8953^Deep Fried Plantains
 @i^8959^Raw Spinefin Halibut
+@i^9355^Hoop Earring
 @i^9742^Simple Cord
 @i^9744^Simple Bands
 @i^9746^Simple Gloves
@@ -1632,6 +1653,9 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^9837^Banded Bracers of the Defender
 @i^9838^Banded Cloak of Spirit
 @i^9856^Archer's Boots of the Falcon
+@i^9861^Archer's Gloves of the Eagle
+@i^9869^Renegade Belt of the Gorilla
+@i^9881^Sorcerer Mantle of the Channeler
 @i^9905^Royal Blouse of Stamina
 @i^9941^Abjurer's Mantle of the Elder
 @i^10057^Duskwoven Tunic of the Owl
@@ -2248,6 +2272,8 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^211853^Scroll: VOCE WELL
 @i^211854^Scroll: OMIT KESA
 @i^211855^Scroll: STHENIC LUNATE
+@i^213543^Scroll: UPDOG
+@i^213544^Scroll: TOPAZ YORAK
 @i^213545^Scroll: PEATCHY ATTAX
 @i^213547^Scroll: THAW WORDS
 @i^215369^Pattern: Invoker's Cord
@@ -2272,6 +2298,9 @@ GoldScout-export 11^mlzuz1f3301t^162
 @i^248688^Waylaid Crate: Journeyman Textiles
 @i^248689^Waylaid Crate: Journeyman Curiosities
 @i^248690^Waylaid Crate: Earthly Expert Herbs
+@i^248691^Waylaid Crate: Flowering Expert Herbs
+@i^248692^Waylaid Crate: Expert Ore
+@i^248693^Waylaid Crate: Expert Textiles
 @i^248694^Waylaid Crate: Expert Curiosities
 @i^248695^Waylaid Crate: Earthly Artisan Herbs
 @i^248696^Waylaid Crate: Flowering Artisan Herbs
@@ -2698,6 +2727,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^1933^2:2:0
 @q^1962^1:12:0
 @q^1972^1:12:0
+@q^1990^2:2:0
 @q^2055^1:2:0
 @q^2070^1:0:0
 @q^2078^2:2:0
@@ -2880,11 +2910,17 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^3786^0:2:0
 @q^3787^0:2:0
 @q^3793^0:4:0
+@q^3798^0:4:0
 @q^3801^0:4:0
 @q^3802^0:4:0
+@q^3803^0:4:0
 @q^3804^0:4:0
+@q^3805^0:4:0
+@q^3806^0:4:0
 @q^3807^0:4:0
 @q^3808^0:4:0
+@q^3809^0:4:0
+@q^3813^0:4:0
 @q^3814^0:4:0
 @q^3815^0:4:0
 @q^3819^1:7:1
@@ -2923,8 +2959,11 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^4018^0:2:0
 @q^4019^0:2:0
 @q^4037^2:4:0
+@q^4043^2:4:0
 @q^4048^2:4:0
 @q^4054^2:4:0
+@q^4074^2:4:0
+@q^4076^2:4:0
 @q^4234^1:7:1
 @q^4292^2:9:0
 @q^4294^2:9:0
@@ -2966,6 +3005,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^4606^1:0:0
 @q^4608^1:0:0
 @q^4633^2:15:0
+@q^4636^2:15:0
 @q^4659^1:4:0
 @q^4666^1:4:0
 @q^4677^1:4:0
@@ -3045,6 +3085,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^6397^2:4:0
 @q^6398^2:4:0
 @q^6400^2:4:0
+@q^6404^2:4:0
 @q^6406^2:4:0
 @q^6438^0:15:0
 @q^6439^0:15:0
@@ -3103,10 +3144,12 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^7330^2:4:0
 @q^7350^1:4:0
 @q^7360^2:9:0
+@q^7369^2:4:0
 @q^7412^2:4:0
 @q^7416^2:4:0
 @q^7423^2:4:0
 @q^7424^2:4:0
+@q^7432^2:4:0
 @q^7461^2:4:0
 @q^7531^2:4:0
 @q^7557^2:4:0
@@ -3139,6 +3182,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^8180^2:2:0
 @q^8181^1:2:0
 @q^8182^1:2:0
+@q^8188^2:2:0
 @q^8251^2:4:0
 @q^8254^2:4:0
 @q^8261^2:4:0
@@ -3171,6 +3215,7 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^8952^1:0:0
 @q^8953^1:0:0
 @q^8959^1:7:1
+@q^9355^0:15:0
 @q^9742^1:4:0
 @q^9744^1:4:0
 @q^9746^1:4:0
@@ -3207,6 +3252,9 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^9837^2:4:0
 @q^9838^2:4:0
 @q^9856^2:4:0
+@q^9861^2:4:0
+@q^9869^2:4:0
+@q^9881^2:4:0
 @q^9905^2:4:0
 @q^9941^2:4:0
 @q^10057^2:4:0
@@ -3823,6 +3871,8 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^211853^1:0:0
 @q^211854^1:0:0
 @q^211855^1:0:0
+@q^213543^1:0:0
+@q^213544^1:0:0
 @q^213545^1:0:0
 @q^213547^1:0:0
 @q^215369^2:9:0
@@ -3847,6 +3897,9 @@ GoldScout-export 11^mlzuz1f3301t^162
 @q^248688^1:0:1
 @q^248689^1:0:1
 @q^248690^1:0:1
+@q^248691^1:0:1
+@q^248692^1:0:1
+@q^248693^1:0:1
 @q^248694^1:0:1
 @q^248695^1:0:1
 @q^248696^1:0:1
@@ -6079,7 +6132,12 @@ GoldScout-export 11^mlzuz1f3301t^162
 @a^252116^225:4,226:1,244:9,245:4,264:5,267:2,284:2,285:1,286:7,306:2,307:1
 @a^252457^150:2
 @a^254501^305:1
+@a^255769^244:22,263:16,264:16,283:29,284:14
+@a^255770^244:32,263:22,264:34,283:69,284:27
+@a^255772^244:40,263:27,264:51,283:48,284:15
+@a^255774^244:14,263:1,264:13,283:14,284:14
 @a^255899^293:1
+@a^255906^283:2
 @a^256809^165:2,166:12,167:5,186:9,187:14
 @a^259876^225:1
 @a^260148^225:1
@@ -6420,6 +6478,11 @@ GoldScout-export 11^mlzuz1f3301t^162
 @t^252063^8:398
 @t^252096^3:190
 @t^252116^7:25
+@t^255769^96:1350
+@t^255770^183:2733
+@t^255772^180:2609
+@t^255774^54:813
+@t^255906^2:86
 @t^256809^19:1149
 @t^260826^1:14
 @t^264570^3:481

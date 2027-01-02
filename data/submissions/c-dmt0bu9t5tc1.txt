@@ -1,4 +1,4 @@
-GoldScout-export 11^dmt0bu9t5tc1^95
+GoldScout-export 11^dmt0bu9t5tc1^96
 3^3^0^24^25^1431^0.2324^0.3368^3^Flesh Eater^1205:1:1,2592:3:4,4606:1:1^
 6^19^0^1^2^1429^0.4803^0.3634^19^Kobold Vermin^159:1:1,755:5:5,1368:1:1,1370:1:1,2589:4:4,2652:1:1,2653:1:1,3365:1:1,4536:3:3,247834:1:1,247839:4:4^
 30^6^0^5^6^1429^0.4014^0.7199^6^Forest Spider^1476:3:3,2590:2:2,5465:4:5^
@@ -465,6 +465,13 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 7396^5^0^0^0^0^0.0000^0.0000^0^^^
 7397^1^0^0^0^0^0.0000^0.0000^0^^^
 7405^1^0^0^0^0^0.0000^0.0000^0^^19936:1:1^
+7436^1^0^57^57^1452^0.6068^0.5574^1^Cobalt Scalebane^^
+7443^1^0^55^56^1452^0.6663^0.5075^1^Shardtooth Mauler^3730:1:1,11409:1:1^
+7445^1^0^57^57^1452^0.6130^0.5641^1^Elder Shardtooth^11408:1:1^
+7448^3^0^55^57^1452^0.6420^0.4789^3^Chillwind Chimaera^6444:1:1,281241:2:2^
+7449^5^0^57^59^1452^0.6197^0.5590^5^Chillwind Ravager^6444:2:2,281241:3:3^
+7455^6^0^54^56^1452^0.6157^0.4349^6^Winterspring Owl^5117:1:1,11419:1:1,11420:1:1,12207:3:3,15180:1:1,15420:4:8,281242:4:4^
+7456^5^0^57^59^1452^0.5981^0.5204^5^Winterspring Screecher^8146:1:1,11417:3:3,12207:4:4,15420:3:5,281242:1:1^
 7604^1^0^0^0^0^0.0000^0.0000^0^^8548:1:1,274648:1:1^
 7606^1^0^0^0^0^0.0000^0.0000^0^^4338:1:1^
 7795^1^0^0^0^0^0.0000^0.0000^0^^9234:1:1,10661:1:1,274651:1:1^
@@ -563,6 +570,8 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 10043^1^0^0^0^0^0.0000^0.0000^0^^7518:1:1,14047:1:4^
 10082^1^0^0^0^0^0.0000^0.0000^0^^4306:1:4,12470:1:1^
 10648^1^0^55^55^1448^0.3898^0.2200^1^Xavaric^11668:1:1^
+10659^1^0^55^55^1452^0.6211^0.5073^1^Cobalt Whelp^^
+10660^1^0^55^56^1452^0.6207^0.5077^1^Cobalt Broodling^^
 10928^5^0^42^43^1434^0.2893^0.8173^5^Succubus Minion^^
 11562^14^0^33^34^1443^0.1989^0.7921^14^Drysnap Crawler^3782:1:1,15225:1:1,17057:5:5^
 11563^4^0^34^35^1443^0.2059^0.7861^4^Drysnap Pincer^17057:2:2^
@@ -1488,7 +1497,10 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @i^11410^Savage Bear Claw
 @i^11411^Large Bear Bone
 @i^11416^Delicate Ribcage
+@i^11417^Feathery Wing
 @i^11418^Hollow Wing Bone
+@i^11419^Mysterious Unhatched Egg
+@i^11420^Elegant Writing Tool
 @i^11446^A Crumpled Up Note
 @i^11464^Marshal Windsor's Lost Information
 @i^11465^Marshal Windsor's Lost Information
@@ -1601,6 +1613,7 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @i^15124^Robust Cloak of Stamina
 @i^15148^Ghostwalker Belt of the Gorilla
 @i^15162^Imposing Boots of the Channeler
+@i^15180^Praetorian Girdle of the Beast
 @i^15183^Praetorian Cloak of Frost Protection
 @i^15210^Raider Shortsword of Magic
 @i^15213^Mercenary Blade of the Physician
@@ -1629,6 +1642,7 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @i^15331^Wrangler's Wristbands of the Wolf
 @i^15338^Wrangler's Mantle of the Bandit
 @i^15392^Jadefire Cloak of the Gorilla
+@i^15420^Ironfeather
 @i^15516^Spiked Chain Slippers of the Champion
 @i^15526^Sentry's Cape of the Wolf
 @i^15637^Formidable Legguards of Healing
@@ -1884,6 +1898,8 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @i^280608^Eldarath Relic
 @i^280911^Spiked Collar
 @i^281052^Ombassa's Hide
+@i^281241^Chillwind Chimaera Fur
+@i^281242^Winterspring Owl Feather
 @i^282721^Gnoll Shaman's Staff
 @i^286215^Vial of Animal Blood
 @i^286325^Avala's Core
@@ -2613,7 +2629,10 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @q^11410^0:15:0
 @q^11411^0:2:0
 @q^11416^0:15:0
+@q^11417^0:15:0
 @q^11418^0:15:0
+@q^11419^0:15:0
+@q^11420^0:15:0
 @q^11446^1:12:0
 @q^11464^1:12:0
 @q^11465^1:12:0
@@ -2726,6 +2745,7 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @q^15124^2:4:0
 @q^15148^2:4:0
 @q^15162^2:4:0
+@q^15180^2:4:0
 @q^15183^2:4:0
 @q^15210^2:2:0
 @q^15213^2:2:0
@@ -2754,6 +2774,7 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @q^15331^2:4:0
 @q^15338^2:4:0
 @q^15392^2:4:0
+@q^15420^1:7:1
 @q^15516^2:4:0
 @q^15526^2:4:0
 @q^15637^2:4:0
@@ -3009,6 +3030,8 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @q^280608^1:12:0
 @q^280911^1:12:0
 @q^281052^1:12:0
+@q^281241^1:12:0
+@q^281242^1:12:0
 @q^282721^2:2:0
 @q^286215^1:12:0
 @q^286325^1:12:0
@@ -3051,6 +3074,7 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @m^1447^Azshara
 @m^1448^Felwood
 @m^1449^Un'Goro Crater
+@m^1452^Winterspring
 @m^1453^Stormwind City
 @m^1455^Ironforge
 @m^2548^Riverglades
@@ -5177,6 +5201,13 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @a^7157^31:1,52:2
 @a^7158^31:1,32:1
 @a^7327^290:1
+@a^7436^232:1
+@a^7443^213:1
+@a^7445^232:1
+@a^7448^171:1,213:2
+@a^7449^212:1,232:4
+@a^7455^131:1,171:1,172:1,192:2,213:1
+@a^7456^111:1,232:3,251:1
 @a^7803^212:1
 @a^7805^133:1
 @a^7847^152:1
@@ -5202,6 +5233,8 @@ GoldScout-export 11^dmt0bu9t5tc1^95
 @a^9878^169:1
 @a^9879^168:1
 @a^10648^87:1
+@a^10659^212:1
+@a^10660^212:1
 @a^10928^325:3,326:2
 @a^11562^283:1,284:2,303:2,304:3,323:2,324:1,343:3
 @a^11563^283:1,303:1,323:1,325:1
