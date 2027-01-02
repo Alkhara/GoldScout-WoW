@@ -1,4 +1,4 @@
-GoldScout-export 11^g8srqj0v1oa3^11
+GoldScout-export 11^g8srqj0v1oa3^12
 587^9^0^33^34^1434^0.2979^0.1937^9^Krieger der Bloodscalp^1519:4:4,1520:1:1,2592:1:3,3901:1:1,4306:3:4,248690:1:1^
 588^1^0^34^34^1434^0.2385^0.1217^1^Späher der Bloodscalp^3771:1:1,4306:1:2^
 681^4^0^30^31^1434^0.3485^0.1106^4^Junger Schlingendorntiger^1686:3:3,12202:1:1^
@@ -51,12 +51,15 @@ GoldScout-export 11^g8srqj0v1oa3^11
 4113^1^0^28^29^1441^0.1264^0.1934^1^Buddler der Bruchschnauzen^5842:1:1^
 4116^2^0^30^30^1441^0.6415^0.6057^2^Feldmesser der Bruchschnauzen^4306:1:1^
 4124^1^0^27^27^1441^0.6073^0.5702^1^Nadelpuma^5137:1:1^
+4130^4^0^32^33^1441^0.6958^0.8389^4^Silithidsucher^5854:1:1,5877:1:1,6302:3:3^
+4131^1^0^34^35^1441^0.6408^0.8590^1^Silithideindringling^5853:1:1^
+4133^10^0^33^34^1441^0.6948^0.8527^10^Silithidschwarmdrohne^5853:2:2,5854:4:4,5855:1:1,5877:1:1,6300:2:2,6302:4:4,15555:1:1^
 4139^3^0^33^34^1441^0.7624^0.7335^3^Skorpidschrecker^5794:3:3,19937:1:1,19938:2:2^
 4140^8^0^31^32^1441^0.7511^0.6008^8^Skorpidhäscher^1288:1:1,5794:3:3,12037:4:4,19937:1:1,19938:1:1^
 4142^19^0^30^31^1441^0.7311^0.5955^19^Spiegelpanzerschildkröte^3712:7:7,4555:5:5,4556:6:6,5795:9:9,6308:3:4^
 4143^1^0^34^35^1441^0.7620^0.7186^1^Spiegelpanzerschnapper^3712:1:1,4556:1:1^
 4147^10^0^30^31^1441^0.7288^0.6336^10^Salzsteinbasilisk^1701:5:5,1702:2:2,5635:2:2,11384:3:3,11385:3:3^
-4151^1^0^32^33^1441^0.7955^0.8561^1^Salzsteinkristallhaut^4634:1:1^
+4151^5^0^32^33^1441^0.7364^0.7881^5^Salzsteinkristallhaut^1701:1:1,1702:3:3,4093:1:1,4634:1:1,213546:1:1^
 4154^9^0^30^32^1441^0.8054^0.6426^9^Salzwüstenaasfresser^729:7:7,3399:3:3,5114:1:1,5116:2:2,5848:9:9,11416:4:4,12037:2:2,17056:2:2,248688:1:1^
 4158^1^0^32^34^1441^0.8170^0.7116^1^Salzwüstengeier^5848:1:1^
 4249^1^0^28^29^1441^0.6065^0.5709^1^Pestfleckenkläffer^5637:1:1^
@@ -193,6 +196,12 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @i^5810^Frisches Gerippe
 @i^5842^Unbearbeitete Erzprobe
 @i^5848^Hohler Geierknochen
+@i^5853^Intakter Silithidenknochenpanzer
+@i^5854^Silithidenkralle
+@i^5855^Silithidenherz
+@i^5877^Gesprungener Silithidenknochenpanzer
+@i^6300^Hüllenfragment
+@i^6302^Zierlicher Insektenflügel
 @i^6308^Roher Stoppelfühlerwels
 @i^6405^Nachthauchbeinkleider
 @i^8146^Tückische Klaue
@@ -212,6 +221,7 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @i^12202^Tigerfleisch
 @i^14178^Hüterkappe des Heilers
 @i^15521^Stachelkettengamaschen des Ritters
+@i^15555^Plündererstiefel des Wolfs
 @i^15750^Szepter des Lichts
 @i^15874^Weichschalige Muschel
 @i^15878^Rackmores silberner Schlüssel
@@ -231,6 +241,7 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @i^20310^Geschundene Dämonenhaut
 @i^21071^Roher Weisenfisch
 @i^213544^Schriftrolle: TOPAZ YORAK
+@i^213546^Schriftrolle: SCHUBIDU
 @i^248688^Abgefangene Kiste: Textilien des Gesellen
 @i^248690^Abgefangene Kiste: Weltliche Kräuter des Experten
 @i^248693^Abgefangene Kiste: Textilien des Experten
@@ -347,6 +358,12 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @q^5810^1:12:0
 @q^5842^1:12:0
 @q^5848^1:12:0
+@q^5853^1:12:0
+@q^5854^1:12:0
+@q^5855^1:12:0
+@q^5877^1:12:0
+@q^6300^0:15:0
+@q^6302^0:15:0
 @q^6308^1:7:1
 @q^6405^2:4:0
 @q^8146^1:7:1
@@ -366,6 +383,7 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @q^12202^1:7:1
 @q^14178^2:4:0
 @q^15521^2:4:0
+@q^15555^2:4:0
 @q^15750^1:12:0
 @q^15874^1:13:0
 @q^15878^1:12:0
@@ -385,6 +403,7 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @q^20310^1:12:0
 @q^21071^1:7:1
 @q^213544^1:0:0
+@q^213546^1:0:0
 @q^248688^1:0:1
 @q^248690^1:0:1
 @q^248693^1:0:1
@@ -1181,12 +1200,15 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @a^4113^62:1
 @a^4116^232:1,253:1
 @a^4124^232:1
+@a^4130^333:1,334:1,353:2
+@a^4131^352:1
+@a^4133^334:3,353:5,354:2
 @a^4139^294:2,296:1
 @a^4140^214:1,215:2,234:2,254:1,276:1,294:1
 @a^4142^215:2,234:8,235:2,253:1,254:3,255:1,274:2
 @a^4143^295:1
 @a^4147^214:1,215:1,254:1,256:1,273:1,274:5
-@a^4151^355:1
+@a^4151^314:4,355:1
 @a^4154^214:1,254:1,257:1,274:2,276:1,277:3
 @a^4158^296:1
 @a^4249^232:1
@@ -1263,12 +1285,15 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @t^4109^2:161
 @t^4110^1:196
 @t^4116^2:201
+@t^4130^2:87
+@t^4131^1:191
+@t^4133^6:739
 @t^4139^3:350
 @t^4140^8:845
 @t^4142^19:2014
 @t^4143^1:62
 @t^4147^8:962
-@t^4151^1:372
+@t^4151^4:595
 @t^4154^8:1533
 @t^4158^1:73
 @t^4249^1:42
@@ -1316,7 +1341,7 @@ GoldScout-export 11^g8srqj0v1oa3^11
 @s^4142^17^2319:10:10,4234:6:6,4235:1:1
 @s^4143^9^2319:4:4,4234:4:4,4235:1:1
 @s^4147^17^2319:12:12,4234:5:5
-@s^4151^8^2319:3:3,4234:4:4,4235:1:1
+@s^4151^16^2319:6:6,4234:8:8,4235:2:2
 @s^4249^1^2319:1:1
 @s^5934^1^4234:1:1
 @s^12677^1^2319:1:1
