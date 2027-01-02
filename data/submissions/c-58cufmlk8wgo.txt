@@ -1,4 +1,4 @@
-GoldScout-export 11^58cufmlk8wgo^72
+GoldScout-export 11^58cufmlk8wgo^73
 36^5^0^11^12^1436^0.5654^0.3450^5^Harvest Golem^732:1:1,814:3:3,1274:1:1,255007:3:3,255010:2:2^
 46^2^0^9^10^1429^0.7652^0.8427^2^Murloc Forager^779:1:1^
 48^8^0^21^22^1431^0.7906^0.7261^8^Skeletal Warrior^1797:1:1,2219:1:1,2378:2:2,2589:1:2,2592:1:2,248682:1:1^
@@ -195,11 +195,20 @@ GoldScout-export 11^58cufmlk8wgo^72
 2536^1^0^44^44^1434^0.3474^0.5164^1^Jon-Jon the Crow^4016:1:1^
 2545^2^0^39^39^1434^0.2691^0.6966^2^Pretty Boy Duncan^1707:1:1,4027:1:1^
 2553^1^0^32^32^1417^0.3751^0.4102^1^Witherbark Shadowcaster^3809:1:1,4503:1:1,216483:1:1^
+2558^1^0^36^37^1417^0.2407^0.6574^1^Witherbark Berserker^3781:1:1^
+2569^1^0^37^38^1417^0.2344^0.6642^1^Boulderfist Mauler^^
+2570^1^0^38^39^1417^0.2159^0.6688^1^Boulderfist Shaman^213422:1:1^
 2586^10^0^30^31^1417^0.3406^0.2896^10^Syndicate Highwayman^1710:1:1,4306:1:1,5113:1:1^
 2587^2^0^32^33^1417^0.3339^0.3002^2^Syndicate Pathstalker^4306:1:2,5113:1:1^
+2588^17^0^36^37^1417^0.2690^0.6385^17^Syndicate Prowler^4306:5:13,4338:1:2,4506:4:5,5113:3:3,6986:2:2,7353:1:1,213545:1:1^
 2589^6^0^31^32^1417^0.3339^0.2839^6^Syndicate Mercenary^4306:3:6,5113:2:2,255723:1:1^
+2590^8^0^35^36^1417^0.2590^0.6519^8^Syndicate Conjuror^1708:1:1,3787:1:1,4306:2:8,4506:2:2,5113:1:1^
+2591^1^0^37^38^1417^0.2658^0.6515^1^Syndicate Magus^6986:1:1^
+2597^1^0^40^40^1417^0.2602^0.6530^1^Lord Falconcrest^4517:1:1^
+2599^1^0^38^38^1417^0.2592^0.6500^1^Otto^4516:1:1^
 2635^1^0^38^38^1434^0.2250^0.1934^1^Elder Saltwater Crocolisk^770:1:1,4105:1:1^
 2667^3^0^36^36^1434^0.3814^0.3015^3^Ward of Laze^^
+2783^1^0^40^40^1417^0.2901^0.6114^1^Marez Cowl^4515:1:1^
 3975^1^0^0^0^0^0.0000^0.0000^0^^7719:1:1^
 3977^1^0^0^0^0^0.0000^0.0000^0^^7722:1:1^
 3983^1^0^0^0^0^0.0000^0.0000^0^^274290:1:1^
@@ -684,6 +693,10 @@ GoldScout-export 11^58cufmlk8wgo^72
 @i^4460^Ripped Wing Webbing
 @i^4461^Raptor Hide
 @i^4503^Witherbark Tusk
+@i^4506^Stromgarde Badge
+@i^4515^Marez's Head
+@i^4516^Otto's Head
+@i^4517^Falconcrest's Head
 @i^4540^Tough Hunk of Bread
 @i^4542^Moist Cornbread
 @i^4555^Thick Scaly Tail
@@ -767,12 +780,14 @@ GoldScout-export 11^58cufmlk8wgo^72
 @i^6691^Swinetusk Shank
 @i^6889^Small Egg
 @i^6893^Workshop Key
+@i^6986^Crimson Lotus
 @i^7070^Elemental Water
 @i^7073^Broken Fang
 @i^7074^Chipped Claw
 @i^7096^Plucked Feather
 @i^7350^Disciple's Bracers
 @i^7351^Disciple's Boots
+@i^7353^Elder's Padded Armor of the Eagle
 @i^7411^Infiltrator Cloak of the Channeler
 @i^7418^Phalanx Breastplate of the Hierophant
 @i^7438^Twilight Belt of Holy Wrath
@@ -864,6 +879,7 @@ GoldScout-export 11^58cufmlk8wgo^72
 @i^211786^Scroll: CHAP BALK WELLES
 @i^211787^Scroll: LOWER PING WHOMEVER
 @i^211853^Scroll: VOCE WELL
+@i^213422^Illegible Recipe
 @i^213543^Scroll: UPDOG
 @i^213544^Scroll: TOPAZ YORAK
 @i^213545^Scroll: PEATCHY ATTAX
@@ -1221,6 +1237,10 @@ GoldScout-export 11^58cufmlk8wgo^72
 @q^4460^0:15:0
 @q^4461^1:7:1
 @q^4503^1:12:0
+@q^4506^1:12:0
+@q^4515^1:12:0
+@q^4516^1:12:0
+@q^4517^1:12:0
 @q^4540^1:0:0
 @q^4542^1:0:0
 @q^4555^0:15:0
@@ -1304,12 +1324,14 @@ GoldScout-export 11^58cufmlk8wgo^72
 @q^6691^3:2:0
 @q^6889^1:7:1
 @q^6893^1:13:0
+@q^6986^0:15:0
 @q^7070^1:7:1
 @q^7073^0:15:0
 @q^7074^0:15:0
 @q^7096^0:15:0
 @q^7350^1:4:0
 @q^7351^1:4:0
+@q^7353^2:4:0
 @q^7411^2:4:0
 @q^7418^2:4:0
 @q^7438^2:4:0
@@ -1401,6 +1423,7 @@ GoldScout-export 11^58cufmlk8wgo^72
 @q^211786^1:0:0
 @q^211787^1:0:0
 @q^211853^1:0:0
+@q^213422^1:12:0
 @q^213543^1:0:0
 @q^213544^1:0:0
 @q^213545^1:0:0
@@ -2505,11 +2528,20 @@ GoldScout-export 11^58cufmlk8wgo^72
 @a^2536^206:1
 @a^2545^265:1,285:1
 @a^2553^167:1
+@a^2558^264:1
+@a^2569^264:1
+@a^2570^264:1
 @a^2586^106:6,107:2,126:2
 @a^2587^106:1,126:1
+@a^2588^245:10,265:7
 @a^2589^106:6
+@a^2590^245:3,265:5
+@a^2591^265:1
+@a^2597^265:1
+@a^2599^265:1
 @a^2635^64:1
 @a^2667^127:3
+@a^2783^245:1
 @a^4064^191:1
 @a^4065^191:2
 @a^4260^68:1
@@ -2682,6 +2714,7 @@ GoldScout-export 11^58cufmlk8wgo^72
 @t^2371^2:344
 @t^2384^3:114
 @t^2408^1:67
+@t^2588^3:177
 @t^2667^3:11
 @t^4260^1:41
 @t^4341^2:80
