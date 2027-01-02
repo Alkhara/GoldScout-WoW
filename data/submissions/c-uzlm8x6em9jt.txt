@@ -1,4 +1,4 @@
-GoldScout-export 11^uzlm8x6em9jt^88
+GoldScout-export 11^uzlm8x6em9jt^89
 524^1^0^7^8^1429^0.4342^0.8055^1^Rockhide Boar^^
 691^14^0^36^37^1434^0.2104^0.2250^14^Lesser Water Elemental^1706:3:3,3923:6:6,4791:5:13,7070:4:4^
 813^1^0^40^40^1434^0.4941^0.0401^1^Colonel Kurzen^3615:1:1^
@@ -28,8 +28,13 @@ GoldScout-export 11^uzlm8x6em9jt^88
 1985^7^0^2^3^1438^0.5980^0.3587^7^Thistle Boar^1376:1:1,4865:3:3,7098:5:5^
 1988^11^0^2^3^1438^0.5625^0.4572^11^Grell^117:1:1,159:2:2,2210:1:1,2589:3:3,3297:9:9^
 1989^4^0^3^4^1438^0.6063^0.3613^4^Grellkin^117:1:1,2589:1:1,3297:1:1^
+1995^1^0^6^6^1438^0.6398^0.6102^1^Strigid Owl^3411:1:1,4757:1:1,6889:1:2^
+1998^3^0^5^6^1438^0.6196^0.5834^3^Webwood Lurker^1476:2:2,3412:1:1,5465:2:2^
+2007^1^0^5^6^1438^0.6521^0.6226^1^Gnarlpine Gardener^^
+2008^1^0^7^7^1438^0.6562^0.6061^1^Gnarlpine Warrior^1417:1:1,2589:1:2^
 2031^11^0^1^1^1438^0.6138^0.4289^11^Young Nightsaber^1377:1:1,2650:1:1,2652:1:1,4865:3:3,7073:5:5,7074:6:6^
 2032^7^0^2^2^1438^0.6125^0.3611^7^Mangy Nightsaber^1374:1:1,4865:4:4,7073:3:3,7074:3:3^
+2042^2^0^5^5^1438^0.6290^0.5903^2^Nightsaber^3409:1:1,280087:1:1^
 2250^2^0^32^33^1416^0.3607^0.7204^2^Mountain Yeti^^
 2251^4^0^33^34^1416^0.3711^0.6782^4^Giant Yeti^^
 2374^2^0^28^29^1424^0.3238^0.7210^2^Torn Fin Muckdweller^5524:1:1,17058:1:1^
@@ -617,9 +622,11 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @i^1374^Frayed Shoes
 @i^1376^Frayed Cloak
 @i^1377^Frayed Gloves
+@i^1417^Beaten Battle Axe
 @i^1464^Buzzard Talon
 @i^1465^Tigerbane
 @i^1468^Murloc Fin
+@i^1476^Snapped Spider Limb
 @i^1520^Troll Sweat
 @i^1529^Jade
 @i^1645^Moonberry Juice
@@ -683,6 +690,9 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @i^3385^Lesser Mana Potion
 @i^3403^Ivory Boar Tusk
 @i^3404^Buzzard Wing
+@i^3409^Nightsaber Fang
+@i^3411^Strigid Owl Feather
+@i^3412^Webwood Spider Silk
 @i^3615^Kurzen's Head
 @i^3667^Tender Crocolisk Meat
 @i^3669^Gelatinous Goo
@@ -808,6 +818,7 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @i^4638^Reinforced Steel Lockbox
 @i^4732^Glyphed Cloak
 @i^4738^Imperial Leather Belt
+@i^4757^Cracked Egg Shells
 @i^4784^Lifeless Stone
 @i^4787^Burning Pitch
 @i^4791^Enchanted Water
@@ -818,6 +829,7 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @i^5133^Seeping Gizzard
 @i^5215^Ember Wand of the Eagle
 @i^5431^Empty Hip Flask
+@i^5465^Small Spider Leg
 @i^5471^Stag Meat
 @i^5524^Thick-shelled Clam
 @i^5566^Broken Antler
@@ -847,6 +859,7 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @i^6530^Nightcrawlers
 @i^6615^Sage's Gloves of Shadow Wrath
 @i^6826^Brilliant Scale
+@i^6889^Small Egg
 @i^6893^Workshop Key
 @i^6905^Reef Axe
 @i^6906^Algae Fists
@@ -1570,6 +1583,7 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @i^280075^Bleak Eye Shoulderplates
 @i^280076^Horns of Varrox
 @i^280086^Octofinger Gauntlets
+@i^280087^Soft Nightsaber Pelt
 @i^280181^Redstone Basilisk Scale
 @i^281015^Scroll: DOST OREM
 @i^281018^Scroll: RARE SERVICHI RADAR
@@ -1597,9 +1611,11 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @q^1374^0:4:0
 @q^1376^0:4:0
 @q^1377^0:4:0
+@q^1417^0:2:0
 @q^1464^0:15:0
 @q^1465^2:2:0
 @q^1468^1:7:1
+@q^1476^0:15:0
 @q^1520^0:15:0
 @q^1529^2:7:1
 @q^1645^1:0:0
@@ -1663,6 +1679,9 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @q^3385^1:0:0
 @q^3403^0:15:0
 @q^3404^1:7:1
+@q^3409^1:12:0
+@q^3411^1:12:0
+@q^3412^1:12:0
 @q^3615^1:12:0
 @q^3667^1:7:1
 @q^3669^0:15:0
@@ -1788,6 +1807,7 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @q^4638^2:15:0
 @q^4732^2:4:0
 @q^4738^2:4:0
+@q^4757^0:15:0
 @q^4784^0:15:0
 @q^4787^0:15:0
 @q^4791^1:0:0
@@ -1798,6 +1818,7 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @q^5133^0:15:0
 @q^5215^2:2:0
 @q^5431^0:15:0
+@q^5465^1:7:1
 @q^5471^1:7:1
 @q^5524^1:7:0
 @q^5566^0:15:0
@@ -1827,6 +1848,7 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @q^6530^1:0:0
 @q^6615^2:4:0
 @q^6826^0:15:0
+@q^6889^1:7:1
 @q^6893^1:13:0
 @q^6905^3:2:0
 @q^6906^3:4:0
@@ -2550,6 +2572,7 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @q^280075^3:4:0
 @q^280076^3:4:0
 @q^280086^3:4:0
+@q^280087^1:12:0
 @q^280181^1:12:0
 @q^281015^1:0:0
 @q^281018^1:0:0
@@ -3079,8 +3102,13 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @a^1985^131:1,132:1,151:3,152:2
 @a^1988^191:11
 @a^1989^132:1,151:2,152:1
+@a^1995^252:1
+@a^1998^212:1,252:2
+@a^2007^253:1
+@a^2008^253:1
 @a^2031^171:1,172:8,191:2
 @a^2032^132:1,151:1,152:5
+@a^2042^232:2
 @a^2250^287:2
 @a^2251^267:3,287:1
 @a^2374^286:2
@@ -3257,8 +3285,13 @@ GoldScout-export 11^uzlm8x6em9jt^88
 @t^1985^7:412
 @t^1988^11:315
 @t^1989^4:99
+@t^1995^1:57
+@t^1998^2:56
+@t^2007^1:36
+@t^2008^1:54
 @t^2031^11:144
 @t^2032^7:156
+@t^2042^2:125
 @t^2250^2:44
 @t^2251^3:59
 @t^2374^1:2
