@@ -1,4 +1,4 @@
-GoldScout-export 11^23mq7t206ywv^12
+GoldScout-export 11^23mq7t206ywv^13
 3114^4^0^9^10^1411^0.3888^0.5420^4^Razormane Battleguard^2774:1:1^
 3117^7^0^9^10^1411^0.5349^0.2401^7^Dustwind Savage^117:1:1,1411:1:1,2589:3:4,4775:1:1^
 3118^2^0^10^11^1411^0.5152^0.1968^2^Dustwind Storm Witch^17056:1:1,277661:1:1^
@@ -98,12 +98,21 @@ GoldScout-export 11^23mq7t206ywv^12
 13596^1^0^0^0^0^0.0000^0.0000^0^^17730:1:1^
 13696^1^0^0^0^0^0.0000^0.0000^0^^17684:1:1^
 13718^2^0^41^41^1414^0.3833^0.5817^2^The Nameless Prophet^4306:1:2,17684:2:2,17757:1:1^
-255309^4^0^0^0^0^0.0000^0.0000^0^^3965:1:1,4338:1:1^
+255262^1^0^0^0^0^0.0000^0.0000^0^^287020:1:1^
+255271^1^0^0^0^0^0.0000^0.0000^0^^^
+255276^1^0^0^0^0^0.0000^0.0000^0^^274028:1:1^
+255309^9^0^0^0^0^0.0000^0.0000^0^^3965:1:1,3968:1:1,4338:1:1,14655:1:1,274028:2:2^
+255364^2^0^0^0^0^0.0000^0.0000^0^^274028:1:1^
 255373^2^0^0^0^0^0.0000^0.0000^0^^4638:1:1^
-255377^1^0^0^0^0^0.0000^0.0000^0^^274028:1:1^
-255995^3^0^0^0^0^0.0000^0.0000^0^^3986:1:1^
-255997^3^0^0^0^0^0.0000^0.0000^0^^273883:1:1,276735:3:3^
+255377^3^0^0^0^0^0.0000^0.0000^0^^14960:1:1,274028:2:2^
+255391^1^0^0^0^0^0.0000^0.0000^0^^263992:1:1,274028:1:1^
+255702^1^0^0^0^0^0.0000^0.0000^0^^276746:1:1^
+255995^5^0^0^0^0^0.0000^0.0000^0^^1645:1:1,3986:1:1,4338:1:1^
+255997^4^0^0^0^0^0.0000^0.0000^0^^273883:1:1,276735:3:3,276737:1:1^
+256236^1^0^0^0^0^0.0000^0.0000^0^^274029:1:1,276741:1:1^
+257016^1^0^0^0^0^0.0000^0.0000^0^^276740:1:1^
 266852^1^0^12^12^1411^0.4278^0.2372^1^Halikor^275723:1:1^
+271784^1^0^0^0^0^0.0000^0.0000^0^^274028:1:1^
 @i^117^Tough Jerky
 @i^118^Minor Healing Potion
 @i^768^Lumberjack Axe
@@ -141,6 +150,7 @@ GoldScout-export 11^23mq7t206ywv^12
 @i^3938^Crochet Bracers
 @i^3939^Crochet Cloak
 @i^3965^Thick Leather Gloves
+@i^3968^Thick Leather Tunic
 @i^3986^Protective Pavise
 @i^4020^Splintering Battle Axe
 @i^4022^Crushing Maul
@@ -212,10 +222,12 @@ GoldScout-export 11^23mq7t206ywv^12
 @i^12208^Tender Wolf Meat
 @i^14240^Darkmist Bands of the Owl
 @i^14440^Venomshroud Cape
+@i^14655^Scorpashi Breastplate
 @i^14781^Khan's Cloak
 @i^14909^Brutish Shoulders of the Gorilla
 @i^14918^Jade Belt of Nature Protection
 @i^14921^Jade Epaulets of Agility
+@i^14960^High Chief's Belt of the Beast
 @i^15172^Potent Bands of the Hierophant
 @i^15187^Praetorian Pauldrons of the Wolf
 @i^15259^Hefty Battlehammer of Magic
@@ -265,8 +277,10 @@ GoldScout-export 11^23mq7t206ywv^12
 @i^262888^Sealed Journeyman's Writ
 @i^262889^Sealed Expert's Writ
 @i^262890^Sealed Artisan's Writ
+@i^263992^Overseer's Keyring
 @i^273883^Ca'zass's Head
 @i^274028^Blood Red Bandana
+@i^274029^Ornate Shackle Key
 @i^274639^Sacrificial Chain Vest
 @i^274643^Gutcutter Hatchet
 @i^274648^The Desert Rose
@@ -274,8 +288,13 @@ GoldScout-export 11^23mq7t206ywv^12
 @i^275723^Halikor's Hoof
 @i^275864^Putridus Wall
 @i^276735^Tidesong Wand
+@i^276737^Cloak of the Tidemistress
+@i^276740^Sentimental Locket
+@i^276741^Defias Enforcer's Shoulderpads
+@i^276746^Defias Enforcer's Legguards
 @i^277661^Dull Storm Orb
 @i^277665^Charged Thunder Lizard Organ
+@i^287020^Defias Enforcer's Chest
 @q^117^1:0:0
 @q^118^1:0:0
 @q^768^1:2:0
@@ -313,6 +332,7 @@ GoldScout-export 11^23mq7t206ywv^12
 @q^3938^0:4:0
 @q^3939^0:4:0
 @q^3965^0:4:0
+@q^3968^0:4:0
 @q^3986^0:4:0
 @q^4020^0:2:0
 @q^4022^0:2:0
@@ -384,10 +404,12 @@ GoldScout-export 11^23mq7t206ywv^12
 @q^12208^1:7:1
 @q^14240^2:4:0
 @q^14440^2:4:0
+@q^14655^2:4:0
 @q^14781^2:4:0
 @q^14909^2:4:0
 @q^14918^2:4:0
 @q^14921^2:4:0
+@q^14960^2:4:0
 @q^15172^2:4:0
 @q^15187^2:4:0
 @q^15259^2:2:0
@@ -437,8 +459,10 @@ GoldScout-export 11^23mq7t206ywv^12
 @q^262888^3:0:0
 @q^262889^3:0:0
 @q^262890^3:0:0
+@q^263992^1:13:0
 @q^273883^1:12:0
 @q^274028^1:12:0
+@q^274029^1:12:0
 @q^274639^3:4:0
 @q^274643^3:2:0
 @q^274648^3:4:0
@@ -446,8 +470,13 @@ GoldScout-export 11^23mq7t206ywv^12
 @q^275723^1:12:0
 @q^275864^3:4:0
 @q^276735^3:2:0
+@q^276737^3:4:0
+@q^276740^3:4:0
+@q^276741^3:4:0
+@q^276746^3:4:0
 @q^277661^1:12:0
 @q^277665^1:12:0
+@q^287020^3:4:0
 @m^1411^Durotar
 @m^1413^The Barrens
 @m^1414^Kalimdor
