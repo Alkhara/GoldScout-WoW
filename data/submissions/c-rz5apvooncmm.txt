@@ -1,4 +1,4 @@
-GoldScout-export 11^rz5apvooncmm^7
+GoldScout-export 11^rz5apvooncmm^8
 550^1^0^15^15^1436^0.4445^0.6964^1^Defias Messenger^1381:1:1^
 590^2^0^13^14^1436^0.4437^0.6950^2^Defias Looter^^
 594^1^0^16^16^1415^0.4095^0.7977^1^Defias Henchman^1769:1:1,2589:1:2^
@@ -50,6 +50,9 @@ GoldScout-export 11^rz5apvooncmm^7
 3947^1^0^0^0^0^0.0000^0.0000^0^^2287:1:1^
 4416^10^0^0^0^0^0.0000^0.0000^0^^858:1:1,915:3:3,2592:2:3,6552:1:1,9779:1:1^
 4417^4^0^0^0^0^0.0000^0.0000^0^^1740:1:1,1768:1:1,2592:2:6,3377:1:1,4699:1:1^
+6506^3^0^49^50^1449^0.6427^0.6159^3^Ravasaur Runner^4587:1:1,11018:1:1,12184:2:2^
+6507^1^0^49^49^1449^0.6418^0.4893^1^Ravasaur Hunter^4587:1:1^
+6508^8^0^50^51^1449^0.6315^0.5265^8^Venomhide Ravasaur^4587:3:3,4588:2:2,11018:1:1,12184:5:5,20015:1:1^
 6788^1^0^18^18^1439^0.5155^0.3779^1^Den Mother^11406:1:1^
 6789^1^0^10^10^1439^0.5155^0.3779^1^Thistle Cub^3169:1:1^
 7017^1^0^16^16^1439^0.5502^0.3698^1^Lord Sinslayer^9785:1:1^
@@ -97,8 +100,11 @@ GoldScout-export 11^rz5apvooncmm^7
 @i^3288^Tribal Vest
 @i^3377^Canvas Bracers
 @i^3637^Head of VanCleef
+@i^4304^Thick Leather
 @i^4537^Tel'Abim Banana
 @i^4570^Birchwood Maul of Arcane Protection
+@i^4587^Tribal Raptor Feathers
+@i^4588^Pristine Raptor Skull
 @i^4680^Brackwater Cloak
 @i^4699^Seer's Belt
 @i^4874^Clean Fishbones
@@ -127,13 +133,16 @@ GoldScout-export 11^rz5apvooncmm^7
 @i^9775^Bandit Cinch of the Owl
 @i^9779^Bandit Cloak of the Tiger
 @i^9785^Raider's Bracers of Spirit
+@i^11018^Un'Goro Soil
 @i^11039^Formula: Enchant Cloak - Minor Agility
 @i^11406^Rotting Bear Carcass
 @i^12053^Volcanic Rock Ring
+@i^12184^Raptor Flesh
 @i^12237^Fine Crab Chunks
 @i^14123^Ritual Cape of the Whale
 @i^14364^Mystic's Slippers
 @i^15222^Barbed Club of the Tiger
+@i^20015^Elder Raptor Feathers
 @i^248685^Waylaid Crate: Apprentice Curiosities
 @i^281038^Feather of Jai'vhanel
 @i^285292^Dull Sawblade
@@ -177,8 +186,11 @@ GoldScout-export 11^rz5apvooncmm^7
 @q^3288^2:4:0
 @q^3377^0:4:0
 @q^3637^1:12:0
+@q^4304^1:7:1
 @q^4537^1:0:0
 @q^4570^2:2:0
+@q^4587^0:15:0
+@q^4588^0:15:0
 @q^4680^1:4:0
 @q^4699^2:4:0
 @q^4874^0:15:0
@@ -207,19 +219,23 @@ GoldScout-export 11^rz5apvooncmm^7
 @q^9775^2:4:0
 @q^9779^2:4:0
 @q^9785^2:4:0
+@q^11018^1:12:0
 @q^11039^2:9:0
 @q^11406^0:15:0
 @q^12053^2:4:0
+@q^12184^1:7:1
 @q^12237^1:12:0
 @q^14123^2:4:0
 @q^14364^2:4:0
 @q^15222^2:2:0
+@q^20015^0:15:0
 @q^248685^1:0:1
 @q^281038^1:12:0
 @q^285292^3:2:0
 @m^1415^Eastern Kingdoms
 @m^1436^Westfall
 @m^1439^Darkshore
+@m^1449^Un'Goro Crater
 @m^2482^Mount Hyjal
 @c^118^
 @c^724^
@@ -1545,6 +1561,9 @@ GoldScout-export 11^rz5apvooncmm^7
 @a^2339^151:1
 @a^3667^248:1
 @a^3728^328:1
+@a^6506^233:1,252:2
+@a^6507^192:1
+@a^6508^192:2,212:4,232:2
 @a^6788^150:1
 @a^6789^150:1
 @a^7017^151:1
@@ -1552,6 +1571,13 @@ GoldScout-export 11^rz5apvooncmm^7
 @a^10160^189:1
 @a^256809^165:1
 @a^270196^229:1
+@t^6506^3:209
+@t^6507^1:83
+@t^6508^7:304
+@s^6506^4^4304:4:4
+@s^6507^2^4304:1:1,8170:1:1
+@s^6508^10^4304:6:6,8170:4:4
+@s^9162^2^4304:1:1,8170:1:1
 @s^256809^1^8170:1:1
 @r^599^rareelite
 @r^7017^rare
