@@ -1,6 +1,8 @@
-GoldScout-export 11^bnrjq7tjkkvw^87
+GoldScout-export 11^bnrjq7tjkkvw^88
+30^1^0^6^6^1429^0.3247^0.5740^1^Forest Spider^1476:1:1,5465:1:2^
 46^7^0^9^10^1429^0.7944^0.4792^7^Murloc Forager^159:1:1,774:1:1,779:4:4,1418:1:1,6303:1:3^
 92^13^0^39^40^1418^0.2234^0.4739^13^Rock Elemental^4552:7:7,4553:3:3,4627:3:3,4784:8:8,7067:2:2,7912:4:6,8150:4:4,262889:1:1^
+525^1^0^5^5^1429^0.3170^0.5599^1^Mangy Wolf^2672:1:1^
 587^1^0^33^34^1434^0.2954^0.1930^1^Bloodscalp Warrior^^
 588^9^0^34^35^1434^0.2446^0.1167^9^Bloodscalp Scout^1708:1:1,3814:1:1,3901:1:1,4306:5:6^
 595^14^0^34^35^1434^0.2448^0.1225^14^Bloodscalp Hunter^1708:1:1,1710:1:1,2592:1:1,3771:2:2,4306:6:8,4338:1:1,248693:1:1^
@@ -369,7 +371,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 6239^1^0^40^40^1416^0.8076^0.6248^1^Cyclonian^6894:1:1^
 6371^1^0^51^51^1447^0.9016^0.3295^1^Storm Bay Warrior^10305:1:1^
 6375^3^0^46^48^1447^0.1960^0.5454^3^Thunderhead Hippogryph^10450:2:2,262889:1:1^
-6378^1^0^51^52^1447^0.6043^0.1439^1^Thunderhead Skystormer^11418:1:1^
+6378^2^0^51^52^1447^0.5707^0.2060^2^Thunderhead Skystormer^11417:1:1,11418:1:1^
 6505^1^0^48^49^1449^0.6421^0.6647^1^Ravasaur^11018:1:1^
 6506^1^0^49^50^1449^0.6398^0.7158^1^Ravasaur Runner^12184:1:1,213545:1:1^
 6507^1^0^49^50^1449^0.6947^0.5747^1^Ravasaur Hunter^^
@@ -557,6 +559,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @i^1429^Patchwork Cloak
 @i^1431^Patchwork Pants
 @i^1464^Buzzard Talon
+@i^1476^Snapped Spider Limb
 @i^1477^Scroll of Agility II
 @i^1497^Calico Cloak
 @i^1509^Warped Leather Vest
@@ -620,6 +623,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @i^2648^Loose Chain Vest
 @i^2652^Flimsy Chain Cloak
 @i^2671^Wendigo Mane
+@i^2672^Stringy Wolf Meat
 @i^2673^Coyote Meat
 @i^2676^Shimmerweed
 @i^2725^Green Hills of Stranglethorn - Page 1
@@ -820,6 +824,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @i^5429^A Pretty Rock
 @i^5431^Empty Hip Flask
 @i^5446^Broken Elemental Bracer
+@i^5465^Small Spider Leg
 @i^5471^Stag Meat
 @i^5516^Threshadon Fang
 @i^5524^Thick-shelled Clam
@@ -1169,6 +1174,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @q^1429^0:4:0
 @q^1431^0:4:0
 @q^1464^0:15:0
+@q^1476^0:15:0
 @q^1477^1:0:0
 @q^1497^0:4:0
 @q^1509^0:4:0
@@ -1232,6 +1238,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @q^2648^0:4:0
 @q^2652^0:4:0
 @q^2671^1:12:0
+@q^2672^1:7:1
 @q^2673^1:7:1
 @q^2676^1:12:0
 @q^2725^1:12:0
@@ -1432,6 +1439,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @q^5429^0:15:0
 @q^5431^0:15:0
 @q^5446^0:15:0
+@q^5465^1:7:1
 @q^5471^1:7:1
 @q^5516^0:2:0
 @q^5524^1:7:0
@@ -2747,8 +2755,10 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @c^285280^
 @c^285281^
 @c^286152^
+@a^30^226:1
 @a^46^195:6,215:1
 @a^92^122:2,123:2,142:2,143:3,287:1,307:1,308:2
+@a^525^226:1
 @a^587^65:1
 @a^588^44:5,45:4
 @a^595^44:11,45:3
@@ -3044,7 +3054,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @a^6239^256:1
 @a^6371^138:1
 @a^6375^203:1,204:1,224:1
-@a^6378^52:1
+@a^6378^52:1,110:1
 @a^6505^272:1
 @a^6506^292:1
 @a^6507^233:1
@@ -3175,6 +3185,7 @@ GoldScout-export 11^bnrjq7tjkkvw^87
 @a^276009^171:1
 @t^46^6:76
 @t^92^12:1071
+@t^525^1:19
 @t^588^9:565
 @t^595^14:587
 @t^597^12:345
